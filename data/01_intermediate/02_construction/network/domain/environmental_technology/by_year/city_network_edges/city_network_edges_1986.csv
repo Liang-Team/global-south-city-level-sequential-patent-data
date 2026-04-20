@@ -1,0 +1,53 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1986,Aachen,DE,Germany,Brecht,DE,Germany,1
+1986,Aachen,DE,Germany,Dortmund,DE,Germany,1
+1986,Aachen,DE,Germany,Jülich,DE,Germany,1
+1986,Aachen,DE,Germany,Lagoa,BR,Brazil,1
+1986,Apodaca,MX,Mexico,Monterrey,MX,Mexico,2
+1986,Apodaca,MX,Mexico,San Pedro Garza García,MX,Mexico,1
+1986,Beijing,CN,China,Essex,US,United States,2
+1986,Beijing,CN,China,Ramsey,US,United States,2
+1986,Botafogo,BR,Brazil,Krefeld,DE,Germany,1
+1986,Botafogo,BR,Brazil,Odenthal,DE,Germany,1
+1986,Brecht,DE,Germany,Dortmund,DE,Germany,1
+1986,Brecht,DE,Germany,Jülich,DE,Germany,1
+1986,Brecht,DE,Germany,Lagoa,BR,Brazil,1
+1986,Brussel,BE,Belgium,Gent,BE,Belgium,8
+1986,Brussel,BE,Belgium,León,MX,Mexico,4
+1986,Brussel,BE,Belgium,Zemst,BE,Belgium,4
+1986,Campinas,BR,Brazil,Lyon,FR,France,1
+1986,Campinas,BR,Brazil,Mornant,FR,France,1
+1986,Campinas,BR,Brazil,Stuttgart,DE,Germany,2
+1986,Campinas,BR,Brazil,Villeurbanne,FR,France,1
+1986,Centro,BR,Brazil,Copacabana,BR,Brazil,2
+1986,Centro,BR,Brazil,Joinville,BR,Brazil,8
+1986,Centro,BR,Brazil,Paraíso,BR,Brazil,2
+1986,Chengdu,CN,China,Stanislaus,US,United States,1
+1986,City of Cape Town,ZA,South Africa,Sainte-Anne-des-Lacs,CA,Canada,1
+1986,Copacabana,BR,Brazil,Joinville,BR,Brazil,13
+1986,Copacabana,BR,Brazil,Paraíso,BR,Brazil,2
+1986,Copacabana,BR,Brazil,Tijuca,BR,Brazil,1
+1986,Copacabana,BR,Brazil,Vila Mariana,BR,Brazil,1
+1986,Dortmund,DE,Germany,Jülich,DE,Germany,1
+1986,Dortmund,DE,Germany,Lagoa,BR,Brazil,1
+1986,Essex,US,United States,Ramsey,US,United States,1
+1986,Fairfield,US,United States,Mossel Bay,ZA,South Africa,1
+1986,Fairfield,US,United States,Nama Khoi,ZA,South Africa,1
+1986,Gent,BE,Belgium,León,MX,Mexico,4
+1986,Gent,BE,Belgium,Zemst,BE,Belgium,4
+1986,Joinville,BR,Brazil,Paraíso,BR,Brazil,8
+1986,Joinville,BR,Brazil,Tijuca,BR,Brazil,5
+1986,Joinville,BR,Brazil,Vila Mariana,BR,Brazil,5
+1986,Jülich,DE,Germany,Lagoa,BR,Brazil,1
+1986,Krefeld,DE,Germany,Odenthal,DE,Germany,1
+1986,León,MX,Mexico,Zemst,BE,Belgium,2
+1986,Lyon,FR,France,Mornant,FR,France,1
+1986,Lyon,FR,France,Stuttgart,DE,Germany,2
+1986,Lyon,FR,France,Villeurbanne,FR,France,1
+1986,Monterrey,MX,Mexico,San Pedro Garza García,MX,Mexico,2
+1986,Mornant,FR,France,Stuttgart,DE,Germany,2
+1986,Mornant,FR,France,Villeurbanne,FR,France,1
+1986,Mossel Bay,ZA,South Africa,Nama Khoi,ZA,South Africa,1
+1986,New York,US,United States,Santiago,CL,Chile,1
+1986,Stuttgart,DE,Germany,Villeurbanne,FR,France,2
+1986,Tijuca,BR,Brazil,Vila Mariana,BR,Brazil,1

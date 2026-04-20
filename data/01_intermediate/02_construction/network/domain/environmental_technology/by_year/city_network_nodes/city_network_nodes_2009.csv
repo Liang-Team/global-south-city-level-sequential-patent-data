@@ -1,0 +1,555 @@
+year,city,country_code,country_name
+2009,Aberdeen,GB,United Kingdom
+2009,Adams,US,United States
+2009,Ahmadabad,IN,India
+2009,Alameda,US,United States
+2009,Albany,US,United States
+2009,Alfajayucan,MX,Mexico
+2009,Alipur,IN,India
+2009,Allegan,US,United States
+2009,Allen,US,United States
+2009,Alpen,DE,Germany
+2009,Amalapuram,IN,India
+2009,Amaralina,BR,Brazil
+2009,Ambad,IN,India
+2009,Ankara,TR,Turkey
+2009,Anqing,CN,China
+2009,Anshun,CN,China
+2009,Araxá,BR,Brazil
+2009,Arlington,US,United States
+2009,Arraial d`Ajuda,BR,Brazil
+2009,Arroio Canoas,BR,Brazil
+2009,Asansol,IN,India
+2009,Asker,NO,Norway
+2009,Atamkur,IN,India
+2009,Atibaia,BR,Brazil
+2009,Aurangabad,IN,India
+2009,Ba,CN,China
+2009,Bangalore,IN,India
+2009,Baoding,CN,China
+2009,Barao de Geraldo,BR,Brazil
+2009,Barcarena,BR,Brazil
+2009,Barra da Tijuca,BR,Brazil
+2009,Basel,CH,Switzerland
+2009,Beijing,CN,China
+2009,Belgaum,IN,India
+2009,Belonia,IN,India
+2009,Benton,US,United States
+2009,Berlin,DE,Germany
+2009,Besigheim,DE,Germany
+2009,Bexar,US,United States
+2009,Bhavnagar,IN,India
+2009,Bhubaneshwar,IN,India
+2009,Biel/Bienne,CH,Switzerland
+2009,Biessenhofen,DE,Germany
+2009,Bietigheim-Bissingen,DE,Germany
+2009,Binxian,CN,China
+2009,Birsfelden,CH,Switzerland
+2009,Bobbili,IN,India
+2009,Bochum,DE,Germany
+2009,Bombay,IN,India
+2009,Bon Homme,US,United States
+2009,Bonn,DE,Germany
+2009,Boqueirão,BR,Brazil
+2009,Botafogo,BR,Brazil
+2009,Brazoria,US,United States
+2009,Brazos,US,United States
+2009,Brejolândia,BR,Brazil
+2009,Bresso,IT,Italy
+2009,Brighton and Hove,GB,United Kingdom
+2009,Brotas,BR,Brazil
+2009,Broward,US,United States
+2009,Burlington,US,United States
+2009,Bussy-Saint-Georges,FR,France
+2009,Butler,US,United States
+2009,Bühlertal,DE,Germany
+2009,Cadereyta Jiménez,MX,Mexico
+2009,Cajuru do Sul,BR,Brazil
+2009,Campinas,BR,Brazil
+2009,Campo Largo,BR,Brazil
+2009,Campo Limpo,BR,Brazil
+2009,Cape May,US,United States
+2009,Caraiba,BR,Brazil
+2009,Carbonera,IT,Italy
+2009,Cascina,IT,Italy
+2009,Castrop-Rauxel,DE,Germany
+2009,Centre,US,United States
+2009,Centro,BR,Brazil
+2009,Centro-Sul,BR,Brazil
+2009,Chandigarh,IN,India
+2009,Changchun,CN,China
+2009,Changsha,CN,China
+2009,Changzhou,CN,China
+2009,Chatham-Kent,CA,Canada
+2009,Chemung,US,United States
+2009,Chengdu,CN,China
+2009,Chester,US,United States
+2009,Chilpancingo de los Bravo,MX,Mexico
+2009,Chittoor,IN,India
+2009,Chizhou,CN,China
+2009,Chongqing,CN,China
+2009,Chuzhou,CN,China
+2009,City of Cape Town,ZA,South Africa
+2009,City of Johannesburg,ZA,South Africa
+2009,City of Tshwane,ZA,South Africa
+2009,Cleveland,US,United States
+2009,Cochin,IN,India
+2009,Coelho da Rocha,BR,Brazil
+2009,Coimbatore,IN,India
+2009,Collier,US,United States
+2009,Colombes,FR,France
+2009,Contra Costa,US,United States
+2009,Cook,US,United States
+2009,Copacabana,BR,Brazil
+2009,Corinto,BR,Brazil
+2009,Cuddapah,IN,India
+2009,Cuernavaca,MX,Mexico
+2009,Cumberland,US,United States
+2009,Dadri,IN,India
+2009,Daejeon,KR,South Korea
+2009,Dafeng,CN,China
+2009,Dalian,CN,China
+2009,Dallas,US,United States
+2009,Dane,US,United States
+2009,Dehra Dun,IN,India
+2009,Delaware,US,United States
+2009,Delhi,IN,India
+2009,Dezhou,CN,China
+2009,Dindigul,IN,India
+2009,Dongfang,CN,China
+2009,Dongguan,CN,China
+2009,Dongying,CN,China
+2009,Duisburg,DE,Germany
+2009,Dupage,US,United States
+2009,Durham,US,United States
+2009,Duyun,CN,China
+2009,Dwarka,IN,India
+2009,Eastleigh,GB,United Kingdom
+2009,Eindhoven,NL,Netherlands
+2009,Ekurhuleni,ZA,South Africa
+2009,El Paso,US,United States
+2009,Emsbüren,DE,Germany
+2009,Erie,US,United States
+2009,Erongarícuaro,MX,Mexico
+2009,Esbjerg,DK,Denmark
+2009,Escambia,US,United States
+2009,Essen,DE,Germany
+2009,Estação,BR,Brazil
+2009,Fairfax,US,United States
+2009,Fairfield,US,United States
+2009,Faizabad,IN,India
+2009,Faridabad,IN,India
+2009,Florence,US,United States
+2009,Fort Tondiarpet,IN,India
+2009,Foshan,CN,China
+2009,Franklin,US,United States
+2009,Freiberg,DE,Germany
+2009,Freising,DE,Germany
+2009,Fulton,US,United States
+2009,Fuzhou,CN,China
+2009,Gao'an,CN,China
+2009,Garching b. München,DE,Germany
+2009,Gebze,TR,Turkey
+2009,Gentofte,DK,Denmark
+2009,George,ZA,South Africa
+2009,Gerlingen,DE,Germany
+2009,Ghaziabad,IN,India
+2009,Ghazipur,IN,India
+2009,Ginsheim-Gustavsburg,DE,Germany
+2009,Goheung,KR,South Korea
+2009,Goioxim,BR,Brazil
+2009,Gordola,CH,Switzerland
+2009,Governador Valadares,BR,Brazil
+2009,Grafton,US,United States
+2009,Greenville,US,United States
+2009,Grundy,US,United States
+2009,Guadalupe,MX,Mexico
+2009,Guangzhou,CN,China
+2009,Guarulhos,BR,Brazil
+2009,Guildford,GB,United Kingdom
+2009,Guiyang,CN,China
+2009,Guntur,IN,India
+2009,Gurgaon,IN,India
+2009,Gwalior,IN,India
+2009,Göteborg,SE,Sweden
+2009,HaZafon,IL,Israel
+2009,Habsheim,FR,France
+2009,Hafnarfjörður,IS,Iceland
+2009,Haifa,IL,Israel
+2009,Halifax,US,United States
+2009,Hancock,US,United States
+2009,Hangzhou,CN,China
+2009,Hanmakonda,IN,India
+2009,Hanzhong,CN,China
+2009,Harbin,CN,China
+2009,Harris,US,United States
+2009,Hays,US,United States
+2009,Hedensted,DK,Denmark
+2009,Hefei,CN,China
+2009,Helsinki,FI,Finland
+2009,Hennepin,US,United States
+2009,Herxheim bei Landau/Pfalz,DE,Germany
+2009,Heshan,CN,China
+2009,Hillsdale,US,United States
+2009,Holsbeek,BE,Belgium
+2009,Hospet,IN,India
+2009,Hosur,IN,India
+2009,Huadian,CN,China
+2009,Hualane,CL,Chile
+2009,Huizhou,CN,China
+2009,Hunchun,CN,China
+2009,Hunterdon,US,United States
+2009,Huzhou,CN,China
+2009,Hyderabad,IN,India
+2009,Igarite,BR,Brazil
+2009,Igersheim,DE,Germany
+2009,Ilha do Governador,BR,Brazil
+2009,Iowa,US,United States
+2009,Iraja,BR,Brazil
+2009,Istanbul,TR,Turkey
+2009,Itaipu,BR,Brazil
+2009,Itajaí,BR,Brazil
+2009,Itapoá,BR,Brazil
+2009,Itu,BR,Brazil
+2009,Ixhuacán de los Reyes,MX,Mexico
+2009,Izmir,TR,Turkey
+2009,Içara,BR,Brazil
+2009,Jamshedpur,IN,India
+2009,Jecheon,KR,South Korea
+2009,Jefferson,US,United States
+2009,Jeonju,KR,South Korea
+2009,Jhansi,IN,India
+2009,Jiangmen,CN,China
+2009,Jiangyan,CN,China
+2009,Jiaxing,CN,China
+2009,Jinan,CN,China
+2009,Jincheng,CN,China
+2009,Jindo,KR,South Korea
+2009,Jingmen,CN,China
+2009,Jinhua,CN,China
+2009,Jining,CN,China
+2009,Jinzhong,CN,China
+2009,Joinville,BR,Brazil
+2009,Juárez,MX,Mexico
+2009,Kalamazoo,US,United States
+2009,Kalyan,IN,India
+2009,Kalyani,IN,India
+2009,Kane,US,United States
+2009,Karlsruhe,DE,Germany
+2009,Karur,IN,India
+2009,King,US,United States
+2009,Kingston,CA,Canada
+2009,Knox,US,United States
+2009,Kolding,DK,Denmark
+2009,Kolkata,IN,India
+2009,Kota,IN,India
+2009,Kottayam,IN,India
+2009,Kovilpatti,IN,India
+2009,Kovvur,IN,India
+2009,Kunshan,CN,China
+2009,Kuppenheim,DE,Germany
+2009,Köln,DE,Germany
+2009,København,DK,Denmark
+2009,LaSalle,CA,Canada
+2009,Lafayette,US,United States
+2009,Lagoa,BR,Brazil
+2009,Lake,US,United States
+2009,Lakhimpur,IN,India
+2009,Lalgudi,IN,India
+2009,Langweid a. Lech,DE,Germany
+2009,Lanzhou,CN,China
+2009,Larimer,US,United States
+2009,Lavras,BR,Brazil
+2009,Leavenworth,US,United States
+2009,Lehrte,DE,Germany
+2009,Leste,BR,Brazil
+2009,Leutenbach,DE,Germany
+2009,Leuven,BE,Belgium
+2009,Lianyungang,CN,China
+2009,Liaocheng,CN,China
+2009,Linz,AT,Austria
+2009,Littau,CH,Switzerland
+2009,Liupanshui,CN,China
+2009,Livingston,US,United States
+2009,Longfang,CN,China
+2009,Los Angeles,US,United States
+2009,Lourdes,BR,Brazil
+2009,Lu An,CN,China
+2009,Lucas,US,United States
+2009,Ludhiana,IN,India
+2009,Lyngby-Taarbæk,DK,Denmark
+2009,Lübeck,DE,Germany
+2009,Maanshan,CN,China
+2009,Macomb,US,United States
+2009,Madurai,IN,India
+2009,Maharashtra,IN,India
+2009,Manchester,GB,United Kingdom
+2009,Mandsaur,IN,India
+2009,Mangalore,IN,India
+2009,Manisa Merkezi Merkezi,TR,Turkey
+2009,Mannheim,DE,Germany
+2009,Maricopa,US,United States
+2009,Marin,US,United States
+2009,Mariquina,CL,Chile
+2009,Martin,US,United States
+2009,Mecklenburg,US,United States
+2009,Medchal,IN,India
+2009,Medina,US,United States
+2009,Medinipur,IN,India
+2009,Meishan,CN,China
+2009,Mercer,US,United States
+2009,Mersin Merkezi,TR,Turkey
+2009,Mianyang,CN,China
+2009,Middlesex,US,United States
+2009,Mirim doce,BR,Brazil
+2009,Mococa,BR,Brazil
+2009,Moema,BR,Brazil
+2009,Monmouth,US,United States
+2009,Monroe,US,United States
+2009,Monterey,US,United States
+2009,Monterrey,MX,Mexico
+2009,Montgomery,US,United States
+2009,Montigny-le-Bretonneux,FR,France
+2009,Moriguchi,JP,Japan
+2009,Morris,US,United States
+2009,Moscow City,RU,Russia
+2009,Mudanjiang,CN,China
+2009,Mumbai,IN,India
+2009,Mundargi,IN,India
+2009,Mylapore Tiruvallikk,IN,India
+2009,Mönchengladbach,DE,Germany
+2009,München,DE,Germany
+2009,Nagaon,IN,India
+2009,Nanchang,CN,China
+2009,Nanjing,CN,China
+2009,Nantong,CN,China
+2009,Nazas,MX,Mexico
+2009,Nelson Mandela Bay,ZA,South Africa
+2009,Neunkirchen,DE,Germany
+2009,Neustadt a.d. Waldnaab,DE,Germany
+2009,Nevada,US,United States
+2009,New London,US,United States
+2009,Neyyattinkara,IN,India
+2009,Ningbo,CN,China
+2009,Ninghe,CN,China
+2009,Niterói,BR,Brazil
+2009,Nkonkobe,ZA,South Africa
+2009,Noroeste,BR,Brazil
+2009,North Vancouver,CA,Canada
+2009,Notzingen,DE,Germany
+2009,Nova Ubiratã,BR,Brazil
+2009,Nördlingen,DE,Germany
+2009,Oakland,US,United States
+2009,Oeste,BR,Brazil
+2009,Old Heritage City,IN,India
+2009,Oneida,US,United States
+2009,Ongole,IN,India
+2009,Orange,US,United States
+2009,Orpund,CH,Switzerland
+2009,Osaka,JP,Japan
+2009,Ottawa,US,United States
+2009,Overton,US,United States
+2009,Padova,IT,Italy
+2009,Pampulha,BR,Brazil
+2009,Panjin,CN,China
+2009,Panzhihua,CN,China
+2009,Paripe,BR,Brazil
+2009,Paris,FR,France
+2009,Parur,IN,India
+2009,Paud,IN,India
+2009,Penha,BR,Brazil
+2009,Penobscot,US,United States
+2009,Perambur Purasavakam,IN,India
+2009,Pesquisar,BR,Brazil
+2009,Pfaffenhofen a.d. Ilm,DE,Germany
+2009,Philadelphia,US,United States
+2009,Pinal,US,United States
+2009,Pinhais,BR,Brazil
+2009,Piracicaba,BR,Brazil
+2009,Pirituba,BR,Brazil
+2009,Polk,US,United States
+2009,Porto Alegre,BR,Brazil
+2009,Prague,CZ,Czech Republic
+2009,Preston,GB,United Kingdom
+2009,Prince George,CA,Canada
+2009,Puducherry,IN,India
+2009,Puente Alto,CL,Chile
+2009,Puerto Varas,CL,Chile
+2009,Pune,IN,India
+2009,Putian,CN,China
+2009,Puyang,CN,China
+2009,Qingdao,CN,China
+2009,Querétaro,MX,Mexico
+2009,Raipur,IN,India
+2009,Ramos,BR,Brazil
+2009,Ratingen,DE,Germany
+2009,Rehau,DE,Germany
+2009,Rheine,DE,Germany
+2009,Rheinfelden (Baden),DE,Germany
+2009,Richmond,US,United States
+2009,Rimbach,DE,Germany
+2009,Rio Comprido,BR,Brazil
+2009,Rizhao,CN,China
+2009,Roanoke City,US,United States
+2009,Rpa 3,BR,Brazil
+2009,Rpa 4,BR,Brazil
+2009,Rugao,CN,China
+2009,Runkel,DE,Germany
+2009,Rüdesheim am Rhein,DE,Germany
+2009,Sacramento,US,United States
+2009,Saint Charles,US,United States
+2009,Saint Clair,US,United States
+2009,Saint Louis,US,United States
+2009,Salamanca,ES,Spain
+2009,Salto,BR,Brazil
+2009,Salzbergen,DE,Germany
+2009,Samastipur,IN,India
+2009,San Andrés Cholula,MX,Mexico
+2009,San Diego,US,United States
+2009,San Francisco,US,United States
+2009,San Jode de Maipo,CL,Chile
+2009,San Luis Potosí,MX,Mexico
+2009,San Mateo,US,United States
+2009,San Pedro Garza García,MX,Mexico
+2009,Sangareddi,IN,India
+2009,Santa Cecília do Pavão,BR,Brazil
+2009,Santa Clara,US,United States
+2009,Santa Cruz,US,United States
+2009,Santana de Parnaíba,BR,Brazil
+2009,Santiago,CL,Chile
+2009,Santo André,BR,Brazil
+2009,Sapporo,JP,Japan
+2009,Saratoga,US,United States
+2009,Sattenapalle,IN,India
+2009,Saúde,BR,Brazil
+2009,Schenectady,US,United States
+2009,Schopfheim,DE,Germany
+2009,Se,BR,Brazil
+2009,Seongnam,KR,South Korea
+2009,Seosan,KR,South Korea
+2009,Seoul,KR,South Korea
+2009,Shanghai,CN,China
+2009,Shangrao,CN,China
+2009,Shaoxing,CN,China
+2009,Shenyang,CN,China
+2009,Shenyang Shì,CN,China
+2009,Shenzhen,CN,China
+2009,Shijiazhuang,CN,China
+2009,Shivpuri,IN,India
+2009,Sikandarabad,IN,India
+2009,Sinzing,DE,Germany
+2009,Sitamarhi,IN,India
+2009,Siwan,IN,India
+2009,Sollentuna,SE,Sweden
+2009,Somerset,US,United States
+2009,South Cambridgeshire,GB,United Kingdom
+2009,South Derbyshire,GB,United Kingdom
+2009,Southampton,GB,United Kingdom
+2009,Souzas,BR,Brazil
+2009,Sprockhövel,DE,Germany
+2009,Stephenson,US,United States
+2009,Steuben,US,United States
+2009,Stockholm,SE,Sweden
+2009,Story,US,United States
+2009,Stuttgart,DE,Germany
+2009,Suncheon,KR,South Korea
+2009,Suzhou,CN,China
+2009,São Cristóvão,BR,Brazil
+2009,São Lucas,BR,Brazil
+2009,Sørum,NO,Norway
+2009,Taiyuan,CN,China
+2009,Talcahuano,CL,Chile
+2009,Tangshan,CN,China
+2009,Teixeiras,BR,Brazil
+2009,Temse,BE,Belgium
+2009,Thane,IN,India
+2009,Thanjavur,IN,India
+2009,Tianjin,CN,China
+2009,Tijuana,MX,Mexico
+2009,Tijuca,BR,Brazil
+2009,Tlaltizapán,MX,Mexico
+2009,Tlokwe City Council,ZA,South Africa
+2009,Tokyo,JP,Japan
+2009,Tompkins,US,United States
+2009,Tongzhou,CN,China
+2009,Toronto,CA,Canada
+2009,Tres Aliancas,BR,Brazil
+2009,Trichur,IN,India
+2009,Trikuta Nagar,IN,India
+2009,Trivandrum,IN,India
+2009,Tultitlán,MX,Mexico
+2009,Turaiyur,IN,India
+2009,Ulsan,CN,China
+2009,Ulsan,KR,South Korea
+2009,Vadippatti,IN,India
+2009,Vadodara,IN,India
+2009,Valinhos,BR,Brazil
+2009,Valsad,IN,India
+2009,Vancouver,CA,Canada
+2009,Vargem,BR,Brazil
+2009,Vargem Grande Paulista,BR,Brazil
+2009,Vaterstetten,DE,Germany
+2009,Vejle,DK,Denmark
+2009,Ventura,US,United States
+2009,Vijayawada,IN,India
+2009,Vila Sonia,BR,Brazil
+2009,Vina del Mar,CL,Chile
+2009,Vinukonda,IN,India
+2009,Västerås,SE,Sweden
+2009,Wake,US,United States
+2009,Washington,US,United States
+2009,Washtenaw,US,United States
+2009,Waukesha,US,United States
+2009,Wayne,US,United States
+2009,Wałbrzych,PL,Poland
+2009,Weifang,CN,China
+2009,Weihai,CN,China
+2009,Weilheim,DE,Germany
+2009,Wenzhou,CN,China
+2009,Westchester,US,United States
+2009,Whatcom,US,United States
+2009,Whitman,US,United States
+2009,Will,US,United States
+2009,Worcester,US,United States
+2009,Wuhan,CN,China
+2009,Wuhu,CN,China
+2009,Wuxi,CN,China
+2009,Wächtersbach,DE,Germany
+2009,Xaltocan,MX,Mexico
+2009,Xi'an,CN,China
+2009,Xiamen,CN,China
+2009,Xiangtan,CN,China
+2009,Xinghua,CN,China
+2009,Xining,CN,China
+2009,Xinxiang,CN,China
+2009,Xuancheng,CN,China
+2009,Xuchang,CN,China
+2009,Xuchang Shì,CN,China
+2009,Xuzhou,CN,China
+2009,Ya'an,CN,China
+2009,Yancheng,CN,China
+2009,Yangjiang,CN,China
+2009,Yangzhou,CN,China
+2009,Yellamanchili,IN,India
+2009,Yichang,CN,China
+2009,Yiyang,CN,China
+2009,Yokosuka,JP,Japan
+2009,Yolo,US,United States
+2009,Yongin,KR,South Korea
+2009,Yulin,CN,China
+2009,Yuma,US,United States
+2009,Zaozhuang,CN,China
+2009,Zellingen,DE,Germany
+2009,Zengcheng,CN,China
+2009,Zhangjiakou,CN,China
+2009,Zhangzhou,CN,China
+2009,Zhanjiang,CN,China
+2009,Zhengzhou,CN,China
+2009,Zhenjiang,CN,China
+2009,Zhongshan,CN,China
+2009,Zhuhai,CN,China
+2009,Zhuzhou,CN,China
+2009,Zibo,CN,China
+2009,Zona 7,BR,Brazil
+2009,Zunyi,CN,China
+2009,Zürich,CH,Switzerland

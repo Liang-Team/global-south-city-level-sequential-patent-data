@@ -1,0 +1,37 @@
+year,city_1,country_1,city_2,country_2,weight
+1994,Alameda,United States,Contra Costa,United States,5
+1994,Alameda,United States,Distrito Federal,Mexico,5
+1994,Alameda,United States,Marin,United States,5
+1994,Alameda,United States,Montgomery,United States,5
+1994,Alameda,United States,Santa Clara,United States,5
+1994,Bangalore,India,Collin,United States,1
+1994,Bangalore,India,Fort Bend,United States,2
+1994,Bangalore,India,Harris,United States,1
+1994,Beijing,China,Gao'an,China,1
+1994,Campinas,Brazil,Dallas,United States,1
+1994,Campinas,Brazil,Indaiatuba,Brazil,5
+1994,Campinas,Brazil,Salto,Brazil,4
+1994,Campinas,Brazil,Wake,United States,4
+1994,Contra Costa,United States,Distrito Federal,Mexico,1
+1994,Contra Costa,United States,Marin,United States,1
+1994,Contra Costa,United States,Montgomery,United States,1
+1994,Contra Costa,United States,Santa Clara,United States,1
+1994,Dallas,United States,Wake,United States,4
+1994,Distrito Federal,Mexico,Marin,United States,1
+1994,Distrito Federal,Mexico,Montgomery,United States,1
+1994,Distrito Federal,Mexico,Santa Clara,United States,1
+1994,Fort Bend,United States,Harris,United States,2
+1994,Guadalajara,Mexico,Middlesex,United States,1
+1994,Harris,United States,Mumbai,India,2
+1994,Harris,United States,Nye,United States,3
+1994,Harris,United States,San Andrés Cholula,Mexico,1
+1994,Indaiatuba,Brazil,Salto,Brazil,1
+1994,Marin,United States,Montgomery,United States,1
+1994,Marin,United States,Santa Clara,United States,1
+1994,Montgomery,United States,Santa Clara,United States,1
+1994,Mumbai,India,Nye,United States,1
+1994,Nye,United States,San Andrés Cholula,Mexico,1
+1994,Pune,India,Santa Clara,United States,4
+1994,Pune,India,Santa Cruz,United States,1
+1994,Santa Clara,United States,Santa Cruz,United States,4
+1994,Santa Clara,United States,Xi'an,China,2

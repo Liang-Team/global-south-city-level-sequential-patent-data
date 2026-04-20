@@ -1,0 +1,95 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1988,Alachua,US,United States,Beijing,CN,China,1
+1988,Alachua,US,United States,Broward,US,United States,1
+1988,Alachua,US,United States,Fairfield,US,United States,1
+1988,Alachua,US,United States,Ghatanji,IN,India,1
+1988,Alachua,US,United States,Los Angeles,US,United States,2
+1988,Alachua,US,United States,Middlesex,US,United States,1
+1988,Allegheny,US,United States,Nanjing,CN,China,3
+1988,Bangalore,IN,India,Erkrath,DE,Germany,1
+1988,Bangalore,IN,India,Jülich,DE,Germany,1
+1988,Bangalore,IN,India,Neuss,DE,Germany,1
+1988,Beijing,CN,China,Broward,US,United States,1
+1988,Beijing,CN,China,Ramsey,US,United States,1
+1988,Beijing,CN,China,Westchester,US,United States,1
+1988,Blagnac,FR,France,Distrito Federal,MX,Mexico,2
+1988,Blagnac,FR,France,Ramonville-Saint-Agne,FR,France,2
+1988,Blagnac,FR,France,Saint-Orens-de-Gameville,FR,France,2
+1988,Blagnac,FR,France,Toulouse,FR,France,2
+1988,Botafogo,BR,Brazil,Lagoa,BR,Brazil,2
+1988,Bourg-la-Reine,FR,France,Kolkata,IN,India,1
+1988,Bourg-la-Reine,FR,France,Le Vésinet,FR,France,1
+1988,Bourg-la-Reine,FR,France,Paris,FR,France,3
+1988,Bourg-la-Reine,FR,France,Taverny,FR,France,1
+1988,Brazilia,BR,Brazil,Brussel,BE,Belgium,1
+1988,Brazilia,BR,Brazil,Harelbeke,BE,Belgium,1
+1988,Brazilia,BR,Brazil,Lago Norte,BR,Brazil,1
+1988,Brazilia,BR,Brazil,Los Angeles,US,United States,1
+1988,Brazilia,BR,Brazil,Zedelgem,BE,Belgium,1
+1988,Brussel,BE,Belgium,Harelbeke,BE,Belgium,1
+1988,Brussel,BE,Belgium,Lago Norte,BR,Brazil,1
+1988,Brussel,BE,Belgium,Los Angeles,US,United States,1
+1988,Brussel,BE,Belgium,Zedelgem,BE,Belgium,1
+1988,Budapesti,HU,Hungary,Gyöngyös,HU,Hungary,4
+1988,Budapesti,HU,Hungary,Kolkata,IN,India,4
+1988,City of Johannesburg,ZA,South Africa,Lake,US,United States,1
+1988,City of Johannesburg,ZA,South Africa,Maricopa,US,United States,1
+1988,Cuernavaca,MX,Mexico,Distrito Federal,MX,Mexico,1
+1988,Cuernavaca,MX,Mexico,Johnson,US,United States,1
+1988,Cuernavaca,MX,Mexico,New York,US,United States,3
+1988,Distrito Federal,MX,Mexico,Madrid,ES,Spain,1
+1988,Distrito Federal,MX,Mexico,New York,US,United States,3
+1988,Distrito Federal,MX,Mexico,Ramonville-Saint-Agne,FR,France,2
+1988,Distrito Federal,MX,Mexico,Saint-Orens-de-Gameville,FR,France,2
+1988,Distrito Federal,MX,Mexico,Toulouse,FR,France,2
+1988,Erkrath,DE,Germany,Jülich,DE,Germany,1
+1988,Erkrath,DE,Germany,Neuss,DE,Germany,1
+1988,Ethekwini,ZA,South Africa,Weidenbach,DE,Germany,2
+1988,Fairfield,US,United States,Ghatanji,IN,India,1
+1988,Fairfield,US,United States,Los Angeles,US,United States,2
+1988,Fairfield,US,United States,Middlesex,US,United States,1
+1988,Frankfurt am Main,DE,Germany,Happurg,DE,Germany,1
+1988,Frankfurt am Main,DE,Germany,Idstein,DE,Germany,1
+1988,Frankfurt am Main,DE,Germany,Kelkheim (Taunus),DE,Germany,1
+1988,Frankfurt am Main,DE,Germany,Königstein,DE,Germany,1
+1988,Frankfurt am Main,DE,Germany,Mumbai,IN,India,5
+1988,Ghatanji,IN,India,Los Angeles,US,United States,2
+1988,Ghatanji,IN,India,Middlesex,US,United States,1
+1988,Guangzhou,CN,China,Los Angeles,US,United States,1
+1988,Gyöngyös,HU,Hungary,Kolkata,IN,India,1
+1988,Happurg,DE,Germany,Idstein,DE,Germany,1
+1988,Happurg,DE,Germany,Kelkheim (Taunus),DE,Germany,1
+1988,Happurg,DE,Germany,Königstein,DE,Germany,1
+1988,Happurg,DE,Germany,Mumbai,IN,India,5
+1988,Harelbeke,BE,Belgium,Lago Norte,BR,Brazil,1
+1988,Harelbeke,BE,Belgium,Los Angeles,US,United States,1
+1988,Harelbeke,BE,Belgium,Zedelgem,BE,Belgium,1
+1988,Idstein,DE,Germany,Kelkheim (Taunus),DE,Germany,1
+1988,Idstein,DE,Germany,Königstein,DE,Germany,1
+1988,Idstein,DE,Germany,Königstein im Taunus,DE,Germany,1
+1988,Idstein,DE,Germany,Mumbai,IN,India,8
+1988,Jülich,DE,Germany,Neuss,DE,Germany,1
+1988,Kelkheim (Taunus),DE,Germany,Königstein,DE,Germany,1
+1988,Kelkheim (Taunus),DE,Germany,Mumbai,IN,India,5
+1988,Kolkata,IN,India,Le Vésinet,FR,France,1
+1988,Kolkata,IN,India,Paris,FR,France,3
+1988,Kolkata,IN,India,Taverny,FR,France,1
+1988,Königstein,DE,Germany,Mumbai,IN,India,6
+1988,Königstein im Taunus,DE,Germany,Mumbai,IN,India,3
+1988,Lago Norte,BR,Brazil,Los Angeles,US,United States,1
+1988,Lago Norte,BR,Brazil,Zedelgem,BE,Belgium,1
+1988,Le Vésinet,FR,France,Paris,FR,France,3
+1988,Le Vésinet,FR,France,Taverny,FR,France,1
+1988,Los Angeles,US,United States,Middlesex,US,United States,2
+1988,Los Angeles,US,United States,Zedelgem,BE,Belgium,1
+1988,Madurai,IN,India,Tippecanoe,US,United States,1
+1988,Marburg,DE,Germany,Mumbai,IN,India,2
+1988,Montes Claros,BR,Brazil,Pampulha,BR,Brazil,10
+1988,Nancy,FR,France,Palghat,IN,India,1
+1988,Nancy,FR,France,Vandœuvre-lès-Nancy,FR,France,1
+1988,Nkonkobe,ZA,South Africa,Windsor,CA,Canada,1
+1988,Palghat,IN,India,Vandœuvre-lès-Nancy,FR,France,1
+1988,Paris,FR,France,Taverny,FR,France,3
+1988,Ramonville-Saint-Agne,FR,France,Saint-Orens-de-Gameville,FR,France,2
+1988,Ramonville-Saint-Agne,FR,France,Toulouse,FR,France,2
+1988,Saint-Orens-de-Gameville,FR,France,Toulouse,FR,France,2

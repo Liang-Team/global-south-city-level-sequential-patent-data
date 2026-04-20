@@ -1,0 +1,691 @@
+city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight,period
+Ada,US,United States,Guadalajara,MX,Mexico,7,1998-2000
+Ada,US,United States,Mobile,US,United States,1,1998-2000
+Ahmadabad,IN,India,Bangalore,IN,India,3,1998-2000
+Ahmadabad,IN,India,Delhi,IN,India,1,1998-2000
+Ahmadabad,IN,India,Ghaziabad,IN,India,1,1998-2000
+Alameda,US,United States,Alipur,IN,India,3,1998-2000
+Alameda,US,United States,Bangalore,IN,India,8,1998-2000
+Alameda,US,United States,Beijing,CN,China,2,1998-2000
+Alameda,US,United States,Blacktown,AU,Australia,1,1998-2000
+Alameda,US,United States,DeKalb,US,United States,1,1998-2000
+Alameda,US,United States,Delhi,IN,India,6,1998-2000
+Alameda,US,United States,Dukes,US,United States,1,1998-2000
+Alameda,US,United States,Dutchess,US,United States,1,1998-2000
+Alameda,US,United States,Frederick,US,United States,1,1998-2000
+Alameda,US,United States,Holroyd,AU,Australia,1,1998-2000
+Alameda,US,United States,Hyderabad,IN,India,1,1998-2000
+Alameda,US,United States,Johnson,US,United States,3,1998-2000
+Alameda,US,United States,Ku-ring-gai,AU,Australia,1,1998-2000
+Alameda,US,United States,Marrickville,AU,Australia,1,1998-2000
+Alameda,US,United States,Middlesex,US,United States,3,1998-2000
+Alameda,US,United States,Montgomery,US,United States,3,1998-2000
+Alameda,US,United States,Mumbai,IN,India,1,1998-2000
+Alameda,US,United States,New York,US,United States,1,1998-2000
+Alameda,US,United States,Orange,US,United States,1,1998-2000
+Alameda,US,United States,Palm Beach,US,United States,1,1998-2000
+Alameda,US,United States,Pune,IN,India,12,1998-2000
+Alameda,US,United States,San Mateo,US,United States,8,1998-2000
+Alameda,US,United States,Santa Clara,US,United States,37,1998-2000
+Alameda,US,United States,Somerset,US,United States,1,1998-2000
+Alameda,US,United States,Trivandrum,IN,India,1,1998-2000
+Alameda,US,United States,Union,US,United States,1,1998-2000
+Alameda,US,United States,Westchester,US,United States,3,1998-2000
+Alameda,US,United States,Zengcheng,CN,China,1,1998-2000
+Alameda,US,United States,Zhanjiang,CN,China,1,1998-2000
+Alipur,IN,India,Dallas,US,United States,1,1998-2000
+Alipur,IN,India,Delhi,IN,India,4,1998-2000
+Alipur,IN,India,Fort Bend,US,United States,2,1998-2000
+Alipur,IN,India,Haora,IN,India,6,1998-2000
+Alipur,IN,India,Harris,US,United States,1,1998-2000
+Alipur,IN,India,Johnson,US,United States,1,1998-2000
+Alipur,IN,India,Maricopa,US,United States,10,1998-2000
+Alipur,IN,India,Middlesex,US,United States,1,1998-2000
+Alipur,IN,India,Montgomery,US,United States,1,1998-2000
+Alipur,IN,India,Mumbai,IN,India,1,1998-2000
+Alipur,IN,India,San Mateo,US,United States,2,1998-2000
+Alipur,IN,India,Santa Clara,US,United States,6,1998-2000
+Allegheny,US,United States,Ankara,TR,Turkey,2,1998-2000
+Allegheny,US,United States,Bangalore,IN,India,3,1998-2000
+Allegheny,US,United States,Beijing,CN,China,5,1998-2000
+Allegheny,US,United States,Fairfax,US,United States,2,1998-2000
+Allegheny,US,United States,New York,US,United States,2,1998-2000
+Allegheny,US,United States,Orange,US,United States,3,1998-2000
+Allegheny,US,United States,Union,US,United States,2,1998-2000
+Anantapur,IN,India,Bangalore,IN,India,1,1998-2000
+Anantapur,IN,India,Gulbarga,IN,India,1,1998-2000
+Anantapur,IN,India,Santa Clara,US,United States,1,1998-2000
+Ankara,TR,Turkey,Dunn,US,United States,1,1998-2000
+Ankara,TR,Turkey,Fairfax,US,United States,2,1998-2000
+Ankara,TR,Turkey,Harris,US,United States,2,1998-2000
+Ankara,TR,Turkey,Middlesex,US,United States,1,1998-2000
+Ankara,TR,Turkey,Monroe,US,United States,1,1998-2000
+Ankara,TR,Turkey,New York,US,United States,2,1998-2000
+Ankara,TR,Turkey,Union,US,United States,2,1998-2000
+Anshan,CN,China,Beijing,CN,China,1,1998-2000
+Ara,IN,India,HaMerkaz,IL,Israel,2,1998-2000
+Ara,IN,India,Tel Aviv,IL,Israel,2,1998-2000
+Archuleta,US,United States,Hyderabad,IN,India,20,1998-2000
+Arlington,US,United States,Beijing,CN,China,2,1998-2000
+Arlington,US,United States,Coos,US,United States,1,1998-2000
+Arlington,US,United States,Essex,US,United States,2,1998-2000
+Arlington,US,United States,Middlesex,US,United States,1,1998-2000
+Arlington,US,United States,Mumbai,IN,India,2,1998-2000
+Arlington,US,United States,Worcester,US,United States,1,1998-2000
+Auckland,NZ,New Zealand,Se,BR,Brazil,2,1998-2000
+Aurora,CA,Canada,Caledon,CA,Canada,1,1998-2000
+Aurora,CA,Canada,Nkonkobe,ZA,South Africa,1,1998-2000
+Aurora,CA,Canada,Ward,US,United States,1,1998-2000
+Aylesbury Vale,GB,United Kingdom,City of Johannesburg,ZA,South Africa,1,1998-2000
+Baltimore,US,United States,Delhi,IN,India,1,1998-2000
+Baltimore,US,United States,Westchester,US,United States,1,1998-2000
+Bangalore,IN,India,Blacktown,AU,Australia,1,1998-2000
+Bangalore,IN,India,Bombay,IN,India,1,1998-2000
+Bangalore,IN,India,Cobb,US,United States,1,1998-2000
+Bangalore,IN,India,Collin,US,United States,4,1998-2000
+Bangalore,IN,India,Cumberland,US,United States,8,1998-2000
+Bangalore,IN,India,Dallas,US,United States,3,1998-2000
+Bangalore,IN,India,Delhi,IN,India,9,1998-2000
+Bangalore,IN,India,Denton,US,United States,2,1998-2000
+Bangalore,IN,India,District of Columbia,US,United States,3,1998-2000
+Bangalore,IN,India,Durham,US,United States,1,1998-2000
+Bangalore,IN,India,Fort Bend,US,United States,8,1998-2000
+Bangalore,IN,India,Frederick,US,United States,1,1998-2000
+Bangalore,IN,India,Gulbarga,IN,India,1,1998-2000
+Bangalore,IN,India,Hartford,US,United States,15,1998-2000
+Bangalore,IN,India,Havant,GB,United Kingdom,2,1998-2000
+Bangalore,IN,India,Holroyd,AU,Australia,1,1998-2000
+Bangalore,IN,India,Kakinada,IN,India,3,1998-2000
+Bangalore,IN,India,Karlsfeld,DE,Germany,1,1998-2000
+Bangalore,IN,India,Ku-ring-gai,AU,Australia,1,1998-2000
+Bangalore,IN,India,Lafayette,US,United States,5,1998-2000
+Bangalore,IN,India,Marrickville,AU,Australia,1,1998-2000
+Bangalore,IN,India,Middlesex,US,United States,2,1998-2000
+Bangalore,IN,India,Monmouth,US,United States,1,1998-2000
+Bangalore,IN,India,Montgomery,US,United States,5,1998-2000
+Bangalore,IN,India,Multnomah,US,United States,9,1998-2000
+Bangalore,IN,India,Mundargi,IN,India,1,1998-2000
+Bangalore,IN,India,Nellore,IN,India,1,1998-2000
+Bangalore,IN,India,Oldham,US,United States,5,1998-2000
+Bangalore,IN,India,Orange,US,United States,1,1998-2000
+Bangalore,IN,India,Pune,IN,India,4,1998-2000
+Bangalore,IN,India,Ramsey,US,United States,2,1998-2000
+Bangalore,IN,India,Ranchi,IN,India,2,1998-2000
+Bangalore,IN,India,Rockwall,US,United States,1,1998-2000
+Bangalore,IN,India,San Diego,US,United States,5,1998-2000
+Bangalore,IN,India,San Mateo,US,United States,1,1998-2000
+Bangalore,IN,India,Santa Clara,US,United States,81,1998-2000
+Bangalore,IN,India,Santa Cruz,US,United States,1,1998-2000
+Bangalore,IN,India,Seram,IN,India,2,1998-2000
+Bangalore,IN,India,Somerset,US,United States,2,1998-2000
+Bangalore,IN,India,Stevens,US,United States,2,1998-2000
+Bangalore,IN,India,Suffolk,US,United States,5,1998-2000
+Bangalore,IN,India,Sullivan,US,United States,5,1998-2000
+Bangalore,IN,India,Sydney,AU,Australia,1,1998-2000
+Bangalore,IN,India,Travis,US,United States,4,1998-2000
+Bangalore,IN,India,Trivandrum,IN,India,3,1998-2000
+Bangalore,IN,India,Union,US,United States,1,1998-2000
+Bangalore,IN,India,Vellore,IN,India,1,1998-2000
+Bangalore,IN,India,Warren,US,United States,2,1998-2000
+Bangalore,IN,India,Washington,US,United States,9,1998-2000
+Bangalore,IN,India,Washtenaw,US,United States,5,1998-2000
+Bangalore,IN,India,Westchester,US,United States,2,1998-2000
+Bangalore,IN,India,Williamson,US,United States,3,1998-2000
+Barasat,IN,India,Kay,US,United States,1,1998-2000
+Barasat,IN,India,Oslo,NO,Norway,3,1998-2000
+Barnstable,US,United States,Harrison,US,United States,2,1998-2000
+Barnstable,US,United States,Istanbul,TR,Turkey,2,1998-2000
+Barnstable,US,United States,Monmouth,US,United States,2,1998-2000
+Barnstable,US,United States,Union,US,United States,2,1998-2000
+Beijing,CN,China,Berlin,DE,Germany,1,1998-2000
+Beijing,CN,China,Bristol,GB,United Kingdom,1,1998-2000
+Beijing,CN,China,Burnaby,CA,Canada,2,1998-2000
+Beijing,CN,China,Castrop-Rauxel,DE,Germany,1,1998-2000
+Beijing,CN,China,Clark,US,United States,2,1998-2000
+Beijing,CN,China,Colchester,GB,United Kingdom,1,1998-2000
+Beijing,CN,China,El Paso,US,United States,1,1998-2000
+Beijing,CN,China,Fairfield,US,United States,1,1998-2000
+Beijing,CN,China,Hachiōji,JP,Japan,1,1998-2000
+Beijing,CN,China,Hefei,CN,China,2,1998-2000
+Beijing,CN,China,Helsinki,FI,Finland,1,1998-2000
+Beijing,CN,China,Hidaka,JP,Japan,1,1998-2000
+Beijing,CN,China,Higashiyamato,JP,Japan,1,1998-2000
+Beijing,CN,China,Hillsborough,US,United States,3,1998-2000
+Beijing,CN,China,Jinhua,CN,China,2,1998-2000
+Beijing,CN,China,King,US,United States,55,1998-2000
+Beijing,CN,China,Lee,US,United States,2,1998-2000
+Beijing,CN,China,Los Angeles,US,United States,1,1998-2000
+Beijing,CN,China,Maricopa,US,United States,1,1998-2000
+Beijing,CN,China,Mercer,US,United States,11,1998-2000
+Beijing,CN,China,Ottawa,CA,Canada,6,1998-2000
+Beijing,CN,China,San Diego,US,United States,11,1998-2000
+Beijing,CN,China,San Mateo,US,United States,4,1998-2000
+Beijing,CN,China,Santa Clara,US,United States,50,1998-2000
+Beijing,CN,China,Shanghai,CN,China,2,1998-2000
+Beijing,CN,China,Shenzhen,CN,China,1,1998-2000
+Beijing,CN,China,Wake,US,United States,2,1998-2000
+Beijing,CN,China,Washington,US,United States,1,1998-2000
+Beijing,CN,China,Westchester,US,United States,10,1998-2000
+Beijing,CN,China,Wuppertal,DE,Germany,1,1998-2000
+Beijing,CN,China,Xinmin,CN,China,6,1998-2000
+Beijing,CN,China,Yichun,CN,China,1,1998-2000
+Bergen,US,United States,Delhi,IN,India,6,1998-2000
+Bergen,US,United States,Fairfield,US,United States,1,1998-2000
+Bergen,US,United States,New York,US,United States,1,1998-2000
+Bergen,US,United States,Westchester,US,United States,2,1998-2000
+Bexar,US,United States,Boulder,US,United States,1,1998-2000
+Bexar,US,United States,Comal,US,United States,1,1998-2000
+Bexar,US,United States,Cook,US,United States,1,1998-2000
+Bexar,US,United States,Dupage,US,United States,2,1998-2000
+Bexar,US,United States,Lake,US,United States,2,1998-2000
+Bexar,US,United States,Riverside,US,United States,1,1998-2000
+Bexar,US,United States,Saint Louis,US,United States,1,1998-2000
+Bexar,US,United States,Shanghai,CN,China,1,1998-2000
+Bexar,US,United States,Travis,US,United States,4,1998-2000
+Bexar,US,United States,Wake,US,United States,1,1998-2000
+Bhabua,IN,India,Budapesti,HU,Hungary,1,1998-2000
+Bhabua,IN,India,Härryda,SE,Sweden,2,1998-2000
+Bhabua,IN,India,Nürnberg,DE,Germany,1,1998-2000
+Bhabua,IN,India,Stockholm,SE,Sweden,1,1998-2000
+Blacktown,AU,Australia,Frederick,US,United States,1,1998-2000
+Blacktown,AU,Australia,Holroyd,AU,Australia,1,1998-2000
+Blacktown,AU,Australia,Ku-ring-gai,AU,Australia,1,1998-2000
+Blacktown,AU,Australia,Marrickville,AU,Australia,1,1998-2000
+Blacktown,AU,Australia,Santa Clara,US,United States,2,1998-2000
+Bochum,DE,Germany,Dortmund,DE,Germany,2,1998-2000
+Bochum,DE,Germany,Portao,BR,Brazil,2,1998-2000
+Boulder,US,United States,Comal,US,United States,1,1998-2000
+Boulder,US,United States,Cook,US,United States,1,1998-2000
+Boulder,US,United States,Dupage,US,United States,2,1998-2000
+Boulder,US,United States,Lake,US,United States,2,1998-2000
+Boulder,US,United States,Riverside,US,United States,1,1998-2000
+Boulder,US,United States,Saint Louis,US,United States,1,1998-2000
+Boulder,US,United States,Shanghai,CN,China,1,1998-2000
+Boulder,US,United States,Travis,US,United States,4,1998-2000
+Boulder,US,United States,Wake,US,United States,1,1998-2000
+Bremen,DE,Germany,Shenzhen,CN,China,3,1998-2000
+Briec,FR,France,Kitchener,CA,Canada,4,1998-2000
+Briec,FR,France,Qingjiang,CN,China,4,1998-2000
+Bristol,GB,United Kingdom,Colchester,GB,United Kingdom,1,1998-2000
+Bristol,US,United States,Middlesex,US,United States,1,1998-2000
+Bristol,US,United States,Nanjing,CN,China,1,1998-2000
+Bristol,US,United States,Norfolk,US,United States,3,1998-2000
+Bristol,US,United States,San Benito,US,United States,1,1998-2000
+Bristol,US,United States,Santa Clara,US,United States,1,1998-2000
+Bristol,US,United States,Santa Cruz,US,United States,1,1998-2000
+Bristol,US,United States,Seneca,US,United States,1,1998-2000
+Bristol,US,United States,Worcester,US,United States,1,1998-2000
+Budapesti,HU,Hungary,Härryda,SE,Sweden,2,1998-2000
+Budapesti,HU,Hungary,Nürnberg,DE,Germany,1,1998-2000
+Budapesti,HU,Hungary,Stockholm,SE,Sweden,1,1998-2000
+Caledon,CA,Canada,Nkonkobe,ZA,South Africa,1,1998-2000
+Caledon,CA,Canada,Ward,US,United States,1,1998-2000
+Campinas,BR,Brazil,Dallas,US,United States,3,1998-2000
+Campinas,BR,Brazil,Heidelberg,DE,Germany,1,1998-2000
+Campinas,BR,Brazil,São José dos Campos,BR,Brazil,3,1998-2000
+Cannanore,IN,India,Fort Bend,US,United States,2,1998-2000
+Castrop-Rauxel,DE,Germany,Wuppertal,DE,Germany,1,1998-2000
+Centro,BR,Brazil,Porto Alegre,BR,Brazil,2,1998-2000
+Centro,BR,Brazil,Santa Clara,US,United States,1,1998-2000
+Centro,BR,Brazil,Tompkins,US,United States,1,1998-2000
+Chotila,IN,India,Delhi,IN,India,5,1998-2000
+Chotila,IN,India,Mumbai,IN,India,1,1998-2000
+City of Johannesburg,ZA,South Africa,Richmond,US,United States,3,1998-2000
+City of Tshwane,ZA,South Africa,Norfolk,US,United States,1,1998-2000
+City of Tshwane,ZA,South Africa,Whitchurch-Stouffville,CA,Canada,1,1998-2000
+Cobb,US,United States,Durham,US,United States,1,1998-2000
+Cobb,US,United States,Santa Clara,US,United States,2,1998-2000
+Cobb,US,United States,Santa Cruz,US,United States,1,1998-2000
+Coimbatore,IN,India,Delhi,IN,India,1,1998-2000
+Collin,US,United States,Dallas,US,United States,8,1998-2000
+Collin,US,United States,Egmore Nungabakkam,IN,India,7,1998-2000
+Collin,US,United States,Lucknow,IN,India,1,1998-2000
+Collin,US,United States,Ottappalam,IN,India,1,1998-2000
+Collin,US,United States,Rockwall,US,United States,1,1998-2000
+Collin,US,United States,Williamson,US,United States,7,1998-2000
+Comal,US,United States,Cook,US,United States,1,1998-2000
+Comal,US,United States,Dupage,US,United States,2,1998-2000
+Comal,US,United States,Lake,US,United States,2,1998-2000
+Comal,US,United States,Riverside,US,United States,1,1998-2000
+Comal,US,United States,Saint Louis,US,United States,1,1998-2000
+Comal,US,United States,Shanghai,CN,China,1,1998-2000
+Comal,US,United States,Travis,US,United States,4,1998-2000
+Comal,US,United States,Wake,US,United States,1,1998-2000
+Contra Costa,US,United States,San Mateo,US,United States,1,1998-2000
+Contra Costa,US,United States,Xingtai,CN,China,1,1998-2000
+Cook,US,United States,Delhi,IN,India,2,1998-2000
+Cook,US,United States,Dupage,US,United States,2,1998-2000
+Cook,US,United States,Ekurhuleni,ZA,South Africa,1,1998-2000
+Cook,US,United States,Harris,US,United States,3,1998-2000
+Cook,US,United States,Lake,US,United States,2,1998-2000
+Cook,US,United States,Macomb,US,United States,1,1998-2000
+Cook,US,United States,Middlesex,US,United States,2,1998-2000
+Cook,US,United States,Mumbai,IN,India,1,1998-2000
+Cook,US,United States,Nkonkobe,ZA,South Africa,1,1998-2000
+Cook,US,United States,Oakland,US,United States,4,1998-2000
+Cook,US,United States,Orangeville,CA,Canada,1,1998-2000
+Cook,US,United States,Riverside,US,United States,1,1998-2000
+Cook,US,United States,Saint Louis,US,United States,1,1998-2000
+Cook,US,United States,Shanghai,CN,China,1,1998-2000
+Cook,US,United States,Travis,US,United States,4,1998-2000
+Cook,US,United States,Wake,US,United States,1,1998-2000
+Cook,US,United States,Wayne,US,United States,1,1998-2000
+Cook,US,United States,Yenişehir,TR,Turkey,3,1998-2000
+Coos,US,United States,Essex,US,United States,2,1998-2000
+Coos,US,United States,Middlesex,US,United States,1,1998-2000
+Coos,US,United States,Mumbai,IN,India,1,1998-2000
+Cuyahoga,US,United States,Lewes,GB,United Kingdom,1,1998-2000
+Cuyahoga,US,United States,Narsapur,IN,India,1,1998-2000
+Dadri,IN,India,Delhi,IN,India,4,1998-2000
+Dadri,IN,India,Jamnagar,IN,India,2,1998-2000
+Dallas,US,United States,Egmore Nungabakkam,IN,India,1,1998-2000
+Dallas,US,United States,Heidelberg,DE,Germany,1,1998-2000
+Dallas,US,United States,King,US,United States,1,1998-2000
+Dallas,US,United States,Mumbai,IN,India,1,1998-2000
+Dallas,US,United States,Mundargi,IN,India,2,1998-2000
+Dallas,US,United States,Nanjing,CN,China,1,1998-2000
+Dallas,US,United States,Rockwall,US,United States,1,1998-2000
+Dallas,US,United States,San Diego,US,United States,1,1998-2000
+Dallas,US,United States,Taguatinga,BR,Brazil,1,1998-2000
+Dallas,US,United States,Williamson,US,United States,1,1998-2000
+DeKalb,US,United States,San Mateo,US,United States,1,1998-2000
+DeKalb,US,United States,Zengcheng,CN,China,1,1998-2000
+Delhi,IN,India,Dukes,US,United States,3,1998-2000
+Delhi,IN,India,Dutchess,US,United States,8,1998-2000
+Delhi,IN,India,Fairfield,US,United States,1,1998-2000
+Delhi,IN,India,Gadarwara,IN,India,3,1998-2000
+Delhi,IN,India,Ghaziabad,IN,India,5,1998-2000
+Delhi,IN,India,Haralson,US,United States,3,1998-2000
+Delhi,IN,India,Harris,US,United States,2,1998-2000
+Delhi,IN,India,Jaipur,IN,India,2,1998-2000
+Delhi,IN,India,Jamnagar,IN,India,2,1998-2000
+Delhi,IN,India,Johnson,US,United States,1,1998-2000
+Delhi,IN,India,King,US,United States,1,1998-2000
+Delhi,IN,India,Kullu,IN,India,1,1998-2000
+Delhi,IN,India,Loudoun,US,United States,2,1998-2000
+Delhi,IN,India,Lucknow,IN,India,5,1998-2000
+Delhi,IN,India,Mercer,US,United States,1,1998-2000
+Delhi,IN,India,Middlesex,US,United States,5,1998-2000
+Delhi,IN,India,Monmouth,US,United States,2,1998-2000
+Delhi,IN,India,Monterey,US,United States,6,1998-2000
+Delhi,IN,India,Montgomery,US,United States,3,1998-2000
+Delhi,IN,India,Mumbai,IN,India,8,1998-2000
+Delhi,IN,India,New York,US,United States,9,1998-2000
+Delhi,IN,India,Orange,US,United States,31,1998-2000
+Delhi,IN,India,Palm Beach,US,United States,3,1998-2000
+Delhi,IN,India,San Diego,US,United States,2,1998-2000
+Delhi,IN,India,San Mateo,US,United States,2,1998-2000
+Delhi,IN,India,Santa Barbara,US,United States,1,1998-2000
+Delhi,IN,India,Santa Clara,US,United States,22,1998-2000
+Delhi,IN,India,Santa Cruz,US,United States,6,1998-2000
+Delhi,IN,India,Tel Aviv,IL,Israel,1,1998-2000
+Delhi,IN,India,Tokyo,JP,Japan,1,1998-2000
+Delhi,IN,India,Travis,US,United States,4,1998-2000
+Delhi,IN,India,Wake,US,United States,4,1998-2000
+Delhi,IN,India,Washington,US,United States,3,1998-2000
+Delhi,IN,India,Westchester,US,United States,62,1998-2000
+Delhi,IN,India,Yokohama,JP,Japan,3,1998-2000
+Denton,US,United States,Santa Clara,US,United States,1,1998-2000
+Denton,US,United States,Trivandrum,IN,India,1,1998-2000
+District of Columbia,US,United States,Williamson,US,United States,1,1998-2000
+Distrito Federal,MX,Mexico,Longueil,CA,Canada,1,1998-2000
+Distrito Federal,MX,Mexico,Montréal,CA,Canada,5,1998-2000
+Distrito Federal,MX,Mexico,Verdun,CA,Canada,1,1998-2000
+Distrito Federal,MX,Mexico,Westchester,US,United States,1,1998-2000
+Dongguan,CN,China,Fuzhou,CN,China,1,1998-2000
+Dongguan,CN,China,Orange,US,United States,3,1998-2000
+Dortmund,DE,Germany,Portao,BR,Brazil,2,1998-2000
+Drakenstein,ZA,South Africa,Maricopa,US,United States,3,1998-2000
+Dukes,US,United States,Dutchess,US,United States,1,1998-2000
+Dukes,US,United States,New York,US,United States,1,1998-2000
+Dukes,US,United States,Orange,US,United States,1,1998-2000
+Dukes,US,United States,Palm Beach,US,United States,1,1998-2000
+Dukes,US,United States,Westchester,US,United States,3,1998-2000
+Dupage,US,United States,Lake,US,United States,4,1998-2000
+Dupage,US,United States,Riverside,US,United States,2,1998-2000
+Dupage,US,United States,Saint Louis,US,United States,2,1998-2000
+Dupage,US,United States,Shanghai,CN,China,2,1998-2000
+Dupage,US,United States,Travis,US,United States,8,1998-2000
+Dupage,US,United States,Wake,US,United States,2,1998-2000
+Durham,US,United States,Santa Clara,US,United States,2,1998-2000
+Durham,US,United States,Santa Cruz,US,United States,1,1998-2000
+Dutchess,US,United States,New York,US,United States,2,1998-2000
+Dutchess,US,United States,Ninghe,CN,China,2,1998-2000
+Dutchess,US,United States,Orange,US,United States,1,1998-2000
+Dutchess,US,United States,Palm Beach,US,United States,1,1998-2000
+Dutchess,US,United States,Travis,US,United States,4,1998-2000
+Dutchess,US,United States,Westchester,US,United States,9,1998-2000
+Egmore Nungabakkam,IN,India,Williamson,US,United States,1,1998-2000
+Ekurhuleni,ZA,South Africa,Haarlem,NL,Netherlands,1,1998-2000
+El Paso,US,United States,Maricopa,US,United States,1,1998-2000
+Espoo,FI,Finland,Qingdao,CN,China,1,1998-2000
+Espoo,FI,Finland,Shanghai,CN,China,1,1998-2000
+Espoo,FI,Finland,Shenzhen,CN,China,1,1998-2000
+Essex,US,United States,Middlesex,US,United States,2,1998-2000
+Essex,US,United States,Mumbai,IN,India,2,1998-2000
+Fairfax,US,United States,New York,US,United States,2,1998-2000
+Fairfax,US,United States,Union,US,United States,2,1998-2000
+Fairfield,US,United States,Mumbai,IN,India,2,1998-2000
+Floyd,US,United States,Guadalupe,MX,Mexico,1,1998-2000
+Floyd,US,United States,Hartford,US,United States,1,1998-2000
+Floyd,US,United States,Monterrey,MX,Mexico,1,1998-2000
+Floyd,US,United States,Schenectady,US,United States,3,1998-2000
+Floyd,US,United States,Union,US,United States,1,1998-2000
+Fort Bend,US,United States,Harris,US,United States,2,1998-2000
+Fort Bend,US,United States,Pune,IN,India,1,1998-2000
+Fort Bend,US,United States,Sydney,AU,Australia,2,1998-2000
+Fort Tondiarpet,IN,India,Los Angeles,US,United States,1,1998-2000
+Fort Tondiarpet,IN,India,San Mateo,US,United States,3,1998-2000
+Fort Tondiarpet,IN,India,Santa Clara,US,United States,4,1998-2000
+Fort Tondiarpet,IN,India,Travis,US,United States,1,1998-2000
+Fort Tondiarpet,IN,India,Washtenaw,US,United States,1,1998-2000
+Franklin,US,United States,Harris,US,United States,1,1998-2000
+Franklin,US,United States,Multnomah,US,United States,1,1998-2000
+Franklin,US,United States,Mumbai,IN,India,2,1998-2000
+Franklin,US,United States,Union,US,United States,1,1998-2000
+Frederick,US,United States,Holroyd,AU,Australia,1,1998-2000
+Frederick,US,United States,Ku-ring-gai,AU,Australia,1,1998-2000
+Frederick,US,United States,Marrickville,AU,Australia,1,1998-2000
+Frederick,US,United States,Santa Clara,US,United States,2,1998-2000
+Freising,DE,Germany,Puducherry,IN,India,1,1998-2000
+Gadarwara,IN,India,Mumbai,IN,India,1,1998-2000
+Ghaziabad,IN,India,Jaipur,IN,India,2,1998-2000
+Ghaziabad,IN,India,Westchester,US,United States,1,1998-2000
+Guadalajara,MX,Mexico,Mobile,US,United States,1,1998-2000
+Guadalajara,MX,Mexico,Shelby,US,United States,1,1998-2000
+Guadalupe,MX,Mexico,Hartford,US,United States,1,1998-2000
+Guadalupe,MX,Mexico,Monterrey,MX,Mexico,1,1998-2000
+Guadalupe,MX,Mexico,Schenectady,US,United States,3,1998-2000
+Guadalupe,MX,Mexico,Union,US,United States,1,1998-2000
+Guilin,CN,China,Pertteli,FI,Finland,1,1998-2000
+Gulbarga,IN,India,Santa Clara,US,United States,1,1998-2000
+Gurgaon,IN,India,Hattingen,DE,Germany,1,1998-2000
+Gurgaon,IN,India,Vogtei,DE,Germany,1,1998-2000
+HaMerkaz,IL,Israel,Tel Aviv,IL,Israel,4,1998-2000
+HaZafon,IL,Israel,Lucknow,IN,India,1,1998-2000
+HaZafon,IL,Israel,Morris,US,United States,1,1998-2000
+Hachiōji,JP,Japan,King,US,United States,4,1998-2000
+Haifa,IL,Israel,Lucknow,IN,India,1,1998-2000
+Haifa,IL,Israel,Sacramento,US,United States,1,1998-2000
+Haifa,IL,Israel,Washington,US,United States,1,1998-2000
+Haora,IN,India,Maricopa,US,United States,2,1998-2000
+Haralson,US,United States,Washington,US,United States,1,1998-2000
+Haralson,US,United States,Westchester,US,United States,3,1998-2000
+Harris,US,United States,Middlesex,US,United States,3,1998-2000
+Harris,US,United States,Monroe,US,United States,1,1998-2000
+Harris,US,United States,Multnomah,US,United States,1,1998-2000
+Harris,US,United States,Mumbai,IN,India,2,1998-2000
+Harris,US,United States,Santa Barbara,US,United States,2,1998-2000
+Harris,US,United States,Story,US,United States,6,1998-2000
+Harris,US,United States,Tongchuan,CN,China,6,1998-2000
+Harris,US,United States,Union,US,United States,1,1998-2000
+Harris,US,United States,Yenişehir,TR,Turkey,3,1998-2000
+Harrison,US,United States,Istanbul,TR,Turkey,1,1998-2000
+Harrison,US,United States,Monmouth,US,United States,1,1998-2000
+Harrison,US,United States,Union,US,United States,1,1998-2000
+Hartford,US,United States,Lafayette,US,United States,3,1998-2000
+Hartford,US,United States,Monterrey,MX,Mexico,1,1998-2000
+Hartford,US,United States,Montgomery,US,United States,3,1998-2000
+Hartford,US,United States,Oldham,US,United States,3,1998-2000
+Hartford,US,United States,Schenectady,US,United States,3,1998-2000
+Hartford,US,United States,Suffolk,US,United States,3,1998-2000
+Hartford,US,United States,Sullivan,US,United States,3,1998-2000
+Hartford,US,United States,Union,US,United States,1,1998-2000
+Hartford,US,United States,Vinukonda,IN,India,9,1998-2000
+Hatay Merkezi,TR,Turkey,Tampere,FI,Finland,4,1998-2000
+Hattingen,DE,Germany,Vogtei,DE,Germany,1,1998-2000
+Headingley,CA,Canada,Nuevo Laredo,MX,Mexico,1,1998-2000
+Headingley,CA,Canada,Ryde,AU,Australia,1,1998-2000
+Headingley,CA,Canada,Winnipeg,CA,Canada,1,1998-2000
+Hefei,CN,China,Mercer,US,United States,1,1998-2000
+Hidaka,JP,Japan,Higashiyamato,JP,Japan,1,1998-2000
+Hillsborough,US,United States,King,US,United States,1,1998-2000
+Hohen Neuendorf,DE,Germany,Shenzhen,CN,China,3,1998-2000
+Holroyd,AU,Australia,Ku-ring-gai,AU,Australia,1,1998-2000
+Holroyd,AU,Australia,Marrickville,AU,Australia,1,1998-2000
+Holroyd,AU,Australia,Santa Clara,US,United States,2,1998-2000
+Hyderabad,IN,India,King,US,United States,4,1998-2000
+Hyderabad,IN,India,Maricopa,US,United States,1,1998-2000
+Hyderabad,IN,India,Medinipur,IN,India,1,1998-2000
+Hyderabad,IN,India,Santa Clara,US,United States,6,1998-2000
+Hyderabad,IN,India,Westchester,US,United States,4,1998-2000
+Härryda,SE,Sweden,Nürnberg,DE,Germany,2,1998-2000
+Härryda,SE,Sweden,Stockholm,SE,Sweden,2,1998-2000
+Istanbul,TR,Turkey,Monmouth,US,United States,1,1998-2000
+Istanbul,TR,Turkey,Santa Clara,US,United States,4,1998-2000
+Istanbul,TR,Turkey,Union,US,United States,1,1998-2000
+Jaipur,IN,India,Westchester,US,United States,1,1998-2000
+Johnson,US,United States,Middlesex,US,United States,1,1998-2000
+Johnson,US,United States,Montgomery,US,United States,1,1998-2000
+Johnson,US,United States,San Mateo,US,United States,2,1998-2000
+Johnson,US,United States,Santa Clara,US,United States,6,1998-2000
+Kakinada,IN,India,San Mateo,US,United States,3,1998-2000
+Kakinada,IN,India,Santa Clara,US,United States,1,1998-2000
+Kay,US,United States,Oslo,NO,Norway,3,1998-2000
+King,US,United States,San Mateo,US,United States,1,1998-2000
+King,US,United States,Santa Clara,US,United States,9,1998-2000
+King,US,United States,Taguatinga,BR,Brazil,2,1998-2000
+King,US,United States,Xinmin,CN,China,2,1998-2000
+Kitchener,CA,Canada,Qingjiang,CN,China,2,1998-2000
+Kottayam,IN,India,Santa Clara,US,United States,4,1998-2000
+Ku-ring-gai,AU,Australia,Marrickville,AU,Australia,1,1998-2000
+Ku-ring-gai,AU,Australia,Santa Clara,US,United States,2,1998-2000
+Lafayette,US,United States,Montgomery,US,United States,1,1998-2000
+Lafayette,US,United States,Oldham,US,United States,1,1998-2000
+Lafayette,US,United States,Suffolk,US,United States,1,1998-2000
+Lafayette,US,United States,Sullivan,US,United States,1,1998-2000
+Lake,US,United States,Riverside,US,United States,2,1998-2000
+Lake,US,United States,Saint Louis,US,United States,2,1998-2000
+Lake,US,United States,Shanghai,CN,China,2,1998-2000
+Lake,US,United States,Travis,US,United States,8,1998-2000
+Lake,US,United States,Wake,US,United States,2,1998-2000
+Lewes,GB,United Kingdom,Narsapur,IN,India,1,1998-2000
+Linn,US,United States,Mumbai,IN,India,2,1998-2000
+Linn,US,United States,Washington,US,United States,2,1998-2000
+Longueil,CA,Canada,Montréal,CA,Canada,5,1998-2000
+Longueil,CA,Canada,Verdun,CA,Canada,1,1998-2000
+Los Angeles,US,United States,Macomb,US,United States,1,1998-2000
+Los Angeles,US,United States,Marshall,US,United States,1,1998-2000
+Los Angeles,US,United States,Nanjing,CN,China,4,1998-2000
+Los Angeles,US,United States,Nkonkobe,ZA,South Africa,2,1998-2000
+Los Angeles,US,United States,Oakland,US,United States,1,1998-2000
+Los Angeles,US,United States,Saint Clair,US,United States,1,1998-2000
+Los Angeles,US,United States,San Diego,US,United States,7,1998-2000
+Los Angeles,US,United States,Washtenaw,US,United States,1,1998-2000
+Los Angeles,US,United States,Wayne,US,United States,1,1998-2000
+Los Angeles,US,United States,Yingde,CN,China,5,1998-2000
+Loudoun,US,United States,Montgomery,US,United States,1,1998-2000
+Loudoun,US,United States,San Diego,US,United States,1,1998-2000
+Lucknow,IN,India,Morris,US,United States,1,1998-2000
+Lucknow,IN,India,Ottappalam,IN,India,1,1998-2000
+Lucknow,IN,India,Sacramento,US,United States,1,1998-2000
+Lucknow,IN,India,Washington,US,United States,1,1998-2000
+Macomb,US,United States,Marshall,US,United States,1,1998-2000
+Macomb,US,United States,Mumbai,IN,India,3,1998-2000
+Macomb,US,United States,Nkonkobe,ZA,South Africa,3,1998-2000
+Macomb,US,United States,Oakland,US,United States,5,1998-2000
+Macomb,US,United States,Orangeville,CA,Canada,1,1998-2000
+Macomb,US,United States,Saint Clair,US,United States,1,1998-2000
+Macomb,US,United States,Somerset,US,United States,1,1998-2000
+Macomb,US,United States,Wayne,US,United States,2,1998-2000
+Malmö,SE,Sweden,San Diego,US,United States,1,1998-2000
+Malmö,SE,Sweden,Shanghai,CN,China,5,1998-2000
+Maricopa,US,United States,Medinipur,IN,India,2,1998-2000
+Maricopa,US,United States,Vinukonda,IN,India,1,1998-2000
+Marrickville,AU,Australia,Santa Clara,US,United States,2,1998-2000
+Marshall,US,United States,Nkonkobe,ZA,South Africa,2,1998-2000
+Marshall,US,United States,Oakland,US,United States,1,1998-2000
+Marshall,US,United States,Saint Clair,US,United States,1,1998-2000
+Marshall,US,United States,Wayne,US,United States,1,1998-2000
+Matriz,BR,Brazil,Ventura,US,United States,6,1998-2000
+Mercer,US,United States,Middlesex,US,United States,2,1998-2000
+Middlesex,US,United States,Monmouth,US,United States,3,1998-2000
+Middlesex,US,United States,Montgomery,US,United States,1,1998-2000
+Middlesex,US,United States,Mumbai,IN,India,1,1998-2000
+Middlesex,US,United States,Nanjing,CN,China,1,1998-2000
+Middlesex,US,United States,Norfolk,US,United States,3,1998-2000
+Middlesex,US,United States,Philadelphia,US,United States,1,1998-2000
+Middlesex,US,United States,San Benito,US,United States,1,1998-2000
+Middlesex,US,United States,San Mateo,US,United States,2,1998-2000
+Middlesex,US,United States,Santa Clara,US,United States,8,1998-2000
+Middlesex,US,United States,Santa Cruz,US,United States,1,1998-2000
+Middlesex,US,United States,Seneca,US,United States,1,1998-2000
+Middlesex,US,United States,Shanghai,CN,China,5,1998-2000
+Middlesex,US,United States,Somerset,US,United States,1,1998-2000
+Middlesex,US,United States,Stevens,US,United States,2,1998-2000
+Middlesex,US,United States,Warren,US,United States,2,1998-2000
+Middlesex,US,United States,Worcester,US,United States,1,1998-2000
+Middlesex,US,United States,Yenişehir,TR,Turkey,2,1998-2000
+Monmouth,US,United States,Somerset,US,United States,1,1998-2000
+Monmouth,US,United States,Union,US,United States,1,1998-2000
+Monroe,US,United States,San Bernardino,US,United States,4,1998-2000
+Monroe,US,United States,Shanghai,CN,China,4,1998-2000
+Monterey,US,United States,Orange,US,United States,6,1998-2000
+Monterey,US,United States,Santa Cruz,US,United States,2,1998-2000
+Monterrey,MX,Mexico,Schenectady,US,United States,3,1998-2000
+Monterrey,MX,Mexico,Union,US,United States,1,1998-2000
+Montgomery,US,United States,Oldham,US,United States,1,1998-2000
+Montgomery,US,United States,San Diego,US,United States,1,1998-2000
+Montgomery,US,United States,San Mateo,US,United States,2,1998-2000
+Montgomery,US,United States,Santa Clara,US,United States,6,1998-2000
+Montgomery,US,United States,Saratoga,US,United States,2,1998-2000
+Montgomery,US,United States,Shanghai,CN,China,1,1998-2000
+Montgomery,US,United States,Suffolk,US,United States,1,1998-2000
+Montgomery,US,United States,Sullivan,US,United States,1,1998-2000
+Montgomery,US,United States,Waukesha,US,United States,1,1998-2000
+Montréal,CA,Canada,Nadadores,MX,Mexico,1,1998-2000
+Montréal,CA,Canada,Porto Alegre,BR,Brazil,1,1998-2000
+Montréal,CA,Canada,Verdun,CA,Canada,5,1998-2000
+Multnomah,US,United States,Mumbai,IN,India,2,1998-2000
+Multnomah,US,United States,Union,US,United States,1,1998-2000
+Multnomah,US,United States,Washington,US,United States,6,1998-2000
+Mumbai,IN,India,Nkonkobe,ZA,South Africa,1,1998-2000
+Mumbai,IN,India,Oakland,US,United States,4,1998-2000
+Mumbai,IN,India,Orangeville,CA,Canada,1,1998-2000
+Mumbai,IN,India,Pune,IN,India,1,1998-2000
+Mumbai,IN,India,Santa Clara,US,United States,5,1998-2000
+Mumbai,IN,India,Somerset,US,United States,3,1998-2000
+Mumbai,IN,India,Travis,US,United States,2,1998-2000
+Mumbai,IN,India,Union,US,United States,3,1998-2000
+Mumbai,IN,India,Wake,US,United States,10,1998-2000
+Mumbai,IN,India,Washington,US,United States,1,1998-2000
+Mumbai,IN,India,Wayne,US,United States,1,1998-2000
+Mumbai,IN,India,Worcester,US,United States,1,1998-2000
+Mundargi,IN,India,Suffolk,US,United States,1,1998-2000
+Mylapore Tiruvallikk,IN,India,San Mateo,US,United States,1,1998-2000
+Mylapore Tiruvallikk,IN,India,Santa Clara,US,United States,1,1998-2000
+Namhae,KR,South Korea,Suwon,KR,South Korea,1,1998-2000
+Namhae,KR,South Korea,Tumen,CN,China,1,1998-2000
+Nanjing,CN,China,Norfolk,US,United States,3,1998-2000
+Nanjing,CN,China,San Benito,US,United States,1,1998-2000
+Nanjing,CN,China,San Diego,US,United States,1,1998-2000
+Nanjing,CN,China,Santa Clara,US,United States,2,1998-2000
+Nanjing,CN,China,Santa Cruz,US,United States,1,1998-2000
+Nanjing,CN,China,Seneca,US,United States,1,1998-2000
+Nanjing,CN,China,Worcester,US,United States,1,1998-2000
+Nassau,US,United States,Nkonkobe,ZA,South Africa,1,1998-2000
+New York,US,United States,Orange,US,United States,1,1998-2000
+New York,US,United States,Palm Beach,US,United States,1,1998-2000
+New York,US,United States,Union,US,United States,2,1998-2000
+New York,US,United States,Westchester,US,United States,8,1998-2000
+Ninghe,CN,China,Travis,US,United States,2,1998-2000
+Nkonkobe,ZA,South Africa,Oakland,US,United States,10,1998-2000
+Nkonkobe,ZA,South Africa,Orangeville,CA,Canada,1,1998-2000
+Nkonkobe,ZA,South Africa,Saint Clair,US,United States,2,1998-2000
+Nkonkobe,ZA,South Africa,Tecumseh,CA,Canada,1,1998-2000
+Nkonkobe,ZA,South Africa,Ward,US,United States,1,1998-2000
+Nkonkobe,ZA,South Africa,Washtenaw,US,United States,2,1998-2000
+Nkonkobe,ZA,South Africa,Wayne,US,United States,5,1998-2000
+Nkonkobe,ZA,South Africa,Wuhan,CN,China,1,1998-2000
+Norfolk,US,United States,San Benito,US,United States,3,1998-2000
+Norfolk,US,United States,Santa Clara,US,United States,3,1998-2000
+Norfolk,US,United States,Santa Cruz,US,United States,3,1998-2000
+Norfolk,US,United States,Seneca,US,United States,3,1998-2000
+Norfolk,US,United States,Worcester,US,United States,3,1998-2000
+Nuevo Laredo,MX,Mexico,Ryde,AU,Australia,1,1998-2000
+Nuevo Laredo,MX,Mexico,Winnipeg,CA,Canada,1,1998-2000
+Nürnberg,DE,Germany,Stockholm,SE,Sweden,1,1998-2000
+Oakland,US,United States,Orangeville,CA,Canada,4,1998-2000
+Oakland,US,United States,Saint Clair,US,United States,1,1998-2000
+Oakland,US,United States,Tecumseh,CA,Canada,1,1998-2000
+Oakland,US,United States,Wayne,US,United States,5,1998-2000
+Oldham,US,United States,Suffolk,US,United States,1,1998-2000
+Oldham,US,United States,Sullivan,US,United States,1,1998-2000
+Orange,US,United States,Palm Beach,US,United States,1,1998-2000
+Orange,US,United States,Santa Cruz,US,United States,6,1998-2000
+Orange,US,United States,Westchester,US,United States,3,1998-2000
+Orangeville,CA,Canada,Wayne,US,United States,1,1998-2000
+Oulu,FI,Finland,Shanghai,CN,China,1,1998-2000
+Palm Beach,US,United States,Westchester,US,United States,3,1998-2000
+Philadelphia,US,United States,Santa Clara,US,United States,1,1998-2000
+Philadelphia,US,United States,Shanghai,CN,China,1,1998-2000
+Portao,BR,Brazil,Santa Felicidade,BR,Brazil,2,1998-2000
+Pune,IN,India,San Francisco,US,United States,2,1998-2000
+Pune,IN,India,Santa Clara,US,United States,35,1998-2000
+Pune,IN,India,Stockholm,SE,Sweden,1,1998-2000
+Qingdao,CN,China,Shanghai,CN,China,1,1998-2000
+Riverside,US,United States,Saint Louis,US,United States,1,1998-2000
+Riverside,US,United States,Shanghai,CN,China,1,1998-2000
+Riverside,US,United States,Travis,US,United States,4,1998-2000
+Riverside,US,United States,Wake,US,United States,1,1998-2000
+Ryde,AU,Australia,Winnipeg,CA,Canada,1,1998-2000
+Sacramento,US,United States,Washington,US,United States,1,1998-2000
+Saint Clair,US,United States,Wayne,US,United States,1,1998-2000
+Saint Louis,US,United States,Shanghai,CN,China,1,1998-2000
+Saint Louis,US,United States,Travis,US,United States,4,1998-2000
+Saint Louis,US,United States,Wake,US,United States,1,1998-2000
+Saltillo,MX,Mexico,Wake,US,United States,4,1998-2000
+San Benito,US,United States,Santa Clara,US,United States,1,1998-2000
+San Benito,US,United States,Santa Cruz,US,United States,1,1998-2000
+San Benito,US,United States,Seneca,US,United States,1,1998-2000
+San Benito,US,United States,Worcester,US,United States,1,1998-2000
+San Bernardino,US,United States,Shanghai,CN,China,1,1998-2000
+San Diego,US,United States,Santa Clara,US,United States,5,1998-2000
+San Diego,US,United States,Shanghai,CN,China,5,1998-2000
+San Diego,US,United States,Tijuana,MX,Mexico,4,1998-2000
+San Francisco,US,United States,Santa Clara,US,United States,8,1998-2000
+San Mateo,US,United States,Santa Clara,US,United States,17,1998-2000
+San Mateo,US,United States,Xingtai,CN,China,1,1998-2000
+San Mateo,US,United States,Xinmin,CN,China,1,1998-2000
+San Mateo,US,United States,Zengcheng,CN,China,1,1998-2000
+Santa Clara,US,United States,Santa Cruz,US,United States,7,1998-2000
+Santa Clara,US,United States,Scott,US,United States,1,1998-2000
+Santa Clara,US,United States,Se,BR,Brazil,4,1998-2000
+Santa Clara,US,United States,Seneca,US,United States,1,1998-2000
+Santa Clara,US,United States,Seram,IN,India,1,1998-2000
+Santa Clara,US,United States,Shanghai,CN,China,1,1998-2000
+Santa Clara,US,United States,Tompkins,US,United States,1,1998-2000
+Santa Clara,US,United States,Travis,US,United States,8,1998-2000
+Santa Clara,US,United States,Trivandrum,IN,India,2,1998-2000
+Santa Clara,US,United States,Vinukonda,IN,India,1,1998-2000
+Santa Clara,US,United States,Wake,US,United States,8,1998-2000
+Santa Clara,US,United States,Westchester,US,United States,4,1998-2000
+Santa Clara,US,United States,Worcester,US,United States,1,1998-2000
+Santa Clara,US,United States,Xi'an,CN,China,3,1998-2000
+Santa Clara,US,United States,Yokohama,JP,Japan,4,1998-2000
+Santa Clara,US,United States,Zapopan,MX,Mexico,1,1998-2000
+Santa Clara,US,United States,Zhanjiang,CN,China,1,1998-2000
+Santa Cruz,US,United States,Se,BR,Brazil,1,1998-2000
+Santa Cruz,US,United States,Seneca,US,United States,1,1998-2000
+Santa Cruz,US,United States,Worcester,US,United States,1,1998-2000
+Santa Rita do Sapucaí,BR,Brazil,Turmalina,BR,Brazil,1,1998-2000
+Saratoga,US,United States,Shanghai,CN,China,2,1998-2000
+Saratoga,US,United States,Waukesha,US,United States,2,1998-2000
+Schenectady,US,United States,Union,US,United States,3,1998-2000
+Scott,US,United States,Zapopan,MX,Mexico,1,1998-2000
+Seneca,US,United States,Worcester,US,United States,1,1998-2000
+Sertaozinho,BR,Brazil,Suffolk,US,United States,1,1998-2000
+Shanghai,CN,China,Travis,US,United States,4,1998-2000
+Shanghai,CN,China,Wake,US,United States,1,1998-2000
+Shanghai,CN,China,Waukesha,US,United States,1,1998-2000
+Somerset,US,United States,Union,US,United States,2,1998-2000
+Stevens,US,United States,Warren,US,United States,4,1998-2000
+Story,US,United States,Tongchuan,CN,China,1,1998-2000
+Suffolk,US,United States,Sullivan,US,United States,1,1998-2000
+Suwon,KR,South Korea,Tumen,CN,China,1,1998-2000
+Tel Aviv,IL,Israel,Tokyo,JP,Japan,1,1998-2000
+Tel Aviv,IL,Israel,Yokohama,JP,Japan,1,1998-2000
+Tokyo,JP,Japan,Yokohama,JP,Japan,1,1998-2000
+Travis,US,United States,Wake,US,United States,17,1998-2000
+Washington,US,United States,Westchester,US,United States,3,1998-2000
+Washtenaw,US,United States,Wayne,US,United States,1,1998-2000

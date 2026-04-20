@@ -1,0 +1,133 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1990,Alachua,US,United States,Ambad,IN,India,6
+1990,Alachua,US,United States,Beijing,CN,China,1
+1990,Alachua,US,United States,Broward,US,United States,1
+1990,Alachua,US,United States,Gila,US,United States,3
+1990,Alachua,US,United States,Hillsborough,US,United States,6
+1990,Alachua,US,United States,Los Angeles,US,United States,3
+1990,Alachua,US,United States,Middlesex,US,United States,6
+1990,Alachua,US,United States,San Diego,US,United States,3
+1990,Alachua,US,United States,Santa Barbara,US,United States,3
+1990,Alameda,US,United States,Contra Costa,US,United States,1
+1990,Alameda,US,United States,Dane,US,United States,2
+1990,Alameda,US,United States,Tai'an,CN,China,1
+1990,Ambad,IN,India,Gila,US,United States,1
+1990,Ambad,IN,India,Hillsborough,US,United States,2
+1990,Ambad,IN,India,Los Angeles,US,United States,1
+1990,Ambad,IN,India,Middlesex,US,United States,2
+1990,Ambad,IN,India,San Diego,US,United States,1
+1990,Ambad,IN,India,Santa Barbara,US,United States,1
+1990,Beijing,CN,China,Broward,US,United States,1
+1990,Beijing,CN,China,Hennepin,US,United States,1
+1990,Bombay,IN,India,Mumbai,IN,India,4
+1990,Brussel,BE,Belgium,Destelbergen,BE,Belgium,2
+1990,Brussel,BE,Belgium,Gent,BE,Belgium,7
+1990,Brussel,BE,Belgium,Iguala de la Independencia,MX,Mexico,2
+1990,Brussel,BE,Belgium,Lagoa,BR,Brazil,1
+1990,Brussel,BE,Belgium,Zemst,BE,Belgium,2
+1990,Chatham-Kent,CA,Canada,Conecuh,US,United States,1
+1990,Chatham-Kent,CA,Canada,Guelph,CA,Canada,1
+1990,Chatham-Kent,CA,Canada,Kings,US,United States,1
+1990,Chatham-Kent,CA,Canada,Los Angeles,US,United States,1
+1990,Chatham-Kent,CA,Canada,Mississauga,CA,Canada,1
+1990,Chatham-Kent,CA,Canada,Nkonkobe,ZA,South Africa,1
+1990,Conecuh,US,United States,Guelph,CA,Canada,1
+1990,Conecuh,US,United States,Kings,US,United States,1
+1990,Conecuh,US,United States,Los Angeles,US,United States,1
+1990,Conecuh,US,United States,Mississauga,CA,Canada,1
+1990,Conecuh,US,United States,Nkonkobe,ZA,South Africa,1
+1990,Contra Costa,US,United States,Dane,US,United States,2
+1990,Contra Costa,US,United States,Tai'an,CN,China,1
+1990,Cuauhtémoc,MX,Mexico,Davidson,US,United States,1
+1990,Cuauhtémoc,MX,Mexico,Tijuana,MX,Mexico,1
+1990,Cuernavaca,MX,Mexico,Distrito Federal,MX,Mexico,1
+1990,Cuernavaca,MX,Mexico,Monterrey,MX,Mexico,1
+1990,Dane,US,United States,Tai'an,CN,China,2
+1990,Darmstadt,DE,Germany,Eschborn,DE,Germany,1
+1990,Darmstadt,DE,Germany,Frankfurt am Main,DE,Germany,1
+1990,Darmstadt,DE,Germany,Hattersheim am Main,DE,Germany,1
+1990,Darmstadt,DE,Germany,Hofheim am Taunus,DE,Germany,1
+1990,Darmstadt,DE,Germany,Holzappel,DE,Germany,1
+1990,Darmstadt,DE,Germany,Mumbai,IN,India,1
+1990,Davidson,US,United States,Tijuana,MX,Mexico,1
+1990,Destelbergen,BE,Belgium,Gent,BE,Belgium,2
+1990,Destelbergen,BE,Belgium,Iguala de la Independencia,MX,Mexico,1
+1990,Destelbergen,BE,Belgium,Zemst,BE,Belgium,1
+1990,Distrito Federal,MX,Mexico,Monterrey,MX,Mexico,1
+1990,Distrito Federal,MX,Mexico,Naucalpan de Juárez,MX,Mexico,1
+1990,Dongying,CN,China,Honjō,JP,Japan,2
+1990,Dongying,CN,China,Tokushima,JP,Japan,2
+1990,Dongying,CN,China,Tokyo,JP,Japan,1
+1990,Dongying,CN,China,Zhuhai,CN,China,1
+1990,Eschborn,DE,Germany,Frankfurt am Main,DE,Germany,1
+1990,Eschborn,DE,Germany,Hattersheim am Main,DE,Germany,1
+1990,Eschborn,DE,Germany,Hofheim am Taunus,DE,Germany,1
+1990,Eschborn,DE,Germany,Holzappel,DE,Germany,1
+1990,Eschborn,DE,Germany,Mumbai,IN,India,1
+1990,Frankfurt am Main,DE,Germany,Hattersheim am Main,DE,Germany,1
+1990,Frankfurt am Main,DE,Germany,Hofheim am Taunus,DE,Germany,1
+1990,Frankfurt am Main,DE,Germany,Holzappel,DE,Germany,1
+1990,Frankfurt am Main,DE,Germany,Mumbai,IN,India,1
+1990,Furesø,DK,Denmark,Gentofte,DK,Denmark,2
+1990,Furesø,DK,Denmark,Matriz,BR,Brazil,2
+1990,Furesø,DK,Denmark,Sefton,GB,United Kingdom,1
+1990,Gent,BE,Belgium,Iguala de la Independencia,MX,Mexico,2
+1990,Gent,BE,Belgium,Lagoa,BR,Brazil,3
+1990,Gent,BE,Belgium,Zemst,BE,Belgium,2
+1990,Gentofte,DK,Denmark,Matriz,BR,Brazil,4
+1990,Gentofte,DK,Denmark,Sefton,GB,United Kingdom,2
+1990,Gila,US,United States,Hillsborough,US,United States,1
+1990,Gila,US,United States,Middlesex,US,United States,1
+1990,Gila,US,United States,San Diego,US,United States,1
+1990,Guelph,CA,Canada,Kings,US,United States,1
+1990,Guelph,CA,Canada,Los Angeles,US,United States,1
+1990,Guelph,CA,Canada,Mississauga,CA,Canada,1
+1990,Guelph,CA,Canada,Nkonkobe,ZA,South Africa,1
+1990,Guilin,CN,China,Ingham,US,United States,2
+1990,Hattersheim am Main,DE,Germany,Hofheim am Taunus,DE,Germany,1
+1990,Hattersheim am Main,DE,Germany,Holzappel,DE,Germany,1
+1990,Hattersheim am Main,DE,Germany,Mumbai,IN,India,1
+1990,Hillsborough,US,United States,Los Angeles,US,United States,1
+1990,Hillsborough,US,United States,Middlesex,US,United States,2
+1990,Hillsborough,US,United States,San Diego,US,United States,1
+1990,Hillsborough,US,United States,Santa Barbara,US,United States,1
+1990,Hofheim am Taunus,DE,Germany,Holzappel,DE,Germany,1
+1990,Hofheim am Taunus,DE,Germany,Mumbai,IN,India,1
+1990,Holzappel,DE,Germany,Mumbai,IN,India,1
+1990,Honjō,JP,Japan,Tokushima,JP,Japan,4
+1990,Honjō,JP,Japan,Tokyo,JP,Japan,2
+1990,Honjō,JP,Japan,Zhuhai,CN,China,2
+1990,Idstein,DE,Germany,Königstein,DE,Germany,1
+1990,Idstein,DE,Germany,Mumbai,IN,India,5
+1990,Iguala de la Independencia,MX,Mexico,Zemst,BE,Belgium,1
+1990,Ilha do Governador,BR,Brazil,Jagarepagua,BR,Brazil,1
+1990,Ilha do Governador,BR,Brazil,Lagoa,BR,Brazil,1
+1990,Jagarepagua,BR,Brazil,Lagoa,BR,Brazil,1
+1990,King,US,United States,Mumbai,IN,India,1
+1990,Kings,US,United States,Los Angeles,US,United States,1
+1990,Kings,US,United States,Mississauga,CA,Canada,1
+1990,Kings,US,United States,Nkonkobe,ZA,South Africa,1
+1990,Königstein,DE,Germany,Mumbai,IN,India,9
+1990,Lagoa,BR,Brazil,München,DE,Germany,1
+1990,Lagoa,BR,Brazil,São João d'Aliança,BR,Brazil,1
+1990,Lake,US,United States,Nkonkobe,ZA,South Africa,1
+1990,Lake,US,United States,Oakland,US,United States,1
+1990,Lake,US,United States,Whatcom,US,United States,1
+1990,Los Angeles,US,United States,Middlesex,US,United States,1
+1990,Los Angeles,US,United States,Mississauga,CA,Canada,1
+1990,Los Angeles,US,United States,Nkonkobe,ZA,South Africa,1
+1990,Los Angeles,US,United States,Santa Barbara,US,United States,1
+1990,Magny-les-Hameaux,FR,France,Saint-Martin-d'Uriage,FR,France,2
+1990,Magny-les-Hameaux,FR,France,São Carlos,BR,Brazil,1
+1990,Matriz,BR,Brazil,Sefton,GB,United Kingdom,2
+1990,Middlesex,US,United States,San Diego,US,United States,1
+1990,Middlesex,US,United States,Santa Barbara,US,United States,1
+1990,Mississauga,CA,Canada,Nkonkobe,ZA,South Africa,1
+1990,München,DE,Germany,São João d'Aliança,BR,Brazil,1
+1990,Nkonkobe,ZA,South Africa,Oakland,US,United States,1
+1990,Nkonkobe,ZA,South Africa,Whatcom,US,United States,1
+1990,Oakland,US,United States,Whatcom,US,United States,1
+1990,Saint-Martin-d'Uriage,FR,France,São Carlos,BR,Brazil,4
+1990,Tokushima,JP,Japan,Tokyo,JP,Japan,2
+1990,Tokushima,JP,Japan,Zhuhai,CN,China,2
+1990,Tokyo,JP,Japan,Zhuhai,CN,China,1

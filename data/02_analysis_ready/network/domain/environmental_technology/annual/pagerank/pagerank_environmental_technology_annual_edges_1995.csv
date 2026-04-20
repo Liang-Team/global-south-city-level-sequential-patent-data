@@ -1,0 +1,51 @@
+year,city_1,country_1,city_2,country_2,weight
+1995,Allegheny,United States,Bangalore,India,6
+1995,Allegheny,United States,Orange,United States,6
+1995,Bad Dürkheim,Germany,Fußgönheim,Germany,1
+1995,Bad Dürkheim,Germany,Itaquaquecetuba,Brazil,1
+1995,Bad Dürkheim,Germany,Kirrweiler (Pfalz),Germany,1
+1995,Bad Dürkheim,Germany,Ludwigshafen am Rhein,Germany,1
+1995,Bad Dürkheim,Germany,Neuhofen,Germany,1
+1995,Bangalore,India,Orange,United States,2
+1995,Beijing,China,Shizuishan Shì,China,5
+1995,Berlin,Germany,Ninhue,Chile,1
+1995,Brussel,Belgium,Chilpancingo de los Bravo,Mexico,2
+1995,Brussel,Belgium,Destelbergen,Belgium,4
+1995,Brussel,Belgium,Gent,Belgium,8
+1995,Brussel,Belgium,Iguala de la Independencia,Mexico,2
+1995,Brussel,Belgium,Zemst,Belgium,4
+1995,Centro-Sul,Brazil,Montgomery,United States,2
+1995,Chilpancingo de los Bravo,Mexico,Destelbergen,Belgium,1
+1995,Chilpancingo de los Bravo,Mexico,Gent,Belgium,2
+1995,Chilpancingo de los Bravo,Mexico,Zemst,Belgium,1
+1995,City of Cape Town,South Africa,Göttingen,Germany,1
+1995,City of Cape Town,South Africa,Quedlinburg,Germany,1
+1995,Dallas,United States,Nkonkobe,South Africa,1
+1995,Destelbergen,Belgium,Gent,Belgium,4
+1995,Destelbergen,Belgium,Iguala de la Independencia,Mexico,1
+1995,Destelbergen,Belgium,Zemst,Belgium,2
+1995,Fußgönheim,Germany,Itaquaquecetuba,Brazil,1
+1995,Fußgönheim,Germany,Kirrweiler (Pfalz),Germany,1
+1995,Fußgönheim,Germany,Ludwigshafen am Rhein,Germany,1
+1995,Fußgönheim,Germany,Neuhofen,Germany,1
+1995,Gent,Belgium,Iguala de la Independencia,Mexico,2
+1995,Gent,Belgium,Zemst,Belgium,4
+1995,Guadalupe,Mexico,San Pedro Garza García,Mexico,1
+1995,Göttingen,Germany,Quedlinburg,Germany,1
+1995,Harris,United States,San Pedro Garza García,Mexico,1
+1995,Hermosillo,Mexico,Middlesex,United States,4
+1995,Hermosillo,Mexico,Montgomery,United States,1
+1995,Hermosillo,Mexico,Radford,United States,1
+1995,Iguala de la Independencia,Mexico,Zemst,Belgium,1
+1995,Itaquaquecetuba,Brazil,Kirrweiler (Pfalz),Germany,1
+1995,Itaquaquecetuba,Brazil,Ludwigshafen am Rhein,Germany,1
+1995,Itaquaquecetuba,Brazil,Neuhofen,Germany,1
+1995,Kirrweiler (Pfalz),Germany,Ludwigshafen am Rhein,Germany,1
+1995,Kirrweiler (Pfalz),Germany,Neuhofen,Germany,1
+1995,Ludwigshafen am Rhein,Germany,Neuhofen,Germany,1
+1995,Middlesex,United States,Montgomery,United States,4
+1995,Middlesex,United States,Radford,United States,4
+1995,Montgomery,United States,Radford,United States,1
+1995,Oakland,United States,Se,Brazil,2
+1995,Pima,United States,Shanghai,China,1
+1995,Stuttgart,Germany,Wuhan,China,1

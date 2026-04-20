@@ -1,0 +1,129 @@
+city_1,country_1,city_2,country_2,weight,period
+Alameda,United States,Bangalore,India,2,1995-1997
+Alameda,United States,Beijing,China,2,1995-1997
+Alameda,United States,Contra Costa,United States,5,1995-1997
+Alameda,United States,Distrito Federal,Mexico,4,1995-1997
+Alameda,United States,Marin,United States,4,1995-1997
+Alameda,United States,Montgomery,United States,4,1995-1997
+Alameda,United States,Santa Clara,United States,10,1995-1997
+Ankara,Turkey,Kawasaki,Japan,1,1995-1997
+Arluno,Italy,Milano,Italy,1,1995-1997
+Arluno,Italy,Tirthalli,India,1,1995-1997
+Arluno,Italy,Viadana,Italy,1,1995-1997
+Bangalore,India,Boulder,United States,1,1995-1997
+Bangalore,India,Collin,United States,1,1995-1997
+Bangalore,India,Cook,United States,2,1995-1997
+Bangalore,India,Dallas,United States,5,1995-1997
+Bangalore,India,DeKalb,United States,1,1995-1997
+Bangalore,India,Dutchess,United States,4,1995-1997
+Bangalore,India,Gwinnett,United States,1,1995-1997
+Bangalore,India,Lake,United States,2,1995-1997
+Bangalore,India,Multnomah,United States,1,1995-1997
+Bangalore,India,Nagano,Japan,4,1995-1997
+Bangalore,India,Oktibbeha,United States,1,1995-1997
+Bangalore,India,Santa Clara,United States,11,1995-1997
+Bangalore,India,Travis,United States,3,1995-1997
+Bangalore,India,Westchester,United States,2,1995-1997
+Beijing,China,Contra Costa,United States,5,1995-1997
+Beijing,China,Dupage,United States,1,1995-1997
+Beijing,China,Lake,United States,1,1995-1997
+Beijing,China,San Diego,United States,1,1995-1997
+Bhopal,India,Harris,United States,1,1995-1997
+Bhopal,India,Montgomery,United States,1,1995-1997
+Bhopal,India,Pinellas,United States,1,1995-1997
+Boulder,United States,Travis,United States,3,1995-1997
+Brussel,Belgium,Leuven,Belgium,2,1995-1997
+Brussel,Belgium,Se,Brazil,1,1995-1997
+Butler,United States,City of Johannesburg,South Africa,1,1995-1997
+Campinas,Brazil,Schenectady,United States,1,1995-1997
+Chengdu,China,Qingdao,China,1,1995-1997
+City of Johannesburg,China,Gao'an,China,1,1995-1997
+City of Tshwane,South Africa,Hampshire,United States,1,1995-1997
+City of Tshwane,South Africa,Merrimack,United States,1,1995-1997
+Collin,United States,Dallas,United States,3,1995-1997
+Cook,United States,Lake,United States,1,1995-1997
+Cook,United States,Macomb,United States,1,1995-1997
+Cook,United States,Maricopa,United States,1,1995-1997
+Cook,United States,Nadadores,Mexico,1,1995-1997
+Cook,United States,Oakland,United States,5,1995-1997
+DeKalb,United States,Gwinnett,United States,1,1995-1997
+Delhi,India,Fairfield,United States,2,1995-1997
+Delhi,India,Gurgaon,India,1,1995-1997
+Delhi,India,Los Angeles,United States,1,1995-1997
+Delhi,India,Oakland,United States,1,1995-1997
+Delhi,India,Santa Clara,United States,1,1995-1997
+Dharwad,India,Sundhoffen,France,1,1995-1997
+Dharwad,India,Tirthalli,India,1,1995-1997
+Distrito Federal,Mexico,Marin,United States,1,1995-1997
+Distrito Federal,Mexico,Montgomery,United States,1,1995-1997
+Distrito Federal,Mexico,Santa Clara,United States,1,1995-1997
+Dupage,United States,Lake,United States,1,1995-1997
+Dupage,United States,San Diego,United States,1,1995-1997
+Dutchess,United States,Westchester,United States,4,1995-1997
+El Paso,United States,Rosales,Mexico,1,1995-1997
+Fairfield,United States,Gurgaon,India,2,1995-1997
+Fairfield,United States,Los Angeles,United States,2,1995-1997
+Fairfield,United States,Oakland,United States,2,1995-1997
+Fairfield,United States,Santa Clara,United States,2,1995-1997
+Franklin,United States,Fremont,United States,1,1995-1997
+Franklin,United States,Harris,United States,1,1995-1997
+Franklin,United States,Mumbai,India,2,1995-1997
+Franklin,United States,Union,United States,1,1995-1997
+Fremont,United States,Harris,United States,2,1995-1997
+Fremont,United States,Mumbai,India,3,1995-1997
+Fremont,United States,Union,United States,2,1995-1997
+Fujisawa,Japan,Kawasaki,Japan,2,1995-1997
+Fujisawa,Japan,Se,Brazil,1,1995-1997
+Fujisawa,Japan,Yokohama,Japan,5,1995-1997
+Gurgaon,India,Los Angeles,United States,1,1995-1997
+Gurgaon,India,Oakland,United States,1,1995-1997
+Gurgaon,India,Santa Clara,United States,1,1995-1997
+Haifa,Israel,Ninghe,China,1,1995-1997
+Hampshire,United States,Merrimack,United States,1,1995-1997
+Harris,United States,Montgomery,United States,1,1995-1997
+Harris,United States,Mumbai,India,3,1995-1997
+Harris,United States,Pinellas,United States,1,1995-1997
+Harris,United States,Union,United States,2,1995-1997
+Hudson,United States,Mumbai,India,1,1995-1997
+Hudson,United States,Union,United States,1,1995-1997
+Kawasaki,Japan,Se,Brazil,2,1995-1997
+Kawasaki,Japan,Yokohama,Japan,10,1995-1997
+King,United States,Matriz,Brazil,2,1995-1997
+Lake,United States,San Diego,United States,1,1995-1997
+Leuven,Belgium,Se,Brazil,2,1995-1997
+Liberdade,Brazil,Lincoln,United States,1,1995-1997
+Los Angeles,United States,Oakland,United States,1,1995-1997
+Los Angeles,United States,Saint Mary's,United States,3,1995-1997
+Los Angeles,United States,Santa Clara,United States,1,1995-1997
+Los Angeles,United States,Stafford,United States,1,1995-1997
+Los Angeles,United States,Zaragoza,Mexico,1,1995-1997
+Lucknow,India,Tianjin,China,1,1995-1997
+Macomb,United States,Maricopa,United States,1,1995-1997
+Macomb,United States,Nadadores,Mexico,1,1995-1997
+Macomb,United States,Oakland,United States,5,1995-1997
+Maricopa,United States,Mumbai,India,3,1995-1997
+Maricopa,United States,Nadadores,Mexico,1,1995-1997
+Maricopa,United States,Oakland,United States,5,1995-1997
+Marin,United States,Montgomery,United States,1,1995-1997
+Marin,United States,Santa Clara,United States,1,1995-1997
+Milano,Italy,Tirthalli,India,1,1995-1997
+Milano,Italy,Viadana,Italy,1,1995-1997
+Montgomery,United States,Pinellas,United States,1,1995-1997
+Montgomery,United States,Santa Clara,United States,1,1995-1997
+Mumbai,India,New York,United States,1,1995-1997
+Mumbai,India,Port Phillip,Australia,2,1995-1997
+Mumbai,India,Santa Clara,United States,1,1995-1997
+Mumbai,India,Union,United States,7,1995-1997
+Nadadores,Mexico,Oakland,United States,5,1995-1997
+New York,United States,Union,United States,1,1995-1997
+Nkandla,South Africa,The Msunduzi,South Africa,1,1995-1997
+Oakland,United States,Santa Clara,United States,1,1995-1997
+Panaji,India,Santa Clara,United States,1,1995-1997
+Port Phillip,Australia,Union,United States,2,1995-1997
+Ribeirao Preto,Brazil,Sertaozinho,Brazil,6,1995-1997
+Saint Mary's,United States,Stafford,United States,3,1995-1997
+Saint Mary's,United States,Zaragoza,Mexico,3,1995-1997
+Se,Brazil,Yokohama,Japan,5,1995-1997
+Stafford,United States,Zaragoza,Mexico,1,1995-1997
+Sundhoffen,France,Tirthalli,India,1,1995-1997
+Tirthalli,India,Viadana,Italy,1,1995-1997

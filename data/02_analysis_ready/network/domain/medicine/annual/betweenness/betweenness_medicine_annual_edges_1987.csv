@@ -1,0 +1,49 @@
+year,city_1,country_1,city_2,country_2,weight
+1987,Alachua,United States,Fairfield,United States,1
+1987,Alachua,United States,Los Angeles,United States,2
+1987,Alachua,United States,Middlesex,United States,1
+1987,Alachua,United States,Thane,India,1
+1987,Atizapán de Zaragoza,Mexico,Distrito Federal,Mexico,1
+1987,Beijing,China,Linfen,China,3
+1987,Beijing,China,Shenzhen,China,3
+1987,Beijing,China,Tianjin,China,6
+1987,Beijing,China,Yuncheng,China,21
+1987,Bombay,India,Frankfurt am Main,Germany,1
+1987,Bombay,India,Kriftel,Germany,1
+1987,Bombay,India,Königstein,Germany,1
+1987,Bombay,India,Langenwetzendorf,Germany,1
+1987,Bombay,India,Mumbai,India,3
+1987,Buffalo City,South Africa,City of Cape Town,South Africa,1
+1987,Comondú,Mexico,Winnebago,United States,1
+1987,Distrito Federal,Mexico,Guadalajara,Mexico,1
+1987,Distrito Federal,Mexico,Juárez,Mexico,1
+1987,Distrito Federal,Mexico,Mont-Royal,Canada,1
+1987,Fairfield,United States,Los Angeles,United States,2
+1987,Fairfield,United States,Middlesex,United States,1
+1987,Fairfield,United States,Thane,India,1
+1987,Frankfurt am Main,Germany,Kriftel,Germany,1
+1987,Frankfurt am Main,Germany,Königstein,Germany,1
+1987,Frankfurt am Main,Germany,Langenwetzendorf,Germany,1
+1987,Frankfurt am Main,Germany,Mumbai,India,3
+1987,Juárez,Mexico,Mont-Royal,Canada,1
+1987,Kriftel,Germany,Königstein,Germany,1
+1987,Kriftel,Germany,Langenwetzendorf,Germany,1
+1987,Kriftel,Germany,Mumbai,India,3
+1987,Königstein,Germany,Langenwetzendorf,Germany,1
+1987,Königstein,Germany,Mumbai,India,6
+1987,Königstein,Germany,Thane,India,1
+1987,Langenwetzendorf,Germany,Mumbai,India,3
+1987,Linfen,China,Shenzhen,China,1
+1987,Linfen,China,Tianjin,China,2
+1987,Linfen,China,Yuncheng,China,7
+1987,Los Angeles,United States,Middlesex,United States,2
+1987,Los Angeles,United States,Thane,India,2
+1987,Medinipur,India,Peoria,United States,1
+1987,Medinipur,India,Tazewell,United States,1
+1987,Middlesex,United States,Thane,India,1
+1987,Mumbai,India,Thane,India,3
+1987,Peoria,United States,Tazewell,United States,1
+1987,Shanghai,China,Toronto,Canada,1
+1987,Shenzhen,China,Tianjin,China,2
+1987,Shenzhen,China,Yuncheng,China,7
+1987,Tianjin,China,Yuncheng,China,14

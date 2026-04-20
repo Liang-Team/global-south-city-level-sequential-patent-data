@@ -1,0 +1,13 @@
+year,city_1,country_1,city_2,country_2,weight
+1990,Alameda,United States,Distrito Federal,Mexico,2
+1990,Alameda,United States,Jalpan de Serra,Mexico,2
+1990,Alameda,United States,Marin,United States,2
+1990,Alameda,United States,Santa Clara,United States,2
+1990,Distrito Federal,Mexico,Jalpan de Serra,Mexico,1
+1990,Distrito Federal,Mexico,Marin,United States,1
+1990,Distrito Federal,Mexico,Santa Clara,United States,1
+1990,Jaipur,India,Yokohama,Japan,3
+1990,Jalpan de Serra,Mexico,Marin,United States,1
+1990,Jalpan de Serra,Mexico,Santa Clara,United States,1
+1990,Marin,United States,Santa Clara,United States,1
+1990,Puducherry,India,Travis,United States,1

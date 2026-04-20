@@ -1,0 +1,447 @@
+year,city_1,country_1,city_2,country_2,weight
+1993,'s-Gravenhage,Netherlands,Thane,India,2
+1993,Ahmadabad,India,Gjøvik,Norway,1
+1993,Alameda,United States,Bronx,United States,2
+1993,Alameda,United States,Chandigarh,India,1
+1993,Alameda,United States,Cuttack,India,1
+1993,Alameda,United States,Distrito Federal,Mexico,16
+1993,Alameda,United States,Montgomery,United States,7
+1993,Alameda,United States,Naucalpan de Juárez,Mexico,2
+1993,Alameda,United States,New York,United States,1
+1993,Alameda,United States,Philadelphia,United States,7
+1993,Alameda,United States,Queens,United States,1
+1993,Alameda,United States,San Mateo,United States,1
+1993,Alameda,United States,Santa Clara,United States,20
+1993,Alexandria,United States,Fort Tondiarpet,India,1
+1993,Alexandria,United States,Montgomery,United States,5
+1993,Allegheny,United States,Hyderabad,India,1
+1993,Amaralina,Brazil,São Vicente,Brazil,1
+1993,Anoka,United States,Bangalore,India,2
+1993,Arapahoe,United States,Lianyuan,China,2
+1993,Arapahoe,United States,Orange,United States,2
+1993,Arlington,United States,Dallas,United States,1
+1993,Arlington,United States,Medellín,Mexico,1
+1993,Arlington,United States,Minatitlán,Mexico,1
+1993,Arluno,Italy,Bellano,Italy,1
+1993,Arluno,Italy,Campobasso,Italy,1
+1993,Arluno,Italy,Milano,Italy,1
+1993,Arluno,Italy,Porto Alegre,Brazil,1
+1993,Assis,Brazil,Botafogo,Brazil,2
+1993,Assis,Brazil,Tijuca,Brazil,1
+1993,Bad Neustadt a.d. Saale,Germany,Grafenrheinfeld,Germany,1
+1993,Bad Neustadt a.d. Saale,Germany,Prosselsheim,Germany,1
+1993,Bad Neustadt a.d. Saale,Germany,Schweinfurt,Germany,3
+1993,Bad Neustadt a.d. Saale,Germany,São Bernardo do Campo,Brazil,1
+1993,Bad Neustadt a.d. Saale,Germany,Zeil a. Main,Germany,1
+1993,Bangalore,India,Beijing,China,1
+1993,Bangalore,India,Bernalillo,United States,2
+1993,Bangalore,India,Chiba,Japan,1
+1993,Bangalore,India,Collin,United States,1
+1993,Bangalore,India,Cork,Ireland,1
+1993,Bangalore,India,Isehara,Japan,1
+1993,Bangalore,India,Montgomery,United States,2
+1993,Bangalore,India,Sagamihara,Japan,1
+1993,Bangalore,India,San Francisco,United States,5
+1993,Bangalore,India,Yokohama,Japan,4
+1993,Barr,France,Guangzhou,China,1
+1993,Barr,France,Strasbourg,France,2
+1993,Barreiras,Brazil,Bergen,United States,1
+1993,Barreiras,Brazil,Varzea do Caldas,Brazil,1
+1993,Beijing,China,Besana In Brianza,Italy,1
+1993,Beijing,China,Bulkley-Nechako G,Canada,1
+1993,Beijing,China,Burlington,United States,1
+1993,Beijing,China,Contra Costa,United States,2
+1993,Beijing,China,Fairfield,United States,3
+1993,Beijing,China,Fayette,United States,1
+1993,Beijing,China,Lindlar,Germany,5
+1993,Beijing,China,Lohmar,Germany,6
+1993,Beijing,China,Mercer,United States,1
+1993,Beijing,China,Montgomery,United States,2
+1993,Beijing,China,New Castle,United States,2
+1993,Beijing,China,Overath,Germany,4
+1993,Beijing,China,Oyabe,Japan,4
+1993,Beijing,China,Rösrath,Germany,1
+1993,Beijing,China,Suffolk,United States,1
+1993,Beijing,China,Wake,United States,3
+1993,Beijing,China,Wermelskirchen,Germany,1
+1993,Beijing,China,Wuppertal,Germany,10
+1993,Bellano,Italy,Campobasso,Italy,1
+1993,Bellano,Italy,Milano,Italy,1
+1993,Bellano,Italy,Porto Alegre,Brazil,1
+1993,Bergen,United States,Varzea do Caldas,Brazil,1
+1993,Berlin,Germany,Cuernavaca,Mexico,27
+1993,Bernalillo,United States,Cork,Ireland,2
+1993,Besana In Brianza,Italy,Suffolk,United States,1
+1993,Bilbao,Spain,City of Johannesburg,South Africa,4
+1993,Bilbao,Spain,Vitoria-Gasteiz,Spain,2
+1993,Biviers,France,Pampulha,Brazil,1
+1993,Biviers,France,Saint-Ismier,France,1
+1993,Biviers,France,Saint-Martin-d'Uriage,France,1
+1993,Biviers,France,Sainte-Julie,Canada,1
+1993,Bombay,India,Eschborn,Germany,1
+1993,Bombay,India,Hofheim am Taunus,Germany,2
+1993,Bombay,India,Kullu,India,1
+1993,Bombay,India,Mumbai,India,3
+1993,Botafogo,Brazil,Jagarepagua,Brazil,1
+1993,Botafogo,Brazil,Meier,Brazil,1
+1993,Botafogo,Brazil,Rio Comprido,Brazil,1
+1993,Botafogo,Brazil,Tijuca,Brazil,2
+1993,Botafogo,Brazil,Vila Isabel,Brazil,1
+1993,Bronx,United States,Campinas,Brazil,1
+1993,Bronx,United States,Cuttack,India,2
+1993,Bronx,United States,New York,United States,2
+1993,Bronx,United States,Queens,United States,2
+1993,Bronx,United States,Saint-Jeannet,France,1
+1993,Brotas,Brazil,Charenton-le-Pont,France,1
+1993,Brotas,Brazil,La Trinité,France,1
+1993,Brotas,Brazil,Nice,France,1
+1993,Brussel,Belgium,Chilpancingo de los Bravo,Mexico,2
+1993,Brussel,Belgium,Destelbergen,Belgium,2
+1993,Brussel,Belgium,Gent,Belgium,4
+1993,Brussel,Belgium,Zemst,Belgium,2
+1993,Bulkley-Nechako G,Canada,Fayette,United States,1
+1993,Burlington,United States,New Castle,United States,2
+1993,Burlington,United States,Wake,United States,3
+1993,Butler,United States,City of Johannesburg,South Africa,1
+1993,Caerphilly,United Kingdom,Cardiff,United Kingdom,1
+1993,Caerphilly,United Kingdom,City of Johannesburg,South Africa,1
+1993,Caerphilly,United Kingdom,Morris,United States,1
+1993,Campinas,Brazil,Hartford,United States,1
+1993,Campinas,Brazil,Livorno,Italy,2
+1993,Campinas,Brazil,Saint-Jeannet,France,1
+1993,Campinas,Brazil,Santo Antônio de Posse,Brazil,1
+1993,Campinas,Brazil,Se,Brazil,2
+1993,Campinas,Brazil,Vila Mariana,Brazil,2
+1993,Campinas,Brazil,Águas de São Pedro,Brazil,2
+1993,Campobasso,Italy,Milano,Italy,1
+1993,Campobasso,Italy,Porto Alegre,Brazil,1
+1993,Cardiff,United Kingdom,City of Johannesburg,South Africa,1
+1993,Cardiff,United Kingdom,Morris,United States,1
+1993,Cass,United States,Makhuduthamaga,South Africa,1
+1993,Centro,Brazil,Niterói,Brazil,2
+1993,Centro,Brazil,Petrópolis,Brazil,1
+1993,Centro,Brazil,São Mateus do Sul,Brazil,1
+1993,Champaign,United States,Chengdu,China,1
+1993,Champaign,United States,Contra Costa,United States,1
+1993,Champaign,United States,Marion,United States,1
+1993,Chandigarh,India,San Mateo,United States,1
+1993,Chandigarh,India,Santa Clara,United States,2
+1993,Changchun,China,Lake,United States,1
+1993,Charenton-le-Pont,France,La Trinité,France,1
+1993,Charenton-le-Pont,France,Nice,France,1
+1993,Chengdu,China,Contra Costa,United States,1
+1993,Chengdu,China,Marion,United States,1
+1993,Chengdu Shì,China,Ennepetal,Germany,1
+1993,Chiba,Japan,Isehara,Japan,1
+1993,Chiba,Japan,Sagamihara,Japan,1
+1993,Chiba,Japan,Yokohama,Japan,4
+1993,Chilpancingo de los Bravo,Mexico,Destelbergen,Belgium,1
+1993,Chilpancingo de los Bravo,Mexico,Gent,Belgium,2
+1993,Chilpancingo de los Bravo,Mexico,Zemst,Belgium,1
+1993,Chizhou,China,Suita,Japan,1
+1993,City of Cape Town,South Africa,City of Tshwane,South Africa,1
+1993,City of Cape Town,South Africa,Prince George's,United States,2
+1993,City of Johannesburg,South Africa,City of Tshwane,South Africa,19
+1993,City of Johannesburg,South Africa,Ekurhuleni,South Africa,7
+1993,City of Johannesburg,South Africa,Marin,United States,1
+1993,City of Johannesburg,South Africa,Morris,United States,1
+1993,City of Johannesburg,South Africa,Ottawa,Canada,1
+1993,City of Johannesburg,South Africa,Rustenburg,South Africa,1
+1993,City of Johannesburg,South Africa,Sonoma,United States,1
+1993,City of Johannesburg,South Africa,Victor Khanye,South Africa,2
+1993,City of Johannesburg,South Africa,Vitoria-Gasteiz,Spain,2
+1993,City of Tshwane,South Africa,Madibeng,South Africa,2
+1993,City of Tshwane,South Africa,Matjhabeng,South Africa,10
+1993,Cobb,United States,Tlaquepaque,Mexico,2
+1993,Contra Costa,United States,Marion,United States,1
+1993,Contra Costa,United States,Mumbai,India,1
+1993,Contra Costa,United States,San Joaquin,United States,1
+1993,Contra Costa,United States,San Mateo,United States,1
+1993,Cook,United States,Dolgoprudny,Russia,1
+1993,Cook,United States,Guadalupe,Mexico,1
+1993,Cook,United States,Madrid,Spain,1
+1993,Cook,United States,Moscow City,Russia,5
+1993,Cook,United States,Podol'skiy rayon,Russia,1
+1993,Cuernavaca,Mexico,Tepoztlán,Mexico,2
+1993,Cuttack,India,New York,United States,1
+1993,Cuttack,India,Queens,United States,1
+1993,Dallas,United States,Medellín,Mexico,1
+1993,Dallas,United States,Minatitlán,Mexico,1
+1993,Davidson,United States,Mumbai,India,2
+1993,Delhi,India,Dottikon,Switzerland,1
+1993,Delhi,India,Faridabad,India,16
+1993,Delhi,India,Kobe,Japan,3
+1993,Delhi,India,London,United Kingdom,4
+1993,Delhi,India,Los Angeles,United States,2
+1993,Delhi,India,Montgomery,United States,8
+1993,Delhi,India,Osaka,Japan,2
+1993,Delhi,India,Zollikofen,Switzerland,1
+1993,Destelbergen,Belgium,Gent,Belgium,2
+1993,Destelbergen,Belgium,Zemst,Belgium,1
+1993,Distrito Federal,Mexico,Montgomery,United States,2
+1993,Distrito Federal,Mexico,Naucalpan de Juárez,Mexico,1
+1993,Distrito Federal,Mexico,Nicolás Romero,Mexico,2
+1993,Distrito Federal,Mexico,Philadelphia,United States,2
+1993,Distrito Federal,Mexico,Santa Clara,United States,6
+1993,Distrito Federal,Mexico,Shelby,United States,1
+1993,Distrito Federal,Mexico,Van Buren,United States,1
+1993,Dolgoprudny,Russia,Guadalupe,Mexico,1
+1993,Dolgoprudny,Russia,Madrid,Spain,1
+1993,Dolgoprudny,Russia,Moscow City,Russia,5
+1993,Dolgoprudny,Russia,Podol'skiy rayon,Russia,1
+1993,Dortmund,Germany,Euskirchen,Germany,1
+1993,Dortmund,Germany,Govan Mbeki,South Africa,2
+1993,Dottikon,Switzerland,Zollikofen,Switzerland,1
+1993,Dutchess,United States,Kolkata,India,6
+1993,Edmonton,Canada,Hangzhou,China,2
+1993,Eppstein,Germany,Idstein,Germany,1
+1993,Eppstein,Germany,Königstein im Taunus,Germany,1
+1993,Eppstein,Germany,Mumbai,India,1
+1993,Eschborn,Germany,Hofheim am Taunus,Germany,2
+1993,Eschborn,Germany,Kullu,India,1
+1993,Eschborn,Germany,Mumbai,India,3
+1993,Essex,United States,Hyderabad,India,1
+1993,Essex,United States,Middlesex,United States,1
+1993,Essex,United States,Plymouth,United States,1
+1993,Essex,United States,San Mateo,United States,2
+1993,Essex,United States,Santiago,Chile,1
+1993,Essex,United States,Shanghai,China,2
+1993,Ethekwini,South Africa,KwaDukuza,South Africa,1
+1993,Eumseong,South Korea,Suwon,South Korea,1
+1993,Eumseong,South Korea,Ulsan,China,1
+1993,Euskirchen,Germany,Govan Mbeki,South Africa,2
+1993,Fairfield,United States,Lindlar,Germany,3
+1993,Fairfield,United States,Lohmar,Germany,4
+1993,Fairfield,United States,Overath,Germany,2
+1993,Fairfield,United States,Oyabe,Japan,3
+1993,Fairfield,United States,Rösrath,Germany,1
+1993,Fairfield,United States,Wermelskirchen,Germany,1
+1993,Fairfield,United States,Wuppertal,Germany,6
+1993,Fort Bend,United States,Harris,United States,21
+1993,Fort Bend,United States,Nalgonda,India,11
+1993,Fort Tondiarpet,India,Lehigh,United States,6
+1993,Fort Tondiarpet,India,Montgomery,United States,5
+1993,Gagny,France,Paris,France,1
+1993,Gagny,France,Se,Brazil,1
+1993,Geiselbach,Germany,Ham,France,1
+1993,Geiselbach,Germany,Hanau,Germany,1
+1993,Geiselbach,Germany,Istanbul,Turkey,1
+1993,Geiselbach,Germany,Obertshausen,Germany,1
+1993,Geiselbach,Germany,Saint-Quentin,France,1
+1993,Gent,Belgium,Zemst,Belgium,2
+1993,Grafenrheinfeld,Germany,Prosselsheim,Germany,1
+1993,Grafenrheinfeld,Germany,Schweinfurt,Germany,3
+1993,Grafenrheinfeld,Germany,São Bernardo do Campo,Brazil,1
+1993,Grafenrheinfeld,Germany,Zeil a. Main,Germany,1
+1993,Griesheim,Germany,Hofheim am Taunus,Germany,1
+1993,Griesheim,Germany,Niedernhausen,Germany,1
+1993,Griesheim,Germany,Thane,India,1
+1993,Griesheim,Germany,Usingen,Germany,1
+1993,Guadalupe,Mexico,Madrid,Spain,1
+1993,Guadalupe,Mexico,Miami-Dade,United States,2
+1993,Guadalupe,Mexico,Moscow City,Russia,5
+1993,Guadalupe,Mexico,Podol'skiy rayon,Russia,1
+1993,Guangzhou,China,Strasbourg,France,2
+1993,Guilford,United States,Houghton,United States,2
+1993,Guilford,United States,Maribyrnong,Australia,2
+1993,Guilford,United States,Marquette,United States,2
+1993,Guilford,United States,Nkonkobe,South Africa,4
+1993,Göteborg,Sweden,Hingoli,India,8
+1993,Göteborg,Sweden,Mölndal,Sweden,8
+1993,Göteborg,Sweden,Partille,Sweden,8
+1993,Ham,France,Hanau,Germany,1
+1993,Ham,France,Istanbul,Turkey,1
+1993,Ham,France,Obertshausen,Germany,1
+1993,Ham,France,Saint-Quentin,France,1
+1993,Hanau,Germany,Istanbul,Turkey,1
+1993,Hanau,Germany,Obertshausen,Germany,1
+1993,Hanau,Germany,Saint-Quentin,France,1
+1993,Harris,United States,Nalgonda,India,11
+1993,Harris,United States,San Pedro Garza García,Mexico,1
+1993,Heidenheim an der Brenz,Germany,Jaraguá,Brazil,1
+1993,Hingoli,India,Lomma,Sweden,1
+1993,Hingoli,India,Lund,Sweden,1
+1993,Hingoli,India,Mölndal,Sweden,2
+1993,Hingoli,India,Partille,Sweden,2
+1993,Hofheim am Taunus,Germany,Kullu,India,2
+1993,Hofheim am Taunus,Germany,Mumbai,India,6
+1993,Hofheim am Taunus,Germany,Niedernhausen,Germany,1
+1993,Hofheim am Taunus,Germany,Thane,India,1
+1993,Hofheim am Taunus,Germany,Usingen,Germany,1
+1993,Houghton,United States,Maribyrnong,Australia,1
+1993,Houghton,United States,Marquette,United States,1
+1993,Houghton,United States,Nkonkobe,South Africa,2
+1993,Hyderabad,India,Middlesex,United States,1
+1993,Ibiúna,Brazil,Valinhos,Brazil,1
+1993,Idstein,Germany,Königstein im Taunus,Germany,1
+1993,Idstein,Germany,Mumbai,India,1
+1993,Ilha do Governador,Brazil,Lagoa,Brazil,1
+1993,Ilha do Governador,Brazil,Tijuca,Brazil,1
+1993,Isehara,Japan,Sagamihara,Japan,1
+1993,Isehara,Japan,Yokohama,Japan,4
+1993,Istanbul,Turkey,Larimer,United States,2
+1993,Istanbul,Turkey,Lille,France,1
+1993,Istanbul,Turkey,Montgomery,United States,2
+1993,Istanbul,Turkey,Norfolk,United States,1
+1993,Istanbul,Turkey,Obertshausen,Germany,1
+1993,Istanbul,Turkey,Ramsey,United States,1
+1993,Istanbul,Turkey,Saint-Quentin,France,1
+1993,Istanbul,Turkey,Suffolk,United States,1
+1993,Itaim Bibi,Brazil,Lins,Brazil,1
+1993,Jacareí,Brazil,Park,United States,1
+1993,Jacareí,Brazil,São José dos Campos,Brazil,1
+1993,Jagarepagua,Brazil,Rio Comprido,Brazil,1
+1993,Jagarepagua,Brazil,Vila Isabel,Brazil,1
+1993,Joinville,Brazil,Pirabeiraba,Brazil,2
+1993,Karlstad,Sweden,Se,Brazil,4
+1993,Kobe,Japan,Osaka,Japan,6
+1993,Kullu,India,Mumbai,India,3
+1993,Königstein im Taunus,Germany,Mumbai,India,1
+1993,La Trinité,France,Nice,France,1
+1993,Lagoa,Brazil,Rpa 3,Brazil,1
+1993,Lagoa,Brazil,Tijuca,Brazil,1
+1993,Lianyuan,China,Orange,United States,1
+1993,Lille,France,Montgomery,United States,2
+1993,Lille,France,Ramsey,United States,1
+1993,Limburgerhof,Germany,Ludwigshafen am Rhein,Germany,2
+1993,Limburgerhof,Germany,Maxdorf,Germany,2
+1993,Limburgerhof,Germany,Saúde,Brazil,2
+1993,Limburgerhof,Germany,Speyer,Germany,2
+1993,Lindlar,Germany,Lohmar,Germany,6
+1993,Lindlar,Germany,Overath,Germany,4
+1993,Lindlar,Germany,Oyabe,Japan,4
+1993,Lindlar,Germany,Rösrath,Germany,1
+1993,Lindlar,Germany,Wermelskirchen,Germany,1
+1993,Lindlar,Germany,Wuppertal,Germany,10
+1993,Livorno,Italy,Vila Mariana,Brazil,1
+1993,Livorno,Italy,Águas de São Pedro,Brazil,1
+1993,Lohmar,Germany,Overath,Germany,5
+1993,Lohmar,Germany,Oyabe,Japan,5
+1993,Lohmar,Germany,Porto Alegre,Brazil,1
+1993,Lohmar,Germany,Rösrath,Germany,2
+1993,Lohmar,Germany,Siegburg,Germany,1
+1993,Lohmar,Germany,Wermelskirchen,Germany,1
+1993,Lohmar,Germany,Wuppertal,Germany,12
+1993,Lomma,Sweden,Lund,Sweden,1
+1993,London,United Kingdom,Montgomery,United States,4
+1993,Ludwigshafen am Rhein,Germany,Maxdorf,Germany,3
+1993,Ludwigshafen am Rhein,Germany,Saffig,Germany,1
+1993,Ludwigshafen am Rhein,Germany,Saúde,Brazil,4
+1993,Ludwigshafen am Rhein,Germany,Speyer,Germany,4
+1993,Madrid,Spain,Moscow City,Russia,5
+1993,Madrid,Spain,Podol'skiy rayon,Russia,1
+1993,Maribyrnong,Australia,Marquette,United States,1
+1993,Maribyrnong,Australia,Nkonkobe,South Africa,2
+1993,Marin,United States,Ottawa,Canada,1
+1993,Marin,United States,Sonoma,United States,1
+1993,Marquette,United States,Nkonkobe,South Africa,2
+1993,Maxdorf,Germany,Saffig,Germany,1
+1993,Maxdorf,Germany,Saúde,Brazil,3
+1993,Maxdorf,Germany,Speyer,Germany,3
+1993,Medellín,Mexico,Minatitlán,Mexico,1
+1993,Mercer,United States,Montgomery,United States,2
+1993,Milano,Italy,Porto Alegre,Brazil,1
+1993,Milano,Italy,Sexta Regiao,Brazil,1
+1993,Monroe,United States,Shanghai,China,2
+1993,Montgomery,United States,Philadelphia,United States,1
+1993,Montgomery,United States,Ramsey,United States,2
+1993,Montgomery,United States,Santa Clara,United States,2
+1993,Moscow City,Russia,Podol'skiy rayon,Russia,5
+1993,Mumbai,India,San Joaquin,United States,1
+1993,Mumbai,India,San Mateo,United States,1
+1993,Mölndal,Sweden,Partille,Sweden,2
+1993,Naucalpan de Juárez,Mexico,Santa Clara,United States,2
+1993,New Castle,United States,Wake,United States,6
+1993,New York,United States,Queens,United States,1
+1993,Niedernhausen,Germany,Thane,India,1
+1993,Niedernhausen,Germany,Usingen,Germany,1
+1993,Niterói,Brazil,Petrópolis,Brazil,1
+1993,Niterói,Brazil,São Mateus do Sul,Brazil,1
+1993,Nkonkobe,South Africa,Oakland,United States,3
+1993,Nkonkobe,South Africa,Plymouth,United States,2
+1993,Nkonkobe,South Africa,Tecumseh,Canada,2
+1993,Nkonkobe,South Africa,Wayne,United States,1
+1993,Norfolk,United States,Paris,France,1
+1993,Norfolk,United States,Shanghai,China,1
+1993,Norfolk,United States,Suffolk,United States,1
+1993,Norfolk,United States,Wuhan,China,1
+1993,Novara,Italy,Pisa,Italy,1
+1993,Novara,Italy,San Donato Milanese,Italy,1
+1993,Novara,Italy,San Giuliano Terme,Italy,1
+1993,Novara,Italy,Tinsukia,India,1
+1993,Oakland,United States,Rosales,Mexico,1
+1993,Oakland,United States,Toronto,Canada,1
+1993,Obertshausen,Germany,Saint-Quentin,France,1
+1993,Orange,United States,San Bernardo,Chile,2
+1993,Otsego,United States,Shanghai,China,2
+1993,Ottawa,Canada,Sonoma,United States,1
+1993,Overath,Germany,Oyabe,Japan,3
+1993,Overath,Germany,Wermelskirchen,Germany,1
+1993,Overath,Germany,Wuppertal,Germany,8
+1993,Oyabe,Japan,Rösrath,Germany,1
+1993,Oyabe,Japan,Wermelskirchen,Germany,1
+1993,Oyabe,Japan,Wuppertal,Germany,6
+1993,Pampulha,Brazil,Saint-Ismier,France,1
+1993,Pampulha,Brazil,Saint-Martin-d'Uriage,France,1
+1993,Pampulha,Brazil,Sainte-Julie,Canada,1
+1993,Paris,France,Se,Brazil,1
+1993,Paris,France,Wuhan,China,1
+1993,Park,United States,São José dos Campos,Brazil,1
+1993,Petrópolis,Brazil,São Mateus do Sul,Brazil,1
+1993,Philadelphia,United States,Santa Clara,United States,2
+1993,Pisa,Italy,San Donato Milanese,Italy,1
+1993,Pisa,Italy,San Giuliano Terme,Italy,1
+1993,Pisa,Italy,Tinsukia,India,1
+1993,Plymouth,United States,Rosales,Mexico,1
+1993,Plymouth,United States,San Mateo,United States,2
+1993,Plymouth,United States,Santiago,Chile,1
+1993,Plymouth,United States,Stanislaus,United States,1
+1993,Plymouth,United States,Wayne,United States,2
+1993,Porto Alegre,Brazil,Rösrath,Germany,1
+1993,Porto Alegre,Brazil,Siegburg,Germany,1
+1993,Prosselsheim,Germany,Schweinfurt,Germany,3
+1993,Prosselsheim,Germany,São Bernardo do Campo,Brazil,1
+1993,Prosselsheim,Germany,Zeil a. Main,Germany,1
+1993,Puducherry,India,Santa Clara,United States,1
+1993,Puducherry,India,Travis,United States,1
+1993,Ra 01,Brazil,Ra 04,Brazil,4
+1993,Rancho Alegre,Brazil,Tübingen,Germany,1
+1993,Rio Comprido,Brazil,Vila Isabel,Brazil,1
+1993,Rosales,Mexico,Stanislaus,United States,1
+1993,Rosales,Mexico,Toronto,Canada,1
+1993,Rosales,Mexico,Wayne,United States,1
+1993,Rösrath,Germany,Siegburg,Germany,1
+1993,Rösrath,Germany,Wuppertal,Germany,2
+1993,Saffig,Germany,Saúde,Brazil,1
+1993,Saffig,Germany,Speyer,Germany,1
+1993,Sagamihara,Japan,Yokohama,Japan,4
+1993,Saint-Ismier,France,Saint-Martin-d'Uriage,France,1
+1993,Saint-Ismier,France,Sainte-Julie,Canada,1
+1993,Saint-Martin-d'Uriage,France,Sainte-Julie,Canada,1
+1993,San Bernardino,United States,Shanghai,China,2
+1993,San Diego,United States,Se,Brazil,3
+1993,San Diego,United States,Tijuana,Mexico,2
+1993,San Donato Milanese,Italy,San Giuliano Terme,Italy,1
+1993,San Donato Milanese,Italy,Tinsukia,India,1
+1993,San Giuliano Terme,Italy,Tinsukia,India,1
+1993,San Joaquin,United States,San Mateo,United States,1
+1993,San Mateo,United States,Santa Clara,United States,2
+1993,San Mateo,United States,Santiago,Chile,2
+1993,Santa Clara,United States,Travis,United States,1
+1993,Santa Clara,United States,Xi'an,China,2
+1993,Saúde,Brazil,Speyer,Germany,4
+1993,Schweinfurt,Germany,São Bernardo do Campo,Brazil,3
+1993,Schweinfurt,Germany,Zeil a. Main,Germany,3
+1993,Se,Brazil,Sullivan,United States,1
+1993,Seevetal,Germany,Shanghai,China,1
+1993,Shanghai,China,Westchester,United States,2
+1993,Shelby,United States,Van Buren,United States,1
+1993,Stanislaus,United States,Wayne,United States,1
+1993,Suwon,South Korea,Ulsan,China,1
+1993,São Bernardo do Campo,Brazil,Zeil a. Main,Germany,1
+1993,São José dos Campos,Brazil,São João d'Aliança,Brazil,1
+1993,São Pedro do Cordeiro,Brazil,Thun,Switzerland,4
+1993,Thane,India,Usingen,Germany,1
+1993,Vigo,United States,Zapopan,Mexico,1
+1993,Vila Mariana,Brazil,Águas de São Pedro,Brazil,1
+1993,Wermelskirchen,Germany,Wuppertal,Germany,2

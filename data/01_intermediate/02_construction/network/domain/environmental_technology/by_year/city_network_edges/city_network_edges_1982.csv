@@ -1,0 +1,17 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1982,Alameda,US,United States,Compostela,MX,Mexico,1
+1982,Alzenau,DE,Germany,Hanau,DE,Germany,1
+1982,Alzenau,DE,Germany,Itapoá,BR,Brazil,1
+1982,Alzenau,DE,Germany,Rodenbach,DE,Germany,1
+1982,Brazos,US,United States,Kottayam,IN,India,1
+1982,Fredericton,CA,Canada,Talcahuano,CL,Chile,2
+1982,Guadalajara,MX,Mexico,Miami-Dade,US,United States,6
+1982,Hanau,DE,Germany,Itapoá,BR,Brazil,1
+1982,Hanau,DE,Germany,Rodenbach,DE,Germany,1
+1982,Hingoli,IN,India,Nacka,SE,Sweden,1
+1982,Hingoli,IN,India,Stockholm,SE,Sweden,1
+1982,Hingoli,IN,India,Vallentuna,SE,Sweden,1
+1982,Itapoá,BR,Brazil,Rodenbach,DE,Germany,1
+1982,Nacka,SE,Sweden,Stockholm,SE,Sweden,1
+1982,Nacka,SE,Sweden,Vallentuna,SE,Sweden,1
+1982,Stockholm,SE,Sweden,Vallentuna,SE,Sweden,1

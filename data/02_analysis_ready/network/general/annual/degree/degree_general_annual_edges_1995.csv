@@ -1,0 +1,589 @@
+year,city_1,country_1,city_2,country_2,weight
+1995,Aachen,Germany,Asten,Netherlands,2
+1995,Aachen,Germany,Beijing,China,1
+1995,Aachen,Germany,Langerwehe,Germany,2
+1995,Aachen,Germany,San Pedro Garza García,Mexico,2
+1995,Aguascalientes,Mexico,Miami-Dade,United States,1
+1995,Ahmadabad,India,Wadhwan,India,1
+1995,Alachua,United States,Centro-Sul,Brazil,1
+1995,Alcobendas,Spain,Cook,United States,1
+1995,Alcobendas,Spain,Distrito Federal,Mexico,1
+1995,Allahabad,India,Delhi,India,8
+1995,Allegheny,United States,Bangalore,India,6
+1995,Allegheny,United States,Orange,United States,6
+1995,Alzenau,Germany,Mecklenburg,United States,1
+1995,Alzenau,Germany,São João d'Aliança,Brazil,1
+1995,Amaralina,Brazil,Arapiraca,Brazil,1
+1995,Amaralina,Brazil,Jardim Paulista,Brazil,2
+1995,Amherstburg,Canada,Fraser-Fort George F,Canada,1
+1995,Amherstburg,Canada,Nkonkobe,South Africa,1
+1995,Amiens,France,Campo Belo,Brazil,1
+1995,Amiens,France,Orbe,Switzerland,2
+1995,Amiens,France,Vufflens-la-Ville,Switzerland,1
+1995,Ankara,Turkey,Mulhouse,France,1
+1995,Anoka,United States,Bangalore,India,3
+1995,Anyang Shì,China,Saginaw,United States,1
+1995,Anyang Shì,China,Tarrant,United States,1
+1995,Arapiraca,Brazil,Jardim Paulista,Brazil,2
+1995,Araraquara,Brazil,Hamburg,Germany,1
+1995,Araraquara,Brazil,Mirassol,Brazil,1
+1995,Asten,Netherlands,Langerwehe,Germany,1
+1995,Asten,Netherlands,San Pedro Garza García,Mexico,1
+1995,Atizapán de Zaragoza,Mexico,London,United Kingdom,3
+1995,Atizapán de Zaragoza,Mexico,San Luis Potosí,Mexico,1
+1995,Atoyatempan,Mexico,Cuautitlán Izcalli,Mexico,1
+1995,Atoyatempan,Mexico,Medellín,Mexico,1
+1995,Atoyatempan,Mexico,Morelia,Mexico,2
+1995,Atoyatempan,Mexico,Río Blanco,Mexico,1
+1995,Atoyatempan,Mexico,San Andrés Cholula,Mexico,2
+1995,Atoyatempan,Mexico,San Carlos,Mexico,1
+1995,Atoyatempan,Mexico,Valle Hermoso,Mexico,1
+1995,Bad Dürkheim,Germany,Fußgönheim,Germany,1
+1995,Bad Dürkheim,Germany,Itaquaquecetuba,Brazil,1
+1995,Bad Dürkheim,Germany,Kirrweiler (Pfalz),Germany,1
+1995,Bad Dürkheim,Germany,Ludwigshafen am Rhein,Germany,1
+1995,Bad Dürkheim,Germany,Neuhofen,Germany,1
+1995,Bad Homburg v.d. Höhe,Germany,Belgaum,India,1
+1995,Bad Homburg v.d. Höhe,Germany,Königstein im Taunus,Germany,1
+1995,Bad Homburg v.d. Höhe,Germany,Mumbai,India,4
+1995,Bad Homburg v.d. Höhe,Germany,Sakoli,India,1
+1995,Bangalore,India,Bernalillo,United States,1
+1995,Bangalore,India,Bodelshausen,Germany,1
+1995,Bangalore,India,Boulder,United States,1
+1995,Bangalore,India,Collin,United States,2
+1995,Bangalore,India,Dallas,United States,5
+1995,Bangalore,India,Frankenthal (Pfalz),Germany,1
+1995,Bangalore,India,Holzgerlingen,Germany,1
+1995,Bangalore,India,Mainz,Germany,1
+1995,Bangalore,India,Mannheim,Germany,1
+1995,Bangalore,India,Middlesex,United States,4
+1995,Bangalore,India,Norfolk,United States,1
+1995,Bangalore,India,Orange,United States,2
+1995,Bangalore,India,Reutlingen,Germany,1
+1995,Bangalore,India,Santa Clara,United States,1
+1995,Bangalore,India,Stuttgart,Germany,1
+1995,Bangalore,India,Travis,United States,3
+1995,Bangalore,India,Tübingen,Germany,1
+1995,Bangalore,India,Walddorfhäslach,Germany,1
+1995,Bangalore,India,Walhain,Belgium,1
+1995,Bangalore,India,Weisenheim am Sand,Germany,1
+1995,Barao de Geraldo,Brazil,Presidente Prudente,Brazil,1
+1995,Barao de Geraldo,Brazil,São José dos Campos,Brazil,2
+1995,Bebedouro,Brazil,Dumont,Brazil,1
+1995,Bebedouro,Brazil,Sertaozinho,Brazil,3
+1995,Beijing,China,Bursa,Turkey,1
+1995,Beijing,China,Danderyd,Sweden,1
+1995,Beijing,China,Fairfax,United States,1
+1995,Beijing,China,Gao'an,China,2
+1995,Beijing,China,Hirakata,Japan,3
+1995,Beijing,China,Montgomery,United States,1
+1995,Beijing,China,Niigata,Japan,1
+1995,Beijing,China,Oberndorf bei Salzburg,Austria,1
+1995,Beijing,China,Orange,United States,3
+1995,Beijing,China,Prince George's,United States,1
+1995,Beijing,China,Prince William,United States,1
+1995,Beijing,China,Ramsey,United States,1
+1995,Beijing,China,Sagamihara,Japan,1
+1995,Beijing,China,Santa Clara,United States,1
+1995,Beijing,China,Sendai,Japan,3
+1995,Beijing,China,Seoul,South Korea,1
+1995,Beijing,China,Shizuishan Shì,China,5
+1995,Beijing,China,Suffolk,United States,4
+1995,Beijing,China,Suzhou,China,1
+1995,Beijing,China,Tokushima,Japan,3
+1995,Beijing,China,Tokyo,Japan,3
+1995,Beijing,China,Ulm,Germany,1
+1995,Beijing,China,Ulsan,China,1
+1995,Beijing,China,Worcester,United States,1
+1995,Beijing,China,Yokohama,Japan,4
+1995,Belgaum,India,Königstein im Taunus,Germany,1
+1995,Belgaum,India,Mumbai,India,4
+1995,Belgaum,India,Sakoli,India,1
+1995,Berlin,Germany,City of Cape Town,South Africa,1
+1995,Berlin,Germany,Cuernavaca,Mexico,4
+1995,Berlin,Germany,Ninhue,Chile,1
+1995,Berlin,Germany,Villa de Ramos,Mexico,7
+1995,Bernalillo,United States,Frankenthal (Pfalz),Germany,1
+1995,Bernalillo,United States,Mainz,Germany,1
+1995,Bernalillo,United States,Mannheim,Germany,1
+1995,Bernalillo,United States,Walhain,Belgium,1
+1995,Bernalillo,United States,Weisenheim am Sand,Germany,1
+1995,Bodelshausen,Germany,Holzgerlingen,Germany,1
+1995,Bodelshausen,Germany,Reutlingen,Germany,1
+1995,Bodelshausen,Germany,Stuttgart,Germany,1
+1995,Bodelshausen,Germany,Tübingen,Germany,1
+1995,Bodelshausen,Germany,Walddorfhäslach,Germany,1
+1995,Bombay,India,Dehra Dun,India,6
+1995,Bombay,India,Mumbai,India,1
+1995,Bombay,India,Mylapore Tiruvallikk,India,4
+1995,Bombay,India,Thane,India,1
+1995,Botafogo,Brazil,Ilha do Governador,Brazil,1
+1995,Botafogo,Brazil,Jagarepagua,Brazil,1
+1995,Botafogo,Brazil,Mendes,Brazil,1
+1995,Boulder,United States,Denver,United States,1
+1995,Boulder,United States,Mumbai,India,1
+1995,Boulder,United States,Travis,United States,3
+1995,Briec,France,Shanghai,China,1
+1995,Brussel,Belgium,Chilpancingo de los Bravo,Mexico,2
+1995,Brussel,Belgium,Destelbergen,Belgium,4
+1995,Brussel,Belgium,Gent,Belgium,8
+1995,Brussel,Belgium,Iguala de la Independencia,Mexico,2
+1995,Brussel,Belgium,Leuven,Belgium,2
+1995,Brussel,Belgium,Se,Brazil,1
+1995,Brussel,Belgium,Zemst,Belgium,4
+1995,Bucks,United States,Delhi,India,1
+1995,Bucks,United States,Fairfield,United States,1
+1995,Bucks,United States,Mercer,United States,1
+1995,Bucks,United States,Monmouth,United States,1
+1995,Burlington,United States,Changchun,China,1
+1995,Burlington,United States,Lake,United States,1
+1995,Bursa,Turkey,Ulm,Germany,1
+1995,Butler,United States,Ekurhuleni,South Africa,1
+1995,Böhl-Iggelheim,Germany,Shanghai,China,1
+1995,Böhl-Iggelheim,Germany,Speyer,Germany,1
+1995,Böhl-Iggelheim,Germany,Wissen,Germany,1
+1995,Cache,United States,Distrito Federal,Mexico,4
+1995,Calgary,Canada,Leiderdorp,Netherlands,1
+1995,Calgary,Canada,Shenzhen,China,1
+1995,Calgary,Canada,Stephens,United States,2
+1995,Campinas,Brazil,Champaign,United States,2
+1995,Campinas,Brazil,Collin,United States,1
+1995,Campinas,Brazil,Dallas,United States,1
+1995,Campinas,Brazil,Durham,United States,1
+1995,Campinas,Brazil,Elbert,United States,2
+1995,Campinas,Brazil,Lake,United States,2
+1995,Campinas,Brazil,Mons,Belgium,2
+1995,Campinas,Brazil,Prague,Czech Republic,1
+1995,Campinas,Brazil,San Jode de Maipo,Chile,6
+1995,Campinas,Brazil,Santa Cecília,Brazil,6
+1995,Campinas,Brazil,Schenectady,United States,1
+1995,Campinas,Brazil,Se,Brazil,4
+1995,Campinas,Brazil,Tompkins,United States,1
+1995,Campinas,Brazil,Wake,United States,1
+1995,Campinas,Brazil,Zuienkerke,Belgium,2
+1995,Campo Belo,Brazil,Orbe,Switzerland,2
+1995,Campo Belo,Brazil,Vufflens-la-Ville,Switzerland,1
+1995,Carapicuíba,Brazil,Columbiana,United States,1
+1995,Carapicuíba,Brazil,Hillsborough,United States,1
+1995,Carapicuíba,Brazil,Santo Amaro,Brazil,2
+1995,Centre,United States,Prince George's,United States,1
+1995,Centre,United States,Santiago,Chile,1
+1995,Centro,Brazil,Nassau,Germany,1
+1995,Centro,Brazil,Niterói,Brazil,10
+1995,Centro,Brazil,Westchester,United States,1
+1995,Centro-Sul,Brazil,Montgomery,United States,2
+1995,Changchun,China,Lake,United States,1
+1995,Chilpancingo de los Bravo,Mexico,Destelbergen,Belgium,1
+1995,Chilpancingo de los Bravo,Mexico,Gent,Belgium,2
+1995,Chilpancingo de los Bravo,Mexico,Zemst,Belgium,1
+1995,Chizhou,China,Osaka,Japan,1
+1995,City of Cape Town,South Africa,City of Johannesburg,South Africa,4
+1995,City of Cape Town,South Africa,Göttingen,Germany,1
+1995,City of Cape Town,South Africa,Norfolk,United States,2
+1995,City of Cape Town,South Africa,Olivet,France,1
+1995,City of Cape Town,South Africa,Quedlinburg,Germany,1
+1995,City of Johannesburg,South Africa,City of Tshwane,South Africa,3
+1995,City of Johannesburg,South Africa,Cobb,United States,1
+1995,City of Johannesburg,South Africa,Douglas,United States,1
+1995,City of Johannesburg,South Africa,Ekurhuleni,South Africa,3
+1995,City of Johannesburg,South Africa,Emalahleni,South Africa,1
+1995,City of Johannesburg,South Africa,King,United States,1
+1995,City of Johannesburg,South Africa,KwaDukuza,South Africa,2
+1995,City of Johannesburg,South Africa,Pennington,United States,3
+1995,City of Tshwane,South Africa,Ekurhuleni,South Africa,4
+1995,City of Tshwane,South Africa,Emalahleni,South Africa,1
+1995,City of Tshwane,South Africa,Matjhabeng,South Africa,2
+1995,Clark,United States,Los Angeles,United States,1
+1995,Clark,United States,Orange,United States,1
+1995,Clark,United States,Se,Brazil,1
+1995,Clayton,United States,Cuernavaca,Mexico,1
+1995,Clayton,United States,New York,United States,1
+1995,Clermont,United States,Istanbul,Turkey,1
+1995,Clermont,United States,Multnomah,United States,1
+1995,Clermont,United States,Washington,United States,1
+1995,Clinton,United States,Dist. Pochutla,Mexico,1
+1995,Cobb,United States,Douglas,United States,1
+1995,Collin,United States,Dallas,United States,7
+1995,Collin,United States,Durham,United States,1
+1995,Collin,United States,Ganganagar,India,2
+1995,Collin,United States,Wake,United States,1
+1995,Columbiana,United States,Hillsborough,United States,1
+1995,Columbiana,United States,Santo Amaro,Brazil,2
+1995,Cook,United States,Distrito Federal,Mexico,1
+1995,Cook,United States,Franklin,United States,1
+1995,Cook,United States,Livingston,United States,1
+1995,Cook,United States,Macomb,United States,2
+1995,Cook,United States,Maricopa,United States,1
+1995,Cook,United States,Monmouth,United States,1
+1995,Cook,United States,Nadadores,Mexico,1
+1995,Cook,United States,Nkonkobe,South Africa,1
+1995,Cook,United States,Oakland,United States,11
+1995,Cook,United States,Sanming,China,1
+1995,Cook,United States,Santa Clara,United States,2
+1995,Cuautitlán Izcalli,Mexico,Medellín,Mexico,1
+1995,Cuautitlán Izcalli,Mexico,Morelia,Mexico,1
+1995,Cuautitlán Izcalli,Mexico,San Andrés Cholula,Mexico,1
+1995,Cuautitlán Izcalli,Mexico,San Carlos,Mexico,1
+1995,Cuernavaca,Mexico,Distrito Federal,Mexico,1
+1995,Cuernavaca,Mexico,Maule,France,1
+1995,Cuernavaca,Mexico,New York,United States,1
+1995,Cuernavaca,Mexico,Paris,France,2
+1995,Cuernavaca,Mexico,Saratoga,United States,1
+1995,Culiacán,Mexico,Distrito Federal,Mexico,1
+1995,Culiacán,Mexico,Lázaro Cárdenas,Mexico,1
+1995,Culiacán,Mexico,Melchor Ocampo,Mexico,1
+1995,Culiacán,Mexico,Nextlalpan,Mexico,1
+1995,Dachau,Germany,Passo do Sabao,Brazil,1
+1995,Dadri,India,Huddinge,Sweden,1
+1995,Dadri,India,Nässjö,Sweden,1
+1995,Dadri,India,Stockholm,Sweden,1
+1995,Dalian,China,Nanjing,China,2
+1995,Dalian,China,Shanghai,China,2
+1995,Dallas,United States,Durham,United States,1
+1995,Dallas,United States,Ganganagar,India,2
+1995,Dallas,United States,Nkonkobe,South Africa,1
+1995,Dallas,United States,Wake,United States,1
+1995,Darmstadt,Germany,Hofheim am Taunus,Germany,1
+1995,Darmstadt,Germany,Mumbai,India,5
+1995,Darmstadt,Germany,Niedernhausen,Germany,1
+1995,Darmstadt,Germany,Thane,India,1
+1995,Delhi,India,Fairfield,United States,1
+1995,Delhi,India,Faridabad,India,7
+1995,Delhi,India,Ghaziabad,India,1
+1995,Delhi,India,Harris,United States,3
+1995,Delhi,India,Mathura,India,1
+1995,Delhi,India,Mercer,United States,1
+1995,Delhi,India,Monmouth,United States,1
+1995,Denver,United States,Mumbai,India,1
+1995,Destelbergen,Belgium,Gent,Belgium,4
+1995,Destelbergen,Belgium,Iguala de la Independencia,Mexico,1
+1995,Destelbergen,Belgium,Zemst,Belgium,2
+1995,Distrito Federal,Mexico,Juárez,Mexico,1
+1995,Distrito Federal,Mexico,Lázaro Cárdenas,Mexico,1
+1995,Distrito Federal,Mexico,Melchor Ocampo,Mexico,1
+1995,Distrito Federal,Mexico,Nextlalpan,Mexico,3
+1995,Distrito Federal,Mexico,Tokyo,Japan,1
+1995,Distrito Federal,Mexico,Tultitlán,Mexico,6
+1995,Dongguan,China,Jingmen,China,2
+1995,Dumont,Brazil,Sertaozinho,Brazil,3
+1995,Dupage,United States,Troup,United States,2
+1995,Dupage,United States,Wuhan,China,2
+1995,Durham,United States,Wake,United States,1
+1995,Duval,United States,Istanbul,Turkey,10
+1995,Duval,United States,Rudersdal,Denmark,5
+1995,Ekurhuleni,South Africa,Milwaukee,United States,2
+1995,Ekurhuleni,South Africa,Ozaukee,United States,1
+1995,Elbert,United States,Lake,United States,2
+1995,Elbert,United States,Mons,Belgium,2
+1995,Elbert,United States,Zuienkerke,Belgium,2
+1995,Emalahleni,South Africa,Madibeng,South Africa,1
+1995,Fairfax,United States,Niigata,Japan,1
+1995,Fairfax,United States,Orange,United States,2
+1995,Fairfax,United States,Prince George's,United States,1
+1995,Fairfax,United States,Prince William,United States,1
+1995,Fairfax,United States,Worcester,United States,1
+1995,Fairfax City,United States,San Pedro Garza García,Mexico,1
+1995,Fairfield,United States,Mercer,United States,1
+1995,Fairfield,United States,Monmouth,United States,1
+1995,Faridabad,India,Mathura,India,7
+1995,Floyd,United States,San Pedro Garza García,Mexico,2
+1995,Floyd,United States,Saratoga,United States,2
+1995,Floyd,United States,Schenectady,United States,2
+1995,Fort Tondiarpet,India,Hyderabad,India,3
+1995,Fort Tondiarpet,India,Montgomery,United States,4
+1995,Fort Tondiarpet,India,Mumbai,India,4
+1995,Frankenthal (Pfalz),Germany,Mainz,Germany,1
+1995,Frankenthal (Pfalz),Germany,Mannheim,Germany,1
+1995,Frankenthal (Pfalz),Germany,Walhain,Belgium,1
+1995,Frankenthal (Pfalz),Germany,Weisenheim am Sand,Germany,1
+1995,Frankfurt am Main,Germany,Gönnheim,Germany,1
+1995,Frankfurt am Main,Germany,Limburgerhof,Germany,1
+1995,Frankfurt am Main,Germany,Ludwigshafen am Rhein,Germany,1
+1995,Frankfurt am Main,Germany,Mbombela,South Africa,1
+1995,Frankfurt am Main,Germany,Otterstadt,Germany,1
+1995,Franklin,United States,Livingston,United States,1
+1995,Franklin,United States,Macomb,United States,1
+1995,Franklin,United States,Monmouth,United States,1
+1995,Franklin,United States,Nkonkobe,South Africa,1
+1995,Franklin,United States,Oakland,United States,6
+1995,Fraser-Fort George F,Canada,Nkonkobe,South Africa,1
+1995,Fujisawa,Japan,Kawasaki,Japan,2
+1995,Fujisawa,Japan,Se,Brazil,1
+1995,Fujisawa,Japan,Yokohama,Japan,5
+1995,Fußgönheim,Germany,Itaquaquecetuba,Brazil,1
+1995,Fußgönheim,Germany,Kirrweiler (Pfalz),Germany,1
+1995,Fußgönheim,Germany,Ludwigshafen am Rhein,Germany,1
+1995,Fußgönheim,Germany,Neuhofen,Germany,1
+1995,Gent,Belgium,Iguala de la Independencia,Mexico,2
+1995,Gent,Belgium,Zemst,Belgium,4
+1995,Gloucester,United States,Nkonkobe,South Africa,1
+1995,Gloucester,United States,Oakland,United States,1
+1995,Gloucester,United States,Oneida,United States,1
+1995,Guadalupe,Mexico,Monterrey,Mexico,2
+1995,Guadalupe,Mexico,San Pedro Garza García,Mexico,1
+1995,Guang'an,China,Mercer,United States,1
+1995,Guang'an,China,Somerset,United States,1
+1995,Gönnheim,Germany,Limburgerhof,Germany,1
+1995,Gönnheim,Germany,Ludwigshafen am Rhein,Germany,1
+1995,Gönnheim,Germany,Mbombela,South Africa,1
+1995,Gönnheim,Germany,Otterstadt,Germany,1
+1995,Göttingen,Germany,Quedlinburg,Germany,1
+1995,Haifa,Israel,Ninghe,China,1
+1995,Hamburg,Germany,Mirassol,Brazil,1
+1995,Hampshire,United States,Mississauga,Canada,1
+1995,Hampshire,United States,Niterói,Brazil,1
+1995,Hangzhou,China,Los Angeles,United States,2
+1995,Hangzhou,China,Montigny-le-Bretonneux,France,1
+1995,Hangzhou,China,Santa Clara,United States,2
+1995,Hangzhou,China,Sartrouville,France,1
+1995,Harris,United States,Monmouth,United States,2
+1995,Harris,United States,Mumbai,India,1
+1995,Harris,United States,San Pedro Garza García,Mexico,2
+1995,Harris,United States,Shanghai,China,2
+1995,Harris,United States,Washtenaw,United States,2
+1995,Henima,India,Plymouth,United States,1
+1995,Hermosillo,Mexico,Middlesex,United States,4
+1995,Hermosillo,Mexico,Montgomery,United States,1
+1995,Hermosillo,Mexico,Radford,United States,1
+1995,Hidalgo,United States,Reynosa,Mexico,1
+1995,Hillsborough,United States,Santo Amaro,Brazil,2
+1995,Hingoli,India,Sandviken,Sweden,6
+1995,Hingoli,India,Umeå,Sweden,6
+1995,Hirakata,Japan,Sendai,Japan,1
+1995,Hirakata,Japan,Tokushima,Japan,1
+1995,Hirakata,Japan,Tokyo,Japan,1
+1995,Hirakata,Japan,Yokohama,Japan,1
+1995,Hofheim am Taunus,Germany,Mumbai,India,5
+1995,Hofheim am Taunus,Germany,Niedernhausen,Germany,1
+1995,Hofheim am Taunus,Germany,São João d'Aliança,Brazil,1
+1995,Hofheim am Taunus,Germany,Thane,India,1
+1995,Holzgerlingen,Germany,Reutlingen,Germany,1
+1995,Holzgerlingen,Germany,Stuttgart,Germany,1
+1995,Holzgerlingen,Germany,Tübingen,Germany,1
+1995,Holzgerlingen,Germany,Walddorfhäslach,Germany,1
+1995,Huddinge,Sweden,Nässjö,Sweden,1
+1995,Huddinge,Sweden,Stockholm,Sweden,1
+1995,Iguala de la Independencia,Mexico,Zemst,Belgium,1
+1995,Ilha do Governador,Brazil,Jagarepagua,Brazil,1
+1995,Ilha do Governador,Brazil,Mendes,Brazil,1
+1995,Istanbul,Turkey,Larimer,United States,2
+1995,Istanbul,Turkey,Multnomah,United States,1
+1995,Istanbul,Turkey,Rudersdal,Denmark,1
+1995,Istanbul,Turkey,Washington,United States,1
+1995,Itaquaquecetuba,Brazil,Kirrweiler (Pfalz),Germany,1
+1995,Itaquaquecetuba,Brazil,Ludwigshafen am Rhein,Germany,1
+1995,Itaquaquecetuba,Brazil,Neuhofen,Germany,1
+1995,Jacareí,Brazil,São José dos Campos,Brazil,1
+1995,Jagarepagua,Brazil,Mendes,Brazil,1
+1995,Jefferson,United States,Qingdao,China,1
+1995,Juárez,Mexico,Tokyo,Japan,1
+1995,Juárez,Mexico,Wayne,United States,2
+1995,Kawasaki,Japan,Se,Brazil,2
+1995,Kawasaki,Japan,Yokohama,Japan,10
+1995,Kempen,Germany,Krefeld,Germany,2
+1995,Kempen,Germany,Lauro de Freitas,Brazil,1
+1995,Kirrweiler (Pfalz),Germany,Ludwigshafen am Rhein,Germany,1
+1995,Kirrweiler (Pfalz),Germany,Neuhofen,Germany,1
+1995,Knox,United States,Marion,United States,1
+1995,Knox,United States,Monterey,United States,1
+1995,Knox,United States,Se,Brazil,1
+1995,Knox,United States,Umatilla,United States,1
+1995,Krefeld,Germany,Lauro de Freitas,Brazil,2
+1995,Krefeld,Germany,Mülheim an der Ruhr,Germany,1
+1995,Krefeld,Germany,Neuss,Germany,1
+1995,Krefeld,Germany,Shenzhen,China,1
+1995,Königstein im Taunus,Germany,Mumbai,India,4
+1995,Königstein im Taunus,Germany,Sakoli,India,1
+1995,Kösching,Germany,Odenthal,Germany,1
+1995,Kösching,Germany,Pinhalzinho,Brazil,1
+1995,Lafayette,United States,Montgomery,United States,2
+1995,Lafayette,United States,Roorkee,India,1
+1995,Lagny-sur-Marne,France,Shanghai,China,1
+1995,Lake,United States,Mons,Belgium,2
+1995,Lake,United States,Shanghai,China,1
+1995,Lake,United States,Washtenaw,United States,2
+1995,Lake,United States,Zuienkerke,Belgium,2
+1995,Langerwehe,Germany,San Pedro Garza García,Mexico,1
+1995,Leavenworth,United States,Mumbai,India,1
+1995,Leiderdorp,Netherlands,Shenzhen,China,1
+1995,Leiderdorp,Netherlands,Stephens,United States,2
+1995,Leuven,Belgium,Se,Brazil,2
+1995,Leverkusen,Germany,Liederbach am Taunus,Germany,1
+1995,Leverkusen,Germany,Selters (Westerwald),Germany,2
+1995,Leverkusen,Germany,Shanghai,China,2
+1995,Leverkusen,Germany,Vinhedo,Brazil,2
+1995,Liberdade,Brazil,Lincoln,United States,1
+1995,Liederbach am Taunus,Germany,Shanghai,China,2
+1995,Limburgerhof,Germany,Ludwigshafen am Rhein,Germany,1
+1995,Limburgerhof,Germany,Mbombela,South Africa,1
+1995,Limburgerhof,Germany,Otterstadt,Germany,1
+1995,Livingston,United States,Macomb,United States,1
+1995,Livingston,United States,Monmouth,United States,1
+1995,Livingston,United States,Nkonkobe,South Africa,2
+1995,Livingston,United States,Oakland,United States,6
+1995,Livingston,United States,South Oxfordshire,United Kingdom,1
+1995,London,United Kingdom,Santiago,Chile,1
+1995,Lorena,Brazil,Paris,France,1
+1995,Los Angeles,United States,Orange,United States,6
+1995,Los Angeles,United States,Saint Mary's,United States,3
+1995,Los Angeles,United States,Se,Brazil,2
+1995,Los Angeles,United States,Stafford,United States,1
+1995,Los Angeles,United States,Tijuana,Mexico,4
+1995,Los Angeles,United States,Zaragoza,Mexico,1
+1995,Ludwigshafen am Rhein,Germany,Mbombela,South Africa,1
+1995,Ludwigshafen am Rhein,Germany,Neuhofen,Germany,1
+1995,Ludwigshafen am Rhein,Germany,Otterstadt,Germany,1
+1995,Lázaro Cárdenas,Mexico,Melchor Ocampo,Mexico,1
+1995,Lázaro Cárdenas,Mexico,Nextlalpan,Mexico,1
+1995,Macomb,United States,Maricopa,United States,1
+1995,Macomb,United States,Monmouth,United States,1
+1995,Macomb,United States,Nadadores,Mexico,1
+1995,Macomb,United States,Nkonkobe,South Africa,1
+1995,Macomb,United States,Oakland,United States,11
+1995,Mainz,Germany,Mannheim,Germany,1
+1995,Mainz,Germany,Walhain,Belgium,1
+1995,Mainz,Germany,Weisenheim am Sand,Germany,1
+1995,Mannheim,Germany,Villa de Ramos,Mexico,1
+1995,Mannheim,Germany,Walhain,Belgium,1
+1995,Mannheim,Germany,Weisenheim am Sand,Germany,1
+1995,Maricopa,United States,Mumbai,India,3
+1995,Maricopa,United States,Nadadores,Mexico,1
+1995,Maricopa,United States,Oakland,United States,5
+1995,Marion,United States,Monterey,United States,1
+1995,Marion,United States,Se,Brazil,1
+1995,Marion,United States,Umatilla,United States,1
+1995,Marl,Germany,Shanghai,China,1
+1995,Matriz,Brazil,Santa Felicidade,Brazil,1
+1995,Maule,France,Paris,France,2
+1995,Mbombela,South Africa,Otterstadt,Germany,1
+1995,Mecklenburg,United States,São João d'Aliança,Brazil,1
+1995,Medellín,Mexico,Morelia,Mexico,1
+1995,Medellín,Mexico,San Andrés Cholula,Mexico,1
+1995,Medellín,Mexico,San Carlos,Mexico,1
+1995,Melchor Ocampo,Mexico,Nextlalpan,Mexico,1
+1995,Mercer,United States,Monmouth,United States,1
+1995,Mercer,United States,Se,Brazil,2
+1995,Mercer,United States,Somerset,United States,1
+1995,Mercer,United States,Vanderburgh,United States,1
+1995,Mexicali,Mexico,Orange,United States,2
+1995,Middlesex,United States,Montgomery,United States,4
+1995,Middlesex,United States,Radford,United States,4
+1995,Milwaukee,United States,Ozaukee,United States,2
+1995,Mississauga,Canada,Niterói,Brazil,1
+1995,Moema,Brazil,São Bernardo do Campo,Brazil,2
+1995,Monmouth,United States,Nkonkobe,South Africa,1
+1995,Monmouth,United States,Oakland,United States,6
+1995,Monmouth,United States,Shanghai,China,2
+1995,Monmouth,United States,Washtenaw,United States,2
+1995,Mons,Belgium,Zuienkerke,Belgium,2
+1995,Monterey,United States,Se,Brazil,1
+1995,Monterey,United States,Umatilla,United States,1
+1995,Monterrey,Mexico,Naucalpan de Juárez,Mexico,1
+1995,Montgomery,United States,Oberndorf bei Salzburg,Austria,1
+1995,Montgomery,United States,Radford,United States,1
+1995,Montgomery,United States,Roorkee,India,2
+1995,Montigny-le-Bretonneux,France,Sartrouville,France,1
+1995,Morelia,Mexico,Río Blanco,Mexico,1
+1995,Morelia,Mexico,San Andrés Cholula,Mexico,2
+1995,Morelia,Mexico,San Carlos,Mexico,1
+1995,Morelia,Mexico,Valle Hermoso,Mexico,1
+1995,Morumbi,Brazil,Perdizes,Brazil,1
+1995,Multnomah,United States,Washington,United States,1
+1995,Mumbai,India,Niedernhausen,Germany,5
+1995,Mumbai,India,Sakoli,India,4
+1995,Mumbai,India,Thane,India,6
+1995,Mülheim an der Ruhr,Germany,Neuss,Germany,1
+1995,Mülheim an der Ruhr,Germany,Shenzhen,China,1
+1995,Nadadores,Mexico,Oakland,United States,5
+1995,Nanjing,China,Shanghai,China,1
+1995,Neuss,Germany,Shenzhen,China,1
+1995,Nextlalpan,Mexico,Tultitlán,Mexico,3
+1995,Nicolás Romero,Mexico,Tultitlán,Mexico,1
+1995,Niedernhausen,Germany,Thane,India,1
+1995,Niigata,Japan,Orange,United States,2
+1995,Niigata,Japan,Prince George's,United States,1
+1995,Niigata,Japan,Prince William,United States,1
+1995,Niigata,Japan,Worcester,United States,1
+1995,Nkonkobe,South Africa,Oakland,United States,7
+1995,Nkonkobe,South Africa,Oneida,United States,1
+1995,Nkonkobe,South Africa,South Oxfordshire,United Kingdom,1
+1995,Nkonkobe,South Africa,Stratford-on-Avon,United Kingdom,1
+1995,Nkonkobe,South Africa,Tecumseh,Canada,1
+1995,Nkonkobe,South Africa,Tulsa,United States,3
+1995,Nkonkobe,South Africa,Washtenaw,United States,1
+1995,Nkonkobe,South Africa,Wayne,United States,1
+1995,Nkonkobe,South Africa,Wiesbaden,Germany,1
+1995,Norfolk,United States,Trichur,India,1
+1995,Nova Almeida,Brazil,Saint-Sulpice,Switzerland,1
+1995,Nässjö,Sweden,Stockholm,Sweden,1
+1995,Oakland,United States,Oneida,United States,1
+1995,Oakland,United States,Se,Brazil,2
+1995,Odenthal,Germany,Pinhalzinho,Brazil,1
+1995,Orange,United States,Prince George's,United States,2
+1995,Orange,United States,Prince William,United States,2
+1995,Orange,United States,Rockland,United States,2
+1995,Orange,United States,Se,Brazil,2
+1995,Orange,United States,Shanghai,China,2
+1995,Orange,United States,Tijuana,Mexico,4
+1995,Orange,United States,Worcester,United States,2
+1995,Orbe,Switzerland,Vufflens-la-Ville,Switzerland,2
+1995,Otsego,United States,Shanghai,China,2
+1995,Ouachita,United States,Rockland,United States,2
+1995,Ouachita,United States,Shanghai,China,2
+1995,Philadelphia,United States,Xi'an,China,5
+1995,Pima,United States,Shanghai,China,1
+1995,Pinheiral,Brazil,Volta Redonda,Brazil,3
+1995,Prague,Czech Republic,Tompkins,United States,1
+1995,Presidente Prudente,Brazil,São José dos Campos,Brazil,2
+1995,Prince George's,United States,Prince William,United States,1
+1995,Prince George's,United States,Santiago,Chile,1
+1995,Prince George's,United States,Worcester,United States,1
+1995,Prince William,United States,Worcester,United States,1
+1995,Requinao,Chile,Vina del Mar,Chile,1
+1995,Reutlingen,Germany,Stuttgart,Germany,1
+1995,Reutlingen,Germany,Tübingen,Germany,1
+1995,Reutlingen,Germany,Walddorfhäslach,Germany,1
+1995,Ribeirao Preto,Brazil,Sertaozinho,Brazil,12
+1995,Rockingham,United States,Thanesar,India,4
+1995,Rockland,United States,Shanghai,China,2
+1995,Río Blanco,Mexico,San Andrés Cholula,Mexico,1
+1995,Río Blanco,Mexico,Valle Hermoso,Mexico,1
+1995,Sagamihara,Japan,Yokohama,Japan,1
+1995,Saginaw,United States,Tarrant,United States,1
+1995,Saint Mary's,United States,Stafford,United States,3
+1995,Saint Mary's,United States,Zaragoza,Mexico,3
+1995,San Andrés Cholula,Mexico,San Carlos,Mexico,1
+1995,San Andrés Cholula,Mexico,Valle Hermoso,Mexico,1
+1995,San Jode de Maipo,Chile,Santa Cecília,Brazil,3
+1995,San Pedro Garza García,Mexico,Saratoga,United States,2
+1995,San Pedro Garza García,Mexico,Schenectady,United States,2
+1995,Sandviken,Sweden,Umeå,Sweden,1
+1995,Sanming,China,Santa Clara,United States,6
+1995,Santiago,Chile,Vina del Mar,Chile,3
+1995,Saratoga,United States,Schenectady,United States,2
+1995,Se,Brazil,Umatilla,United States,1
+1995,Se,Brazil,Vanderburgh,United States,2
+1995,Se,Brazil,Yokohama,Japan,5
+1995,Selters (Westerwald),Germany,Vinhedo,Brazil,2
+1995,Sendai,Japan,Tokushima,Japan,1
+1995,Sendai,Japan,Tokyo,Japan,1
+1995,Sendai,Japan,Yokohama,Japan,1
+1995,Seoul,South Korea,Ulsan,China,1
+1995,Shanghai,China,Speyer,Germany,1
+1995,Shanghai,China,Washtenaw,United States,4
+1995,Shanghai,China,Wissen,Germany,1
+1995,Shenzhen,China,Stephens,United States,2
+1995,Speyer,Germany,Wissen,Germany,1
+1995,Stafford,United States,Zaragoza,Mexico,1
+1995,Stratford-on-Avon,United Kingdom,Wayne,United States,1
+1995,Stuttgart,Germany,Tübingen,Germany,1
+1995,Stuttgart,Germany,Walddorfhäslach,Germany,1
+1995,Stuttgart,Germany,Wuhan,China,1
+1995,Tokushima,Japan,Tokyo,Japan,1
+1995,Tokushima,Japan,Yokohama,Japan,1
+1995,Tokyo,Japan,Yokohama,Japan,1
+1995,Toronto,Canada,Wuhan,China,1
+1995,Troup,United States,Wuhan,China,1
+1995,Tübingen,Germany,Walddorfhäslach,Germany,1
+1995,Walhain,Belgium,Weisenheim am Sand,Germany,1
+1995,Washtenaw,United States,Wiesbaden,Germany,1

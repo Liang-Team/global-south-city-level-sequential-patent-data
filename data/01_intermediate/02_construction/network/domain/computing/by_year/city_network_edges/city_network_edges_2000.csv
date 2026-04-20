@@ -1,0 +1,351 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+2000,Ada,US,United States,Guadalajara,MX,Mexico,3
+2000,Ada,US,United States,Mobile,US,United States,1
+2000,Ahmadabad,IN,India,Delhi,IN,India,1
+2000,Ahmadabad,IN,India,Ghaziabad,IN,India,1
+2000,Alameda,US,United States,Alipur,IN,India,3
+2000,Alameda,US,United States,Bangalore,IN,India,4
+2000,Alameda,US,United States,DeKalb,US,United States,1
+2000,Alameda,US,United States,Delhi,IN,India,3
+2000,Alameda,US,United States,Johnson,US,United States,3
+2000,Alameda,US,United States,Middlesex,US,United States,3
+2000,Alameda,US,United States,Montgomery,US,United States,3
+2000,Alameda,US,United States,Pune,IN,India,4
+2000,Alameda,US,United States,San Mateo,US,United States,8
+2000,Alameda,US,United States,Santa Clara,US,United States,26
+2000,Alameda,US,United States,Zengcheng,CN,China,1
+2000,Alameda,US,United States,Zhanjiang,CN,China,1
+2000,Alipur,IN,India,Delhi,IN,India,4
+2000,Alipur,IN,India,Haora,IN,India,6
+2000,Alipur,IN,India,Johnson,US,United States,1
+2000,Alipur,IN,India,Maricopa,US,United States,10
+2000,Alipur,IN,India,Middlesex,US,United States,1
+2000,Alipur,IN,India,Montgomery,US,United States,1
+2000,Alipur,IN,India,San Mateo,US,United States,2
+2000,Alipur,IN,India,Santa Clara,US,United States,6
+2000,Allegheny,US,United States,Beijing,CN,China,5
+2000,Arlington,US,United States,Beijing,CN,China,2
+2000,Auckland,NZ,New Zealand,Se,BR,Brazil,2
+2000,Aurora,CA,Canada,Caledon,CA,Canada,1
+2000,Aurora,CA,Canada,Nkonkobe,ZA,South Africa,1
+2000,Aurora,CA,Canada,Ward,US,United States,1
+2000,Bangalore,IN,India,Cobb,US,United States,1
+2000,Bangalore,IN,India,Cumberland,US,United States,8
+2000,Bangalore,IN,India,Delhi,IN,India,4
+2000,Bangalore,IN,India,Durham,US,United States,1
+2000,Bangalore,IN,India,Hartford,US,United States,15
+2000,Bangalore,IN,India,Havant,GB,United Kingdom,2
+2000,Bangalore,IN,India,Kakinada,IN,India,3
+2000,Bangalore,IN,India,Lafayette,US,United States,5
+2000,Bangalore,IN,India,Middlesex,US,United States,2
+2000,Bangalore,IN,India,Monmouth,US,United States,1
+2000,Bangalore,IN,India,Montgomery,US,United States,5
+2000,Bangalore,IN,India,Oldham,US,United States,5
+2000,Bangalore,IN,India,Pune,IN,India,3
+2000,Bangalore,IN,India,Ranchi,IN,India,2
+2000,Bangalore,IN,India,San Diego,US,United States,5
+2000,Bangalore,IN,India,San Mateo,US,United States,1
+2000,Bangalore,IN,India,Santa Clara,US,United States,45
+2000,Bangalore,IN,India,Santa Cruz,US,United States,1
+2000,Bangalore,IN,India,Somerset,US,United States,1
+2000,Bangalore,IN,India,Stevens,US,United States,2
+2000,Bangalore,IN,India,Suffolk,US,United States,5
+2000,Bangalore,IN,India,Sullivan,US,United States,5
+2000,Bangalore,IN,India,Travis,US,United States,2
+2000,Bangalore,IN,India,Vellore,IN,India,1
+2000,Bangalore,IN,India,Warren,US,United States,2
+2000,Barasat,IN,India,Kay,US,United States,1
+2000,Barasat,IN,India,Oslo,NO,Norway,3
+2000,Barnstable,US,United States,Harrison,US,United States,2
+2000,Barnstable,US,United States,Istanbul,TR,Turkey,2
+2000,Barnstable,US,United States,Monmouth,US,United States,2
+2000,Barnstable,US,United States,Union,US,United States,2
+2000,Beijing,CN,China,Burnaby,CA,Canada,2
+2000,Beijing,CN,China,El Paso,US,United States,1
+2000,Beijing,CN,China,Fairfield,US,United States,1
+2000,Beijing,CN,China,Hachiōji,JP,Japan,1
+2000,Beijing,CN,China,Hefei,CN,China,2
+2000,Beijing,CN,China,Helsinki,FI,Finland,1
+2000,Beijing,CN,China,Hidaka,JP,Japan,1
+2000,Beijing,CN,China,Higashiyamato,JP,Japan,1
+2000,Beijing,CN,China,Hillsborough,US,United States,3
+2000,Beijing,CN,China,Jinhua,CN,China,2
+2000,Beijing,CN,China,King,US,United States,42
+2000,Beijing,CN,China,Maricopa,US,United States,1
+2000,Beijing,CN,China,Mercer,US,United States,6
+2000,Beijing,CN,China,Ottawa,CA,Canada,6
+2000,Beijing,CN,China,San Diego,US,United States,4
+2000,Beijing,CN,China,San Mateo,US,United States,4
+2000,Beijing,CN,China,Santa Clara,US,United States,49
+2000,Beijing,CN,China,Shanghai,CN,China,2
+2000,Beijing,CN,China,Shenzhen,CN,China,1
+2000,Beijing,CN,China,Washington,US,United States,1
+2000,Beijing,CN,China,Westchester,US,United States,6
+2000,Beijing,CN,China,Xinmin,CN,China,6
+2000,Beijing,CN,China,Yichun,CN,China,1
+2000,Bergen,US,United States,Delhi,IN,India,1
+2000,Bergen,US,United States,Fairfield,US,United States,1
+2000,Bexar,US,United States,Boulder,US,United States,1
+2000,Bexar,US,United States,Comal,US,United States,1
+2000,Bexar,US,United States,Cook,US,United States,1
+2000,Bexar,US,United States,Dupage,US,United States,2
+2000,Bexar,US,United States,Lake,US,United States,2
+2000,Bexar,US,United States,Riverside,US,United States,1
+2000,Bexar,US,United States,Saint Louis,US,United States,1
+2000,Bexar,US,United States,Shanghai,CN,China,1
+2000,Bexar,US,United States,Travis,US,United States,4
+2000,Bexar,US,United States,Wake,US,United States,1
+2000,Bhabua,IN,India,Budapesti,HU,Hungary,1
+2000,Bhabua,IN,India,Härryda,SE,Sweden,2
+2000,Bhabua,IN,India,Nürnberg,DE,Germany,1
+2000,Bhabua,IN,India,Stockholm,SE,Sweden,1
+2000,Boulder,US,United States,Comal,US,United States,1
+2000,Boulder,US,United States,Cook,US,United States,1
+2000,Boulder,US,United States,Dupage,US,United States,2
+2000,Boulder,US,United States,Lake,US,United States,2
+2000,Boulder,US,United States,Riverside,US,United States,1
+2000,Boulder,US,United States,Saint Louis,US,United States,1
+2000,Boulder,US,United States,Shanghai,CN,China,1
+2000,Boulder,US,United States,Travis,US,United States,4
+2000,Boulder,US,United States,Wake,US,United States,1
+2000,Bremen,DE,Germany,Shenzhen,CN,China,3
+2000,Budapesti,HU,Hungary,Härryda,SE,Sweden,2
+2000,Budapesti,HU,Hungary,Nürnberg,DE,Germany,1
+2000,Budapesti,HU,Hungary,Stockholm,SE,Sweden,1
+2000,Caledon,CA,Canada,Nkonkobe,ZA,South Africa,1
+2000,Caledon,CA,Canada,Ward,US,United States,1
+2000,Campinas,BR,Brazil,São José dos Campos,BR,Brazil,3
+2000,Chotila,IN,India,Delhi,IN,India,5
+2000,Chotila,IN,India,Mumbai,IN,India,1
+2000,City of Johannesburg,ZA,South Africa,Richmond,US,United States,3
+2000,City of Tshwane,ZA,South Africa,Whitchurch-Stouffville,CA,Canada,1
+2000,Cobb,US,United States,Durham,US,United States,1
+2000,Cobb,US,United States,Santa Clara,US,United States,2
+2000,Cobb,US,United States,Santa Cruz,US,United States,1
+2000,Collin,US,United States,Dallas,US,United States,7
+2000,Collin,US,United States,Egmore Nungabakkam,IN,India,7
+2000,Collin,US,United States,Williamson,US,United States,7
+2000,Comal,US,United States,Cook,US,United States,1
+2000,Comal,US,United States,Dupage,US,United States,2
+2000,Comal,US,United States,Lake,US,United States,2
+2000,Comal,US,United States,Riverside,US,United States,1
+2000,Comal,US,United States,Saint Louis,US,United States,1
+2000,Comal,US,United States,Shanghai,CN,China,1
+2000,Comal,US,United States,Travis,US,United States,4
+2000,Comal,US,United States,Wake,US,United States,1
+2000,Contra Costa,US,United States,San Mateo,US,United States,1
+2000,Contra Costa,US,United States,Xingtai,CN,China,1
+2000,Cook,US,United States,Delhi,IN,India,2
+2000,Cook,US,United States,Dupage,US,United States,2
+2000,Cook,US,United States,Lake,US,United States,2
+2000,Cook,US,United States,Riverside,US,United States,1
+2000,Cook,US,United States,Saint Louis,US,United States,1
+2000,Cook,US,United States,Shanghai,CN,China,1
+2000,Cook,US,United States,Travis,US,United States,4
+2000,Cook,US,United States,Wake,US,United States,1
+2000,Dadri,IN,India,Delhi,IN,India,4
+2000,Dadri,IN,India,Jamnagar,IN,India,2
+2000,Dallas,US,United States,Egmore Nungabakkam,IN,India,1
+2000,Dallas,US,United States,Williamson,US,United States,1
+2000,DeKalb,US,United States,San Mateo,US,United States,1
+2000,DeKalb,US,United States,Zengcheng,CN,China,1
+2000,Delhi,IN,India,Dutchess,US,United States,2
+2000,Delhi,IN,India,Fairfield,US,United States,1
+2000,Delhi,IN,India,Gadarwara,IN,India,3
+2000,Delhi,IN,India,Ghaziabad,IN,India,4
+2000,Delhi,IN,India,Haralson,US,United States,3
+2000,Delhi,IN,India,Jaipur,IN,India,1
+2000,Delhi,IN,India,Jamnagar,IN,India,2
+2000,Delhi,IN,India,Johnson,US,United States,1
+2000,Delhi,IN,India,Loudoun,US,United States,2
+2000,Delhi,IN,India,Lucknow,IN,India,5
+2000,Delhi,IN,India,Middlesex,US,United States,1
+2000,Delhi,IN,India,Monterey,US,United States,6
+2000,Delhi,IN,India,Montgomery,US,United States,3
+2000,Delhi,IN,India,Mumbai,IN,India,8
+2000,Delhi,IN,India,New York,US,United States,2
+2000,Delhi,IN,India,Orange,US,United States,24
+2000,Delhi,IN,India,San Diego,US,United States,2
+2000,Delhi,IN,India,San Mateo,US,United States,2
+2000,Delhi,IN,India,Santa Clara,US,United States,9
+2000,Delhi,IN,India,Santa Cruz,US,United States,6
+2000,Delhi,IN,India,Washington,US,United States,3
+2000,Delhi,IN,India,Westchester,US,United States,29
+2000,Distrito Federal,MX,Mexico,Westchester,US,United States,1
+2000,Dongguan,CN,China,Fuzhou,CN,China,1
+2000,Dongguan,CN,China,Orange,US,United States,3
+2000,Dupage,US,United States,Lake,US,United States,4
+2000,Dupage,US,United States,Riverside,US,United States,2
+2000,Dupage,US,United States,Saint Louis,US,United States,2
+2000,Dupage,US,United States,Shanghai,CN,China,2
+2000,Dupage,US,United States,Travis,US,United States,8
+2000,Dupage,US,United States,Wake,US,United States,2
+2000,Durham,US,United States,Santa Clara,US,United States,2
+2000,Durham,US,United States,Santa Cruz,US,United States,1
+2000,Dutchess,US,United States,New York,US,United States,1
+2000,Dutchess,US,United States,Westchester,US,United States,4
+2000,Egmore Nungabakkam,IN,India,Williamson,US,United States,1
+2000,El Paso,US,United States,Maricopa,US,United States,1
+2000,Espoo,FI,Finland,Qingdao,CN,China,1
+2000,Espoo,FI,Finland,Shanghai,CN,China,1
+2000,Espoo,FI,Finland,Shenzhen,CN,China,1
+2000,Fairfield,US,United States,Mumbai,IN,India,2
+2000,Fort Bend,US,United States,Pune,IN,India,1
+2000,Fort Tondiarpet,IN,India,San Mateo,US,United States,3
+2000,Fort Tondiarpet,IN,India,Santa Clara,US,United States,4
+2000,Gadarwara,IN,India,Mumbai,IN,India,1
+2000,Ghaziabad,IN,India,Jaipur,IN,India,1
+2000,Guadalajara,MX,Mexico,Mobile,US,United States,1
+2000,Guilin,CN,China,Pertteli,FI,Finland,1
+2000,Gurgaon,IN,India,Hattingen,DE,Germany,1
+2000,Gurgaon,IN,India,Vogtei,DE,Germany,1
+2000,HaZafon,IL,Israel,Lucknow,IN,India,1
+2000,HaZafon,IL,Israel,Morris,US,United States,1
+2000,Hachiōji,JP,Japan,King,US,United States,4
+2000,Haifa,IL,Israel,Lucknow,IN,India,1
+2000,Haifa,IL,Israel,Sacramento,US,United States,1
+2000,Haifa,IL,Israel,Washington,US,United States,1
+2000,Haora,IN,India,Maricopa,US,United States,2
+2000,Haralson,US,United States,Washington,US,United States,1
+2000,Haralson,US,United States,Westchester,US,United States,3
+2000,Harrison,US,United States,Istanbul,TR,Turkey,1
+2000,Harrison,US,United States,Monmouth,US,United States,1
+2000,Harrison,US,United States,Union,US,United States,1
+2000,Hartford,US,United States,Lafayette,US,United States,3
+2000,Hartford,US,United States,Montgomery,US,United States,3
+2000,Hartford,US,United States,Oldham,US,United States,3
+2000,Hartford,US,United States,Suffolk,US,United States,3
+2000,Hartford,US,United States,Sullivan,US,United States,3
+2000,Hatay Merkezi,TR,Turkey,Tampere,FI,Finland,4
+2000,Hattingen,DE,Germany,Vogtei,DE,Germany,1
+2000,Headingley,CA,Canada,Nuevo Laredo,MX,Mexico,1
+2000,Headingley,CA,Canada,Ryde,AU,Australia,1
+2000,Headingley,CA,Canada,Winnipeg,CA,Canada,1
+2000,Hefei,CN,China,Mercer,US,United States,1
+2000,Hidaka,JP,Japan,Higashiyamato,JP,Japan,1
+2000,Hillsborough,US,United States,King,US,United States,1
+2000,Hohen Neuendorf,DE,Germany,Shenzhen,CN,China,1
+2000,Hyderabad,IN,India,King,US,United States,4
+2000,Hyderabad,IN,India,Maricopa,US,United States,1
+2000,Hyderabad,IN,India,Medinipur,IN,India,1
+2000,Härryda,SE,Sweden,Nürnberg,DE,Germany,2
+2000,Härryda,SE,Sweden,Stockholm,SE,Sweden,2
+2000,Istanbul,TR,Turkey,Monmouth,US,United States,1
+2000,Istanbul,TR,Turkey,Union,US,United States,1
+2000,Johnson,US,United States,Middlesex,US,United States,1
+2000,Johnson,US,United States,Montgomery,US,United States,1
+2000,Johnson,US,United States,San Mateo,US,United States,2
+2000,Johnson,US,United States,Santa Clara,US,United States,6
+2000,Kakinada,IN,India,San Mateo,US,United States,3
+2000,Kakinada,IN,India,Santa Clara,US,United States,1
+2000,Kay,US,United States,Oslo,NO,Norway,3
+2000,King,US,United States,San Mateo,US,United States,1
+2000,King,US,United States,Santa Clara,US,United States,7
+2000,King,US,United States,Xinmin,CN,China,2
+2000,Lafayette,US,United States,Montgomery,US,United States,1
+2000,Lafayette,US,United States,Oldham,US,United States,1
+2000,Lafayette,US,United States,Suffolk,US,United States,1
+2000,Lafayette,US,United States,Sullivan,US,United States,1
+2000,Lake,US,United States,Riverside,US,United States,2
+2000,Lake,US,United States,Saint Louis,US,United States,2
+2000,Lake,US,United States,Shanghai,CN,China,2
+2000,Lake,US,United States,Travis,US,United States,8
+2000,Lake,US,United States,Wake,US,United States,2
+2000,Los Angeles,US,United States,Macomb,US,United States,1
+2000,Los Angeles,US,United States,Marshall,US,United States,1
+2000,Los Angeles,US,United States,Nanjing,CN,China,4
+2000,Los Angeles,US,United States,Nkonkobe,ZA,South Africa,2
+2000,Los Angeles,US,United States,Oakland,US,United States,1
+2000,Los Angeles,US,United States,Saint Clair,US,United States,1
+2000,Los Angeles,US,United States,Wayne,US,United States,1
+2000,Loudoun,US,United States,Montgomery,US,United States,1
+2000,Loudoun,US,United States,San Diego,US,United States,1
+2000,Lucknow,IN,India,Morris,US,United States,1
+2000,Lucknow,IN,India,Sacramento,US,United States,1
+2000,Lucknow,IN,India,Washington,US,United States,1
+2000,Macomb,US,United States,Marshall,US,United States,1
+2000,Macomb,US,United States,Nkonkobe,ZA,South Africa,2
+2000,Macomb,US,United States,Oakland,US,United States,1
+2000,Macomb,US,United States,Saint Clair,US,United States,1
+2000,Macomb,US,United States,Wayne,US,United States,1
+2000,Malmö,SE,Sweden,San Diego,US,United States,1
+2000,Malmö,SE,Sweden,Shanghai,CN,China,5
+2000,Maricopa,US,United States,Medinipur,IN,India,1
+2000,Marshall,US,United States,Nkonkobe,ZA,South Africa,2
+2000,Marshall,US,United States,Oakland,US,United States,1
+2000,Marshall,US,United States,Saint Clair,US,United States,1
+2000,Marshall,US,United States,Wayne,US,United States,1
+2000,Matriz,BR,Brazil,Ventura,US,United States,6
+2000,Middlesex,US,United States,Monmouth,US,United States,1
+2000,Middlesex,US,United States,Montgomery,US,United States,1
+2000,Middlesex,US,United States,San Mateo,US,United States,2
+2000,Middlesex,US,United States,Santa Clara,US,United States,6
+2000,Middlesex,US,United States,Shanghai,CN,China,4
+2000,Middlesex,US,United States,Somerset,US,United States,1
+2000,Middlesex,US,United States,Stevens,US,United States,2
+2000,Middlesex,US,United States,Warren,US,United States,2
+2000,Monmouth,US,United States,Somerset,US,United States,1
+2000,Monmouth,US,United States,Union,US,United States,1
+2000,Monroe,US,United States,San Bernardino,US,United States,4
+2000,Monroe,US,United States,Shanghai,CN,China,4
+2000,Monterey,US,United States,Orange,US,United States,6
+2000,Monterey,US,United States,Santa Cruz,US,United States,2
+2000,Montgomery,US,United States,Oldham,US,United States,1
+2000,Montgomery,US,United States,San Diego,US,United States,1
+2000,Montgomery,US,United States,San Mateo,US,United States,2
+2000,Montgomery,US,United States,Santa Clara,US,United States,6
+2000,Montgomery,US,United States,Suffolk,US,United States,1
+2000,Montgomery,US,United States,Sullivan,US,United States,1
+2000,Mylapore Tiruvallikk,IN,India,San Mateo,US,United States,1
+2000,Mylapore Tiruvallikk,IN,India,Santa Clara,US,United States,1
+2000,Namhae,KR,South Korea,Suwon,KR,South Korea,1
+2000,Namhae,KR,South Korea,Tumen,CN,China,1
+2000,Nassau,US,United States,Nkonkobe,ZA,South Africa,1
+2000,New York,US,United States,Westchester,US,United States,4
+2000,Nkonkobe,ZA,South Africa,Oakland,US,United States,6
+2000,Nkonkobe,ZA,South Africa,Saint Clair,US,United States,2
+2000,Nkonkobe,ZA,South Africa,Tecumseh,CA,Canada,1
+2000,Nkonkobe,ZA,South Africa,Ward,US,United States,1
+2000,Nkonkobe,ZA,South Africa,Washtenaw,US,United States,2
+2000,Nkonkobe,ZA,South Africa,Wayne,US,United States,4
+2000,Nuevo Laredo,MX,Mexico,Ryde,AU,Australia,1
+2000,Nuevo Laredo,MX,Mexico,Winnipeg,CA,Canada,1
+2000,Nürnberg,DE,Germany,Stockholm,SE,Sweden,1
+2000,Oakland,US,United States,Saint Clair,US,United States,1
+2000,Oakland,US,United States,Tecumseh,CA,Canada,1
+2000,Oakland,US,United States,Wayne,US,United States,1
+2000,Oldham,US,United States,Suffolk,US,United States,1
+2000,Oldham,US,United States,Sullivan,US,United States,1
+2000,Orange,US,United States,Santa Cruz,US,United States,6
+2000,Oulu,FI,Finland,Shanghai,CN,China,1
+2000,Pune,IN,India,Santa Clara,US,United States,8
+2000,Qingdao,CN,China,Shanghai,CN,China,1
+2000,Riverside,US,United States,Saint Louis,US,United States,1
+2000,Riverside,US,United States,Shanghai,CN,China,1
+2000,Riverside,US,United States,Travis,US,United States,4
+2000,Riverside,US,United States,Wake,US,United States,1
+2000,Ryde,AU,Australia,Winnipeg,CA,Canada,1
+2000,Sacramento,US,United States,Washington,US,United States,1
+2000,Saint Clair,US,United States,Wayne,US,United States,1
+2000,Saint Louis,US,United States,Shanghai,CN,China,1
+2000,Saint Louis,US,United States,Travis,US,United States,4
+2000,Saint Louis,US,United States,Wake,US,United States,1
+2000,San Bernardino,US,United States,Shanghai,CN,China,1
+2000,San Diego,US,United States,Santa Clara,US,United States,5
+2000,San Diego,US,United States,Shanghai,CN,China,5
+2000,San Diego,US,United States,Tijuana,MX,Mexico,3
+2000,San Mateo,US,United States,Santa Clara,US,United States,17
+2000,San Mateo,US,United States,Xingtai,CN,China,1
+2000,San Mateo,US,United States,Xinmin,CN,China,1
+2000,San Mateo,US,United States,Zengcheng,CN,China,1
+2000,Santa Clara,US,United States,Santa Cruz,US,United States,2
+2000,Santa Clara,US,United States,Westchester,US,United States,2
+2000,Santa Clara,US,United States,Zhanjiang,CN,China,1
+2000,Shanghai,CN,China,Travis,US,United States,4
+2000,Shanghai,CN,China,Wake,US,United States,1
+2000,Stevens,US,United States,Warren,US,United States,4
+2000,Suffolk,US,United States,Sullivan,US,United States,1
+2000,Suwon,KR,South Korea,Tumen,CN,China,1
+2000,Travis,US,United States,Wake,US,United States,4
+2000,Washington,US,United States,Westchester,US,United States,3
+2000,Washtenaw,US,United States,Wayne,US,United States,1

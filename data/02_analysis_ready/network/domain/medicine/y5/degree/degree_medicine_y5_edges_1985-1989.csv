@@ -1,0 +1,132 @@
+city_1,country_1,city_2,country_2,weight,period
+Aesch,Switzerland,Alipur,India,1,1985-1989
+Alachua,United States,Ambad,India,3,1985-1989
+Alachua,United States,Beijing,China,1,1985-1989
+Alachua,United States,Broward,United States,1,1985-1989
+Alachua,United States,Fairfield,United States,2,1985-1989
+Alachua,United States,Ghatanji,India,1,1985-1989
+Alachua,United States,Los Angeles,United States,7,1985-1989
+Alachua,United States,Middlesex,United States,5,1985-1989
+Alachua,United States,Saint Louis,United States,3,1985-1989
+Alachua,United States,Sheridan,United States,3,1985-1989
+Alachua,United States,Thane,India,1,1985-1989
+Alling,Germany,Gauting,Germany,1,1985-1989
+Alling,Germany,Mazatlán,Mexico,1,1985-1989
+Alling,Germany,München,Germany,1,1985-1989
+Alling,Germany,New York,United States,1,1985-1989
+Ambad,India,Los Angeles,United States,1,1985-1989
+Ambad,India,Middlesex,United States,1,1985-1989
+Ambad,India,Saint Louis,United States,1,1985-1989
+Ambad,India,Sheridan,United States,1,1985-1989
+Atizapán de Zaragoza,Mexico,Distrito Federal,Mexico,1,1985-1989
+Auzeville-Tolosane,France,Jaboatão dos Guararapes,Brazil,2,1985-1989
+Auzeville-Tolosane,France,Toulouse,France,2,1985-1989
+Bangalore,India,Perambur Purasavakam,India,3,1985-1989
+Barao de Geraldo,Brazil,Birigui,Brazil,1,1985-1989
+Beijing,China,Broward,United States,1,1985-1989
+Beijing,China,Hennepin,United States,1,1985-1989
+Beijing,China,Linfen,China,3,1985-1989
+Beijing,China,Shenzhen,China,3,1985-1989
+Beijing,China,Tianjin,China,6,1985-1989
+Beijing,China,Westchester,United States,1,1985-1989
+Beijing,China,Yuncheng,China,21,1985-1989
+Berlin,Germany,Cuernavaca,Mexico,2,1985-1989
+Bernalillo,United States,Shanghai,China,2,1985-1989
+Bhiwandi,India,Bombay,India,1,1985-1989
+Bhiwandi,India,Mumbai,India,2,1985-1989
+Bombay,India,Frankfurt am Main,Germany,1,1985-1989
+Bombay,India,Idstein,Germany,1,1985-1989
+Bombay,India,Kriftel,Germany,1,1985-1989
+Bombay,India,Königstein,Germany,1,1985-1989
+Bombay,India,Langenwetzendorf,Germany,1,1985-1989
+Bombay,India,Mumbai,India,16,1985-1989
+Brisbane,Australia,City of Johannesburg,South Africa,1,1985-1989
+Budapesti,Hungary,Gyöngyös,Hungary,4,1985-1989
+Budapesti,Hungary,Kolkata,India,4,1985-1989
+Buffalo City,South Africa,City of Cape Town,South Africa,1,1985-1989
+Comondú,Mexico,Winnebago,United States,2,1985-1989
+Cuernavaca,Mexico,Johnson,United States,2,1985-1989
+Dallas,United States,Hyderabad,India,4,1985-1989
+Dallas,United States,Travis,United States,8,1985-1989
+Distrito Federal,Mexico,Guadalajara,Mexico,1,1985-1989
+Distrito Federal,Mexico,Ikeda,Japan,1,1985-1989
+Distrito Federal,Mexico,Juárez,Mexico,1,1985-1989
+Distrito Federal,Mexico,Kyoto,Japan,1,1985-1989
+Distrito Federal,Mexico,Madrid,Spain,2,1985-1989
+Distrito Federal,Mexico,Mont-Royal,Canada,1,1985-1989
+Distrito Federal,Mexico,New London,United States,1,1985-1989
+Distrito Federal,Mexico,Santa Clara,United States,1,1985-1989
+Distrito Federal,Mexico,Suita,Japan,1,1985-1989
+Ethekwini,South Africa,Weidenbach,Germany,6,1985-1989
+Fairfield,United States,Ghatanji,India,1,1985-1989
+Fairfield,United States,Los Angeles,United States,4,1985-1989
+Fairfield,United States,Middlesex,United States,2,1985-1989
+Fairfield,United States,Thane,India,1,1985-1989
+Frankfurt am Main,Germany,Happurg,Germany,1,1985-1989
+Frankfurt am Main,Germany,Idstein,Germany,1,1985-1989
+Frankfurt am Main,Germany,Kelkheim (Taunus),Germany,1,1985-1989
+Frankfurt am Main,Germany,Kriftel,Germany,1,1985-1989
+Frankfurt am Main,Germany,Königstein,Germany,2,1985-1989
+Frankfurt am Main,Germany,Langenwetzendorf,Germany,1,1985-1989
+Frankfurt am Main,Germany,Mumbai,India,8,1985-1989
+Gauting,Germany,Mazatlán,Mexico,1,1985-1989
+Gauting,Germany,München,Germany,1,1985-1989
+Gauting,Germany,New York,United States,1,1985-1989
+Ghatanji,India,Los Angeles,United States,2,1985-1989
+Ghatanji,India,Middlesex,United States,1,1985-1989
+Guangzhou,China,Los Angeles,United States,1,1985-1989
+Gyöngyös,Hungary,Kolkata,India,1,1985-1989
+Happurg,Germany,Idstein,Germany,1,1985-1989
+Happurg,Germany,Kelkheim (Taunus),Germany,1,1985-1989
+Happurg,Germany,Königstein,Germany,1,1985-1989
+Happurg,Germany,Mumbai,India,5,1985-1989
+Hyderabad,India,Travis,United States,4,1985-1989
+Idstein,Germany,Kelkheim (Taunus),Germany,1,1985-1989
+Idstein,Germany,Königstein,Germany,1,1985-1989
+Idstein,Germany,Mumbai,India,8,1985-1989
+Ikeda,Japan,Kyoto,Japan,1,1985-1989
+Ikeda,Japan,Suita,Japan,1,1985-1989
+Istanbul,Turkey,London,United Kingdom,2,1985-1989
+Jaboatão dos Guararapes,Brazil,Toulouse,France,2,1985-1989
+Juárez,Mexico,Mont-Royal,Canada,1,1985-1989
+Kelkheim (Taunus),Germany,Königstein,Germany,1,1985-1989
+Kelkheim (Taunus),Germany,Mumbai,India,5,1985-1989
+Kriftel,Germany,Königstein,Germany,1,1985-1989
+Kriftel,Germany,Langenwetzendorf,Germany,1,1985-1989
+Kriftel,Germany,Mumbai,India,3,1985-1989
+Kyoto,Japan,Suita,Japan,1,1985-1989
+Königstein,Germany,Langenwetzendorf,Germany,1,1985-1989
+Königstein,Germany,Mumbai,India,13,1985-1989
+Königstein,Germany,Thane,India,1,1985-1989
+Lafayette,United States,New London,United States,1,1985-1989
+Lafayette,United States,Thane,India,1,1985-1989
+Langenwetzendorf,Germany,Mumbai,India,3,1985-1989
+Linfen,China,Shenzhen,China,1,1985-1989
+Linfen,China,Tianjin,China,2,1985-1989
+Linfen,China,Yuncheng,China,7,1985-1989
+Los Angeles,United States,Middlesex,United States,5,1985-1989
+Los Angeles,United States,Saint Louis,United States,1,1985-1989
+Los Angeles,United States,Sheridan,United States,1,1985-1989
+Los Angeles,United States,Thane,India,2,1985-1989
+Mazatlán,Mexico,München,Germany,1,1985-1989
+Mazatlán,Mexico,New York,United States,1,1985-1989
+Medinipur,India,Peoria,United States,1,1985-1989
+Medinipur,India,Tazewell,United States,1,1985-1989
+Middlesex,United States,Saint Louis,United States,1,1985-1989
+Middlesex,United States,Sheridan,United States,1,1985-1989
+Middlesex,United States,Thane,India,1,1985-1989
+Mumbai,India,Thane,India,3,1985-1989
+München,Germany,New York,United States,1,1985-1989
+New London,United States,Thane,India,1,1985-1989
+New York,United States,Santiago,Chile,1,1985-1989
+Nkonkobe,South Africa,Windsor,Canada,1,1985-1989
+Orleans,United States,Shanghai,China,2,1985-1989
+Orleans,United States,Travis,United States,2,1985-1989
+Peoria,United States,Tazewell,United States,1,1985-1989
+Saint Louis,United States,Sheridan,United States,1,1985-1989
+Se,Brazil,São José dos Campos,Brazil,1,1985-1989
+Shanghai,China,Toronto,Canada,1,1985-1989
+Shanghai,China,Travis,United States,2,1985-1989
+Shenzhen,China,Tianjin,China,2,1985-1989
+Shenzhen,China,Yuncheng,China,7,1985-1989
+Tianjin,China,Yuncheng,China,14,1985-1989

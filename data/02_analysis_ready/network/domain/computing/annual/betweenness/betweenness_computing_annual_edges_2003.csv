@@ -1,0 +1,615 @@
+year,city_1,country_1,city_2,country_2,weight
+2003,Agra,India,Bangalore,India,1
+2003,Ahmadabad,India,Bangalore,India,1
+2003,Ahmadabad,India,Varanasi,India,1
+2003,Alachua,United States,Fort Tondiarpet,India,2
+2003,Alameda,United States,Bangalore,India,7
+2003,Alameda,United States,Beijing,China,7
+2003,Alameda,United States,Bergen,United States,1
+2003,Alameda,United States,Dadri,India,2
+2003,Alameda,United States,Delhi,India,5
+2003,Alameda,United States,Durham,United States,1
+2003,Alameda,United States,Fairfax,United States,2
+2003,Alameda,United States,Hangzhou,China,6
+2003,Alameda,United States,Indore,India,1
+2003,Alameda,United States,Istanbul,Turkey,1
+2003,Alameda,United States,Jinhua,China,7
+2003,Alameda,United States,Kanchipuram,India,1
+2003,Alameda,United States,Mambalam Gundy,India,1
+2003,Alameda,United States,Montgomery,United States,1
+2003,Alameda,United States,Mumbai,India,1
+2003,Alameda,United States,Nanjing,China,2
+2003,Alameda,United States,San Diego,United States,2
+2003,Alameda,United States,San Francisco,United States,2
+2003,Alameda,United States,San Mateo,United States,2
+2003,Alameda,United States,Santa Clara,United States,20
+2003,Alameda,United States,Shanghai,China,1
+2003,Albany,United States,Mundargi,India,1
+2003,Albany,United States,Santa Clara,United States,1
+2003,Albany,United States,Schenectady,United States,2
+2003,Albany,United States,Sussex,United States,1
+2003,Albany,United States,Turaiyur,India,1
+2003,Alipur,India,Maricopa,United States,8
+2003,Allahabad,India,Kanpur,India,1
+2003,Allegheny,United States,Ankara,Turkey,1
+2003,Allegheny,United States,Beijing,China,6
+2003,Allegheny,United States,Christchurch,New Zealand,1
+2003,Allegheny,United States,New York,United States,2
+2003,Allegheny,United States,Seoul,South Korea,1
+2003,Allegheny,United States,Westchester,United States,1
+2003,Ambad,India,King,United States,4
+2003,Ambad,India,Milwaukee,United States,1
+2003,Ambad,India,Pune,India,1
+2003,Ambad,India,Santa Clara,United States,1
+2003,Ambad,India,Snohomish,United States,2
+2003,Anantapur,India,Bangalore,India,1
+2003,Anantapur,India,Gulbarga,India,1
+2003,Anantapur,India,Santa Clara,United States,1
+2003,Anekal,India,Bangalore,India,5
+2003,Ankara,Turkey,Christchurch,New Zealand,1
+2003,Ankara,Turkey,New York,United States,2
+2003,Ankara,Turkey,Seoul,South Korea,1
+2003,Ankara,Turkey,Westchester,United States,1
+2003,Archuleta,United States,Collin,United States,1
+2003,Archuleta,United States,Fort Tondiarpet,India,1
+2003,Archuleta,United States,Fulton,United States,1
+2003,Archuleta,United States,Hyderabad,India,17
+2003,Ashoknagar,India,Gwinnett,United States,2
+2003,Audubon,United States,Berkshire,United States,8
+2003,Audubon,United States,Burlington,United States,16
+2003,Audubon,United States,Camden,United States,24
+2003,Audubon,United States,Gloucester,United States,16
+2003,Audubon,United States,Lincoln,United States,8
+2003,Audubon,United States,New Castle,United States,8
+2003,Audubon,United States,Philadelphia,United States,8
+2003,Audubon,United States,Suzhou,China,48
+2003,Audubon,United States,Washington,United States,8
+2003,Audubon,United States,Xinghua,China,8
+2003,Bangalore,India,Cherry,United States,1
+2003,Bangalore,India,Chester,United States,1
+2003,Bangalore,India,Collin,United States,1
+2003,Bangalore,India,Daegu,South Korea,1
+2003,Bangalore,India,Dallas,United States,4
+2003,Bangalore,India,Delaware,United States,1
+2003,Bangalore,India,Denver,United States,1
+2003,Bangalore,India,Durham,United States,1
+2003,Bangalore,India,Dutchess,United States,9
+2003,Bangalore,India,Eindhoven,Netherlands,1
+2003,Bangalore,India,Ernakulam,India,2
+2003,Bangalore,India,Fairfax,United States,4
+2003,Bangalore,India,Fort Tondiarpet,India,4
+2003,Bangalore,India,Franklin,United States,3
+2003,Bangalore,India,Gulbarga,India,1
+2003,Bangalore,India,Gumi,South Korea,1
+2003,Bangalore,India,Hamilton,United States,2
+2003,Bangalore,India,Heidelberg,Germany,6
+2003,Bangalore,India,Hubli,India,3
+2003,Bangalore,India,Jasper,United States,5
+2003,Bangalore,India,Kaiserslautern,Germany,1
+2003,Bangalore,India,Kasaragod,India,3
+2003,Bangalore,India,Kent,United States,1
+2003,Bangalore,India,King,United States,2
+2003,Bangalore,India,Larimer,United States,4
+2003,Bangalore,India,Lautertal (Odenwald),Germany,12
+2003,Bangalore,India,Leimen,Germany,5
+2003,Bangalore,India,Ludwigshafen am Rhein,Germany,2
+2003,Bangalore,India,Mannheim,Germany,5
+2003,Bangalore,India,Maricopa,United States,1
+2003,Bangalore,India,Middlesex,United States,4
+2003,Bangalore,India,Montgomery,United States,2
+2003,Bangalore,India,Mundargi,India,8
+2003,Bangalore,India,Natrona,United States,1
+2003,Bangalore,India,Norfolk,United States,3
+2003,Bangalore,India,Ocean,United States,2
+2003,Bangalore,India,Orange,United States,11
+2003,Bangalore,India,Ottobrunn,Germany,1
+2003,Bangalore,India,Placer,United States,4
+2003,Bangalore,India,Pune,India,2
+2003,Bangalore,India,Rockwall,United States,2
+2003,Bangalore,India,San Diego,United States,1
+2003,Bangalore,India,San Francisco,United States,5
+2003,Bangalore,India,San Mateo,United States,10
+2003,Bangalore,India,Sandhausen,Germany,2
+2003,Bangalore,India,Santa Clara,United States,14
+2003,Bangalore,India,Schenectady,United States,6
+2003,Bangalore,India,Schriesheim,Germany,1
+2003,Bangalore,India,Skarsterlân,Netherlands,5
+2003,Bangalore,India,Speyer,Germany,1
+2003,Bangalore,India,Sydney,Australia,1
+2003,Bangalore,India,Talcher,India,2
+2003,Bangalore,India,Thurston,United States,1
+2003,Bangalore,India,Travis,United States,7
+2003,Bangalore,India,Trivandrum,India,1
+2003,Bangalore,India,Turaiyur,India,1
+2003,Bangalore,India,Vanderburgh,United States,2
+2003,Bangalore,India,Varanasi,India,2
+2003,Bangalore,India,Vinukonda,India,1
+2003,Bangalore,India,Wake,United States,4
+2003,Bangalore,India,Walldorf,Germany,2
+2003,Bangalore,India,Wayne,United States,1
+2003,Bangalore,India,Wiesloch,Germany,10
+2003,Barasat,India,San Mateo,United States,3
+2003,Barasat,India,Santa Clara,United States,6
+2003,Barnstable,United States,Dadri,India,1
+2003,Barnstable,United States,Delhi,India,5
+2003,Barnstable,United States,Howard,United States,1
+2003,Barnstable,United States,Licking,United States,1
+2003,Barnstable,United States,New York,United States,2
+2003,Barnstable,United States,Union,United States,2
+2003,Barra da Tijuca,Brazil,Copacabana,Brazil,1
+2003,Barra da Tijuca,Brazil,Lagoa,Brazil,2
+2003,Barra da Tijuca,Brazil,Niterói,Brazil,1
+2003,Barra da Tijuca,Brazil,Tijuca,Brazil,1
+2003,Beijing,China,Bergen,United States,3
+2003,Beijing,China,Changsha,China,4
+2003,Beijing,China,Danyang,China,1
+2003,Beijing,China,Delaware,United States,1
+2003,Beijing,China,District of Columbia,United States,5
+2003,Beijing,China,Haifa,Israel,1
+2003,Beijing,China,Hefei,China,5
+2003,Beijing,China,Hennepin,United States,1
+2003,Beijing,China,Ji An,China,6
+2003,Beijing,China,Kawasaki,Japan,2
+2003,Beijing,China,King,United States,46
+2003,Beijing,China,Los Angeles,United States,3
+2003,Beijing,China,Maricopa,United States,2
+2003,Beijing,China,Middlesex,United States,3
+2003,Beijing,China,Multnomah,United States,2
+2003,Beijing,China,Orange,United States,6
+2003,Beijing,China,Palm Beach,United States,3
+2003,Beijing,China,Paris,France,1
+2003,Beijing,China,Prince George's,United States,4
+2003,Beijing,China,Queens,United States,3
+2003,Beijing,China,Santa Clara,United States,22
+2003,Beijing,China,Shanghai,China,17
+2003,Beijing,China,Shenzhen,China,3
+2003,Beijing,China,Somerset,United States,2
+2003,Beijing,China,Suzhou,China,3
+2003,Beijing,China,Toronto,Canada,2
+2003,Beijing,China,Wake,United States,3
+2003,Beijing,China,Westchester,United States,20
+2003,Beijing,China,Xinhuang Dong Dongzu,China,2
+2003,Beijing,China,Yokohama,Japan,1
+2003,Benton,United States,Istanbul,Turkey,2
+2003,Bergen,United States,Delhi,India,1
+2003,Bergen,United States,Queens,United States,1
+2003,Bergen,United States,Santa Clara,United States,2
+2003,Bergen,United States,Westchester,United States,2
+2003,Berkshire,United States,Burlington,United States,19
+2003,Berkshire,United States,Camden,United States,25
+2003,Berkshire,United States,Delaware,United States,2
+2003,Berkshire,United States,Gloucester,United States,17
+2003,Berkshire,United States,Lincoln,United States,8
+2003,Berkshire,United States,New Castle,United States,9
+2003,Berkshire,United States,Ninghe,China,1
+2003,Berkshire,United States,Ottawa,United States,1
+2003,Berkshire,United States,Philadelphia,United States,9
+2003,Berkshire,United States,Suzhou,China,53
+2003,Berkshire,United States,Washington,United States,9
+2003,Berkshire,United States,Xinghua,China,8
+2003,Berloz,Belgium,Grobbendonk,Belgium,1
+2003,Berloz,Belgium,Leuven,Belgium,2
+2003,Berloz,Belgium,Lubbeek,Belgium,1
+2003,Berloz,Belgium,Mechelen,Belgium,1
+2003,Berloz,Belgium,Mumbai,India,1
+2003,Bettiah,India,Fulton,United States,1
+2003,Bettiah,India,Gwinnett,United States,1
+2003,Brazilia,Brazil,Harris,United States,2
+2003,Brazilia,Brazil,Monroe,United States,1
+2003,Broward,United States,Distrito Federal,Mexico,1
+2003,Broward,United States,Miami-Dade,United States,1
+2003,Bulandshahr,India,Delhi,India,1
+2003,Burlington,United States,Camden,United States,51
+2003,Burlington,United States,Delaware,United States,6
+2003,Burlington,United States,Gloucester,United States,35
+2003,Burlington,United States,Lincoln,United States,16
+2003,Burlington,United States,New Castle,United States,19
+2003,Burlington,United States,Ninghe,China,3
+2003,Burlington,United States,Ottawa,United States,3
+2003,Burlington,United States,Philadelphia,United States,19
+2003,Burlington,United States,Suzhou,China,111
+2003,Burlington,United States,Washington,United States,19
+2003,Burlington,United States,Xinghua,China,16
+2003,Camden,United States,Delaware,United States,2
+2003,Camden,United States,Gloucester,United States,49
+2003,Camden,United States,Lincoln,United States,24
+2003,Camden,United States,New Castle,United States,25
+2003,Camden,United States,Ninghe,China,1
+2003,Camden,United States,Ottawa,United States,1
+2003,Camden,United States,Philadelphia,United States,25
+2003,Camden,United States,Suzhou,China,149
+2003,Camden,United States,Washington,United States,25
+2003,Camden,United States,Xinghua,China,24
+2003,Canterbury,Australia,King,United States,7
+2003,Canterbury,Australia,Snohomish,United States,1
+2003,Canterbury,Australia,Tarrant,United States,1
+2003,Canterbury,Australia,Vinukonda,India,1
+2003,Cass,United States,Mumbai,India,2
+2003,Centro-Sul,Brazil,Chaves,United States,1
+2003,Centro-Sul,Brazil,Cobb,United States,1
+2003,Champaign,United States,Dupage,United States,1
+2003,Champaign,United States,Fort Tondiarpet,India,2
+2003,Champaign,United States,Scott,United States,1
+2003,Chandigarh,India,Vijayawada,India,1
+2003,Changsha,China,Tokyo,Japan,1
+2003,Chaves,United States,Cobb,United States,1
+2003,Chengalpattu,India,Greene,United States,1
+2003,Chengalpattu,India,King,United States,6
+2003,Chengalpattu,India,Madison,United States,1
+2003,Chengalpattu,India,Perambur Purasavakam,India,1
+2003,Chengalpattu,India,Snohomish,United States,1
+2003,Chengalpattu,India,Tanuku,India,1
+2003,Cherry,United States,Denver,United States,1
+2003,Cherry,United States,Eindhoven,Netherlands,1
+2003,Cherry,United States,Larimer,United States,4
+2003,Cherry,United States,Placer,United States,4
+2003,Chester,United States,Kent,United States,1
+2003,Christchurch,New Zealand,New York,United States,2
+2003,Christchurch,New Zealand,Seoul,South Korea,1
+2003,Christchurch,New Zealand,Westchester,United States,1
+2003,City of Cape Town,South Africa,City of Tshwane,South Africa,1
+2003,City of Johannesburg,South Africa,HaMerkaz,Israel,1
+2003,Clark,United States,Pune,India,1
+2003,Cobb,United States,Dallas,United States,2
+2003,Cobb,United States,Se,Brazil,1
+2003,Coimbatore,India,Dallas,United States,1
+2003,Coimbatore,India,Madhubani,India,1
+2003,Coimbatore,India,Rogers,United States,1
+2003,Collin,United States,Fort Tondiarpet,India,1
+2003,Collin,United States,Fulton,United States,1
+2003,Collin,United States,Hyderabad,India,17
+2003,Collin,United States,Maricopa,United States,1
+2003,Columbia,United States,Middlesex,United States,1
+2003,Columbia,United States,Shanghai,China,9
+2003,Contra Costa,United States,Delhi,India,1
+2003,Contra Costa,United States,Pune,India,6
+2003,Contra Costa,United States,San Diego,United States,1
+2003,Contra Costa,United States,San Mateo,United States,1
+2003,Contra Costa,United States,Santa Clara,United States,11
+2003,Copacabana,Brazil,Lagoa,Brazil,2
+2003,Copacabana,Brazil,Niterói,Brazil,1
+2003,Cumberland,Canada,Nkonkobe,South Africa,1
+2003,Cumberland,Canada,Ottawa,Canada,1
+2003,Dadri,India,Dallas,United States,2
+2003,Dadri,India,Delhi,India,11
+2003,Dadri,India,Gubbi,India,1
+2003,Dadri,India,Licking,United States,1
+2003,Dadri,India,New York,United States,1
+2003,Dadri,India,Union,United States,1
+2003,Daegu,South Korea,Gumi,South Korea,1
+2003,Dallas,United States,Madhubani,India,1
+2003,Dallas,United States,Nanjing,China,2
+2003,Dallas,United States,Orange,United States,1
+2003,Dallas,United States,Pune,India,1
+2003,Dallas,United States,Rockwall,United States,1
+2003,Dallas,United States,Rogers,United States,1
+2003,Dallas,United States,San Diego,United States,4
+2003,Dallas,United States,Se,Brazil,2
+2003,Danyang,China,Shenzhen,China,1
+2003,Delaware,United States,Gloucester,United States,2
+2003,Delaware,United States,New Castle,United States,2
+2003,Delaware,United States,Ninghe,China,2
+2003,Delaware,United States,Ottawa,United States,2
+2003,Delaware,United States,Philadelphia,United States,2
+2003,Delaware,United States,Suzhou,China,10
+2003,Delaware,United States,Washington,United States,2
+2003,Delhi,India,Howard,United States,2
+2003,Delhi,India,Hyderabad,India,2
+2003,Delhi,India,King,United States,9
+2003,Delhi,India,Lee,United States,2
+2003,Delhi,India,Licking,United States,3
+2003,Delhi,India,Lucknow,India,1
+2003,Delhi,India,Mumbai,India,1
+2003,Delhi,India,New York,United States,6
+2003,Delhi,India,San Diego,United States,1
+2003,Delhi,India,San Mateo,United States,1
+2003,Delhi,India,Santa Clara,United States,3
+2003,Delhi,India,Talcher,India,1
+2003,Delhi,India,Union,United States,5
+2003,Delhi,India,Westchester,United States,6
+2003,Delhi,India,Wycombe,United Kingdom,1
+2003,Delhi,India,Zürich,Switzerland,2
+2003,Denver,United States,Eindhoven,Netherlands,1
+2003,Denver,United States,Larimer,United States,4
+2003,Denver,United States,Placer,United States,4
+2003,District of Columbia,United States,Westchester,United States,1
+2003,Distrito Federal,Mexico,Miami-Dade,United States,1
+2003,Dongguan,China,Huili,China,1
+2003,Douglas,United States,Fayette,United States,1
+2003,Douglas,United States,Lessolo,Italy,1
+2003,Douglas,United States,Se,Brazil,1
+2003,Douglas,United States,Stark,United States,1
+2003,Douglas,United States,Summit,United States,1
+2003,Dupage,United States,Fort Tondiarpet,India,2
+2003,Dupage,United States,Scott,United States,1
+2003,Dupage,United States,Shanghai,China,3
+2003,Durham,United States,Fairfax,United States,2
+2003,Durham,United States,Montgomery,United States,1
+2003,Durham,United States,San Francisco,United States,1
+2003,Durham,United States,San Mateo,United States,1
+2003,Durham,United States,Santa Clara,United States,2
+2003,Dutchess,United States,Kulmbach,Germany,1
+2003,Dutchess,United States,Ottobrunn,Germany,1
+2003,Dutchess,United States,Shanghai,China,1
+2003,Egmore Nungabakkam,India,Orange,United States,4
+2003,Egmore Nungabakkam,India,Saint Louis,United States,3
+2003,Eindhoven,Netherlands,Larimer,United States,4
+2003,Eindhoven,Netherlands,Placer,United States,4
+2003,Eindhoven,Netherlands,Shanghai,China,3
+2003,Ekurhuleni,South Africa,Lake,United States,1
+2003,Essen,Germany,Shanghai,China,2
+2003,Essex,United States,Haralson,United States,1
+2003,Essex,United States,Hyderabad,India,3
+2003,Essex,United States,Roanoke City,United States,2
+2003,Essex,United States,Shanghai,China,1
+2003,Fairfax,United States,Harris,United States,1
+2003,Fairfax,United States,Lucas,United States,1
+2003,Fairfax,United States,Montgomery,United States,2
+2003,Fairfax,United States,Nkonkobe,South Africa,1
+2003,Fairfax,United States,San Francisco,United States,2
+2003,Fairfax,United States,San Mateo,United States,2
+2003,Fairfax,United States,Santa Clara,United States,4
+2003,Fairfax,United States,Washtenaw,United States,2
+2003,Fayette,United States,Lessolo,Italy,1
+2003,Fayette,United States,Se,Brazil,1
+2003,Fayette,United States,Stark,United States,1
+2003,Fayette,United States,Summit,United States,1
+2003,Florianopolis,Brazil,San Francisco,United States,1
+2003,Fort Tondiarpet,India,Franklin,United States,1
+2003,Fort Tondiarpet,India,Fulton,United States,1
+2003,Fort Tondiarpet,India,Hubli,India,1
+2003,Fort Tondiarpet,India,Hyderabad,India,23
+2003,Fort Tondiarpet,India,San Francisco,United States,1
+2003,Fort Tondiarpet,India,San Mateo,United States,2
+2003,Fort Tondiarpet,India,Santa Clara,United States,1
+2003,Fort Tondiarpet,India,Scott,United States,2
+2003,Franklin,United States,Orange,United States,1
+2003,Franklin,United States,Santa Clara,United States,2
+2003,Franklin,United States,Shanghai,China,1
+2003,Fulton,United States,Gwinnett,United States,1
+2003,Fulton,United States,Hyderabad,India,17
+2003,Ghaziabad,India,Lucknow,India,1
+2003,Gloucester,United States,Lincoln,United States,16
+2003,Gloucester,United States,New Castle,United States,17
+2003,Gloucester,United States,Ninghe,China,1
+2003,Gloucester,United States,Ottawa,United States,1
+2003,Gloucester,United States,Philadelphia,United States,17
+2003,Gloucester,United States,Suzhou,China,101
+2003,Gloucester,United States,Washington,United States,17
+2003,Gloucester,United States,Xinghua,China,16
+2003,Greene,United States,Madison,United States,1
+2003,Greene,United States,Perambur Purasavakam,India,1
+2003,Greene,United States,Tanuku,India,1
+2003,Grobbendonk,Belgium,Leuven,Belgium,2
+2003,Grobbendonk,Belgium,Lubbeek,Belgium,1
+2003,Grobbendonk,Belgium,Mechelen,Belgium,1
+2003,Grobbendonk,Belgium,Mumbai,India,1
+2003,Guadalajara,Mexico,Santa Clara,United States,4
+2003,Gulbarga,India,Santa Clara,United States,1
+2003,Gwinnett,United States,Kottayam,India,2
+2003,Haifa,Israel,Shanghai,China,4
+2003,Hamilton,United States,Schenectady,United States,3
+2003,Haralson,United States,Hyderabad,India,3
+2003,Haralson,United States,Roanoke City,United States,2
+2003,Harris,United States,Lucas,United States,1
+2003,Harris,United States,Monroe,United States,2
+2003,Harris,United States,Nkonkobe,South Africa,1
+2003,Harris,United States,Washtenaw,United States,2
+2003,Hefei,China,Ji An,China,1
+2003,Hefei,China,Orange,United States,1
+2003,Heidelberg,Germany,Jasper,United States,1
+2003,Heidelberg,Germany,Kaiserslautern,Germany,1
+2003,Heidelberg,Germany,Lautertal (Odenwald),Germany,1
+2003,Heidelberg,Germany,Walldorf,Germany,1
+2003,Heidelberg,Germany,Wiesloch,Germany,1
+2003,Hennepin,United States,Orange,United States,1
+2003,Honolulu,United States,Miami-Dade,United States,1
+2003,Honolulu,United States,Nkonkobe,South Africa,1
+2003,Honolulu,United States,Stone,United States,1
+2003,Howard,United States,New York,United States,1
+2003,Howard,United States,Union,United States,1
+2003,Hubli,India,San Francisco,United States,1
+2003,Hubli,India,San Mateo,United States,2
+2003,Hyderabad,India,King,United States,49
+2003,Hyderabad,India,Kings,United States,1
+2003,Hyderabad,India,Ladnun,India,1
+2003,Hyderabad,India,Medchal,India,3
+2003,Hyderabad,India,Portage,United States,1
+2003,Hyderabad,India,Pune,India,8
+2003,Hyderabad,India,Roanoke City,United States,6
+2003,Hyderabad,India,San Mateo,United States,2
+2003,Hyderabad,India,Santa Clara,United States,1
+2003,Hyderabad,India,Schenectady,United States,2
+2003,Hyderabad,India,Talcher,India,2
+2003,Indore,India,Jamshedpur,India,1
+2003,Indore,India,Santa Clara,United States,5
+2003,Irinjalakuda,India,Porter,United States,1
+2003,Irinjalakuda,India,Santa Clara,United States,2
+2003,Istanbul,Turkey,Lago di Lugano,Switzerland,1
+2003,Istanbul,Turkey,Lausanne,Switzerland,1
+2003,Istanbul,Turkey,San Mateo,United States,3
+2003,Istanbul,Turkey,Santa Clara,United States,14
+2003,Jackson,United States,Pune,India,1
+2003,Jasper,United States,Lautertal (Odenwald),Germany,1
+2003,Jasper,United States,Wiesloch,Germany,1
+2003,Kaiserslautern,Germany,Walldorf,Germany,1
+2003,Kanchipuram,India,Mambalam Gundy,India,1
+2003,Kanchipuram,India,Santa Clara,United States,1
+2003,King,United States,Kings,United States,3
+2003,King,United States,Lee,United States,8
+2003,King,United States,Portage,United States,3
+2003,King,United States,San Mateo,United States,3
+2003,King,United States,Santa Clara,United States,2
+2003,King,United States,Shanghai,China,2
+2003,King,United States,Shenzhen,China,1
+2003,King,United States,Snohomish,United States,20
+2003,King,United States,Tarrant,United States,7
+2003,King,United States,Vinukonda,India,10
+2003,King,United States,Wayne,United States,2
+2003,King,United States,Xinhuang Dong Dongzu,China,1
+2003,Kings,United States,Portage,United States,1
+2003,Kings,United States,San Mateo,United States,1
+2003,Kullu,India,Leimen,Germany,1
+2003,Kullu,India,Ludwigshafen am Rhein,Germany,1
+2003,Kullu,India,Nanjangud,India,1
+2003,Kullu,India,Wiesloch,Germany,1
+2003,Kulmbach,Germany,Shanghai,China,1
+2003,Lafayette,United States,Shanghai,China,3
+2003,Lago di Lugano,Switzerland,Lausanne,Switzerland,1
+2003,Lagoa,Brazil,Niterói,Brazil,2
+2003,Lancaster,United States,Pima,United States,1
+2003,Lancaster,United States,Shanghai,China,1
+2003,Lansdowne,India,Ranchi,India,1
+2003,Larimer,United States,Placer,United States,16
+2003,Lautertal (Odenwald),Germany,Leimen,Germany,1
+2003,Lautertal (Odenwald),Germany,Skarsterlân,Netherlands,1
+2003,Lautertal (Odenwald),Germany,Wiesloch,Germany,2
+2003,Leimen,Germany,Ludwigshafen am Rhein,Germany,1
+2003,Leimen,Germany,Nanjangud,India,1
+2003,Leimen,Germany,Skarsterlân,Netherlands,1
+2003,Leimen,Germany,Wiesloch,Germany,2
+2003,Lessolo,Italy,Se,Brazil,1
+2003,Lessolo,Italy,Stark,United States,1
+2003,Lessolo,Italy,Summit,United States,1
+2003,Leuven,Belgium,Lubbeek,Belgium,2
+2003,Leuven,Belgium,Mechelen,Belgium,2
+2003,Leuven,Belgium,Mumbai,India,2
+2003,Licking,United States,New York,United States,1
+2003,Licking,United States,Union,United States,1
+2003,Lincoln,United States,New Castle,United States,8
+2003,Lincoln,United States,Philadelphia,United States,8
+2003,Lincoln,United States,Suzhou,China,48
+2003,Lincoln,United States,Washington,United States,8
+2003,Lincoln,United States,Xinghua,China,8
+2003,Logan,United States,Middlesex,United States,1
+2003,Logan,United States,Shanghai,China,3
+2003,Los Angeles,United States,Suzhou,China,1
+2003,Lubbeek,Belgium,Mechelen,Belgium,1
+2003,Lubbeek,Belgium,Mumbai,India,1
+2003,Lucas,United States,Nkonkobe,South Africa,1
+2003,Lucas,United States,Washtenaw,United States,2
+2003,Ludwigshafen am Rhein,Germany,Nanjangud,India,1
+2003,Ludwigshafen am Rhein,Germany,Schriesheim,Germany,1
+2003,Ludwigshafen am Rhein,Germany,Wiesloch,Germany,1
+2003,Lund,Sweden,Suzhou,China,1
+2003,Madhubani,India,Rogers,United States,1
+2003,Madison,United States,Perambur Purasavakam,India,1
+2003,Madison,United States,Tanuku,India,1
+2003,Mambalam Gundy,India,Santa Clara,United States,1
+2003,Maricopa,United States,Medinipur,India,4
+2003,Maricopa,United States,Multnomah,United States,1
+2003,Marion,Australia,Shanghai,China,2
+2003,Marktoberdorf,Germany,Naucalpan de Juárez,Mexico,1
+2003,Matriz,Brazil,Somerset,United States,1
+2003,Mechelen,Belgium,Mumbai,India,1
+2003,Medchal,India,Pune,India,1
+2003,Mercer,United States,Middlesex,United States,3
+2003,Mercer,United States,Monmouth,United States,1
+2003,Mercer,United States,Shanghai,China,1
+2003,Miami-Dade,United States,Nkonkobe,South Africa,1
+2003,Miami-Dade,United States,Stone,United States,1
+2003,Middlesex,United States,Monmouth,United States,3
+2003,Middlesex,United States,Norfolk,United States,4
+2003,Middlesex,United States,Shanghai,China,9
+2003,Middlesex,United States,Westchester,United States,3
+2003,Monmouth,United States,Shanghai,China,1
+2003,Montgomery,United States,San Francisco,United States,1
+2003,Montgomery,United States,San Mateo,United States,1
+2003,Montgomery,United States,Santa Clara,United States,2
+2003,Mumbai,India,Orange,United States,3
+2003,Mumbai,India,Santa Clara,United States,2
+2003,Mundargi,India,Santa Clara,United States,1
+2003,Mundargi,India,Schenectady,United States,2
+2003,Mundargi,India,Sussex,United States,1
+2003,Mundargi,India,Turaiyur,India,1
+2003,Nagpur,India,Pune,India,3
+2003,Nanjangud,India,Wiesloch,Germany,1
+2003,Nanjing,China,San Diego,United States,4
+2003,Nanjing,China,Santa Clara,United States,1
+2003,Natrona,United States,Pierce,United States,2
+2003,Natrona,United States,Shanghai,China,1
+2003,Natrona,United States,Thurston,United States,2
+2003,New Castle,United States,Ninghe,China,1
+2003,New Castle,United States,Ottawa,United States,1
+2003,New Castle,United States,Philadelphia,United States,9
+2003,New Castle,United States,Suzhou,China,53
+2003,New Castle,United States,Washington,United States,9
+2003,New Castle,United States,Xinghua,China,8
+2003,New York,United States,Seoul,South Korea,2
+2003,New York,United States,Union,United States,2
+2003,New York,United States,Westchester,United States,2
+2003,Ninghe,China,Ottawa,United States,1
+2003,Ninghe,China,Philadelphia,United States,1
+2003,Ninghe,China,Suzhou,China,5
+2003,Ninghe,China,Washington,United States,1
+2003,Nkonkobe,South Africa,Ottawa,Canada,1
+2003,Nkonkobe,South Africa,Stone,United States,1
+2003,Nkonkobe,South Africa,Washtenaw,United States,2
+2003,Novo Hamburgo,Brazil,Porto,Brazil,1
+2003,Orange,United States,Saint Louis,United States,12
+2003,Orange,United States,Santa Clara,United States,1
+2003,Ottawa,United States,Philadelphia,United States,1
+2003,Ottawa,United States,Suzhou,China,5
+2003,Ottawa,United States,Washington,United States,1
+2003,Palm Beach,United States,Wake,United States,1
+2003,Paris,France,Shanghai,China,1
+2003,Perambur Purasavakam,India,Sonoma,United States,1
+2003,Perambur Purasavakam,India,Tanuku,India,1
+2003,Philadelphia,United States,Suzhou,China,53
+2003,Philadelphia,United States,Washington,United States,9
+2003,Philadelphia,United States,Xinghua,China,8
+2003,Pierce,United States,Shanghai,China,2
+2003,Pierce,United States,Thurston,United States,2
+2003,Pima,United States,Shanghai,China,1
+2003,Placer,United States,Plymouth,United States,1
+2003,Placer,United States,Pune,India,1
+2003,Plymouth,United States,Pune,India,1
+2003,Portage,United States,San Mateo,United States,1
+2003,Porter,United States,Santa Clara,United States,2
+2003,Primeira R.A,Brazil,San Diego,United States,2
+2003,Pune,India,Rockwall,United States,1
+2003,Pune,India,San Diego,United States,2
+2003,Pune,India,San Francisco,United States,2
+2003,Pune,India,Santa Clara,United States,60
+2003,Pune,India,Seminole,United States,2
+2003,Pune,India,Talcher,India,5
+2003,Queens,United States,Westchester,United States,2
+2003,Raichur,India,Seoul,South Korea,1
+2003,Rpa 3,Brazil,Santa Clara,United States,2
+2003,Rpa 3,Brazil,Travis,United States,2
+2003,San Diego,United States,San Mateo,United States,1
+2003,San Diego,United States,Santa Clara,United States,3
+2003,San Francisco,United States,San Mateo,United States,3
+2003,San Francisco,United States,Santa Clara,United States,3
+2003,San Mateo,United States,Santa Clara,United States,21
+2003,San Mateo,United States,Shanghai,China,3
+2003,Santa Clara,United States,Schenectady,United States,2
+2003,Santa Clara,United States,Shanghai,China,26
+2003,Santa Clara,United States,Shenzhen,China,1
+2003,Santa Clara,United States,Sussex,United States,1
+2003,Santa Clara,United States,Talcher,India,1
+2003,Santa Clara,United States,Travis,United States,4
+2003,Santa Clara,United States,Tulsa,India,1
+2003,Santa Clara,United States,Turaiyur,India,1
+2003,Santa Clara,United States,Wake,United States,3
+2003,Santa Clara,United States,Wayne,United States,1
+2003,Schenectady,United States,Sussex,United States,2
+2003,Schenectady,United States,Turaiyur,India,2
+2003,Se,Brazil,Stark,United States,1
+2003,Se,Brazil,Summit,United States,1
+2003,Se,Brazil,Valinhos,Brazil,2
+2003,Seoul,South Korea,Westchester,United States,1
+2003,Shanghai,China,Thurston,United States,1
+2003,Skarsterlân,Netherlands,Wiesloch,Germany,1
+2003,Snohomish,United States,Tarrant,United States,1
+2003,Snohomish,United States,Vinukonda,India,2
+2003,Speyer,Germany,Walldorf,Germany,1
+2003,Stark,United States,Summit,United States,1
+2003,Sussex,United States,Turaiyur,India,1
+2003,Suzhou,China,Washington,United States,53
+2003,Suzhou,China,Xinghua,China,48
+2003,Talcher,India,Vanderburgh,United States,1
+2003,Tarrant,United States,Vinukonda,India,1
+2003,Toronto,Canada,Yokohama,Japan,2
+2003,Turaiyur,India,Vinukonda,India,1
+2003,Washington,United States,Xinghua,China,8

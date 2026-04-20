@@ -1,0 +1,67 @@
+city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight,period
+Alameda,US,United States,Distrito Federal,MX,Mexico,6,1985-1989
+Alameda,US,United States,Santa Clara,US,United States,3,1985-1989
+Allahabad,IN,India,Santa Clara,US,United States,1,1985-1989
+Bangalore,IN,India,Hachiōji,JP,Japan,1,1985-1989
+Bangalore,IN,India,Kawasaki,JP,Japan,1,1985-1989
+Bangalore,IN,India,Kodaira,JP,Japan,1,1985-1989
+Bangalore,IN,India,Kokubunji,JP,Japan,1,1985-1989
+Bangalore,IN,India,Odawara,JP,Japan,4,1985-1989
+Bangalore,IN,India,Santa Clara,US,United States,2,1985-1989
+Bangalore,IN,India,Tachikawa,JP,Japan,1,1985-1989
+Beijing,CN,China,Champaign,US,United States,1,1985-1989
+Beijing,CN,China,Linfen,CN,China,3,1985-1989
+Beijing,CN,China,Shenzhen,CN,China,3,1985-1989
+Beijing,CN,China,Tianjin,CN,China,6,1985-1989
+Beijing,CN,China,Yuncheng,CN,China,21,1985-1989
+Campbell,US,United States,Centro,BR,Brazil,1,1985-1989
+Centro,BR,Brazil,Paris,FR,France,2,1985-1989
+Centro,BR,Brazil,Saulx-les-Chartreux,FR,France,2,1985-1989
+City of Johannesburg,ZA,South Africa,München,DE,Germany,1,1985-1989
+Corinto,BR,Brazil,Santa Rita do Sapucaí,BR,Brazil,2,1985-1989
+Culiacán,MX,Mexico,Louannec,FR,France,1,1985-1989
+Culiacán,MX,Mexico,Plestin-les-Grèves,FR,France,1,1985-1989
+Delaware,US,United States,Montgomery,US,United States,1,1985-1989
+Delaware,US,United States,Patna,IN,India,1,1985-1989
+Delhi,IN,India,King,US,United States,3,1985-1989
+Distrito Federal,MX,Mexico,Santa Clara,US,United States,2,1985-1989
+Hachiōji,JP,Japan,Kawasaki,JP,Japan,1,1985-1989
+Hachiōji,JP,Japan,Kodaira,JP,Japan,1,1985-1989
+Hachiōji,JP,Japan,Kokubunji,JP,Japan,1,1985-1989
+Hachiōji,JP,Japan,Odawara,JP,Japan,4,1985-1989
+Hachiōji,JP,Japan,Tachikawa,JP,Japan,1,1985-1989
+Hinds,US,United States,Nkonkobe,ZA,South Africa,1,1985-1989
+Hinds,US,United States,Wayne,US,United States,1,1985-1989
+Incheon,KR,South Korea,San Mateo,US,United States,1,1985-1989
+Incheon,KR,South Korea,Shanghai,CN,China,1,1985-1989
+Istanbul,TR,Turkey,Santa Clara,US,United States,1,1985-1989
+Istanbul,TR,Turkey,Waterloo,CA,Canada,1,1985-1989
+Kawasaki,JP,Japan,Kodaira,JP,Japan,1,1985-1989
+Kawasaki,JP,Japan,Kokubunji,JP,Japan,1,1985-1989
+Kawasaki,JP,Japan,Odawara,JP,Japan,4,1985-1989
+Kawasaki,JP,Japan,Tachikawa,JP,Japan,1,1985-1989
+Kodaira,JP,Japan,Kokubunji,JP,Japan,1,1985-1989
+Kodaira,JP,Japan,Odawara,JP,Japan,4,1985-1989
+Kodaira,JP,Japan,Tachikawa,JP,Japan,1,1985-1989
+Kokubunji,JP,Japan,Odawara,JP,Japan,4,1985-1989
+Kokubunji,JP,Japan,Tachikawa,JP,Japan,1,1985-1989
+Lagoa,BR,Brazil,Meier,BR,Brazil,1,1985-1989
+Lagoa,BR,Brazil,Paris,FR,France,1,1985-1989
+Lagoa,BR,Brazil,Saulx-les-Chartreux,FR,France,1,1985-1989
+Linfen,CN,China,Shenzhen,CN,China,1,1985-1989
+Linfen,CN,China,Tianjin,CN,China,2,1985-1989
+Linfen,CN,China,Yuncheng,CN,China,7,1985-1989
+Los Angeles,US,United States,São Carlos,BR,Brazil,1,1985-1989
+Louannec,FR,France,Plestin-les-Grèves,FR,France,1,1985-1989
+Meier,BR,Brazil,Paris,FR,France,1,1985-1989
+Meier,BR,Brazil,Saulx-les-Chartreux,FR,France,1,1985-1989
+Montgomery,US,United States,Patna,IN,India,1,1985-1989
+Morris,US,United States,Shanghai,CN,China,1,1985-1989
+Nanjing,CN,China,Onondaga,US,United States,1,1985-1989
+Nkonkobe,ZA,South Africa,Wayne,US,United States,2,1985-1989
+Odawara,JP,Japan,Tachikawa,JP,Japan,4,1985-1989
+Paris,FR,France,Saulx-les-Chartreux,FR,France,2,1985-1989
+San Mateo,US,United States,Shanghai,CN,China,1,1985-1989
+Shenzhen,CN,China,Tianjin,CN,China,2,1985-1989
+Shenzhen,CN,China,Yuncheng,CN,China,7,1985-1989
+Tianjin,CN,China,Yuncheng,CN,China,14,1985-1989

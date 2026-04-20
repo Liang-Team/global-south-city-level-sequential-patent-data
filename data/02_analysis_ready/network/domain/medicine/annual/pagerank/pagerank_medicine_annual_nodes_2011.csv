@@ -1,0 +1,604 @@
+year,city,country
+2011,Aachen,Germany
+2011,Adana,Turkey
+2011,Agua Rasa,Brazil
+2011,Ahmadabad,India
+2011,Akot,India
+2011,Alachua,United States
+2011,Alameda,United States
+2011,Albany,United States
+2011,Alipur,India
+2011,Alkmaar,Netherlands
+2011,Allegheny,United States
+2011,Allen,United States
+2011,Allerød,Denmark
+2011,Alto de Pinheiros,Brazil
+2011,Alwaye,India
+2011,Ambad,India
+2011,Amravati,India
+2011,Anand,India
+2011,Anekal,India
+2011,Ankara,Turkey
+2011,Ankleshwar,India
+2011,Anqing,China
+2011,Anshan,China
+2011,Anápolis,Brazil
+2011,Aracruz,Brazil
+2011,Araraquara,Brazil
+2011,Arjuni Morgaon,India
+2011,Arlington,United States
+2011,Atizapán de Zaragoza,Mexico
+2011,Aurangabad,India
+2011,Autry-Issards,France
+2011,Ba,China
+2011,Ballerup,Denmark
+2011,Balneário Camboriú,Brazil
+2011,Baltimore,United States
+2011,Bangalore,India
+2011,Baoting Li,China
+2011,Barao de Geraldo,Brazil
+2011,Barra Velha,Brazil
+2011,Barra da Tijuca,Brazil
+2011,Basel,Switzerland
+2011,Bauda,India
+2011,Bayerisch Gmain,Germany
+2011,Begun,India
+2011,Beijing,China
+2011,Bela Vista,Brazil
+2011,Belgaum,India
+2011,Benxi,China
+2011,Bergen,United States
+2011,Berlin,Germany
+2011,Berne,Switzerland
+2011,Bhadrachalam,India
+2011,Bhadrak,India
+2011,Bharuch,India
+2011,Bhubaneshwar,India
+2011,Binningen,Switzerland
+2011,Boituva,Brazil
+2011,Bombay,India
+2011,Bonfim Paulista,Brazil
+2011,Boqueirão,Brazil
+2011,Botafogo,Brazil
+2011,Boulder,United States
+2011,Bragança Paulista,Brazil
+2011,Brazilia,Brazil
+2011,Brewster,United States
+2011,Bristol,United States
+2011,Buc,France
+2011,Bucheon,South Korea
+2011,Bucks,United States
+2011,Bussy-Saint-Georges,France
+2011,Butanta,Brazil
+2011,Butler,United States
+2011,Béthune,France
+2011,Cabo Frio,Brazil
+2011,Cadereyta Jiménez,Mexico
+2011,Caldwell,United States
+2011,Campinas,Brazil
+2011,Campo Belo,Brazil
+2011,Campo Grande,Brazil
+2011,Casa Verde,Brazil
+2011,Cascavel,Brazil
+2011,Cavaleiro,Brazil
+2011,Cavan,Ireland
+2011,Caxias,Brazil
+2011,Centro,Brazil
+2011,Centro-Sul,Brazil
+2011,Cerdanyola del Vallès,Spain
+2011,Chandigarh,India
+2011,Changchun,China
+2011,Changsha,China
+2011,Changzhou,China
+2011,Charlottetown,Canada
+2011,Chelan,United States
+2011,Chengalpattu,India
+2011,Chengdu,China
+2011,Chengdu Shì,China
+2011,Chester,United States
+2011,Chiba,Japan
+2011,Chongqing,China
+2011,Chorasi,India
+2011,Chotila,India
+2011,Chuzhou,China
+2011,Cidade dos Funcionarios,Brazil
+2011,Citrus,United States
+2011,City of Cape Town,South Africa
+2011,City of Johannesburg,South Africa
+2011,City of Tshwane,South Africa
+2011,Clark,United States
+2011,Cochin,India
+2011,Colina,Brazil
+2011,Collin,United States
+2011,Comanche,United States
+2011,Como,Italy
+2011,Conecuh,United States
+2011,Consolação,Brazil
+2011,Contagem,Brazil
+2011,Contra Costa,United States
+2011,Cook,United States
+2011,Copacabana,Brazil
+2011,Crawford,United States
+2011,Cruzeiro,Brazil
+2011,Cuernavaca,Mexico
+2011,Cuttack,India
+2011,Cuyahoga,United States
+2011,Dadri,India
+2011,Dafang,China
+2011,Dafeng,China
+2011,Dalian,China
+2011,Dallas,United States
+2011,Dane,United States
+2011,Danyang,China
+2011,Dauphin,United States
+2011,DeKalb,United States
+2011,Dehra Dun,India
+2011,Delhi,India
+2011,Deventer,Netherlands
+2011,Dholka,India
+2011,Dhule,India
+2011,Diamantina,Brazil
+2011,Digras,India
+2011,District of Columbia,United States
+2011,Distrito Federal,Mexico
+2011,Donggang,China
+2011,Dongguan,China
+2011,Dongying,China
+2011,Donji Kraljevec,Croatia
+2011,Dudley,United Kingdom
+2011,Dupage,United States
+2011,Durham,United States
+2011,Düsseldorf,Germany
+2011,Edgefield,United States
+2011,Eindhoven,Netherlands
+2011,Ekurhuleni,South Africa
+2011,Embu,Brazil
+2011,Ensenada,Mexico
+2011,Epalinges,Switzerland
+2011,Erechim,Brazil
+2011,Esperança,Brazil
+2011,Essertes,Switzerland
+2011,Essex,United States
+2011,Estrela,Brazil
+2011,Etagnières,Switzerland
+2011,Ethekwini,South Africa
+2011,Fairfax,United States
+2011,Fairfield,United States
+2011,Faridabad,India
+2011,Fayette,United States
+2011,Firenze,Italy
+2011,Florianopolis,Brazil
+2011,Forsyth,United States
+2011,Fort Tondiarpet,India
+2011,Foshan,China
+2011,Franklin,United States
+2011,Fregona,Italy
+2011,Freiburg im Breisgau,Germany
+2011,Fulton,United States
+2011,Furesø,Denmark
+2011,Fuzhou,China
+2011,Gadag,India
+2011,Gama,Brazil
+2011,Gandhinagar,India
+2011,Ganzhou,China
+2011,George,South Africa
+2011,Ghaziabad,India
+2011,Gleisdorf,Austria
+2011,Großpürschütz,Germany
+2011,Grünstadt,Germany
+2011,Guadalajara,Mexico
+2011,Guangzhou,China
+2011,Guilin,China
+2011,Guntur,India
+2011,Gurgaon,India
+2011,Gwinnett,United States
+2011,Haikou,China
+2011,Hamburg,Germany
+2011,Hamilton,United States
+2011,Hancock,United States
+2011,Handan,China
+2011,Hangzhou,China
+2011,Hanmakonda,India
+2011,Hannover,Germany
+2011,Hansi,India
+2011,Harbin,China
+2011,Harford,United States
+2011,Harris,United States
+2011,Harrison,United States
+2011,Hartford,United States
+2011,Hechingen,Germany
+2011,Hefei,China
+2011,Helsinki,Finland
+2011,Hennepin,United States
+2011,Hermosillo,Mexico
+2011,Heyuan,China
+2011,Hillsborough,United States
+2011,Hisar,India
+2011,Hofheim am Taunus,Germany
+2011,Hohhot,China
+2011,Honolulu,United States
+2011,Hortolândia,Brazil
+2011,Huadian,China
+2011,Huangshi,China
+2011,Huitzilac,Mexico
+2011,Huixquilucan,Mexico
+2011,Huizhou,China
+2011,Hunterdon,United States
+2011,Huzhou,China
+2011,Huzurabad,India
+2011,Hyderabad,India
+2011,Imbarie,Brazil
+2011,Iraja,Brazil
+2011,Istanbul,Turkey
+2011,Itapevi,Brazil
+2011,Izmir,Turkey
+2011,Jabaquara,Brazil
+2011,Jacareí,Brazil
+2011,Jagadhri,India
+2011,Jalpan de Serra,Mexico
+2011,Jandira,Brazil
+2011,Jardim Paulista,Brazil
+2011,Jefferson,United States
+2011,Jiangmen,China
+2011,Jiangyan,China
+2011,Jiaozuo,China
+2011,Jinan,China
+2011,Jinghong,China
+2011,Jinhua,China
+2011,Johnson,United States
+2011,Joinville,Brazil
+2011,Jordanesia,Brazil
+2011,Jundiaí,Brazil
+2011,Kakinada,India
+2011,Kalka,India
+2011,Kalyan,India
+2011,Kan'onji,Japan
+2011,Kanchipuram,India
+2011,Kanthi,India
+2011,Karlsruhe,Germany
+2011,Kent,United States
+2011,Kharar,India
+2011,King,United States
+2011,Kings,United States
+2011,Kirşehir,Turkey
+2011,Kopargaon,India
+2011,Kosciusko,United States
+2011,Kraków,Poland
+2011,Krishnanagar,India
+2011,Kullu,India
+2011,Kunming,China
+2011,Köniz,Switzerland
+2011,København,Denmark
+2011,La Chaux-de-Fonds,Switzerland
+2011,Lafayette,United States
+2011,Lagoa,Brazil
+2011,Lancaster,United States
+2011,Lanzhou,China
+2011,Lapa,Brazil
+2011,Larimer,United States
+2011,Larringes,France
+2011,Las Palmas de Gran Canaria,Spain
+2011,Lausanne,Switzerland
+2011,Laßnitzhöhe,Austria
+2011,Le Mont-sur-Lausanne,Switzerland
+2011,Lebanon,United States
+2011,Lehigh,United States
+2011,Leichhardt,Australia
+2011,Lianyuan,China
+2011,Lianyungang,China
+2011,Liaocheng,China
+2011,Limao,Brazil
+2011,Limburgerhof,Germany
+2011,Linfen,China
+2011,Linhai,China
+2011,London,United Kingdom
+2011,Los Alamos,United States
+2011,Los Angeles,United States
+2011,Louisa,United States
+2011,Louveira,Brazil
+2011,Lucas,United States
+2011,Lucknow,India
+2011,Ludhiana,India
+2011,Maanshan,China
+2011,Madgaon,India
+2011,Madhira,India
+2011,Madison,United States
+2011,Madurai,India
+2011,Madureira,Brazil
+2011,Magareng,South Africa
+2011,Maharashtra,India
+2011,Mambalam Gundy,India
+2011,Marin,United States
+2011,Marion,United States
+2011,Mariquina,Chile
+2011,Masaurhi,India
+2011,Matriz,Brazil
+2011,Maverick,United States
+2011,Meath,Ireland
+2011,Medchal,India
+2011,Medinipur,India
+2011,Melesse,France
+2011,Melikgazi,Turkey
+2011,Mendarda,India
+2011,Mercer,United States
+2011,Middlesex,United States
+2011,Milwaukee,United States
+2011,Mississauga,Canada
+2011,Moema,Brazil
+2011,Mogi das Cruzes,Brazil
+2011,Mole Valley,United Kingdom
+2011,Mondubim,Brazil
+2011,Monmouth,United States
+2011,Monroe,United States
+2011,Monterrey,Mexico
+2011,Montgomery,United States
+2011,Morris,United States
+2011,Mucuripe,Brazil
+2011,Mumbai,India
+2011,Mundargi,India
+2011,Mylapore Tiruvallikk,India
+2011,München,Germany
+2011,Nabha,India
+2011,Nagpur,India
+2011,Nanchang,China
+2011,Nandigama,India
+2011,Nanjing,China
+2011,Nantong,China
+2011,Narsapur,India
+2011,Nashik,India
+2011,Nelamangala,India
+2011,Neuss,Germany
+2011,New Castle,United States
+2011,New Haven,United States
+2011,New London,United States
+2011,New York,United States
+2011,Ningbo,China
+2011,Ninghe,China
+2011,Nishinomiya,Japan
+2011,Niterói,Brazil
+2011,Nizamabad,India
+2011,Nkonkobe,South Africa
+2011,Nokia,Finland
+2011,Norfolk,United States
+2011,Noroeste,Brazil
+2011,Norte,Brazil
+2011,Nova Almeida,Brazil
+2011,Nova Friburgo,Brazil
+2011,Nova Lima,Brazil
+2011,Oakland,United States
+2011,Oeste,Brazil
+2011,Onondaga,United States
+2011,Orange,United States
+2011,Osaka,Japan
+2011,Osasco,Brazil
+2011,Ouachita,United States
+2011,Ourinhos,Brazil
+2011,Ouro Preto,Brazil
+2011,Outagamie,United States
+2011,Pachuca de Soto,Mexico
+2011,Pacé,France
+2011,Palghat,India
+2011,Pampulha,Brazil
+2011,Parangaba,Brazil
+2011,Paris,France
+2011,Pasco,United States
+2011,Paud,India
+2011,Paulínia,Brazil
+2011,Peddapuram,India
+2011,Pedreira,Brazil
+2011,Perambur Purasavakam,India
+2011,Perdizes,Brazil
+2011,Pierce,United States
+2011,Pima,United States
+2011,Pinellas,United States
+2011,Piracicaba,Brazil
+2011,Polk,United States
+2011,Pollachi,India
+2011,Portao,Brazil
+2011,Porto Alegre,Brazil
+2011,Pradópolis,Brazil
+2011,Prague,Czech Republic
+2011,Presidente Jânio Quadros,Brazil
+2011,Puente Alto,Chile
+2011,Pune,India
+2011,Purnia,India
+2011,Puruliya,India
+2011,Qingdao,China
+2011,Quanzhou,China
+2011,Queens,United States
+2011,Quiririm,Brazil
+2011,R.A. Sul,Brazil
+2011,Racine,United States
+2011,Raichur,India
+2011,Rajpura,India
+2011,Ramgarh,India
+2011,Ramsey,United States
+2011,Rath,India
+2011,Ratingen,Germany
+2011,Regensburg,Germany
+2011,Reigate and Banstead,United Kingdom
+2011,Reutlingen,Germany
+2011,Ribeirao Preto,Brazil
+2011,Rio Pequeno,Brazil
+2011,Rockingham,United States
+2011,Rodrigo Silva,Brazil
+2011,Roma,Italy
+2011,Rpa 3,Brazil
+2011,Rpa 4,Brazil
+2011,Rudersdal,Denmark
+2011,Rushan,China
+2011,Rusk,United States
+2011,Rutland,United States
+2011,Sagar,India
+2011,Saharanpur,India
+2011,Saidapet,India
+2011,Saint Croix,United States
+2011,Saint Johns,United States
+2011,Salt Lake,United States
+2011,Sambaji,India
+2011,Sambalpur,India
+2011,Samsun Merkezi Merkezi,Turkey
+2011,San Bernardino,United States
+2011,San Diego,United States
+2011,San Francisco,United States
+2011,San Mateo,United States
+2011,San Pietro Di Feletto,Italy
+2011,Sanand,India
+2011,Sangareddi,India
+2011,Santa Cecília,Brazil
+2011,Santa Clara,United States
+2011,Santa Cruz,Brazil
+2011,Santa Fe,United States
+2011,Santa Felicidade,Brazil
+2011,Santa Isabel Cholula,Mexico
+2011,Santa Teresa,Brazil
+2011,Santana de Parnaíba,Brazil
+2011,Santiago,Chile
+2011,Santo Amaro,Brazil
+2011,Santo André,Brazil
+2011,Santos,Brazil
+2011,Saratoga,United States
+2011,Schaffhausen,Switzerland
+2011,Schenectady,United States
+2011,Se,Brazil
+2011,Segundo Subdistrito,Brazil
+2011,Selçuklu,Turkey
+2011,Seminole,United States
+2011,Senna Comasco,Italy
+2011,Seongnam,South Korea
+2011,Seoul,South Korea
+2011,Seropédica,Brazil
+2011,Sertaozinho,Brazil
+2011,Sexta Regiao,Brazil
+2011,Shanghai,China
+2011,Shantou,China
+2011,Shaoxing,China
+2011,Shenyang,China
+2011,Shenyang Shì,China
+2011,Shenzhen,China
+2011,Shijiazhuang,China
+2011,Shimoga,India
+2011,Shuangbai,China
+2011,Sihui,China
+2011,Slough,United Kingdom
+2011,Solapur,India
+2011,Sollentuna,Sweden
+2011,Somerset,United States
+2011,Sonipat,India
+2011,Sonoma,United States
+2011,St. John's,Canada
+2011,Suffolk,United States
+2011,Suzhou,China
+2011,São Caetano do Sul,Brazil
+2011,São Carlos,Brazil
+2011,São José do Rio Preto,Brazil
+2011,São José dos Campos,Brazil
+2011,São João d'Aliança,Brazil
+2011,Taguatinga,Brazil
+2011,Tai An,China
+2011,Taicang,China
+2011,Taizhou,China
+2011,Talcahuano,Chile
+2011,Tarrant,United States
+2011,Taubaté,Brazil
+2011,Temixco,Mexico
+2011,Tenkasi,India
+2011,Tepotzotlán,Mexico
+2011,Terra Rica,Brazil
+2011,Thane,India
+2011,The Hills,Australia
+2011,Thomas,United States
+2011,Tianjin,China
+2011,Tijuca,Brazil
+2011,Tippecanoe,United States
+2011,Tiruchchirappalli,India
+2011,Tokyo,Japan
+2011,Tompkins,United States
+2011,Tongren,China
+2011,Toronto,Canada
+2011,Toyama,Japan
+2011,Travis,United States
+2011,Tres Aliancas,Brazil
+2011,Tultitlán,Mexico
+2011,Turaiyur,India
+2011,Tübingen,Germany
+2011,Udaipur,India
+2011,Udaiyarpalaiyam,India
+2011,Udumalaippettai,India
+2011,Ulaan Chab,China
+2011,Ulster,United States
+2011,Unidade Territorial I,Brazil
+2011,Unincorporated Australian Capital Territory,Australia
+2011,Union,United States
+2011,Utah,United States
+2011,Vadodara,India
+2011,Varanasi,India
+2011,Varzea do Caldas,Brazil
+2011,Venda Nova,Brazil
+2011,Ventura,United States
+2011,Viamão,Brazil
+2011,Vijayawada,India
+2011,Vila Isabel,Brazil
+2011,Vila Leopoldina,Brazil
+2011,Vila Mariana,Brazil
+2011,Vila Prudente,Brazil
+2011,Vila Sonia,Brazil
+2011,Villa Poma,Italy
+2011,Villa de Alvarez,Mexico
+2011,Vinukonda,India
+2011,Virginia Beach,United States
+2011,Vlaardingen,Netherlands
+2011,Volta Redonda,Brazil
+2011,Vriddhachalam,India
+2011,Wadhwan,India
+2011,Waghoriya,India
+2011,Wake,United States
+2011,Walldorf,Germany
+2011,Warren,United States
+2011,Washington,United States
+2011,Washtenaw,United States
+2011,Waukesha,United States
+2011,Wayne,United States
+2011,Wealden,United Kingdom
+2011,Weifang,China
+2011,Weihai,China
+2011,Weinitzen,Austria
+2011,Wenzhou,China
+2011,Whatcom,United States
+2011,Williamson,United States
+2011,Winnebago,United States
+2011,Wirral,United Kingdom
+2011,Worcester,United States
+2011,Wuhan,China
+2011,Wuhu,China
+2011,Wuwei,China
+2011,Wuxi,China
+2011,Würzburg,Germany
+2011,Xi'an,China
+2011,Xiamen,China
+2011,Xinghua,China
+2011,Xingtai,China
+2011,Xuchang Shì,China
+2011,Xuzhou,China
+2011,Yancheng,China
+2011,Yangzhou,China
+2011,Yantai,China
+2011,Yichun,China
+2011,Yinchuan,China
+2011,Yizheng,China
+2011,Yokohama,Japan
+2011,Yüreğir,Turkey
+2011,Zapopan,Mexico
+2011,Zengcheng,China
+2011,Zhangjiakou,China
+2011,Zhangzhou,China
+2011,Zhanjiang,China
+2011,Zhengzhou,China
+2011,Zhenjiang,China
+2011,Zhoukou,China
+2011,Zhoushan,China
+2011,Zhuhai,China
+2011,Zollikon,Switzerland
+2011,Zona 7,Brazil
+2011,Zürich,Switzerland
+2011,Çubuk,Turkey

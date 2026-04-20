@@ -1,0 +1,672 @@
+city_1,country_1,city_2,country_2,weight,period
+Aachen,Germany,Brecht,Germany,1,1986-1988
+Aachen,Germany,Châtelet,Belgium,1,1986-1988
+Aachen,Germany,City of Johannesburg,South Africa,1,1986-1988
+Aachen,Germany,Dortmund,Germany,1,1986-1988
+Aachen,Germany,Hangzhou,China,1,1986-1988
+Aachen,Germany,Jülich,Germany,1,1986-1988
+Aachen,Germany,Lagoa,Brazil,1,1986-1988
+Aachen,Germany,Moema,Brazil,1,1986-1988
+Aachen,Germany,Neuss,Germany,1,1986-1988
+Aguascalientes,Mexico,Collin,United States,1,1986-1988
+Aguascalientes,Mexico,Grayson,United States,2,1986-1988
+Aguascalientes,Mexico,Hamilton,United States,1,1986-1988
+Aguascalientes,Mexico,Tarrant,United States,1,1986-1988
+Aguascalientes,Mexico,Tuscarawas,United States,1,1986-1988
+Alachua,United States,Beijing,China,1,1986-1988
+Alachua,United States,Broward,United States,1,1986-1988
+Alachua,United States,Fairfield,United States,2,1986-1988
+Alachua,United States,Ghatanji,India,1,1986-1988
+Alachua,United States,Los Angeles,United States,4,1986-1988
+Alachua,United States,Middlesex,United States,2,1986-1988
+Alachua,United States,Thane,India,1,1986-1988
+Allahabad,India,Santa Clara,United States,1,1986-1988
+Allegheny,United States,Nanjing,China,3,1986-1988
+Ancona,Italy,Jinan,China,1,1986-1988
+Ancona,Italy,Livorno,Italy,1,1986-1988
+Ancona,Italy,Milano,Italy,1,1986-1988
+Ancona,Italy,Pisa,Italy,1,1986-1988
+Ancona,Italy,San Donato Milanese,Italy,1,1986-1988
+Apodaca,Mexico,Monterrey,Mexico,5,1986-1988
+Apodaca,Mexico,San Pedro Garza García,Mexico,2,1986-1988
+Aracaju,Brazil,Centro,Brazil,1,1986-1988
+Aramberri,Mexico,Fairfield,United States,1,1986-1988
+Aramberri,Mexico,Miami-Dade,United States,1,1986-1988
+Atizapán de Zaragoza,Mexico,Distrito Federal,Mexico,1,1986-1988
+Atizapán de Zaragoza,Mexico,Los Angeles,United States,1,1986-1988
+Atizapán de Zaragoza,Mexico,Santa Clara,United States,1,1986-1988
+Atizapán de Zaragoza,Mexico,Toluca,Mexico,1,1986-1988
+Auzeville-Tolosane,France,Jaboatão dos Guararapes,Brazil,1,1986-1988
+Auzeville-Tolosane,France,Toulouse,France,1,1986-1988
+Bad Dürkheim,Germany,Cederberg,South Africa,1,1986-1988
+Bad Dürkheim,Germany,Stellenbosch,South Africa,1,1986-1988
+Bad Soden am Taunus,Germany,City of Cape Town,South Africa,2,1986-1988
+Bad Soden am Taunus,Germany,Erkrath,Germany,6,1986-1988
+Bad Vilbel,Germany,Hanau,Germany,2,1986-1988
+Bad Vilbel,Germany,Santiago,Chile,4,1986-1988
+Baise,China,Bromsgrove,United Kingdom,1,1986-1988
+Baise,China,Buthiers,France,1,1986-1988
+Baise,China,Corby,United Kingdom,1,1986-1988
+Baise,China,East Riding of Yorkshire,United Kingdom,1,1986-1988
+Baise,China,Forest of Dean,United Kingdom,1,1986-1988
+Baise,China,Janville-sur-Juine,France,1,1986-1988
+Baise,China,Kingston upon Hull,United Kingdom,3,1986-1988
+Baise,China,Nancy,France,1,1986-1988
+Baltimore,United States,Chengdu,China,1,1986-1988
+Baltimore,United States,Lafayette,United States,1,1986-1988
+Baltimore,United States,Norfolk,United States,1,1986-1988
+Baltimore,United States,Onondaga,United States,1,1986-1988
+Baltimore,United States,Suffolk,United States,1,1986-1988
+Banera,India,San Mateo,United States,1,1986-1988
+Banera,India,Santa Clara,United States,1,1986-1988
+Bangalore,India,Cameron,United States,1,1986-1988
+Bangalore,India,Clark,United States,1,1986-1988
+Bangalore,India,Clarke,United States,1,1986-1988
+Bangalore,India,Erkrath,Germany,1,1986-1988
+Bangalore,India,Franklin,United States,1,1986-1988
+Bangalore,India,Greene,United States,1,1986-1988
+Bangalore,India,Hachiōji,Japan,1,1986-1988
+Bangalore,India,Jülich,Germany,1,1986-1988
+Bangalore,India,Kawasaki,Japan,1,1986-1988
+Bangalore,India,Kodaira,Japan,1,1986-1988
+Bangalore,India,Kokubunji,Japan,1,1986-1988
+Bangalore,India,Montgomery,United States,8,1986-1988
+Bangalore,India,Neuss,Germany,1,1986-1988
+Bangalore,India,Odawara,Japan,4,1986-1988
+Bangalore,India,Santa Clara,United States,2,1986-1988
+Bangalore,India,Tachikawa,Japan,1,1986-1988
+Baoding,China,Beijing,China,5,1986-1988
+Baoding,China,Fulton,United States,1,1986-1988
+Baoding,China,South Cambridgeshire,United Kingdom,1,1986-1988
+Baoding,China,Tai'an,China,1,1986-1988
+Basildon,United Kingdom,Bedford,United Kingdom,2,1986-1988
+Basildon,United Kingdom,Danderyd,Sweden,1,1986-1988
+Basildon,United Kingdom,Edinburgh,United Kingdom,1,1986-1988
+Basildon,United Kingdom,Ethekwini,South Africa,1,1986-1988
+Bedford,United Kingdom,Danderyd,Sweden,2,1986-1988
+Bedford,United Kingdom,Edinburgh,United Kingdom,2,1986-1988
+Bedford,United Kingdom,Ethekwini,South Africa,2,1986-1988
+Beijing,China,Broward,United States,2,1986-1988
+Beijing,China,Cook,United States,1,1986-1988
+Beijing,China,Essex,United States,4,1986-1988
+Beijing,China,Jülich,Germany,1,1986-1988
+Beijing,China,Linfen,China,3,1986-1988
+Beijing,China,Placer,United States,1,1986-1988
+Beijing,China,Qinhuangdao,China,4,1986-1988
+Beijing,China,Ramsey,United States,7,1986-1988
+Beijing,China,Shenzhen,China,3,1986-1988
+Beijing,China,Shiyan,China,12,1986-1988
+Beijing,China,South Cambridgeshire,United Kingdom,11,1986-1988
+Beijing,China,Story,United States,1,1986-1988
+Beijing,China,Tianjin,China,6,1986-1988
+Beijing,China,Tolland,United States,1,1986-1988
+Beijing,China,Westchester,United States,1,1986-1988
+Beijing,China,Yuncheng,China,21,1986-1988
+Beijing,China,Zhengzhou,China,1,1986-1988
+Bela Vista,Brazil,São Carlos,Brazil,1,1986-1988
+Bela Vista,Brazil,Vila Mariana,Brazil,1,1986-1988
+Berlin,Germany,City of Tshwane,South Africa,14,1986-1988
+Berlin,Germany,Jefferson,United States,1,1986-1988
+Berlin,Germany,Wiesbaden,Germany,1,1986-1988
+Bharuch,India,Valsad,India,3,1986-1988
+Bhopal,India,Orange,United States,2,1986-1988
+Blagnac,France,Distrito Federal,Mexico,2,1986-1988
+Blagnac,France,Ramonville-Saint-Agne,France,2,1986-1988
+Blagnac,France,Saint-Orens-de-Gameville,France,2,1986-1988
+Blagnac,France,Toulouse,France,2,1986-1988
+Bombay,India,Frankfurt am Main,Germany,1,1986-1988
+Bombay,India,Idstein,Germany,3,1986-1988
+Bombay,India,Kelkheim (Taunus),Germany,1,1986-1988
+Bombay,India,Kriftel,Germany,1,1986-1988
+Bombay,India,Königstein,Germany,1,1986-1988
+Bombay,India,Langenwetzendorf,Germany,1,1986-1988
+Bombay,India,Marburg,Germany,2,1986-1988
+Bombay,India,Mumbai,India,54,1986-1988
+Botafogo,Brazil,Gagny,France,2,1986-1988
+Botafogo,Brazil,Krefeld,Germany,2,1986-1988
+Botafogo,Brazil,Lagoa,Brazil,3,1986-1988
+Botafogo,Brazil,Odenthal,Germany,2,1986-1988
+Botafogo,Brazil,Paris,France,2,1986-1988
+Botafogo,Brazil,Pinheiros,Brazil,2,1986-1988
+Botafogo,Brazil,Porto Alegre,Brazil,2,1986-1988
+Bourg-la-Reine,France,Kolkata,India,2,1986-1988
+Bourg-la-Reine,France,Le Vésinet,France,2,1986-1988
+Bourg-la-Reine,France,Paris,France,6,1986-1988
+Bourg-la-Reine,France,Taverny,France,2,1986-1988
+Brantford,Canada,Nkonkobe,South Africa,2,1986-1988
+Brazilia,Brazil,Brussel,Belgium,1,1986-1988
+Brazilia,Brazil,Harelbeke,Belgium,1,1986-1988
+Brazilia,Brazil,Lago Norte,Brazil,1,1986-1988
+Brazilia,Brazil,Los Angeles,United States,1,1986-1988
+Brazilia,Brazil,Orange,United States,1,1986-1988
+Brazilia,Brazil,Zedelgem,Belgium,1,1986-1988
+Brecht,Germany,Dortmund,Germany,1,1986-1988
+Brecht,Germany,Jülich,Germany,1,1986-1988
+Brecht,Germany,Lagoa,Brazil,1,1986-1988
+Bretten,Germany,Kou-Kamma,South Africa,1,1986-1988
+Bretten,Germany,Pforzheim,Germany,1,1986-1988
+Breuillet,France,Naucalpan de Juárez,Mexico,1,1986-1988
+Bromsgrove,United Kingdom,Corby,United Kingdom,1,1986-1988
+Bromsgrove,United Kingdom,East Riding of Yorkshire,United Kingdom,1,1986-1988
+Bromsgrove,United Kingdom,Forest of Dean,United Kingdom,1,1986-1988
+Bromsgrove,United Kingdom,Kingston upon Hull,United Kingdom,3,1986-1988
+Brotas,Brazil,Catu,Brazil,3,1986-1988
+Bruck an der Mur,Austria,Grafenbach-St. Valentin,Austria,2,1986-1988
+Bruck an der Mur,Austria,Istanbul,Turkey,2,1986-1988
+Bruck an der Mur,Austria,Leoben,Austria,8,1986-1988
+Bruck an der Mur,Austria,Sankt Lorenzen im Mürztal,Austria,2,1986-1988
+Bruck an der Mur,Austria,Stuttgart,Germany,2,1986-1988
+Brussel,Belgium,Gent,Belgium,8,1986-1988
+Brussel,Belgium,Harelbeke,Belgium,1,1986-1988
+Brussel,Belgium,Lago Norte,Brazil,1,1986-1988
+Brussel,Belgium,León,Mexico,4,1986-1988
+Brussel,Belgium,Los Angeles,United States,1,1986-1988
+Brussel,Belgium,Zedelgem,Belgium,1,1986-1988
+Brussel,Belgium,Zemst,Belgium,4,1986-1988
+Budapesti,Hungary,Gyöngyös,Hungary,4,1986-1988
+Budapesti,Hungary,Kolkata,India,4,1986-1988
+Budenheim,Germany,Ingelheim am Rhein,Germany,1,1986-1988
+Budenheim,Germany,Mainz,Germany,2,1986-1988
+Budenheim,Germany,Suzano,Brazil,3,1986-1988
+Budenheim,Germany,Wiesbaden,Germany,3,1986-1988
+Buffalo City,South Africa,City of Cape Town,South Africa,1,1986-1988
+Buffalo City,South Africa,Ekurhuleni,South Africa,1,1986-1988
+Buthiers,France,Janville-sur-Juine,France,1,1986-1988
+Buthiers,France,Nancy,France,1,1986-1988
+Cacoal,Brazil,Joinville,Brazil,1,1986-1988
+Camden,United States,Campinas,Brazil,1,1986-1988
+Camden,United States,Ribeirao Preto,Brazil,1,1986-1988
+Cameron,United States,Clark,United States,1,1986-1988
+Cameron,United States,Clarke,United States,1,1986-1988
+Cameron,United States,Franklin,United States,1,1986-1988
+Cameron,United States,Greene,United States,1,1986-1988
+Cameron,United States,Hyderabad,India,1,1986-1988
+Cameron,United States,Montgomery,United States,5,1986-1988
+Campbell,United States,Centro,Brazil,1,1986-1988
+Campinas,Brazil,Centro,Brazil,2,1986-1988
+Campinas,Brazil,Chittenden,United States,1,1986-1988
+Campinas,Brazil,Düsseldorf,Germany,2,1986-1988
+Campinas,Brazil,Fairfield,United States,1,1986-1988
+Campinas,Brazil,Kaarst,Germany,1,1986-1988
+Campinas,Brazil,Lyon,France,1,1986-1988
+Campinas,Brazil,Matriz,Brazil,3,1986-1988
+Campinas,Brazil,Mornant,France,1,1986-1988
+Campinas,Brazil,Neuss,Germany,2,1986-1988
+Campinas,Brazil,Piracicaba,Brazil,2,1986-1988
+Campinas,Brazil,Ribeirao Preto,Brazil,1,1986-1988
+Campinas,Brazil,Stuttgart,Germany,2,1986-1988
+Campinas,Brazil,São José dos Campos,Brazil,1,1986-1988
+Campinas,Brazil,São Mateus do Sul,Brazil,5,1986-1988
+Campinas,Brazil,Villeurbanne,France,1,1986-1988
+Cederberg,South Africa,Stellenbosch,South Africa,1,1986-1988
+Centro,Brazil,Copacabana,Brazil,2,1986-1988
+Centro,Brazil,Harris,United States,2,1986-1988
+Centro,Brazil,Joinville,Brazil,8,1986-1988
+Centro,Brazil,João Pessoa,Brazil,1,1986-1988
+Centro,Brazil,Macomb,United States,1,1986-1988
+Centro,Brazil,Matriz,Brazil,7,1986-1988
+Centro,Brazil,Niterói,Brazil,3,1986-1988
+Centro,Brazil,Nye,United States,2,1986-1988
+Centro,Brazil,Oxford,United Kingdom,1,1986-1988
+Centro,Brazil,Paraíso,Brazil,2,1986-1988
+Centro,Brazil,Paris,France,2,1986-1988
+Centro,Brazil,Saulx-les-Chartreux,France,2,1986-1988
+Centro,Brazil,São José dos Campos,Brazil,2,1986-1988
+Centro,Brazil,São Mateus do Sul,Brazil,10,1986-1988
+Centro,Brazil,Vale of White Horse,United Kingdom,1,1986-1988
+Centro,Brazil,Ventura,United States,9,1986-1988
+Centro-Sul,Brazil,Hennepin,United States,1,1986-1988
+Centro-Sul,Brazil,Monroe,United States,1,1986-1988
+Centro-Sul,Brazil,Plymouth,United States,1,1986-1988
+Centro-Sul,Brazil,Ramsey,United States,1,1986-1988
+Cergy,France,City of Johannesburg,South Africa,1,1986-1988
+Cergy,France,Cook,United States,1,1986-1988
+Chandigarh,India,Middlesex,United States,1,1986-1988
+Chandigarh,India,Monmouth,United States,1,1986-1988
+Chandigarh,India,Morris,United States,2,1986-1988
+Chandigarh,India,Oneida,United States,1,1986-1988
+Chandigarh,India,Ontario,United States,1,1986-1988
+Charnwood,United Kingdom,Rustenburg,South Africa,1,1986-1988
+Chengalpattu,India,Karlsruhe,Germany,1,1986-1988
+Chengalpattu,India,Stutensee,Germany,1,1986-1988
+Chengdu,China,Lafayette,United States,1,1986-1988
+Chengdu,China,Norfolk,United States,1,1986-1988
+Chengdu,China,Onondaga,United States,1,1986-1988
+Chengdu,China,Stanislaus,United States,1,1986-1988
+Chengdu,China,Suffolk,United States,1,1986-1988
+Cheshire West and Chester,United Kingdom,Delhi,India,1,1986-1988
+Cheshire West and Chester,United Kingdom,Wirral,United Kingdom,3,1986-1988
+Chácara,Brazil,Lapa,Brazil,2,1986-1988
+Chácara,Brazil,Saúde,Brazil,2,1986-1988
+Chácara,Brazil,São Carlos,Brazil,4,1986-1988
+Châtelet,Belgium,Moema,Brazil,1,1986-1988
+City of Cape Town,South Africa,City of Johannesburg,South Africa,3,1986-1988
+City of Cape Town,South Africa,Drakenstein,South Africa,2,1986-1988
+City of Cape Town,South Africa,Durham,United Kingdom,1,1986-1988
+City of Cape Town,South Africa,Erkrath,Germany,6,1986-1988
+City of Cape Town,South Africa,Parker,United States,3,1986-1988
+City of Cape Town,South Africa,Sainte-Anne-des-Lacs,Canada,1,1986-1988
+City of Cape Town,South Africa,Stellenbosch,South Africa,2,1986-1988
+City of Cape Town,South Africa,Surrey Heath,United Kingdom,1,1986-1988
+City of Johannesburg,South Africa,City of Tshwane,South Africa,4,1986-1988
+City of Johannesburg,South Africa,Cook,United States,1,1986-1988
+City of Johannesburg,South Africa,Delft,Netherlands,1,1986-1988
+City of Johannesburg,South Africa,Durham,United Kingdom,2,1986-1988
+City of Johannesburg,South Africa,Ekurhuleni,South Africa,6,1986-1988
+City of Johannesburg,South Africa,George,South Africa,1,1986-1988
+City of Johannesburg,South Africa,Hambleton,United Kingdom,2,1986-1988
+City of Johannesburg,South Africa,Lake,United States,1,1986-1988
+City of Johannesburg,South Africa,Maricopa,United States,1,1986-1988
+City of Johannesburg,South Africa,Montréal,Canada,1,1986-1988
+City of Johannesburg,South Africa,München,Germany,1,1986-1988
+City of Johannesburg,South Africa,Ngwathe,South Africa,2,1986-1988
+City of Johannesburg,South Africa,Nxuba,South Africa,1,1986-1988
+City of Johannesburg,South Africa,Roanoke City,United States,1,1986-1988
+City of Johannesburg,South Africa,Rustenburg,South Africa,1,1986-1988
+City of Johannesburg,South Africa,Tel Aviv,Israel,2,1986-1988
+City of Tshwane,South Africa,Ethekwini,South Africa,1,1986-1988
+City of Tshwane,South Africa,Greenville,United States,1,1986-1988
+City of Tshwane,South Africa,Hannover,Germany,2,1986-1988
+City of Tshwane,South Africa,Jefferson,United States,2,1986-1988
+City of Tshwane,South Africa,The Msunduzi,South Africa,1,1986-1988
+City of Tshwane,South Africa,Wiesbaden,Germany,2,1986-1988
+Clark,United States,Clarke,United States,1,1986-1988
+Clark,United States,Franklin,United States,1,1986-1988
+Clark,United States,Greene,United States,1,1986-1988
+Clark,United States,Montgomery,United States,4,1986-1988
+Clarke,United States,Franklin,United States,1,1986-1988
+Clarke,United States,Greene,United States,1,1986-1988
+Clarke,United States,Montgomery,United States,4,1986-1988
+Clausthal-Zellerfeld,Germany,Tome,Chile,2,1986-1988
+Coimbatore,India,Middlesex,United States,1,1986-1988
+Coimbatore,India,Suffolk,United States,2,1986-1988
+Collin,United States,Grayson,United States,2,1986-1988
+Collin,United States,Hamilton,United States,1,1986-1988
+Collin,United States,Tarrant,United States,1,1986-1988
+Collin,United States,Tuscarawas,United States,1,1986-1988
+Comondú,Mexico,Winnebago,United States,2,1986-1988
+Cook,United States,Montgomery,United States,1,1986-1988
+Cook,United States,Shanghai,China,1,1986-1988
+Copacabana,Brazil,Joinville,Brazil,13,1986-1988
+Copacabana,Brazil,Paraíso,Brazil,2,1986-1988
+Copacabana,Brazil,Tijuca,Brazil,1,1986-1988
+Copacabana,Brazil,Vila Mariana,Brazil,1,1986-1988
+Corby,United Kingdom,East Riding of Yorkshire,United Kingdom,1,1986-1988
+Corby,United Kingdom,Forest of Dean,United Kingdom,1,1986-1988
+Corby,United Kingdom,Kingston upon Hull,United Kingdom,3,1986-1988
+Corinto,Brazil,Santa Rita do Sapucaí,Brazil,1,1986-1988
+Cuernavaca,Mexico,Distrito Federal,Mexico,1,1986-1988
+Cuernavaca,Mexico,Johnson,United States,1,1986-1988
+Cuernavaca,Mexico,New York,United States,4,1986-1988
+Cuernavaca,Mexico,San Diego,United States,2,1986-1988
+Culiacán,Mexico,Louannec,France,1,1986-1988
+Culiacán,Mexico,Plestin-les-Grèves,France,1,1986-1988
+Cuyahoga,United States,Istanbul,Turkey,1,1986-1988
+Cuyahoga,United States,Washtenaw,United States,1,1986-1988
+Danderyd,Sweden,Edinburgh,United Kingdom,1,1986-1988
+Danderyd,Sweden,Ethekwini,South Africa,1,1986-1988
+Davidson,United States,Davison,United States,2,1986-1988
+Davidson,United States,Montgomery,United States,2,1986-1988
+Davidson,United States,Varanasi,India,2,1986-1988
+Davison,United States,Montgomery,United States,2,1986-1988
+Davison,United States,Varanasi,India,2,1986-1988
+Delaware,United States,Montgomery,United States,1,1986-1988
+Delaware,United States,Patna,India,1,1986-1988
+Delhi,India,Hampden,United States,6,1986-1988
+Delhi,India,Hampshire,United States,6,1986-1988
+Delhi,India,Wirral,United Kingdom,3,1986-1988
+Dist. Juchitan,Mexico,Tompkins,United States,1,1986-1988
+Distrito Federal,Mexico,Drammen,Norway,1,1986-1988
+Distrito Federal,Mexico,Guadalajara,Mexico,1,1986-1988
+Distrito Federal,Mexico,Huixquilucan,Mexico,2,1986-1988
+Distrito Federal,Mexico,Juárez,Mexico,1,1986-1988
+Distrito Federal,Mexico,Karlstad,Sweden,1,1986-1988
+Distrito Federal,Mexico,Madrid,Spain,1,1986-1988
+Distrito Federal,Mexico,Metepec,Mexico,1,1986-1988
+Distrito Federal,Mexico,Mont-Royal,Canada,1,1986-1988
+Distrito Federal,Mexico,Morelia,Mexico,3,1986-1988
+Distrito Federal,Mexico,Naucalpan de Juárez,Mexico,2,1986-1988
+Distrito Federal,Mexico,New London,United States,1,1986-1988
+Distrito Federal,Mexico,New York,United States,3,1986-1988
+Distrito Federal,Mexico,Ramonville-Saint-Agne,France,2,1986-1988
+Distrito Federal,Mexico,Saint-Orens-de-Gameville,France,2,1986-1988
+Distrito Federal,Mexico,San Diego,United States,1,1986-1988
+Distrito Federal,Mexico,Santa Clara,United States,7,1986-1988
+Distrito Federal,Mexico,Tompkins,United States,5,1986-1988
+Distrito Federal,Mexico,Toulouse,France,2,1986-1988
+Dortmund,Germany,Jülich,Germany,1,1986-1988
+Dortmund,Germany,Lagoa,Brazil,1,1986-1988
+Drammen,Norway,Karlstad,Sweden,1,1986-1988
+Düsseldorf,Germany,Kaarst,Germany,2,1986-1988
+Düsseldorf,Germany,Neuss,Germany,4,1986-1988
+East Riding of Yorkshire,United Kingdom,Forest of Dean,United Kingdom,1,1986-1988
+East Riding of Yorkshire,United Kingdom,Kingston upon Hull,United Kingdom,3,1986-1988
+Edinburgh,United Kingdom,Ethekwini,South Africa,1,1986-1988
+Ekurhuleni,South Africa,Ephraim Mogale,South Africa,1,1986-1988
+Ekurhuleni,South Africa,Essen,Germany,1,1986-1988
+Ekurhuleni,South Africa,London,United Kingdom,1,1986-1988
+Ekurhuleni,South Africa,Maassluis,Netherlands,1,1986-1988
+Ekurhuleni,South Africa,Redditch,United Kingdom,1,1986-1988
+Ekurhuleni,South Africa,Roanoke City,United States,1,1986-1988
+El Paso,United States,Middlesex,United States,1,1986-1988
+El Paso,United States,Rosales,Mexico,1,1986-1988
+Erkrath,Germany,Jülich,Germany,1,1986-1988
+Erkrath,Germany,Neuss,Germany,1,1986-1988
+Erlangen,Germany,Gurgaon,India,2,1986-1988
+Erlangen,Germany,Höchstadt a.d. Aisch,Germany,2,1986-1988
+Erlangen,Germany,Unterhaching,Germany,2,1986-1988
+Essex,United States,Ramsey,United States,2,1986-1988
+Ethekwini,South Africa,The Msunduzi,South Africa,1,1986-1988
+Ethekwini,South Africa,Weidenbach,Germany,2,1986-1988
+Fairfield,United States,Ghatanji,India,1,1986-1988
+Fairfield,United States,Los Angeles,United States,4,1986-1988
+Fairfield,United States,Miami-Dade,United States,1,1986-1988
+Fairfield,United States,Middlesex,United States,2,1986-1988
+Fairfield,United States,Mossel Bay,South Africa,1,1986-1988
+Fairfield,United States,Nama Khoi,South Africa,1,1986-1988
+Fairfield,United States,Thane,India,1,1986-1988
+Forest of Dean,United Kingdom,Kingston upon Hull,United Kingdom,3,1986-1988
+Frankenthal (Pfalz),Germany,Ladenburg,Germany,2,1986-1988
+Frankenthal (Pfalz),Germany,Otterstadt,Germany,2,1986-1988
+Frankenthal (Pfalz),Germany,São Bernardo,Brazil,2,1986-1988
+Frankenthal (Pfalz),Germany,Weinheim,Germany,2,1986-1988
+Frankfurt am Main,Germany,Happurg,Germany,1,1986-1988
+Frankfurt am Main,Germany,Idstein,Germany,1,1986-1988
+Frankfurt am Main,Germany,Kelkheim (Taunus),Germany,1,1986-1988
+Frankfurt am Main,Germany,Kriftel,Germany,1,1986-1988
+Frankfurt am Main,Germany,Königstein,Germany,2,1986-1988
+Frankfurt am Main,Germany,Langenwetzendorf,Germany,1,1986-1988
+Frankfurt am Main,Germany,Mumbai,India,8,1986-1988
+Franklin,United States,Greene,United States,1,1986-1988
+Franklin,United States,Montgomery,United States,4,1986-1988
+Fresno,United States,Ganzhou,China,1,1986-1988
+Fresno,United States,Ontario,United States,2,1986-1988
+Fulton,United States,Tai'an,China,1,1986-1988
+Gagny,France,Moema,Brazil,1,1986-1988
+Gagny,France,Paris,France,4,1986-1988
+Gagny,France,Se,Brazil,1,1986-1988
+Ganzhou,China,Ontario,United States,2,1986-1988
+Gent,Belgium,León,Mexico,4,1986-1988
+Gent,Belgium,Zemst,Belgium,4,1986-1988
+Ghatanji,India,Los Angeles,United States,2,1986-1988
+Ghatanji,India,Middlesex,United States,1,1986-1988
+Grafenbach-St. Valentin,Austria,Istanbul,Turkey,1,1986-1988
+Grafenbach-St. Valentin,Austria,Leoben,Austria,4,1986-1988
+Grafenbach-St. Valentin,Austria,Sankt Lorenzen im Mürztal,Austria,1,1986-1988
+Grafenbach-St. Valentin,Austria,Stuttgart,Germany,1,1986-1988
+Grayson,United States,Hamilton,United States,2,1986-1988
+Grayson,United States,Tarrant,United States,2,1986-1988
+Grayson,United States,Tuscarawas,United States,2,1986-1988
+Greene,United States,Montgomery,United States,4,1986-1988
+Guadalupe,Mexico,San Pedro Garza García,Mexico,4,1986-1988
+Guangzhou,China,Los Angeles,United States,1,1986-1988
+Guangzhou,China,Saint-Pierre,France,2,1986-1988
+Guangzhou,China,Strasbourg,France,4,1986-1988
+Guangzhou,China,Washtenaw,United States,1,1986-1988
+Gurgaon,India,Höchstadt a.d. Aisch,Germany,1,1986-1988
+Gurgaon,India,Unterhaching,Germany,1,1986-1988
+Gyöngyös,Hungary,Kolkata,India,1,1986-1988
+Göttingen,Germany,Nanjing,China,2,1986-1988
+Hachiōji,Japan,Kawasaki,Japan,1,1986-1988
+Hachiōji,Japan,Kodaira,Japan,1,1986-1988
+Hachiōji,Japan,Kokubunji,Japan,1,1986-1988
+Hachiōji,Japan,Odawara,Japan,4,1986-1988
+Hachiōji,Japan,Tachikawa,Japan,1,1986-1988
+Haifa,Israel,Hennepin,United States,2,1986-1988
+Haifa,Israel,Mumbai,India,1,1986-1988
+Halifax,Canada,Xinmin,China,2,1986-1988
+Hamilton,United States,Tarrant,United States,1,1986-1988
+Hamilton,United States,Tuscarawas,United States,1,1986-1988
+Hampden,United States,Hampshire,United States,6,1986-1988
+Hanau,Germany,Santiago,Chile,4,1986-1988
+Hangzhou,China,Neuss,Germany,1,1986-1988
+Hangzhou,China,Zengcheng,China,2,1986-1988
+Happurg,Germany,Idstein,Germany,1,1986-1988
+Happurg,Germany,Kelkheim (Taunus),Germany,1,1986-1988
+Happurg,Germany,Königstein,Germany,1,1986-1988
+Happurg,Germany,Mumbai,India,5,1986-1988
+Harelbeke,Belgium,Lago Norte,Brazil,1,1986-1988
+Harelbeke,Belgium,Los Angeles,United States,1,1986-1988
+Harelbeke,Belgium,Zedelgem,Belgium,1,1986-1988
+Harris,United States,Nye,United States,2,1986-1988
+Hartford,United States,Nkonkobe,South Africa,1,1986-1988
+Hartford,United States,Oakland,United States,1,1986-1988
+Hefei,China,Suffolk,United States,1,1986-1988
+Hennepin,United States,Monroe,United States,1,1986-1988
+Hennepin,United States,Mumbai,India,2,1986-1988
+Hennepin,United States,Plymouth,United States,1,1986-1988
+Hennepin,United States,Ramsey,United States,1,1986-1988
+Hillsborough,United States,Los Angeles,United States,2,1986-1988
+Hillsborough,United States,Nkonkobe,South Africa,2,1986-1988
+Hillsborough,United States,Oakland,United States,1,1986-1988
+Hillsborough,United States,Wayne,United States,2,1986-1988
+Hinds,United States,Nkonkobe,South Africa,1,1986-1988
+Hinds,United States,Wayne,United States,1,1986-1988
+Hofheim am Taunus,Germany,Königstein,Germany,2,1986-1988
+Hofheim am Taunus,Germany,Suzano,Brazil,2,1986-1988
+Hollola,Finland,Nelson Mandela Bay,South Africa,3,1986-1988
+Hyderabad,India,Montgomery,United States,1,1986-1988
+Höchstadt a.d. Aisch,Germany,Unterhaching,Germany,1,1986-1988
+Idstein,Germany,Kelkheim (Taunus),Germany,2,1986-1988
+Idstein,Germany,Königstein,Germany,1,1986-1988
+Idstein,Germany,Königstein im Taunus,Germany,1,1986-1988
+Idstein,Germany,Mumbai,India,19,1986-1988
+Ingelheim am Rhein,Germany,Mainz,Germany,1,1986-1988
+Ingelheim am Rhein,Germany,Suzano,Brazil,1,1986-1988
+Ingelheim am Rhein,Germany,Wiesbaden,Germany,1,1986-1988
+Ingham,United States,Nkonkobe,South Africa,1,1986-1988
+Ingham,United States,Oakland,United States,1,1986-1988
+Istanbul,Turkey,Leoben,Austria,4,1986-1988
+Istanbul,Turkey,Sankt Lorenzen im Mürztal,Austria,1,1986-1988
+Istanbul,Turkey,Santa Clara,United States,1,1986-1988
+Istanbul,Turkey,Stuttgart,Germany,2,1986-1988
+Istanbul,Turkey,Washtenaw,United States,1,1986-1988
+Jaboatão dos Guararapes,Brazil,Toulouse,France,1,1986-1988
+Janville-sur-Juine,France,Nancy,France,1,1986-1988
+Jardim Paulista,Brazil,Lagoa,Brazil,1,1986-1988
+Jefferson,United States,Nkonkobe,South Africa,2,1986-1988
+Jefferson,United States,Wayne,United States,2,1986-1988
+Jefferson,United States,Wiesbaden,Germany,1,1986-1988
+Jinan,China,Livorno,Italy,1,1986-1988
+Jinan,China,Milano,Italy,1,1986-1988
+Jinan,China,Pisa,Italy,1,1986-1988
+Jinan,China,San Donato Milanese,Italy,1,1986-1988
+Joinville,Brazil,Paraíso,Brazil,8,1986-1988
+Joinville,Brazil,Tijuca,Brazil,5,1986-1988
+Joinville,Brazil,Vila Mariana,Brazil,5,1986-1988
+Juárez,Mexico,Mont-Royal,Canada,1,1986-1988
+Juárez,Mexico,Westchester,United States,2,1986-1988
+Jülich,Germany,Lagoa,Brazil,1,1986-1988
+Jülich,Germany,Neuss,Germany,1,1986-1988
+Kaarst,Germany,Neuss,Germany,2,1986-1988
+Kalamazoo,United States,Nkonkobe,South Africa,1,1986-1988
+Karlskoga,Sweden,Shanghai,China,2,1986-1988
+Karlsruhe,Germany,Stutensee,Germany,1,1986-1988
+Kawasaki,Japan,Kodaira,Japan,1,1986-1988
+Kawasaki,Japan,Kokubunji,Japan,1,1986-1988
+Kawasaki,Japan,Odawara,Japan,4,1986-1988
+Kawasaki,Japan,Tachikawa,Japan,1,1986-1988
+Kelkheim (Taunus),Germany,Königstein,Germany,1,1986-1988
+Kelkheim (Taunus),Germany,Mumbai,India,10,1986-1988
+Kodaira,Japan,Kokubunji,Japan,1,1986-1988
+Kodaira,Japan,Odawara,Japan,4,1986-1988
+Kodaira,Japan,Tachikawa,Japan,1,1986-1988
+Kokubunji,Japan,Odawara,Japan,4,1986-1988
+Kokubunji,Japan,Tachikawa,Japan,1,1986-1988
+Kolkata,India,Le Vésinet,France,2,1986-1988
+Kolkata,India,Paris,France,6,1986-1988
+Kolkata,India,Taverny,France,2,1986-1988
+Kou-Kamma,South Africa,Pforzheim,Germany,1,1986-1988
+Krefeld,Germany,Odenthal,Germany,2,1986-1988
+Kriftel,Germany,Königstein,Germany,1,1986-1988
+Kriftel,Germany,Langenwetzendorf,Germany,1,1986-1988
+Kriftel,Germany,Mumbai,India,3,1986-1988
+Königstein,Germany,Langenwetzendorf,Germany,1,1986-1988
+Königstein,Germany,Mumbai,India,30,1986-1988
+Königstein,Germany,Suzano,Brazil,1,1986-1988
+Königstein,Germany,Thane,India,1,1986-1988
+Königstein im Taunus,Germany,Mumbai,India,3,1986-1988
+La Wantzenau,France,Trivandrum,India,2,1986-1988
+Ladenburg,Germany,Otterstadt,Germany,2,1986-1988
+Ladenburg,Germany,São Bernardo,Brazil,2,1986-1988
+Ladenburg,Germany,Weinheim,Germany,2,1986-1988
+Lafayette,United States,Norfolk,United States,1,1986-1988
+Lafayette,United States,Onondaga,United States,1,1986-1988
+Lafayette,United States,Suffolk,United States,1,1986-1988
+Lago Norte,Brazil,Los Angeles,United States,1,1986-1988
+Lago Norte,Brazil,Zedelgem,Belgium,1,1986-1988
+Lagoa,Brazil,Meier,Brazil,1,1986-1988
+Lagoa,Brazil,Paris,France,1,1986-1988
+Lagoa,Brazil,Saulx-les-Chartreux,France,1,1986-1988
+Lake Macquarie,Australia,Requinao,Chile,4,1986-1988
+Lakeshore,Canada,Nkonkobe,South Africa,2,1986-1988
+Lakeshore,Canada,Wayne,United States,2,1986-1988
+Langenwetzendorf,Germany,Mumbai,India,3,1986-1988
+Lanzhou,China,Manningham,Australia,2,1986-1988
+Lanzhou,China,Rheda-Wiedenbrück,Germany,2,1986-1988
+Lanzhou,China,Whitehorse,Australia,2,1986-1988
+Lapa,Brazil,Saúde,Brazil,2,1986-1988
+Lapa,Brazil,São Carlos,Brazil,4,1986-1988
+Le Vésinet,France,Paris,France,6,1986-1988
+Le Vésinet,France,Taverny,France,2,1986-1988
+Leamington,Canada,Nkonkobe,South Africa,2,1986-1988
+Leoben,Austria,Sankt Lorenzen im Mürztal,Austria,4,1986-1988
+Leoben,Austria,Stuttgart,Germany,4,1986-1988
+León,Mexico,Zemst,Belgium,2,1986-1988
+Liederbach am Taunus,Germany,Suzano,Brazil,1,1986-1988
+Liestal,Switzerland,Pune,India,1,1986-1988
+Linfen,China,Shenzhen,China,1,1986-1988
+Linfen,China,Tianjin,China,2,1986-1988
+Linfen,China,Yuncheng,China,7,1986-1988
+Livorno,Italy,Milano,Italy,1,1986-1988
+Livorno,Italy,Pisa,Italy,1,1986-1988
+Livorno,Italy,San Donato Milanese,Italy,1,1986-1988
+London,United Kingdom,Maassluis,Netherlands,1,1986-1988
+London,United Kingdom,Rpa 4,Brazil,1,1986-1988
+London,United Kingdom,Sexta Regiao,Brazil,1,1986-1988
+Los Angeles,United States,Middlesex,United States,4,1986-1988
+Los Angeles,United States,Mylapore Tiruvallikk,India,5,1986-1988
+Los Angeles,United States,Nkonkobe,South Africa,2,1986-1988
+Los Angeles,United States,Oakland,United States,1,1986-1988
+Los Angeles,United States,Thane,India,2,1986-1988
+Los Angeles,United States,Wayne,United States,2,1986-1988
+Los Angeles,United States,Zedelgem,Belgium,1,1986-1988
+Louannec,France,Plestin-les-Grèves,France,1,1986-1988
+Lyon,France,Mornant,France,1,1986-1988
+Lyon,France,Stuttgart,Germany,2,1986-1988
+Lyon,France,Villeurbanne,France,1,1986-1988
+Macomb,United States,Oxford,United Kingdom,1,1986-1988
+Macomb,United States,Vale of White Horse,United Kingdom,1,1986-1988
+Madurai,India,Tippecanoe,United States,1,1986-1988
+Mainz,Germany,Suzano,Brazil,2,1986-1988
+Mainz,Germany,Wiesbaden,Germany,1,1986-1988
+Manningham,Australia,Rheda-Wiedenbrück,Germany,2,1986-1988
+Manningham,Australia,Whitehorse,Australia,2,1986-1988
+Marburg,Germany,Mumbai,India,10,1986-1988
+Marion,United States,Ninghe,China,1,1986-1988
+Matriz,Brazil,São José dos Campos,Brazil,3,1986-1988
+Matriz,Brazil,São Mateus do Sul,Brazil,15,1986-1988
+Medinipur,India,Peoria,United States,1,1986-1988
+Medinipur,India,Tazewell,United States,1,1986-1988
+Meier,Brazil,Paris,France,1,1986-1988
+Meier,Brazil,Saulx-les-Chartreux,France,1,1986-1988
+Middlesex,United States,Morris,United States,1,1986-1988
+Middlesex,United States,Rosales,Mexico,1,1986-1988
+Middlesex,United States,Suffolk,United States,2,1986-1988
+Middlesex,United States,Thane,India,1,1986-1988
+Milano,Italy,Pisa,Italy,1,1986-1988
+Milano,Italy,San Donato Milanese,Italy,1,1986-1988
+Moema,Brazil,Paris,France,1,1986-1988
+Monclova,Mexico,Saltillo,Mexico,1,1986-1988
+Monmouth,United States,Morris,United States,1,1986-1988
+Monmouth,United States,Oneida,United States,1,1986-1988
+Monmouth,United States,Ontario,United States,1,1986-1988
+Monroe,United States,Nkonkobe,South Africa,3,1986-1988
+Monroe,United States,Oneida,United States,1,1986-1988
+Monroe,United States,Plymouth,United States,1,1986-1988
+Monroe,United States,Ramsey,United States,1,1986-1988
+Monterrey,Mexico,San Pedro Garza García,Mexico,5,1986-1988
+Monterrey,Mexico,Xalpan,Mexico,2,1986-1988
+Montes Claros,Brazil,Pampulha,Brazil,10,1986-1988
+Montgomery,United States,Patna,India,1,1986-1988
+Montgomery,United States,Shanghai,China,1,1986-1988
+Montgomery,United States,Tianjin,China,1,1986-1988
+Montgomery,United States,Varanasi,India,2,1986-1988
+Montréal,Canada,Pincourt,Canada,1,1986-1988
+Montréal,Canada,San Jode de Maipo,Chile,1,1986-1988
+Mornant,France,Stuttgart,Germany,2,1986-1988
+Mornant,France,Villeurbanne,France,1,1986-1988
+Morris,United States,Oneida,United States,1,1986-1988
+Morris,United States,Ontario,United States,1,1986-1988
+Morris,United States,Shanghai,China,1,1986-1988
+Mossel Bay,South Africa,Nama Khoi,South Africa,2,1986-1988
+Mossel Bay,South Africa,Stevens,United States,1,1986-1988
+Mumbai,India,Poquoson,United States,2,1986-1988
+Mumbai,India,Thane,India,3,1986-1988
+Mumbai,India,Victoria,Canada,3,1986-1988
+Nama Khoi,South Africa,Stevens,United States,1,1986-1988
+Nancy,France,Palghat,India,1,1986-1988
+Nancy,France,Vandœuvre-lès-Nancy,France,1,1986-1988
+Neustadt an der Weinstraße,Germany,Riacho Grande,Brazil,1,1986-1988
+Neustadt an der Weinstraße,Germany,Wachenheim an der Weinstraße,Germany,1,1986-1988
+New London,United States,Tompkins,United States,2,1986-1988
+New York,United States,San Diego,United States,2,1986-1988
+New York,United States,Santiago,Chile,1,1986-1988
+Nkonkobe,South Africa,Oakland,United States,9,1986-1988
+Nkonkobe,South Africa,Oneida,United States,3,1986-1988
+Nkonkobe,South Africa,Plymouth,United States,1,1986-1988
+Nkonkobe,South Africa,Saint Louis,United States,2,1986-1988
+Nkonkobe,South Africa,Sherbrooke,Canada,1,1986-1988
+Nkonkobe,South Africa,Tecumseh,Canada,4,1986-1988
+Nkonkobe,South Africa,Wayne,United States,7,1986-1988
+Nkonkobe,South Africa,Windsor,Canada,1,1986-1988
+Nkonkobe,South Africa,Worcester,United States,1,1986-1988
+Norfolk,United States,Onondaga,United States,1,1986-1988
+Norfolk,United States,Suffolk,United States,1,1986-1988
+Oakland,United States,Saint Louis,United States,2,1986-1988
+Oakland,United States,Wayne,United States,1,1986-1988
+Oakland,United States,Worcester,United States,1,1986-1988
+Odawara,Japan,Tachikawa,Japan,4,1986-1988
+Oneida,United States,Ontario,United States,1,1986-1988
+Onondaga,United States,Suffolk,United States,1,1986-1988
+Otterstadt,Germany,São Bernardo,Brazil,2,1986-1988
+Otterstadt,Germany,Weinheim,Germany,2,1986-1988
+Oxford,United Kingdom,Vale of White Horse,United Kingdom,1,1986-1988
+Palghat,India,Vandœuvre-lès-Nancy,France,1,1986-1988
+Paris,France,Saulx-les-Chartreux,France,2,1986-1988
+Paris,France,Se,Brazil,1,1986-1988
+Paris,France,Taverny,France,6,1986-1988
+Peoria,United States,Tazewell,United States,1,1986-1988
+Pincourt,Canada,San Jode de Maipo,Chile,1,1986-1988
+Pirque,Chile,Santiago,Chile,1,1986-1988
+Pirque,Chile,Vina del Mar,Chile,1,1986-1988
+Pisa,Italy,San Donato Milanese,Italy,1,1986-1988
+Placer,United States,Ramsey,United States,1,1986-1988
+Plymouth,United States,Ramsey,United States,1,1986-1988
+Plymouth,United States,Saint Louis,United States,1,1986-1988
+Ramonville-Saint-Agne,France,Saint-Orens-de-Gameville,France,2,1986-1988
+Ramonville-Saint-Agne,France,Toulouse,France,2,1986-1988
+Rheda-Wiedenbrück,Germany,Whitehorse,Australia,2,1986-1988
+Riacho Grande,Brazil,Wachenheim an der Weinstraße,Germany,1,1986-1988
+Rpa 4,Brazil,Sexta Regiao,Brazil,1,1986-1988
+Saint-Orens-de-Gameville,France,Toulouse,France,2,1986-1988
+Saint-Pierre,France,Strasbourg,France,4,1986-1988
+San Mateo,United States,Santa Clara,United States,1,1986-1988
+Sankt Lorenzen im Mürztal,Austria,Stuttgart,Germany,1,1986-1988
+Santa Clara,United States,Toluca,Mexico,1,1986-1988
+Santiago,Chile,Vina del Mar,Chile,1,1986-1988
+Saúde,Brazil,São Carlos,Brazil,4,1986-1988
+Se,Brazil,Washtenaw,United States,3,1986-1988
+Shanghai,China,Toronto,Canada,1,1986-1988
+Sheffield,United Kingdom,Tonalá,Mexico,2,1986-1988
+Shenzhen,China,Tianjin,China,2,1986-1988
+Shenzhen,China,Yuncheng,China,7,1986-1988
+Stuttgart,Germany,Villeurbanne,France,2,1986-1988
+Suzano,Brazil,Wiesbaden,Germany,3,1986-1988
+São Bernardo,Brazil,Weinheim,Germany,2,1986-1988
+São Caetano do Sul,Brazil,Vila Mariana,Brazil,1,1986-1988
+São Carlos,Brazil,Vila Mariana,Brazil,1,1986-1988
+São José dos Campos,Brazil,São Mateus do Sul,Brazil,5,1986-1988
+Tarrant,United States,Tuscarawas,United States,1,1986-1988
+Tianjin,China,Yuncheng,China,14,1986-1988
+Tijuca,Brazil,Vila Mariana,Brazil,1,1986-1988

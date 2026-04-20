@@ -1,0 +1,684 @@
+year,person_id,city,country
+1988,0,Beijing,China
+1988,47879,Harelbeke,Belgium
+1988,47880,Los Angeles,United States
+1988,47881,Zedelgem,Belgium
+1988,468307,Parque do Carmo,Brazil
+1988,557383,City of Johannesburg,South Africa
+1988,558733,Beijing,China
+1988,558734,Beijing,China
+1988,558735,Beijing,China
+1988,558736,Beijing,China
+1988,1337825,Taverny,France
+1988,2214958,Frankenthal (Pfalz),Germany
+1988,2224569,Weinheim,Germany
+1988,2228504,Otterstadt,Germany
+1988,2239982,Buthiers,France
+1988,2252035,Happurg,Germany
+1988,2379599,Ekurhuleni,South Africa
+1988,2424909,Hanau,Germany
+1988,2428292,Ladenburg,Germany
+1988,2475666,Pirque,Chile
+1988,2475667,Pirque,Chile
+1988,2561259,San Donato Milanese,Italy
+1988,2566808,City of Johannesburg,South Africa
+1988,2567550,City of Johannesburg,South Africa
+1988,2604998,Bad Dürkheim,Germany
+1988,2637733,City of Johannesburg,South Africa
+1988,2647804,City of Johannesburg,South Africa
+1988,2655302,City of Johannesburg,South Africa
+1988,2659220,Blagnac,France
+1988,2675635,Budapesti,Hungary
+1988,2680962,Beijing,China
+1988,2680963,Beijing,China
+1988,2680964,Beijing,China
+1988,2680965,Beijing,China
+1988,2680966,Beijing,China
+1988,2680967,Beijing,China
+1988,2685041,Budenheim,Germany
+1988,2685141,Bad Vilbel,Germany
+1988,2685142,Santiago,Chile
+1988,2685143,Santiago,Chile
+1988,2687767,Botafogo,Brazil
+1988,2688085,Kelkheim (Taunus),Germany
+1988,2689194,City of Johannesburg,South Africa
+1988,2689489,Mumbai,India
+1988,2689491,Königstein,Germany
+1988,2690043,São Bernardo,Brazil
+1988,2694948,Westchester,United States
+1988,2694949,Juárez,Mexico
+1988,2703489,City of Johannesburg,South Africa
+1988,2705009,Botafogo,Brazil
+1988,2705010,Pinheiros,Brazil
+1988,2710105,München,Germany
+1988,2710106,City of Johannesburg,South Africa
+1988,2711160,Wiesbaden,Germany
+1988,2716143,Milano,Italy
+1988,2717307,Bangalore,India
+1988,2717308,Bangalore,India
+1988,2717309,Bangalore,India
+1988,2720322,City of Johannesburg,South Africa
+1988,2723017,London,United Kingdom
+1988,2723018,Rpa 4,Brazil
+1988,2723019,Sexta Regiao,Brazil
+1988,2723310,Pune,India
+1988,2723311,Pune,India
+1988,2723312,Pune,India
+1988,2723438,Alachua,United States
+1988,2723439,Fairfield,United States
+1988,2723440,Ghatanji,India
+1988,2723441,Los Angeles,United States
+1988,2723442,Los Angeles,United States
+1988,2723443,Middlesex,United States
+1988,2723643,City of Johannesburg,South Africa
+1988,2723644,City of Johannesburg,South Africa
+1988,2723695,City of Johannesburg,South Africa
+1988,2723784,City of Johannesburg,South Africa
+1988,2724262,City of Tshwane,South Africa
+1988,2724302,City of Johannesburg,South Africa
+1988,2725786,Ekurhuleni,South Africa
+1988,2726707,Bedford,United Kingdom
+1988,2726708,Danderyd,Sweden
+1988,2726709,Basildon,United Kingdom
+1988,2726710,Ethekwini,South Africa
+1988,2726711,Bedford,United Kingdom
+1988,2726712,Edinburgh,United Kingdom
+1988,2727340,Songtao Miao,China
+1988,2727341,Songtao Miao,China
+1988,2728382,San Jode de Maipo,Chile
+1988,2729350,City of Johannesburg,South Africa
+1988,2729793,City of Johannesburg,South Africa
+1988,2729794,City of Johannesburg,South Africa
+1988,2729795,Ekurhuleni,South Africa
+1988,2730391,City of Johannesburg,South Africa
+1988,2730392,Tel Aviv,Israel
+1988,2730731,Pune,India
+1988,2730732,Pune,India
+1988,2730733,Pune,India
+1988,2730734,Pune,India
+1988,2731168,City of Johannesburg,South Africa
+1988,2731287,City of Johannesburg,South Africa
+1988,2731288,Delft,Netherlands
+1988,2731351,Zhoukou,China
+1988,2732013,Nelson Mandela Bay,South Africa
+1988,2732076,Ekurhuleni,South Africa
+1988,2733596,Wenzhou,China
+1988,2733731,Hambleton,United Kingdom
+1988,2733732,City of Johannesburg,South Africa
+1988,2733733,City of Johannesburg,South Africa
+1988,2733815,City of Cape Town,South Africa
+1988,2734610,Ekurhuleni,South Africa
+1988,2734929,City of Johannesburg,South Africa
+1988,2734930,Ekurhuleni,South Africa
+1988,2735849,City of Johannesburg,South Africa
+1988,2736171,City of Johannesburg,South Africa
+1988,2736605,Ngwathe,South Africa
+1988,2736606,City of Johannesburg,South Africa
+1988,2736607,City of Johannesburg,South Africa
+1988,2737740,City of Tshwane,South Africa
+1988,2738456,Ji'an,China
+1988,2738465,Vadodara,India
+1988,2738466,Vadodara,India
+1988,2738467,Vadodara,India
+1988,2738468,Vadodara,India
+1988,2738469,Vadodara,India
+1988,2739012,Copacabana,Brazil
+1988,2739703,City of Johannesburg,South Africa
+1988,2740458,City of Johannesburg,South Africa
+1988,2740897,City of Johannesburg,South Africa
+1988,2740902,City of Johannesburg,South Africa
+1988,2740903,Ekurhuleni,South Africa
+1988,2740940,The Msunduzi,South Africa
+1988,2740941,The Msunduzi,South Africa
+1988,2740942,The Msunduzi,South Africa
+1988,2740943,The Msunduzi,South Africa
+1988,2741280,Saúde,Brazil
+1988,2741281,Lapa,Brazil
+1988,2741282,São Carlos,Brazil
+1988,2741283,São Carlos,Brazil
+1988,2741284,Chácara,Brazil
+1988,2741924,Aachen,Germany
+1988,2743430,Puente Alto,Chile
+1988,2745907,Moema,Brazil
+1988,2745908,Châtelet,Belgium
+1988,2746158,Paris,France
+1988,2746159,Le Vésinet,France
+1988,2746160,Paris,France
+1988,2746162,Paris,France
+1988,2746163,Bourg-la-Reine,France
+1988,2746756,Saint-Orens-de-Gameville,France
+1988,2746757,Distrito Federal,Mexico
+1988,2746758,Ramonville-Saint-Agne,France
+1988,2746759,Toulouse,France
+1988,2747138,Guangzhou,China
+1988,2747139,Saint-Pierre,France
+1988,2747140,Strasbourg,France
+1988,2747141,Strasbourg,France
+1988,2755507,City of Tshwane,South Africa
+1988,2759870,Centro-Sul,Brazil
+1988,2777151,Barra da Tijuca,Brazil
+1988,2777152,Barra da Tijuca,Brazil
+1988,2782386,Karlsruhe,Germany
+1988,2782387,Chengalpattu,India
+1988,2782388,Stutensee,Germany
+1988,2783284,Lagoa,Brazil
+1988,2784057,Itaim Bibi,Brazil
+1988,2788009,Mainz,Germany
+1988,2788010,Suzano,Brazil
+1988,2790079,Mainz,Germany
+1988,2790214,Weidenbach,Germany
+1988,2790215,Ethekwini,South Africa
+1988,2791092,Mumbai,India
+1988,2791093,Mumbai,India
+1988,2791094,Mumbai,India
+1988,2791095,Mumbai,India
+1988,2791096,Idstein,Germany
+1988,2791097,Frankfurt am Main,Germany
+1988,2791310,Weidenbach,Germany
+1988,2791711,Jardim Paulista,Brazil
+1988,2791712,Lagoa,Brazil
+1988,2792467,Stellenbosch,South Africa
+1988,2792468,Cederberg,South Africa
+1988,2792900,Suzano,Brazil
+1988,2792901,Ingelheim am Rhein,Germany
+1988,2794221,Wiesbaden,Germany
+1988,2797229,Botafogo,Brazil
+1988,2801152,Shanghai,China
+1988,2802393,Hangzhou,China
+1988,2802394,Aachen,Germany
+1988,2802395,Neuss,Germany
+1988,2806535,Guiyang,China
+1988,2806536,Guiyang,China
+1988,2806537,Guiyang,China
+1988,2806538,Guiyang,China
+1988,2806539,Guiyang,China
+1988,2806540,Guiyang,China
+1988,2808848,Lagoa,Brazil
+1988,2809963,Jinan,China
+1988,2809964,Livorno,Italy
+1988,2809965,Pisa,Italy
+1988,2809966,Ancona,Italy
+1988,2813317,City of Johannesburg,South Africa
+1988,2813378,Monterrey,Mexico
+1988,2814913,San Pedro Garza García,Mexico
+1988,2814914,San Pedro Garza García,Mexico
+1988,2821331,Changchun,China
+1988,2838694,Nancy,France
+1988,2838695,Baise,China
+1988,2838696,Janville-sur-Juine,France
+1988,2839313,La Wantzenau,France
+1988,2839314,Trivandrum,India
+1988,2841117,Vandœuvre-lès-Nancy,France
+1988,2841118,Nancy,France
+1988,2841119,Palghat,India
+1988,2841253,Cergy,France
+1988,2841254,City of Johannesburg,South Africa
+1988,2841255,Cook,United States
+1988,2863326,Budapesti,Hungary
+1988,2863327,Kolkata,India
+1988,2863328,Budapesti,Hungary
+1988,2863329,Budapesti,Hungary
+1988,2863330,Gyöngyös,Hungary
+1988,5237668,Maricopa,United States
+1988,5239786,Johnson,United States
+1988,5243537,Ramsey,United States
+1988,5273219,Alachua,United States
+1988,5275094,Se,Brazil
+1988,5275096,Se,Brazil
+1988,5286022,Kawasaki,Japan
+1988,5296920,Jülich,Germany
+1988,5320252,Hachiōji,Japan
+1988,5348699,Tompkins,United States
+1988,5378710,Camden,United States
+1988,5493915,Santa Clara,United States
+1988,5499471,Cook,United States
+1988,5526553,City of Johannesburg,South Africa
+1988,5565505,Tachikawa,Japan
+1988,5578711,Morris,United States
+1988,5583315,Joinville,Brazil
+1988,5590183,Ontario,United States
+1988,5593263,Nkonkobe,South Africa
+1988,5605057,Monterrey,Mexico
+1988,5611598,Hampshire,United States
+1988,5626302,Cuernavaca,Mexico
+1988,5704034,Matriz,Brazil
+1988,5716901,Kalamazoo,United States
+1988,5721898,Hennepin,United States
+1988,5786729,Kodaira,Japan
+1988,5809029,Miami-Dade,United States
+1988,5809644,Karlstad,Sweden
+1988,5836344,Nkonkobe,South Africa
+1988,5875984,Monterrey,Mexico
+1988,5876562,Istanbul,Turkey
+1988,5896969,Plymouth,United States
+1988,5908828,Santa Clara,United States
+1988,5936796,Se,Brazil
+1988,5942642,Odawara,Japan
+1988,5950648,Centro,Brazil
+1988,5984798,Tolland,United States
+1988,6003504,Beijing,China
+1988,6003509,Beijing,China
+1988,6003510,Beijing,China
+1988,6041818,Kokubunji,Japan
+1988,6088663,Ramsey,United States
+1988,6106773,Centro-Sul,Brazil
+1988,6106774,Centro-Sul,Brazil
+1988,6147514,Montgomery,United States
+1988,6193336,Los Angeles,United States
+1988,6265891,Wayne,United States
+1988,6265892,Los Angeles,United States
+1988,6265893,Hillsborough,United States
+1988,6277997,City of Johannesburg,South Africa
+1988,6300000,New York,United States
+1988,6307927,Nye,United States
+1988,6367864,Odawara,Japan
+1988,6409408,Monmouth,United States
+1988,6409409,Oneida,United States
+1988,6437221,Niterói,Brazil
+1988,6450483,Fort Tondiarpet,India
+1988,6452022,Shanghai,China
+1988,6452023,Shanghai,China
+1988,6452024,Shanghai,China
+1988,6452025,Shanghai,China
+1988,6471749,Naucalpan de Juárez,Mexico
+1988,6474824,Lake,United States
+1988,6474825,City of Johannesburg,South Africa
+1988,6477330,Bangalore,India
+1988,6477331,Odawara,Japan
+1988,6477332,Odawara,Japan
+1988,6492679,Greenville,United States
+1988,6492680,City of Tshwane,South Africa
+1988,6496487,San Pedro Garza García,Mexico
+1988,6502138,City of Johannesburg,South Africa
+1988,6515886,Changchun,China
+1988,6541040,Ixtlahuacán de los Membrillos,Mexico
+1988,6541218,Tompkins,United States
+1988,6559799,Aguascalientes,Mexico
+1988,6564164,Monroe,United States
+1988,6565426,Montréal,Canada
+1988,6565427,City of Johannesburg,South Africa
+1988,6573577,Puerto Vallarta,Mexico
+1988,6574710,Istanbul,Turkey
+1988,6577200,Los Angeles,United States
+1988,6577201,Atizapán de Zaragoza,Mexico
+1988,6590116,Atizapán de Zaragoza,Mexico
+1988,6604911,Beijing,China
+1988,6608116,Distrito Federal,Mexico
+1988,6608117,New London,United States
+1988,6608118,Tompkins,United States
+1988,6626253,City of Cape Town,South Africa
+1988,6629995,San Pedro Garza García,Mexico
+1988,6638430,Apodaca,Mexico
+1988,6638431,Monterrey,Mexico
+1988,6638432,San Pedro Garza García,Mexico
+1988,6638433,Monterrey,Mexico
+1988,6650416,Monterrey,Mexico
+1988,6652420,Beijing,China
+1988,6668449,Dist. Juchitan,Mexico
+1988,6670109,Nicolás Romero,Mexico
+1988,6674749,Los Angeles,United States
+1988,6680474,Cuernavaca,Mexico
+1988,6725346,Centro,Brazil
+1988,6725347,Harris,United States
+1988,6725708,Lianyuan,China
+1988,6728184,Brazilia,Brazil
+1988,6728185,Orange,United States
+1988,6729279,Atizapán de Zaragoza,Mexico
+1988,6739656,uMlalazi,South Africa
+1988,6743572,Lagoa,Brazil
+1988,6743573,Botafogo,Brazil
+1988,6756514,Apodaca,Mexico
+1988,6758283,Fairfield,United States
+1988,6758284,Aramberri,Mexico
+1988,6760649,Distrito Federal,Mexico
+1988,6761256,Victoria,Canada
+1988,6762959,Nkonkobe,South Africa
+1988,6762960,Nkonkobe,South Africa
+1988,6764773,Wuhan,China
+1988,6766451,Nkonkobe,South Africa
+1988,6766452,Lakeshore,Canada
+1988,6766453,Wayne,United States
+1988,6770769,Beijing,China
+1988,6777437,Deyang,China
+1988,6777438,Deyang,China
+1988,6777439,Deyang,China
+1988,6777440,Deyang,China
+1988,6777441,Deyang,China
+1988,6777446,Buffalo City,South Africa
+1988,6777447,Ekurhuleni,South Africa
+1988,6786958,Nanjing,China
+1988,6786959,Allegheny,United States
+1988,6786960,Allegheny,United States
+1988,6786961,Allegheny,United States
+1988,6790958,Davidson,United States
+1988,6797534,Baoding,China
+1988,6797535,Tai'an,China
+1988,6797536,Fulton,United States
+1988,6808630,Cuyahoga,United States
+1988,6808631,Washtenaw,United States
+1988,6808900,Distrito Federal,Mexico
+1988,6818937,Shanghai,China
+1988,6819765,Nkonkobe,South Africa
+1988,6819766,Windsor,Canada
+1988,6824444,Ekurhuleni,South Africa
+1988,6825571,Los Angeles,United States
+1988,6826528,Shanghai,China
+1988,6827337,Santiago,Chile
+1988,6831321,City of Matlosana,South Africa
+1988,6831322,City of Matlosana,South Africa
+1988,6831325,City of Matlosana,South Africa
+1988,6831326,City of Matlosana,South Africa
+1988,6833598,Nkonkobe,South Africa
+1988,6833599,Wayne,United States
+1988,6848549,Fuzhou,China
+1988,6848550,Fuzhou,China
+1988,6848551,Fuzhou,China
+1988,6848552,Fuzhou,China
+1988,6848553,Fuzhou,China
+1988,6850828,Ethekwini,South Africa
+1988,6852103,Nkonkobe,South Africa
+1988,6852248,City of Tshwane,South Africa
+1988,6862721,Ekurhuleni,South Africa
+1988,6872433,Hefei,China
+1988,6872434,Suffolk,United States
+1988,6878988,Indore,India
+1988,6880391,Beijing,China
+1988,6880392,Beijing,China
+1988,6880393,Beijing,China
+1988,6886939,Marion,United States
+1988,6888399,Se,Brazil
+1988,6888756,City of Tshwane,South Africa
+1988,6899460,City of Johannesburg,South Africa
+1988,6901059,Guangzhou,China
+1988,6901060,Los Angeles,United States
+1988,6911013,Mylapore Tiruvallikk,India
+1988,6912438,City of Johannesburg,South Africa
+1988,6914703,Nkonkobe,South Africa
+1988,6914704,Oakland,United States
+1988,6916962,Distrito Federal,Mexico
+1988,6922262,Atizapán de Zaragoza,Mexico
+1988,6925457,San Pedro Garza García,Mexico
+1988,6933616,Saltillo,Mexico
+1988,6935919,Monterrey,Mexico
+1988,6936765,Porto Alegre,Brazil
+1988,6937608,Monterrey,Mexico
+1988,6956583,Campinas,Brazil
+1988,6956584,Ribeirao Preto,Brazil
+1988,6975760,Beijing,China
+1988,6981097,Delhi,India
+1988,6982891,City of Johannesburg,South Africa
+1988,6989779,Iretama,Brazil
+1988,6992683,Varanasi,India
+1988,6992684,Davison,United States
+1988,7000206,Beijing,China
+1988,7000207,Beijing,China
+1988,7000208,Essex,United States
+1988,7009457,City of Johannesburg,South Africa
+1988,7026204,Se,Brazil
+1988,7027001,Centro,Brazil
+1988,7043324,Centro,Brazil
+1988,7047882,The Msunduzi,South Africa
+1988,7047883,The Msunduzi,South Africa
+1988,7048172,Atizapán de Zaragoza,Mexico
+1988,7048173,Toluca,Mexico
+1988,7055926,Monterrey,Mexico
+1988,7055927,Monterrey,Mexico
+1988,7055928,Xalpan,Mexico
+1988,7056521,San Pedro Garza García,Mexico
+1988,7064147,Madurai,India
+1988,7064148,Tippecanoe,United States
+1988,7064466,Ethekwini,South Africa
+1988,7065819,Beijing,China
+1988,7065820,Broward,United States
+1988,7067725,Westchester,United States
+1988,7074257,Mylapore Tiruvallikk,India
+1988,7098275,Distrito Federal,Mexico
+1988,7105304,Se,Brazil
+1988,7105305,Washtenaw,United States
+1988,7108594,Beijing,China
+1988,7115824,Makhado,South Africa
+1988,7140739,City of Cape Town,South Africa
+1988,7144321,Distrito Federal,Mexico
+1988,7144322,New York,United States
+1988,7144323,New York,United States
+1988,7144335,Vitoria,Brazil
+1988,7148802,Mumbai,India
+1988,7170033,Patiala,India
+1988,7172154,Porto Alegre,Brazil
+1988,7172155,Porto Alegre,Brazil
+1988,7172156,Porto Alegre,Brazil
+1988,7172157,Porto Alegre,Brazil
+1988,7172158,Porto Alegre,Brazil
+1988,7175261,Lagoa,Brazil
+1988,7195433,Ganzhou,China
+1988,7195434,Fresno,United States
+1988,7195435,Ontario,United States
+1988,7198447,Guangzhou,China
+1988,7198448,Guangzhou,China
+1988,7198449,Guangzhou,China
+1988,7205242,City of Johannesburg,South Africa
+1988,7205534,Badiraguato,Mexico
+1988,7206931,Zaragoza,Mexico
+1988,7220157,Delhi,India
+1988,7220158,Delhi,India
+1988,7220159,Delhi,India
+1988,7228280,Zhaotong,China
+1988,7243173,Chandigarh,India
+1988,7243174,Ontario,United States
+1988,7243620,Centro-Sul,Brazil
+1988,7243621,Ramsey,United States
+1988,7246151,City of Tshwane,South Africa
+1988,7248167,Delhi,India
+1988,7248168,Hampden,United States
+1988,7252423,City of Johannesburg,South Africa
+1988,7256134,Shanghai,China
+1988,7260851,Monterrey,Mexico
+1988,7290299,Xi'an,China
+1988,7290300,Xi'an,China
+1988,7290301,Xi'an,China
+1988,7296324,Ethekwini,South Africa
+1988,7310863,Beijing,China
+1988,7315486,Nkonkobe,South Africa
+1988,7315487,Oakland,United States
+1988,7315488,Worcester,United States
+1988,7322722,Nkonkobe,South Africa
+1988,7328608,City of Johannesburg,South Africa
+1988,7338115,Beijing,China
+1988,7338116,Beijing,China
+1988,7343823,Leamington,Canada
+1988,7343824,Nkonkobe,South Africa
+1988,7343825,Nkonkobe,South Africa
+1988,7346432,Ninghe,China
+1988,7356398,Beijing,China
+1988,7357839,Thane,India
+1988,7357840,Thane,India
+1988,7359576,Wuxi,China
+1988,7366554,Patna,India
+1988,7366555,Delaware,United States
+1988,7366556,Montgomery,United States
+1988,7367119,Distrito Federal,Mexico
+1988,7379222,Irinjalakuda,India
+1988,7389309,Shenyang,China
+1988,7389310,Shenyang,China
+1988,7389311,Shenyang,China
+1988,7412315,Xiamen,China
+1988,7417568,Xi'an,China
+1988,7417787,City of Tshwane,South Africa
+1988,7424299,Jinan,China
+1988,7456665,Beijing,China
+1988,7456666,Beijing,China
+1988,7456667,Beijing,China
+1988,7456668,Beijing,China
+1988,7456669,Beijing,China
+1988,7461766,Joinville,Brazil
+1988,7463638,Bragança Paulista,Brazil
+1988,7463639,Bragança Paulista,Brazil
+1988,7590855,Brotas,Brazil
+1988,7590856,Brotas,Brazil
+1988,7590857,Catu,Brazil
+1988,7590858,Brotas,Brazil
+1988,7602515,Se,Brazil
+1988,7602516,Se,Brazil
+1988,7634227,City of Tshwane,South Africa
+1988,7644581,Atizapán de Zaragoza,Mexico
+1988,7693117,Unidade Territorial I,Brazil
+1988,7699349,Centro,Brazil
+1988,7699350,Centro,Brazil
+1988,7719007,Rpa 3,Brazil
+1988,7719492,Putian,China
+1988,7719493,Putian,China
+1988,7719494,Putian,China
+1988,7719495,Putian,China
+1988,7728844,Drammen,Norway
+1988,7728845,Distrito Federal,Mexico
+1988,7740396,Porto Alegre,Brazil
+1988,7740397,Botafogo,Brazil
+1988,7740814,Monterrey,Mexico
+1988,7740815,Monterrey,Mexico
+1988,7757495,Joinville,Brazil
+1988,7757496,Joinville,Brazil
+1988,7761106,Wenzhou,China
+1988,7774009,Joinville,Brazil
+1988,7787075,Madrid,Spain
+1988,7787076,Distrito Federal,Mexico
+1988,7814723,São Leopoldo,Brazil
+1988,7841655,Se,Brazil
+1988,7846897,Beijing,China
+1988,7846898,Beijing,China
+1988,7846899,Beijing,China
+1988,7846900,Beijing,China
+1988,7846901,Beijing,China
+1988,7846902,Beijing,China
+1988,7846903,Beijing,China
+1988,7884281,Se,Brazil
+1988,7887641,São Bernardo do Campo,Brazil
+1988,7890324,Jundiaí,Brazil
+1988,7928511,Joinville,Brazil
+1988,7928512,Cacoal,Brazil
+1988,7960062,Metepec,Mexico
+1988,7960063,Distrito Federal,Mexico
+1988,7961873,Chilpancingo de los Bravo,Mexico
+1988,7985202,Guadalajara,Mexico
+1988,7986275,Limeira,Brazil
+1988,7997739,Joinville,Brazil
+1988,8041903,Changchun,China
+1988,8041904,Changchun,China
+1988,8041905,Changchun,China
+1988,8041906,Changchun,China
+1988,8051077,Changchun,China
+1988,8051078,Changchun,China
+1988,8059796,Joinville,Brazil
+1988,8066498,Se,Brazil
+1988,8067517,Se,Brazil
+1988,8067518,Washtenaw,United States
+1988,8110848,Chengdu,China
+1988,8110849,Chengdu,China
+1988,8110850,Chengdu,China
+1988,8118592,Beijing,China
+1988,8118593,Beijing,China
+1988,8118594,Beijing,China
+1988,8118595,Beijing,China
+1988,8151582,Joinville,Brazil
+1988,8173672,Shenyang Shì,China
+1988,8188586,Ibirité,Brazil
+1988,8194165,Erkrath,Germany
+1988,8194166,Neuss,Germany
+1988,8194167,Bangalore,India
+1988,8220581,Qingdao,China
+1988,8220582,Qingdao,China
+1988,8226943,Chengdu,China
+1988,8234541,Beijing,China
+1988,8234542,Beijing,China
+1988,8234543,Beijing,China
+1988,8308698,Centro,Brazil
+1988,8526740,Se,Brazil
+1988,8526741,Se,Brazil
+1988,8540120,Zibo,China
+1988,8540123,Zibo,China
+1988,8937824,Dalian,China
+1988,8996726,Porto Alegre,Brazil
+1988,9323981,Chengdu,China
+1988,9333070,Se,Brazil
+1988,10187544,Requinao,Chile
+1988,10187545,Requinao,Chile
+1988,10187546,Lake Macquarie,Australia
+1988,10187547,Lake Macquarie,Australia
+1988,12471299,Marburg,Germany
+1988,12495104,Mumbai,India
+1988,12529720,Marburg,Germany
+1988,12562815,Ekurhuleni,South Africa
+1988,12725716,Istanbul,Turkey
+1988,12725719,Stuttgart,Germany
+1988,12790260,Se,Brazil
+1988,12790261,Se,Brazil
+1988,13048451,Joinville,Brazil
+1988,13100433,Whitehorse,Australia
+1988,13129860,Höchstadt a.d. Aisch,Germany
+1988,13320145,Consolação,Brazil
+1988,13430511,Beijing,China
+1988,14605308,Manningham,Australia
+1988,14605309,Lanzhou,China
+1988,14605310,Rheda-Wiedenbrück,Germany
+1988,15254133,Moema,Brazil
+1988,15435951,Se,Brazil
+1988,15628141,Km 32,Brazil
+1988,15647787,Se,Brazil
+1988,15654565,Pampulha,Brazil
+1988,15654566,Montes Claros,Brazil
+1988,15654567,Montes Claros,Brazil
+1988,15654568,Montes Claros,Brazil
+1988,15654569,Montes Claros,Brazil
+1988,15654570,Montes Claros,Brazil
+1988,15654572,Meier,Brazil
+1988,15654575,São Carlos,Brazil
+1988,15654580,Campina Grande,Brazil
+1988,15654584,Campinas,Brazil
+1988,15654585,Piracicaba,Brazil
+1988,15654595,Petrópolis,Brazil
+1988,15654597,Matriz,Brazil
+1988,15654598,Matriz,Brazil
+1988,15678821,Barra do Turvo,Brazil
+1988,16200051,Luoyang,China
+1988,16203389,Gurgaon,India
+1988,16210572,Beijing,China
+1988,16210573,Broward,United States
+1988,16235073,Beijing,China
+1988,16857508,Erlangen,Germany
+1988,17946690,Chengdu,China
+1988,17985982,Hanzhong,China
+1988,18018625,Changsha,China
+1988,18328892,Jingzhou,China
+1988,18805164,Luzhou,China
+1988,19453570,Baoding,China
+1988,23010097,City of Tshwane,South Africa
+1988,23010098,City of Tshwane,South Africa
+1988,23417203,Hannover,Germany
+1988,23422544,City of Johannesburg,South Africa
+1988,24440598,Tome,Chile
+1988,25607868,City of Tshwane,South Africa
+1988,25608162,Unterhaching,Germany
+1988,25608163,Erlangen,Germany
+1988,25610202,Osasco,Brazil
+1988,26325193,Hangzhou,China
+1988,26350378,Beijing,China
+1988,27484626,La Wantzenau,France
+1988,27484627,Trivandrum,India
+1988,28648596,South Cambridgeshire,United Kingdom
+1988,28697522,Beijing,China
+1988,28697523,Beijing,China
+1988,28697524,Beijing,China
+1988,28697525,Beijing,China
+1988,28697526,Beijing,China
+1988,28774667,Zhengzhou,China
+1988,37555467,São Bernardo,Brazil
+1988,46939897,Brussel,Belgium
+1988,46944381,Lago Norte,Brazil
+1988,46945866,Brazilia,Brazil
+1988,46959470,Idstein,Germany
+1988,46980136,Mumbai,India
+1988,46980313,Mumbai,India
+1988,46990436,Königstein im Taunus,Germany
+1988,47014411,Mumbai,India
+1988,47031806,Kolkata,India
+1988,47129828,Monterrey,Mexico
+1988,47138708,Mumbai,India

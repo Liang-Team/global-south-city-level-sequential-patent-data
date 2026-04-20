@@ -1,0 +1,607 @@
+year,person_id,city,country
+1987,0,Beijing,China
+1987,1571,Mumbai,India
+1987,1574,Bombay,India
+1987,372100,Beijing,China
+1987,560143,Sankt Lorenzen im Mürztal,Austria
+1987,1337825,Taverny,France
+1987,2214958,Frankenthal (Pfalz),Germany
+1987,2216318,Kriftel,Germany
+1987,2216694,Wachenheim an der Weinstraße,Germany
+1987,2224569,Weinheim,Germany
+1987,2227181,Liederbach am Taunus,Germany
+1987,2228504,Otterstadt,Germany
+1987,2294460,Maassluis,Netherlands
+1987,2298288,City of Johannesburg,South Africa
+1987,2321285,Pforzheim,Germany
+1987,2354589,Ngwathe,South Africa
+1987,2379599,Ekurhuleni,South Africa
+1987,2405451,Stuttgart,Germany
+1987,2405453,Grafenbach-St. Valentin,Austria
+1987,2421756,Idstein,Germany
+1987,2424909,Hanau,Germany
+1987,2428292,Ladenburg,Germany
+1987,2432631,Mumbai,India
+1987,2475209,Odenthal,Germany
+1987,2493357,Liestal,Switzerland
+1987,2502693,Ekurhuleni,South Africa
+1987,2514609,Mogale City,South Africa
+1987,2517702,Paris,France
+1987,2517703,Gagny,France
+1987,2529614,Berlin,Germany
+1987,2532279,Kingston upon Hull,United Kingdom
+1987,2543197,Shanghai,China
+1987,2543198,Shanghai,China
+1987,2567549,City of Johannesburg,South Africa
+1987,2568512,City of Cape Town,South Africa
+1987,2572193,City of Johannesburg,South Africa
+1987,2576626,City of Johannesburg,South Africa
+1987,2602854,Butanta,Brazil
+1987,2608488,Mumbai,India
+1987,2608489,Mumbai,India
+1987,2608490,Bombay,India
+1987,2608492,Mumbai,India
+1987,2613102,Distrito Federal,Mexico
+1987,2613104,Naucalpan de Juárez,Mexico
+1987,2613105,Naucalpan de Juárez,Mexico
+1987,2613416,Istanbul,Turkey
+1987,2613608,Essen,Germany
+1987,2613609,Ekurhuleni,South Africa
+1987,2616971,City of Johannesburg,South Africa
+1987,2619025,Drakenstein,South Africa
+1987,2619026,City of Cape Town,South Africa
+1987,2619027,Drakenstein,South Africa
+1987,2619872,Mumbai,India
+1987,2619873,Mumbai,India
+1987,2619874,Mumbai,India
+1987,2619875,Mumbai,India
+1987,2619876,Kelkheim (Taunus),Germany
+1987,2621386,Erkrath,Germany
+1987,2621387,Erkrath,Germany
+1987,2621389,Erkrath,Germany
+1987,2621390,City of Cape Town,South Africa
+1987,2621391,Bad Soden am Taunus,Germany
+1987,2622862,City of Cape Town,South Africa
+1987,2623118,Kunming,China
+1987,2623119,Kunming,China
+1987,2623258,Ethekwini,South Africa
+1987,2626691,Kaarst,Germany
+1987,2627853,City of Cape Town,South Africa
+1987,2628196,Monterrey,Mexico
+1987,2628197,Monterrey,Mexico
+1987,2628198,Monterrey,Mexico
+1987,2628590,City of Cape Town,South Africa
+1987,2628591,Buffalo City,South Africa
+1987,2630705,Comondú,Mexico
+1987,2630706,Winnebago,United States
+1987,2633302,Ekurhuleni,South Africa
+1987,2633303,London,United Kingdom
+1987,2635230,Ekurhuleni,South Africa
+1987,2635281,Ngwathe,South Africa
+1987,2636063,Ekurhuleni,South Africa
+1987,2636064,Redditch,United Kingdom
+1987,2636303,Ethekwini,South Africa
+1987,2636304,Ethekwini,South Africa
+1987,2637285,City of Johannesburg,South Africa
+1987,2637733,City of Johannesburg,South Africa
+1987,2637734,City of Johannesburg,South Africa
+1987,2637735,City of Johannesburg,South Africa
+1987,2637958,City of Johannesburg,South Africa
+1987,2638093,City of Johannesburg,South Africa
+1987,2638437,Wirral,United Kingdom
+1987,2638438,Wirral,United Kingdom
+1987,2638439,Delhi,India
+1987,2638440,Wirral,United Kingdom
+1987,2638441,Cheshire West and Chester,United Kingdom
+1987,2638870,Bhavnagar,India
+1987,2638871,Bhavnagar,India
+1987,2638872,Bhavnagar,India
+1987,2639476,City of Johannesburg,South Africa
+1987,2640673,City of Johannesburg,South Africa
+1987,2640862,Endumeni,South Africa
+1987,2640895,Dongtai,China
+1987,2642360,Naucalpan de Juárez,Mexico
+1987,2642862,Istanbul,Turkey
+1987,2643648,City of Cape Town,South Africa
+1987,2643898,Stellenbosch,South Africa
+1987,2643899,City of Cape Town,South Africa
+1987,2643900,Stellenbosch,South Africa
+1987,2645760,Ethekwini,South Africa
+1987,2646342,City of Tshwane,South Africa
+1987,2646343,City of Johannesburg,South Africa
+1987,2646346,Greater Kokstad,South Africa
+1987,2646347,Greater Kokstad,South Africa
+1987,2646814,City of Cape Town,South Africa
+1987,2646815,City of Johannesburg,South Africa
+1987,2647022,Ngwathe,South Africa
+1987,2647065,Ekurhuleni,South Africa
+1987,2647394,Shanghai,China
+1987,2648621,Surrey Heath,United Kingdom
+1987,2648650,City of Johannesburg,South Africa
+1987,2648651,Durham,United Kingdom
+1987,2648719,Ethekwini,South Africa
+1987,2648894,City of Johannesburg,South Africa
+1987,2649268,City of Johannesburg,South Africa
+1987,2649375,City of Johannesburg,South Africa
+1987,2649838,City of Johannesburg,South Africa
+1987,2649839,City of Johannesburg,South Africa
+1987,2651289,Karlskoga,Sweden
+1987,2651290,Shanghai,China
+1987,2651433,City of Johannesburg,South Africa
+1987,2651612,Beijing,China
+1987,2651614,Linfen,China
+1987,2651616,Beijing,China
+1987,2651617,Yuncheng,China
+1987,2651618,Yuncheng,China
+1987,2651619,Yuncheng,China
+1987,2651620,Yuncheng,China
+1987,2651621,Tianjin,China
+1987,2651622,Tianjin,China
+1987,2651623,Yuncheng,China
+1987,2651624,Yuncheng,China
+1987,2651625,Yuncheng,China
+1987,2651626,Shenzhen,China
+1987,2653002,City of Johannesburg,South Africa
+1987,2653312,Msukaligwa,South Africa
+1987,2654784,Delhi,India
+1987,2654785,Delhi,India
+1987,2655302,City of Johannesburg,South Africa
+1987,2656134,Dhandhuka,India
+1987,2656135,Dhandhuka,India
+1987,2657760,Moema,Brazil
+1987,2659410,Paris,France
+1987,2660543,Changsha,China
+1987,2661519,Botafogo,Brazil
+1987,2661684,Saulx-les-Chartreux,France
+1987,2661685,Lagoa,Brazil
+1987,2661686,Paris,France
+1987,2661687,Meier,Brazil
+1987,2663741,City of Johannesburg,South Africa
+1987,2664007,Ekurhuleni,South Africa
+1987,2665849,City of Johannesburg,South Africa
+1987,2668510,Campinas,Brazil
+1987,2668511,Campinas,Brazil
+1987,2668512,Campinas,Brazil
+1987,2668830,Kingston upon Hull,United Kingdom
+1987,2668831,East Riding of Yorkshire,United Kingdom
+1987,2668832,Kingston upon Hull,United Kingdom
+1987,2668834,Bromsgrove,United Kingdom
+1987,2668835,Baise,China
+1987,2670527,Sheffield,United Kingdom
+1987,2670528,Sheffield,United Kingdom
+1987,2670529,Tonalá,Mexico
+1987,2674040,City of Tshwane,South Africa
+1987,2674041,City of Tshwane,South Africa
+1987,2674042,Berlin,Germany
+1987,2674043,Berlin,Germany
+1987,2677680,Düsseldorf,Germany
+1987,2677682,Düsseldorf,Germany
+1987,2677683,Neuss,Germany
+1987,2677684,Neuss,Germany
+1987,2679945,Beijing,China
+1987,2679946,Beijing,China
+1987,2679947,Beijing,China
+1987,2681684,Botafogo,Brazil
+1987,2681685,Krefeld,Germany
+1987,2685140,Suzano,Brazil
+1987,2685141,Bad Vilbel,Germany
+1987,2685142,Santiago,Chile
+1987,2685143,Santiago,Chile
+1987,2685939,Neustadt an der Weinstraße,Germany
+1987,2685940,Riacho Grande,Brazil
+1987,2689487,Mumbai,India
+1987,2689488,Thane,India
+1987,2689489,Mumbai,India
+1987,2689490,Mumbai,India
+1987,2689491,Königstein,Germany
+1987,2690043,São Bernardo,Brazil
+1987,2691805,Mumbai,India
+1987,2691806,Mumbai,India
+1987,2691807,Mumbai,India
+1987,2691809,Königstein,Germany
+1987,2691959,Mumbai,India
+1987,2691960,Mumbai,India
+1987,2691961,Mumbai,India
+1987,2694290,Nanjing,China
+1987,2694291,Nanjing,China
+1987,2697044,Beijing,China
+1987,2697045,Beijing,China
+1987,2697046,Beijing,China
+1987,2697906,Frankfurt am Main,Germany
+1987,2697907,Langenwetzendorf,Germany
+1987,2697908,Mumbai,India
+1987,2697909,Bombay,India
+1987,2700727,Hefei,China
+1987,2702872,Kou-Kamma,South Africa
+1987,2702873,Bretten,Germany
+1987,2705009,Botafogo,Brazil
+1987,2705010,Pinheiros,Brazil
+1987,2705805,Göttingen,Germany
+1987,2705806,Göttingen,Germany
+1987,2706917,Mumbai,India
+1987,2706918,Mumbai,India
+1987,2706920,Mumbai,India
+1987,2709395,Mumbai,India
+1987,2709396,Mumbai,India
+1987,2709403,Mumbai,India
+1987,2718235,Pincourt,Canada
+1987,2718236,San Jode de Maipo,Chile
+1987,2718237,Montréal,Canada
+1987,2720204,City of Johannesburg,South Africa
+1987,2720205,City of Johannesburg,South Africa
+1987,2727340,Chengdu,China
+1987,2727341,Chengdu,China
+1987,2730391,City of Johannesburg,South Africa
+1987,2730392,Tel Aviv,Israel
+1987,2733596,Wenzhou,China
+1987,2739100,São Cristóvão,Brazil
+1987,2741280,Saúde,Brazil
+1987,2741281,Lapa,Brazil
+1987,2741282,São Carlos,Brazil
+1987,2741283,São Carlos,Brazil
+1987,2741284,Chácara,Brazil
+1987,2746158,Paris,France
+1987,2746159,Le Vésinet,France
+1987,2746160,Paris,France
+1987,2746162,Paris,France
+1987,2746163,Bourg-la-Reine,France
+1987,2747138,Guangzhou,China
+1987,2747139,Saint-Pierre,France
+1987,2747140,Strasbourg,France
+1987,2747141,Strasbourg,France
+1987,2747895,Bela Vista,Brazil
+1987,2747896,São Carlos,Brazil
+1987,2747897,Vila Mariana,Brazil
+1987,2753092,Bruck an der Mur,Austria
+1987,2753093,Bruck an der Mur,Austria
+1987,2753094,Istanbul,Turkey
+1987,2753095,Leoben,Austria
+1987,2753096,Leoben,Austria
+1987,2753097,Leoben,Austria
+1987,2753098,Leoben,Austria
+1987,2756806,São Caetano do Sul,Brazil
+1987,2759870,Centro-Sul,Brazil
+1987,2763471,Stevens,United States
+1987,2763472,Mossel Bay,South Africa
+1987,2763526,Pampulha,Brazil
+1987,2826318,Pune,India
+1987,2826319,Pune,India
+1987,5230788,Parker,United States
+1987,5230789,City of Cape Town,South Africa
+1987,5234204,Inxuba Yethemba,South Africa
+1987,5236522,Distrito Federal,Mexico
+1987,5268271,Santa Clara,United States
+1987,5273219,Alachua,United States
+1987,5290801,Diadema,Brazil
+1987,5291152,Nkandla,South Africa
+1987,5295736,Grayson,United States
+1987,5333520,Nkonkobe,South Africa
+1987,5333521,Sherbrooke,Canada
+1987,5374058,Gagny,France
+1987,5374059,Paris,France
+1987,5374060,Se,Brazil
+1987,5377571,Beijing,China
+1987,5377572,Beijing,China
+1987,5382997,Cameron,United States
+1987,5383986,Distrito Federal,Mexico
+1987,5383987,Guadalajara,Mexico
+1987,5389507,Roanoke City,United States
+1987,5389627,George,South Africa
+1987,5401501,Nkonkobe,South Africa
+1987,5401505,Nkonkobe,South Africa
+1987,5411404,Monterrey,Mexico
+1987,5414055,Monclova,Mexico
+1987,5414056,Saltillo,Mexico
+1987,5432757,Se,Brazil
+1987,5432758,Se,Brazil
+1987,5433917,Atizapán de Zaragoza,Mexico
+1987,5433918,Distrito Federal,Mexico
+1987,5435001,City of Johannesburg,South Africa
+1987,5463665,City of Cape Town,South Africa
+1987,5469555,Monterrey,Mexico
+1987,5469556,Monterrey,Mexico
+1987,5469557,Monterrey,Mexico
+1987,5469558,Monterrey,Mexico
+1987,5469559,Monterrey,Mexico
+1987,5495989,City of Johannesburg,South Africa
+1987,5529033,City of Johannesburg,South Africa
+1987,5529034,City of Johannesburg,South Africa
+1987,5533041,Santiago,Chile
+1987,5544326,Petrópolis,Brazil
+1987,5570882,Westchester,United States
+1987,5571617,Peoria,United States
+1987,5581573,Tecumseh,Canada
+1987,5581885,Nkonkobe,South Africa
+1987,5583315,Joinville,Brazil
+1987,5591559,Toronto,Canada
+1987,5591560,Shanghai,China
+1987,5604081,Umdoni,South Africa
+1987,5611719,Thane,India
+1987,5611720,Middlesex,United States
+1987,5611721,Los Angeles,United States
+1987,5611722,Fairfield,United States
+1987,5611723,Los Angeles,United States
+1987,5624509,Beijing,China
+1987,5624510,Beijing,China
+1987,5624511,Beijing,China
+1987,5624512,Beijing,China
+1987,5624513,Beijing,China
+1987,5624514,Beijing,China
+1987,5630307,Coimbatore,India
+1987,5630308,Suffolk,United States
+1987,5630309,Suffolk,United States
+1987,5630310,Middlesex,United States
+1987,5642645,City of Johannesburg,South Africa
+1987,5645140,Stellenbosch,South Africa
+1987,5645162,City of Johannesburg,South Africa
+1987,5645547,Hengyang Shì,China
+1987,5654445,Vale of White Horse,United Kingdom
+1987,5663429,Nkonkobe,South Africa
+1987,5663430,Hartford,United States
+1987,5663431,Oakland,United States
+1987,5669598,City of Tshwane,South Africa
+1987,5685561,Acapulco de Juárez,Mexico
+1987,5692579,Hyderabad,India
+1987,5692580,Montgomery,United States
+1987,5694086,Nkonkobe,South Africa
+1987,5698541,Nkonkobe,South Africa
+1987,5698831,Se,Brazil
+1987,5700348,City of Johannesburg,South Africa
+1987,5717317,Se,Brazil
+1987,5759690,City of Johannesburg,South Africa
+1987,5761221,Oxford,United Kingdom
+1987,5761222,Centro,Brazil
+1987,5761223,Macomb,United States
+1987,5763963,Distrito Federal,Mexico
+1987,5765786,Nkonkobe,South Africa
+1987,5795493,Distrito Federal,Mexico
+1987,5804196,Centro,Brazil
+1987,5804197,Campbell,United States
+1987,5808447,Jinan,China
+1987,5850261,Victoria,Canada
+1987,5850262,Mumbai,India
+1987,5853086,Cadereyta Jiménez,Mexico
+1987,5853087,Cadereyta Jiménez,Mexico
+1987,5854347,Allahabad,India
+1987,5854348,Santa Clara,United States
+1987,5870486,Nkonkobe,South Africa
+1987,5870780,The Msunduzi,South Africa
+1987,5870781,The Msunduzi,South Africa
+1987,5875546,City of Tshwane,South Africa
+1987,5875547,City of Tshwane,South Africa
+1987,5875548,City of Tshwane,South Africa
+1987,5875602,Nkonkobe,South Africa
+1987,5875603,Nkonkobe,South Africa
+1987,5875604,Nkonkobe,South Africa
+1987,5875605,Monroe,United States
+1987,5875606,Oneida,United States
+1987,5879571,Shanghai,China
+1987,5883794,Juárez,Mexico
+1987,5898480,Bangalore,India
+1987,5898481,Montgomery,United States
+1987,5898482,Franklin,United States
+1987,5898483,Montgomery,United States
+1987,5898484,Clarke,United States
+1987,5898485,Clark,United States
+1987,5898486,Montgomery,United States
+1987,5898487,Cameron,United States
+1987,5898488,Montgomery,United States
+1987,5898489,Greene,United States
+1987,5908828,Santa Clara,United States
+1987,5909329,Shenyang Shì,China
+1987,5915558,Medinipur,India
+1987,5915559,Tazewell,United States
+1987,5916510,Distrito Federal,Mexico
+1987,5920331,Steve Tshwete,South Africa
+1987,5935787,Rustenburg,South Africa
+1987,5950753,Ekurhuleni,South Africa
+1987,5958066,Guadalajara,Mexico
+1987,5958807,San Agustín Tlaxiaca,Mexico
+1987,5962238,Mont-Royal,Canada
+1987,5962239,Distrito Federal,Mexico
+1987,5962240,Juárez,Mexico
+1987,5988385,Santo André,Brazil
+1987,5993854,San Pedro Garza García,Mexico
+1987,5996777,Istanbul,Turkey
+1987,6000934,Guadalajara,Mexico
+1987,6003503,Beijing,China
+1987,6003504,Beijing,China
+1987,6003505,Shiyan,China
+1987,6003506,Shiyan,China
+1987,6003509,Beijing,China
+1987,6003510,Beijing,China
+1987,6003511,Shiyan,China
+1987,6015076,Washtenaw,United States
+1987,6019596,Nkonkobe,South Africa
+1987,6021289,Distrito Federal,Mexico
+1987,6021290,Santa Clara,United States
+1987,6031670,Distrito Federal,Mexico
+1987,6031671,Distrito Federal,Mexico
+1987,6034477,Distrito Federal,Mexico
+1987,6038733,Beijing,China
+1987,6038734,Story,United States
+1987,6068965,City of Johannesburg,South Africa
+1987,6068966,City of Johannesburg,South Africa
+1987,6071679,Vinukonda,India
+1987,6073045,Brantford,Canada
+1987,6076809,Shanghai,China
+1987,6076810,Cook,United States
+1987,6076811,Montgomery,United States
+1987,6079889,Guangzhou,China
+1987,6087214,Cadereyta Jiménez,Mexico
+1987,6087215,Cadereyta Jiménez,Mexico
+1987,6097979,Campinas,Brazil
+1987,6097980,Fairfield,United States
+1987,6099215,Distrito Federal,Mexico
+1987,6099216,Distrito Federal,Mexico
+1987,6099217,Huixquilucan,Mexico
+1987,6106233,City of Johannesburg,South Africa
+1987,6106773,Centro-Sul,Brazil
+1987,6106774,Centro-Sul,Brazil
+1987,6112768,City of Cape Town,South Africa
+1987,6118486,Juárez,Mexico
+1987,6119929,Beijing,China
+1987,6128031,Jülich,Germany
+1987,6143668,Joinville,Brazil
+1987,6143669,Joinville,Brazil
+1987,6143670,Joinville,Brazil
+1987,6146511,City of Johannesburg,South Africa
+1987,6149511,Distrito Federal,Mexico
+1987,6155167,Tarrant,United States
+1987,6155168,Collin,United States
+1987,6155169,Grayson,United States
+1987,6155170,Tuscarawas,United States
+1987,6155171,Hamilton,United States
+1987,6155172,Aguascalientes,Mexico
+1987,6169352,City of Cape Town,South Africa
+1987,6170713,Naucalpan de Juárez,Mexico
+1987,6193335,Mylapore Tiruvallikk,India
+1987,6193336,Los Angeles,United States
+1987,6240429,Beijing,China
+1987,6243083,Beijing,China
+1987,6245485,Bangalore,India
+1987,6245486,Santa Clara,United States
+1987,6263235,Carapina,Brazil
+1987,6265890,Nkonkobe,South Africa
+1987,6265891,Wayne,United States
+1987,6265892,Los Angeles,United States
+1987,6265893,Hillsborough,United States
+1987,6275936,Se,Brazil
+1987,6288941,Delhi,India
+1987,6319438,Guadalupe,Mexico
+1987,6319439,San Pedro Garza García,Mexico
+1987,6319440,San Pedro Garza García,Mexico
+1987,6320116,Shanghai,China
+1987,6324473,Beijing,China
+1987,6324474,Beijing,China
+1987,6324475,Beijing,China
+1987,6324476,Beijing,China
+1987,6324477,Beijing,China
+1987,6324478,Beijing,China
+1987,6347620,Patiala,India
+1987,6359568,Cuernavaca,Mexico
+1987,6359569,Cuernavaca,Mexico
+1987,6364017,City of Johannesburg,South Africa
+1987,6364018,Ekurhuleni,South Africa
+1987,6364065,Istanbul,Turkey
+1987,6390901,Monterrey,Mexico
+1987,6395650,Distrito Federal,Mexico
+1987,6395651,San Diego,United States
+1987,6399681,Nkonkobe,South Africa
+1987,6458410,Huadian,China
+1987,6458411,Huadian,China
+1987,6458412,Huadian,China
+1987,6470406,Guadalajara,Mexico
+1987,6506538,Kunming,China
+1987,6515886,Changchun,China
+1987,6618990,Beijing,China
+1987,6618991,Beijing,China
+1987,6652420,Beijing,China
+1987,6677132,Tianjin,China
+1987,6711732,Chengdu,China
+1987,6743572,Lagoa,Brazil
+1987,6743573,Botafogo,Brazil
+1987,6783208,Se,Brazil
+1987,6791044,Se,Brazil
+1987,6825224,Aracaju,Brazil
+1987,6825225,Centro,Brazil
+1987,6880869,Changchun,China
+1987,6880870,Changchun,China
+1987,6880871,Changchun,China
+1987,6880872,Changchun,China
+1987,6899460,City of Johannesburg,South Africa
+1987,6911054,Shanghai,China
+1987,6939365,Distrito Federal,Mexico
+1987,7073499,Harbin,China
+1987,7073500,Harbin,China
+1987,7073501,Harbin,China
+1987,7095442,Shenzhen,China
+1987,7095443,Shenzhen,China
+1987,7095444,Shenzhen,China
+1987,7117637,Hingoli,India
+1987,7133406,Ningbo,China
+1987,7167161,Se,Brazil
+1987,7192976,City of Tshwane,South Africa
+1987,7192977,City of Tshwane,South Africa
+1987,7333010,Xiangtan,China
+1987,7357839,Thane,India
+1987,7357840,Thane,India
+1987,7388439,São Bernardo do Campo,Brazil
+1987,7740396,Porto Alegre,Brazil
+1987,7740397,Botafogo,Brazil
+1987,9291030,Ekurhuleni,South Africa
+1987,9291031,Ekurhuleni,South Africa
+1987,9683284,Ventura,United States
+1987,9785049,Centro,Brazil
+1987,9785050,Centro,Brazil
+1987,9785051,Centro,Brazil
+1987,9785052,Centro,Brazil
+1987,10559155,Mangaung,South Africa
+1987,10578667,Centro,Brazil
+1987,10578668,Centro,Brazil
+1987,10578669,Centro,Brazil
+1987,10578670,Ventura,United States
+1987,10578671,Ventura,United States
+1987,12593795,Tianjin,China
+1987,13059593,Wiesbaden,Germany
+1987,13249914,Santiago,Chile
+1987,13367429,Berlin,Germany
+1987,13392444,Jefferson,United States
+1987,13413060,Santa Cruz,Brazil
+1987,13441046,Ekurhuleni,South Africa
+1987,13560097,Aachen,Germany
+1987,15249105,City of Cape Town,South Africa
+1987,15249106,City of Cape Town,South Africa
+1987,15250579,São Caetano do Sul,Brazil
+1987,15250580,Vila Mariana,Brazil
+1987,15251477,Botafogo,Brazil
+1987,15641122,Campinas,Brazil
+1987,15641124,Campinas,Brazil
+1987,15647793,Centro,Brazil
+1987,15647794,Centro,Brazil
+1987,15647809,Rpa 3,Brazil
+1987,16157282,Clausthal-Zellerfeld,Germany
+1987,16157283,Tome,Chile
+1987,16187475,Mossel Bay,South Africa
+1987,16187824,Montgomery,United States
+1987,16187840,Harbin,China
+1987,16212089,Jagarepagua,Brazil
+1987,17950293,Changchun,China
+1987,17985982,Beijing,China
+1987,17992867,Baoding,China
+1987,18018625,Changsha,China
+1987,18074321,Lanzhou,China
+1987,18328892,Jingzhou,China
+1987,19453570,Beijing,China
+1987,23411844,City of Tshwane,South Africa
+1987,23411845,City of Tshwane,South Africa
+1987,23417565,City of Johannesburg,South Africa
+1987,26300946,Hollola,Finland
+1987,26300947,Hollola,Finland
+1987,26300948,Hollola,Finland
+1987,26300949,Nelson Mandela Bay,South Africa
+1987,26320130,João Pessoa,Brazil
+1987,26320131,Centro,Brazil
+1987,28648596,South Cambridgeshire,United Kingdom
+1987,28697522,Beijing,China
+1987,28697523,Beijing,China
+1987,28697524,Beijing,China
+1987,28697525,Beijing,China
+1987,28697526,Beijing,China
+1987,37531283,Tompkins,United States
+1987,37533207,Distrito Federal,Mexico
+1987,37533208,Tompkins,United States
+1987,37533209,Tompkins,United States
+1987,44861954,Ekurhuleni,South Africa
+1987,44862179,Ekurhuleni,South Africa
+1987,44863213,Pune,India
+1987,46955326,Nanjing,China
+1987,46962356,Beijing,China
+1987,46990035,Bombay,India
+1987,47001203,Bombay,India
+1987,47031806,Kolkata,India
+1987,47120136,Forest of Dean,United Kingdom
+1987,47121382,Corby,United Kingdom
+1987,48250988,Nama Khoi,South Africa
+1987,49103727,Campinas,Brazil
+1987,49783297,Ekurhuleni,South Africa

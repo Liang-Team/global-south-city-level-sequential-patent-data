@@ -1,0 +1,206 @@
+year,city_1,country_1,city_2,country_2,weight
+2000,Alameda,United States,Bangalore,India,1
+2000,Alameda,United States,Beijing,China,4
+2000,Alameda,United States,Brazoria,United States,1
+2000,Alameda,United States,Guadalajara,Mexico,1
+2000,Alameda,United States,San Diego,United States,5
+2000,Alameda,United States,San Mateo,United States,1
+2000,Alameda,United States,Zhuhai,China,2
+2000,Allahabad,India,Lucknow,India,8
+2000,Ankara,Turkey,Bronx,United States,1
+2000,Ankara,Turkey,New York,United States,1
+2000,Ankara,Turkey,Santa Clara,United States,1
+2000,Aurangabad,India,Bombay,India,4
+2000,Aurangabad,India,Dadri,India,4
+2000,Aurangabad,India,Guntur,India,4
+2000,Aurangabad,India,Kalyan,India,8
+2000,Aurangabad,India,Mumbai,India,12
+2000,Baba Bakala,India,Delhi,India,4
+2000,Baba Bakala,India,Faridabad,India,1
+2000,Baba Bakala,India,Gurgaon,India,1
+2000,Baba Bakala,India,Kullu,India,1
+2000,Bangalore,India,Bexar,United States,1
+2000,Bangalore,India,Brazoria,United States,1
+2000,Bangalore,India,Fayette,United States,3
+2000,Bangalore,India,King,United States,4
+2000,Bangalore,India,New York,United States,1
+2000,Bangalore,India,Pocahontas,United States,1
+2000,Bangalore,India,San Diego,United States,5
+2000,Bangalore,India,San Mateo,United States,1
+2000,Bangalore,India,Snohomish,United States,1
+2000,Basti,India,Bazpur,India,3
+2000,Basti,India,Nalbari,India,1
+2000,Bazpur,India,Nalbari,India,3
+2000,Beijing,China,Harris,United States,1
+2000,Beijing,China,Kobe,Japan,4
+2000,Beijing,China,San Diego,United States,7
+2000,Bela Vista,Brazil,Campinas,Brazil,1
+2000,Bela Vista,Brazil,Campo Grande,Brazil,1
+2000,Bela Vista,Brazil,Jordanesia,Brazil,1
+2000,Bela Vista,Brazil,Se,Brazil,3
+2000,Bela Vista,Brazil,Tatuape,Brazil,1
+2000,Bela Vista,Brazil,Vila Prudente,Brazil,1
+2000,Bergen,United States,Distrito Federal,Mexico,2
+2000,Bergen,United States,Franklin,United States,4
+2000,Bergen,United States,La Buisse,France,2
+2000,Bergen,United States,Monmouth,United States,2
+2000,Bergen,United States,Queens,United States,2
+2000,Bergen,United States,Somerset,United States,2
+2000,Bergen,United States,Tiruchchirappalli,India,2
+2000,Berks,United States,Hradec Králové,Czech Republic,1
+2000,Berks,United States,Indaka,South Africa,1
+2000,Bexar,United States,King,United States,4
+2000,Bexar,United States,Pocahontas,United States,1
+2000,Bexar,United States,Snohomish,United States,1
+2000,Bombay,India,Dadri,India,1
+2000,Bombay,India,Mumbai,India,7
+2000,Bombay,India,Thane,India,1
+2000,Brazoria,United States,San Diego,United States,5
+2000,Brazoria,United States,San Mateo,United States,1
+2000,Bronx,United States,New York,United States,1
+2000,Bronx,United States,Santa Clara,United States,1
+2000,Butler,United States,Ninghe,China,1
+2000,Caldonazzo,Italy,Dörtyol,Turkey,1
+2000,Caldonazzo,Italy,Milano,Italy,1
+2000,Campinas,Brazil,Campo Grande,Brazil,1
+2000,Campinas,Brazil,Jordanesia,Brazil,1
+2000,Campinas,Brazil,Perdizes,Brazil,3
+2000,Campinas,Brazil,Presidente Prudente,Brazil,1
+2000,Campinas,Brazil,Se,Brazil,3
+2000,Campinas,Brazil,São José dos Campos,Brazil,5
+2000,Campinas,Brazil,Tatuape,Brazil,1
+2000,Campinas,Brazil,Vila Prudente,Brazil,1
+2000,Campinas,Brazil,Vila Sonia,Brazil,3
+2000,Campo Grande,Brazil,Jordanesia,Brazil,1
+2000,Campo Grande,Brazil,Se,Brazil,3
+2000,Campo Grande,Brazil,Tatuape,Brazil,1
+2000,Campo Grande,Brazil,Vila Prudente,Brazil,1
+2000,Centro,Brazil,Kenosha,United States,2
+2000,Centro,Brazil,Lagoa,Brazil,3
+2000,Centro,Brazil,Racine,United States,4
+2000,Centro-Sul,Brazil,Orange,United States,3
+2000,Churchill,United States,Oktibbeha,United States,1
+2000,Churchill,United States,Santana de Parnaíba,Brazil,1
+2000,City of Tshwane,South Africa,Feuerthalen,Switzerland,2
+2000,City of Tshwane,South Africa,New London,United States,2
+2000,Clarke,United States,Sanming,China,1
+2000,Clarke,United States,Tompkins,United States,1
+2000,Coimbatore,India,Guangzhou,China,1
+2000,Coimbra,Brazil,Viçosa,Brazil,4
+2000,Contra Costa,United States,Santa Clara,United States,1
+2000,Contra Costa,United States,Shanghai,China,1
+2000,Contra Costa,United States,Tippecanoe,United States,2
+2000,Cook,United States,Lake,United States,2
+2000,Cook,United States,Shanghai,China,2
+2000,Cook,United States,Suffolk,United States,4
+2000,Copacabana,Brazil,Pinheiros,Brazil,1
+2000,Cotia,Brazil,Cursino,Brazil,1
+2000,Cotia,Brazil,Jardim Paulista,Brazil,1
+2000,Cursino,Brazil,Jardim Paulista,Brazil,1
+2000,Dadri,India,Delhi,India,5
+2000,Dadri,India,Ghaziabad,India,2
+2000,Dadri,India,Gurgaon,India,2
+2000,Dadri,India,Lucknow,India,4
+2000,Dadri,India,Mumbai,India,1
+2000,Delhi,India,Faridabad,India,1
+2000,Delhi,India,Ghaziabad,India,13
+2000,Delhi,India,Gurgaon,India,7
+2000,Delhi,India,Kolkata,India,3
+2000,Delhi,India,Kullu,India,2
+2000,Delhi,India,Middlesex,United States,1
+2000,Delhi,India,Wien,Austria,1
+2000,Distrito Federal,Mexico,Franklin,United States,2
+2000,Distrito Federal,Mexico,La Buisse,France,1
+2000,Distrito Federal,Mexico,Naucalpan de Juárez,Mexico,10
+2000,Distrito Federal,Mexico,Nezahualcóyotl,Mexico,2
+2000,Distrito Federal,Mexico,Tlalnepantla,Mexico,2
+2000,Dörtyol,Turkey,Milano,Italy,1
+2000,Ekurhuleni,South Africa,Ljubljana,Slovenia,1
+2000,Ekurhuleni,South Africa,Pfaffenhofen a.d. Ilm,Germany,1
+2000,Fayette,United States,New York,United States,3
+2000,Fort Tondiarpet,India,King,United States,2
+2000,Franklin,United States,Huixquilucan,Mexico,2
+2000,Franklin,United States,La Buisse,France,2
+2000,García,Mexico,Harris,United States,3
+2000,García,Mexico,Sidney,Canada,3
+2000,García,Mexico,Vancouver,Canada,3
+2000,Guntur,India,Kalyan,India,2
+2000,Guntur,India,Mumbai,India,2
+2000,Gurgaon,India,Lucknow,India,2
+2000,Gurgaon,India,Wien,Austria,1
+2000,Harris,United States,San Diego,United States,2
+2000,Harris,United States,Sidney,Canada,1
+2000,Harris,United States,Vancouver,Canada,1
+2000,Heraklion,Greece,Kovvur,India,1
+2000,Hradec Králové,Czech Republic,Indaka,South Africa,1
+2000,Jacareí,Brazil,Middlesex,United States,1
+2000,Jacareí,Brazil,São José dos Campos,Brazil,6
+2000,Jaguaré,Brazil,Orange,United States,1
+2000,Jaguaré,Brazil,Riverside,United States,1
+2000,Jaguaré,Brazil,Tokyo,Japan,1
+2000,Jalna,India,Mumbai,India,2
+2000,Jardim Paulista,Brazil,Jardim São Luis,Brazil,2
+2000,Jardim Paulista,Brazil,Nova Almeida,Brazil,1
+2000,Johnson,United States,Nanning,China,1
+2000,Johnson,United States,New York,United States,1
+2000,Jordanesia,Brazil,Se,Brazil,3
+2000,Jordanesia,Brazil,Tatuape,Brazil,1
+2000,Jordanesia,Brazil,Vila Prudente,Brazil,1
+2000,Kalyan,India,Mumbai,India,4
+2000,Kenosha,United States,Racine,United States,2
+2000,King,United States,Pocahontas,United States,4
+2000,King,United States,Snohomish,United States,4
+2000,Kolkata,India,Ramanagaram,India,1
+2000,Kolkata,India,Stockholm,Sweden,1
+2000,Kolkata,India,Uppsala,Sweden,1
+2000,Lake,United States,Shanghai,China,1
+2000,Lake,United States,Suffolk,United States,2
+2000,London,United Kingdom,Mumbai,India,2
+2000,London,United Kingdom,South Cambridgeshire,United Kingdom,4
+2000,Lucknow,India,Nagpur,India,26
+2000,Lucknow,India,Pulaski,United States,1
+2000,Middlesex,United States,São José dos Campos,Brazil,2
+2000,Middlesex,United States,Wien,Austria,1
+2000,Missoula,United States,Shanghai,China,4
+2000,Monmouth,United States,Queens,United States,1
+2000,Monmouth,United States,Somerset,United States,1
+2000,Monmouth,United States,Tiruchchirappalli,India,1
+2000,Mudanjiang,China,Pulaski,United States,1
+2000,Mudanjiang,China,Seoul,South Korea,2
+2000,Mumbai,India,South Cambridgeshire,United Kingdom,2
+2000,Mumbai,India,Thane,India,3
+2000,Nanning,China,New York,United States,1
+2000,Nanning,China,North Vancouver City,Canada,1
+2000,New York,United States,Santa Clara,United States,1
+2000,Neyyattinkara,India,Trivandrum,India,2
+2000,Nezahualcóyotl,Mexico,Tlalnepantla,Mexico,1
+2000,Okazaki,Japan,Tijuana,Mexico,1
+2000,Oktibbeha,United States,Santana de Parnaíba,Brazil,1
+2000,Orange,United States,Riverside,United States,1
+2000,Orange,United States,Tokyo,Japan,1
+2000,Perdizes,Brazil,Vila Sonia,Brazil,3
+2000,Pocahontas,United States,Snohomish,United States,1
+2000,Presidente Prudente,Brazil,São José dos Campos,Brazil,5
+2000,Pulaski,United States,Seoul,South Korea,2
+2000,Queens,United States,Somerset,United States,1
+2000,Queens,United States,Tiruchchirappalli,India,1
+2000,Ramanagaram,India,Stockholm,Sweden,1
+2000,Ramanagaram,India,Uppsala,Sweden,1
+2000,Riverside,United States,Tokyo,Japan,1
+2000,Rpa 4,Brazil,Seminole,United States,1
+2000,San Diego,United States,San Mateo,United States,5
+2000,Sanming,China,Tompkins,United States,1
+2000,Santa Clara,United States,Shanghai,China,2
+2000,Santa Clara,United States,Tippecanoe,United States,2
+2000,Schoten,Belgium,Shanghai,China,4
+2000,Se,Brazil,Tatuape,Brazil,3
+2000,Se,Brazil,Vila Prudente,Brazil,3
+2000,Shanghai,China,Suffolk,United States,2
+2000,Shanghai,China,Tippecanoe,United States,2
+2000,Shanghai,China,West Berkshire,United Kingdom,2
+2000,Sidney,Canada,Vancouver,Canada,1
+2000,Somerset,United States,Tiruchchirappalli,India,1
+2000,Stockholm,Sweden,Uppsala,Sweden,1
+2000,Strasbourg,France,Vila Sonia,Brazil,1
+2000,Stuttgart,Germany,Suzhou,China,1
+2000,Tatuape,Brazil,Vila Prudente,Brazil,1

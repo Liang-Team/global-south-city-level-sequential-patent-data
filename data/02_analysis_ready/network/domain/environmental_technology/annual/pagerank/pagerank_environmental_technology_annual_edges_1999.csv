@@ -1,0 +1,60 @@
+year,city_1,country_1,city_2,country_2,weight
+1999,Alameda,United States,Beijing,China,1
+1999,Alameda,United States,Pima,United States,1
+1999,Alameda,United States,Polk,United States,1
+1999,Araraquara,Brazil,Itaim Bibi,Brazil,1
+1999,Araraquara,Brazil,Moema,Brazil,1
+1999,Araraquara,Brazil,Saúde,Brazil,3
+1999,Ba,China,Orange,United States,1
+1999,Bangalore,India,Lucknow,India,3
+1999,Beijing,China,Lee,United States,6
+1999,Beijing,China,Pima,United States,1
+1999,Beijing,China,Polk,United States,1
+1999,Birmenstorf,Switzerland,Hausen,Switzerland,1
+1999,Birmenstorf,Switzerland,Tianjin,China,1
+1999,Bucks,United States,Santiago,Chile,2
+1999,Centro,Brazil,Varzea do Caldas,Brazil,36
+1999,Centro-Sul,Brazil,Lauro de Freitas,Brazil,1
+1999,City of Johannesburg,South Africa,Lander,United States,1
+1999,Dalian,China,Tokyo,Japan,1
+1999,Dalian,China,Yokohama,Japan,6
+1999,Delhi,India,Faridabad,India,28
+1999,Delhi,India,Lalpur,India,1
+1999,Dona Ana,United States,El Paso,United States,2
+1999,Dona Ana,United States,Franklin,United States,1
+1999,Dona Ana,United States,Juárez,Mexico,1
+1999,Dülmen,Germany,Shanghai,China,1
+1999,Ekurhuleni,South Africa,Mogale City,South Africa,1
+1999,El Paso,United States,Franklin,United States,2
+1999,El Paso,United States,Juárez,Mexico,2
+1999,El Paso,United States,Rosales,Mexico,1
+1999,Faridabad,India,Lalpur,India,4
+1999,Franklin,United States,Juárez,Mexico,1
+1999,Freguesia do Ó,Brazil,Tucuruvi,Brazil,1
+1999,Guadalupe,Mexico,Monterrey,Mexico,2
+1999,Guadalupe,Mexico,San Pedro Garza García,Mexico,3
+1999,Gurgaon,India,Kirchheim b. München,Germany,1
+1999,Hangzhou,China,Montgomery,United States,2
+1999,Hangzhou,China,Santa Clara,United States,1
+1999,Hausen,Switzerland,Tianjin,China,1
+1999,Itaim Bibi,Brazil,Moema,Brazil,1
+1999,Itaim Bibi,Brazil,Saúde,Brazil,3
+1999,Kunming,China,Wayne,United States,1
+1999,Lorena,Brazil,Moji-Mirim,Brazil,1
+1999,Los Angeles,United States,Nkonkobe,South Africa,1
+1999,Los Angeles,United States,Oakland,United States,1
+1999,Middlesex,United States,Suffolk,United States,1
+1999,Middlesex,United States,Thane,India,1
+1999,Moema,Brazil,Saúde,Brazil,3
+1999,Monterrey,Mexico,San Pedro Garza García,Mexico,6
+1999,Montgomery,United States,Pima,United States,1
+1999,Montgomery,United States,Santa Clara,United States,2
+1999,Montgomery,United States,Santiago,Chile,1
+1999,Montgomery,United States,Shanghai,China,1
+1999,Nkonkobe,South Africa,Oakland,United States,1
+1999,Pima,United States,Polk,United States,1
+1999,Pima,United States,Santiago,Chile,1
+1999,San Diego,United States,Shanghai,China,3
+1999,Shanghai,China,Shenzhen,China,1
+1999,Suffolk,United States,Thane,India,1
+1999,Tokyo,Japan,Yokohama,Japan,6

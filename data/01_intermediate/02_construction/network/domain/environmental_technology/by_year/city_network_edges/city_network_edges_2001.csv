@@ -1,0 +1,120 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+2001,Alameda,US,United States,Shanghai,CN,China,1
+2001,Alipur,IN,India,Chunchura,IN,India,1
+2001,Alipur,IN,India,Lafayette,US,United States,1
+2001,Allegheny,US,United States,Bangalore,IN,India,3
+2001,Allegheny,US,United States,Orange,US,United States,3
+2001,Ambad,IN,India,Mumbai,IN,India,3
+2001,Amöneburg,DE,Germany,Dülmen,DE,Germany,1
+2001,Amöneburg,DE,Germany,Gelsenkirchen,DE,Germany,1
+2001,Amöneburg,DE,Germany,Kunming,CN,China,1
+2001,Amöneburg,DE,Germany,Marburg,DE,Germany,1
+2001,Ankara,TR,Turkey,Mecklenburg,US,United States,2
+2001,Ankara,TR,Turkey,Merrimack,US,United States,1
+2001,Ankara,TR,Turkey,Midland,US,United States,1
+2001,Baden,CH,Switzerland,Mumbai,IN,India,1
+2001,Bangalore,IN,India,Floreffe,BE,Belgium,1
+2001,Bangalore,IN,India,Namur,BE,Belgium,1
+2001,Bangalore,IN,India,Orange,US,United States,1
+2001,Bangalore,IN,India,Ottignies-Louvain-la-Neuve,BE,Belgium,1
+2001,Bangalore,IN,India,Rockland,US,United States,1
+2001,Bangalore,IN,India,Westchester,US,United States,2
+2001,Barueri,BR,Brazil,Santana de Parnaíba,BR,Brazil,1
+2001,Beijing,CN,China,Cixi,CN,China,3
+2001,Beijing,CN,China,Goheung,KR,South Korea,1
+2001,Beijing,CN,China,Jindo,KR,South Korea,1
+2001,Beijing,CN,China,Seoul,KR,South Korea,1
+2001,Beijing,CN,China,Shanghai,CN,China,3
+2001,Beijing,CN,China,Suwon,KR,South Korea,1
+2001,Bilbao,ES,Spain,Vitoria,BR,Brazil,1
+2001,Bombay,IN,India,Kalyan,IN,India,2
+2001,Bombay,IN,India,Mumbai,IN,India,2
+2001,Bradford,GB,United Kingdom,City of Tshwane,ZA,South Africa,1
+2001,Brazoria,US,United States,Hangzhou,CN,China,1
+2001,Campinas,BR,Brazil,Helsingborg,SE,Sweden,1
+2001,Campinas,BR,Brazil,Höganäs,SE,Sweden,1
+2001,Campinas,BR,Brazil,Lejre,DK,Denmark,1
+2001,Centro,BR,Brazil,Joinville,BR,Brazil,1
+2001,Centro,BR,Brazil,Mirim doce,BR,Brazil,4
+2001,Changchun,CN,China,Langweid a. Lech,DE,Germany,1
+2001,Changde,CN,China,Edmonton,CA,Canada,1
+2001,Chester,US,United States,Delaware,US,United States,1
+2001,Chester,US,United States,New Castle,US,United States,2
+2001,Chester,US,United States,Shanghai,CN,China,4
+2001,Chunchura,IN,India,Lafayette,US,United States,1
+2001,City of Johannesburg,ZA,South Africa,Emfuleni,ZA,South Africa,2
+2001,City of Johannesburg,ZA,South Africa,Metsimaholo,ZA,South Africa,2
+2001,Cixi,CN,China,Shanghai,CN,China,1
+2001,Cuernavaca,MX,Mexico,Distrito Federal,MX,Mexico,6
+2001,Delaware,US,United States,New Castle,US,United States,2
+2001,Delaware,US,United States,Shanghai,CN,China,4
+2001,Dülmen,DE,Germany,Gelsenkirchen,DE,Germany,1
+2001,Dülmen,DE,Germany,Kunming,CN,China,1
+2001,Dülmen,DE,Germany,Marburg,DE,Germany,1
+2001,Ekurhuleni,ZA,South Africa,Saldanha Bay,ZA,South Africa,2
+2001,Emfuleni,ZA,South Africa,Metsimaholo,ZA,South Africa,2
+2001,Essex,US,United States,Maricopa,US,United States,1
+2001,Essex,US,United States,Nkonkobe,ZA,South Africa,1
+2001,Essex,US,United States,Shanghai,CN,China,1
+2001,Floreffe,BE,Belgium,Namur,BE,Belgium,1
+2001,Floreffe,BE,Belgium,Ottignies-Louvain-la-Neuve,BE,Belgium,1
+2001,Gelsenkirchen,DE,Germany,Kunming,CN,China,1
+2001,Gelsenkirchen,DE,Germany,Marburg,DE,Germany,1
+2001,Goheung,KR,South Korea,Seoul,KR,South Korea,1
+2001,Goheung,KR,South Korea,Suwon,KR,South Korea,1
+2001,Guadalajara,MX,Mexico,Gwinnett,US,United States,1
+2001,Guadalajara,MX,Mexico,Saint Louis,US,United States,1
+2001,Guadalupe,MX,Mexico,Monterrey,MX,Mexico,2
+2001,Guadalupe,MX,Mexico,San Pedro Garza García,MX,Mexico,1
+2001,Gwinnett,US,United States,Saint Louis,US,United States,1
+2001,Hamilton,US,United States,Pima,US,United States,1
+2001,Hamilton,US,United States,Santiago,CL,Chile,1
+2001,Haora,IN,India,Tel Aviv,IL,Israel,6
+2001,Harbin,CN,China,Keerbergen,BE,Belgium,2
+2001,Helsingborg,SE,Sweden,Höganäs,SE,Sweden,1
+2001,Helsingborg,SE,Sweden,Lejre,DK,Denmark,1
+2001,Higashimatsuyama,JP,Japan,Kawagoe,JP,Japan,1
+2001,Higashimatsuyama,JP,Japan,Ninghe,CN,China,1
+2001,Hitachi,JP,Japan,Hitachinaka,JP,Japan,2
+2001,Hitachi,JP,Japan,Nasrullahganj,IN,India,1
+2001,Hitachi,JP,Japan,Tsuchiura,JP,Japan,1
+2001,Hitachinaka,JP,Japan,Nasrullahganj,IN,India,2
+2001,Hitachinaka,JP,Japan,Tsuchiura,JP,Japan,2
+2001,Hyderabad,IN,India,Ku-ring-gai,AU,Australia,4
+2001,Hyderabad,IN,India,Sagar,IN,India,4
+2001,Höganäs,SE,Sweden,Lejre,DK,Denmark,1
+2001,Jardim Paulista,BR,Brazil,Nova Almeida,BR,Brazil,2
+2001,Kalyan,IN,India,Mumbai,IN,India,4
+2001,Kawagoe,JP,Japan,Ninghe,CN,China,1
+2001,Ku-ring-gai,AU,Australia,Sagar,IN,India,1
+2001,Kunming,CN,China,Marburg,DE,Germany,1
+2001,Limburgerhof,DE,Germany,Shanghai,CN,China,1
+2001,Maricopa,US,United States,Shanghai,CN,China,1
+2001,Mecklenburg,US,United States,Merrimack,US,United States,2
+2001,Mecklenburg,US,United States,Midland,US,United States,2
+2001,Merrimack,US,United States,Midland,US,United States,1
+2001,Milwaukee,US,United States,Ozaukee,US,United States,2
+2001,Milwaukee,US,United States,Shanghai,CN,China,2
+2001,Monterrey,MX,Mexico,San Pedro Garza García,MX,Mexico,2
+2001,Namur,BE,Belgium,Ottignies-Louvain-la-Neuve,BE,Belgium,1
+2001,Nasrullahganj,IN,India,Tsuchiura,JP,Japan,1
+2001,Naucalpan de Juárez,MX,Mexico,Nicolás Romero,MX,Mexico,1
+2001,Naucalpan de Juárez,MX,Mexico,Temixco,MX,Mexico,1
+2001,New Castle,US,United States,Shanghai,CN,China,8
+2001,Nicolás Romero,MX,Mexico,Temixco,MX,Mexico,1
+2001,Niterói,BR,Brazil,Ramos,BR,Brazil,1
+2001,Niterói,BR,Brazil,São Carlos,BR,Brazil,1
+2001,Nkonkobe,ZA,South Africa,Oakland,US,United States,1
+2001,Nkonkobe,ZA,South Africa,Washtenaw,US,United States,1
+2001,Oakland,US,United States,Washtenaw,US,United States,1
+2001,Orange,US,United States,Wuzhong,CN,China,1
+2001,Ozaukee,US,United States,Shanghai,CN,China,4
+2001,Pima,US,United States,Santiago,CL,Chile,1
+2001,Pinellas,US,United States,Santa Clara,US,United States,1
+2001,Pinellas,US,United States,Shanghai,CN,China,1
+2001,Porto Alegre,BR,Brazil,Vila Leopoldina,BR,Brazil,3
+2001,Ramos,BR,Brazil,São Carlos,BR,Brazil,1
+2001,Rockland,US,United States,Westchester,US,United States,2
+2001,Santa Clara,US,United States,Shanghai,CN,China,1
+2001,Se,BR,Brazil,Valinhos,BR,Brazil,2
+2001,Seoul,KR,South Korea,Suwon,KR,South Korea,1

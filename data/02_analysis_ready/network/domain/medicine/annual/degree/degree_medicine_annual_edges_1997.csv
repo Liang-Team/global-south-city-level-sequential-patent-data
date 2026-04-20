@@ -1,0 +1,134 @@
+year,city_1,country_1,city_2,country_2,weight
+1997,Abano Terme,Italy,Pomezia,Italy,1
+1997,Abano Terme,Italy,Santa Bárbara d'Oeste,Brazil,1
+1997,Alachua,United States,London,United Kingdom,1
+1997,Alachua,United States,São Carlos,Brazil,2
+1997,Alameda,United States,Distrito Federal,Mexico,1
+1997,Albany,United States,Contra Costa,United States,2
+1997,Albany,United States,Delhi,India,2
+1997,Antwerpen,Belgium,Bracknell Forest,United Kingdom,1
+1997,Antwerpen,Belgium,Ekurhuleni,South Africa,1
+1997,Antwerpen,Belgium,Frederick,United States,1
+1997,Antwerpen,Belgium,Oostende,Belgium,1
+1997,Antwerpen,Belgium,Würzburg,Germany,2
+1997,Arlington,United States,Erie,United States,1
+1997,Arlington,United States,Hyderabad,India,1
+1997,Bangalore,India,Bergen,United States,2
+1997,Bangalore,India,Dehra Dun,India,2
+1997,Bangalore,India,Middlesex,United States,2
+1997,Bangalore,India,Mumbai,India,6
+1997,Bath and North East Somerset,United Kingdom,Delhi,India,1
+1997,Beijing,China,Euskirchen,Germany,1
+1997,Beijing,China,Fujieda,Japan,5
+1997,Beijing,China,Hirakata,Japan,3
+1997,Bergen,United States,Mumbai,India,2
+1997,Bergisch Gladbach,Germany,Frankfurt am Main,Germany,1
+1997,Bergisch Gladbach,Germany,Köln,Germany,1
+1997,Bergisch Gladbach,Germany,Leverkusen,Germany,1
+1997,Bergisch Gladbach,Germany,Nicolás Romero,Mexico,1
+1997,Bernalillo,United States,Guadalajara,Mexico,1
+1997,Bombay,India,Mumbai,India,1
+1997,Bracknell Forest,United Kingdom,Ekurhuleni,South Africa,1
+1997,Bracknell Forest,United Kingdom,Frederick,United States,1
+1997,Bracknell Forest,United Kingdom,Oostende,Belgium,1
+1997,Bracknell Forest,United Kingdom,Würzburg,Germany,2
+1997,Bucks,United States,Fairfield,United States,1
+1997,Bucks,United States,Mumbai,India,1
+1997,Bucks,United States,Oakland,United States,1
+1997,Bucks,United States,Somerset,United States,1
+1997,Chandannagar,India,Chandigarh,India,12
+1997,Chandannagar,India,Haora,India,3
+1997,Chandigarh,India,Delhi,India,5
+1997,Chandigarh,India,Gurgaon,India,1
+1997,Chandigarh,India,Haora,India,4
+1997,City of Johannesburg,South Africa,San Bernardino,United States,1
+1997,City of Johannesburg,South Africa,Washington,United States,1
+1997,Contra Costa,United States,Delhi,India,1
+1997,Dadri,India,Lucknow,India,2
+1997,Daegu,South Korea,Gräfelfing,Germany,1
+1997,Daegu,South Korea,Monterey,United States,1
+1997,Daegu,South Korea,München,Germany,2
+1997,Daegu,South Korea,Planegg,Germany,1
+1997,Daegu,South Korea,Shanghai,China,1
+1997,Dehra Dun,India,Mumbai,India,1
+1997,Delaware,United States,Shanghai,China,1
+1997,Delhi,India,Fulton,United States,4
+1997,Delhi,India,Gurgaon,India,3
+1997,Delhi,India,Lucknow,India,2
+1997,Delhi,India,Montgomery,United States,3
+1997,Delhi,India,San Diego,United States,1
+1997,Ekurhuleni,South Africa,Frederick,United States,1
+1997,Ekurhuleni,South Africa,Oostende,Belgium,1
+1997,Ekurhuleni,South Africa,Würzburg,Germany,2
+1997,Erie,United States,Hyderabad,India,1
+1997,Fairfield,United States,Mumbai,India,1
+1997,Fairfield,United States,Oakland,United States,1
+1997,Fairfield,United States,Somerset,United States,1
+1997,Fort Tondiarpet,India,Mumbai,India,4
+1997,Frankfurt am Main,Germany,Köln,Germany,1
+1997,Frankfurt am Main,Germany,Leverkusen,Germany,1
+1997,Frankfurt am Main,Germany,Madrid,Spain,1
+1997,Frankfurt am Main,Germany,Nicolás Romero,Mexico,1
+1997,Frankfurt am Main,Germany,Schwaig b. Nürnberg,Germany,1
+1997,Frankfurt am Main,Germany,São Domingos,Brazil,1
+1997,Frederick,United States,Oostende,Belgium,1
+1997,Frederick,United States,Würzburg,Germany,2
+1997,Fujieda,Japan,Hirakata,Japan,1
+1997,Ghaziabad,India,Lucknow,India,2
+1997,Gräfelfing,Germany,Monterey,United States,1
+1997,Gräfelfing,Germany,München,Germany,2
+1997,Gräfelfing,Germany,Planegg,Germany,1
+1997,Gräfelfing,Germany,Shanghai,China,1
+1997,Gurgaon,India,Hanmakonda,India,1
+1997,Gurgaon,India,Lucknow,India,2
+1997,Hengyang Shì,China,Montgomery,United States,1
+1997,Hillsborough,United States,Maribyrnong,Australia,1
+1997,Hillsborough,United States,Nkonkobe,South Africa,2
+1997,Hillsborough,United States,Pinellas,United States,1
+1997,Hirakata,Japan,Shenzhen,China,1
+1997,Hirakata,Japan,Suzhou,China,1
+1997,Hirakata,Japan,Tokushima,Japan,2
+1997,Hirakata,Japan,Uda,Japan,1
+1997,Hirakata,Japan,Yokohama,Japan,1
+1997,Jacareí,Brazil,Jardim Paulista,Brazil,1
+1997,Jacareí,Brazil,São José dos Campos,Brazil,1
+1997,Jardim Paulista,Brazil,São José dos Campos,Brazil,1
+1997,Joinville,Brazil,Matriz,Brazil,12
+1997,Köln,Germany,Leverkusen,Germany,1
+1997,Köln,Germany,Nicolás Romero,Mexico,1
+1997,Leverkusen,Germany,Nicolás Romero,Mexico,1
+1997,London,United Kingdom,São Carlos,Brazil,2
+1997,Madrid,Spain,Schwaig b. Nürnberg,Germany,1
+1997,Madrid,Spain,São Domingos,Brazil,1
+1997,Maribyrnong,Australia,Nkonkobe,South Africa,2
+1997,Maribyrnong,Australia,Pinellas,United States,1
+1997,Mexicali,Mexico,Orange,United States,2
+1997,Monterey,United States,München,Germany,2
+1997,Monterey,United States,Planegg,Germany,1
+1997,Monterey,United States,Shanghai,China,1
+1997,Montgomery,United States,San Diego,United States,3
+1997,Morris,United States,Zhengzhou,China,1
+1997,Mumbai,India,Oakland,United States,1
+1997,Mumbai,India,Somerset,United States,1
+1997,München,Germany,Planegg,Germany,2
+1997,München,Germany,Shanghai,China,2
+1997,Nkonkobe,South Africa,Pinellas,United States,2
+1997,Oakland,United States,Somerset,United States,1
+1997,Oostende,Belgium,Würzburg,Germany,2
+1997,Planegg,Germany,Shanghai,China,1
+1997,Pomezia,Italy,Santa Bárbara d'Oeste,Brazil,1
+1997,San Bernardino,United States,Washington,United States,1
+1997,San Mateo,United States,Se,Brazil,1
+1997,Schwaig b. Nürnberg,Germany,São Domingos,Brazil,1
+1997,Se,Brazil,Tatuape,Brazil,1
+1997,Shanghai,China,Westchester,United States,1
+1997,Shenzhen,China,Suzhou,China,1
+1997,Shenzhen,China,Tokushima,Japan,2
+1997,Shenzhen,China,Uda,Japan,1
+1997,Shenzhen,China,Yokohama,Japan,1
+1997,Suzhou,China,Tokushima,Japan,2
+1997,Suzhou,China,Uda,Japan,1
+1997,Suzhou,China,Yokohama,Japan,1
+1997,Tokushima,Japan,Uda,Japan,2
+1997,Tokushima,Japan,Yokohama,Japan,2
+1997,Uda,Japan,Yokohama,Japan,1

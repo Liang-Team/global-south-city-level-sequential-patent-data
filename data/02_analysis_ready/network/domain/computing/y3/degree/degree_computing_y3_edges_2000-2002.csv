@@ -1,0 +1,772 @@
+city_1,country_1,city_2,country_2,weight,period
+Ada,United States,Ada,United States,1,2000-2002
+Ada,United States,Guadalajara,Mexico,4,2000-2002
+Ada,United States,Mobile,United States,1,2000-2002
+Ahmadabad,India,Delhi,India,1,2000-2002
+Ahmadabad,India,Ghaziabad,India,1,2000-2002
+Akola,India,Kolhapur,India,1,2000-2002
+Alameda,United States,Alameda,United States,9,2000-2002
+Alameda,United States,Alipur,India,3,2000-2002
+Alameda,United States,Ba,China,2,2000-2002
+Alameda,United States,Bangalore,India,7,2000-2002
+Alameda,United States,Beijing,China,3,2000-2002
+Alameda,United States,Dane,United States,1,2000-2002
+Alameda,United States,DeKalb,United States,1,2000-2002
+Alameda,United States,Delhi,India,6,2000-2002
+Alameda,United States,Essex,United States,3,2000-2002
+Alameda,United States,Fort Tondiarpet,India,1,2000-2002
+Alameda,United States,Hangzhou,China,4,2000-2002
+Alameda,United States,Jinhua,China,1,2000-2002
+Alameda,United States,Johnson,United States,3,2000-2002
+Alameda,United States,Middlesex,United States,5,2000-2002
+Alameda,United States,Montgomery,United States,3,2000-2002
+Alameda,United States,Nantong,China,1,2000-2002
+Alameda,United States,Pune,India,1,2000-2002
+Alameda,United States,San Diego,United States,3,2000-2002
+Alameda,United States,San Francisco,United States,1,2000-2002
+Alameda,United States,San Mateo,United States,18,2000-2002
+Alameda,United States,Santa Clara,United States,40,2000-2002
+Alameda,United States,Zengcheng,China,1,2000-2002
+Alameda,United States,Zhanjiang,China,1,2000-2002
+Albany,United States,Bangalore,India,2,2000-2002
+Albany,United States,Cook,United States,1,2000-2002
+Albany,United States,Houten,Netherlands,1,2000-2002
+Albany,United States,Waukesha,United States,1,2000-2002
+Alipur,India,Alipur,India,38,2000-2002
+Alipur,India,Archuleta,United States,1,2000-2002
+Alipur,India,Delhi,India,6,2000-2002
+Alipur,India,Durgapur,India,10,2000-2002
+Alipur,India,Haora,India,6,2000-2002
+Alipur,India,Hyderabad,India,30,2000-2002
+Alipur,India,Johnson,United States,1,2000-2002
+Alipur,India,King,United States,3,2000-2002
+Alipur,India,Maricopa,United States,24,2000-2002
+Alipur,India,Middlesex,United States,1,2000-2002
+Alipur,India,Montgomery,United States,1,2000-2002
+Alipur,India,Morris,United States,1,2000-2002
+Alipur,India,San Mateo,United States,2,2000-2002
+Alipur,India,Santa Clara,United States,6,2000-2002
+Alipur,India,Se,Brazil,1,2000-2002
+Alipur,India,Snohomish,United States,1,2000-2002
+Alipur,India,Woollahra,Australia,1,2000-2002
+Allegheny,United States,Allegheny,United States,1,2000-2002
+Allegheny,United States,Beijing,China,7,2000-2002
+Ambad,India,Bangalore,India,3,2000-2002
+Ambad,India,Pune,India,1,2000-2002
+Ambad,India,Santa Clara,United States,2,2000-2002
+Ankang,China,Ankang,China,6,2000-2002
+Ankara,Turkey,Charlottesville,United States,1,2000-2002
+Ankara,Turkey,Santa Clara,United States,2,2000-2002
+Arapahoe,United States,Bucks,United States,1,2000-2002
+Arapahoe,United States,Clay,United States,1,2000-2002
+Arapahoe,United States,Lafayette,United States,1,2000-2002
+Arapahoe,United States,Montgomery,United States,2,2000-2002
+Arapahoe,United States,Mumbai,India,1,2000-2002
+Arapahoe,United States,Palm Beach,United States,1,2000-2002
+Arapahoe,United States,Philadelphia,United States,1,2000-2002
+Archuleta,United States,Dallas,United States,1,2000-2002
+Archuleta,United States,Hyderabad,India,63,2000-2002
+Archuleta,United States,Morris,United States,1,2000-2002
+Archuleta,United States,Se,Brazil,1,2000-2002
+Arlington,United States,Arlington,United States,1,2000-2002
+Arlington,United States,Beijing,China,2,2000-2002
+Aruja,Brazil,Jardim Paulista,Brazil,2,2000-2002
+Aruja,Brazil,Rapperswil-Jona,Switzerland,1,2000-2002
+Aruja,Brazil,Wohlen,Switzerland,1,2000-2002
+Aruja,Brazil,Zürich,Switzerland,1,2000-2002
+Atibaia,Brazil,Lapa,Brazil,1,2000-2002
+Auckland,New Zealand,Auckland,New Zealand,1,2000-2002
+Auckland,New Zealand,Se,Brazil,2,2000-2002
+Aurora,Canada,Caledon,Canada,1,2000-2002
+Aurora,Canada,Nkonkobe,South Africa,1,2000-2002
+Aurora,Canada,Ward,United States,1,2000-2002
+Ba,China,Hangzhou,China,2,2000-2002
+Bangalore,India,Bangalore,India,179,2000-2002
+Bangalore,India,Bergen op Zoom,Netherlands,5,2000-2002
+Bangalore,India,Breda,Netherlands,5,2000-2002
+Bangalore,India,Chengalpattu,India,1,2000-2002
+Bangalore,India,Collin,United States,14,2000-2002
+Bangalore,India,Cook,United States,1,2000-2002
+Bangalore,India,Dallas,United States,3,2000-2002
+Bangalore,India,Dehra Dun,India,2,2000-2002
+Bangalore,India,Delhi,India,6,2000-2002
+Bangalore,India,Dutchess,United States,4,2000-2002
+Bangalore,India,Fairfield,United States,2,2000-2002
+Bangalore,India,Fayette,United States,1,2000-2002
+Bangalore,India,Fort Tondiarpet,India,1,2000-2002
+Bangalore,India,Harrogate,United Kingdom,1,2000-2002
+Bangalore,India,Havant,United Kingdom,2,2000-2002
+Bangalore,India,Hays,United States,8,2000-2002
+Bangalore,India,Heidelberg,Germany,1,2000-2002
+Bangalore,India,Houten,Netherlands,1,2000-2002
+Bangalore,India,Huntingdonshire,United Kingdom,1,2000-2002
+Bangalore,India,Hyderabad,India,1,2000-2002
+Bangalore,India,Kakinada,India,3,2000-2002
+Bangalore,India,King,United States,1,2000-2002
+Bangalore,India,Kronau,Germany,2,2000-2002
+Bangalore,India,Los Angeles,United States,24,2000-2002
+Bangalore,India,Ludwigshafen am Rhein,Germany,6,2000-2002
+Bangalore,India,Monroe,United States,2,2000-2002
+Bangalore,India,Montgomery,United States,14,2000-2002
+Bangalore,India,Nalgonda,India,2,2000-2002
+Bangalore,India,New Haven,United States,1,2000-2002
+Bangalore,India,Nußloch,Germany,2,2000-2002
+Bangalore,India,Orange,United States,41,2000-2002
+Bangalore,India,Pune,India,5,2000-2002
+Bangalore,India,Ranchi,India,2,2000-2002
+Bangalore,India,Sacramento,United States,2,2000-2002
+Bangalore,India,San Diego,United States,7,2000-2002
+Bangalore,India,San Francisco,United States,1,2000-2002
+Bangalore,India,San Luis Obispo,United States,1,2000-2002
+Bangalore,India,San Mateo,United States,9,2000-2002
+Bangalore,India,Sangli,India,1,2000-2002
+Bangalore,India,Santa Clara,United States,39,2000-2002
+Bangalore,India,Saratoga,United States,9,2000-2002
+Bangalore,India,Schenectady,United States,5,2000-2002
+Bangalore,India,Schriesheim,Germany,4,2000-2002
+Bangalore,India,Seminole,United States,1,2000-2002
+Bangalore,India,Shrirangapattana,India,3,2000-2002
+Bangalore,India,Siddapur,India,6,2000-2002
+Bangalore,India,Suffolk,United States,1,2000-2002
+Bangalore,India,Tompkins,United States,1,2000-2002
+Bangalore,India,Travis,United States,2,2000-2002
+Bangalore,India,Turaiyur,India,1,2000-2002
+Bangalore,India,Union,United States,3,2000-2002
+Bangalore,India,Vanderburgh,United States,5,2000-2002
+Bangalore,India,Vellore,India,1,2000-2002
+Bangalore,India,Ventura,United States,9,2000-2002
+Bangalore,India,Wake,United States,4,2000-2002
+Bangalore,India,Waukesha,United States,12,2000-2002
+Bangalore,India,Wiesloch,Germany,2,2000-2002
+Barao de Geraldo,Brazil,Campinas,Brazil,1,2000-2002
+Bartholomew,United States,Pune,India,1,2000-2002
+Bath and North East Somerset,United Kingdom,Charnwood,United Kingdom,1,2000-2002
+Bath and North East Somerset,United Kingdom,Colón,Mexico,1,2000-2002
+Beijing,China,Beijing,China,377,2000-2002
+Beijing,China,Bibb,United States,2,2000-2002
+Beijing,China,Burnaby,Canada,4,2000-2002
+Beijing,China,Dallas,United States,2,2000-2002
+Beijing,China,El Paso,United States,1,2000-2002
+Beijing,China,Espoo,Finland,2,2000-2002
+Beijing,China,Fujisawa,Japan,1,2000-2002
+Beijing,China,Fulton,United States,1,2000-2002
+Beijing,China,Gwinnett,United States,2,2000-2002
+Beijing,China,Hachiōji,Japan,1,2000-2002
+Beijing,China,Harbin,China,3,2000-2002
+Beijing,China,Hefei,China,2,2000-2002
+Beijing,China,Helsinki,Finland,2,2000-2002
+Beijing,China,Hillsborough,United States,3,2000-2002
+Beijing,China,Jindo,South Korea,1,2000-2002
+Beijing,China,Jinhua,China,2,2000-2002
+Beijing,China,King,United States,99,2000-2002
+Beijing,China,Los Angeles,United States,1,2000-2002
+Beijing,China,Maricopa,United States,1,2000-2002
+Beijing,China,Mercer,United States,8,2000-2002
+Beijing,China,Middlesex,United States,2,2000-2002
+Beijing,China,Montgomery,United States,3,2000-2002
+Beijing,China,Nanjing,China,5,2000-2002
+Beijing,China,Orange,United States,4,2000-2002
+Beijing,China,Ottawa,Canada,3,2000-2002
+Beijing,China,Qinhuangdao,China,1,2000-2002
+Beijing,China,Sagamihara,Japan,5,2000-2002
+Beijing,China,San Diego,United States,29,2000-2002
+Beijing,China,San Mateo,United States,3,2000-2002
+Beijing,China,Sanming,China,2,2000-2002
+Beijing,China,Santa Clara,United States,22,2000-2002
+Beijing,China,Shanghai,China,6,2000-2002
+Beijing,China,Shenyang Shì,China,3,2000-2002
+Beijing,China,Shenzhen,China,4,2000-2002
+Beijing,China,Somerset,United States,1,2000-2002
+Beijing,China,South Cambridgeshire,United Kingdom,1,2000-2002
+Beijing,China,Tai'an,China,3,2000-2002
+Beijing,China,Tampere,Finland,2,2000-2002
+Beijing,China,Wake,United States,4,2000-2002
+Beijing,China,Washington,United States,1,2000-2002
+Beijing,China,Westchester,United States,4,2000-2002
+Beijing,China,Wuhan,China,1,2000-2002
+Beijing,China,Xinmin,China,6,2000-2002
+Beijing,China,Yancheng,China,1,2000-2002
+Beijing,China,Yokohama,Japan,7,2000-2002
+Beijing,China,Zengcheng,China,1,2000-2002
+Bergen,United States,Butler,United States,1,2000-2002
+Bergen,United States,Chester,United States,1,2000-2002
+Bergen,United States,Delhi,India,2,2000-2002
+Bergen,United States,Fairfield,United States,2,2000-2002
+Bergen,United States,Montgomery,United States,1,2000-2002
+Bergen op Zoom,Netherlands,Breda,Netherlands,2,2000-2002
+Berlin,Germany,Berlin,Germany,1,2000-2002
+Berlin,Germany,Medinipur,India,2,2000-2002
+Bibb,United States,Dallas,United States,1,2000-2002
+Bibb,United States,Orange,United States,1,2000-2002
+Bibb,United States,Wake,United States,2,2000-2002
+Botafogo,Brazil,Botafogo,Brazil,1,2000-2002
+Botafogo,Brazil,Copacabana,Brazil,1,2000-2002
+Brazilia,Brazil,Santa Clara,United States,2,2000-2002
+Broward,United States,Broward,United States,1,2000-2002
+Broward,United States,Carver,United States,1,2000-2002
+Broward,United States,Cook,United States,1,2000-2002
+Broward,United States,Delhi,India,1,2000-2002
+Broward,United States,London,United Kingdom,1,2000-2002
+Broward,United States,Maricopa,United States,5,2000-2002
+Broward,United States,New York,United States,3,2000-2002
+Broward,United States,Palm Beach,United States,2,2000-2002
+Broward,United States,Peoria,United States,3,2000-2002
+Broward,United States,Pune,India,2,2000-2002
+Broward,United States,Richmond,United States,1,2000-2002
+Broward,United States,Se,Brazil,1,2000-2002
+Broward,United States,Shanghai,China,2,2000-2002
+Broward,United States,Usingen,Germany,1,2000-2002
+Broward,United States,Wetzel,United States,2,2000-2002
+Bucks,United States,Clay,United States,1,2000-2002
+Bucks,United States,Lafayette,United States,1,2000-2002
+Bucks,United States,Montgomery,United States,2,2000-2002
+Bucks,United States,Mumbai,India,1,2000-2002
+Bucks,United States,Palm Beach,United States,1,2000-2002
+Bucks,United States,Philadelphia,United States,1,2000-2002
+Butler,United States,Chester,United States,1,2000-2002
+Butler,United States,Delhi,India,1,2000-2002
+Butler,United States,Fairfield,United States,1,2000-2002
+Butler,United States,Montgomery,United States,1,2000-2002
+Caledon,Canada,Nkonkobe,South Africa,1,2000-2002
+Caledon,Canada,Ward,United States,1,2000-2002
+Campeche,Brazil,Florianopolis,Brazil,1,2000-2002
+Carver,United States,Cook,United States,1,2000-2002
+Carver,United States,Delhi,India,1,2000-2002
+Carver,United States,London,United Kingdom,1,2000-2002
+Carver,United States,Maricopa,United States,1,2000-2002
+Carver,United States,New York,United States,3,2000-2002
+Carver,United States,Peoria,United States,1,2000-2002
+Carver,United States,Richmond,United States,1,2000-2002
+Carver,United States,Se,Brazil,1,2000-2002
+Carver,United States,Usingen,Germany,1,2000-2002
+Centro,Brazil,King,United States,11,2000-2002
+Centro,Brazil,Middlesex,United States,1,2000-2002
+Centro,Brazil,Santana de Parnaíba,Brazil,1,2000-2002
+Centro,Brazil,Se,Brazil,3,2000-2002
+Centro,Brazil,Vilniaus,Lithuania,1,2000-2002
+Changde,China,Changde,China,2,2000-2002
+Changzhou,China,Changzhou,China,1,2000-2002
+Charlottesville,United States,Santa Clara,United States,2,2000-2002
+Charnwood,United Kingdom,Colón,Mexico,1,2000-2002
+Chelan,United States,Fort Tondiarpet,India,1,2000-2002
+Chelan,United States,Hyderabad,India,2,2000-2002
+Chengalpattu,India,New York,United States,1,2000-2002
+Chengdu,China,Chengdu,China,1,2000-2002
+Chester,United States,Delhi,India,1,2000-2002
+Chester,United States,Fairfield,United States,1,2000-2002
+Chester,United States,Montgomery,United States,1,2000-2002
+Chesterfield,United States,Delhi,India,2,2000-2002
+Chesterfield,United States,Forest,United States,2,2000-2002
+Chesterfield,United States,Henrico,United States,2,2000-2002
+Chesterfield,United States,Richmond,United States,6,2000-2002
+Chotila,India,Delhi,India,5,2000-2002
+Chotila,India,Mumbai,India,1,2000-2002
+City of Cape Town,South Africa,City of Cape Town,South Africa,7,2000-2002
+City of Cape Town,South Africa,City of Tshwane,South Africa,6,2000-2002
+City of Johannesburg,South Africa,City of Johannesburg,South Africa,8,2000-2002
+City of Johannesburg,South Africa,City of Tshwane,South Africa,2,2000-2002
+City of Johannesburg,South Africa,Ekurhuleni,South Africa,2,2000-2002
+City of Johannesburg,South Africa,Johnson,United States,1,2000-2002
+City of Johannesburg,South Africa,Richmond,United States,3,2000-2002
+City of Tshwane,South Africa,City of Tshwane,South Africa,3,2000-2002
+Clackamas,United States,Hyderabad,India,1,2000-2002
+Clay,United States,Lafayette,United States,1,2000-2002
+Clay,United States,Montgomery,United States,2,2000-2002
+Clay,United States,Mumbai,India,1,2000-2002
+Clay,United States,Palm Beach,United States,1,2000-2002
+Clay,United States,Philadelphia,United States,1,2000-2002
+Cobb,United States,Vinukonda,India,1,2000-2002
+Cochin,India,King,United States,2,2000-2002
+Collin,United States,Collin,United States,6,2000-2002
+Collin,United States,Union,United States,3,2000-2002
+Contra Costa,United States,San Mateo,United States,1,2000-2002
+Contra Costa,United States,Xingtai,China,1,2000-2002
+Cook,United States,Delhi,India,1,2000-2002
+Cook,United States,Houten,Netherlands,1,2000-2002
+Cook,United States,London,United Kingdom,1,2000-2002
+Cook,United States,Los Angeles,United States,1,2000-2002
+Cook,United States,Maricopa,United States,1,2000-2002
+Cook,United States,Morris,United States,1,2000-2002
+Cook,United States,New York,United States,3,2000-2002
+Cook,United States,Nkonkobe,South Africa,1,2000-2002
+Cook,United States,Oakland,United States,1,2000-2002
+Cook,United States,Peoria,United States,1,2000-2002
+Cook,United States,Richmond,United States,1,2000-2002
+Cook,United States,Se,Brazil,1,2000-2002
+Cook,United States,Stone,United States,1,2000-2002
+Cook,United States,Usingen,Germany,1,2000-2002
+Cook,United States,Waukesha,United States,1,2000-2002
+Cork,Ireland,Eindhoven,Netherlands,1,2000-2002
+Cork,Ireland,Shenzhen,China,1,2000-2002
+Cumberland,Canada,Nkonkobe,South Africa,1,2000-2002
+Cumberland,Canada,Ottawa,Canada,1,2000-2002
+Dadri,India,Delhi,India,7,2000-2002
+Dadri,India,Howard,United States,1,2000-2002
+Dadri,India,Santa Clara,United States,4,2000-2002
+Dadri,India,Westchester,United States,1,2000-2002
+Dallas,United States,Fort Tondiarpet,India,1,2000-2002
+Dallas,United States,Harris,United States,1,2000-2002
+Dallas,United States,Hyderabad,India,19,2000-2002
+Dallas,United States,Orange,United States,4,2000-2002
+Dallas,United States,San Luis Obispo,United States,1,2000-2002
+Dallas,United States,Tompkins,United States,1,2000-2002
+Dallas,United States,Wake,United States,6,2000-2002
+Dane,United States,Ghaziabad,India,1,2000-2002
+Dane,United States,Pune,India,1,2000-2002
+Dane,United States,San Francisco,United States,1,2000-2002
+DeKalb,United States,San Mateo,United States,1,2000-2002
+DeKalb,United States,Zengcheng,China,1,2000-2002
+Dehra Dun,India,Saratoga,United States,1,2000-2002
+Dehra Dun,India,Schenectady,United States,1,2000-2002
+Dehra Dun,India,Vanderburgh,United States,1,2000-2002
+Delhi,India,Delhi,India,150,2000-2002
+Delhi,India,Dutchess,United States,2,2000-2002
+Delhi,India,Essex,United States,1,2000-2002
+Delhi,India,Fairfield,United States,3,2000-2002
+Delhi,India,Forest,United States,2,2000-2002
+Delhi,India,Ghaziabad,India,6,2000-2002
+Delhi,India,Grafton,United States,1,2000-2002
+Delhi,India,Haidargarh,India,1,2000-2002
+Delhi,India,Haralson,United States,3,2000-2002
+Delhi,India,Henrico,United States,2,2000-2002
+Delhi,India,Howard,United States,1,2000-2002
+Delhi,India,Hyderabad,India,5,2000-2002
+Delhi,India,Jaipur,India,1,2000-2002
+Delhi,India,Johnson,United States,1,2000-2002
+Delhi,India,Kharar,India,1,2000-2002
+Delhi,India,King,United States,123,2000-2002
+Delhi,India,Lake,United States,1,2000-2002
+Delhi,India,London,United Kingdom,1,2000-2002
+Delhi,India,Maricopa,United States,1,2000-2002
+Delhi,India,Medina,United States,2,2000-2002
+Delhi,India,Middlesex,United States,2,2000-2002
+Delhi,India,Monterey,United States,6,2000-2002
+Delhi,India,Montgomery,United States,4,2000-2002
+Delhi,India,Morris,United States,1,2000-2002
+Delhi,India,Mumbai,India,7,2000-2002
+Delhi,India,New York,United States,5,2000-2002
+Delhi,India,Orange,United States,24,2000-2002
+Delhi,India,Peoria,United States,1,2000-2002
+Delhi,India,Portage,United States,1,2000-2002
+Delhi,India,Richmond,United States,7,2000-2002
+Delhi,India,San Diego,United States,3,2000-2002
+Delhi,India,San Francisco,United States,1,2000-2002
+Delhi,India,San Mateo,United States,3,2000-2002
+Delhi,India,Santa Clara,United States,13,2000-2002
+Delhi,India,Santa Cruz,United States,6,2000-2002
+Delhi,India,Se,Brazil,1,2000-2002
+Delhi,India,Snohomish,United States,4,2000-2002
+Delhi,India,Somerset,United States,1,2000-2002
+Delhi,India,Travis,United States,1,2000-2002
+Delhi,India,Usingen,Germany,1,2000-2002
+Delhi,India,Vimercate,Italy,1,2000-2002
+Delhi,India,Washington,United States,3,2000-2002
+Delhi,India,Westchester,United States,44,2000-2002
+Distrito Federal,Mexico,Marktoberdorf,Germany,2,2000-2002
+Distrito Federal,Mexico,München,Germany,1,2000-2002
+Distrito Federal,Mexico,Westchester,United States,1,2000-2002
+Dongguan,China,Dongguan,China,71,2000-2002
+Dongguan,China,Fuzhou,China,2,2000-2002
+Dongguan,China,Orange,United States,6,2000-2002
+Durgapur,India,Maricopa,United States,2,2000-2002
+Dutchess,United States,Dutchess,United States,1,2000-2002
+Dutchess,United States,New York,United States,1,2000-2002
+Dutchess,United States,Westchester,United States,4,2000-2002
+Egmore Nungabakkam,India,Egmore Nungabakkam,India,6,2000-2002
+Egmore Nungabakkam,India,Fairfax,United States,3,2000-2002
+Egmore Nungabakkam,India,Montgomery,United States,3,2000-2002
+Egmore Nungabakkam,India,Mylapore Tiruvallikk,India,1,2000-2002
+Eindhoven,Netherlands,Shanghai,China,3,2000-2002
+Eindhoven,Netherlands,Shenzhen,China,1,2000-2002
+Ekurhuleni,South Africa,Ekurhuleni,South Africa,2,2000-2002
+Ekurhuleni,South Africa,Los Angeles,United States,1,2000-2002
+Ekurhuleni,South Africa,Mundargi,India,1,2000-2002
+El Paso,United States,Maricopa,United States,1,2000-2002
+Espoo,Finland,Espoo,Finland,1,2000-2002
+Espoo,Finland,Helsinki,Finland,2,2000-2002
+Espoo,Finland,San Diego,United States,2,2000-2002
+Espoo,Finland,Shanghai,China,1,2000-2002
+Espoo,Finland,Sipoo,Finland,1,2000-2002
+Espoo,Finland,Tampere,Finland,2,2000-2002
+Essex,United States,Livingston,United States,1,2000-2002
+Essex,United States,Macomb,United States,1,2000-2002
+Essex,United States,Monroe,United States,1,2000-2002
+Essex,United States,Nkonkobe,South Africa,1,2000-2002
+Essex,United States,Oakland,United States,2,2000-2002
+Essex,United States,San Diego,United States,1,2000-2002
+Essex,United States,San Mateo,United States,1,2000-2002
+Essex,United States,Santa Clara,United States,5,2000-2002
+Fairfax,United States,Fairfax,United States,3,2000-2002
+Fairfax,United States,Montgomery,United States,9,2000-2002
+Fairfield,United States,Fairfield,United States,1,2000-2002
+Fairfield,United States,Hyderabad,India,1,2000-2002
+Fairfield,United States,Montgomery,United States,3,2000-2002
+Fairfield,United States,Morris,United States,1,2000-2002
+Fairfield,United States,New Haven,United States,2,2000-2002
+Fairfield,United States,Seoul,South Korea,1,2000-2002
+Florianopolis,Brazil,San Francisco,United States,1,2000-2002
+Forest,United States,Henrico,United States,2,2000-2002
+Forest,United States,Richmond,United States,6,2000-2002
+Fort Bend,United States,Pune,India,1,2000-2002
+Fort Bend,United States,Trivandrum,India,1,2000-2002
+Fort Tondiarpet,India,Fort Tondiarpet,India,1,2000-2002
+Fort Tondiarpet,India,Harris,United States,2,2000-2002
+Fort Tondiarpet,India,Hyderabad,India,2,2000-2002
+Fort Tondiarpet,India,Mylapore Tiruvallikk,India,1,2000-2002
+Fort Tondiarpet,India,San Mateo,United States,5,2000-2002
+Fort Tondiarpet,India,Santa Clara,United States,6,2000-2002
+Fort Tondiarpet,India,Westchester,United States,3,2000-2002
+Franklin,United States,Pune,India,3,2000-2002
+Fujisawa,Japan,Nanjing,China,1,2000-2002
+Fujisawa,Japan,Yokohama,Japan,1,2000-2002
+Fulton,United States,Gwinnett,United States,2,2000-2002
+Fuzhou,China,Fuzhou,China,1,2000-2002
+Ghaziabad,India,Jaipur,India,1,2000-2002
+Ghaziabad,India,Westchester,United States,1,2000-2002
+Grafton,United States,King,United States,46,2000-2002
+Grafton,United States,Medina,United States,1,2000-2002
+Grafton,United States,Montgomery,United States,1,2000-2002
+Grafton,United States,Snohomish,United States,1,2000-2002
+Guadalajara,Mexico,Guadalajara,Mexico,2,2000-2002
+Guadalajara,Mexico,Mobile,United States,1,2000-2002
+Guangzhou,China,Guangzhou,China,1,2000-2002
+Gurgaon,India,Gurgaon,India,3,2000-2002
+Gwalior,India,Nagpur,India,1,2000-2002
+Gwalior,India,Pune,India,3,2000-2002
+Gwalior,India,Utah,United States,1,2000-2002
+Gwinnett,United States,Gwinnett,United States,1,2000-2002
+HaMerkaz,Israel,Haifa,Israel,1,2000-2002
+HaMerkaz,Israel,Shanghai,China,3,2000-2002
+Hachiōji,Japan,King,United States,4,2000-2002
+Haifa,Israel,Lucknow,India,1,2000-2002
+Haifa,Israel,Sacramento,United States,1,2000-2002
+Haifa,Israel,Shanghai,China,6,2000-2002
+Haifa,Israel,Washington,United States,1,2000-2002
+Hamilton,United States,Hamilton,United States,3,2000-2002
+Hamilton,United States,Union,United States,3,2000-2002
+Hamilton,United States,Vinukonda,India,3,2000-2002
+Hangzhou,China,Hangzhou,China,4,2000-2002
+Haora,India,Maricopa,United States,2,2000-2002
+Haralson,United States,Washington,United States,1,2000-2002
+Haralson,United States,Westchester,United States,3,2000-2002
+Harbin,China,Shanghai,China,2,2000-2002
+Harbin,China,Shenyang Shì,China,1,2000-2002
+Harrogate,United Kingdom,Huntingdonshire,United Kingdom,1,2000-2002
+Hatay Merkezi,Turkey,Tampere,Finland,4,2000-2002
+Hays,United States,Orange,United States,4,2000-2002
+Headingley,Canada,Nuevo Laredo,Mexico,1,2000-2002
+Headingley,Canada,Ryde,Australia,1,2000-2002
+Headingley,Canada,Winnipeg,Canada,1,2000-2002
+Hefei,China,Mercer,United States,1,2000-2002
+Helsinki,Finland,San Diego,United States,1,2000-2002
+Helsinki,Finland,Tampere,Finland,1,2000-2002
+Henrico,United States,Richmond,United States,6,2000-2002
+Hillsborough,United States,King,United States,1,2000-2002
+Houten,Netherlands,Waukesha,United States,1,2000-2002
+Huixquilucan,Mexico,Lochristi,Belgium,1,2000-2002
+Huixquilucan,Mexico,Spartanburg,United States,1,2000-2002
+Hyderabad,India,Hyderabad,India,660,2000-2002
+Hyderabad,India,King,United States,12,2000-2002
+Hyderabad,India,Maricopa,United States,1,2000-2002
+Hyderabad,India,Medinipur,India,1,2000-2002
+Hyderabad,India,Morris,United States,24,2000-2002
+Hyderabad,India,Oakland,United States,3,2000-2002
+Hyderabad,India,San Diego,United States,2,2000-2002
+Hyderabad,India,San Mateo,United States,5,2000-2002
+Hyderabad,India,Santa Clara,United States,3,2000-2002
+Hyderabad,India,Se,Brazil,24,2000-2002
+Hyderabad,India,Seoul,South Korea,1,2000-2002
+Hyderabad,India,Snohomish,United States,2,2000-2002
+Itaim Bibi,Brazil,Itaim Bibi,Brazil,6,2000-2002
+Jardim Paulista,Brazil,Jardim Paulista,Brazil,1,2000-2002
+Jardim Paulista,Brazil,Rapperswil-Jona,Switzerland,2,2000-2002
+Jardim Paulista,Brazil,Wohlen,Switzerland,2,2000-2002
+Jardim Paulista,Brazil,Zürich,Switzerland,2,2000-2002
+Jinhua,China,Jinhua,China,1,2000-2002
+Johnson,United States,Middlesex,United States,1,2000-2002
+Johnson,United States,Montgomery,United States,1,2000-2002
+Johnson,United States,San Mateo,United States,2,2000-2002
+Johnson,United States,Santa Clara,United States,6,2000-2002
+Kakinada,India,San Mateo,United States,3,2000-2002
+Kakinada,India,Santa Clara,United States,1,2000-2002
+Kalyan,India,Pune,India,1,2000-2002
+Kalyan,India,Santa Clara,United States,4,2000-2002
+Kemalpaşa,Turkey,Tampere,Finland,4,2000-2002
+King,United States,King,United States,3586,2000-2002
+King,United States,Medina,United States,116,2000-2002
+King,United States,Middlesex,United States,11,2000-2002
+King,United States,Montgomery,United States,116,2000-2002
+King,United States,Mumbai,India,2,2000-2002
+King,United States,Portage,United States,70,2000-2002
+King,United States,San Mateo,United States,1,2000-2002
+King,United States,Santa Clara,United States,7,2000-2002
+King,United States,Shanghai,China,10,2000-2002
+King,United States,Snohomish,United States,188,2000-2002
+King,United States,Vilniaus,Lithuania,11,2000-2002
+King,United States,Westchester,United States,3,2000-2002
+King,United States,Xinmin,China,2,2000-2002
+Kronau,Germany,Ludwigshafen am Rhein,Germany,2,2000-2002
+Kronau,Germany,Nußloch,Germany,2,2000-2002
+Kronau,Germany,Wiesloch,Germany,2,2000-2002
+Lafayette,United States,Montgomery,United States,2,2000-2002
+Lafayette,United States,Mumbai,India,1,2000-2002
+Lafayette,United States,Palm Beach,United States,1,2000-2002
+Lafayette,United States,Philadelphia,United States,1,2000-2002
+Lake,United States,Middlesex,United States,1,2000-2002
+Lake,United States,Somerset,United States,1,2000-2002
+Livingston,United States,Macomb,United States,1,2000-2002
+Livingston,United States,Monroe,United States,1,2000-2002
+Livingston,United States,Nkonkobe,South Africa,1,2000-2002
+Livingston,United States,Oakland,United States,2,2000-2002
+Lochristi,Belgium,Spartanburg,United States,1,2000-2002
+London,United Kingdom,Maricopa,United States,1,2000-2002
+London,United Kingdom,New York,United States,3,2000-2002
+London,United Kingdom,Peoria,United States,1,2000-2002
+London,United Kingdom,Richmond,United States,1,2000-2002
+London,United Kingdom,Se,Brazil,1,2000-2002
+London,United Kingdom,Usingen,Germany,1,2000-2002
+Los Angeles,United States,Los Angeles,United States,6,2000-2002
+Los Angeles,United States,Macomb,United States,1,2000-2002
+Los Angeles,United States,Marshall,United States,1,2000-2002
+Los Angeles,United States,Montgomery,United States,4,2000-2002
+Los Angeles,United States,Morris,United States,1,2000-2002
+Los Angeles,United States,Mundargi,India,1,2000-2002
+Los Angeles,United States,Nanjing,China,4,2000-2002
+Los Angeles,United States,Nkonkobe,South Africa,3,2000-2002
+Los Angeles,United States,Oakland,United States,2,2000-2002
+Los Angeles,United States,Orange,United States,9,2000-2002
+Los Angeles,United States,Pune,India,1,2000-2002
+Los Angeles,United States,Saint Clair,United States,1,2000-2002
+Los Angeles,United States,San Diego,United States,9,2000-2002
+Los Angeles,United States,Siddapur,India,4,2000-2002
+Los Angeles,United States,Sonoma,United States,1,2000-2002
+Los Angeles,United States,Stone,United States,1,2000-2002
+Los Angeles,United States,Vinukonda,India,2,2000-2002
+Los Angeles,United States,Wayne,United States,1,2000-2002
+Lucknow,India,Sacramento,United States,1,2000-2002
+Lucknow,India,Washington,United States,1,2000-2002
+Ludwigshafen am Rhein,Germany,Nußloch,Germany,2,2000-2002
+Ludwigshafen am Rhein,Germany,Schriesheim,Germany,4,2000-2002
+Ludwigshafen am Rhein,Germany,Wiesloch,Germany,2,2000-2002
+Macomb,United States,Macomb,United States,1,2000-2002
+Macomb,United States,Marshall,United States,1,2000-2002
+Macomb,United States,Monroe,United States,1,2000-2002
+Macomb,United States,Nkonkobe,South Africa,5,2000-2002
+Macomb,United States,Oakland,United States,3,2000-2002
+Macomb,United States,Saint Clair,United States,3,2000-2002
+Macomb,United States,Wayne,United States,3,2000-2002
+Madurai,India,Trivandrum,India,2,2000-2002
+Malappuram,India,Mangalore,India,1,2000-2002
+Malappuram,India,Pune,India,3,2000-2002
+Malmö,Sweden,San Diego,United States,2,2000-2002
+Malmö,Sweden,Shanghai,China,10,2000-2002
+Mangalore,India,Pune,India,2,2000-2002
+Maricopa,United States,Maricopa,United States,2,2000-2002
+Maricopa,United States,Medinipur,India,2,2000-2002
+Maricopa,United States,New York,United States,3,2000-2002
+Maricopa,United States,Palm Beach,United States,2,2000-2002
+Maricopa,United States,Peoria,United States,5,2000-2002
+Maricopa,United States,Pune,India,4,2000-2002
+Maricopa,United States,Richmond,United States,1,2000-2002
+Maricopa,United States,Se,Brazil,1,2000-2002
+Maricopa,United States,Usingen,Germany,1,2000-2002
+Maricopa,United States,Wetzel,United States,2,2000-2002
+Marktoberdorf,Germany,Naucalpan de Juárez,Mexico,1,2000-2002
+Marshall,United States,Nkonkobe,South Africa,2,2000-2002
+Marshall,United States,Oakland,United States,1,2000-2002
+Marshall,United States,Saint Clair,United States,1,2000-2002
+Marshall,United States,Wayne,United States,1,2000-2002
+Matriz,Brazil,Matriz,Brazil,3,2000-2002
+Matriz,Brazil,Ventura,United States,6,2000-2002
+Medina,United States,Montgomery,United States,2,2000-2002
+Medina,United States,Portage,United States,1,2000-2002
+Medina,United States,Snohomish,United States,3,2000-2002
+Mercer,United States,Mercer,United States,2,2000-2002
+Mercer,United States,Orange,United States,1,2000-2002
+Mercer,United States,Shenyang Shì,China,4,2000-2002
+Mercer,United States,Yancheng,China,2,2000-2002
+Middlesex,United States,Montgomery,United States,1,2000-2002
+Middlesex,United States,San Mateo,United States,2,2000-2002
+Middlesex,United States,Santa Clara,United States,8,2000-2002
+Middlesex,United States,Somerset,United States,1,2000-2002
+Middlesex,United States,Vilniaus,Lithuania,1,2000-2002
+Monroe,United States,Monroe,United States,6,2000-2002
+Monroe,United States,Nkonkobe,South Africa,1,2000-2002
+Monroe,United States,Oakland,United States,2,2000-2002
+Monroe,United States,San Bernardino,United States,4,2000-2002
+Monroe,United States,Shanghai,China,4,2000-2002
+Monroe,United States,Waukesha,United States,5,2000-2002
+Monterey,United States,Orange,United States,6,2000-2002
+Monterey,United States,Santa Cruz,United States,2,2000-2002
+Montgomery,United States,Montgomery,United States,5,2000-2002
+Montgomery,United States,Mumbai,India,2,2000-2002
+Montgomery,United States,New Haven,United States,1,2000-2002
+Montgomery,United States,Orange,United States,2,2000-2002
+Montgomery,United States,Palm Beach,United States,2,2000-2002
+Montgomery,United States,Philadelphia,United States,2,2000-2002
+Montgomery,United States,Portage,United States,1,2000-2002
+Montgomery,United States,San Mateo,United States,2,2000-2002
+Montgomery,United States,Santa Clara,United States,6,2000-2002
+Montgomery,United States,Siddapur,India,1,2000-2002
+Montgomery,United States,Snohomish,United States,3,2000-2002
+Morris,United States,Nkonkobe,South Africa,1,2000-2002
+Morris,United States,Oakland,United States,1,2000-2002
+Morris,United States,Se,Brazil,1,2000-2002
+Morris,United States,Stone,United States,1,2000-2002
+Morumbi,Brazil,Morumbi,Brazil,1,2000-2002
+Mumbai,India,Mumbai,India,32,2000-2002
+Mumbai,India,Palm Beach,United States,1,2000-2002
+Mumbai,India,Philadelphia,United States,1,2000-2002
+Mumbai,India,Pune,India,14,2000-2002
+Mumbai,India,San Mateo,United States,1,2000-2002
+Mumbai,India,Santa Clara,United States,2,2000-2002
+München,Germany,Pampulha,Brazil,1,2000-2002
+Nagpur,India,Pune,India,3,2000-2002
+Nagpur,India,Utah,United States,1,2000-2002
+Nanjing,China,Nanjing,China,3,2000-2002
+Nanjing,China,Qinhuangdao,China,1,2000-2002
+Nanjing,China,San Diego,United States,7,2000-2002
+Nanjing,China,Shanghai,China,1,2000-2002
+Nanjing,China,Tai'an,China,1,2000-2002
+Nanjing,China,Yokohama,Japan,1,2000-2002
+Nassau,United States,Nkonkobe,South Africa,1,2000-2002
+New York,United States,New York,United States,3,2000-2002
+New York,United States,Peoria,United States,3,2000-2002
+New York,United States,Richmond,United States,3,2000-2002
+New York,United States,Se,Brazil,3,2000-2002
+New York,United States,Usingen,Germany,3,2000-2002
+New York,United States,Westchester,United States,4,2000-2002
+Neyyattinkara,India,Trivandrum,India,1,2000-2002
+Ninghe,China,Ninghe,China,2,2000-2002
+Nkonkobe,South Africa,Nkonkobe,South Africa,2,2000-2002
+Nkonkobe,South Africa,Oakland,United States,10,2000-2002
+Nkonkobe,South Africa,Ottawa,Canada,1,2000-2002
+Nkonkobe,South Africa,Saint Clair,United States,4,2000-2002
+Nkonkobe,South Africa,Stone,United States,1,2000-2002
+Nkonkobe,South Africa,Ward,United States,1,2000-2002
+Nkonkobe,South Africa,Washtenaw,United States,6,2000-2002
+Nkonkobe,South Africa,Wayne,United States,4,2000-2002
+Nuevo Laredo,Mexico,Ryde,Australia,1,2000-2002
+Nuevo Laredo,Mexico,Winnipeg,Canada,1,2000-2002
+Nußloch,Germany,Wiesloch,Germany,2,2000-2002
+Oakland,United States,Oakland,United States,6,2000-2002
+Oakland,United States,Saint Clair,United States,1,2000-2002
+Oakland,United States,Stone,United States,1,2000-2002
+Oakland,United States,Washtenaw,United States,4,2000-2002
+Oakland,United States,Wayne,United States,3,2000-2002
+Orange,United States,Orange,United States,16,2000-2002
+Orange,United States,Pune,India,1,2000-2002
+Orange,United States,San Diego,United States,3,2000-2002
+Orange,United States,San Luis Obispo,United States,2,2000-2002
+Orange,United States,Santa Cruz,United States,6,2000-2002
+Orange,United States,Shrirangapattana,India,3,2000-2002
+Orange,United States,Siddapur,India,2,2000-2002
+Orange,United States,Sonoma,United States,1,2000-2002
+Orange,United States,Tompkins,United States,2,2000-2002
+Orange,United States,Wake,United States,10,2000-2002
+Ottawa,Canada,Santa Clara,United States,1,2000-2002
+Palm Beach,United States,Peoria,United States,1,2000-2002
+Palm Beach,United States,Philadelphia,United States,1,2000-2002
+Palm Beach,United States,Pune,India,1,2000-2002
+Palm Beach,United States,Wetzel,United States,1,2000-2002
+Panaji,India,Panaji,India,6,2000-2002
+Peoria,United States,Pune,India,2,2000-2002
+Peoria,United States,Richmond,United States,1,2000-2002
+Peoria,United States,Se,Brazil,1,2000-2002
+Peoria,United States,Usingen,Germany,1,2000-2002
+Peoria,United States,Wetzel,United States,1,2000-2002
+Portage,United States,Snohomish,United States,2,2000-2002
+Pune,India,Pune,India,35,2000-2002
+Pune,India,San Francisco,United States,1,2000-2002
+Pune,India,Santa Clara,United States,43,2000-2002
+Pune,India,Sonoma,United States,1,2000-2002
+Pune,India,Travis,United States,10,2000-2002
+Pune,India,Utah,United States,3,2000-2002
+Pune,India,Wetzel,United States,1,2000-2002
+Rai,India,Santa Clara,United States,2,2000-2002
+Raichur,India,Santa Clara,United States,1,2000-2002
+Rapperswil-Jona,Switzerland,Wohlen,Switzerland,1,2000-2002
+Rapperswil-Jona,Switzerland,Zürich,Switzerland,1,2000-2002
+Ribeirao Preto,Brazil,Suffolk,United States,2,2000-2002
+Ribeirao Preto,Brazil,Westchester,United States,1,2000-2002
+Richmond,United States,Richmond,United States,9,2000-2002
+Richmond,United States,Se,Brazil,1,2000-2002
+Richmond,United States,Usingen,Germany,1,2000-2002
+Rinbung,China,Rinbung,China,6,2000-2002
+Rongshui Miao,China,Rongshui Miao,China,1,2000-2002
+Ryde,Australia,Winnipeg,Canada,1,2000-2002
+Sacramento,United States,Sacramento,United States,1,2000-2002
+Sacramento,United States,Washington,United States,1,2000-2002
+Saint Clair,United States,Washtenaw,United States,2,2000-2002
+Saint Clair,United States,Wayne,United States,2,2000-2002
+"Samsun Merkezi
+ Merkezi",Turkey,Tampere,Finland,4,2000-2002
+San Bernardino,United States,Shanghai,China,1,2000-2002
+San Diego,United States,San Diego,United States,47,2000-2002
+San Diego,United States,San Mateo,United States,1,2000-2002
+San Diego,United States,Santa Clara,United States,10,2000-2002
+San Diego,United States,Shanghai,China,10,2000-2002
+San Diego,United States,Shrirangapattana,India,1,2000-2002
+San Diego,United States,Tai'an,China,7,2000-2002
+San Diego,United States,Tampere,Finland,1,2000-2002
+San Diego,United States,Tijuana,Mexico,3,2000-2002
+San Diego,United States,Vinukonda,India,5,2000-2002
+San Diego,United States,Westchester,United States,1,2000-2002
+San Francisco,United States,Santa Clara,United States,1,2000-2002
+San Francisco,United States,Travis,United States,1,2000-2002
+San Luis Obispo,United States,Tompkins,United States,1,2000-2002
+San Luis Obispo,United States,Wake,United States,4,2000-2002
+San Mateo,United States,San Mateo,United States,22,2000-2002
+San Mateo,United States,Santa Clara,United States,32,2000-2002
+San Mateo,United States,Xingtai,China,1,2000-2002
+San Mateo,United States,Xinmin,China,1,2000-2002
+San Mateo,United States,Zengcheng,China,1,2000-2002
+Sanming,China,Sanming,China,1,2000-2002
+Santa Clara,United States,Santa Clara,United States,87,2000-2002
+Santa Clara,United States,Se,Brazil,3,2000-2002
+Santa Clara,United States,Seminole,United States,2,2000-2002
+Santa Clara,United States,Westchester,United States,3,2000-2002
+Santa Clara,United States,Zhanjiang,China,1,2000-2002
+Santana de Parnaíba,Brazil,Se,Brazil,3,2000-2002
+Saratoga,United States,Saratoga,United States,1,2000-2002
+Saratoga,United States,Schenectady,United States,4,2000-2002
+Saratoga,United States,Vanderburgh,United States,3,2000-2002
+Schenectady,United States,Schenectady,United States,3,2000-2002
+Schenectady,United States,Vanderburgh,United States,1,2000-2002
+Se,Brazil,Se,Brazil,7,2000-2002
+Se,Brazil,Usingen,Germany,1,2000-2002
+Se,Brazil,Valinhos,Brazil,2,2000-2002
+Sertaozinho,Brazil,Sertaozinho,Brazil,1,2000-2002
+Sertaozinho,Brazil,Suffolk,United States,1,2000-2002
+Shanghai,China,Shanghai,China,71,2000-2002
+Shanghai,China,Sipoo,Finland,1,2000-2002
+Shanghai,China,Xiamen,China,2,2000-2002
+Shenyang Shì,China,Shenyang Shì,China,1,2000-2002
+Shenyang Shì,China,Yancheng,China,2,2000-2002
+Shenzhen,China,Shenzhen,China,47,2000-2002
+Snohomish,United States,Snohomish,United States,1,2000-2002
+Somerset,United States,Wuhan,China,1,2000-2002
+Suffolk,United States,Suffolk,United States,1,2000-2002
+Suffolk,United States,Westchester,United States,2,2000-2002
+Suzhou,China,Suzhou,China,6,2000-2002
+Tampere,Finland,Tampere,Finland,18,2000-2002
+Tianjin,China,Tianjin,China,109,2000-2002
+Tompkins,United States,Wake,United States,4,2000-2002
+Travis,United States,Travis,United States,9,2000-2002
+Trichur,India,Trichur,India,1,2000-2002
+Union,United States,Vinukonda,India,1,2000-2002
+Vinukonda,India,Vinukonda,India,1,2000-2002
+Wake,United States,Wake,United States,7,2000-2002
+Washington,United States,Westchester,United States,3,2000-2002
+Washtenaw,United States,Washtenaw,United States,2,2000-2002
+Washtenaw,United States,Wayne,United States,1,2000-2002
+Waukesha,United States,Waukesha,United States,10,2000-2002
+Westchester,United States,Westchester,United States,29,2000-2002
+Westchester,United States,Zengcheng,China,5,2000-2002
+Wohlen,Switzerland,Zürich,Switzerland,1,2000-2002
+Wuhan,China,Zengcheng,China,2,2000-2002
+Xiangfan,China,Xiangfan,China,6,2000-2002
+Xuchang,China,Xuchang,China,1,2000-2002
+Yichang,China,Yichang,China,1,2000-2002
+Yulin,China,Yulin,China,1,2000-2002
+Zhuhai,China,Zhuhai,China,1,2000-2002

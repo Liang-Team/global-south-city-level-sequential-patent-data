@@ -1,0 +1,74 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1987,Alachua,US,United States,Fairfield,US,United States,1
+1987,Alachua,US,United States,Los Angeles,US,United States,2
+1987,Alachua,US,United States,Middlesex,US,United States,1
+1987,Alachua,US,United States,Thane,IN,India,1
+1987,Atizapán de Zaragoza,MX,Mexico,Distrito Federal,MX,Mexico,1
+1987,Beijing,CN,China,Linfen,CN,China,3
+1987,Beijing,CN,China,Shenzhen,CN,China,3
+1987,Beijing,CN,China,Tianjin,CN,China,6
+1987,Beijing,CN,China,Yuncheng,CN,China,21
+1987,Berlin,DE,Germany,City of Tshwane,ZA,South Africa,8
+1987,Berlin,DE,Germany,Jefferson,US,United States,1
+1987,Berlin,DE,Germany,Wiesbaden,DE,Germany,1
+1987,Bombay,IN,India,Frankfurt am Main,DE,Germany,1
+1987,Bombay,IN,India,Idstein,DE,Germany,1
+1987,Bombay,IN,India,Kelkheim (Taunus),DE,Germany,1
+1987,Bombay,IN,India,Kriftel,DE,Germany,1
+1987,Bombay,IN,India,Königstein,DE,Germany,1
+1987,Bombay,IN,India,Langenwetzendorf,DE,Germany,1
+1987,Bombay,IN,India,Mumbai,IN,India,14
+1987,Botafogo,BR,Brazil,Lagoa,BR,Brazil,1
+1987,Bourg-la-Reine,FR,France,Kolkata,IN,India,1
+1987,Bourg-la-Reine,FR,France,Le Vésinet,FR,France,1
+1987,Bourg-la-Reine,FR,France,Paris,FR,France,3
+1987,Bourg-la-Reine,FR,France,Taverny,FR,France,1
+1987,Buffalo City,ZA,South Africa,City of Cape Town,ZA,South Africa,1
+1987,City of Tshwane,ZA,South Africa,Jefferson,US,United States,2
+1987,City of Tshwane,ZA,South Africa,Wiesbaden,DE,Germany,2
+1987,Coimbatore,IN,India,Middlesex,US,United States,1
+1987,Coimbatore,IN,India,Suffolk,US,United States,2
+1987,Comondú,MX,Mexico,Winnebago,US,United States,1
+1987,Distrito Federal,MX,Mexico,Guadalajara,MX,Mexico,1
+1987,Distrito Federal,MX,Mexico,Juárez,MX,Mexico,1
+1987,Distrito Federal,MX,Mexico,Mont-Royal,CA,Canada,1
+1987,Fairfield,US,United States,Los Angeles,US,United States,2
+1987,Fairfield,US,United States,Middlesex,US,United States,1
+1987,Fairfield,US,United States,Thane,IN,India,1
+1987,Frankfurt am Main,DE,Germany,Kriftel,DE,Germany,1
+1987,Frankfurt am Main,DE,Germany,Königstein,DE,Germany,1
+1987,Frankfurt am Main,DE,Germany,Langenwetzendorf,DE,Germany,1
+1987,Frankfurt am Main,DE,Germany,Mumbai,IN,India,3
+1987,Idstein,DE,Germany,Kelkheim (Taunus),DE,Germany,1
+1987,Idstein,DE,Germany,Mumbai,IN,India,5
+1987,Jefferson,US,United States,Wiesbaden,DE,Germany,1
+1987,Juárez,MX,Mexico,Mont-Royal,CA,Canada,1
+1987,Kelkheim (Taunus),DE,Germany,Mumbai,IN,India,5
+1987,Kolkata,IN,India,Le Vésinet,FR,France,1
+1987,Kolkata,IN,India,Paris,FR,France,3
+1987,Kolkata,IN,India,Taverny,FR,France,1
+1987,Kriftel,DE,Germany,Königstein,DE,Germany,1
+1987,Kriftel,DE,Germany,Langenwetzendorf,DE,Germany,1
+1987,Kriftel,DE,Germany,Mumbai,IN,India,3
+1987,Königstein,DE,Germany,Langenwetzendorf,DE,Germany,1
+1987,Königstein,DE,Germany,Mumbai,IN,India,24
+1987,Königstein,DE,Germany,Thane,IN,India,1
+1987,Langenwetzendorf,DE,Germany,Mumbai,IN,India,3
+1987,Le Vésinet,FR,France,Paris,FR,France,3
+1987,Le Vésinet,FR,France,Taverny,FR,France,1
+1987,Linfen,CN,China,Shenzhen,CN,China,1
+1987,Linfen,CN,China,Tianjin,CN,China,2
+1987,Linfen,CN,China,Yuncheng,CN,China,7
+1987,Los Angeles,US,United States,Middlesex,US,United States,2
+1987,Los Angeles,US,United States,Thane,IN,India,2
+1987,Medinipur,IN,India,Peoria,US,United States,1
+1987,Medinipur,IN,India,Tazewell,US,United States,1
+1987,Middlesex,US,United States,Suffolk,US,United States,2
+1987,Middlesex,US,United States,Thane,IN,India,1
+1987,Mumbai,IN,India,Thane,IN,India,3
+1987,Paris,FR,France,Taverny,FR,France,3
+1987,Peoria,US,United States,Tazewell,US,United States,1
+1987,Shanghai,CN,China,Toronto,CA,Canada,1
+1987,Shenzhen,CN,China,Tianjin,CN,China,2
+1987,Shenzhen,CN,China,Yuncheng,CN,China,7
+1987,Tianjin,CN,China,Yuncheng,CN,China,14

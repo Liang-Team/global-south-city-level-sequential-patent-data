@@ -1,0 +1,265 @@
+city_1,country_1,city_2,country_2,weight,period
+Adams,United States,Matsudo,Japan,1,1990-1994
+Adams,United States,Mumbai,India,1,1990-1994
+Adams,United States,Payne,United States,1,1990-1994
+Alachua,United States,Ambad,India,6,1990-1994
+Alachua,United States,Beijing,China,1,1990-1994
+Alachua,United States,Broward,United States,1,1990-1994
+Alachua,United States,Fairfield,United States,1,1990-1994
+Alachua,United States,Gila,United States,3,1990-1994
+Alachua,United States,Hillsborough,United States,6,1990-1994
+Alachua,United States,Los Angeles,United States,11,1990-1994
+Alachua,United States,Middlesex,United States,13,1990-1994
+Alachua,United States,Mumbai,India,2,1990-1994
+Alachua,United States,Saint Louis,United States,6,1990-1994
+Alachua,United States,San Diego,United States,9,1990-1994
+Alachua,United States,Santa Barbara,United States,3,1990-1994
+Alachua,United States,Thane,India,7,1990-1994
+Alameda,United States,Bronx,United States,2,1990-1994
+Alameda,United States,Contra Costa,United States,1,1990-1994
+Alameda,United States,Cuttack,India,1,1990-1994
+Alameda,United States,Dane,United States,2,1990-1994
+Alameda,United States,New York,United States,1,1990-1994
+Alameda,United States,Queens,United States,1,1990-1994
+Alameda,United States,Tai'an,China,1,1990-1994
+Allegheny,United States,Shenyang Shì,China,2,1990-1994
+Ambad,India,Gila,United States,1,1990-1994
+Ambad,India,Hillsborough,United States,2,1990-1994
+Ambad,India,Los Angeles,United States,1,1990-1994
+Ambad,India,Middlesex,United States,2,1990-1994
+Ambad,India,San Diego,United States,1,1990-1994
+Ambad,India,Santa Barbara,United States,1,1990-1994
+Ankara,Turkey,Istanbul,Turkey,8,1990-1994
+Antwerpen,Belgium,Bracknell Forest,United Kingdom,1,1990-1994
+Antwerpen,Belgium,Ekurhuleni,South Africa,1,1990-1994
+Antwerpen,Belgium,Frederick,United States,1,1990-1994
+Antwerpen,Belgium,Oostende,Belgium,1,1990-1994
+Antwerpen,Belgium,Würzburg,Germany,2,1990-1994
+Arapahoe,United States,Lianyuan,China,2,1990-1994
+Arapahoe,United States,Orange,United States,2,1990-1994
+Atizapán de Zaragoza,Mexico,Tlalnepantla,Mexico,1,1990-1994
+Bad Langensalza,Germany,Bad Saarow,Germany,1,1990-1994
+Bad Langensalza,Germany,Bangalore,India,1,1990-1994
+Bad Langensalza,Germany,Berlin,Germany,2,1990-1994
+Bad Langensalza,Germany,Greifswald,Germany,1,1990-1994
+Bad Saarow,Germany,Bangalore,India,1,1990-1994
+Bad Saarow,Germany,Berlin,Germany,2,1990-1994
+Bad Saarow,Germany,Greifswald,Germany,1,1990-1994
+Bangalore,India,Berlin,Germany,2,1990-1994
+Bangalore,India,Greifswald,Germany,1,1990-1994
+Bangalore,India,Montgomery,United States,2,1990-1994
+Beijing,China,Broward,United States,1,1990-1994
+Beijing,China,Bulkley-Nechako G,Canada,1,1990-1994
+Beijing,China,Chester,United States,1,1990-1994
+Beijing,China,Delaware,United States,1,1990-1994
+Beijing,China,Fayette,United States,1,1990-1994
+Beijing,China,Hennepin,United States,1,1990-1994
+Bergen,United States,Fort Tondiarpet,India,1,1990-1994
+Berlin,Germany,Cuernavaca,Mexico,36,1990-1994
+Berlin,Germany,Greifswald,Germany,2,1990-1994
+Bracknell Forest,United Kingdom,Ekurhuleni,South Africa,1,1990-1994
+Bracknell Forest,United Kingdom,Frederick,United States,1,1990-1994
+Bracknell Forest,United Kingdom,Oostende,Belgium,1,1990-1994
+Bracknell Forest,United Kingdom,Würzburg,Germany,2,1990-1994
+Bronx,United States,Cuttack,India,2,1990-1994
+Bronx,United States,New York,United States,2,1990-1994
+Bronx,United States,Queens,United States,2,1990-1994
+Brotas,Brazil,Charenton-le-Pont,France,1,1990-1994
+Brotas,Brazil,La Trinité,France,1,1990-1994
+Brotas,Brazil,Nice,France,1,1990-1994
+Bulkley-Nechako G,Canada,Fayette,United States,1,1990-1994
+Campinas,Brazil,Se,Brazil,2,1990-1994
+Centro,Brazil,Charlottesville,United States,4,1990-1994
+Centro,Brazil,Paris,France,4,1990-1994
+Charenton-le-Pont,France,La Trinité,France,1,1990-1994
+Charenton-le-Pont,France,Nice,France,1,1990-1994
+Charlottesville,United States,Nezahualcóyotl,Mexico,2,1990-1994
+Chatham-Kent,Canada,Conecuh,United States,1,1990-1994
+Chatham-Kent,Canada,Guelph,Canada,1,1990-1994
+Chatham-Kent,Canada,Kings,United States,1,1990-1994
+Chatham-Kent,Canada,Los Angeles,United States,1,1990-1994
+Chatham-Kent,Canada,Mississauga,Canada,1,1990-1994
+Chatham-Kent,Canada,Nkonkobe,South Africa,1,1990-1994
+Chester,United States,Delaware,United States,1,1990-1994
+Chester,United States,Montgomery,United States,1,1990-1994
+Chester,United States,Mumbai,India,1,1990-1994
+Chester,United States,New Castle,United States,3,1990-1994
+Chester,United States,New London,United States,1,1990-1994
+Chester,United States,Pen,India,1,1990-1994
+City of Cape Town,South Africa,City of Tshwane,South Africa,1,1990-1994
+City of Cape Town,South Africa,San Mateo,United States,3,1990-1994
+City of Johannesburg,South Africa,King,United States,1,1990-1994
+City of Johannesburg,South Africa,Verviers,Belgium,1,1990-1994
+City of Johannesburg,South Africa,Yokohama,Japan,1,1990-1994
+City of Tshwane,South Africa,Feuerthalen,Switzerland,1,1990-1994
+City of Tshwane,South Africa,Queens,United States,1,1990-1994
+Conecuh,United States,Guelph,Canada,1,1990-1994
+Conecuh,United States,Kings,United States,1,1990-1994
+Conecuh,United States,Los Angeles,United States,1,1990-1994
+Conecuh,United States,Mississauga,Canada,1,1990-1994
+Conecuh,United States,Nkonkobe,South Africa,1,1990-1994
+Contra Costa,United States,Dane,United States,2,1990-1994
+Contra Costa,United States,Tai'an,China,1,1990-1994
+Cuauhtémoc,Mexico,Davidson,United States,1,1990-1994
+Cuauhtémoc,Mexico,Tijuana,Mexico,1,1990-1994
+Cuernavaca,Mexico,Súchil,Mexico,12,1990-1994
+Cuttack,India,New York,United States,1,1990-1994
+Cuttack,India,Queens,United States,1,1990-1994
+Dane,United States,Tai'an,China,2,1990-1994
+Davidson,United States,Mumbai,India,2,1990-1994
+Davidson,United States,Tijuana,Mexico,1,1990-1994
+Delhi,India,London,United Kingdom,4,1990-1994
+Delhi,India,Los Angeles,United States,2,1990-1994
+Delhi,India,Montgomery,United States,9,1990-1994
+Delhi,India,Saint Louis,United States,1,1990-1994
+Distrito Federal,Mexico,Naucalpan de Juárez,Mexico,1,1990-1994
+Distrito Federal,Mexico,San Diego,United States,2,1990-1994
+Distrito Federal,Mexico,Shelby,United States,1,1990-1994
+Distrito Federal,Mexico,Van Buren,United States,1,1990-1994
+Ekurhuleni,South Africa,Frederick,United States,1,1990-1994
+Ekurhuleni,South Africa,Oostende,Belgium,1,1990-1994
+Ekurhuleni,South Africa,Würzburg,Germany,2,1990-1994
+Eschwege,Germany,Ethekwini,South Africa,1,1990-1994
+Essex,United States,Plymouth,United States,1,1990-1994
+Essex,United States,San Mateo,United States,2,1990-1994
+Essex,United States,Santiago,Chile,2,1990-1994
+Eugenio de Melo,Brazil,São José dos Campos,Brazil,1,1990-1994
+Fairfield,United States,Los Angeles,United States,2,1990-1994
+Fairfield,United States,Middlesex,United States,1,1990-1994
+Fairfield,United States,Thane,India,1,1990-1994
+Frederick,United States,Oostende,Belgium,1,1990-1994
+Frederick,United States,Würzburg,Germany,2,1990-1994
+Fulton,United States,Tijuana,Mexico,1,1990-1994
+Galveston,United States,Se,Brazil,2,1990-1994
+Gila,United States,Hillsborough,United States,1,1990-1994
+Gila,United States,Middlesex,United States,1,1990-1994
+Gila,United States,San Diego,United States,1,1990-1994
+Guelph,Canada,Kings,United States,1,1990-1994
+Guelph,Canada,Los Angeles,United States,1,1990-1994
+Guelph,Canada,Mississauga,Canada,1,1990-1994
+Guelph,Canada,Nkonkobe,South Africa,1,1990-1994
+Guilford,United States,Houghton,United States,2,1990-1994
+Guilford,United States,Maribyrnong,Australia,2,1990-1994
+Guilford,United States,Marquette,United States,2,1990-1994
+Guilford,United States,Nkonkobe,South Africa,4,1990-1994
+Göteborg,Sweden,Hingoli,India,30,1990-1994
+Göteborg,Sweden,Mölndal,Sweden,20,1990-1994
+Göteborg,Sweden,Partille,Sweden,20,1990-1994
+Hamilton,United States,Kanpur,India,2,1990-1994
+Hamilton,United States,Larimer,United States,1,1990-1994
+Hamilton,United States,Middlesex,United States,2,1990-1994
+Hamilton,United States,Nicolás Romero,Mexico,1,1990-1994
+Hamilton,United States,Se,Brazil,6,1990-1994
+Hamilton,United States,Suffolk,United States,2,1990-1994
+Hamilton,United States,Worcester,United States,1,1990-1994
+Helong,China,Shenzhen,China,2,1990-1994
+Hillsborough,United States,Los Angeles,United States,1,1990-1994
+Hillsborough,United States,Maribyrnong,Australia,1,1990-1994
+Hillsborough,United States,Middlesex,United States,2,1990-1994
+Hillsborough,United States,Nkonkobe,South Africa,2,1990-1994
+Hillsborough,United States,Pinellas,United States,1,1990-1994
+Hillsborough,United States,San Diego,United States,1,1990-1994
+Hillsborough,United States,Santa Barbara,United States,1,1990-1994
+Hingoli,India,Lomma,Sweden,1,1990-1994
+Hingoli,India,Lund,Sweden,1,1990-1994
+Hingoli,India,Mölndal,Sweden,5,1990-1994
+Hingoli,India,Partille,Sweden,5,1990-1994
+Houghton,United States,Maribyrnong,Australia,1,1990-1994
+Houghton,United States,Marquette,United States,1,1990-1994
+Houghton,United States,Nkonkobe,South Africa,2,1990-1994
+Idstein,Germany,Kelkheim (Taunus),Germany,1,1990-1994
+Idstein,Germany,Königstein,Germany,1,1990-1994
+Idstein,Germany,Mumbai,India,11,1990-1994
+Idstein,Germany,Niedernhausen,Germany,1,1990-1994
+Ilha do Governador,Brazil,Jagarepagua,Brazil,1,1990-1994
+Ilha do Governador,Brazil,Lagoa,Brazil,1,1990-1994
+Istanbul,Turkey,Norfolk,United States,1,1990-1994
+Istanbul,Turkey,Suffolk,United States,1,1990-1994
+Itaim Bibi,Brazil,Se,Brazil,2,1990-1994
+Jacareí,Brazil,Park,United States,2,1990-1994
+Jacareí,Brazil,São José dos Campos,Brazil,2,1990-1994
+Jagarepagua,Brazil,Lagoa,Brazil,1,1990-1994
+Jilin,China,Seoul,South Korea,1,1990-1994
+Jinhua,China,Middlesex,United States,1,1990-1994
+Jinhua,China,Somerset,United States,1,1990-1994
+Kanpur,India,Middlesex,United States,1,1990-1994
+Kanpur,India,Suffolk,United States,1,1990-1994
+Kelkheim (Taunus),Germany,Mumbai,India,6,1990-1994
+Kelkheim (Taunus),Germany,Niedernhausen,Germany,1,1990-1994
+King,United States,Mumbai,India,1,1990-1994
+Kings,United States,Los Angeles,United States,1,1990-1994
+Kings,United States,Mississauga,Canada,1,1990-1994
+Kings,United States,Nkonkobe,South Africa,1,1990-1994
+Königstein,Germany,Mumbai,India,9,1990-1994
+Königstein im Taunus,Germany,Mumbai,India,3,1990-1994
+La Trinité,France,Nice,France,1,1990-1994
+Lagoa,Brazil,München,Germany,1,1990-1994
+Lagoa,Brazil,Rpa 3,Brazil,1,1990-1994
+Lagoa,Brazil,São João d'Aliança,Brazil,1,1990-1994
+Larimer,United States,Nicolás Romero,Mexico,1,1990-1994
+Larimer,United States,Worcester,United States,1,1990-1994
+Lianyuan,China,Orange,United States,1,1990-1994
+Lomma,Sweden,Lund,Sweden,1,1990-1994
+London,Canada,Mumbai,India,2,1990-1994
+London,United Kingdom,Montgomery,United States,4,1990-1994
+Los Angeles,United States,Middlesex,United States,5,1990-1994
+Los Angeles,United States,Mississauga,Canada,1,1990-1994
+Los Angeles,United States,Nkonkobe,South Africa,1,1990-1994
+Los Angeles,United States,Saint Louis,United States,2,1990-1994
+Los Angeles,United States,San Diego,United States,2,1990-1994
+Los Angeles,United States,Santa Barbara,United States,1,1990-1994
+Los Angeles,United States,Thane,India,4,1990-1994
+Lugano,Switzerland,Se,Brazil,1,1990-1994
+Maribyrnong,Australia,Marquette,United States,1,1990-1994
+Maribyrnong,Australia,Nkonkobe,South Africa,4,1990-1994
+Maribyrnong,Australia,Pinellas,United States,1,1990-1994
+Marquette,United States,Nkonkobe,South Africa,2,1990-1994
+Matsudo,Japan,Mumbai,India,1,1990-1994
+Matsudo,Japan,Payne,United States,1,1990-1994
+Mexicali,Mexico,Orange,United States,1,1990-1994
+Middlesex,United States,Saint Louis,United States,2,1990-1994
+Middlesex,United States,San Diego,United States,3,1990-1994
+Middlesex,United States,Santa Barbara,United States,1,1990-1994
+Middlesex,United States,Somerset,United States,1,1990-1994
+Middlesex,United States,Suffolk,United States,1,1990-1994
+Middlesex,United States,Thane,India,3,1990-1994
+Mississauga,Canada,Nkonkobe,South Africa,1,1990-1994
+Monongalia,United States,Porto Alegre,Brazil,1,1990-1994
+Montgomery,United States,Pen,India,1,1990-1994
+Montgomery,United States,Saint Louis,United States,1,1990-1994
+Montgomery,United States,West Bengal,India,1,1990-1994
+Montgomery,United States,Zapopan,Mexico,1,1990-1994
+Mumbai,India,New Castle,United States,3,1990-1994
+Mumbai,India,New London,United States,1,1990-1994
+Mumbai,India,Niedernhausen,Germany,6,1990-1994
+Mumbai,India,Payne,United States,1,1990-1994
+Mölndal,Sweden,Partille,Sweden,5,1990-1994
+München,Germany,São João d'Aliança,Brazil,1,1990-1994
+New Castle,United States,New London,United States,3,1990-1994
+New York,United States,Queens,United States,1,1990-1994
+Nicolás Romero,Mexico,Worcester,United States,1,1990-1994
+Nkonkobe,South Africa,Pinellas,United States,2,1990-1994
+Norfolk,United States,Suffolk,United States,1,1990-1994
+Oostende,Belgium,Würzburg,Germany,2,1990-1994
+Orange,United States,Somerset,United States,1,1990-1994
+Orange,United States,Wuhan,China,1,1990-1994
+Park,United States,São José dos Campos,Brazil,2,1990-1994
+Plymouth,United States,San Mateo,United States,2,1990-1994
+Plymouth,United States,Santiago,Chile,1,1990-1994
+Puente Alto,Chile,Santiago,Chile,2,1990-1994
+Puente Alto,Chile,Westchester,United States,2,1990-1994
+Queluz,Brazil,Terra Rica,Brazil,1,1990-1994
+Saint Louis,United States,San Diego,United States,2,1990-1994
+Saint Louis,United States,Thane,India,2,1990-1994
+San Diego,United States,Se,Brazil,5,1990-1994
+San Diego,United States,Thane,India,2,1990-1994
+San Mateo,United States,Santiago,Chile,2,1990-1994
+Santiago,Chile,Westchester,United States,2,1990-1994
+Scurry,United States,Se,Brazil,1,1990-1994
+Se,Brazil,São José dos Campos,Brazil,3,1990-1994
+Seevetal,Germany,Shanghai,China,1,1990-1994
+Shanghai,China,Westchester,United States,2,1990-1994
+Shelby,United States,Van Buren,United States,1,1990-1994
+Somerset,United States,Wuhan,China,1,1990-1994
+São José,Brazil,São José dos Campos,Brazil,3,1990-1994
+São José dos Campos,Brazil,São João d'Aliança,Brazil,1,1990-1994

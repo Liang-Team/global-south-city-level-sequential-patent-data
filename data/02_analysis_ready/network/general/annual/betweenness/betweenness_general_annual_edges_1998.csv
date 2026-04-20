@@ -1,0 +1,931 @@
+year,city_1,country_1,city_2,country_2,weight
+1998,Aachen,Germany,Asten,Netherlands,2
+1998,Aachen,Germany,Langerwehe,Germany,2
+1998,Aachen,Germany,San Pedro Garza García,Mexico,2
+1998,Alamance,United States,Guilford,United States,1
+1998,Alamance,United States,Shanghai,China,1
+1998,Alameda,United States,Bangalore,India,2
+1998,Alameda,United States,Centro-Sul,Brazil,1
+1998,Alameda,United States,Chandigarh,India,2
+1998,Alameda,United States,Fairfax,United States,2
+1998,Alameda,United States,Hyderabad,India,1
+1998,Alameda,United States,Le Chesnay,France,1
+1998,Alameda,United States,Montgomery,United States,7
+1998,Alameda,United States,Santa Clara,United States,10
+1998,Alameda,United States,Shanghai,China,4
+1998,Alameda,United States,Steuben,United States,1
+1998,Alameda,United States,Varanasi,India,2
+1998,Alameda,United States,Washington,United States,1
+1998,Aldeia de Carapicuiba,Brazil,Vitoria,Brazil,2
+1998,Alipur,India,Cheshire East,United Kingdom,1
+1998,Alipur,India,Heiligenhaus,Germany,1
+1998,Alipur,India,Lehigh,United States,2
+1998,Alipur,India,London,United Kingdom,1
+1998,Alipur,India,Norfolk,United States,1
+1998,Alipur,India,Riom,France,1
+1998,Alipur,India,Wycombe,United Kingdom,1
+1998,Allahabad,India,Delhi,India,1
+1998,Allahabad,India,Mumbai,India,1
+1998,Allegheny,United States,Ankara,Turkey,2
+1998,Allegheny,United States,Bangalore,India,3
+1998,Allegheny,United States,Fairfax,United States,2
+1998,Allegheny,United States,New York,United States,2
+1998,Allegheny,United States,Orange,United States,3
+1998,Allegheny,United States,Union,United States,2
+1998,Amherstburg,Canada,Nkonkobe,South Africa,1
+1998,Ankara,Turkey,Dunn,United States,1
+1998,Ankara,Turkey,Fairfax,United States,2
+1998,Ankara,Turkey,Harris,United States,1
+1998,Ankara,Turkey,Istanbul,Turkey,1
+1998,Ankara,Turkey,Middlesex,United States,1
+1998,Ankara,Turkey,Monroe,United States,1
+1998,Ankara,Turkey,New York,United States,2
+1998,Ankara,Turkey,Norfolk,United States,1
+1998,Ankara,Turkey,San Mateo,United States,1
+1998,Ankara,Turkey,Union,United States,2
+1998,Ankleshwar,India,Darmstadt,Germany,1
+1998,Ankleshwar,India,Hofheim am Taunus,Germany,1
+1998,Ankleshwar,India,Hyderabad,India,1
+1998,Ankleshwar,India,Mumbai,India,5
+1998,Ankleshwar,India,Thane,India,2
+1998,Ankleshwar,India,Wiesbaden,Germany,1
+1998,Antalya,Turkey,Lee,United States,1
+1998,Aramberri,Mexico,Winnipeg,Canada,1
+1998,Arapahoe,United States,Hyderabad,India,2
+1998,Arlington,United States,Coos,United States,1
+1998,Arlington,United States,Essex,United States,2
+1998,Arlington,United States,King,United States,1
+1998,Arlington,United States,Middlesex,United States,5
+1998,Arlington,United States,Mumbai,India,1
+1998,Arlington,United States,Nanjing,China,1
+1998,Arlington,United States,Norfolk,United States,1
+1998,Arlington,United States,Stuttgart,Germany,1
+1998,Arlington,United States,Suffolk,United States,2
+1998,Arnsberg,Germany,City of Tshwane,South Africa,2
+1998,Arnsberg,Germany,Oberding,Germany,2
+1998,Arnsberg,Germany,Stuttgart,Germany,2
+1998,Asten,Netherlands,Langerwehe,Germany,1
+1998,Asten,Netherlands,San Pedro Garza García,Mexico,1
+1998,Baden-Baden,Germany,Bangalore,India,1
+1998,Baden-Baden,Germany,Bühl,Germany,3
+1998,Baden-Baden,Germany,Ettlingen,Germany,1
+1998,Baden-Baden,Germany,Inzlingen,Germany,1
+1998,Baden-Baden,Germany,Lahr/Schwarzwald,Germany,1
+1998,Baden-Baden,Germany,Ludwigsburg,Germany,1
+1998,Bangalore,India,Bexar,United States,1
+1998,Bangalore,India,Bühl,Germany,3
+1998,Bangalore,India,Collin,United States,1
+1998,Bangalore,India,Dallas,United States,1
+1998,Bangalore,India,Dehra Dun,India,3
+1998,Bangalore,India,Delhi,India,1
+1998,Bangalore,India,Ettlingen,Germany,1
+1998,Bangalore,India,Fort Bend,United States,2
+1998,Bangalore,India,Hamburg,Germany,5
+1998,Bangalore,India,Inzlingen,Germany,1
+1998,Bangalore,India,Karlsfeld,Germany,1
+1998,Bangalore,India,King,United States,10
+1998,Bangalore,India,Lahr/Schwarzwald,Germany,1
+1998,Bangalore,India,Ludwigsburg,Germany,1
+1998,Bangalore,India,Middlesex,United States,2
+1998,Bangalore,India,Mumbai,India,6
+1998,Bangalore,India,Nellore,India,1
+1998,Bangalore,India,New Haven,United States,5
+1998,Bangalore,India,Orange,United States,1
+1998,Bangalore,India,Pocahontas,United States,2
+1998,Bangalore,India,Ramsey,United States,2
+1998,Bangalore,India,Santa Clara,United States,6
+1998,Bangalore,India,Snohomish,United States,2
+1998,Bangalore,India,Somerset,United States,1
+1998,Bangalore,India,Summit,United States,5
+1998,Bangalore,India,Union,United States,1
+1998,Barao de Geraldo,Brazil,Campinas,Brazil,2
+1998,Barcarena,Brazil,Belém,Brazil,4
+1998,Barra Funda,Brazil,Vargem,Brazil,1
+1998,Barra da Tijuca,Brazil,Netphen,Germany,1
+1998,Bartow,United States,Collin,United States,1
+1998,Bartow,United States,Middlesex,United States,2
+1998,Bartow,United States,Thane,India,1
+1998,Bath and North East Somerset,United Kingdom,Delhi,India,1
+1998,Beaconsfield,Canada,Matriz,Brazil,2
+1998,Beaconsfield,Canada,Montréal,Canada,2
+1998,Beaconsfield,Canada,Pointe-Claire,Canada,2
+1998,Beaconsfield,Canada,Shanghai,China,2
+1998,Beijing,China,Castrop-Rauxel,Germany,1
+1998,Beijing,China,Changchun,China,1
+1998,Beijing,China,Changsha,China,2
+1998,Beijing,China,Contra Costa,United States,2
+1998,Beijing,China,Daejeon,South Korea,2
+1998,Beijing,China,Delaware,United States,1
+1998,Beijing,China,Edmonton,Canada,1
+1998,Beijing,China,Essex,United States,1
+1998,Beijing,China,Eğil,Turkey,1
+1998,Beijing,China,Fujieda,Japan,2
+1998,Beijing,China,Goheung,South Korea,3
+1998,Beijing,China,Hudson,United States,1
+1998,Beijing,China,King,United States,8
+1998,Beijing,China,Middlesex,United States,1
+1998,Beijing,China,Morris,United States,1
+1998,Beijing,China,Paris,France,4
+1998,Beijing,China,Ramsey,United States,1
+1998,Beijing,China,San Mateo,United States,1
+1998,Beijing,China,Santa Clara,United States,3
+1998,Beijing,China,Seoul,South Korea,3
+1998,Beijing,China,Shanghai,China,12
+1998,Beijing,China,Suwon,South Korea,1
+1998,Beijing,China,Travis,United States,1
+1998,Beijing,China,Ulsan,China,2
+1998,Beijing,China,Williamson,United States,1
+1998,Beijing,China,Wonju,South Korea,1
+1998,Beijing,China,Wuhan,China,1
+1998,Beijing,China,Wuppertal,Germany,1
+1998,Beijing,China,Zhenjiang,China,2
+1998,Benton,United States,Colmar,France,1
+1998,Benton,United States,Hawaii,United States,1
+1998,Benton,United States,Nanjing,China,1
+1998,Benton,United States,Oxford,United Kingdom,1
+1998,Benton,United States,Pinellas,United States,1
+1998,Benton,United States,Turaiyur,India,1
+1998,Bergen,United States,City of Johannesburg,South Africa,1
+1998,Bergen,United States,Essex,United States,1
+1998,Bergen,United States,Ethekwini,South Africa,1
+1998,Bergen,United States,Middlesex,United States,1
+1998,Bergen,United States,Monmouth,United States,1
+1998,Bexar,United States,Guangzhou,China,2
+1998,Bexar,United States,King,United States,4
+1998,Bexar,United States,Pocahontas,United States,1
+1998,Bexar,United States,Snohomish,United States,1
+1998,Bhopal,India,Nara,Japan,3
+1998,Bombay,India,Iasi,Romania,2
+1998,Bombay,India,Jerusalem,Israel,2
+1998,Bombay,India,Mumbai,India,5
+1998,Bonn,Germany,City of Cape Town,South Africa,1
+1998,Bonn,Germany,Engelbrechtsche Wildnis,Germany,1
+1998,Bonn,Germany,Kleinmachnow,Germany,1
+1998,Boone,United States,Chandragiri,India,1
+1998,Boone,United States,Honolulu,United States,1
+1998,Boone,United States,Marion,United States,8
+1998,Boone,United States,Monterey,United States,2
+1998,Botafogo,Brazil,Centro,Brazil,1
+1998,Botafogo,Brazil,Rio Comprido,Brazil,1
+1998,Boulogne-Billancourt,France,Istanbul,Turkey,1
+1998,Boulogne-Billancourt,France,Santa Clara,United States,1
+1998,Brackenheim,Germany,Bursa,Turkey,1
+1998,Brackenheim,Germany,Korntal-Münchingen,Germany,1
+1998,Brackenheim,Germany,Remseck am Neckar,Germany,1
+1998,Brackenheim,Germany,Stuttgart,Germany,1
+1998,Brackenheim,Germany,Tamm,Germany,1
+1998,Braunschweig,Germany,Johnson,United States,1
+1998,Braunschweig,Germany,Vinhedo,Brazil,2
+1998,Bristol,United States,Middlesex,United States,1
+1998,Bristol,United States,Nanjing,China,1
+1998,Bristol,United States,Norfolk,United States,3
+1998,Bristol,United States,San Benito,United States,1
+1998,Bristol,United States,Santa Clara,United States,1
+1998,Bristol,United States,Santa Cruz,United States,1
+1998,Bristol,United States,Seneca,United States,1
+1998,Bristol,United States,Worcester,United States,1
+1998,Brotas,Brazil,Westchester,United States,6
+1998,Bucks,United States,Delhi,India,3
+1998,Bucks,United States,Essex,United States,2
+1998,Bucks,United States,Hunterdon,United States,2
+1998,Bucks,United States,Jamshedpur,India,3
+1998,Bucks,United States,Los Angeles,United States,2
+1998,Bucks,United States,Mercer,United States,2
+1998,Bucks,United States,Middlesex,United States,5
+1998,Bucks,United States,Monmouth,United States,3
+1998,Bucks,United States,Se,Brazil,2
+1998,Bursa,Turkey,Korntal-Münchingen,Germany,1
+1998,Bursa,Turkey,Remseck am Neckar,Germany,1
+1998,Bursa,Turkey,Stuttgart,Germany,1
+1998,Bursa,Turkey,Tamm,Germany,1
+1998,Butler,United States,Chester,United States,1
+1998,Butler,United States,Fuzhou,China,1
+1998,Butler,United States,Guangzhou,China,1
+1998,Butler,United States,Larimer,United States,1
+1998,Butler,United States,Natrona,United States,1
+1998,Butler,United States,New Haven,United States,1
+1998,Buxtehude,Germany,Börnsen,Germany,1
+1998,Buxtehude,Germany,Hamburg,Germany,1
+1998,Buxtehude,Germany,Marburg,Germany,1
+1998,Buxtehude,Germany,Taubaté,Brazil,1
+1998,Börnsen,Germany,Hamburg,Germany,1
+1998,Börnsen,Germany,Marburg,Germany,1
+1998,Börnsen,Germany,Taubaté,Brazil,1
+1998,Bühl,Germany,Ettlingen,Germany,3
+1998,Bühl,Germany,Inzlingen,Germany,3
+1998,Bühl,Germany,Lahr/Schwarzwald,Germany,3
+1998,Bühl,Germany,Ludwigsburg,Germany,3
+1998,Cadereyta Jiménez,Mexico,Hilchenbach,Germany,2
+1998,Cadereyta Jiménez,Mexico,Monterrey,Mexico,10
+1998,Campinas,Brazil,Cook,United States,1
+1998,Campinas,Brazil,Duval,United States,1
+1998,Campinas,Brazil,Markgröningen,Germany,1
+1998,Campinas,Brazil,Sydney,Australia,1
+1998,Campinas,Brazil,Tamm,Germany,1
+1998,Campinas,Brazil,Tolland,United States,1
+1998,Campo Grande,Brazil,Se,Brazil,1
+1998,Campo Grande,Brazil,Tatuape,Brazil,1
+1998,Canoas,Brazil,Porto Alegre,Brazil,6
+1998,Castrop-Rauxel,Germany,Wuppertal,Germany,1
+1998,Centro,Brazil,Essex,United States,1
+1998,Centro,Brazil,Geesthacht,Germany,1
+1998,Centro,Brazil,Hamburg,Germany,1
+1998,Centro,Brazil,Multnomah,United States,1
+1998,Centro,Brazil,Niterói,Brazil,6
+1998,Centro,Brazil,Orange,United States,1
+1998,Centro,Brazil,Petrópolis,Brazil,2
+1998,Centro,Brazil,Ramsey,United States,3
+1998,Centro,Brazil,Rio Comprido,Brazil,1
+1998,Centro,Brazil,Santa Clara,United States,1
+1998,Centro,Brazil,Tompkins,United States,1
+1998,Centro-Sul,Brazil,Fairfax,United States,2
+1998,Centro-Sul,Brazil,Montgomery,United States,7
+1998,Centro-Sul,Brazil,Santa Clara,United States,1
+1998,Centro-Sul,Brazil,Steuben,United States,1
+1998,Centro-Sul,Brazil,Washington,United States,1
+1998,Chandigarh,India,Santa Clara,United States,2
+1998,Chandigarh,India,Wiernsheim,Germany,1
+1998,Chandragiri,India,Honolulu,United States,1
+1998,Chandragiri,India,Marion,United States,8
+1998,Chandragiri,India,Monterey,United States,2
+1998,Changchun,China,Daejeon,South Korea,2
+1998,Changchun,China,Goheung,South Korea,4
+1998,Changchun,China,Seoul,South Korea,1
+1998,Changsha,China,München,Germany,1
+1998,Changsha,China,Zhenjiang,China,1
+1998,Chelan,United States,Los Angeles,United States,1
+1998,Chelan,United States,Nkonkobe,South Africa,1
+1998,Chelan,United States,Oakland,United States,1
+1998,Chelan,United States,Placer,United States,1
+1998,Chelan,United States,Whatcom,United States,1
+1998,Chengalpattu,India,Ingham,United States,1
+1998,Cheshire East,United Kingdom,Heiligenhaus,Germany,1
+1998,Cheshire East,United Kingdom,Lehigh,United States,1
+1998,Cheshire East,United Kingdom,London,United Kingdom,1
+1998,Cheshire East,United Kingdom,Wycombe,United Kingdom,1
+1998,Chester,United States,Ethekwini,South Africa,1
+1998,Chester,United States,Guangzhou,China,2
+1998,Chester,United States,Hamilton,United States,3
+1998,Chester,United States,Larimer,United States,1
+1998,Chester,United States,Mercer,United States,1
+1998,Chester,United States,Middlesex,United States,1
+1998,Chester,United States,Monmouth,United States,1
+1998,Chester,United States,Montgomery,United States,1
+1998,Chester,United States,Natrona,United States,1
+1998,Chester,United States,Winnipeg,Canada,1
+1998,Chesterfield,United States,Dallas,United States,1
+1998,Chesterfield,United States,Delhi,India,1
+1998,Chesterfield,United States,Saratoga,United States,1
+1998,Chizhou,China,Washtenaw,United States,1
+1998,City of Cape Town,South Africa,City of Johannesburg,South Africa,1
+1998,City of Cape Town,South Africa,Engelbrechtsche Wildnis,Germany,1
+1998,City of Cape Town,South Africa,Ethekwini,South Africa,1
+1998,City of Cape Town,South Africa,Kleinmachnow,Germany,1
+1998,City of Cape Town,South Africa,Livingston,United States,2
+1998,City of Cape Town,South Africa,Nkomazi,South Africa,1
+1998,City of Johannesburg,South Africa,City of Tshwane,South Africa,1
+1998,City of Johannesburg,South Africa,Ekurhuleni,South Africa,4
+1998,City of Johannesburg,South Africa,Emfuleni,South Africa,1
+1998,City of Johannesburg,South Africa,Essex,United States,1
+1998,City of Johannesburg,South Africa,Ethekwini,South Africa,2
+1998,City of Johannesburg,South Africa,King,United States,1
+1998,City of Johannesburg,South Africa,Metsimaholo,South Africa,4
+1998,City of Johannesburg,South Africa,Middlesex,United States,1
+1998,City of Johannesburg,South Africa,Monmouth,United States,1
+1998,City of Johannesburg,South Africa,Nkomazi,South Africa,1
+1998,City of Tshwane,South Africa,Ekurhuleni,South Africa,1
+1998,City of Tshwane,South Africa,Mangaung,South Africa,2
+1998,City of Tshwane,South Africa,Oberding,Germany,2
+1998,City of Tshwane,South Africa,Stuttgart,Germany,2
+1998,Cleveland,United States,Ninghe,China,2
+1998,Coimbatore,India,Delhi,India,1
+1998,Collin,United States,Fort Bend,United States,1
+1998,Collin,United States,Middlesex,United States,2
+1998,Collin,United States,Thane,India,1
+1998,Colmar,France,Hawaii,United States,1
+1998,Colmar,France,Nanjing,China,1
+1998,Colmar,France,Pinellas,United States,1
+1998,Columbia,United States,San Pedro Garza García,Mexico,1
+1998,Conecuh,United States,Kunming,China,1
+1998,Conecuh,United States,Vancouver,Canada,1
+1998,Cook,United States,Dallas,United States,1
+1998,Cook,United States,Delhi,India,1
+1998,Cook,United States,Ingham,United States,1
+1998,Cook,United States,Monterrey,Mexico,1
+1998,Cook,United States,Rosales,Mexico,2
+1998,Cook,United States,Seminole,United States,4
+1998,Cook,United States,Tarrant,United States,1
+1998,Cook,United States,Wake,United States,2
+1998,Cook,United States,Yenişehir,Turkey,1
+1998,Cook,United States,Zhoukou,China,1
+1998,Coos,United States,Essex,United States,2
+1998,Coos,United States,Middlesex,United States,1
+1998,Coos,United States,Mumbai,India,1
+1998,Copacabana,Brazil,Meier,Brazil,1
+1998,Cortland,United States,Macomb,United States,2
+1998,Cortland,United States,Nkonkobe,South Africa,1
+1998,Cortland,United States,Oakland,United States,1
+1998,Cotia,Brazil,Se,Brazil,2
+1998,Cuernavaca,Mexico,Haacht,Belgium,1
+1998,Cuernavaca,Mexico,Huitzilac,Mexico,1
+1998,Cuernavaca,Mexico,Leuven,Belgium,1
+1998,Cuernavaca,Mexico,Scherpenheuvel-Zichem,Belgium,1
+1998,Daejeon,South Korea,Goheung,South Korea,5
+1998,Daejeon,South Korea,Seoul,South Korea,2
+1998,Dalian,China,Tokyo,Japan,3
+1998,Dalian,China,Yokohama,Japan,18
+1998,Dallas,United States,Delhi,India,2
+1998,Dallas,United States,Jaumave,Mexico,1
+1998,Dallas,United States,Monterrey,Mexico,7
+1998,Dallas,United States,Saratoga,United States,1
+1998,Dallas,United States,Seminole,United States,28
+1998,Dallas,United States,Tarrant,United States,3
+1998,Dallas,United States,Wake,United States,15
+1998,Dane,United States,Patiala,India,2
+1998,Dannstadt-Schauernheim,Germany,Guaratinguetá,Brazil,1
+1998,Dannstadt-Schauernheim,Germany,Mannheim,Germany,1
+1998,Darmstadt,Germany,Hofheim am Taunus,Germany,1
+1998,Darmstadt,Germany,Hyderabad,India,1
+1998,Darmstadt,Germany,Jardim Paulista,Brazil,1
+1998,Darmstadt,Germany,Lagoa,Brazil,1
+1998,Darmstadt,Germany,Mumbai,India,5
+1998,Darmstadt,Germany,Pfungstadt,Germany,1
+1998,Darmstadt,Germany,Reinheim,Germany,1
+1998,Darmstadt,Germany,Thane,India,2
+1998,Darmstadt,Germany,Wiesbaden,Germany,1
+1998,Dehra Dun,India,Mumbai,India,1
+1998,Delaware,United States,Fairfield,United States,1
+1998,Delaware,United States,São José dos Campos,Brazil,1
+1998,Delhi,India,Faridabad,India,69
+1998,Delhi,India,Fort Tondiarpet,India,1
+1998,Delhi,India,Ghaziabad,India,3
+1998,Delhi,India,Gurgaon,India,7
+1998,Delhi,India,Hennepin,United States,1
+1998,Delhi,India,Karnal,India,1
+1998,Delhi,India,Lucknow,India,19
+1998,Delhi,India,Middlesex,United States,3
+1998,Delhi,India,Monmouth,United States,3
+1998,Delhi,India,Mumbai,India,1
+1998,Delhi,India,Orange,United States,4
+1998,Delhi,India,Pune,India,10
+1998,Delhi,India,Santa Clara,United States,5
+1998,Delhi,India,Saratoga,United States,1
+1998,Delhi,India,Sunam,India,2
+1998,Delhi,India,Thanesar,India,1
+1998,Delhi,India,Travis,United States,2
+1998,Delhi,India,Wake,United States,2
+1998,Delhi,India,Westchester,United States,2
+1998,Distrito Federal,Mexico,Hampden,United States,1
+1998,Distrito Federal,Mexico,Hartford,United States,1
+1998,Distrito Federal,Mexico,Longueil,Canada,1
+1998,Distrito Federal,Mexico,Midland,United States,2
+1998,Distrito Federal,Mexico,Montréal,Canada,5
+1998,Distrito Federal,Mexico,Nezahualcóyotl,Mexico,7
+1998,Distrito Federal,Mexico,Nicolás Romero,Mexico,2
+1998,Distrito Federal,Mexico,San Agustín Tlaxiaca,Mexico,1
+1998,Distrito Federal,Mexico,Tultitlán,Mexico,3
+1998,Distrito Federal,Mexico,Verdun,Canada,1
+1998,Dongguan,China,Shanghai,China,1
+1998,Dongguan,China,Siping,China,1
+1998,Dormagen,Germany,Karlsruhe,Germany,6
+1998,Dormagen,Germany,Köln,Germany,12
+1998,Dormagen,Germany,Nicolás Romero,Mexico,6
+1998,Dormagen,Germany,Odenthal,Germany,6
+1998,Dormagen,Germany,Oftersheim,Germany,4
+1998,Drakenstein,South Africa,Maricopa,United States,3
+1998,Drakenstein,South Africa,Uhingen,Germany,1
+1998,Duval,United States,Sydney,Australia,1
+1998,Duval,United States,Tolland,United States,1
+1998,Düsseldorf,Germany,Langenfeld (Rhld.),Germany,1
+1998,Düsseldorf,Germany,Leverkusen,Germany,1
+1998,Düsseldorf,Germany,Vinhedo,Brazil,1
+1998,East Baton Rouge,United States,Mercer,United States,1
+1998,East Baton Rouge,United States,Rensselaer,United States,2
+1998,East Baton Rouge,United States,Se,Brazil,1
+1998,East Baton Rouge,United States,Warren,United States,1
+1998,Egmore Nungabakkam,India,Mylapore Tiruvallikk,India,2
+1998,Ekurhuleni,South Africa,Emfuleni,South Africa,1
+1998,Ekurhuleni,South Africa,Haarlem,Netherlands,1
+1998,Ekurhuleni,South Africa,Lee,United States,1
+1998,Ekurhuleni,South Africa,Matsumoto,Japan,2
+1998,Ekurhuleni,South Africa,Metsimaholo,South Africa,2
+1998,Ekurhuleni,South Africa,Mogale City,South Africa,1
+1998,Ekurhuleni,South Africa,San Mateo,United States,1
+1998,Elkhart,United States,Hartford,United States,2
+1998,Elkhart,United States,Litchfield,United States,1
+1998,Elkhart,United States,Mumbai,India,1
+1998,Elkhart,United States,Sullivan,United States,1
+1998,Emfuleni,South Africa,Metsimaholo,South Africa,2
+1998,Engelbrechtsche Wildnis,Germany,Kleinmachnow,Germany,1
+1998,Erie,United States,Essex,United States,1
+1998,Erie,United States,Fairfield,United States,1
+1998,Erie,United States,Hall,United States,1
+1998,Erie,United States,Orange,United States,1
+1998,Erie,United States,Se,Brazil,1
+1998,Erie,United States,Ward,United States,1
+1998,Erie,United States,Westchester,United States,1
+1998,Essex,United States,Ethekwini,South Africa,1
+1998,Essex,United States,Fairfield,United States,1
+1998,Essex,United States,Hall,United States,1
+1998,Essex,United States,Hudson,United States,1
+1998,Essex,United States,Hunterdon,United States,1
+1998,Essex,United States,Istanbul,Turkey,3
+1998,Essex,United States,Los Angeles,United States,1
+1998,Essex,United States,Mercer,United States,1
+1998,Essex,United States,Middlesex,United States,4
+1998,Essex,United States,Monmouth,United States,1
+1998,Essex,United States,Morris,United States,1
+1998,Essex,United States,Mumbai,India,2
+1998,Essex,United States,New Castle,United States,3
+1998,Essex,United States,Orange,United States,2
+1998,Essex,United States,Santa Clara,United States,1
+1998,Essex,United States,Se,Brazil,2
+1998,Essex,United States,Shanghai,China,1
+1998,Essex,United States,Ward,United States,1
+1998,Essex,United States,Westchester,United States,1
+1998,Ethekwini,South Africa,Mercer,United States,1
+1998,Ethekwini,South Africa,Middlesex,United States,2
+1998,Ethekwini,South Africa,Monmouth,United States,2
+1998,Ethekwini,South Africa,Nkomazi,South Africa,1
+1998,Ethekwini,South Africa,Winnipeg,Canada,1
+1998,Ettlingen,Germany,Inzlingen,Germany,1
+1998,Ettlingen,Germany,Lahr/Schwarzwald,Germany,1
+1998,Ettlingen,Germany,Ludwigsburg,Germany,1
+1998,Eğil,Turkey,Paris,France,4
+1998,Fairfax,United States,Montgomery,United States,14
+1998,Fairfax,United States,Mylapore Tiruvallikk,India,2
+1998,Fairfax,United States,New York,United States,2
+1998,Fairfax,United States,Santa Clara,United States,2
+1998,Fairfax,United States,Steuben,United States,2
+1998,Fairfax,United States,Union,United States,2
+1998,Fairfax,United States,Washington,United States,2
+1998,Fairfield,United States,Hall,United States,1
+1998,Fairfield,United States,Orange,United States,1
+1998,Fairfield,United States,Se,Brazil,1
+1998,Fairfield,United States,São José dos Campos,Brazil,1
+1998,Fairfield,United States,Ward,United States,1
+1998,Fairfield,United States,Westchester,United States,1
+1998,Faridabad,India,Gurgaon,India,1
+1998,Faridabad,India,Pune,India,50
+1998,Florence,United States,Gebze,Turkey,1
+1998,Florence,United States,Philadelphia,United States,1
+1998,Fort Tondiarpet,India,King,United States,6
+1998,Foshan,China,Suffolk,United States,2
+1998,Frankfurt am Main,Germany,Hacılar,Turkey,2
+1998,Frankfurt am Main,Germany,Kelkheim (Taunus),Germany,2
+1998,Frankfurt am Main,Germany,Kriftel,Germany,2
+1998,Frankfurt am Main,Germany,Köln,Germany,2
+1998,Franklin,United States,Harris,United States,1
+1998,Franklin,United States,Multnomah,United States,1
+1998,Franklin,United States,Mumbai,India,2
+1998,Franklin,United States,Union,United States,1
+1998,Fulton,United States,Nkonkobe,South Africa,1
+1998,Fulton,United States,San Diego,United States,1
+1998,Fuzhou,China,New Haven,United States,1
+1998,Gebze,Turkey,Philadelphia,United States,1
+1998,Geesthacht,Germany,Hamburg,Germany,3
+1998,Geesthacht,Germany,Lauenburg/Elbe,Germany,2
+1998,Geesthacht,Germany,Vila Isabel,Brazil,2
+1998,Ghaziabad,India,Gurgaon,India,1
+1998,Goheung,South Korea,Seoul,South Korea,2
+1998,Gronau (Westf.),Germany,Saúde,Brazil,1
+1998,Gronau (Westf.),Germany,Schöppingen,Germany,1
+1998,Guadalajara,Mexico,Shelby,United States,1
+1998,Guadalajara,Mexico,Zapopan,Mexico,15
+1998,Guangzhou,China,Hamilton,United States,3
+1998,Guangzhou,China,Larimer,United States,1
+1998,Guangzhou,China,Montgomery,United States,1
+1998,Guangzhou,China,Natrona,United States,1
+1998,Guangzhou,China,Pike,United States,1
+1998,Guangzhou,China,Santa Clara,United States,1
+1998,Guangzhou,China,Wenzhou,China,1
+1998,Guaratinguetá,Brazil,Lenggries,Germany,1
+1998,Guaratinguetá,Brazil,Ludwigshafen am Rhein,Germany,1
+1998,Guaratinguetá,Brazil,Mannheim,Germany,3
+1998,Guaratinguetá,Brazil,Neustadt an der Weinstraße,Germany,3
+1998,Guaratinguetá,Brazil,Weinheim,Germany,1
+1998,Guaratinguetá,Brazil,Willich,Germany,1
+1998,Guarulhos,Brazil,Monroe,United States,1
+1998,Guarulhos,Brazil,Saint Louis,United States,1
+1998,Guarulhos,Brazil,San Diego,United States,1
+1998,Guilford,United States,Shanghai,China,1
+1998,Gurgaon,India,Lucknow,India,1
+1998,Gurgaon,India,Thanesar,India,2
+1998,Haacht,Belgium,Huitzilac,Mexico,1
+1998,Haacht,Belgium,Leuven,Belgium,1
+1998,Haacht,Belgium,Scherpenheuvel-Zichem,Belgium,1
+1998,Hacılar,Turkey,Kelkheim (Taunus),Germany,2
+1998,Hacılar,Turkey,Kriftel,Germany,2
+1998,Hacılar,Turkey,Köln,Germany,2
+1998,Hall,United States,Orange,United States,1
+1998,Hall,United States,Se,Brazil,1
+1998,Hall,United States,Ward,United States,1
+1998,Hall,United States,Westchester,United States,1
+1998,Hamburg,Germany,Knysna,South Africa,1
+1998,Hamburg,Germany,Lauenburg/Elbe,Germany,1
+1998,Hamburg,Germany,Marburg,Germany,1
+1998,Hamburg,Germany,Metsimaholo,South Africa,1
+1998,Hamburg,Germany,New Haven,United States,5
+1998,Hamburg,Germany,Summit,United States,5
+1998,Hamburg,Germany,Taubaté,Brazil,1
+1998,Hamburg,Germany,Vila Isabel,Brazil,1
+1998,Hamilton,United States,Kenton,United States,1
+1998,Hamilton,United States,Montgomery,United States,3
+1998,Hamilton,United States,Se,Brazil,2
+1998,Hampden,United States,Hartford,United States,1
+1998,Hangzhou,China,Santa Clara,United States,6
+1998,Harris,United States,Monroe,United States,1
+1998,Harris,United States,Multnomah,United States,1
+1998,Harris,United States,Mumbai,India,2
+1998,Harris,United States,Union,United States,1
+1998,Hartford,United States,Litchfield,United States,2
+1998,Hartford,United States,Mumbai,India,2
+1998,Hartford,United States,Sullivan,United States,2
+1998,Hawaii,United States,Nanjing,China,1
+1998,Hawaii,United States,Pinellas,United States,1
+1998,Heiligenhaus,Germany,Lehigh,United States,1
+1998,Heiligenhaus,Germany,London,United Kingdom,1
+1998,Heiligenhaus,Germany,Wycombe,United Kingdom,1
+1998,Hilden,Germany,Kankakee,United States,1
+1998,Hilden,Germany,Polk,United States,1
+1998,Hilden,Germany,Se,Brazil,3
+1998,Hingoli,India,Stockholm,Sweden,2
+1998,Hingoli,India,Sundsvall,Sweden,1
+1998,Hingoli,India,Umeå,Sweden,2
+1998,Hofheim am Taunus,Germany,Hyderabad,India,1
+1998,Hofheim am Taunus,Germany,Mumbai,India,5
+1998,Hofheim am Taunus,Germany,Thane,India,2
+1998,Hofheim am Taunus,Germany,Wiesbaden,Germany,1
+1998,Honolulu,United States,Marion,United States,8
+1998,Honolulu,United States,Monterey,United States,2
+1998,Hudson,United States,Morris,United States,1
+1998,Huitzilac,Mexico,Leuven,Belgium,1
+1998,Huitzilac,Mexico,Scherpenheuvel-Zichem,Belgium,1
+1998,Hunterdon,United States,Los Angeles,United States,1
+1998,Hunterdon,United States,Mercer,United States,1
+1998,Hunterdon,United States,Middlesex,United States,1
+1998,Hunterdon,United States,Se,Brazil,1
+1998,Hyderabad,India,Montgomery,United States,3
+1998,Hyderabad,India,Mumbai,India,5
+1998,Hyderabad,India,Norfolk,United States,3
+1998,Hyderabad,India,Santa Clara,United States,2
+1998,Hyderabad,India,Thane,India,2
+1998,Hyderabad,India,Vinukonda,India,3
+1998,Hyderabad,India,Westchester,United States,2
+1998,Hyderabad,India,Wiesbaden,Germany,1
+1998,Iasi,Romania,Jerusalem,Israel,4
+1998,Ingham,United States,Zhoukou,China,1
+1998,Inzlingen,Germany,Lahr/Schwarzwald,Germany,1
+1998,Inzlingen,Germany,Ludwigsburg,Germany,1
+1998,Iraja,Brazil,Tijuca,Brazil,1
+1998,Istanbul,Turkey,Mainz,Germany,1
+1998,Istanbul,Turkey,New Castle,United States,1
+1998,Istanbul,Turkey,Norfolk,United States,1
+1998,Istanbul,Turkey,Philadelphia,United States,3
+1998,Istanbul,Turkey,San Mateo,United States,1
+1998,Istanbul,Turkey,Santa Clara,United States,1
+1998,Jacareí,Brazil,São José dos Campos,Brazil,4
+1998,Jardim Paulista,Brazil,Lagoa,Brazil,1
+1998,Jardim Paulista,Brazil,Pfungstadt,Germany,1
+1998,Jardim Paulista,Brazil,Reinheim,Germany,1
+1998,Jefferson,United States,Livingston,United States,1
+1998,Jefferson,United States,Nkonkobe,South Africa,1
+1998,Jefferson,United States,Oakland,United States,1
+1998,Jefferson,United States,Ouachita,United States,1
+1998,Jefferson,United States,Wayne,United States,3
+1998,Jhansi,India,Lyngby-Taarbæk,Denmark,1
+1998,Jindo,South Korea,Seoul,South Korea,1
+1998,Jindo,South Korea,Ulsan,China,1
+1998,Jingmen,China,Kunming,China,1
+1998,Jingmen,China,Vancouver,Canada,1
+1998,Jinhua,China,Shanghai,China,1
+1998,Johnson,United States,Vinhedo,Brazil,1
+1998,Joinville,Brazil,Se,Brazil,1
+1998,Kankakee,United States,Polk,United States,1
+1998,Kankakee,United States,Se,Brazil,3
+1998,Karlsruhe,Germany,Köln,Germany,6
+1998,Karlsruhe,Germany,Nicolás Romero,Mexico,3
+1998,Karlsruhe,Germany,Odenthal,Germany,3
+1998,Karlsruhe,Germany,Oftersheim,Germany,2
+1998,Kelkheim (Taunus),Germany,Kriftel,Germany,2
+1998,Kelkheim (Taunus),Germany,Köln,Germany,2
+1998,Kenton,United States,Se,Brazil,2
+1998,King,United States,Leizhou,China,2
+1998,King,United States,Middlesex,United States,4
+1998,King,United States,Nanjing,China,1
+1998,King,United States,Norfolk,United States,1
+1998,King,United States,Pocahontas,United States,10
+1998,King,United States,Santa Clara,United States,2
+1998,King,United States,Snohomish,United States,10
+1998,King,United States,Stuttgart,Germany,1
+1998,King,United States,Suffolk,United States,2
+1998,Kingston,Canada,Nkonkobe,South Africa,1
+1998,Kingston,Canada,Toronto,Canada,1
+1998,Knysna,South Africa,Metsimaholo,South Africa,1
+1998,Korntal-Münchingen,Germany,Remseck am Neckar,Germany,1
+1998,Korntal-Münchingen,Germany,Stuttgart,Germany,1
+1998,Korntal-Münchingen,Germany,Tamm,Germany,1
+1998,Kriftel,Germany,Köln,Germany,2
+1998,Kunming,China,Vancouver,Canada,2
+1998,Köln,Germany,Langenfeld (Rhld.),Germany,4
+1998,Köln,Germany,Nicolás Romero,Mexico,6
+1998,Köln,Germany,Odenthal,Germany,6
+1998,Köln,Germany,Oftersheim,Germany,4
+1998,Köln,Germany,Vinhedo,Brazil,2
+1998,Lagoa,Brazil,Pfungstadt,Germany,1
+1998,Lagoa,Brazil,Reinheim,Germany,1
+1998,Lahr/Schwarzwald,Germany,Ludwigsburg,Germany,1
+1998,Langenfeld (Rhld.),Germany,Leverkusen,Germany,10
+1998,Langenfeld (Rhld.),Germany,Lörrach,Germany,3
+1998,Langenfeld (Rhld.),Germany,Monheim am Rhein,Germany,19
+1998,Langenfeld (Rhld.),Germany,Norfolk,United States,1
+1998,Langenfeld (Rhld.),Germany,Oyama,Japan,10
+1998,Langenfeld (Rhld.),Germany,Selters (Westerwald),Germany,19
+1998,Langenfeld (Rhld.),Germany,Shimotsuke,Japan,9
+1998,Langenfeld (Rhld.),Germany,Vinhedo,Brazil,28
+1998,Langerwehe,Germany,San Pedro Garza García,Mexico,1
+1998,Larimer,United States,Natrona,United States,1
+1998,Lauenburg/Elbe,Germany,Vila Isabel,Brazil,1
+1998,Le Chesnay,France,Shanghai,China,4
+1998,Lehigh,United States,London,United Kingdom,1
+1998,Lehigh,United States,Norfolk,United States,1
+1998,Lehigh,United States,Wycombe,United Kingdom,1
+1998,Lenggries,Germany,Mannheim,Germany,1
+1998,Lenggries,Germany,Neustadt an der Weinstraße,Germany,2
+1998,Lenggries,Germany,Weinheim,Germany,1
+1998,Lenggries,Germany,Willich,Germany,1
+1998,Leuven,Belgium,Scherpenheuvel-Zichem,Belgium,1
+1998,Leverkusen,Germany,Lörrach,Germany,6
+1998,Leverkusen,Germany,Monheim am Rhein,Germany,6
+1998,Leverkusen,Germany,Norfolk,United States,1
+1998,Leverkusen,Germany,Oyama,Japan,2
+1998,Leverkusen,Germany,Selters (Westerwald),Germany,2
+1998,Leverkusen,Germany,Shimotsuke,Japan,1
+1998,Leverkusen,Germany,Vinhedo,Brazil,14
+1998,León,Mexico,Middlesex,United States,3
+1998,Lhasa,China,Los Angeles,United States,1
+1998,Linn,United States,Mumbai,India,2
+1998,Linn,United States,Washington,United States,2
+1998,Litchfield,United States,Mumbai,India,1
+1998,Litchfield,United States,Sullivan,United States,1
+1998,Livingston,United States,Nkonkobe,South Africa,1
+1998,Livingston,United States,Oakland,United States,1
+1998,Livingston,United States,Ouachita,United States,1
+1998,Livingston,United States,Wayne,United States,3
+1998,London,United Kingdom,Wycombe,United Kingdom,1
+1998,Longueil,Canada,Montréal,Canada,5
+1998,Longueil,Canada,Verdun,Canada,1
+1998,Los Angeles,United States,Mercer,United States,1
+1998,Los Angeles,United States,Middlesex,United States,1
+1998,Los Angeles,United States,Nkonkobe,South Africa,1
+1998,Los Angeles,United States,Northampton,United States,1
+1998,Los Angeles,United States,Oakland,United States,1
+1998,Los Angeles,United States,Orange,United States,4
+1998,Los Angeles,United States,Placer,United States,1
+1998,Los Angeles,United States,Pune,India,2
+1998,Los Angeles,United States,Se,Brazil,1
+1998,Los Angeles,United States,Tijuana,Mexico,4
+1998,Los Angeles,United States,Whatcom,United States,1
+1998,Lucknow,India,Mohanlalganj,India,3
+1998,Ludwigshafen am Rhein,Germany,Mannheim,Germany,1
+1998,Lörrach,Germany,Vinhedo,Brazil,3
+1998,Macomb,United States,Monmouth,United States,1
+1998,Macomb,United States,Nkonkobe,South Africa,3
+1998,Macomb,United States,Oakland,United States,3
+1998,Mannheim,Germany,Neustadt an der Weinstraße,Germany,2
+1998,Mannheim,Germany,Weinheim,Germany,1
+1998,Mannheim,Germany,Willich,Germany,1
+1998,Marburg,Germany,Taubaté,Brazil,1
+1998,Marion,United States,Monterey,United States,16
+1998,Markgröningen,Germany,Tamm,Germany,1
+1998,Martinsville,United States,Middlesex,United States,1
+1998,Martinsville,United States,New York,United States,1
+1998,Martinsville,United States,Santiago,Chile,1
+1998,Martinsville,United States,Union,United States,1
+1998,Matriz,Brazil,Montréal,Canada,1
+1998,Matriz,Brazil,Pointe-Claire,Canada,1
+1998,Matriz,Brazil,Shanghai,China,1
+1998,McHenry,United States,Muskegon,United States,2
+1998,McHenry,United States,Querétaro,Mexico,2
+1998,Mercer,United States,Middlesex,United States,2
+1998,Mercer,United States,Monmouth,United States,1
+1998,Mercer,United States,Rensselaer,United States,2
+1998,Mercer,United States,Se,Brazil,2
+1998,Mercer,United States,Warren,United States,1
+1998,Mercer,United States,Winnipeg,Canada,1
+1998,Miami-Dade,United States,Shanghai,China,1
+1998,Middlesex,United States,Monmouth,United States,5
+1998,Middlesex,United States,Mumbai,India,1
+1998,Middlesex,United States,Nanjing,China,5
+1998,Middlesex,United States,New York,United States,1
+1998,Middlesex,United States,Norfolk,United States,7
+1998,Middlesex,United States,Philadelphia,United States,1
+1998,Middlesex,United States,San Benito,United States,1
+1998,Middlesex,United States,San Mateo,United States,1
+1998,Middlesex,United States,Santa Clara,United States,4
+1998,Middlesex,United States,Santa Cruz,United States,1
+1998,Middlesex,United States,Santiago,Chile,1
+1998,Middlesex,United States,Se,Brazil,1
+1998,Middlesex,United States,Seneca,United States,1
+1998,Middlesex,United States,Shanghai,China,1
+1998,Middlesex,United States,Shenyang Shì,China,1
+1998,Middlesex,United States,Stuttgart,Germany,4
+1998,Middlesex,United States,Suffolk,United States,8
+1998,Middlesex,United States,Thane,India,2
+1998,Middlesex,United States,Union,United States,1
+1998,Middlesex,United States,Winnipeg,Canada,1
+1998,Middlesex,United States,Worcester,United States,1
+1998,Monheim am Rhein,Germany,Norfolk,United States,2
+1998,Monheim am Rhein,Germany,Oyama,Japan,13
+1998,Monheim am Rhein,Germany,Selters (Westerwald),Germany,11
+1998,Monheim am Rhein,Germany,Shimotsuke,Japan,11
+1998,Monheim am Rhein,Germany,Vinhedo,Brazil,15
+1998,Monmouth,United States,Nkonkobe,South Africa,1
+1998,Monmouth,United States,Oakland,United States,1
+1998,Monmouth,United States,Winnipeg,Canada,1
+1998,Monroe,United States,Saint Louis,United States,1
+1998,Monroe,United States,San Diego,United States,1
+1998,Monterrey,Mexico,Saltillo,Mexico,4
+1998,Monterrey,Mexico,San Pedro Garza García,Mexico,4
+1998,Monterrey,Mexico,Santa Catarina,Mexico,3
+1998,Monterrey,Mexico,Santiago,Mexico,3
+1998,Monterrey,Mexico,Seminole,United States,20
+1998,Monterrey,Mexico,Tarrant,United States,3
+1998,Monterrey,Mexico,Wake,United States,11
+1998,Montgomery,United States,Santa Clara,United States,7
+1998,Montgomery,United States,Shanghai,China,4
+1998,Montgomery,United States,Shenyang,China,6
+1998,Montgomery,United States,Steuben,United States,7
+1998,Montgomery,United States,Washington,United States,7
+1998,Montréal,Canada,Nadadores,Mexico,1
+1998,Montréal,Canada,Pointe-Claire,Canada,1
+1998,Montréal,Canada,Shanghai,China,1
+1998,Montréal,Canada,Verdun,Canada,5
+1998,Multnomah,United States,Mumbai,India,2
+1998,Multnomah,United States,Ramsey,United States,1
+1998,Multnomah,United States,Union,United States,1
+1998,Mumbai,India,Pune,India,1
+1998,Mumbai,India,Santa Clara,United States,5
+1998,Mumbai,India,Sullivan,United States,1
+1998,Mumbai,India,Thane,India,31
+1998,Mumbai,India,Travis,United States,2
+1998,Mumbai,India,Union,United States,2
+1998,Mumbai,India,Wake,United States,10
+1998,Mumbai,India,Washington,United States,1
+1998,Mumbai,India,Wiesbaden,Germany,5
+1998,Muskegon,United States,Querétaro,Mexico,4
+1998,Mysore,India,Nanjangud,India,3
+1998,Nanjing,China,Norfolk,United States,4
+1998,Nanjing,China,Pinellas,United States,1
+1998,Nanjing,China,San Benito,United States,1
+1998,Nanjing,China,Santa Clara,United States,1
+1998,Nanjing,China,Santa Cruz,United States,1
+1998,Nanjing,China,Seneca,United States,1
+1998,Nanjing,China,Stuttgart,Germany,1
+1998,Nanjing,China,Suffolk,United States,2
+1998,Nanjing,China,Worcester,United States,1
+1998,Nantong,China,New Haven,United States,2
+1998,Nashik,India,Pune,India,2
+1998,Neustadt an der Weinstraße,Germany,Weinheim,Germany,2
+1998,Neustadt an der Weinstraße,Germany,Willich,Germany,2
+1998,New Haven,United States,Summit,United States,5
+1998,New York,United States,Santiago,Chile,1
+1998,New York,United States,Union,United States,3
+1998,Nezahualcóyotl,Mexico,Tultitlán,Mexico,1
+1998,Nicolás Romero,Mexico,Odenthal,Germany,3
+1998,Nicolás Romero,Mexico,Oftersheim,Germany,2
+1998,Nicolás Romero,Mexico,San Agustín Tlaxiaca,Mexico,2
+1998,Nkonkobe,South Africa,Oakland,United States,7
+1998,Nkonkobe,South Africa,Ouachita,United States,1
+1998,Nkonkobe,South Africa,Placer,United States,1
+1998,Nkonkobe,South Africa,San Diego,United States,1
+1998,Nkonkobe,South Africa,Toronto,Canada,1
+1998,Nkonkobe,South Africa,Washtenaw,United States,1
+1998,Nkonkobe,South Africa,Wayne,United States,3
+1998,Nkonkobe,South Africa,West Hants,Canada,2
+1998,Nkonkobe,South Africa,Whatcom,United States,1
+1998,Nkonkobe,South Africa,Worcester,United States,1
+1998,Nkonkobe,South Africa,Wuhan,China,1
+1998,Norfolk,United States,Oyama,Japan,2
+1998,Norfolk,United States,San Benito,United States,3
+1998,Norfolk,United States,San Mateo,United States,1
+1998,Norfolk,United States,Santa Clara,United States,3
+1998,Norfolk,United States,Santa Cruz,United States,3
+1998,Norfolk,United States,Selters (Westerwald),Germany,1
+1998,Norfolk,United States,Seneca,United States,3
+1998,Norfolk,United States,Shimotsuke,Japan,1
+1998,Norfolk,United States,Stuttgart,Germany,1
+1998,Norfolk,United States,Suffolk,United States,2
+1998,Norfolk,United States,Vinhedo,Brazil,1
+1998,Norfolk,United States,Vinukonda,India,1
+1998,Norfolk,United States,Worcester,United States,3
+1998,Northampton,United States,Pune,India,2
+1998,Oakland,United States,Ouachita,United States,1
+1998,Oakland,United States,Placer,United States,1
+1998,Oakland,United States,Shanghai,China,1
+1998,Oakland,United States,Washtenaw,United States,1
+1998,Oakland,United States,Wayne,United States,5
+1998,Oakland,United States,Whatcom,United States,1
+1998,Oberding,Germany,Stuttgart,Germany,2
+1998,Odenthal,Germany,Oftersheim,Germany,2
+1998,Okazaki,Japan,Tijuana,Mexico,1
+1998,Orange,United States,Se,Brazil,1
+1998,Orange,United States,Tijuana,Mexico,4
+1998,Orange,United States,Ward,United States,1
+1998,Orange,United States,Westchester,United States,1
+1998,Ouachita,United States,Wayne,United States,3
+1998,Oxford,United Kingdom,Turaiyur,India,1
+1998,Oyama,Japan,Selters (Westerwald),Germany,7
+1998,Oyama,Japan,Shimotsuke,Japan,7
+1998,Oyama,Japan,Vinhedo,Brazil,7
+1998,Pfungstadt,Germany,Reinheim,Germany,1
+1998,Philadelphia,United States,Santa Clara,United States,1
+1998,Philadelphia,United States,Shanghai,China,1
+1998,Placer,United States,Whatcom,United States,1
+1998,Pocahontas,United States,Snohomish,United States,2
+1998,Pohang,South Korea,Seoul,South Korea,1
+1998,Pohang,South Korea,Ulsan,China,1
+1998,Pointe-Claire,Canada,Shanghai,China,1
+1998,Polk,United States,Se,Brazil,3
+1998,Portao,Brazil,Santa Felicidade,Brazil,6
+1998,Posey,United States,Pune,India,8
+1998,Posey,United States,Schenectady,United States,4
+1998,Pune,India,San Francisco,United States,2
+1998,Pune,India,Santa Clara,United States,7
+1998,Pune,India,Sasvad,India,3
+1998,Pune,India,Schenectady,United States,12
+1998,Remseck am Neckar,Germany,Stuttgart,Germany,1
+1998,Remseck am Neckar,Germany,Tamm,Germany,1
+1998,Rensselaer,United States,Se,Brazil,2
+1998,Rensselaer,United States,Warren,United States,2
+1998,Richmond,United States,Rosales,Mexico,1
+1998,Richmond,United States,Se,Brazil,2
+1998,Richmond,United States,Wayne,United States,1
+1998,Rosales,Mexico,Wayne,United States,1
+1998,Saint Louis,United States,San Diego,United States,1
+1998,San Benito,United States,Santa Clara,United States,1
+1998,San Benito,United States,Santa Cruz,United States,1
+1998,San Benito,United States,Seneca,United States,1
+1998,San Benito,United States,Worcester,United States,1
+1998,San Diego,United States,Se,Brazil,1
+1998,San Diego,United States,Tijuana,Mexico,1
+1998,San Francisco,United States,Santa Clara,United States,8
+1998,San Mateo,United States,Santa Clara,United States,2
+1998,San Pedro Garza García,Mexico,Summit,United States,1
+1998,Santa Catarina,Mexico,Santiago,Mexico,1
+1998,Santa Clara,United States,Santa Cruz,United States,1
+1998,Santa Clara,United States,Scott,United States,1
+1998,Santa Clara,United States,Seneca,United States,1
+1998,Santa Clara,United States,Shanghai,China,2
+1998,Santa Clara,United States,Steuben,United States,1
+1998,Santa Clara,United States,Tompkins,United States,1
+1998,Santa Clara,United States,Travis,United States,4
+1998,Santa Clara,United States,Varanasi,India,2
+1998,Santa Clara,United States,Wake,United States,4
+1998,Santa Clara,United States,Washington,United States,1
+1998,Santa Clara,United States,Wenzhou,China,1
+1998,Santa Clara,United States,Westchester,United States,2
+1998,Santa Clara,United States,Worcester,United States,1
+1998,Santa Clara,United States,Xi'an,China,3
+1998,Santa Clara,United States,Zapopan,Mexico,1
+1998,Santa Cruz,United States,Seneca,United States,1
+1998,Santa Cruz,United States,Worcester,United States,1
+1998,Santa Rita do Sapucaí,Brazil,Turmalina,Brazil,1
+1998,Santiago,Chile,Union,United States,1
+1998,Sasvad,India,Schenectady,United States,6
+1998,Saúde,Brazil,Schöppingen,Germany,1
+1998,Scott,United States,Zapopan,Mexico,1
+1998,Se,Brazil,Tatuape,Brazil,1
+1998,Se,Brazil,Ward,United States,1
+1998,Se,Brazil,Warren,United States,1
+1998,Se,Brazil,Westchester,United States,1
+1998,Selters (Westerwald),Germany,Shimotsuke,Japan,6
+1998,Selters (Westerwald),Germany,Vinhedo,Brazil,12
+1998,Seminole,United States,Tarrant,United States,12
+1998,Seminole,United States,Wake,United States,44
+1998,Seneca,United States,Worcester,United States,1
+1998,Seoul,South Korea,Suwon,South Korea,1
+1998,Seoul,South Korea,Ulsan,China,2
+1998,Seoul,South Korea,Wonju,South Korea,1
+1998,Shanghai,China,Siping,China,1
+1998,Shanghai,China,Wayne,United States,2
+1998,Shimotsuke,Japan,Vinhedo,Brazil,6
+1998,Somerset,United States,Union,United States,1
+1998,Spiesen-Elversberg,Germany,Zacapu,Mexico,2
+1998,Steuben,United States,Washington,United States,1
+1998,Stockholm,Sweden,Umeå,Sweden,1
+1998,Stuttgart,Germany,Suffolk,United States,2
+1998,Stuttgart,Germany,Tamm,Germany,1
+1998,Suwon,South Korea,Wonju,South Korea,1
+1998,Sydney,Australia,Tolland,United States,1
+1998,Tarrant,United States,Wake,United States,7
+1998,Thane,India,Wiesbaden,Germany,2
+1998,Tokyo,Japan,Yokohama,Japan,18
+1998,Travis,United States,Wake,United States,11
+1998,Travis,United States,Williamson,United States,1
+1998,Valinhos,Brazil,Vlaardingen,Netherlands,4
+1998,Vitoria,Brazil,Vitoria-Gasteiz,Spain,1
+1998,Ward,United States,Westchester,United States,1
+1998,Weinheim,Germany,Willich,Germany,1
+1998,West Hants,Canada,Worcester,United States,1
+1998,Xinghua,China,York,United States,1

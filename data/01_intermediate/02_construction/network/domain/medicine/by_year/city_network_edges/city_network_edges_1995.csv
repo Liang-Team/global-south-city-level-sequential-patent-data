@@ -1,0 +1,117 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1995,Allahabad,IN,India,Delhi,IN,India,8
+1995,Atizapán de Zaragoza,MX,Mexico,London,GB,United Kingdom,3
+1995,Bad Homburg v.d. Höhe,DE,Germany,Belgaum,IN,India,1
+1995,Bad Homburg v.d. Höhe,DE,Germany,Königstein im Taunus,DE,Germany,1
+1995,Bad Homburg v.d. Höhe,DE,Germany,Mumbai,IN,India,4
+1995,Bad Homburg v.d. Höhe,DE,Germany,Sakoli,IN,India,1
+1995,Bangalore,IN,India,Middlesex,US,United States,4
+1995,Barao de Geraldo,BR,Brazil,Presidente Prudente,BR,Brazil,1
+1995,Barao de Geraldo,BR,Brazil,São José dos Campos,BR,Brazil,2
+1995,Beijing,CN,China,Hirakata,JP,Japan,3
+1995,Beijing,CN,China,Orange,US,United States,1
+1995,Beijing,CN,China,Sendai,JP,Japan,3
+1995,Beijing,CN,China,Suffolk,US,United States,4
+1995,Beijing,CN,China,Tokushima,JP,Japan,3
+1995,Beijing,CN,China,Tokyo,JP,Japan,3
+1995,Beijing,CN,China,Yokohama,JP,Japan,3
+1995,Belgaum,IN,India,Königstein im Taunus,DE,Germany,1
+1995,Belgaum,IN,India,Mumbai,IN,India,4
+1995,Belgaum,IN,India,Sakoli,IN,India,1
+1995,Berlin,DE,Germany,City of Cape Town,ZA,South Africa,1
+1995,Berlin,DE,Germany,Cuernavaca,MX,Mexico,4
+1995,Berlin,DE,Germany,Villa de Ramos,MX,Mexico,7
+1995,Bombay,IN,India,Mumbai,IN,India,1
+1995,Bombay,IN,India,Mylapore Tiruvallikk,IN,India,4
+1995,Bombay,IN,India,Thane,IN,India,1
+1995,Brussel,BE,Belgium,Chilpancingo de los Bravo,MX,Mexico,2
+1995,Brussel,BE,Belgium,Destelbergen,BE,Belgium,4
+1995,Brussel,BE,Belgium,Gent,BE,Belgium,8
+1995,Brussel,BE,Belgium,Iguala de la Independencia,MX,Mexico,2
+1995,Brussel,BE,Belgium,Zemst,BE,Belgium,4
+1995,Bucks,US,United States,Delhi,IN,India,1
+1995,Bucks,US,United States,Fairfield,US,United States,1
+1995,Bucks,US,United States,Mercer,US,United States,1
+1995,Bucks,US,United States,Monmouth,US,United States,1
+1995,Campinas,BR,Brazil,Se,BR,Brazil,4
+1995,Centro-Sul,BR,Brazil,Montgomery,US,United States,2
+1995,Chilpancingo de los Bravo,MX,Mexico,Destelbergen,BE,Belgium,1
+1995,Chilpancingo de los Bravo,MX,Mexico,Gent,BE,Belgium,2
+1995,Chilpancingo de los Bravo,MX,Mexico,Zemst,BE,Belgium,1
+1995,City of Cape Town,ZA,South Africa,City of Johannesburg,ZA,South Africa,3
+1995,City of Cape Town,ZA,South Africa,Göttingen,DE,Germany,1
+1995,City of Cape Town,ZA,South Africa,Norfolk,US,United States,2
+1995,City of Cape Town,ZA,South Africa,Olivet,FR,France,1
+1995,City of Cape Town,ZA,South Africa,Quedlinburg,DE,Germany,1
+1995,City of Johannesburg,ZA,South Africa,King,US,United States,1
+1995,City of Johannesburg,ZA,South Africa,Pennington,US,United States,3
+1995,Clayton,US,United States,Cuernavaca,MX,Mexico,1
+1995,Clayton,US,United States,New York,US,United States,1
+1995,Cuernavaca,MX,Mexico,Distrito Federal,MX,Mexico,1
+1995,Cuernavaca,MX,Mexico,Maule,FR,France,1
+1995,Cuernavaca,MX,Mexico,New York,US,United States,1
+1995,Cuernavaca,MX,Mexico,Paris,FR,France,2
+1995,Dadri,IN,India,Huddinge,SE,Sweden,1
+1995,Dadri,IN,India,Nässjö,SE,Sweden,1
+1995,Dadri,IN,India,Stockholm,SE,Sweden,1
+1995,Darmstadt,DE,Germany,Hofheim am Taunus,DE,Germany,1
+1995,Darmstadt,DE,Germany,Mumbai,IN,India,5
+1995,Darmstadt,DE,Germany,Niedernhausen,DE,Germany,1
+1995,Darmstadt,DE,Germany,Thane,IN,India,1
+1995,Delhi,IN,India,Fairfield,US,United States,1
+1995,Delhi,IN,India,Mercer,US,United States,1
+1995,Delhi,IN,India,Monmouth,US,United States,1
+1995,Destelbergen,BE,Belgium,Gent,BE,Belgium,4
+1995,Destelbergen,BE,Belgium,Iguala de la Independencia,MX,Mexico,1
+1995,Destelbergen,BE,Belgium,Zemst,BE,Belgium,2
+1995,Fairfield,US,United States,Mercer,US,United States,1
+1995,Fairfield,US,United States,Monmouth,US,United States,1
+1995,Fort Tondiarpet,IN,India,Montgomery,US,United States,4
+1995,Fort Tondiarpet,IN,India,Mumbai,IN,India,4
+1995,Gent,BE,Belgium,Iguala de la Independencia,MX,Mexico,2
+1995,Gent,BE,Belgium,Zemst,BE,Belgium,4
+1995,Göttingen,DE,Germany,Quedlinburg,DE,Germany,1
+1995,Hermosillo,MX,Mexico,Middlesex,US,United States,4
+1995,Hermosillo,MX,Mexico,Montgomery,US,United States,1
+1995,Hermosillo,MX,Mexico,Radford,US,United States,1
+1995,Hingoli,IN,India,Sandviken,SE,Sweden,6
+1995,Hingoli,IN,India,Umeå,SE,Sweden,6
+1995,Hirakata,JP,Japan,Sendai,JP,Japan,1
+1995,Hirakata,JP,Japan,Tokushima,JP,Japan,1
+1995,Hirakata,JP,Japan,Tokyo,JP,Japan,1
+1995,Hirakata,JP,Japan,Yokohama,JP,Japan,1
+1995,Hofheim am Taunus,DE,Germany,Mumbai,IN,India,5
+1995,Hofheim am Taunus,DE,Germany,Niedernhausen,DE,Germany,1
+1995,Hofheim am Taunus,DE,Germany,Thane,IN,India,1
+1995,Huddinge,SE,Sweden,Nässjö,SE,Sweden,1
+1995,Huddinge,SE,Sweden,Stockholm,SE,Sweden,1
+1995,Iguala de la Independencia,MX,Mexico,Zemst,BE,Belgium,1
+1995,Königstein im Taunus,DE,Germany,Mumbai,IN,India,4
+1995,Königstein im Taunus,DE,Germany,Sakoli,IN,India,1
+1995,Lagny-sur-Marne,FR,France,Shanghai,CN,China,1
+1995,Los Angeles,US,United States,Orange,US,United States,4
+1995,Los Angeles,US,United States,Tijuana,MX,Mexico,4
+1995,Maule,FR,France,Paris,FR,France,2
+1995,Mercer,US,United States,Monmouth,US,United States,1
+1995,Mexicali,MX,Mexico,Orange,US,United States,2
+1995,Middlesex,US,United States,Montgomery,US,United States,4
+1995,Middlesex,US,United States,Radford,US,United States,4
+1995,Montgomery,US,United States,Radford,US,United States,1
+1995,Mumbai,IN,India,Niedernhausen,DE,Germany,5
+1995,Mumbai,IN,India,Sakoli,IN,India,4
+1995,Mumbai,IN,India,Thane,IN,India,6
+1995,Niedernhausen,DE,Germany,Thane,IN,India,1
+1995,Nässjö,SE,Sweden,Stockholm,SE,Sweden,1
+1995,Orange,US,United States,Rockland,US,United States,2
+1995,Orange,US,United States,Shanghai,CN,China,2
+1995,Orange,US,United States,Tijuana,MX,Mexico,4
+1995,Presidente Prudente,BR,Brazil,São José dos Campos,BR,Brazil,2
+1995,Rockland,US,United States,Shanghai,CN,China,1
+1995,Sandviken,SE,Sweden,Umeå,SE,Sweden,1
+1995,Santiago,CL,Chile,Vina del Mar,CL,Chile,3
+1995,Sendai,JP,Japan,Tokushima,JP,Japan,1
+1995,Sendai,JP,Japan,Tokyo,JP,Japan,1
+1995,Sendai,JP,Japan,Yokohama,JP,Japan,1
+1995,Tokushima,JP,Japan,Tokyo,JP,Japan,1
+1995,Tokushima,JP,Japan,Yokohama,JP,Japan,1
+1995,Tokyo,JP,Japan,Yokohama,JP,Japan,1

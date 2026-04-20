@@ -1,0 +1,436 @@
+year,city,country_code,country_name
+2008,Ahmadabad,IN,India
+2008,Alamance,US,United States
+2008,Alameda,US,United States
+2008,Albany,US,United States
+2008,Alfajayucan,MX,Mexico
+2008,Aligarh,IN,India
+2008,Alipur,IN,India
+2008,Alvorada,BR,Brazil
+2008,Ananindeua,BR,Brazil
+2008,Anqiu,CN,China
+2008,Antalya,TR,Turkey
+2008,Antibes,FR,France
+2008,Apodaca,MX,Mexico
+2008,Araxá,BR,Brazil
+2008,Arbon,CH,Switzerland
+2008,Arnsberg,DE,Germany
+2008,Aschaffenburg,DE,Germany
+2008,Aturiai,BR,Brazil
+2008,Aurangabad,IN,India
+2008,Baden,AT,Austria
+2008,Baden,CH,Switzerland
+2008,Bangalore,IN,India
+2008,Baotou,CN,China
+2008,Barao de Geraldo,BR,Brazil
+2008,Barddhaman,IN,India
+2008,Bareilly,IN,India
+2008,Barnstable,US,United States
+2008,Barra da Tijuca,BR,Brazil
+2008,Barueri,BR,Brazil
+2008,Beijing,CN,China
+2008,Bela Vista,BR,Brazil
+2008,Belém,BR,Brazil
+2008,Bergen,US,United States
+2008,Berlin,DE,Germany
+2008,Bhubaneshwar,IN,India
+2008,Bombay,IN,India
+2008,Bonn,DE,Germany
+2008,Boqueirão,BR,Brazil
+2008,Botafogo,BR,Brazil
+2008,Botany Bay,AU,Australia
+2008,Bozüyük,TR,Turkey
+2008,Braga (São Vítor),PT,Portugal
+2008,Bragança (Sé),PT,Portugal
+2008,Broward,US,United States
+2008,Bruchköbel,DE,Germany
+2008,Brusque,BR,Brazil
+2008,Bucks,US,United States
+2008,Budapesti,HU,Hungary
+2008,Burnaby,CA,Canada
+2008,Busan,KR,South Korea
+2008,Bussigny-près-Lausanne,CH,Switzerland
+2008,Butler,US,United States
+2008,Cachoeira Paulista,BR,Brazil
+2008,Cadereyta Jiménez,MX,Mexico
+2008,Cajuru do Sul,BR,Brazil
+2008,Cambridge,CA,Canada
+2008,Camden,US,United States
+2008,Campinas,BR,Brazil
+2008,Canoas,BR,Brazil
+2008,Cape May,US,United States
+2008,Celaya,MX,Mexico
+2008,Centro,BR,Brazil
+2008,Centro-Sul,BR,Brazil
+2008,Ceyrat,FR,France
+2008,Champaign,US,United States
+2008,Changchun,CN,China
+2008,Changsha,CN,China
+2008,Changzhou,CN,China
+2008,Chengdu,CN,China
+2008,Cheongwon,KR,South Korea
+2008,Chongqing,CN,China
+2008,Churchill,US,United States
+2008,Chuzhou,CN,China
+2008,City of Cape Town,ZA,South Africa
+2008,City of Johannesburg,ZA,South Africa
+2008,City of Tshwane,ZA,South Africa
+2008,Clackamas,US,United States
+2008,Cleveland,US,United States
+2008,Coacalco de Berriozábal,MX,Mexico
+2008,"Cochrane, Unorganized, North Part",CA,Canada
+2008,Coelho da Rocha,BR,Brazil
+2008,Coimbatore,IN,India
+2008,Collin,US,United States
+2008,Columbia,US,United States
+2008,Columbiana,US,United States
+2008,Contra Costa,US,United States
+2008,Cook,US,United States
+2008,Cosmópolis,BR,Brazil
+2008,Cuautlancingo,MX,Mexico
+2008,Cuyahoga,US,United States
+2008,Dadri,IN,India
+2008,Dafang,CN,China
+2008,Dakota,US,United States
+2008,Dalian,CN,China
+2008,Dallas,US,United States
+2008,Davidson,US,United States
+2008,DeKalb,US,United States
+2008,Dehra Dun,IN,India
+2008,Delaware,US,United States
+2008,Delhi,IN,India
+2008,Denkanikota,IN,India
+2008,Diekholzen,DE,Germany
+2008,Dindigul,IN,India
+2008,Distrito Federal,MX,Mexico
+2008,Dom Bosco,BR,Brazil
+2008,Dongguan,CN,China
+2008,Dongyang,CN,China
+2008,Dongying,CN,China
+2008,Dormagen,DE,Germany
+2008,Dortmund,DE,Germany
+2008,Drakenstein,ZA,South Africa
+2008,Dublin,IE,Ireland
+2008,Dupage,US,United States
+2008,Düsseldorf,DE,Germany
+2008,Egmore Nungabakkam,IN,India
+2008,Eindhoven,NL,Netherlands
+2008,Ekurhuleni,ZA,South Africa
+2008,Emfuleni,ZA,South Africa
+2008,Erie,US,United States
+2008,Erlangen,DE,Germany
+2008,Espoo,FI,Finland
+2008,Fairfax,US,United States
+2008,Fairfax City,US,United States
+2008,Fangchenggang,CN,China
+2008,Faridabad,IN,India
+2008,Feldkirchen-Westerham,DE,Germany
+2008,Fort Tondiarpet,IN,India
+2008,Foshan,CN,China
+2008,Franklin,US,United States
+2008,Freising,DE,Germany
+2008,Fu'an,CN,China
+2008,Fuquan,CN,China
+2008,Fushun,CN,China
+2008,Fuzhou,CN,China
+2008,Fürstenfeldbruck,DE,Germany
+2008,Gailingen am Hochrhein,DE,Germany
+2008,Gaoyou,CN,China
+2008,Gaya,IN,India
+2008,Gebze,TR,Turkey
+2008,Goioxim,BR,Brazil
+2008,Gongju,KR,South Korea
+2008,Governador Valadares,BR,Brazil
+2008,Graz,AT,Austria
+2008,Greenville,US,United States
+2008,Guangzhou,CN,China
+2008,Guarapuava,BR,Brazil
+2008,Guilin,CN,China
+2008,Gurgaon,IN,India
+2008,Gwinnett,US,United States
+2008,Göteborg,SE,Sweden
+2008,Hakuba,JP,Japan
+2008,Hamilton,US,United States
+2008,Hanau,DE,Germany
+2008,Hangzhou,CN,China
+2008,Harbin,CN,China
+2008,Hartford,US,United States
+2008,Hefei,CN,China
+2008,Heidelberg,DE,Germany
+2008,Herzogenaurach,DE,Germany
+2008,Heze,CN,China
+2008,Hillsborough,US,United States
+2008,Horgenzell,DE,Germany
+2008,Huaibei,CN,China
+2008,Huangshi,CN,China
+2008,Huixquilucan,MX,Mexico
+2008,Huizhou,CN,China
+2008,Huzhou,CN,China
+2008,Hyderabad,IN,India
+2008,Ilha do Governador,BR,Brazil
+2008,Ilhéus,BR,Brazil
+2008,Innsbruck,AT,Austria
+2008,Iraja,BR,Brazil
+2008,Istanbul,TR,Turkey
+2008,Ixtlahuaca,MX,Mexico
+2008,Ixtlán,MX,Mexico
+2008,Izumisano,JP,Japan
+2008,Jagarepagua,BR,Brazil
+2008,Jalna,IN,India
+2008,Jalpa de Méndez,MX,Mexico
+2008,James City,US,United States
+2008,Jiangmen,CN,China
+2008,Jiaxing,CN,China
+2008,Jinan,CN,China
+2008,Jingjiang,CN,China
+2008,Jinhua,CN,China
+2008,Joinville,BR,Brazil
+2008,Jundiá,BR,Brazil
+2008,Kane,US,United States
+2008,Karlstein a. Main,DE,Germany
+2008,Kauniainen,FI,Finland
+2008,Kiel,DE,Germany
+2008,Kildare,IE,Ireland
+2008,King,US,United States
+2008,Kings,US,United States
+2008,Krefeld,DE,Germany
+2008,Kunming,CN,China
+2008,Kunshan,CN,China
+2008,Köln,DE,Germany
+2008,Lagoa,BR,Brazil
+2008,Laiwu,CN,China
+2008,Laufen-Uhwiesen,CH,Switzerland
+2008,Leioa,ES,Spain
+2008,Leverkusen,DE,Germany
+2008,Lherm,FR,France
+2008,Lianyungang,CN,China
+2008,Liaocheng,CN,China
+2008,Linz,AT,Austria
+2008,Livingston,US,United States
+2008,London,GB,United Kingdom
+2008,Londrina,BR,Brazil
+2008,Longfang,CN,China
+2008,Lorena,BR,Brazil
+2008,Los Angeles,US,United States
+2008,Lu An,CN,China
+2008,Lucknow,IN,India
+2008,Macomb,US,United States
+2008,Madison,US,United States
+2008,Madrid,ES,Spain
+2008,Makana,ZA,South Africa
+2008,Mambalam Gundy,IN,India
+2008,Mangalore,IN,India
+2008,Maoming,CN,China
+2008,Maricopa,US,United States
+2008,Marion,US,United States
+2008,Marituba,BR,Brazil
+2008,Marmaris,TR,Turkey
+2008,McDonough,US,United States
+2008,Medellín,MX,Mexico
+2008,Mercer,US,United States
+2008,Mersin Merkezi,TR,Turkey
+2008,Middlesex,US,United States
+2008,Moema,BR,Brazil
+2008,Monmouth,US,United States
+2008,Monterrey,MX,Mexico
+2008,Montgomery,US,United States
+2008,Morris,US,United States
+2008,Multnomah,US,United States
+2008,Mumbai,IN,India
+2008,Mérida,MX,Mexico
+2008,Nagpur,IN,India
+2008,Nagykanizsai/Zalakaros,HU,Hungary
+2008,Namur,BE,Belgium
+2008,Nandura,IN,India
+2008,Nanjing,CN,China
+2008,Nelson Mandela Bay,ZA,South Africa
+2008,New Haven,US,United States
+2008,New London,US,United States
+2008,New York,US,United States
+2008,Nidderau,DE,Germany
+2008,Nijmegen,NL,Netherlands
+2008,Ningbo,CN,China
+2008,Ninghe,CN,China
+2008,Niterói,BR,Brazil
+2008,Nkonkobe,ZA,South Africa
+2008,Nordeste,BR,Brazil
+2008,Nordhorn,DE,Germany
+2008,Noroeste,BR,Brazil
+2008,Nürnberg,DE,Germany
+2008,Oakland,US,United States
+2008,Obertraubling,DE,Germany
+2008,Ocoyucan,MX,Mexico
+2008,Oeste,BR,Brazil
+2008,Orange,US,United States
+2008,Ozaukee,US,United States
+2008,Pampulha,BR,Brazil
+2008,Panipat,IN,India
+2008,Paris,FR,France
+2008,Passaic,US,United States
+2008,Payne,US,United States
+2008,Penha,BR,Brazil
+2008,Philadelphia,US,United States
+2008,Pinellas,US,United States
+2008,Pingxiang,CN,China
+2008,Pinheiros,BR,Brazil
+2008,Piracicaba,BR,Brazil
+2008,Plymouth,US,United States
+2008,Poços de Caldas,BR,Brazil
+2008,Prague,CZ,Czech Republic
+2008,Puducherry,IN,India
+2008,Puente Nacional,MX,Mexico
+2008,Pune,IN,India
+2008,Qingdao,CN,China
+2008,Qingyang,CN,China
+2008,Quanzhou,CN,China
+2008,Querétaro,MX,Mexico
+2008,Quinta,BR,Brazil
+2008,R.A. Leste,BR,Brazil
+2008,R.A. Sul,BR,Brazil
+2008,Ra 03,BR,Brazil
+2008,Ramos,BR,Brazil
+2008,Rewa,IN,India
+2008,Rice,US,United States
+2008,Richland,US,United States
+2008,Richmond,US,United States
+2008,Rimbach,DE,Germany
+2008,Rinconada,CL,Chile
+2008,Rio Grande,BR,Brazil
+2008,Rio Pequeno,BR,Brazil
+2008,Riverside,US,United States
+2008,Roanoke City,US,United States
+2008,Rotterdam,NL,Netherlands
+2008,Rpa 3,BR,Brazil
+2008,Sacramento,US,United States
+2008,Saint Charles,US,United States
+2008,Saint Clair,US,United States
+2008,Saint Joseph,US,United States
+2008,Saint Louis,US,United States
+2008,Saint Tammany,US,United States
+2008,Saint-Sulpice,CH,Switzerland
+2008,San Bernardino,US,United States
+2008,San Diego,US,United States
+2008,San Luis Potosí,MX,Mexico
+2008,San Mateo,US,United States
+2008,San Pedro Garza García,MX,Mexico
+2008,Sanming,CN,China
+2008,Santa Clara,US,United States
+2008,Santiago,CL,Chile
+2008,Sapanca,TR,Turkey
+2008,Saratoga,US,United States
+2008,Schenectady,US,United States
+2008,Se,BR,Brazil
+2008,Seongnam,KR,South Korea
+2008,Seoul,KR,South Korea
+2008,Shanghai,CN,China
+2008,Shenyang,CN,China
+2008,Shenzhen,CN,China
+2008,Shijiazhuang,CN,China
+2008,Sindelfingen,DE,Germany
+2008,Sinzing,DE,Germany
+2008,Sollentuna,SE,Sweden
+2008,Solna,SE,Sweden
+2008,Sonoma,US,United States
+2008,Southend-on-Sea,GB,United Kingdom
+2008,Spelthorne,GB,United Kingdom
+2008,Speyer,DE,Germany
+2008,St. Ingbert,DE,Germany
+2008,Stockholm,SE,Sweden
+2008,Strafford,US,United States
+2008,Stuttgart,DE,Germany
+2008,Suffolk,US,United States
+2008,Suqian,CN,China
+2008,Suwon,KR,South Korea
+2008,Suzhou,CN,China
+2008,Szentes,HU,Hungary
+2008,São Bernardo do Campo,BR,Brazil
+2008,São José do Rio Preto,BR,Brazil
+2008,São José dos Campos,BR,Brazil
+2008,São Lucas,BR,Brazil
+2008,Tai An,CN,China
+2008,Tai'an,CN,China
+2008,Takasago,JP,Japan
+2008,Talcahuano,CL,Chile
+2008,Tampico,MX,Mexico
+2008,Taufkirchen,DE,Germany
+2008,Tavagnacco,IT,Italy
+2008,Tepic,MX,Mexico
+2008,Tepotzotlán,MX,Mexico
+2008,Thane,IN,India
+2008,Tianjin,CN,China
+2008,Tiefenbach,DE,Germany
+2008,Tieling,CN,China
+2008,Tijuana,MX,Mexico
+2008,Tijuca,BR,Brazil
+2008,Tiruchchirappalli,IN,India
+2008,Tokyo,JP,Japan
+2008,Toronto,CA,Canada
+2008,Toulouse,FR,France
+2008,Travis,US,United States
+2008,Trichur,IN,India
+2008,Trivandrum,IN,India
+2008,Três Rios,BR,Brazil
+2008,Tultitlán,MX,Mexico
+2008,Turaiyur,IN,India
+2008,Turgi,CH,Switzerland
+2008,Tuxtla Gutiérrez,MX,Mexico
+2008,Téti,HU,Hungary
+2008,Törökszentmiklós,HU,Hungary
+2008,Uberlândia,BR,Brazil
+2008,Ulsan,CN,China
+2008,Ulster,US,United States
+2008,Unidade Territorial I,BR,Brazil
+2008,Unincorporated Australian Capital Territory,AU,Australia
+2008,Vaihingen an der Enz,DE,Germany
+2008,Valinhos,BR,Brazil
+2008,Vejle,DK,Denmark
+2008,Ventura,US,United States
+2008,Veresegyház,HU,Hungary
+2008,Vespasiano,BR,Brazil
+2008,Videira,BR,Brazil
+2008,Vila Andrade,BR,Brazil
+2008,Vila Mariana,BR,Brazil
+2008,Vila Nery,BR,Brazil
+2008,Vila Velha,BR,Brazil
+2008,Vinukonda,IN,India
+2008,Voulaines-les-Templiers,FR,France
+2008,Västerås,SE,Sweden
+2008,Wake,US,United States
+2008,Walldorf,DE,Germany
+2008,Washington,US,United States
+2008,Washtenaw,US,United States
+2008,Waukesha,US,United States
+2008,Wayne,US,United States
+2008,Weihai,CN,China
+2008,Weinheim,DE,Germany
+2008,Westchester,US,United States
+2008,Winterthur,CH,Switzerland
+2008,Wuhan,CN,China
+2008,Wuhu,CN,China
+2008,Wuxi,CN,China
+2008,Xalpan,MX,Mexico
+2008,Xi'an,CN,China
+2008,Xiamen,CN,China
+2008,Xinghua,CN,China
+2008,Xuchang,CN,China
+2008,Xuzhou,CN,China
+2008,Yancheng,CN,China
+2008,Yichang,CN,China
+2008,Yolo,US,United States
+2008,Yongin,KR,South Korea
+2008,Yuba,US,United States
+2008,Yuxi,CN,China
+2008,Zaozhuang,CN,China
+2008,Zaragoza,ES,Spain
+2008,Zengcheng,CN,China
+2008,Zhangjiakou,CN,China
+2008,Zhanjiang,CN,China
+2008,Zhengzhou,CN,China
+2008,Zhenjiang,CN,China
+2008,Zhongshan,CN,China
+2008,Zhuhai,CN,China
+2008,Zibo,CN,China
+2008,Zollikon,CH,Switzerland
+2008,Zweibrücken,DE,Germany
+2008,Zürich,CH,Switzerland
+2008,Çanakkale,TR,Turkey

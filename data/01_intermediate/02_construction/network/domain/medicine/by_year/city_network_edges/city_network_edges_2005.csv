@@ -1,0 +1,999 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+2005,Abbecourt,FR,France,Shanghai,CN,China,1
+2005,Abohar,IN,India,Gurgaon,IN,India,2
+2005,Abohar,IN,India,Indore,IN,India,1
+2005,Agra,IN,India,Fort Tondiarpet,IN,India,1
+2005,Agra,IN,India,Hyderabad,IN,India,2
+2005,Agra,IN,India,Mahbubnagar,IN,India,2
+2005,Agua Rasa,BR,Brazil,Campo Belo,BR,Brazil,1
+2005,Agua Rasa,BR,Brazil,Jundiaí,BR,Brazil,1
+2005,Agua Rasa,BR,Brazil,Presidente Jânio Quadros,BR,Brazil,1
+2005,Ahmadabad,IN,India,Ambala,IN,India,1
+2005,Ahmadabad,IN,India,Chandigarh,IN,India,1
+2005,Ahmadabad,IN,India,Darbhanga,IN,India,2
+2005,Ahmadabad,IN,India,Delhi,IN,India,4
+2005,Ahmadabad,IN,India,Gurgaon,IN,India,6
+2005,Ahmadabad,IN,India,Mangalwedha,IN,India,1
+2005,Ahmadabad,IN,India,Mumbai,IN,India,1
+2005,Ahmadabad,IN,India,Varanasi,IN,India,1
+2005,Alameda,US,United States,Bangalore,IN,India,2
+2005,Alameda,US,United States,Beijing,CN,China,6
+2005,Alameda,US,United States,Boulder,US,United States,1
+2005,Alameda,US,United States,Delhi,IN,India,4
+2005,Alameda,US,United States,Gurgaon,IN,India,1
+2005,Alameda,US,United States,San Diego,US,United States,1
+2005,Alameda,US,United States,San Francisco,US,United States,2
+2005,Alameda,US,United States,San Mateo,US,United States,6
+2005,Alameda,US,United States,Santa Clara,US,United States,9
+2005,Alameda,US,United States,Shanghai,CN,China,2
+2005,Alameda,US,United States,Washington,US,United States,1
+2005,Albany,US,United States,Aruja,BR,Brazil,1
+2005,Albany,US,United States,Greenville,US,United States,1
+2005,Albany,US,United States,Se,BR,Brazil,1
+2005,Alipur,IN,India,London,GB,United Kingdom,2
+2005,Allegheny,US,United States,Benton,US,United States,1
+2005,Allegheny,US,United States,Gwangju,KR,South Korea,1
+2005,Allegheny,US,United States,Stafford,US,United States,1
+2005,Allegheny,US,United States,Trichur,IN,India,1
+2005,Allerød,DK,Denmark,Beijing,CN,China,3
+2005,Allerød,DK,Denmark,Chiba,JP,Japan,2
+2005,Allerød,DK,Denmark,Frederikssund,DK,Denmark,1
+2005,Allerød,DK,Denmark,Wake,US,United States,2
+2005,Allerød,DK,Denmark,Yokohama,JP,Japan,1
+2005,Alto de Pinheiros,BR,Brazil,Butanta,BR,Brazil,2
+2005,Alto de Pinheiros,BR,Brazil,Carrao,BR,Brazil,1
+2005,Alto de Pinheiros,BR,Brazil,Limao,BR,Brazil,1
+2005,Alto de Pinheiros,BR,Brazil,Morumbi,BR,Brazil,1
+2005,Alto de Pinheiros,BR,Brazil,Raposo Tavares,BR,Brazil,1
+2005,Ambad,IN,India,Dane,US,United States,2
+2005,Ambad,IN,India,Whatcom,US,United States,1
+2005,Ambad,IN,India,Winnebago,US,United States,1
+2005,Ambajogai,IN,India,HaDarom,IL,Israel,1
+2005,Ambajogai,IN,India,HaMerkaz,IL,Israel,1
+2005,Ambajogai,IN,India,Mercer,US,United States,1
+2005,Ambajogai,IN,India,Somerset,US,United States,1
+2005,Ambajogai,IN,India,Tel Aviv,IL,Israel,1
+2005,Ambala,IN,India,Bhadravati,IN,India,1
+2005,Ambala,IN,India,Chandigarh,IN,India,1
+2005,Ambala,IN,India,Delhi,IN,India,3
+2005,Ambala,IN,India,Gurgaon,IN,India,1
+2005,Ambala,IN,India,Lucknow,IN,India,1
+2005,Ambala,IN,India,Mangalwedha,IN,India,1
+2005,Ambala,IN,India,Nagpur,IN,India,2
+2005,Ambala,IN,India,Varanasi,IN,India,6
+2005,Amravati,IN,India,Baba Bakala,IN,India,1
+2005,Amravati,IN,India,Chhindwara,IN,India,1
+2005,Amravati,IN,India,Gurgaon,IN,India,1
+2005,Anand,IN,India,Middlesex,US,United States,1
+2005,Anand,IN,India,Nassau,US,United States,1
+2005,Anand,IN,India,Prague,CZ,Czech Republic,1
+2005,Anantapur,IN,India,Bay,US,United States,1
+2005,Anantapur,IN,India,Fulton,US,United States,1
+2005,Ankara,TR,Turkey,Essex,US,United States,1
+2005,Ankara,TR,Turkey,Los Angeles,US,United States,4
+2005,Ankara,TR,Turkey,Montrose,US,United States,1
+2005,Anqing,CN,China,Lyngby-Taarbæk,DK,Denmark,2
+2005,Anqing,CN,China,Zaanstad,NL,Netherlands,6
+2005,Antwerpen,BE,Belgium,Centro-Sul,BR,Brazil,1
+2005,Antwerpen,BE,Belgium,Herenthout,BE,Belgium,1
+2005,Antwerpen,BE,Belgium,Montgomery,US,United States,2
+2005,Antwerpen,BE,Belgium,San Diego,US,United States,1
+2005,Apolda,DE,Germany,Beijing,CN,China,1
+2005,Apolda,DE,Germany,Morris,US,United States,1
+2005,Apolda,DE,Germany,Oberkrämer,DE,Germany,1
+2005,Apolda,DE,Germany,Passaic,US,United States,1
+2005,Apolda,DE,Germany,Potsdam,DE,Germany,1
+2005,Areia Branca,BR,Brazil,Penha,BR,Brazil,2
+2005,Aricanduva,BR,Brazil,Campo Grande,BR,Brazil,1
+2005,Aricanduva,BR,Brazil,Jordanesia,BR,Brazil,2
+2005,Arlington,US,United States,Delhi,IN,India,1
+2005,Arlington,US,United States,Montgomery,US,United States,2
+2005,Arlington,US,United States,Orleans,US,United States,1
+2005,Aruja,BR,Brazil,Greenville,US,United States,1
+2005,Aruja,BR,Brazil,Se,BR,Brazil,1
+2005,Ashiya,JP,Japan,Beijing,CN,China,1
+2005,Ashiya,JP,Japan,Butler,US,United States,1
+2005,Ashiya,JP,Japan,Kobe,JP,Japan,2
+2005,Atibaia,BR,Brazil,Florianopolis,BR,Brazil,1
+2005,Atibaia,BR,Brazil,Fortaleza dos Valos,BR,Brazil,1
+2005,Atizapán de Zaragoza,MX,Mexico,Norfolk,US,United States,4
+2005,Aurangabad,IN,India,Kopargaon,IN,India,3
+2005,Aurangabad,IN,India,Mumbai,IN,India,3
+2005,Aurangabad,IN,India,Pune,IN,India,3
+2005,Aurangabad,IN,India,Vizianagaram,IN,India,3
+2005,Ba,CN,China,Bronx,US,United States,1
+2005,Ba,CN,China,Essex,US,United States,2
+2005,Ba-Phalaborwa,ZA,South Africa,Middlesex,US,United States,1
+2005,Ba-Phalaborwa,ZA,South Africa,Norfolk,US,United States,1
+2005,Ba-Phalaborwa,ZA,South Africa,Wise,US,United States,1
+2005,Baba Bakala,IN,India,Chhindwara,IN,India,1
+2005,Baba Bakala,IN,India,Delhi,IN,India,12
+2005,Baba Bakala,IN,India,Fort Tondiarpet,IN,India,2
+2005,Baba Bakala,IN,India,Gandhinagar,IN,India,2
+2005,Baba Bakala,IN,India,Gurgaon,IN,India,6
+2005,Baba Bakala,IN,India,Haridwar,IN,India,1
+2005,Baba Bakala,IN,India,Kullu,IN,India,1
+2005,Baba Bakala,IN,India,Muzaffarpur,IN,India,1
+2005,Badgam,IN,India,Bhilwara,IN,India,1
+2005,Badgam,IN,India,Delhi,IN,India,1
+2005,Baltimore,US,United States,Moema,BR,Brazil,1
+2005,Bangalore,IN,India,Brazoria,US,United States,1
+2005,Bangalore,IN,India,Cameron,US,United States,1
+2005,Bangalore,IN,India,Columbia,US,United States,1
+2005,Bangalore,IN,India,Delhi,IN,India,1
+2005,Bangalore,IN,India,Franklin,US,United States,1
+2005,Bangalore,IN,India,Hubli,IN,India,2
+2005,Bangalore,IN,India,Hyderabad,IN,India,3
+2005,Bangalore,IN,India,Los Angeles,US,United States,1
+2005,Bangalore,IN,India,McHenry,US,United States,2
+2005,Bangalore,IN,India,Orange,US,United States,1
+2005,Bangalore,IN,India,San Francisco,US,United States,2
+2005,Bangalore,IN,India,San Mateo,US,United States,6
+2005,Bangalore,IN,India,Santa Clara,US,United States,2
+2005,Bangalore,IN,India,Saratoga,US,United States,1
+2005,Bangalore,IN,India,Schenectady,US,United States,7
+2005,Bangalore,IN,India,Seminole,US,United States,1
+2005,Bangalore,IN,India,Vanderburgh,US,United States,2
+2005,Bangalore,IN,India,Waukesha,US,United States,3
+2005,Barberà del Vallès,ES,Spain,Cerdanyola del Vallès,ES,Spain,1
+2005,Barberà del Vallès,ES,Spain,Istanbul,TR,Turkey,2
+2005,Barberà del Vallès,ES,Spain,Vauhallan,FR,France,1
+2005,Barddhaman,IN,India,Hyderabad,IN,India,4
+2005,Barddhaman,IN,India,Pune,IN,India,2
+2005,Basel,CH,Switzerland,Beijing,CN,China,1
+2005,Bay,US,United States,Fulton,US,United States,1
+2005,Beijing,CN,China,Brazoria,US,United States,1
+2005,Beijing,CN,China,Butler,US,United States,2
+2005,Beijing,CN,China,Cabell,US,United States,1
+2005,Beijing,CN,China,Champaign,US,United States,1
+2005,Beijing,CN,China,Changchun,CN,China,6
+2005,Beijing,CN,China,Changzhou,CN,China,2
+2005,Beijing,CN,China,Chengdu,CN,China,8
+2005,Beijing,CN,China,Chiba,JP,Japan,6
+2005,Beijing,CN,China,Cook,US,United States,14
+2005,Beijing,CN,China,Daejeon,KR,South Korea,3
+2005,Beijing,CN,China,Dane,US,United States,2
+2005,Beijing,CN,China,Douglas,US,United States,1
+2005,Beijing,CN,China,Erlangen,DE,Germany,1
+2005,Beijing,CN,China,Frederikssund,DK,Denmark,3
+2005,Beijing,CN,China,Fulton,US,United States,3
+2005,Beijing,CN,China,Fuzhou,CN,China,3
+2005,Beijing,CN,China,Guangzhou,CN,China,1
+2005,Beijing,CN,China,Guxhagen,DE,Germany,1
+2005,Beijing,CN,China,Harris,US,United States,1
+2005,Beijing,CN,China,Hofheim am Taunus,DE,Germany,1
+2005,Beijing,CN,China,Härryda,SE,Sweden,1
+2005,Beijing,CN,China,Innsbruck,AT,Austria,1
+2005,Beijing,CN,China,King,US,United States,5
+2005,Beijing,CN,China,Kobe,JP,Japan,2
+2005,Beijing,CN,China,Konstanz,DE,Germany,1
+2005,Beijing,CN,China,Larimer,US,United States,1
+2005,Beijing,CN,China,Leverkusen,DE,Germany,8
+2005,Beijing,CN,China,Los Angeles,US,United States,6
+2005,Beijing,CN,China,Lussy-sur-Morges,CH,Switzerland,1
+2005,Beijing,CN,China,Madison,US,United States,2
+2005,Beijing,CN,China,Middlesex,US,United States,1
+2005,Beijing,CN,China,Miyun,CN,China,2
+2005,Beijing,CN,China,Monheim am Rhein,DE,Germany,5
+2005,Beijing,CN,China,Montgomery,US,United States,1
+2005,Beijing,CN,China,Morris,US,United States,1
+2005,Beijing,CN,China,Nanjing,CN,China,4
+2005,Beijing,CN,China,Naucalpan de Juárez,MX,Mexico,1
+2005,Beijing,CN,China,Oberhausen,DE,Germany,1
+2005,Beijing,CN,China,Oberkrämer,DE,Germany,1
+2005,Beijing,CN,China,Passaic,US,United States,1
+2005,Beijing,CN,China,Pima,US,United States,2
+2005,Beijing,CN,China,Potsdam,DE,Germany,1
+2005,Beijing,CN,China,Reichshof,DE,Germany,6
+2005,Beijing,CN,China,Riverside,US,United States,1
+2005,Beijing,CN,China,Santa Clara,US,United States,2
+2005,Beijing,CN,China,Schaffhausen,CH,Switzerland,1
+2005,Beijing,CN,China,Seoul,KR,South Korea,1
+2005,Beijing,CN,China,Sevilla,ES,Spain,2
+2005,Beijing,CN,China,Shanghai,CN,China,9
+2005,Beijing,CN,China,Shenzhen,CN,China,2
+2005,Beijing,CN,China,Steißlingen,DE,Germany,1
+2005,Beijing,CN,China,Stockheim,DE,Germany,2
+2005,Beijing,CN,China,Suffolk,US,United States,1
+2005,Beijing,CN,China,Tianjin,CN,China,6
+2005,Beijing,CN,China,Tokyo,JP,Japan,7
+2005,Beijing,CN,China,Tsukuba,JP,Japan,1
+2005,Beijing,CN,China,Tuttlingen,DE,Germany,1
+2005,Beijing,CN,China,Tübingen,DE,Germany,1
+2005,Beijing,CN,China,Wake,US,United States,6
+2005,Beijing,CN,China,Washington,US,United States,1
+2005,Beijing,CN,China,Webster,US,United States,2
+2005,Beijing,CN,China,Winterthur,CH,Switzerland,1
+2005,Beijing,CN,China,Wujiang,CN,China,1
+2005,Beijing,CN,China,Wuppertal,DE,Germany,18
+2005,Beijing,CN,China,Yokohama,JP,Japan,3
+2005,Beijing,CN,China,Zengcheng,CN,China,1
+2005,Beijing,CN,China,Zhongshan,CN,China,1
+2005,Belém,BR,Brazil,Jabaquara,BR,Brazil,1
+2005,Benton,US,United States,Gwangju,KR,South Korea,1
+2005,Benton,US,United States,Stafford,US,United States,1
+2005,Benton,US,United States,Trichur,IN,India,1
+2005,Bhadravati,IN,India,Hyderabad,IN,India,1
+2005,Bhadravati,IN,India,Varanasi,IN,India,2
+2005,Bhilwara,IN,India,Chengalpattu,IN,India,2
+2005,Bhilwara,IN,India,Delhi,IN,India,7
+2005,Bhilwara,IN,India,Faridabad,IN,India,1
+2005,Bhopal,IN,India,Bombay,IN,India,3
+2005,Bhopal,IN,India,Trivandrum,IN,India,3
+2005,Bhubaneshwar,IN,India,Cuddapah,IN,India,1
+2005,Bhubaneshwar,IN,India,Gannavaram,IN,India,2
+2005,Bhubaneshwar,IN,India,Tadepallegudem,IN,India,1
+2005,Blumenau,BR,Brazil,Butanta,BR,Brazil,1
+2005,Blumenau,BR,Brazil,Cascavel,BR,Brazil,1
+2005,Blumenau,BR,Brazil,Jardim Paulista,BR,Brazil,2
+2005,Blumenau,BR,Brazil,Joinville,BR,Brazil,2
+2005,Blumenau,BR,Brazil,Ribeirao Preto,BR,Brazil,1
+2005,Boa Esperança,BR,Brazil,Copacabana,BR,Brazil,1
+2005,Boa Esperança,BR,Brazil,Iraja,BR,Brazil,1
+2005,Boa Esperança,BR,Brazil,Itaipu,BR,Brazil,1
+2005,Boa Esperança,BR,Brazil,Jagarepagua,BR,Brazil,1
+2005,Boa Esperança,BR,Brazil,Tijuca,BR,Brazil,1
+2005,Bombay,IN,India,Delhi,IN,India,1
+2005,Bombay,IN,India,Gurgaon,IN,India,1
+2005,Bombay,IN,India,Mumbai,IN,India,4
+2005,Bombay,IN,India,Phagwara,IN,India,1
+2005,Bombay,IN,India,Thane,IN,India,4
+2005,Bombay,IN,India,Tiruppur,IN,India,4
+2005,Bombay,IN,India,Trivandrum,IN,India,1
+2005,Boqueirão,BR,Brazil,Matriz,BR,Brazil,4
+2005,Boqueirão,BR,Brazil,Portao,BR,Brazil,2
+2005,Boqueirão,BR,Brazil,São José,BR,Brazil,1
+2005,Boqueirão,BR,Brazil,São José dos Pinhais,BR,Brazil,1
+2005,Botafogo,BR,Brazil,Campo Grande,BR,Brazil,1
+2005,Botafogo,BR,Brazil,Copacabana,BR,Brazil,2
+2005,Botafogo,BR,Brazil,Jagarepagua,BR,Brazil,4
+2005,Botafogo,BR,Brazil,Louvil,FR,France,2
+2005,Boulder,US,United States,Gurgaon,IN,India,1
+2005,Boulder,US,United States,New Haven,US,United States,1
+2005,Boulder,US,United States,Orange,US,United States,1
+2005,Boulder,US,United States,San Diego,US,United States,1
+2005,Boulder,US,United States,Santa Clara,US,United States,5
+2005,Boulder,US,United States,Shanghai,CN,China,3
+2005,Brazoria,US,United States,Cameron,US,United States,1
+2005,Brazoria,US,United States,Columbia,US,United States,1
+2005,Brazoria,US,United States,Franklin,US,United States,1
+2005,Brazoria,US,United States,Harris,US,United States,1
+2005,Brazos,US,United States,Harris,US,United States,8
+2005,Brazos,US,United States,Hermosillo,MX,Mexico,2
+2005,Brazos,US,United States,Marion,US,United States,1
+2005,Bremen,DE,Germany,City of Johannesburg,ZA,South Africa,1
+2005,Bremen,DE,Germany,Halstenbek,DE,Germany,1
+2005,Bremen,DE,Germany,Itzehoe,DE,Germany,1
+2005,Bristol,US,United States,Distrito Federal,MX,Mexico,2
+2005,Bristol,US,United States,San Mateo,US,United States,2
+2005,Bristol,US,United States,Wuhan,CN,China,1
+2005,Brotas,BR,Brazil,Meier,BR,Brazil,4
+2005,Bucks,US,United States,Hudson,US,United States,1
+2005,Bucks,US,United States,Se,BR,Brazil,1
+2005,Bucks,US,United States,Somerset,US,United States,1
+2005,Butanta,BR,Brazil,Campinas,BR,Brazil,1
+2005,Butanta,BR,Brazil,Carrao,BR,Brazil,3
+2005,Butanta,BR,Brazil,Cascavel,BR,Brazil,1
+2005,Butanta,BR,Brazil,Jardim Paulista,BR,Brazil,2
+2005,Butanta,BR,Brazil,Joinville,BR,Brazil,2
+2005,Butanta,BR,Brazil,Limao,BR,Brazil,2
+2005,Butanta,BR,Brazil,Morumbi,BR,Brazil,2
+2005,Butanta,BR,Brazil,Raposo Tavares,BR,Brazil,2
+2005,Butanta,BR,Brazil,Ribeirao Preto,BR,Brazil,1
+2005,Butanta,BR,Brazil,Vila Sonia,BR,Brazil,1
+2005,Butler,US,United States,King,US,United States,4
+2005,Butler,US,United States,Kobe,JP,Japan,2
+2005,Cabell,US,United States,Suffolk,US,United States,1
+2005,Cameron,US,United States,Columbia,US,United States,1
+2005,Cameron,US,United States,Franklin,US,United States,1
+2005,Campinas,BR,Brazil,Carrao,BR,Brazil,1
+2005,Campinas,BR,Brazil,Nova Almeida,BR,Brazil,2
+2005,Campinas,BR,Brazil,Osasco,BR,Brazil,1
+2005,Campinas,BR,Brazil,Paulínia,BR,Brazil,3
+2005,Campinas,BR,Brazil,Santana de Parnaíba,BR,Brazil,1
+2005,Campinas,BR,Brazil,Vila Matilde,BR,Brazil,1
+2005,Campinas,BR,Brazil,Vila Sonia,BR,Brazil,1
+2005,Campinas,BR,Brazil,Washington,US,United States,8
+2005,Campo Belo,BR,Brazil,Jundiaí,BR,Brazil,1
+2005,Campo Belo,BR,Brazil,Presidente Jânio Quadros,BR,Brazil,1
+2005,Campo Grande,BR,Brazil,Jordanesia,BR,Brazil,2
+2005,Cangzhou,CN,China,Chaohu,CN,China,1
+2005,Cangzhou,CN,China,Harbin,CN,China,1
+2005,Canyon,US,United States,Hartford,US,United States,1
+2005,Canyon,US,United States,Middlesex,US,United States,1
+2005,Canyon,US,United States,Mumbai,IN,India,1
+2005,Canyon,US,United States,New Haven,US,United States,5
+2005,Canyon,US,United States,Nye,US,United States,1
+2005,Canyon,US,United States,Prince William,US,United States,1
+2005,Canyon,US,United States,Somerset,US,United States,1
+2005,Carrao,BR,Brazil,Limao,BR,Brazil,1
+2005,Carrao,BR,Brazil,Morumbi,BR,Brazil,1
+2005,Carrao,BR,Brazil,Raposo Tavares,BR,Brazil,1
+2005,Carrao,BR,Brazil,Vila Sonia,BR,Brazil,1
+2005,Cascade,US,United States,Fairfax,US,United States,1
+2005,Cascade,US,United States,Santiago,CL,Chile,1
+2005,Cascade,US,United States,Wake,US,United States,1
+2005,Cascavel,BR,Brazil,Jardim Paulista,BR,Brazil,2
+2005,Cascavel,BR,Brazil,Joinville,BR,Brazil,2
+2005,Cascavel,BR,Brazil,Ribeirao Preto,BR,Brazil,1
+2005,Cass,US,United States,Puente Alto,CL,Chile,1
+2005,Cass,US,United States,Temuco,CL,Chile,4
+2005,Catawba,US,United States,Jinhua,CN,China,1
+2005,Catawba,US,United States,Orange,US,United States,1
+2005,Centro,BR,Brazil,Inhaúma,BR,Brazil,3
+2005,Centro,BR,Brazil,Norfolk,US,United States,1
+2005,Centro-Sul,BR,Brazil,Herenthout,BE,Belgium,1
+2005,Centro-Sul,BR,Brazil,Illkirch-Graffenstaden,FR,France,2
+2005,Centro-Sul,BR,Brazil,Louisa,US,United States,1
+2005,Centro-Sul,BR,Brazil,Montgomery,US,United States,6
+2005,Centro-Sul,BR,Brazil,Pampulha,BR,Brazil,20
+2005,Centro-Sul,BR,Brazil,San Diego,US,United States,1
+2005,Centro-Sul,BR,Brazil,Santa Clara,US,United States,1
+2005,Centro-Sul,BR,Brazil,Strasbourg,FR,France,4
+2005,Cerdanyola del Vallès,ES,Spain,Istanbul,TR,Turkey,2
+2005,Cerdanyola del Vallès,ES,Spain,Vauhallan,FR,France,1
+2005,Champaign,US,United States,Pima,US,United States,2
+2005,Champaign,US,United States,Riverside,US,United States,1
+2005,Champaign,US,United States,Sevilla,ES,Spain,2
+2005,Champaign,US,United States,Tsukuba,JP,Japan,1
+2005,Chandigarh,IN,India,Delhi,IN,India,1
+2005,Chandigarh,IN,India,Gurgaon,IN,India,8
+2005,Chandigarh,IN,India,Junagadh,IN,India,1
+2005,Chandigarh,IN,India,Mangalwedha,IN,India,1
+2005,Chandigarh,IN,India,Vadodara,IN,India,1
+2005,Chandragiri,IN,India,Vijayawada,IN,India,2
+2005,Changsha,CN,China,Frederick,US,United States,2
+2005,Changsha,CN,China,Nanjing,CN,China,4
+2005,Changsha,CN,China,Shanghai,CN,China,4
+2005,Changzhou,CN,China,Shanghai,CN,China,4
+2005,Changzhou,CN,China,Wujiang,CN,China,2
+2005,Chaohu,CN,China,Harbin,CN,China,1
+2005,Chardonne,CH,Switzerland,Lausanne,CH,Switzerland,1
+2005,Chardonne,CH,Switzerland,Morges,CH,Switzerland,1
+2005,Chardonne,CH,Switzerland,Rueil-Malmaison,FR,France,1
+2005,Chardonne,CH,Switzerland,Shanghai,CN,China,1
+2005,Chardonne,CH,Switzerland,Versailles,FR,France,1
+2005,Chengalpattu,IN,India,Delhi,IN,India,4
+2005,Chengdu,CN,China,Chengdu Shì,CN,China,1
+2005,Chengdu,CN,China,Meishan,CN,China,1
+2005,Chengdu,CN,China,Pingdingshan,CN,China,2
+2005,Chengdu,CN,China,Shenzhen,CN,China,7
+2005,Chengdu Shì,CN,China,Meishan,CN,China,1
+2005,Cheshire,US,United States,Essex,US,United States,1
+2005,Cheshire,US,United States,Fairfield,US,United States,1
+2005,Cheshire,US,United States,Middlesex,US,United States,9
+2005,Cheshire,US,United States,Shanghai,CN,China,1
+2005,Chhindwara,IN,India,Gurgaon,IN,India,1
+2005,Chiba,JP,Japan,Frederikssund,DK,Denmark,2
+2005,Chiba,JP,Japan,Wake,US,United States,4
+2005,Chiba,JP,Japan,Yokohama,JP,Japan,2
+2005,Chotila,IN,India,Thane,IN,India,3
+2005,Chunchura,IN,India,Gauripur,IN,India,1
+2005,Chunchura,IN,India,Hyderabad,IN,India,1
+2005,City of Cape Town,ZA,South Africa,Oegstgeest,NL,Netherlands,1
+2005,City of Johannesburg,ZA,South Africa,Halstenbek,DE,Germany,1
+2005,City of Johannesburg,ZA,South Africa,Itzehoe,DE,Germany,1
+2005,City of Tshwane,ZA,South Africa,San Francisco,US,United States,2
+2005,City of Tshwane,ZA,South Africa,San Mateo,US,United States,2
+2005,City of Tshwane,ZA,South Africa,Santa Clara,US,United States,1
+2005,Columbia,US,United States,Franklin,US,United States,1
+2005,Concepcion,CL,Chile,Talcahuano,CL,Chile,2
+2005,Conecuh,US,United States,Nkonkobe,ZA,South Africa,1
+2005,Copacabana,BR,Brazil,Iraja,BR,Brazil,1
+2005,Copacabana,BR,Brazil,Itaipu,BR,Brazil,1
+2005,Copacabana,BR,Brazil,Jagarepagua,BR,Brazil,3
+2005,Copacabana,BR,Brazil,Louvil,FR,France,1
+2005,Copacabana,BR,Brazil,Tijuca,BR,Brazil,1
+2005,Cuddapah,IN,India,Gannavaram,IN,India,2
+2005,Cuddapah,IN,India,Hyderabad,IN,India,3
+2005,Cuddapah,IN,India,Junagadh,IN,India,1
+2005,Cuddapah,IN,India,Nalgonda,IN,India,1
+2005,Cuddapah,IN,India,Tadepallegudem,IN,India,1
+2005,Cuernavaca,MX,Mexico,San Mateo,US,United States,2
+2005,Cuyahoga,US,United States,Se,BR,Brazil,2
+2005,Dadri,IN,India,DeKalb,US,United States,1
+2005,Dadri,IN,India,Delhi,IN,India,10
+2005,Dadri,IN,India,Fulton,US,United States,1
+2005,Dadri,IN,India,Ghaziabad,IN,India,1
+2005,Dadri,IN,India,Gurgaon,IN,India,15
+2005,Dadri,IN,India,Gwinnett,US,United States,2
+2005,Dadri,IN,India,Hyderabad,IN,India,3
+2005,Dadri,IN,India,Mercer,US,United States,1
+2005,Dadri,IN,India,New York,US,United States,1
+2005,Dadri,IN,India,Vadodara,IN,India,1
+2005,Daejeon,KR,South Korea,Seoul,KR,South Korea,1
+2005,Dallas,US,United States,Naucalpan de Juárez,MX,Mexico,1
+2005,Dallas,US,United States,Tarrant,US,United States,1
+2005,Dane,US,United States,Madison,US,United States,1
+2005,Dane,US,United States,Whatcom,US,United States,2
+2005,Dane,US,United States,Winnebago,US,United States,2
+2005,Darbhanga,IN,India,Delhi,IN,India,2
+2005,Darbhanga,IN,India,Gurgaon,IN,India,4
+2005,Darbhanga,IN,India,Varanasi,IN,India,1
+2005,DeKalb,US,United States,Fulton,US,United States,1
+2005,DeKalb,US,United States,Gwinnett,US,United States,3
+2005,DeKalb,US,United States,Harbin,CN,China,1
+2005,DeKalb,US,United States,Hyderabad,IN,India,3
+2005,Delhi,IN,India,Dhanbad,IN,India,4
+2005,Delhi,IN,India,Faridabad,IN,India,5
+2005,Delhi,IN,India,Fort Tondiarpet,IN,India,3
+2005,Delhi,IN,India,Gandhinagar,IN,India,2
+2005,Delhi,IN,India,Ghaziabad,IN,India,17
+2005,Delhi,IN,India,Gurgaon,IN,India,71
+2005,Delhi,IN,India,Haridwar,IN,India,2
+2005,Delhi,IN,India,Hillsborough,US,United States,1
+2005,Delhi,IN,India,Hyderabad,IN,India,3
+2005,Delhi,IN,India,Kalka,IN,India,2
+2005,Delhi,IN,India,Kanpur,IN,India,2
+2005,Delhi,IN,India,Karimnagar,IN,India,3
+2005,Delhi,IN,India,Kasauli,IN,India,6
+2005,Delhi,IN,India,Kharar,IN,India,2
+2005,Delhi,IN,India,Kinhi Mahadeo,IN,India,2
+2005,Delhi,IN,India,Kirakat,IN,India,2
+2005,Delhi,IN,India,Knox,US,United States,3
+2005,Delhi,IN,India,Kolkata,IN,India,2
+2005,Delhi,IN,India,Kullu,IN,India,2
+2005,Delhi,IN,India,Kundapura,IN,India,2
+2005,Delhi,IN,India,Lafayette,US,United States,2
+2005,Delhi,IN,India,Lake,US,United States,2
+2005,Delhi,IN,India,Lucknow,IN,India,21
+2005,Delhi,IN,India,Maldah,IN,India,1
+2005,Delhi,IN,India,Mangalwedha,IN,India,1
+2005,Delhi,IN,India,Mercer,US,United States,28
+2005,Delhi,IN,India,Middlesex,US,United States,3
+2005,Delhi,IN,India,Montgomery,US,United States,2
+2005,Delhi,IN,India,Mumbai,IN,India,24
+2005,Delhi,IN,India,Muzaffarpur,IN,India,1
+2005,Delhi,IN,India,New York,US,United States,2
+2005,Delhi,IN,India,Orleans,US,United States,1
+2005,Delhi,IN,India,Paud,IN,India,7
+2005,Delhi,IN,India,Pune,IN,India,4
+2005,Delhi,IN,India,Sasvad,IN,India,3
+2005,Delhi,IN,India,Siwan,IN,India,1
+2005,Delhi,IN,India,Varanasi,IN,India,3
+2005,Delhi,IN,India,Wardha,IN,India,4
+2005,Delhi,IN,India,Whatcom,US,United States,1
+2005,Denver,US,United States,Middlesex,US,United States,2
+2005,Denver,US,United States,Se,BR,Brazil,1
+2005,Descalvado,BR,Brazil,Franca,BR,Brazil,1
+2005,Descalvado,BR,Brazil,Jaboticabal,BR,Brazil,1
+2005,Descalvado,BR,Brazil,Ribeirao Preto,BR,Brazil,3
+2005,Dhanbad,IN,India,Ghaziabad,IN,India,1
+2005,Dhanbad,IN,India,Gurgaon,IN,India,2
+2005,Dhanbad,IN,India,Kasauli,IN,India,1
+2005,Dhanbad,IN,India,Mercer,US,United States,1
+2005,Dhanbad,IN,India,Pune,IN,India,1
+2005,Dholka,IN,India,London,GB,United Kingdom,1
+2005,Dhule,IN,India,Ghaziabad,IN,India,2
+2005,Distrito Federal,MX,Mexico,Estoril,PT,Portugal,1
+2005,Distrito Federal,MX,Mexico,King,US,United States,6
+2005,Distrito Federal,MX,Mexico,Lisboa,PT,Portugal,3
+2005,Distrito Federal,MX,Mexico,Medina,US,United States,1
+2005,Distrito Federal,MX,Mexico,Naucalpan de Juárez,MX,Mexico,6
+2005,Distrito Federal,MX,Mexico,New York,US,United States,4
+2005,Distrito Federal,MX,Mexico,Nicolás Romero,MX,Mexico,1
+2005,Distrito Federal,MX,Mexico,Oeiras E São Julião Da Barra,PT,Portugal,1
+2005,Distrito Federal,MX,Mexico,Richmond,US,United States,1
+2005,Distrito Federal,MX,Mexico,Toronto,CA,Canada,3
+2005,Douglas,US,United States,Montgomery,US,United States,1
+2005,Douglas,US,United States,U.T.P. Oeste,BR,Brazil,2
+2005,Durham,US,United States,Forsyth,US,United States,2
+2005,Durham,US,United States,Santiago,CL,Chile,2
+2005,Ekurhuleni,ZA,South Africa,San Francisco,US,United States,1
+2005,Ekurhuleni,ZA,South Africa,Santa Clara,US,United States,1
+2005,Erlangen,DE,Germany,Guxhagen,DE,Germany,1
+2005,Erlangen,DE,Germany,Lussy-sur-Morges,CH,Switzerland,1
+2005,Erlangen,DE,Germany,Schaffhausen,CH,Switzerland,1
+2005,Erlangen,DE,Germany,Steißlingen,DE,Germany,1
+2005,Essex,US,United States,Fairfield,US,United States,1
+2005,Essex,US,United States,Hudson,US,United States,1
+2005,Essex,US,United States,Lake,US,United States,1
+2005,Essex,US,United States,Los Angeles,US,United States,4
+2005,Essex,US,United States,Middlesex,US,United States,9
+2005,Essex,US,United States,Montrose,US,United States,1
+2005,Essex,US,United States,New Castle,US,United States,3
+2005,Essex,US,United States,Pittsburg,US,United States,1
+2005,Essex,US,United States,Shanghai,CN,China,7
+2005,Essex,US,United States,Tewkesbury,GB,United Kingdom,1
+2005,Essex,US,United States,Union,US,United States,1
+2005,Estoril,PT,Portugal,Lisboa,PT,Portugal,3
+2005,Estoril,PT,Portugal,Nicolás Romero,MX,Mexico,1
+2005,Estoril,PT,Portugal,Oeiras E São Julião Da Barra,PT,Portugal,1
+2005,Fairfax,US,United States,Santiago,CL,Chile,1
+2005,Fairfax,US,United States,Wake,US,United States,1
+2005,Fairfield,US,United States,Middlesex,US,United States,9
+2005,Fairfield,US,United States,Shanghai,CN,China,1
+2005,Faridabad,IN,India,Kanpur,IN,India,1
+2005,Faridabad,IN,India,Kundapura,IN,India,1
+2005,Faridabad,IN,India,Lucknow,IN,India,2
+2005,Faridabad,IN,India,Mercer,US,United States,2
+2005,Faridabad,IN,India,Mumbai,IN,India,1
+2005,Florianopolis,BR,Brazil,Fortaleza dos Valos,BR,Brazil,1
+2005,Forsyth,US,United States,Santiago,CL,Chile,2
+2005,Fort Tondiarpet,IN,India,Gurgaon,IN,India,1
+2005,Fort Tondiarpet,IN,India,Hyderabad,IN,India,2
+2005,Fort Tondiarpet,IN,India,Mahbubnagar,IN,India,2
+2005,Fort Tondiarpet,IN,India,Mambalam Gundy,IN,India,1
+2005,Fort Tondiarpet,IN,India,Middlesex,US,United States,1
+2005,Fort Tondiarpet,IN,India,Tiruchchirappalli,IN,India,4
+2005,Fort Tondiarpet,IN,India,Udaipur,IN,India,1
+2005,Franca,BR,Brazil,Jaboticabal,BR,Brazil,1
+2005,Franca,BR,Brazil,Ribeirao Preto,BR,Brazil,3
+2005,Franca,BR,Brazil,São Carlos,BR,Brazil,1
+2005,Franklin,US,United States,Ovalle,CL,Chile,2
+2005,Franklin,US,United States,Pune,IN,India,8
+2005,Franklin,US,United States,Santa Clara,US,United States,4
+2005,Frederikssund,DK,Denmark,Wake,US,United States,2
+2005,Frederikssund,DK,Denmark,Yokohama,JP,Japan,1
+2005,Fulton,US,United States,Gwinnett,US,United States,6
+2005,Fulton,US,United States,Hyderabad,IN,India,11
+2005,Fuzhou,CN,China,Huai'an,CN,China,2
+2005,Fuzhou,CN,China,Missoula,US,United States,3
+2005,Fuzhou,CN,China,Salt Lake,US,United States,3
+2005,Fuzhou,CN,China,Shanghai,CN,China,1
+2005,Fuzhou,CN,China,Suzhou,CN,China,3
+2005,Fuzhou,CN,China,Yichang,CN,China,1
+2005,Gandhinagar,IN,India,Gurgaon,IN,India,2
+2005,Gannavaram,IN,India,Tadepallegudem,IN,India,2
+2005,Gauripur,IN,India,Hyderabad,IN,India,1
+2005,Ghaziabad,IN,India,Gurgaon,IN,India,5
+2005,Ghaziabad,IN,India,Kasauli,IN,India,1
+2005,Ghaziabad,IN,India,Lucknow,IN,India,3
+2005,Ghaziabad,IN,India,Mercer,US,United States,3
+2005,Ghaziabad,IN,India,Mumbai,IN,India,2
+2005,Ghaziabad,IN,India,Pune,IN,India,1
+2005,Ghaziabad,IN,India,Wardha,IN,India,1
+2005,Greenville,US,United States,Se,BR,Brazil,1
+2005,Guadalajara,MX,Mexico,Valparaíso,MX,Mexico,1
+2005,Guadalajara,MX,Mexico,Zapopan,MX,Mexico,23
+2005,Guadalajara,MX,Mexico,Zapotlanejo,MX,Mexico,2
+2005,Guangzhou,CN,China,Kent,US,United States,7
+2005,Guangzhou,CN,China,Los Angeles,US,United States,4
+2005,Guangzhou,CN,China,Natrona,US,United States,1
+2005,Guangzhou,CN,China,Orange,US,United States,4
+2005,Guangzhou,CN,China,Pontotoc,US,United States,1
+2005,Guangzhou,CN,China,Riverside,US,United States,4
+2005,Guangzhou,CN,China,Tianjin,CN,China,6
+2005,Guangzhou,CN,China,Xinghua,CN,China,1
+2005,Guangzhou,CN,China,Zengcheng,CN,China,1
+2005,Guaíba,BR,Brazil,Porto Alegre,BR,Brazil,2
+2005,Gulbarga,IN,India,Gurgaon,IN,India,1
+2005,Gulbarga,IN,India,Montgomery,US,United States,1
+2005,Gulbarga,IN,India,Nagpur,IN,India,1
+2005,Guntur,IN,India,Hyderabad,IN,India,3
+2005,Guntur,IN,India,Karimnagar,IN,India,1
+2005,Gurgaon,IN,India,Hyderabad,IN,India,1
+2005,Gurgaon,IN,India,Indore,IN,India,2
+2005,Gurgaon,IN,India,Junagadh,IN,India,3
+2005,Gurgaon,IN,India,Kanpur,IN,India,2
+2005,Gurgaon,IN,India,Karimnagar,IN,India,3
+2005,Gurgaon,IN,India,Kasauli,IN,India,2
+2005,Gurgaon,IN,India,Kirakat,IN,India,1
+2005,Gurgaon,IN,India,Kundapura,IN,India,2
+2005,Gurgaon,IN,India,Lafayette,US,United States,1
+2005,Gurgaon,IN,India,Lake,US,United States,1
+2005,Gurgaon,IN,India,Lucknow,IN,India,6
+2005,Gurgaon,IN,India,Maldah,IN,India,2
+2005,Gurgaon,IN,India,Mangalwedha,IN,India,1
+2005,Gurgaon,IN,India,Mercer,US,United States,8
+2005,Gurgaon,IN,India,Middlesex,US,United States,2
+2005,Gurgaon,IN,India,Montgomery,US,United States,1
+2005,Gurgaon,IN,India,Nagpur,IN,India,1
+2005,Gurgaon,IN,India,Paud,IN,India,4
+2005,Gurgaon,IN,India,Pune,IN,India,2
+2005,Gurgaon,IN,India,San Diego,US,United States,1
+2005,Gurgaon,IN,India,Santa Clara,US,United States,5
+2005,Gurgaon,IN,India,Sasvad,IN,India,2
+2005,Gurgaon,IN,India,Siwan,IN,India,2
+2005,Gurgaon,IN,India,Vadodara,IN,India,6
+2005,Gurgaon,IN,India,Varanasi,IN,India,2
+2005,Guxhagen,DE,Germany,Lussy-sur-Morges,CH,Switzerland,1
+2005,Guxhagen,DE,Germany,Schaffhausen,CH,Switzerland,1
+2005,Guxhagen,DE,Germany,Steißlingen,DE,Germany,1
+2005,Gwangju,KR,South Korea,Stafford,US,United States,1
+2005,Gwangju,KR,South Korea,Trichur,IN,India,1
+2005,Gwinnett,US,United States,Harbin,CN,China,1
+2005,Gwinnett,US,United States,Hyderabad,IN,India,14
+2005,HaDarom,IL,Israel,HaMerkaz,IL,Israel,1
+2005,HaDarom,IL,Israel,Mercer,US,United States,1
+2005,HaDarom,IL,Israel,Somerset,US,United States,1
+2005,HaDarom,IL,Israel,Tel Aviv,IL,Israel,1
+2005,HaMerkaz,IL,Israel,Mercer,US,United States,1
+2005,HaMerkaz,IL,Israel,Somerset,US,United States,1
+2005,HaMerkaz,IL,Israel,Tel Aviv,IL,Israel,1
+2005,HaZafon,IL,Israel,Haifa,IL,Israel,10
+2005,HaZafon,IL,Israel,Kalyan,IN,India,2
+2005,Haifa,IL,Israel,Kalyan,IN,India,10
+2005,Halstenbek,DE,Germany,Itzehoe,DE,Germany,1
+2005,Hangzhou,CN,China,Jindo,KR,South Korea,2
+2005,Hangzhou,CN,China,San Diego,US,United States,2
+2005,Hangzhou,CN,China,Suwon,KR,South Korea,1
+2005,Hangzhou,CN,China,Wuhan,CN,China,6
+2005,Hanmakonda,IN,India,Hyderabad,IN,India,9
+2005,Hanmakonda,IN,India,Khammam,IN,India,1
+2005,Hanmakonda,IN,India,Larimer,US,United States,2
+2005,Hanmakonda,IN,India,Shelby,US,United States,2
+2005,Harris,US,United States,Hermosillo,MX,Mexico,8
+2005,Harris,US,United States,Marion,US,United States,4
+2005,Hartford,US,United States,Hyderabad,IN,India,1
+2005,Hartford,US,United States,Mercer,US,United States,1
+2005,Hartford,US,United States,Middlesex,US,United States,3
+2005,Hartford,US,United States,Mumbai,IN,India,2
+2005,Hartford,US,United States,New Haven,US,United States,13
+2005,Hartford,US,United States,New London,US,United States,1
+2005,Hartford,US,United States,Nye,US,United States,1
+2005,Hartford,US,United States,Prince William,US,United States,1
+2005,Hartford,US,United States,Saint Charles,US,United States,1
+2005,Hartford,US,United States,Somerset,US,United States,1
+2005,Hefei,CN,China,Parker,US,United States,2
+2005,Heidenheim an der Brenz,DE,Germany,San Jode de Maipo,CL,Chile,2
+2005,Herenthout,BE,Belgium,Montgomery,US,United States,2
+2005,Herenthout,BE,Belgium,San Diego,US,United States,1
+2005,Hermosillo,MX,Mexico,Marion,US,United States,1
+2005,Hillsborough,US,United States,Knox,US,United States,3
+2005,Hillsborough,US,United States,Whatcom,US,United States,1
+2005,Hofheim am Taunus,DE,Germany,Oberhausen,DE,Germany,1
+2005,Hofheim am Taunus,DE,Germany,Reichshof,DE,Germany,1
+2005,Hofheim am Taunus,DE,Germany,Wuppertal,DE,Germany,3
+2005,Huaibei,CN,China,San Diego,US,United States,16
+2005,Hubli,IN,India,McHenry,US,United States,1
+2005,Hubli,IN,India,Waukesha,US,United States,1
+2005,Hudson,US,United States,Se,BR,Brazil,1
+2005,Hudson,US,United States,Shanghai,CN,China,5
+2005,Hudson,US,United States,Somerset,US,United States,1
+2005,Hyderabad,IN,India,Junagadh,IN,India,3
+2005,Hyderabad,IN,India,Kakinada,IN,India,5
+2005,Hyderabad,IN,India,Karimnagar,IN,India,6
+2005,Hyderabad,IN,India,Khammam,IN,India,4
+2005,Hyderabad,IN,India,Lafayette,US,United States,1
+2005,Hyderabad,IN,India,Lake,US,United States,1
+2005,Hyderabad,IN,India,Mahbubnagar,IN,India,4
+2005,Hyderabad,IN,India,Medak,IN,India,5
+2005,Hyderabad,IN,India,Medchal,IN,India,4
+2005,Hyderabad,IN,India,Mendarda,IN,India,2
+2005,Hyderabad,IN,India,Mercer,US,United States,1
+2005,Hyderabad,IN,India,Middlesex,US,United States,2
+2005,Hyderabad,IN,India,Mumbai,IN,India,1
+2005,Hyderabad,IN,India,Nalgonda,IN,India,3
+2005,Hyderabad,IN,India,Narasaraopet,IN,India,2
+2005,Hyderabad,IN,India,Palayankottai,IN,India,4
+2005,Hyderabad,IN,India,Pune,IN,India,4
+2005,Hyderabad,IN,India,Schenectady,US,United States,2
+2005,Hyderabad,IN,India,Tadepallegudem,IN,India,3
+2005,Hyderabad,IN,India,Thane,IN,India,6
+2005,Hyderabad,IN,India,Varanasi,IN,India,2
+2005,Hyderabad,IN,India,Vinukonda,IN,India,18
+2005,Härryda,SE,Sweden,Naucalpan de Juárez,MX,Mexico,1
+2005,Ibirité,BR,Brazil,Itapira,BR,Brazil,1
+2005,Ibirité,BR,Brazil,Jardim Paulista,BR,Brazil,2
+2005,Ilha do Governador,BR,Brazil,Inhaúma,BR,Brazil,1
+2005,Illkirch-Graffenstaden,FR,France,Strasbourg,FR,France,2
+2005,Ingham,US,United States,Santiago,CL,Chile,6
+2005,Innsbruck,AT,Austria,Konstanz,DE,Germany,1
+2005,Innsbruck,AT,Austria,Tübingen,DE,Germany,1
+2005,Innsbruck,AT,Austria,Winterthur,CH,Switzerland,1
+2005,Iraja,BR,Brazil,Itaipu,BR,Brazil,1
+2005,Iraja,BR,Brazil,Jagarepagua,BR,Brazil,1
+2005,Iraja,BR,Brazil,Tijuca,BR,Brazil,1
+2005,Istanbul,TR,Turkey,Vauhallan,FR,France,2
+2005,Itaipu,BR,Brazil,Jagarepagua,BR,Brazil,1
+2005,Itaipu,BR,Brazil,Tijuca,BR,Brazil,1
+2005,Itapira,BR,Brazil,Jardim Paulista,BR,Brazil,2
+2005,Izmir,TR,Turkey,Çan,TR,Turkey,3
+2005,Jaboticabal,BR,Brazil,Ribeirao Preto,BR,Brazil,5
+2005,Jaboticabal,BR,Brazil,Sertaozinho,BR,Brazil,1
+2005,Jagarepagua,BR,Brazil,Louvil,FR,France,2
+2005,Jagarepagua,BR,Brazil,Tijuca,BR,Brazil,1
+2005,Jardim Paulista,BR,Brazil,Joinville,BR,Brazil,4
+2005,Jardim Paulista,BR,Brazil,Ribeirao Preto,BR,Brazil,2
+2005,Jefferson,US,United States,Oakland,US,United States,1
+2005,Jefferson,US,United States,Xiamen,CN,China,1
+2005,Jiangyan,CN,China,Shenzhen,CN,China,2
+2005,Jinan,CN,China,Randwick,AU,Australia,1
+2005,Jinan,CN,China,Sydney,AU,Australia,2
+2005,Jindo,KR,South Korea,Suwon,KR,South Korea,2
+2005,Jingmen,CN,China,Shanghai,CN,China,3
+2005,Jingmen,CN,China,Shenzhen,CN,China,6
+2005,Jingmen,CN,China,Wuhan,CN,China,3
+2005,Jinhua,CN,China,Newcastle,AU,Australia,1
+2005,Jinhua,CN,China,Orange,US,United States,1
+2005,Jinhua,CN,China,Port Stephens,AU,Australia,1
+2005,Joinville,BR,Brazil,Ribeirao Preto,BR,Brazil,2
+2005,Junagadh,IN,India,Nalgonda,IN,India,1
+2005,Junagadh,IN,India,Vadodara,IN,India,1
+2005,Jundiaí,BR,Brazil,Nova Almeida,BR,Brazil,2
+2005,Jundiaí,BR,Brazil,Presidente Jânio Quadros,BR,Brazil,1
+2005,Jundiaí,BR,Brazil,Se,BR,Brazil,3
+2005,Kalka,IN,India,Lucknow,IN,India,1
+2005,Kalyan,IN,India,Mumbai,IN,India,10
+2005,Kalyan,IN,India,Pen,IN,India,3
+2005,Kalyan,IN,India,Tekkali,IN,India,1
+2005,Kalyan,IN,India,Thane,IN,India,10
+2005,Kalyan,IN,India,Ulhasnagar,IN,India,1
+2005,Kanpur,IN,India,Kundapura,IN,India,3
+2005,Kanpur,IN,India,Lucknow,IN,India,3
+2005,Karimnagar,IN,India,Lucknow,IN,India,1
+2005,Kasauli,IN,India,Mercer,US,United States,1
+2005,Kasauli,IN,India,Pune,IN,India,1
+2005,Kent,US,United States,Los Angeles,US,United States,4
+2005,Kent,US,United States,Natrona,US,United States,1
+2005,Kent,US,United States,Orange,US,United States,3
+2005,Kent,US,United States,Pontotoc,US,United States,1
+2005,Kent,US,United States,Riverside,US,United States,3
+2005,King,US,United States,Kitsap,US,United States,2
+2005,King,US,United States,Maricopa,US,United States,2
+2005,King,US,United States,Medina,US,United States,6
+2005,King,US,United States,Shanghai,CN,China,2
+2005,King,US,United States,Talcahuano,CL,Chile,1
+2005,King,US,United States,Ventura,US,United States,10
+2005,Kinhi Mahadeo,IN,India,Kolkata,IN,India,1
+2005,Kirakat,IN,India,Mercer,US,United States,1
+2005,Kirakat,IN,India,Paud,IN,India,1
+2005,Kitsap,US,United States,Maricopa,US,United States,1
+2005,Kitsap,US,United States,Shanghai,CN,China,1
+2005,Kitsap,US,United States,Ventura,US,United States,5
+2005,Knox,US,United States,Whatcom,US,United States,3
+2005,Konstanz,DE,Germany,Tübingen,DE,Germany,1
+2005,Konstanz,DE,Germany,Winterthur,CH,Switzerland,1
+2005,Kopargaon,IN,India,Mumbai,IN,India,1
+2005,Kopargaon,IN,India,Pune,IN,India,1
+2005,Kopargaon,IN,India,Vizianagaram,IN,India,1
+2005,Kundapura,IN,India,Lucknow,IN,India,3
+2005,Lafayette,US,United States,Lake,US,United States,1
+2005,Lafayette,US,United States,Mercer,US,United States,1
+2005,Lake,US,United States,Mercer,US,United States,1
+2005,Lake,US,United States,New Castle,US,United States,3
+2005,Lake,US,United States,Pittsburg,US,United States,1
+2005,Lake,US,United States,Shanghai,CN,China,1
+2005,Lake,US,United States,Tewkesbury,GB,United Kingdom,1
+2005,Lake,US,United States,Union,US,United States,1
+2005,Larimer,US,United States,Shelby,US,United States,4
+2005,Lausanne,CH,Switzerland,Morges,CH,Switzerland,1
+2005,Lausanne,CH,Switzerland,Rueil-Malmaison,FR,France,1
+2005,Lausanne,CH,Switzerland,Shanghai,CN,China,1
+2005,Lausanne,CH,Switzerland,Versailles,FR,France,1
+2005,Le Chesnay,FR,France,Mile,CN,China,1
+2005,Le Chesnay,FR,France,Shanghai,CN,China,1
+2005,Leverkusen,DE,Germany,Monheim am Rhein,DE,Germany,8
+2005,Leverkusen,DE,Germany,Reichshof,DE,Germany,8
+2005,Leverkusen,DE,Germany,Stockheim,DE,Germany,4
+2005,Leverkusen,DE,Germany,Wuppertal,DE,Germany,24
+2005,León,MX,Mexico,Worcester,US,United States,1
+2005,Lianyuan,CN,China,Washtenaw,US,United States,1
+2005,Limao,BR,Brazil,Morumbi,BR,Brazil,1
+2005,Limao,BR,Brazil,Raposo Tavares,BR,Brazil,1
+2005,Lisboa,PT,Portugal,Nicolás Romero,MX,Mexico,3
+2005,Lisboa,PT,Portugal,Oeiras E São Julião Da Barra,PT,Portugal,3
+2005,Londrina,BR,Brazil,Matriz,BR,Brazil,8
+2005,Los Angeles,US,United States,Montrose,US,United States,4
+2005,Los Angeles,US,United States,Natrona,US,United States,2
+2005,Los Angeles,US,United States,Orange,US,United States,1
+2005,Los Angeles,US,United States,Pontotoc,US,United States,2
+2005,Los Angeles,US,United States,Riverside,US,United States,4
+2005,Los Angeles,US,United States,Shanghai,CN,China,8
+2005,Los Angeles,US,United States,Shenyang Shì,CN,China,1
+2005,Los Angeles,US,United States,Zengcheng,CN,China,1
+2005,Louisa,US,United States,Montgomery,US,United States,2
+2005,Louisa,US,United States,Santa Clara,US,United States,1
+2005,Lucknow,IN,India,Mercer,US,United States,5
+2005,Lucknow,IN,India,Mumbai,IN,India,5
+2005,Lucknow,IN,India,Nagpur,IN,India,1
+2005,Lucknow,IN,India,Varanasi,IN,India,1
+2005,Lussy-sur-Morges,CH,Switzerland,Schaffhausen,CH,Switzerland,1
+2005,Lussy-sur-Morges,CH,Switzerland,Steißlingen,DE,Germany,1
+2005,Lyngby-Taarbæk,DK,Denmark,Zaanstad,NL,Netherlands,3
+2005,Maharashtra,IN,India,Mumbai,IN,India,1
+2005,Maharashtra,IN,India,Thane,IN,India,1
+2005,Mambalam Gundy,IN,India,Tiruchchirappalli,IN,India,1
+2005,Mambalam Gundy,IN,India,Udaipur,IN,India,1
+2005,Maricopa,US,United States,Shanghai,CN,China,1
+2005,Maricopa,US,United States,Ventura,US,United States,5
+2005,Matriz,BR,Brazil,Portao,BR,Brazil,4
+2005,Matriz,BR,Brazil,São José,BR,Brazil,3
+2005,Matriz,BR,Brazil,São José dos Pinhais,BR,Brazil,4
+2005,McHenry,US,United States,Waukesha,US,United States,1
+2005,Medak,IN,India,Medchal,IN,India,1
+2005,Medchal,IN,India,Mumbai,IN,India,1
+2005,Medchal,IN,India,Pune,IN,India,1
+2005,Mendarda,IN,India,Narasaraopet,IN,India,1
+2005,Mercer,US,United States,Mumbai,IN,India,6
+2005,Mercer,US,United States,New Haven,US,United States,8
+2005,Mercer,US,United States,New London,US,United States,1
+2005,Mercer,US,United States,Paud,IN,India,2
+2005,Mercer,US,United States,Pune,IN,India,1
+2005,Mercer,US,United States,Saint Charles,US,United States,1
+2005,Mercer,US,United States,Somerset,US,United States,3
+2005,Mercer,US,United States,Tel Aviv,IL,Israel,1
+2005,Mercer,US,United States,Union,US,United States,1
+2005,Mercer,US,United States,Yangzhou,CN,China,1
+2005,Middlesex,US,United States,Mumbai,IN,India,1
+2005,Middlesex,US,United States,Nassau,US,United States,1
+2005,Middlesex,US,United States,New Haven,US,United States,5
+2005,Middlesex,US,United States,Norfolk,US,United States,2
+2005,Middlesex,US,United States,Nye,US,United States,1
+2005,Middlesex,US,United States,Prague,CZ,Czech Republic,1
+2005,Middlesex,US,United States,Prince William,US,United States,1
+2005,Middlesex,US,United States,Sami,IN,India,4
+2005,Middlesex,US,United States,Sasvad,IN,India,1
+2005,Middlesex,US,United States,Se,BR,Brazil,2
+2005,Middlesex,US,United States,Shanghai,CN,China,9
+2005,Middlesex,US,United States,Shenzhen,CN,China,1
+2005,Middlesex,US,United States,Somerset,US,United States,1
+2005,Middlesex,US,United States,Thane,IN,India,1
+2005,Middlesex,US,United States,Tiruchchirappalli,IN,India,3
+2005,Middlesex,US,United States,Wise,US,United States,1
+2005,Milano,IT,Italy,Toluca,MX,Mexico,1
+2005,Mississauga,CA,Canada,Zhaoqing,CN,China,2
+2005,Missoula,US,United States,Salt Lake,US,United States,5
+2005,Missoula,US,United States,Sanming,CN,China,1
+2005,Missoula,US,United States,Shanghai,CN,China,2
+2005,Missoula,US,United States,Suzhou,CN,China,3
+2005,Missoula,US,United States,Xinghua,CN,China,1
+2005,Monheim am Rhein,DE,Germany,Reichshof,DE,Germany,5
+2005,Monheim am Rhein,DE,Germany,Stockheim,DE,Germany,2
+2005,Monheim am Rhein,DE,Germany,Wuppertal,DE,Germany,15
+2005,Monroe,US,United States,Santiago,CL,Chile,2
+2005,Monterrey,MX,Mexico,San Pedro Garza García,MX,Mexico,6
+2005,Montgomery,US,United States,Nagpur,IN,India,1
+2005,Montgomery,US,United States,Orleans,US,United States,2
+2005,Montgomery,US,United States,San Diego,US,United States,2
+2005,Montgomery,US,United States,Santa Clara,US,United States,2
+2005,Montgomery,US,United States,Wuhan,CN,China,5
+2005,Montréal,CA,Canada,San Mateo,US,United States,2
+2005,Montréal,CA,Canada,Xi'an,CN,China,1
+2005,Morges,CH,Switzerland,Rueil-Malmaison,FR,France,1
+2005,Morges,CH,Switzerland,Shanghai,CN,China,1
+2005,Morges,CH,Switzerland,Versailles,FR,France,1
+2005,Morris,US,United States,Oberkrämer,DE,Germany,1
+2005,Morris,US,United States,Passaic,US,United States,1
+2005,Morris,US,United States,Potsdam,DE,Germany,1
+2005,Morumbi,BR,Brazil,Raposo Tavares,BR,Brazil,1
+2005,Mumbai,IN,India,New Haven,US,United States,13
+2005,Mumbai,IN,India,New London,US,United States,1
+2005,Mumbai,IN,India,Nye,US,United States,1
+2005,Mumbai,IN,India,Prince William,US,United States,1
+2005,Mumbai,IN,India,Pune,IN,India,1
+2005,Mumbai,IN,India,Saint Charles,US,United States,1
+2005,Mumbai,IN,India,Somerset,US,United States,1
+2005,Mumbai,IN,India,Thane,IN,India,31
+2005,Mumbai,IN,India,Tiruppur,IN,India,8
+2005,Mumbai,IN,India,Vizianagaram,IN,India,1
+2005,N. 8,BR,Brazil,Porto Alegre,BR,Brazil,4
+2005,Nagpur,IN,India,Varanasi,IN,India,2
+2005,Nanjing,CN,China,Nantong,CN,China,2
+2005,Nanjing,CN,China,Shanghai,CN,China,8
+2005,Nanjing,CN,China,Washtenaw,US,United States,1
+2005,Nassau,US,United States,Prague,CZ,Czech Republic,1
+2005,Natrona,US,United States,Pontotoc,US,United States,1
+2005,Natrona,US,United States,Riverside,US,United States,2
+2005,Naucalpan de Juárez,MX,Mexico,Tarrant,US,United States,1
+2005,New Castle,US,United States,Pittsburg,US,United States,3
+2005,New Castle,US,United States,Shanghai,CN,China,3
+2005,New Castle,US,United States,Tewkesbury,GB,United Kingdom,3
+2005,New Castle,US,United States,Union,US,United States,3
+2005,New Haven,US,United States,New London,US,United States,8
+2005,New Haven,US,United States,Nye,US,United States,5
+2005,New Haven,US,United States,Orange,US,United States,1
+2005,New Haven,US,United States,Prince William,US,United States,5
+2005,New Haven,US,United States,Saint Charles,US,United States,8
+2005,New Haven,US,United States,Shanghai,CN,China,3
+2005,New Haven,US,United States,Somerset,US,United States,5
+2005,New London,US,United States,Saint Charles,US,United States,1
+2005,New York,US,United States,Richmond,US,United States,4
+2005,Newcastle,AU,Australia,Port Stephens,AU,Australia,1
+2005,Newcastle-under-Lyme,GB,United Kingdom,Yantai,CN,China,2
+2005,Nicolás Romero,MX,Mexico,Oeiras E São Julião Da Barra,PT,Portugal,1
+2005,Norfolk,US,United States,Thane,IN,India,1
+2005,Norfolk,US,United States,Wise,US,United States,1
+2005,Nova Almeida,BR,Brazil,Paulínia,BR,Brazil,1
+2005,Nova Almeida,BR,Brazil,U.T.P. Oeste,BR,Brazil,1
+2005,Nye,US,United States,Prince William,US,United States,1
+2005,Nye,US,United States,Somerset,US,United States,1
+2005,Oakland,US,United States,Sanming,CN,China,1
+2005,Oakland,US,United States,Xiamen,CN,China,1
+2005,Oberhausen,DE,Germany,Reichshof,DE,Germany,1
+2005,Oberhausen,DE,Germany,Wuppertal,DE,Germany,3
+2005,Oberkrämer,DE,Germany,Passaic,US,United States,1
+2005,Oberkrämer,DE,Germany,Potsdam,DE,Germany,1
+2005,Orange,US,United States,Pune,IN,India,2
+2005,Orange,US,United States,Riverside,US,United States,1
+2005,Orange,US,United States,Seminole,US,United States,1
+2005,Orange,US,United States,Shanghai,CN,China,3
+2005,Orange,US,United States,Shenyang Shì,CN,China,1
+2005,Orange,US,United States,Shenzhen,CN,China,1
+2005,Orange,US,United States,Yong'an,CN,China,1
+2005,Osasco,BR,Brazil,Paulínia,BR,Brazil,1
+2005,Osasco,BR,Brazil,Vila Matilde,BR,Brazil,1
+2005,Passaic,US,United States,Potsdam,DE,Germany,1
+2005,Paulínia,BR,Brazil,Vila Matilde,BR,Brazil,1
+2005,Pen,IN,India,Tekkali,IN,India,1
+2005,Pen,IN,India,Thane,IN,India,6
+2005,Pima,US,United States,Riverside,US,United States,2
+2005,Pima,US,United States,Sevilla,ES,Spain,4
+2005,Pima,US,United States,Tsukuba,JP,Japan,2
+2005,Pingdingshan,CN,China,Shenzhen,CN,China,1
+2005,Piracicaba,BR,Brazil,Ribeirao Preto,BR,Brazil,5
+2005,Pittsburg,US,United States,Shanghai,CN,China,1
+2005,Pittsburg,US,United States,Tewkesbury,GB,United Kingdom,1
+2005,Pittsburg,US,United States,Union,US,United States,1
+2005,Plymouth,US,United States,Shanghai,CN,China,2
+2005,Pontotoc,US,United States,Riverside,US,United States,2
+2005,Portao,BR,Brazil,São José,BR,Brazil,1
+2005,Portao,BR,Brazil,São José dos Pinhais,BR,Brazil,1
+2005,Prince William,US,United States,Somerset,US,United States,1
+2005,Puente Alto,CL,Chile,Temuco,CL,Chile,4
+2005,Punalur,IN,India,Vasai,IN,India,2
+2005,Pune,IN,India,Santa Clara,US,United States,16
+2005,Pune,IN,India,Vizianagaram,IN,India,1
+2005,Randwick,AU,Australia,Sydney,AU,Australia,2
+2005,Reichshof,DE,Germany,Stockheim,DE,Germany,2
+2005,Reichshof,DE,Germany,Wuppertal,DE,Germany,18
+2005,Riverside,US,United States,Sevilla,ES,Spain,2
+2005,Riverside,US,United States,Tsukuba,JP,Japan,1
+2005,Rueil-Malmaison,FR,France,Shanghai,CN,China,1
+2005,Rueil-Malmaison,FR,France,Versailles,FR,France,1
+2005,Salt Lake,US,United States,San Diego,US,United States,1
+2005,Salt Lake,US,United States,Sanming,CN,China,1
+2005,Salt Lake,US,United States,Shanghai,CN,China,4
+2005,Salt Lake,US,United States,Suzhou,CN,China,3
+2005,Salt Lake,US,United States,Xinghua,CN,China,1
+2005,San Bernardino,US,United States,Xinghua,CN,China,2
+2005,San Diego,US,United States,Santa Clara,US,United States,5
+2005,San Diego,US,United States,Shanghai,CN,China,4
+2005,San Diego,US,United States,Tijuca,BR,Brazil,1
+2005,San Francisco,US,United States,San Mateo,US,United States,10
+2005,San Francisco,US,United States,Santa Clara,US,United States,5
+2005,San Mateo,US,United States,Santa Clara,US,United States,8
+2005,San Mateo,US,United States,Wuhan,CN,China,2
+2005,San Mateo,US,United States,Xi'an,CN,China,2
+2005,Sanming,CN,China,Shanghai,CN,China,1
+2005,Sanming,CN,China,Xinghua,CN,China,1
+2005,Santa Barbara,US,United States,Shanghai,CN,China,2
+2005,Santa Barbara,US,United States,Zhongshan,CN,China,2
+2005,Santa Clara,US,United States,Washington,US,United States,2
+2005,Santiago,CL,Chile,Wake,US,United States,1
+2005,Saratoga,US,United States,Schenectady,US,United States,3
+2005,Schaffhausen,CH,Switzerland,Steißlingen,DE,Germany,1
+2005,Se,BR,Brazil,Somerset,US,United States,1
+2005,Se,BR,Brazil,Westchester,US,United States,1
+2005,Sevilla,ES,Spain,Tsukuba,JP,Japan,2
+2005,Shanghai,CN,China,Shenyang,CN,China,4
+2005,Shanghai,CN,China,Shenzhen,CN,China,2
+2005,Shanghai,CN,China,Suzhou,CN,China,5
+2005,Shanghai,CN,China,Tewkesbury,GB,United Kingdom,1
+2005,Shanghai,CN,China,Union,US,United States,1
+2005,Shanghai,CN,China,Ventura,US,United States,5
+2005,Shanghai,CN,China,Versailles,FR,France,1
+2005,Shanghai,CN,China,Wuhan,CN,China,1
+2005,Shanghai,CN,China,Wujiang,CN,China,2
+2005,Shanghai,CN,China,Xinghua,CN,China,1
+2005,Shanghai,CN,China,Yichang,CN,China,1
+2005,Shenyang Shì,CN,China,Shenzhen,CN,China,1
+2005,Shenyang Shì,CN,China,Yong'an,CN,China,1
+2005,Shenzhen,CN,China,Tianjin,CN,China,1
+2005,Shenzhen,CN,China,Washington,US,United States,1
+2005,Shenzhen,CN,China,Wuhan,CN,China,2
+2005,Shenzhen,CN,China,Yantai,CN,China,3
+2005,Shenzhen,CN,China,Yong'an,CN,China,1
+2005,Somerset,US,United States,Tel Aviv,IL,Israel,1
+2005,Somerset,US,United States,Union,US,United States,2
+2005,Somerset,US,United States,Yangzhou,CN,China,2
+2005,Stafford,US,United States,Trichur,IN,India,1
+2005,Stockheim,DE,Germany,Wuppertal,DE,Germany,6
+2005,São Carlos,BR,Brazil,Tres Aliancas,BR,Brazil,1
+2005,São José,BR,Brazil,São José dos Pinhais,BR,Brazil,1
+2005,São José dos Campos,BR,Brazil,Tompkins,US,United States,2
+2005,Tekkali,IN,India,Thane,IN,India,2
+2005,Terra Rica,BR,Brazil,Tres Aliancas,BR,Brazil,1
+2005,Tewkesbury,GB,United Kingdom,Union,US,United States,1
+2005,Thane,IN,India,Ulhasnagar,IN,India,1
+2005,Tianjin,CN,China,Wayne,US,United States,3
+2005,Tiruchchirappalli,IN,India,Udaipur,IN,India,1
+2005,Tübingen,DE,Germany,Winterthur,CH,Switzerland,1
+2005,Union,US,United States,Yangzhou,CN,China,1
+2005,Valparaíso,MX,Mexico,Zapopan,MX,Mexico,2
+2005,Vancouver,CA,Canada,Vitoria,BR,Brazil,1
+2005,Wake,US,United States,Yokohama,JP,Japan,2
+2005,Whatcom,US,United States,Winnebago,US,United States,1
+2005,Worcester,US,United States,Yichun,CN,China,1
+2005,Zapopan,MX,Mexico,Zapotlanejo,MX,Mexico,4

@@ -1,0 +1,743 @@
+year,city_1,country_1,city_2,country_2,weight
+1996,Abstatt,Germany,Barao de Geraldo,Brazil,1
+1996,Abstatt,Germany,Markgröningen,Germany,1
+1996,Abstatt,Germany,Mühlacker,Germany,1
+1996,Abstatt,Germany,Schwieberdingen,Germany,1
+1996,Aguascalientes,Mexico,Miami-Dade,United States,1
+1996,Ahmadabad,India,Hyderabad,India,2
+1996,Ahmadabad,India,Mutterstadt,Germany,1
+1996,Ahmadabad,India,Oslo,Norway,1
+1996,Alameda,United States,Bangalore,India,2
+1996,Alameda,United States,Calgary,Canada,2
+1996,Alameda,United States,Cook,United States,1
+1996,Alameda,United States,Distrito Federal,Mexico,4
+1996,Alameda,United States,Fort Tondiarpet,India,1
+1996,Alameda,United States,San Mateo,United States,2
+1996,Alameda,United States,Santa Clara,United States,14
+1996,Alcobendas,Spain,Cook,United States,1
+1996,Alcobendas,Spain,Distrito Federal,Mexico,1
+1996,Alcobendas,Spain,Moscow City,Russia,3
+1996,Alginet,Spain,Kingston,Canada,2
+1996,Alginet,Spain,Piracicaba,Brazil,1
+1996,Alipur,India,Boucherville,Canada,1
+1996,Alipur,India,Dorval,Canada,2
+1996,Alipur,India,Kolkata,India,3
+1996,Alipur,India,Montréal,Canada,1
+1996,Alipur,India,Pima,United States,3
+1996,Alipur,India,Stark,United States,3
+1996,Allahabad,India,Delhi,India,12
+1996,Allegheny,United States,Beijing,China,1
+1996,Allegheny,United States,Dane,United States,1
+1996,Allegheny,United States,Kozhikode,India,2
+1996,Ankara,Turkey,Berlin,Germany,4
+1996,Ankara,Turkey,Contra Costa,United States,1
+1996,Ankara,Turkey,Fairfield,United States,1
+1996,Ankara,Turkey,Kawasaki,Japan,1
+1996,Ankara,Turkey,Santa Barbara,United States,1
+1996,Ankara,Turkey,Santa Clara,United States,1
+1996,Ankara,Turkey,Travis,United States,1
+1996,Antwerpen,Belgium,Brasschaat,Belgium,1
+1996,Antwerpen,Belgium,Destelbergen,Belgium,1
+1996,Antwerpen,Belgium,Diest,Belgium,1
+1996,Antwerpen,Belgium,Gent,Belgium,2
+1996,Antwerpen,Belgium,Keerbergen,Belgium,1
+1996,Antwerpen,Belgium,Lochristi,Belgium,1
+1996,Antwerpen,Belgium,Nanjing,China,1
+1996,Anyang,China,Jinan,South Korea,1
+1996,Anyang,China,Pohang,South Korea,1
+1996,Arlington,United States,Broward,United States,1
+1996,Arlington,United States,Delhi,India,1
+1996,Arlington,United States,Fayette,United States,2
+1996,Arlington,United States,Hyderabad,India,1
+1996,Arlington,United States,Middlesex,United States,2
+1996,Arlington,United States,Orange,United States,1
+1996,Arlington,United States,Suffolk,United States,1
+1996,Atizapán de Zaragoza,Mexico,Dakota,United States,4
+1996,Atizapán de Zaragoza,Mexico,Hennepin,United States,1
+1996,Aurangabad,India,Gyōda,Japan,1
+1996,Aurangabad,India,Tokyo,Japan,2
+1996,Aurangabad,India,Yokkaichi,Japan,1
+1996,Bad Dürkheim,Germany,Böhl-Iggelheim,Germany,2
+1996,Bad Dürkheim,Germany,Fußgönheim,Germany,2
+1996,Bad Dürkheim,Germany,Hirschberg an der Bergstraße,Germany,2
+1996,Bad Dürkheim,Germany,Kirrweiler (Pfalz),Germany,2
+1996,Bad Dürkheim,Germany,Ludwigshafen am Rhein,Germany,2
+1996,Bad Dürkheim,Germany,Mutterstadt,Germany,2
+1996,Bad Dürkheim,Germany,Saúde,Brazil,2
+1996,Bad Krozingen,Germany,The Msunduzi,South Africa,1
+1996,Bad Vilbel,Germany,Bischofsheim,Germany,2
+1996,Bad Vilbel,Germany,Egelsbach,Germany,1
+1996,Bad Vilbel,Germany,Florstadt,Germany,1
+1996,Bad Vilbel,Germany,Frankfurt am Main,Germany,1
+1996,Bad Vilbel,Germany,Hofheim am Taunus,Germany,4
+1996,Bad Vilbel,Germany,Mumbai,India,3
+1996,Baltimore,United States,Carroll,United States,2
+1996,Baltimore,United States,Hillsborough,United States,1
+1996,Baltimore,United States,Se,Brazil,1
+1996,Bangalore,India,Chiba,Japan,1
+1996,Bangalore,India,Chittoor,India,3
+1996,Bangalore,India,Collin,United States,10
+1996,Bangalore,India,Cook,United States,2
+1996,Bangalore,India,Dallas,United States,9
+1996,Bangalore,India,Fairfax,United States,1
+1996,Bangalore,India,Fayette,United States,1
+1996,Bangalore,India,Frederick,United States,1
+1996,Bangalore,India,Hyderabad,India,3
+1996,Bangalore,India,Lake,United States,2
+1996,Bangalore,India,Morris,United States,3
+1996,Bangalore,India,Multnomah,United States,1
+1996,Bangalore,India,Oktibbeha,United States,1
+1996,Bangalore,India,Passaic,United States,1
+1996,Bangalore,India,Santa Clara,United States,3
+1996,Bangalore,India,Tokyo,Japan,1
+1996,Bangalore,India,Yokohama,Japan,3
+1996,Barao de Geraldo,Brazil,Markgröningen,Germany,1
+1996,Barao de Geraldo,Brazil,Mühlacker,Germany,1
+1996,Barao de Geraldo,Brazil,Schwieberdingen,Germany,1
+1996,Bath and North East Somerset,United Kingdom,Delhi,India,1
+1996,Becker,United States,Nkonkobe,South Africa,2
+1996,Beijing,China,Bietigheim-Bissingen,Germany,1
+1996,Beijing,China,Campinas,Brazil,1
+1996,Beijing,China,Dallas,United States,1
+1996,Beijing,China,Dane,United States,1
+1996,Beijing,China,Frederick,United States,1
+1996,Beijing,China,Greater Sudbury,Canada,4
+1996,Beijing,China,Gwangyang,South Korea,1
+1996,Beijing,China,Harris,United States,3
+1996,Beijing,China,Honolulu,United States,2
+1996,Beijing,China,Jindo,South Korea,1
+1996,Beijing,China,Leonberg,Germany,1
+1996,Beijing,China,Lucknow,India,2
+1996,Beijing,China,Montgomery,United States,1
+1996,Beijing,China,Möglingen,Germany,1
+1996,Beijing,China,New Haven,United States,1
+1996,Beijing,China,Palm Beach,United States,1
+1996,Beijing,China,Rpa 3,Brazil,1
+1996,Beijing,China,Shuangbai,China,1
+1996,Beijing,China,Stuttgart,Germany,1
+1996,Beijing,China,Tamm,Germany,1
+1996,Beijing,China,Ulm,Germany,1
+1996,Beijing,China,Ulsan,China,3
+1996,Beijing,China,Ulsan,South Korea,1
+1996,Beijing,China,Wake,United States,4
+1996,Beijing,China,Yongin,South Korea,1
+1996,Benton,United States,Stellenbosch,South Africa,2
+1996,Bergen,United States,City of Cape Town,South Africa,1
+1996,Bergisch Gladbach,Germany,City of Johannesburg,South Africa,1
+1996,Bergisch Gladbach,Germany,Kürten,Germany,1
+1996,Bergisch Gladbach,Germany,Leverkusen,Germany,1
+1996,Bergisch Gladbach,Germany,Radevormwald,Germany,1
+1996,Berkshire,United States,City of Johannesburg,South Africa,2
+1996,Berlin,Germany,City of Cape Town,South Africa,1
+1996,Berlin,Germany,Nuthetal,Germany,1
+1996,Berlin,Germany,Santiago,Chile,1
+1996,Bernalillo,United States,Guadalajara,Mexico,2
+1996,Bhiwandi,India,Eschborn,Germany,1
+1996,Bhiwandi,India,Hofheim am Taunus,Germany,1
+1996,Bhiwandi,India,Mumbai,India,4
+1996,Bhiwandi,India,Thane,India,2
+1996,Bhopal,India,Harris,United States,1
+1996,Bhopal,India,Montgomery,United States,1
+1996,Bhopal,India,Pinellas,United States,1
+1996,Bietigheim-Bissingen,Germany,Leonberg,Germany,1
+1996,Bietigheim-Bissingen,Germany,Möglingen,Germany,1
+1996,Bietigheim-Bissingen,Germany,Stuttgart,Germany,1
+1996,Bietigheim-Bissingen,Germany,Tamm,Germany,1
+1996,Bietigheim-Bissingen,Germany,Ulm,Germany,1
+1996,Bischofsheim,Germany,Egelsbach,Germany,1
+1996,Bischofsheim,Germany,Florstadt,Germany,1
+1996,Bischofsheim,Germany,Frankfurt am Main,Germany,1
+1996,Bischofsheim,Germany,Hofheim am Taunus,Germany,4
+1996,Bischofsheim,Germany,Mumbai,India,3
+1996,Bombay,India,Mumbai,India,2
+1996,Bombay,India,Thane,India,2
+1996,Botafogo,Brazil,Ilha do Governador,Brazil,1
+1996,Botafogo,Brazil,Jagarepagua,Brazil,1
+1996,Botafogo,Brazil,Mendes,Brazil,1
+1996,Boucherville,Canada,Dorval,Canada,2
+1996,Boucherville,Canada,Montréal,Canada,1
+1996,Bragança Paulista,Brazil,Pinheiros,Brazil,1
+1996,Brasschaat,Belgium,Destelbergen,Belgium,1
+1996,Brasschaat,Belgium,Diest,Belgium,1
+1996,Brasschaat,Belgium,Gent,Belgium,2
+1996,Brasschaat,Belgium,Keerbergen,Belgium,1
+1996,Brasschaat,Belgium,Lochristi,Belgium,1
+1996,Brasschaat,Belgium,Nanjing,China,1
+1996,Brazileia,Brazil,Frederick,United States,3
+1996,Brazileia,Brazil,New Castle,United States,1
+1996,Bronx,United States,Huitzilac,Mexico,1
+1996,Bronx,United States,New York,United States,1
+1996,Broward,United States,Delhi,India,1
+1996,Broward,United States,Fayette,United States,1
+1996,Broward,United States,Middlesex,United States,1
+1996,Broward,United States,New Haven,United States,1
+1996,Broward,United States,Nkonkobe,South Africa,1
+1996,Broward,United States,Oakland,United States,2
+1996,Broward,United States,Shanghai,China,2
+1996,Broward,United States,Wayne,United States,1
+1996,Bucks,United States,Delhi,India,2
+1996,Bucks,United States,Fairfield,United States,1
+1996,Bucks,United States,Mercer,United States,1
+1996,Bucks,United States,Middlesex,United States,1
+1996,Bucks,United States,Monmouth,United States,2
+1996,Butler,United States,City of Johannesburg,South Africa,1
+1996,Böhl-Iggelheim,Germany,Fußgönheim,Germany,2
+1996,Böhl-Iggelheim,Germany,Hirschberg an der Bergstraße,Germany,2
+1996,Böhl-Iggelheim,Germany,Kirrweiler (Pfalz),Germany,2
+1996,Böhl-Iggelheim,Germany,Ludwigshafen am Rhein,Germany,2
+1996,Böhl-Iggelheim,Germany,Mutterstadt,Germany,2
+1996,Böhl-Iggelheim,Germany,Saúde,Brazil,2
+1996,Böhl-Iggelheim,Germany,Shanghai,China,1
+1996,Böhl-Iggelheim,Germany,Speyer,Germany,1
+1996,Böhl-Iggelheim,Germany,Wissen,Germany,1
+1996,Cadereyta Jiménez,Mexico,Monterrey,Mexico,4
+1996,Cadereyta Jiménez,Mexico,Nadadores,Mexico,2
+1996,Calgary,Canada,Distrito Federal,Mexico,2
+1996,Calgary,Canada,San Mateo,United States,1
+1996,Calgary,Canada,Santa Clara,United States,4
+1996,Cambria,United States,Istanbul,Turkey,1
+1996,Cambria,United States,Schenectady,United States,3
+1996,Cambria,United States,Schoharie,United States,1
+1996,Campina Grande,Brazil,Se,Brazil,1
+1996,Campinas,Brazil,Hunterdon,United States,1
+1996,Campinas,Brazil,Monmouth,United States,1
+1996,Campinas,Brazil,Queens,United States,1
+1996,Campinas,Brazil,Rock,United States,1
+1996,Campinas,Brazil,Rpa 3,Brazil,1
+1996,Campinas,Brazil,Somerset,United States,1
+1996,Campinas,Brazil,Union,United States,1
+1996,Campinas,Brazil,Vermillion,United States,1
+1996,Campo Belo,Brazil,Hillsborough,United States,1
+1996,Campo Grande,Brazil,Heidenheim an der Brenz,Germany,2
+1996,Campo Grande,Brazil,Horgenzell,Germany,2
+1996,Campo Grande,Brazil,Nattheim,Germany,2
+1996,Campo Grande,Brazil,Steinheim am Albuch,Germany,2
+1996,Carroll,United States,Hillsborough,United States,2
+1996,Carroll,United States,Se,Brazil,2
+1996,Carver,United States,Ethekwini,South Africa,1
+1996,Centro-Sul,Brazil,Noroeste,Brazil,1
+1996,Centro-Sul,Brazil,Pampulha,Brazil,3
+1996,Chandigarh,India,Delhi,India,1
+1996,Changchun,China,Franklin,United States,2
+1996,Changsha,China,Cook,United States,2
+1996,Chengdu,China,City of Johannesburg,South Africa,1
+1996,Chengdu,China,Meerbusch,Germany,1
+1996,Chengdu,China,Qingdao,China,1
+1996,Chiba,Japan,Tokyo,Japan,1
+1996,Chiba,Japan,Yokohama,Japan,3
+1996,Chittoor,India,Collin,United States,3
+1996,Chittoor,India,Dallas,United States,2
+1996,Chittoor,India,Hyderabad,India,1
+1996,Chittoor,India,Morris,United States,1
+1996,City of Cape Town,South Africa,Hennepin,United States,1
+1996,City of Cape Town,South Africa,Kleinmachnow,Germany,1
+1996,City of Cape Town,South Africa,Norwich,United Kingdom,7
+1996,City of Cape Town,South Africa,Nuthetal,Germany,2
+1996,City of Johannesburg,South Africa,City of Tshwane,South Africa,1
+1996,City of Johannesburg,South Africa,Ekurhuleni,South Africa,8
+1996,City of Johannesburg,South Africa,Kürten,Germany,1
+1996,City of Johannesburg,South Africa,Leverkusen,Germany,1
+1996,City of Johannesburg,South Africa,Meerbusch,Germany,3
+1996,City of Johannesburg,South Africa,Neukirchen-Vluyn,Germany,2
+1996,City of Johannesburg,South Africa,Pennington,United States,2
+1996,City of Johannesburg,South Africa,Radevormwald,Germany,1
+1996,City of Tshwane,South Africa,Dublin,Ireland,2
+1996,City of Tshwane,South Africa,Ekurhuleni,South Africa,1
+1996,Collin,United States,Dallas,United States,9
+1996,Collin,United States,Hubli,India,2
+1996,Collin,United States,Hyderabad,India,3
+1996,Collin,United States,Morris,United States,3
+1996,Contra Costa,United States,Mumbai,India,1
+1996,Contra Costa,United States,Santa Barbara,United States,1
+1996,Contra Costa,United States,Santa Clara,United States,1
+1996,Cook,United States,Cowley,United States,1
+1996,Cook,United States,Distrito Federal,Mexico,2
+1996,Cook,United States,Dolgoprudny,Russia,1
+1996,Cook,United States,Dupage,United States,2
+1996,Cook,United States,Fort Tondiarpet,India,1
+1996,Cook,United States,Ingham,United States,1
+1996,Cook,United States,Lake,United States,2
+1996,Cook,United States,Los Angeles,United States,1
+1996,Cook,United States,Madrid,Spain,2
+1996,Cook,United States,Moscow City,Russia,6
+1996,Cook,United States,Podol'skiy rayon,Russia,1
+1996,Cook,United States,Shanghai,China,1
+1996,Cook,United States,Zapopan,Mexico,1
+1996,Cook,United States,Zhoukou,China,1
+1996,Cowley,United States,Dupage,United States,2
+1996,Cowley,United States,Los Angeles,United States,1
+1996,Cowley,United States,Zapopan,Mexico,1
+1996,Crawford,United States,Sambalpur,India,2
+1996,Cuernavaca,Mexico,Ethekwini,South Africa,1
+1996,Cuernavaca,Mexico,New Haven,United States,1
+1996,Cuernavaca,Mexico,Prince William,United States,1
+1996,Cuernavaca,Mexico,Warren,United States,1
+1996,Dachau,Germany,Passo do Sabao,Brazil,1
+1996,Dadri,India,Delhi,India,4
+1996,Dadri,India,Ghaziabad,India,1
+1996,Dakota,United States,Hennepin,United States,4
+1996,Dallas,United States,Hyderabad,India,2
+1996,Dallas,United States,Morris,United States,2
+1996,Dallas,United States,Wake,United States,4
+1996,Darmstadt,Germany,Hofheim am Taunus,Germany,1
+1996,Darmstadt,Germany,Mumbai,India,5
+1996,Darmstadt,Germany,Niedernhausen,Germany,1
+1996,Darmstadt,Germany,Thane,India,1
+1996,Delhi,India,Fairfield,United States,3
+1996,Delhi,India,Faridabad,India,5
+1996,Delhi,India,Fayette,United States,1
+1996,Delhi,India,Frankfurt am Main,Germany,1
+1996,Delhi,India,Gurgaon,India,1
+1996,Delhi,India,Los Angeles,United States,1
+1996,Delhi,India,Mercer,United States,1
+1996,Delhi,India,Middlesex,United States,2
+1996,Delhi,India,Monmouth,United States,2
+1996,Delhi,India,Moscow City,Russia,1
+1996,Delhi,India,Oakland,United States,1
+1996,Delhi,India,Reinheim,Germany,1
+1996,Delhi,India,Santa Clara,United States,1
+1996,Denver,United States,Porto Alegre,Brazil,1
+1996,Denver,United States,Se,Brazil,1
+1996,Destelbergen,Belgium,Diest,Belgium,1
+1996,Destelbergen,Belgium,Gent,Belgium,2
+1996,Destelbergen,Belgium,Keerbergen,Belgium,1
+1996,Destelbergen,Belgium,Lochristi,Belgium,1
+1996,Destelbergen,Belgium,Nanjing,China,1
+1996,Dharwad,India,Sundhoffen,France,1
+1996,Dharwad,India,Tirthalli,India,1
+1996,Diest,Belgium,Gent,Belgium,2
+1996,Diest,Belgium,Keerbergen,Belgium,1
+1996,Diest,Belgium,Lochristi,Belgium,1
+1996,Diest,Belgium,Nanjing,China,1
+1996,Distrito Federal,Mexico,Dolgoprudny,Russia,1
+1996,Distrito Federal,Mexico,Huitzilac,Mexico,1
+1996,Distrito Federal,Mexico,Luzerne,United States,1
+1996,Distrito Federal,Mexico,Madrid,Spain,2
+1996,Distrito Federal,Mexico,Moscow City,Russia,6
+1996,Distrito Federal,Mexico,Naucalpan de Juárez,Mexico,1
+1996,Distrito Federal,Mexico,Oosterhout,Netherlands,1
+1996,Distrito Federal,Mexico,Pinellas,United States,1
+1996,Distrito Federal,Mexico,Podol'skiy rayon,Russia,1
+1996,Distrito Federal,Mexico,San Mateo,United States,2
+1996,Distrito Federal,Mexico,Santa Clara,United States,8
+1996,Distrito Federal,Mexico,Tlaltizapán,Mexico,1
+1996,Distrito Federal,Mexico,Tultitlán,Mexico,2
+1996,Distrito Federal,Mexico,Žďár nad Sázavou,Czech Republic,8
+1996,Dolgoprudny,Russia,Madrid,Spain,2
+1996,Dolgoprudny,Russia,Moscow City,Russia,3
+1996,Dolgoprudny,Russia,Podol'skiy rayon,Russia,1
+1996,Dorval,Canada,Montréal,Canada,2
+1996,Dossenheim,Germany,Glashütten,Germany,1
+1996,Dossenheim,Germany,Kangal,Turkey,1
+1996,Dupage,United States,Los Angeles,United States,2
+1996,Dupage,United States,Sapanca,Turkey,2
+1996,Dupage,United States,Zapopan,Mexico,2
+1996,Düsseldorf,Germany,Erkrath,Germany,1
+1996,Düsseldorf,Germany,São José dos Campos,Brazil,1
+1996,Egelsbach,Germany,Frankfurt am Main,Germany,2
+1996,Egelsbach,Germany,Hofheim am Taunus,Germany,2
+1996,Egelsbach,Germany,Kullu,India,1
+1996,Egelsbach,Germany,Mumbai,India,5
+1996,Egelsbach,Germany,Thane,India,1
+1996,Ekurhuleni,South Africa,Noisiel,France,1
+1996,Ekurhuleni,South Africa,San Mateo,United States,1
+1996,Ekurhuleni,South Africa,Waukesha,United States,1
+1996,Emfuleni,South Africa,Fort Bend,United States,1
+1996,Emfuleni,South Africa,Metsimaholo,South Africa,2
+1996,Erkrath,Germany,São José dos Campos,Brazil,1
+1996,Eschborn,Germany,Hofheim am Taunus,Germany,14
+1996,Eschborn,Germany,Mumbai,India,43
+1996,Eschborn,Germany,Thane,India,54
+1996,Ethekwini,South Africa,New Haven,United States,1
+1996,Fairfax,United States,Fayette,United States,1
+1996,Fairfax,United States,Frederick,United States,1
+1996,Fairfax,United States,Passaic,United States,1
+1996,Fairfield,United States,Gurgaon,India,2
+1996,Fairfield,United States,Los Angeles,United States,2
+1996,Fairfield,United States,Mercer,United States,1
+1996,Fairfield,United States,Monmouth,United States,1
+1996,Fairfield,United States,Oakland,United States,2
+1996,Fairfield,United States,Santa Clara,United States,2
+1996,Fairfield,United States,Travis,United States,1
+1996,Faridabad,India,Gurgaon,India,4
+1996,Fayette,United States,Frederick,United States,1
+1996,Fayette,United States,Hyderabad,India,1
+1996,Fayette,United States,Middlesex,United States,2
+1996,Fayette,United States,Orange,United States,1
+1996,Fayette,United States,Passaic,United States,1
+1996,Fayette,United States,Suffolk,United States,1
+1996,Florstadt,Germany,Hofheim am Taunus,Germany,2
+1996,Florstadt,Germany,Mumbai,India,2
+1996,Fort Bend,United States,Metsimaholo,South Africa,2
+1996,Fort Tondiarpet,India,Harris,United States,1
+1996,Fort Tondiarpet,India,King,United States,2
+1996,Fort Tondiarpet,India,Montgomery,United States,4
+1996,Fort Tondiarpet,India,Pune,India,5
+1996,Fort Tondiarpet,India,Story,United States,1
+1996,Frankfurt am Main,Germany,Hofheim am Taunus,Germany,2
+1996,Frankfurt am Main,Germany,Kullu,India,1
+1996,Frankfurt am Main,Germany,Moscow City,Russia,1
+1996,Frankfurt am Main,Germany,Mumbai,India,5
+1996,Frankfurt am Main,Germany,Reinheim,Germany,1
+1996,Frankfurt am Main,Germany,Thane,India,1
+1996,Franklin,United States,São Caetano do Sul,Brazil,2
+1996,Franklin,United States,Washtenaw,United States,4
+1996,Frederick,United States,Montgomery,United States,1
+1996,Frederick,United States,New Castle,United States,3
+1996,Frederick,United States,Passaic,United States,1
+1996,Freguesia do Ó,Brazil,Mühlhausen,Germany,1
+1996,Freguesia do Ó,Brazil,Vila Dirce,Brazil,1
+1996,Fremont,United States,Harris,United States,1
+1996,Fremont,United States,Mumbai,India,1
+1996,Fremont,United States,Union,United States,1
+1996,Fußgönheim,Germany,Hirschberg an der Bergstraße,Germany,2
+1996,Fußgönheim,Germany,Kirrweiler (Pfalz),Germany,2
+1996,Fußgönheim,Germany,Ludwigshafen am Rhein,Germany,2
+1996,Fußgönheim,Germany,Mutterstadt,Germany,2
+1996,Fußgönheim,Germany,Saúde,Brazil,2
+1996,Gent,Belgium,Keerbergen,Belgium,2
+1996,Gent,Belgium,Lochristi,Belgium,2
+1996,Gent,Belgium,Nanjing,China,2
+1996,Glashütten,Germany,Kangal,Turkey,1
+1996,Greene,United States,Juárez,Mexico,2
+1996,Greene,United States,Richmond,United States,2
+1996,Guadalajara,Mexico,Vigo,United States,5
+1996,Guadalajara,Mexico,Zapopan,Mexico,8
+1996,Guadalupe,Mexico,Monterrey,Mexico,5
+1996,Guarujá,Brazil,Se,Brazil,1
+1996,Gurgaon,India,Lake,United States,1
+1996,Gurgaon,India,Los Angeles,United States,1
+1996,Gurgaon,India,Oakland,United States,1
+1996,Gurgaon,India,Santa Clara,United States,1
+1996,Gwangyang,South Korea,Ulsan,China,1
+1996,Gyōda,Japan,Tokyo,Japan,2
+1996,Gyōda,Japan,Yokkaichi,Japan,1
+1996,Hamburg,Germany,Santiago,Chile,2
+1996,Hamburg,Germany,Shelby,United States,2
+1996,Hapcheon,South Korea,Nanjing,China,3
+1996,Harris,United States,Monterrey,Mexico,1
+1996,Harris,United States,Montgomery,United States,1
+1996,Harris,United States,Mumbai,India,1
+1996,Harris,United States,Pinellas,United States,1
+1996,Harris,United States,Union,United States,1
+1996,Hartford,United States,Hyderabad,India,12
+1996,Hartford,United States,Middlesex,United States,4
+1996,Hartford,United States,Santa Clara,United States,4
+1996,Hartford,United States,Sullivan,United States,8
+1996,Hartford,United States,Vishakhapatnam,India,4
+1996,Haßloch,Germany,Kleinniedesheim,Germany,4
+1996,Haßloch,Germany,Ludwigshafen am Rhein,Germany,4
+1996,Haßloch,Germany,Mbombela,South Africa,4
+1996,Haßloch,Germany,Mertesheim,Germany,4
+1996,Haßloch,Germany,Obrigheim (Pfalz),Germany,4
+1996,Haßloch,Germany,Otterstadt,Germany,4
+1996,Haßloch,Germany,Speyer,Germany,4
+1996,Haßloch,Germany,Tulare,United States,4
+1996,Haßloch,Germany,Weinheim,Germany,4
+1996,Heidenheim an der Brenz,Germany,Horgenzell,Germany,3
+1996,Heidenheim an der Brenz,Germany,Nattheim,Germany,3
+1996,Heidenheim an der Brenz,Germany,Steinheim am Albuch,Germany,3
+1996,Heidenheim an der Brenz,Germany,São João d'Aliança,Brazil,1
+1996,Heillecourt,France,Jarville-la-Malgrange,France,1
+1996,Heillecourt,France,Les Côtes-d'Arey,France,1
+1996,Heillecourt,France,Lyon,France,1
+1996,Heillecourt,France,Mooca,Brazil,1
+1996,Hillerse,Germany,Leuven,Belgium,1
+1996,Hillerse,Germany,Santa Isabel Cholula,Mexico,1
+1996,Hillsborough,United States,Se,Brazil,1
+1996,Hirschberg an der Bergstraße,Germany,Kirrweiler (Pfalz),Germany,2
+1996,Hirschberg an der Bergstraße,Germany,Ludwigshafen am Rhein,Germany,2
+1996,Hirschberg an der Bergstraße,Germany,Mutterstadt,Germany,2
+1996,Hirschberg an der Bergstraße,Germany,Saúde,Brazil,2
+1996,Hofheim am Taunus,Germany,Mumbai,India,54
+1996,Hofheim am Taunus,Germany,Niedernhausen,Germany,1
+1996,Hofheim am Taunus,Germany,Thane,India,55
+1996,Honolulu,United States,Shuangbai,China,2
+1996,Horgenzell,Germany,Nattheim,Germany,3
+1996,Horgenzell,Germany,Steinheim am Albuch,Germany,3
+1996,Horgenzell,Germany,São João d'Aliança,Brazil,1
+1996,Howard,United States,Montgomery,United States,1
+1996,Howard,United States,Prince George's,United States,2
+1996,Howard,United States,Shanghai,China,2
+1996,Huddinge,Sweden,Johnson,United States,1
+1996,Huddinge,Sweden,Mumbai,India,1
+1996,Huddinge,Sweden,Stockholm,Sweden,2
+1996,Hudson,United States,Mumbai,India,1
+1996,Hudson,United States,Tinsukia,India,1
+1996,Hudson,United States,Union,United States,2
+1996,Huitzilac,Mexico,New York,United States,1
+1996,Hunterdon,United States,Monmouth,United States,1
+1996,Hunterdon,United States,Queens,United States,1
+1996,Hunterdon,United States,Somerset,United States,1
+1996,Hunterdon,United States,Union,United States,1
+1996,Hyderabad,India,Middlesex,United States,4
+1996,Hyderabad,India,Morris,United States,1
+1996,Hyderabad,India,Orange,United States,1
+1996,Hyderabad,India,Santa Clara,United States,3
+1996,Hyderabad,India,Suffolk,United States,1
+1996,Hyderabad,India,Sullivan,United States,6
+1996,Hyderabad,India,Vishakhapatnam,India,3
+1996,Ilha do Governador,Brazil,Jagarepagua,Brazil,1
+1996,Ilha do Governador,Brazil,Mendes,Brazil,1
+1996,Ingham,United States,Zhoukou,China,1
+1996,Irapuato,Mexico,Multnomah,United States,1
+1996,Irapuato,Mexico,Yolo,United States,4
+1996,Istanbul,Turkey,Palm Beach,United States,3
+1996,Istanbul,Turkey,Schenectady,United States,4
+1996,Istanbul,Turkey,Schoharie,United States,1
+1996,Istanbul,Turkey,İnönü,Turkey,3
+1996,Ixhuatlancillo,Mexico,Nogales,Mexico,2
+1996,Ixhuatlancillo,Mexico,Río Blanco,Mexico,4
+1996,Izmir,Turkey,McHenry,United States,1
+1996,Izmir,Turkey,Northampton,United Kingdom,1
+1996,Izmir,Turkey,Ventimiglia,Italy,1
+1996,Jagarepagua,Brazil,Mendes,Brazil,1
+1996,Jarville-la-Malgrange,France,Les Côtes-d'Arey,France,1
+1996,Jarville-la-Malgrange,France,Lyon,France,1
+1996,Jarville-la-Malgrange,France,Mooca,Brazil,1
+1996,Jinan,South Korea,Pohang,South Korea,1
+1996,Jinhua,China,Mercer,United States,1
+1996,Jinhua,China,Shanghai,China,1
+1996,Jinhua,China,Somerset,United States,1
+1996,Johnson,United States,Mumbai,India,1
+1996,Johnson,United States,Shanghai,China,3
+1996,Johnson,United States,Stockholm,Sweden,2
+1996,Juárez,Mexico,Richmond,United States,1
+1996,Keerbergen,Belgium,Lochristi,Belgium,1
+1996,Keerbergen,Belgium,Nanjing,China,1
+1996,Kempen,Germany,Krefeld,Germany,1
+1996,Kempen,Germany,Leverkusen,Germany,1
+1996,Kempen,Germany,Shanghai,China,1
+1996,Kern,United States,Los Angeles,United States,3
+1996,Kern,United States,Santiago,Chile,1
+1996,King,United States,Matriz,Brazil,2
+1996,King,United States,Story,United States,2
+1996,Kingston,Canada,Piracicaba,Brazil,2
+1996,Kirrweiler (Pfalz),Germany,Ludwigshafen am Rhein,Germany,2
+1996,Kirrweiler (Pfalz),Germany,Mutterstadt,Germany,2
+1996,Kirrweiler (Pfalz),Germany,Saúde,Brazil,2
+1996,Kleinniedesheim,Germany,Ludwigshafen am Rhein,Germany,2
+1996,Kleinniedesheim,Germany,Mbombela,South Africa,2
+1996,Kleinniedesheim,Germany,Mertesheim,Germany,2
+1996,Kleinniedesheim,Germany,Obrigheim (Pfalz),Germany,2
+1996,Kleinniedesheim,Germany,Otterstadt,Germany,2
+1996,Kleinniedesheim,Germany,Speyer,Germany,2
+1996,Kleinniedesheim,Germany,Tulare,United States,2
+1996,Kleinniedesheim,Germany,Weinheim,Germany,2
+1996,Krefeld,Germany,Leverkusen,Germany,1
+1996,Krefeld,Germany,Neuss,Germany,1
+1996,Krefeld,Germany,Ratingen,Germany,2
+1996,Krefeld,Germany,Shanghai,China,1
+1996,Krefeld,Germany,Shenzhen,China,1
+1996,Krefeld,Germany,São Cristóvão,Brazil,2
+1996,Kullu,India,Mumbai,India,7
+1996,Kullu,India,Thane,India,1
+1996,Kure,Japan,Toluca,Mexico,1
+1996,Kürten,Germany,Leverkusen,Germany,1
+1996,Kürten,Germany,Radevormwald,Germany,1
+1996,Lake,United States,Shanghai,China,1
+1996,Landshut,Germany,München,Germany,1
+1996,Landshut,Germany,San Andrés Cholula,Mexico,3
+1996,Landshut,Germany,Steinebach/Sieg,Germany,1
+1996,Lapa,Brazil,Souzas,Brazil,1
+1996,Lapa,Brazil,Valinhos,Brazil,1
+1996,Lausanne,Switzerland,Santa Teresa,Brazil,1
+1996,Leamington,Canada,Nkonkobe,South Africa,2
+1996,Leonberg,Germany,Möglingen,Germany,1
+1996,Leonberg,Germany,Stuttgart,Germany,1
+1996,Leonberg,Germany,Tamm,Germany,1
+1996,Leonberg,Germany,Ulm,Germany,1
+1996,Les Côtes-d'Arey,France,Lyon,France,1
+1996,Les Côtes-d'Arey,France,Mooca,Brazil,1
+1996,Leuven,Belgium,Santa Isabel Cholula,Mexico,1
+1996,Leverkusen,Germany,Radevormwald,Germany,1
+1996,Leverkusen,Germany,Selters (Westerwald),Germany,1
+1996,Leverkusen,Germany,Shanghai,China,1
+1996,Leverkusen,Germany,Vinhedo,Brazil,1
+1996,Lochristi,Belgium,Nanjing,China,1
+1996,Los Angeles,United States,Oakland,United States,1
+1996,Los Angeles,United States,Orange,United States,3
+1996,Los Angeles,United States,Santa Clara,United States,1
+1996,Los Angeles,United States,Santiago,Chile,3
+1996,Los Angeles,United States,Se,Brazil,4
+1996,Los Angeles,United States,Shanghai,China,4
+1996,Los Angeles,United States,Zapopan,Mexico,1
+1996,Ludwigshafen am Rhein,Germany,Mbombela,South Africa,2
+1996,Ludwigshafen am Rhein,Germany,Mertesheim,Germany,2
+1996,Ludwigshafen am Rhein,Germany,Mutterstadt,Germany,2
+1996,Ludwigshafen am Rhein,Germany,Obrigheim (Pfalz),Germany,2
+1996,Ludwigshafen am Rhein,Germany,Otterstadt,Germany,2
+1996,Ludwigshafen am Rhein,Germany,Saúde,Brazil,2
+1996,Ludwigshafen am Rhein,Germany,Speyer,Germany,2
+1996,Ludwigshafen am Rhein,Germany,Tulare,United States,2
+1996,Ludwigshafen am Rhein,Germany,Weinheim,Germany,2
+1996,Luzerne,United States,Pinellas,United States,1
+1996,Lyon,France,Mooca,Brazil,1
+1996,Macomb,United States,Nkonkobe,South Africa,2
+1996,Macomb,United States,Oakland,United States,2
+1996,Macomb,United States,Rosales,Mexico,1
+1996,Macomb,United States,Wayne,United States,2
+1996,Madrid,Spain,Moscow City,Russia,6
+1996,Madrid,Spain,Podol'skiy rayon,Russia,2
+1996,Mangalore,India,Pune,India,2
+1996,Markgröningen,Germany,Mühlacker,Germany,1
+1996,Markgröningen,Germany,Schwieberdingen,Germany,1
+1996,Mbombela,South Africa,Mertesheim,Germany,2
+1996,Mbombela,South Africa,Obrigheim (Pfalz),Germany,2
+1996,Mbombela,South Africa,Otterstadt,Germany,2
+1996,Mbombela,South Africa,Speyer,Germany,2
+1996,Mbombela,South Africa,Tulare,United States,2
+1996,Mbombela,South Africa,Weinheim,Germany,2
+1996,McHenry,United States,Northampton,United Kingdom,1
+1996,McHenry,United States,Ventimiglia,Italy,1
+1996,Mercer,United States,Monmouth,United States,1
+1996,Mercer,United States,Somerset,United States,1
+1996,Mertesheim,Germany,Obrigheim (Pfalz),Germany,2
+1996,Mertesheim,Germany,Otterstadt,Germany,2
+1996,Mertesheim,Germany,Speyer,Germany,2
+1996,Mertesheim,Germany,Tulare,United States,2
+1996,Mertesheim,Germany,Weinheim,Germany,2
+1996,Mexicali,Mexico,Orange,United States,2
+1996,Miami-Dade,United States,Nelson Mandela Bay,South Africa,1
+1996,Middlesex,United States,Monmouth,United States,1
+1996,Middlesex,United States,Orange,United States,1
+1996,Middlesex,United States,Santa Clara,United States,1
+1996,Middlesex,United States,Suffolk,United States,1
+1996,Middlesex,United States,Sullivan,United States,2
+1996,Middlesex,United States,Vishakhapatnam,India,1
+1996,Mococa,Brazil,Ribeirao Preto,Brazil,2
+1996,Mococa,Brazil,Serrana,Brazil,1
+1996,Mococa,Brazil,Sertaozinho,Brazil,2
+1996,Modum,Norway,Mumbai,India,1
+1996,Moema,Brazil,Saúde,Brazil,1
+1996,Moema,Brazil,Se,Brazil,1
+1996,Moema,Brazil,São Caetano do Sul,Brazil,1
+1996,Monclova,Mexico,Saltillo,Mexico,4
+1996,Monclova,Mexico,Torreón,Mexico,1
+1996,Monmouth,United States,Queens,United States,1
+1996,Monmouth,United States,Somerset,United States,1
+1996,Monmouth,United States,Union,United States,1
+1996,Monterrey,Mexico,San Pedro Garza García,Mexico,8
+1996,Montgomery,United States,Pinellas,United States,1
+1996,Montgomery,United States,Prince George's,United States,2
+1996,Montgomery,United States,Shanghai,China,2
+1996,Montgomery,United States,Zapopan,Mexico,1
+1996,Moscow City,Russia,Podol'skiy rayon,Russia,3
+1996,Moscow City,Russia,Reinheim,Germany,1
+1996,Multnomah,United States,Yolo,United States,4
+1996,Mumbai,India,Niedernhausen,Germany,5
+1996,Mumbai,India,Stockholm,Sweden,2
+1996,Mumbai,India,Thane,India,175
+1996,Mumbai,India,Union,United States,2
+1996,Mutterstadt,Germany,Oslo,Norway,1
+1996,Mutterstadt,Germany,Saúde,Brazil,2
+1996,Möglingen,Germany,Stuttgart,Germany,1
+1996,Möglingen,Germany,Tamm,Germany,1
+1996,Möglingen,Germany,Ulm,Germany,1
+1996,Mühlacker,Germany,Schwieberdingen,Germany,1
+1996,Mühlhausen,Germany,Vila Dirce,Brazil,1
+1996,München,Germany,San Andrés Cholula,Mexico,3
+1996,München,Germany,Steinebach/Sieg,Germany,1
+1996,Nattheim,Germany,Steinheim am Albuch,Germany,3
+1996,Nattheim,Germany,São João d'Aliança,Brazil,1
+1996,Neuss,Germany,Shenzhen,China,1
+1996,New Haven,United States,Nkonkobe,South Africa,1
+1996,New Haven,United States,Oakland,United States,2
+1996,New Haven,United States,Querétaro,Mexico,2
+1996,New Haven,United States,Se,Brazil,1
+1996,New Haven,United States,Wayne,United States,1
+1996,New York,United States,Santiago,Chile,3
+1996,Niedernhausen,Germany,Thane,India,1
+1996,Nkandla,South Africa,The Msunduzi,South Africa,1
+1996,Nkonkobe,South Africa,Oakland,United States,2
+1996,Nkonkobe,South Africa,Tecumseh,Canada,1
+1996,Nkonkobe,South Africa,Wayne,United States,2
+1996,Nogales,Mexico,Río Blanco,Mexico,4
+1996,Noisiel,France,Waukesha,United States,1
+1996,Noroeste,Brazil,Pampulha,Brazil,1
+1996,Northampton,United Kingdom,Ventimiglia,Italy,1
+1996,Oakland,United States,Rosales,Mexico,2
+1996,Oakland,United States,Santa Clara,United States,1
+1996,Oakland,United States,Wayne,United States,2
+1996,Obrigheim (Pfalz),Germany,Otterstadt,Germany,2
+1996,Obrigheim (Pfalz),Germany,Speyer,Germany,2
+1996,Obrigheim (Pfalz),Germany,Tulare,United States,2
+1996,Obrigheim (Pfalz),Germany,Weinheim,Germany,2
+1996,Orange,United States,Shanghai,China,1
+1996,Orange,United States,Suffolk,United States,1
+1996,Otterstadt,Germany,Speyer,Germany,2
+1996,Otterstadt,Germany,Tulare,United States,2
+1996,Otterstadt,Germany,Weinheim,Germany,2
+1996,Petrópolis,Brazil,São Mateus do Sul,Brazil,1
+1996,Pforzheim,Germany,Saúde,Brazil,1
+1996,Pforzheim,Germany,Wake,United States,2
+1996,Pima,United States,Shanghai,China,1
+1996,Porto Alegre,Brazil,Se,Brazil,1
+1996,Prince George's,United States,Shanghai,China,4
+1996,Prince George's,United States,Talcher,India,1
+1996,Pune,India,Schenectady,United States,8
+1996,Queens,United States,Somerset,United States,1
+1996,Queens,United States,Union,United States,1
+1996,Ratingen,Germany,São Cristóvão,Brazil,1
+1996,Rende,Italy,Tricarico,Italy,1
+1996,Rende,Italy,Vimercate,Italy,1
+1996,Rende,Italy,Yantai,China,1
+1996,Ribeirao Preto,Brazil,Se,Brazil,2
+1996,Ribeirao Preto,Brazil,Serrana,Brazil,2
+1996,Ribeirao Preto,Brazil,Sertaozinho,Brazil,4
+1996,Ribeirao Preto,Brazil,Suffolk,United States,1
+1996,Ribeirao Preto,Brazil,São José do Rio Preto,Brazil,1
+1996,Saint Lawrence,United States,Talcher,India,1
+1996,Saltillo,Mexico,Torreón,Mexico,4
+1996,Salto,Brazil,Sorocaba,Brazil,1
+1996,San Andrés Cholula,Mexico,Steinebach/Sieg,Germany,3
+1996,San Francisco,United States,Santa Clara,United States,1
+1996,San Francisco,United States,Santiago,Chile,2
+1996,San Mateo,United States,Santa Clara,United States,4
+1996,Santa Barbara,United States,Santa Clara,United States,1
+1996,Santa Clara,United States,Santiago,Chile,2
+1996,Santa Clara,United States,Sullivan,United States,2
+1996,Santa Clara,United States,Vishakhapatnam,India,1
+1996,Santiago,Chile,Shelby,United States,1
+1996,Santiago,Chile,Tompkins,United States,2
+1996,Saúde,Brazil,Se,Brazil,1
+1996,Saúde,Brazil,Socorro,Brazil,1
+1996,Saúde,Brazil,São Caetano do Sul,Brazil,1
+1996,Saúde,Brazil,Takahagi,Japan,1
+1996,Saúde,Brazil,Toyota,Japan,1
+1996,Saúde,Brazil,Wake,United States,4
+1996,Schenectady,United States,Schoharie,United States,3
+1996,Se,Brazil,São Caetano do Sul,Brazil,1
+1996,Se,Brazil,Vila Prudente,Brazil,4
+1996,Selters (Westerwald),Germany,Vinhedo,Brazil,1
+1996,Serrana,Brazil,Sertaozinho,Brazil,2
+1996,Shanghai,China,Speyer,Germany,1
+1996,Shanghai,China,Walldorf,Germany,1
+1996,Shanghai,China,Westchester,United States,1
+1996,Shanghai,China,Wissen,Germany,1
+1996,Shenzhen,China,Toronto,Canada,2
+1996,Somerset,United States,Union,United States,1
+1996,Souzas,Brazil,Valinhos,Brazil,1
+1996,Speyer,Germany,Tulare,United States,2
+1996,Speyer,Germany,Weinheim,Germany,2
+1996,Speyer,Germany,Wissen,Germany,1
+1996,Steinheim am Albuch,Germany,São João d'Aliança,Brazil,1
+1996,Stuttgart,Germany,Tamm,Germany,1
+1996,Stuttgart,Germany,Ulm,Germany,1
+1996,Stuttgart,Germany,Wuhan,China,1
+1996,Sullivan,United States,Vishakhapatnam,India,2
+1996,Sundhoffen,France,Tirthalli,India,1
+1996,São Caetano do Sul,Brazil,Washtenaw,United States,2
+1996,São José dos Campos,Brazil,Taubaté,Brazil,1
+1996,Takahagi,Japan,Toyota,Japan,1
+1996,Tamm,Germany,Ulm,Germany,1
+1996,Tinsukia,India,Union,United States,1
+1996,Tlaltizapán,Mexico,Tultitlán,Mexico,2
+1996,Tokyo,Japan,Yokkaichi,Japan,2
+1996,Tokyo,Japan,Yokohama,Japan,3
+1996,Tricarico,Italy,Vimercate,Italy,1
+1996,Tricarico,Italy,Yantai,China,1
+1996,Tulare,United States,Weinheim,Germany,2
+1996,Vigo,United States,Zapopan,Mexico,2
+1996,Vila Mariana,Brazil,Vila Prudente,Brazil,1
+1996,Vimercate,Italy,Yantai,China,1

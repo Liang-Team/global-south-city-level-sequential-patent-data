@@ -1,0 +1,1343 @@
+year,person_id,city,country
+1995,0,Beijing,China
+1995,110646,Montgomery,United States
+1995,137104,Montgomery,United States
+1995,173205,Mannheim,Germany
+1995,271941,Beijing,China
+1995,272379,Beijing,China
+1995,272380,Beijing,China
+1995,272381,Beijing,China
+1995,272382,Beijing,China
+1995,272383,Beijing,China
+1995,375166,Harbin,China
+1995,375167,Harbin,China
+1995,375168,Harbin,China
+1995,488300,Allegheny,United States
+1995,488301,Allegheny,United States
+1995,488302,Allegheny,United States
+1995,488303,Bangalore,India
+1995,488304,Orange,United States
+1995,578246,Beijing,China
+1995,578247,Beijing,China
+1995,655625,City of Johannesburg,South Africa
+1995,663604,City of Cape Town,South Africa
+1995,663605,Norfolk,United States
+1995,777266,Shanghai,China
+1995,782181,Mannheim,Germany
+1995,1045056,City of Johannesburg,South Africa
+1995,1045057,City of Tshwane,South Africa
+1995,2791712,Lagoa,Brazil
+1995,3361485,Dehra Dun,India
+1995,3361486,Dehra Dun,India
+1995,3361487,Dehra Dun,India
+1995,3361488,Dehra Dun,India
+1995,3361489,Dehra Dun,India
+1995,3361490,Dehra Dun,India
+1995,3361491,Bombay,India
+1995,3362529,Matjhabeng,South Africa
+1995,3432459,Centro,Brazil
+1995,3432460,Nassau,Germany
+1995,3438016,City of Tshwane,South Africa
+1995,3438843,Dongtai,China
+1995,3448204,Distrito Federal,Mexico
+1995,3452462,Mylapore Tiruvallikk,India
+1995,3452463,Bombay,India
+1995,3452464,Bombay,India
+1995,3452465,Mylapore Tiruvallikk,India
+1995,3459233,Orbe,Switzerland
+1995,3461751,Vadodara,India
+1995,3461752,Vadodara,India
+1995,3461753,Vadodara,India
+1995,3461754,Vadodara,India
+1995,3461755,Vadodara,India
+1995,3462330,Puducherry,India
+1995,3462331,Puducherry,India
+1995,3462795,Ahmadabad,India
+1995,3462796,Wadhwan,India
+1995,3463306,Bangalore,India
+1995,3463307,Bangalore,India
+1995,3463308,Bangalore,India
+1995,3463309,Bangalore,India
+1995,3463585,Bangalore,India
+1995,3466815,Faridabad,India
+1995,3466816,Delhi,India
+1995,3466817,Mathura,India
+1995,3466818,Faridabad,India
+1995,3466819,Faridabad,India
+1995,3466820,Faridabad,India
+1995,3466821,Faridabad,India
+1995,3466822,Faridabad,India
+1995,3466823,Faridabad,India
+1995,3466869,City of Tshwane,South Africa
+1995,3466870,Ekurhuleni,South Africa
+1995,3470013,Delhi,India
+1995,3470014,Delhi,India
+1995,3470015,Allahabad,India
+1995,3470283,Ponte Rasa,Brazil
+1995,3470334,Ghaziabad,India
+1995,3470335,Delhi,India
+1995,3471439,San Bernardo,Chile
+1995,3472005,Bombay,India
+1995,3472006,Bombay,India
+1995,3474126,Ekurhuleni,South Africa
+1995,3474127,City of Johannesburg,South Africa
+1995,3477308,Mylapore Tiruvallikk,India
+1995,3477309,Mylapore Tiruvallikk,India
+1995,3477310,Mylapore Tiruvallikk,India
+1995,3477311,Mylapore Tiruvallikk,India
+1995,3477628,Orange,United States
+1995,3477629,Orange,United States
+1995,3477630,Rockland,United States
+1995,3486149,Vufflens-la-Ville,Switzerland
+1995,3486200,Orbe,Switzerland
+1995,3486201,Campo Belo,Brazil
+1995,3486202,Amiens,France
+1995,3501325,Liberdade,Brazil
+1995,3501326,Lincoln,United States
+1995,3517190,City of Cape Town,South Africa
+1995,3529479,Morumbi,Brazil
+1995,3529480,Perdizes,Brazil
+1995,3532893,Moema,Brazil
+1995,3545162,Mumbai,India
+1995,3545163,Thane,India
+1995,3552094,São João d'Aliança,Brazil
+1995,3552095,São João d'Aliança,Brazil
+1995,3552096,Mecklenburg,United States
+1995,3552097,Alzenau,Germany
+1995,3556505,Hofheim am Taunus,Germany
+1995,3556506,São João d'Aliança,Brazil
+1995,3556706,Weisenheim am Sand,Germany
+1995,3556707,Frankenthal (Pfalz),Germany
+1995,3556708,Bernalillo,United States
+1995,3556709,Walhain,Belgium
+1995,3556710,Mainz,Germany
+1995,3556711,Bangalore,India
+1995,3560163,Ninhue,Chile
+1995,3560164,Berlin,Germany
+1995,3577831,Villa de Ramos,Mexico
+1995,3585123,São José dos Campos,Brazil
+1995,3585124,São José dos Campos,Brazil
+1995,3586934,Ethekwini,South Africa
+1995,3587043,Ethekwini,South Africa
+1995,3592867,Ethekwini,South Africa
+1995,3595260,São Bernardo do Campo,Brazil
+1995,3595261,São Bernardo do Campo,Brazil
+1995,3595262,Moema,Brazil
+1995,3595992,Diadema,Brazil
+1995,3600662,Jagarepagua,Brazil
+1995,3600663,Ilha do Governador,Brazil
+1995,3600664,Botafogo,Brazil
+1995,3600665,Mendes,Brazil
+1995,3601200,Porto Alegre,Brazil
+1995,3611295,Lagoa,Brazil
+1995,3621787,Santa Cecília,Brazil
+1995,3621788,Campinas,Brazil
+1995,3621789,Campinas,Brazil
+1995,3621790,San Jode de Maipo,Chile
+1995,3630442,Noroeste,Brazil
+1995,3632712,Itapissuma,Brazil
+1995,3640828,Baotou,China
+1995,3646853,Joinville,Brazil
+1995,3659544,Cotia,Brazil
+1995,5218200,Beijing,China
+1995,5219536,Delhi,India
+1995,5228628,Fujisawa,Japan
+1995,5230650,Dallas,United States
+1995,5231963,Dallas,United States
+1995,5231964,Dallas,United States
+1995,5232166,Schenectady,United States
+1995,5239582,Dupage,United States
+1995,5241188,Mercer,United States
+1995,5243537,Ramsey,United States
+1995,5249285,Darmstadt,Germany
+1995,5252120,Stuttgart,Germany
+1995,5269068,Cache,United States
+1995,5270712,Butler,United States
+1995,5289677,Mumbai,India
+1995,5291009,Rudersdal,Denmark
+1995,5294365,Bangalore,India
+1995,5294366,Middlesex,United States
+1995,5294367,Middlesex,United States
+1995,5299862,King,United States
+1995,5299863,City of Johannesburg,South Africa
+1995,5300627,Bad Homburg v.d. Höhe,Germany
+1995,5302791,Lake,United States
+1995,5325273,Oakland,United States
+1995,5325274,Oakland,United States
+1995,5325582,Larimer,United States
+1995,5346140,Reutlingen,Germany
+1995,5362898,Ethekwini,South Africa
+1995,5386363,Brussel,Belgium
+1995,5386364,Gent,Belgium
+1995,5386365,Destelbergen,Belgium
+1995,5386366,Zemst,Belgium
+1995,5386367,Brussel,Belgium
+1995,5386368,Gent,Belgium
+1995,5386369,Chilpancingo de los Bravo,Mexico
+1995,5394738,Monmouth,United States
+1995,5401502,Nkonkobe,South Africa
+1995,5401505,Nkonkobe,South Africa
+1995,5403175,Suffolk,United States
+1995,5419395,Bucks,United States
+1995,5419396,Monmouth,United States
+1995,5422027,Huddinge,Sweden
+1995,5422029,Stockholm,Sweden
+1995,5423528,Kempen,Germany
+1995,5423529,Krefeld,Germany
+1995,5436901,Mulhouse,France
+1995,5436902,Ankara,Turkey
+1995,5439181,Delhi,India
+1995,5439182,Delhi,India
+1995,5448095,Pune,India
+1995,5448096,Pune,India
+1995,5448097,Pune,India
+1995,5448098,Pune,India
+1995,5460691,Harris,United States
+1995,5478056,Somerset,United States
+1995,5484483,Douglas,United States
+1995,5518740,Cache,United States
+1995,5526592,Araraquara,Brazil
+1995,5540431,Santiago,Chile
+1995,5558905,Sartrouville,France
+1995,5571788,Orange,United States
+1995,5626302,Cuernavaca,Mexico
+1995,5633996,Oakland,United States
+1995,5633999,Oakland,United States
+1995,5646726,Bangalore,India
+1995,5646727,Bangalore,India
+1995,5646728,Anoka,United States
+1995,5653713,Macomb,United States
+1995,5669507,Amherstburg,Canada
+1995,5669508,Nkonkobe,South Africa
+1995,5669509,Fraser-Fort George F,Canada
+1995,5685430,Beijing,China
+1995,5697094,Los Angeles,United States
+1995,5701423,Yokohama,Japan
+1995,5701428,Yokohama,Japan
+1995,5701429,Yokohama,Japan
+1995,5710573,Campinas,Brazil
+1995,5712292,Santa Clara,United States
+1995,5735094,Berlin,Germany
+1995,5741286,Taiyuan,China
+1995,5741327,Chizhou,China
+1995,5766869,Beijing,China
+1995,5783849,Nkonkobe,South Africa
+1995,5786780,Nkonkobe,South Africa
+1995,5817847,Montgomery,United States
+1995,5819448,Saginaw,United States
+1995,5836344,Nkonkobe,South Africa
+1995,5837679,Duval,United States
+1995,5849177,Se,Brazil
+1995,5854645,Bangalore,India
+1995,5874127,Dachau,Germany
+1995,5880225,Hillsborough,United States
+1995,5928305,Santa Clara,United States
+1995,5929700,Osaka,Japan
+1995,5941566,Sandviken,Sweden
+1995,5941569,Umeå,Sweden
+1995,5961579,Berlin,Germany
+1995,5961581,Berlin,Germany
+1995,5982974,Holzgerlingen,Germany
+1995,5988875,Oakland,United States
+1995,5988876,Oakland,United States
+1995,6005035,Orange,United States
+1995,6107753,Hampshire,United States
+1995,6112509,Fort Tondiarpet,India
+1995,6117178,Ekurhuleni,South Africa
+1995,6118705,Prince William,United States
+1995,6127017,Nkonkobe,South Africa
+1995,6135069,Langerwehe,Germany
+1995,6135070,Aachen,Germany
+1995,6135071,Aachen,Germany
+1995,6135072,Asten,Netherlands
+1995,6150418,Knysna,South Africa
+1995,6150419,Knysna,South Africa
+1995,6156790,City of Tshwane,South Africa
+1995,6156791,Matjhabeng,South Africa
+1995,6156792,City of Tshwane,South Africa
+1995,6159610,Berlin,Germany
+1995,6165179,Orange,United States
+1995,6171712,Monterey,United States
+1995,6183022,Montgomery,United States
+1995,6200017,Nkonkobe,South Africa
+1995,6202106,Shanghai,China
+1995,6202107,Shanghai,China
+1995,6202108,Otsego,United States
+1995,6202749,Delhi,India
+1995,6252824,Washtenaw,United States
+1995,6282311,Nkonkobe,South Africa
+1995,6286622,Montigny-le-Bretonneux,France
+1995,6290597,Umatilla,United States
+1995,6299998,Clayton,United States
+1995,6300000,New York,United States
+1995,6317510,Mumbai,India
+1995,6387221,Tarrant,United States
+1995,6390929,Nkonkobe,South Africa
+1995,6408685,Tijuana,Mexico
+1995,6408686,Tijuana,Mexico
+1995,6408687,Orange,United States
+1995,6408688,Orange,United States
+1995,6409144,Istanbul,Turkey
+1995,6409145,Larimer,United States
+1995,6409949,Dallas,United States
+1995,6420316,Berlin,Germany
+1995,6432206,Dupage,United States
+1995,6535089,San Pedro Garza García,Mexico
+1995,6535090,Harris,United States
+1995,6538000,Pune,India
+1995,6538001,Pune,India
+1995,6538002,Pune,India
+1995,6538003,Pune,India
+1995,6547805,Bangalore,India
+1995,6547806,Allegheny,United States
+1995,6592106,Oakland,United States
+1995,6601078,Pune,India
+1995,6604746,Walddorfhäslach,Germany
+1995,6649635,Hyderabad,India
+1995,6655870,Middlesex,United States
+1995,6655871,Middlesex,United States
+1995,6655873,Middlesex,United States
+1995,6660757,Sertaozinho,Brazil
+1995,6661768,Se,Brazil
+1995,6672488,Collin,United States
+1995,6717532,South Oxfordshire,United Kingdom
+1995,6782403,Ribeirao Preto,Brazil
+1995,6782406,Sertaozinho,Brazil
+1995,6782407,Ribeirao Preto,Brazil
+1995,6788192,Hofheim am Taunus,Germany
+1995,6857657,Orange,United States
+1995,6857658,Allegheny,United States
+1995,6857659,Allegheny,United States
+1995,6859130,Prince George's,United States
+1995,6859132,Orange,United States
+1995,6870229,São José dos Campos,Brazil
+1995,6882299,Radford,United States
+1995,6954930,Delhi,India
+1995,6985001,Ouachita,United States
+1995,7012985,Yokohama,Japan
+1995,7015104,Kawasaki,Japan
+1995,7036113,Ozaukee,United States
+1995,7048393,Mons,Belgium
+1995,7048394,Campinas,Brazil
+1995,7048395,Elbert,United States
+1995,7048396,Lake,United States
+1995,7060250,Oakland,United States
+1995,7115267,Hangzhou,China
+1995,7115268,Los Angeles,United States
+1995,7115269,Los Angeles,United States
+1995,7199467,Jaipur,India
+1995,7213915,Zuienkerke,Belgium
+1995,7222606,Macomb,United States
+1995,7222607,Cook,United States
+1995,7222608,Franklin,United States
+1995,7222609,Livingston,United States
+1995,7223343,Centro,Brazil
+1995,7246315,Beijing,China
+1995,7278064,Cuernavaca,Mexico
+1995,7310863,Beijing,China
+1995,7335155,Beijing,China
+1995,7335156,Orange,United States
+1995,7338859,Santa Clara,United States
+1995,7362702,Mexicali,Mexico
+1995,7409821,Oneida,United States
+1995,7435622,Bodelshausen,Germany
+1995,7441293,Krefeld,Germany
+1995,7445697,Montgomery,United States
+1995,7452394,Washtenaw,United States
+1995,7465001,Harris,United States
+1995,7466937,Columbiana,United States
+1995,7471399,Beijing,China
+1995,7481695,Oakland,United States
+1995,7488279,Stephens,United States
+1995,7490377,Nkonkobe,South Africa
+1995,7490808,City of Johannesburg,South Africa
+1995,7505836,City of Tshwane,South Africa
+1995,7534053,Berlin,Germany
+1995,7538505,Montgomery,United States
+1995,7549169,San Carlos,Mexico
+1995,7549226,Valle Hermoso,Mexico
+1995,7549227,San Andrés Cholula,Mexico
+1995,7549229,Río Blanco,Mexico
+1995,7549230,Morelia,Mexico
+1995,7572584,Atoyatempan,Mexico
+1995,7593354,Se,Brazil
+1995,7593355,Los Angeles,United States
+1995,7593356,Clark,United States
+1995,7610328,Maricopa,United States
+1995,7615824,London,United Kingdom
+1995,7615826,Atizapán de Zaragoza,Mexico
+1995,7621672,Tübingen,Germany
+1995,7632904,Xi'an,China
+1995,7635504,Chengdu,China
+1995,7635505,Chengdu,China
+1995,7643964,Montgomery,United States
+1995,7667557,San Andrés Cholula,Mexico
+1995,7667559,San Andrés Cholula,Mexico
+1995,7681858,Se,Brazil
+1995,7728768,Berlin,Germany
+1995,7765160,Travis,United States
+1995,7793423,Bangalore,India
+1995,7794112,Dallas,United States
+1995,7797844,Beijing,China
+1995,7797925,Matzikama,South Africa
+1995,7807236,Zengcheng,China
+1995,7807373,City of Cape Town,South Africa
+1995,7817092,Travis,United States
+1995,7817094,Travis,United States
+1995,7825459,Mumbai,India
+1995,7825460,Mumbai,India
+1995,7831353,Haifa,Israel
+1995,7834776,Aguascalientes,Mexico
+1995,7834777,Miami-Dade,United States
+1995,7837400,Hangzhou,China
+1995,7839550,Bangalore,India
+1995,7839551,Bangalore,India
+1995,7839552,Bangalore,India
+1995,7839553,Bangalore,India
+1995,7839554,Bangalore,India
+1995,7839555,Bangalore,India
+1995,7839556,Bangalore,India
+1995,7839557,Bangalore,India
+1995,7839558,Bangalore,India
+1995,7839559,Bangalore,India
+1995,7839560,Bangalore,India
+1995,7840053,Wuhan,China
+1995,7840054,Toronto,Canada
+1995,7849524,Brussel,Belgium
+1995,7855351,Leuven,Belgium
+1995,7855352,Leuven,Belgium
+1995,7855353,Brussel,Belgium
+1995,7855354,Se,Brazil
+1995,7857635,Ethekwini,South Africa
+1995,7858365,Centro,Brazil
+1995,7858366,Westchester,United States
+1995,7861015,Chengdu,China
+1995,7861223,City of Johannesburg,South Africa
+1995,7861224,City of Johannesburg,South Africa
+1995,7861225,City of Johannesburg,South Africa
+1995,7861226,City of Johannesburg,South Africa
+1995,7861227,City of Johannesburg,South Africa
+1995,7861866,Chapala,Mexico
+1995,7862676,Distrito Federal,Mexico
+1995,7862677,Cache,United States
+1995,7862678,Cache,United States
+1995,7866899,Santiago,Chile
+1995,7866900,Prince George's,United States
+1995,7866901,Centre,United States
+1995,7878685,Distrito Federal,Mexico
+1995,7883993,Rustenburg,South Africa
+1995,7885720,Guangzhou,China
+1995,7885721,Guangzhou,China
+1995,7885723,Guangzhou,China
+1995,7886663,Santiago,Chile
+1995,7886664,Santiago,Chile
+1995,7886665,Vina del Mar,Chile
+1995,7886666,Santiago,Chile
+1995,7887620,Cuauhtémoc,Mexico
+1995,7887621,Cuauhtémoc,Mexico
+1995,7889444,Beijing,China
+1995,7889445,Beijing,China
+1995,7889446,Beijing,China
+1995,7889447,Beijing,China
+1995,7891079,Centro-Sul,Brazil
+1995,7891081,Alachua,United States
+1995,7891887,Se,Brazil
+1995,7893384,Matjhabeng,South Africa
+1995,7898341,Beijing,China
+1995,7898342,Oberndorf bei Salzburg,Austria
+1995,7900426,Campinas,Brazil
+1995,7900427,Champaign,United States
+1995,7900428,Champaign,United States
+1995,7901226,Atizapán de Zaragoza,Mexico
+1995,7901227,San Luis Potosí,Mexico
+1995,7901971,Bangalore,India
+1995,7901972,Boulder,United States
+1995,7909972,Juárez,Mexico
+1995,7909973,Wayne,United States
+1995,7909974,Wayne,United States
+1995,7912943,Guadalajara,Mexico
+1995,7914020,Centro,Brazil
+1995,7914021,Centro,Brazil
+1995,7914022,Centro,Brazil
+1995,7916620,Se,Brazil
+1995,7920721,Alipur,India
+1995,7923799,Clinton,United States
+1995,7923882,Pune,India
+1995,7923883,Pune,India
+1995,7923884,Pune,India
+1995,7924263,Pune,India
+1995,7924265,Pune,India
+1995,7924266,Pune,India
+1995,7924267,Pune,India
+1995,7927636,Changchun,China
+1995,7927638,Burlington,United States
+1995,7933784,Hermosillo,Mexico
+1995,7933785,Hermosillo,Mexico
+1995,7933786,Hermosillo,Mexico
+1995,7933787,Hermosillo,Mexico
+1995,7937369,City of Johannesburg,South Africa
+1995,7937370,City of Tshwane,South Africa
+1995,7937371,Emalahleni,South Africa
+1995,7937567,Bangalore,India
+1995,7937568,Bangalore,India
+1995,7937569,Bangalore,India
+1995,7937570,Bangalore,India
+1995,7937983,Calgary,Canada
+1995,7937984,Shenzhen,China
+1995,7937985,Leiderdorp,Netherlands
+1995,7937986,Stephens,United States
+1995,7941134,City of Tshwane,South Africa
+1995,7945234,City of Cape Town,South Africa
+1995,7945235,City of Cape Town,South Africa
+1995,7945236,City of Cape Town,South Africa
+1995,7945237,City of Johannesburg,South Africa
+1995,7950479,Passo do Sabao,Brazil
+1995,7957433,Hyderabad,India
+1995,7957434,Hyderabad,India
+1995,7960351,Mundargi,India
+1995,7963758,Mariquina,Chile
+1995,7963759,Mariquina,Chile
+1995,7979362,KwaDukuza,South Africa
+1995,7981523,Nicolás Romero,Mexico
+1995,7981524,Tultitlán,Mexico
+1995,7989717,Norfolk,United States
+1995,7990080,Beijing,China
+1995,7994354,Trichur,India
+1995,7994358,Mumbai,India
+1995,8000145,Milwaukee,United States
+1995,8000146,Milwaukee,United States
+1995,8000147,Ekurhuleni,South Africa
+1995,8004395,Centro,Brazil
+1995,8007735,Culiacán,Mexico
+1995,8022696,Nkonkobe,South Africa
+1995,8022697,Tulsa,United States
+1995,8022698,Tulsa,United States
+1995,8022699,Tulsa,United States
+1995,8026174,Duval,United States
+1995,8029002,Cuautitlán Izcalli,Mexico
+1995,8036732,City of Johannesburg,South Africa
+1995,8037453,Wuhan,China
+1995,8037455,Troup,United States
+1995,8038737,Santiago,Chile
+1995,8043948,Se,Brazil
+1995,8047179,Bangalore,India
+1995,8047180,Santa Clara,United States
+1995,8048795,Se,Brazil
+1995,8057051,Se,Brazil
+1995,8057052,Se,Brazil
+1995,8064426,Cobb,United States
+1995,8064427,City of Johannesburg,South Africa
+1995,8075522,Montgomery,United States
+1995,8082293,Dallas,United States
+1995,8083244,Shenyang Shì,China
+1995,8083245,Shenyang Shì,China
+1995,8087806,Beijing,China
+1995,8089368,Nelson Mandela Bay,South Africa
+1995,8095483,Campinas,Brazil
+1995,8095485,Prague,Czech Republic
+1995,8095486,Tompkins,United States
+1995,8101662,Distrito Federal,Mexico
+1995,8101663,Distrito Federal,Mexico
+1995,8105738,Cuernavaca,Mexico
+1995,8105739,Distrito Federal,Mexico
+1995,8109354,Ganganagar,India
+1995,8109355,Ganganagar,India
+1995,8109356,Dallas,United States
+1995,8109862,Guadalajara,Mexico
+1995,8109863,Guadalajara,Mexico
+1995,8109864,Guadalajara,Mexico
+1995,8111694,Bangalore,India
+1995,8111741,Senador Melo Viana,Brazil
+1995,8112812,Nkonkobe,South Africa
+1995,8113130,Se,Brazil
+1995,8113681,Dadri,India
+1995,8113682,Nässjö,Sweden
+1995,8116975,Ekurhuleni,South Africa
+1995,8138969,City of Cape Town,South Africa
+1995,8140008,Thanesar,India
+1995,8140009,Thanesar,India
+1995,8140010,Thanesar,India
+1995,8140011,Thanesar,India
+1995,8140012,Rockingham,United States
+1995,8141144,Harris,United States
+1995,8141145,Harris,United States
+1995,8144913,City of Tshwane,South Africa
+1995,8155264,Se,Brazil
+1995,8161366,Monterrey,Mexico
+1995,8166310,Guang'an,China
+1995,8166311,Mercer,United States
+1995,8166667,Se,Brazil
+1995,8169612,Nkonkobe,South Africa
+1995,8175261,Mumbai,India
+1995,8175262,Mumbai,India
+1995,8175263,Mumbai,India
+1995,8175264,Thane,India
+1995,8175265,Mumbai,India
+1995,8175266,Niedernhausen,Germany
+1995,8177695,Beijing,China
+1995,8177696,Beijing,China
+1995,8177697,Beijing,China
+1995,8179795,Cadereyta Jiménez,Mexico
+1995,8185324,City of Johannesburg,South Africa
+1995,8192002,Hingoli,India
+1995,8192003,Hingoli,India
+1995,8192004,Hingoli,India
+1995,8192005,Hingoli,India
+1995,8192006,Hingoli,India
+1995,8192007,Hingoli,India
+1995,8194056,Berlin,Germany
+1995,8194057,Cuernavaca,Mexico
+1995,8203492,Beijing,China
+1995,8208400,Ninghe,China
+1995,8222834,Delhi,India
+1995,8222835,Delhi,India
+1995,8222836,Delhi,India
+1995,8237210,Berlin,Germany
+1995,8237211,Berlin,Germany
+1995,8237212,Berlin,Germany
+1995,8237213,Villa de Ramos,Mexico
+1995,8242129,Mumbai,India
+1995,8242321,Madero,Mexico
+1995,8245821,City of Johannesburg,South Africa
+1995,8251714,Lianyuan,China
+1995,8256086,Izmir,Turkey
+1995,8267179,Pune,India
+1995,8267180,Pune,India
+1995,8268180,Brussel,Belgium
+1995,8268182,Destelbergen,Belgium
+1995,8268183,Zemst,Belgium
+1995,8268185,Iguala de la Independencia,Mexico
+1995,8269304,Niigata,Japan
+1995,8270599,Gent,Belgium
+1995,8270600,Gent,Belgium
+1995,8290377,Bela Vista,Brazil
+1995,8308773,London,United Kingdom
+1995,8308774,London,United Kingdom
+1995,8312759,Passo do Sabao,Brazil
+1995,8314155,Hyderabad,India
+1995,8314156,Hyderabad,India
+1995,8314157,Hyderabad,India
+1995,8314158,Hyderabad,India
+1995,8314159,Hyderabad,India
+1995,8320995,Corinto,Brazil
+1995,8329319,Königstein im Taunus,Germany
+1995,8329320,Mumbai,India
+1995,8329321,Sakoli,India
+1995,8329322,Belgaum,India
+1995,8329323,Mumbai,India
+1995,8331042,Delhi,India
+1995,8331043,Mercer,United States
+1995,8331044,Fairfield,United States
+1995,8341854,Shanghai,China
+1995,8341855,Monmouth,United States
+1995,8341856,Harris,United States
+1995,8346096,Beijing,China
+1995,8346097,Fairfax,United States
+1995,8346098,Worcester,United States
+1995,8347190,Shrirampur,India
+1995,8348677,City of Tshwane,South Africa
+1995,8356584,Bangalore,India
+1995,8356585,Collin,United States
+1995,8357127,Monterrey,Mexico
+1995,8379564,Washtenaw,United States
+1995,8379565,Lake,United States
+1995,8382155,Mumbai,India
+1995,8382156,Leavenworth,United States
+1995,8392482,Beijing,China
+1995,8392483,Beijing,China
+1995,8398521,Stratford-on-Avon,United Kingdom
+1995,8401342,Mexicali,Mexico
+1995,8415783,Puducherry,India
+1995,8415784,Puducherry,India
+1995,8427651,Nkonkobe,South Africa
+1995,8445164,San Andrés Cholula,Mexico
+1995,8448917,Distrito Federal,Mexico
+1995,8450388,Qingdao,China
+1995,8454959,Ninghe,China
+1995,8458854,Porto Alegre,Brazil
+1995,8464608,Delhi,India
+1995,8464609,Allahabad,India
+1995,8464610,Delhi,India
+1995,8464611,Delhi,India
+1995,8464612,Delhi,India
+1995,8465384,Naucalpan de Juárez,Mexico
+1995,8465385,Monterrey,Mexico
+1995,8468974,Mumbai,India
+1995,8468975,Denver,United States
+1995,8468976,Boulder,United States
+1995,8477469,Monterrey,Mexico
+1995,8479606,Se,Brazil
+1995,8479607,Vanderburgh,United States
+1995,8480940,Hangzhou,China
+1995,8481741,Cadereyta Jiménez,Mexico
+1995,8481742,Cadereyta Jiménez,Mexico
+1995,8481743,Cadereyta Jiménez,Mexico
+1995,8481744,Cadereyta Jiménez,Mexico
+1995,8481745,Cadereyta Jiménez,Mexico
+1995,8485623,Alipur,India
+1995,8486570,Montgomery,United States
+1995,8493351,Guadalupe,Mexico
+1995,8493710,Rustenburg,South Africa
+1995,8499622,City of Johannesburg,South Africa
+1995,8499623,City of Johannesburg,South Africa
+1995,8500944,Floyd,United States
+1995,8500945,Saratoga,United States
+1995,8500950,San Pedro Garza García,Mexico
+1995,8504704,Se,Brazil
+1995,8504705,Se,Brazil
+1995,8504706,Campinas,Brazil
+1995,8520826,Nadadores,Mexico
+1995,8520827,Cook,United States
+1995,8520828,Oakland,United States
+1995,8520829,Oakland,United States
+1995,8520830,Maricopa,United States
+1995,8521765,Pune,India
+1995,8521766,Pune,India
+1995,8521767,Pune,India
+1995,8521768,Pune,India
+1995,8524787,Pune,India
+1995,8524788,Pune,India
+1995,8524789,Pune,India
+1995,8524790,Pune,India
+1995,8524791,Pune,India
+1995,8528132,Distrito Federal,Mexico
+1995,8528133,Lázaro Cárdenas,Mexico
+1995,8528134,Nextlalpan,Mexico
+1995,8528135,Melchor Ocampo,Mexico
+1995,8528136,Culiacán,Mexico
+1995,8532869,San Pedro Garza García,Mexico
+1995,8534147,Ekurhuleni,South Africa
+1995,8534148,Ekurhuleni,South Africa
+1995,8534629,City of Johannesburg,South Africa
+1995,8535557,Beijing,China
+1995,8535558,Beijing,China
+1995,8535559,Beijing,China
+1995,8535560,Beijing,China
+1995,8535561,Beijing,China
+1995,8535562,Beijing,China
+1995,8535563,Beijing,China
+1995,8540120,Beijing,China
+1995,8540123,Beijing,China
+1995,8542570,Oakland,United States
+1995,8544434,Nkonkobe,South Africa
+1995,8544681,City of Tshwane,South Africa
+1995,8549294,Nkonkobe,South Africa
+1995,8554488,Santiago,Chile
+1995,8564233,City of Tshwane,South Africa
+1995,8567308,Nkonkobe,South Africa
+1995,8567309,Wiesbaden,Germany
+1995,8569720,Saratoga,United States
+1995,8573038,Distrito Federal,Mexico
+1995,8573249,Cuautitlán Izcalli,Mexico
+1995,8573250,Medellín,Mexico
+1995,8580767,Mangaung,South Africa
+1995,8581579,Monterrey,Mexico
+1995,8590131,Se,Brazil
+1995,8590132,Se,Brazil
+1995,8590509,Osasco,Brazil
+1995,8592919,Lapa,Brazil
+1995,8595954,Zhuhai,China
+1995,8595955,Zhuhai,China
+1995,8595956,Zhuhai,China
+1995,8603597,Marion,United States
+1995,8619746,City of Cape Town,South Africa
+1995,8620322,City of Cape Town,South Africa
+1995,8625467,Xi'an,China
+1995,8628402,Campinas,Brazil
+1995,8628403,Durham,United States
+1995,8628404,Collin,United States
+1995,8628405,Wake,United States
+1995,8628406,Dallas,United States
+1995,8629789,Campinas,Brazil
+1995,8629790,Schenectady,United States
+1995,8632239,Emalahleni,South Africa
+1995,8632240,Madibeng,South Africa
+1995,8638537,City of Tshwane,South Africa
+1995,8639801,Distrito Federal,Mexico
+1995,8639802,Distrito Federal,Mexico
+1995,8644139,Briec,France
+1995,8644140,Shanghai,China
+1995,8646683,Stafford,United States
+1995,8646684,Los Angeles,United States
+1995,8646685,Saint Mary's,United States
+1995,8646686,Saint Mary's,United States
+1995,8646687,Zaragoza,Mexico
+1995,8646688,Saint Mary's,United States
+1995,8651827,Roorkee,India
+1995,8657181,Se,Brazil
+1995,8657182,Yokohama,Japan
+1995,8657183,Kawasaki,Japan
+1995,8658879,Mazatlán,Mexico
+1995,8659812,Se,Brazil
+1995,8666244,uMhlathuze,South Africa
+1995,8677031,Jingmen,China
+1995,8677032,Dongguan,China
+1995,8678957,Stellenbosch,South Africa
+1995,8681320,Joinville,Brazil
+1995,8683079,Shenzhen,China
+1995,8689092,Istanbul,Turkey
+1995,8689093,Duval,United States
+1995,8689094,Duval,United States
+1995,8689095,Duval,United States
+1995,8690166,Gaocheng,China
+1995,8690170,Duval,United States
+1995,8690171,Duval,United States
+1995,8690274,Istanbul,Turkey
+1995,8692409,City of Tshwane,South Africa
+1995,8692410,City of Tshwane,South Africa
+1995,8692411,City of Tshwane,South Africa
+1995,8701665,Nkonkobe,South Africa
+1995,8701666,Wayne,United States
+1995,8712379,Distrito Federal,Mexico
+1995,8712380,Tultitlán,Mexico
+1995,8712381,Nextlalpan,Mexico
+1995,8712382,Distrito Federal,Mexico
+1995,8712383,Tultitlán,Mexico
+1995,8712384,Tultitlán,Mexico
+1995,8713325,Egmore Nungabakkam,India
+1995,8718751,Qingdao,China
+1995,8718752,Jefferson,United States
+1995,8718782,Vinukonda,India
+1995,8723858,Shanghai,China
+1995,8723859,Ouachita,United States
+1995,8723860,Rockland,United States
+1995,8725367,Gloucester,United States
+1995,8726724,Bebedouro,Brazil
+1995,8726725,Sertaozinho,Brazil
+1995,8726726,Sertaozinho,Brazil
+1995,8726727,Dumont,Brazil
+1995,8726755,Sertaozinho,Brazil
+1995,8726756,Sertaozinho,Brazil
+1995,8726757,Ribeirao Preto,Brazil
+1995,8726758,Ribeirao Preto,Brazil
+1995,8726759,Sertaozinho,Brazil
+1995,8730728,Santa Clara,United States
+1995,8732064,Sertaozinho,Brazil
+1995,8732065,Sertaozinho,Brazil
+1995,8733925,Hermosillo,Mexico
+1995,8733926,Montgomery,United States
+1995,8733927,Middlesex,United States
+1995,8739993,Shanghai,China
+1995,8748205,Santiago,Chile
+1995,8748240,Sanming,China
+1995,8748242,Santa Clara,United States
+1995,8748243,Santa Clara,United States
+1995,8748594,Sanming,China
+1995,8748595,Cook,United States
+1995,8748640,Dist. Pochutla,Mexico
+1995,8749202,Mumbai,India
+1995,8749203,Maricopa,United States
+1995,8749204,Maricopa,United States
+1995,8751181,Nkonkobe,South Africa
+1995,8778453,Bangalore,India
+1995,8780490,Kunshan,China
+1995,8784526,Anyang Shì,China
+1995,8785371,Tecumseh,Canada
+1995,8785372,Nkonkobe,South Africa
+1995,8785531,Tsantsabane,South Africa
+1995,8785532,Tsantsabane,South Africa
+1995,8785993,Mumbai,India
+1995,8790400,Reynosa,Mexico
+1995,8790401,Hidalgo,United States
+1995,8803401,Chihuahua,Mexico
+1995,8803402,Chihuahua,Mexico
+1995,8809650,Naucalpan de Juárez,Mexico
+1995,8809651,Naucalpan de Juárez,Mexico
+1995,8809652,Naucalpan de Juárez,Mexico
+1995,8813024,Centro,Brazil
+1995,8821094,Beijing,China
+1995,8821095,Santa Clara,United States
+1995,8831487,Nkonkobe,South Africa
+1995,8840320,São Bernardo do Campo,Brazil
+1995,8843030,Guadalajara,Mexico
+1995,8844577,Fort Tondiarpet,India
+1995,8844578,Fort Tondiarpet,India
+1995,8844579,Hyderabad,India
+1995,8844580,Fort Tondiarpet,India
+1995,8851694,Pennington,United States
+1995,8851695,City of Johannesburg,South Africa
+1995,8851713,Henima,India
+1995,8851714,Plymouth,United States
+1995,8852330,Los Angeles,United States
+1995,8852443,Mississauga,Canada
+1995,8852444,Niterói,Brazil
+1995,8852801,Fort Tondiarpet,India
+1995,8852802,Fort Tondiarpet,India
+1995,8852803,Mumbai,India
+1995,8852804,Mumbai,India
+1995,8852990,City of Johannesburg,South Africa
+1995,8853191,San Pedro Garza García,Mexico
+1995,8853192,Fairfax City,United States
+1995,8856348,City of Johannesburg,South Africa
+1995,8858905,Monterrey,Mexico
+1995,8858906,Guadalupe,Mexico
+1995,8858907,Monterrey,Mexico
+1995,8866714,Huitzilac,Mexico
+1995,8870419,Distrito Federal,Mexico
+1995,8870593,Guadalajara,Mexico
+1995,8875619,Tianjin,China
+1995,8894399,Istanbul,Turkey
+1995,8904590,Vina del Mar,Chile
+1995,8904591,Requinao,Chile
+1995,8906661,Nkonkobe,South Africa
+1995,8907347,Livingston,United States
+1995,8915310,Shanghai,China
+1995,8915311,Pima,United States
+1995,8918502,Monterrey,Mexico
+1995,8919163,Torreón,Mexico
+1995,8919164,Torreón,Mexico
+1995,8927577,Carapicuíba,Brazil
+1995,8927578,Santo Amaro,Brazil
+1995,8927579,Santo Amaro,Brazil
+1995,8930128,Nkonkobe,South Africa
+1995,8937654,KwaDukuza,South Africa
+1995,8941228,Cadereyta Jiménez,Mexico
+1995,8941229,Cadereyta Jiménez,Mexico
+1995,8941230,Cadereyta Jiménez,Mexico
+1995,8941708,Roorkee,India
+1995,8941709,Lafayette,United States
+1995,8943165,Maule,Chile
+1995,8949224,Se,Brazil
+1995,8949225,Knox,United States
+1995,8956954,Hyderabad,India
+1995,8956955,Hyderabad,India
+1995,8971651,Monterrey,Mexico
+1995,8973730,Tultitlán,Mexico
+1995,8973731,Tultitlán,Mexico
+1995,9033726,Shanghai,China
+1995,9055422,Se,Brazil
+1995,9055423,Se,Brazil
+1995,9068394,Alipur,India
+1995,9068395,Alipur,India
+1995,9068396,Alipur,India
+1995,9071615,Beijing,China
+1995,9071616,Beijing,China
+1995,9071617,Beijing,China
+1995,9071618,Beijing,China
+1995,9071619,Beijing,China
+1995,9071637,Beijing,China
+1995,9071638,Beijing,China
+1995,9071639,Beijing,China
+1995,9153103,Huixquilucan,Mexico
+1995,9167814,Centro,Brazil
+1995,9167815,Centro,Brazil
+1995,9186493,Se,Brazil
+1995,9189566,Beijing,China
+1995,9213101,Goharganj,India
+1995,9213102,Goharganj,India
+1995,9213103,Goharganj,India
+1995,9218569,Se,Brazil
+1995,9222940,San Pedro Garza García,Mexico
+1995,9222941,San Pedro Garza García,Mexico
+1995,9322117,Araraquara,Brazil
+1995,9384431,Shenzhen,China
+1995,9405461,City of Johannesburg,South Africa
+1995,9405462,City of Tshwane,South Africa
+1995,9427489,Se,Brazil
+1995,9432635,Hangzhou,China
+1995,9440533,Centro,Brazil
+1995,9440534,Centro,Brazil
+1995,9451835,Santa Felicidade,Brazil
+1995,9451836,Matriz,Brazil
+1995,9471784,Beijing,China
+1995,9471785,Beijing,China
+1995,9494787,City of Johannesburg,South Africa
+1995,9554772,Zhengzhou,China
+1995,9554773,Zhengzhou,China
+1995,9554774,Zhengzhou,China
+1995,9554775,Zhengzhou,China
+1995,9570585,Beijing,China
+1995,9570586,Beijing,China
+1995,9570587,Beijing,China
+1995,9570588,Beijing,China
+1995,9570589,Beijing,China
+1995,9570590,Beijing,China
+1995,9570591,Beijing,China
+1995,9570592,Beijing,China
+1995,9570593,Beijing,China
+1995,9585646,Harbin,China
+1995,9590888,Beijing,China
+1995,9590889,Beijing,China
+1995,9590890,Beijing,China
+1995,9590891,Beijing,China
+1995,9590892,Beijing,China
+1995,9590893,Beijing,China
+1995,9698110,Vinukonda,India
+1995,9698111,Vinukonda,India
+1995,9698112,Vinukonda,India
+1995,9698113,Vinukonda,India
+1995,9698114,Vinukonda,India
+1995,9698115,Vinukonda,India
+1995,9698116,Vinukonda,India
+1995,9698117,Vinukonda,India
+1995,9698118,Vinukonda,India
+1995,9720580,Bangalore,India
+1995,9724010,Tokyo,Japan
+1995,9724011,Distrito Federal,Mexico
+1995,9724012,Juárez,Mexico
+1995,9767441,Centro,Brazil
+1995,9767442,Centro,Brazil
+1995,9767443,Centro,Brazil
+1995,9767444,Centro,Brazil
+1995,9767445,Niterói,Brazil
+1995,9790445,Beijing,China
+1995,9790446,Beijing,China
+1995,9790447,Beijing,China
+1995,9790448,Beijing,China
+1995,9790449,Beijing,China
+1995,9790450,Beijing,China
+1995,9790451,Beijing,China
+1995,9790452,Beijing,China
+1995,9790453,Beijing,China
+1995,9790454,Beijing,China
+1995,9790455,Beijing,China
+1995,9790456,Beijing,China
+1995,9790457,Beijing,China
+1995,9790458,Beijing,China
+1995,9790459,Beijing,China
+1995,9790460,Beijing,China
+1995,9815733,Tianjin,China
+1995,9815734,Tianjin,China
+1995,9840148,Se,Brazil
+1995,9840149,Se,Brazil
+1995,9845382,Joinville,Brazil
+1995,9845383,Joinville,Brazil
+1995,9855367,Lauro de Freitas,Brazil
+1995,9900331,Vinukonda,India
+1995,9900332,Vinukonda,India
+1995,9900333,Vinukonda,India
+1995,9900334,Vinukonda,India
+1995,9900335,Vinukonda,India
+1995,9926004,Santo André,Brazil
+1995,10160611,Campinas,Brazil
+1995,10274849,Centro,Brazil
+1995,10274850,Centro,Brazil
+1995,10274851,Centro,Brazil
+1995,10319509,Campinas,Brazil
+1995,10319510,Campinas,Brazil
+1995,10319511,Campinas,Brazil
+1995,10687773,Se,Brazil
+1995,10711595,Centro-Sul,Brazil
+1995,10716862,Tai'an,China
+1995,10716863,Tai'an,China
+1995,10716864,Tai'an,China
+1995,10716865,Tai'an,China
+1995,10716866,Tai'an,China
+1995,10716867,Tai'an,China
+1995,10716868,Tai'an,China
+1995,10716869,Tai'an,China
+1995,10716870,Tai'an,China
+1995,12469454,Beijing,China
+1995,12470695,Campo Limpo Paulista,Brazil
+1995,12471086,Beijing,China
+1995,12477200,Taubaté,Brazil
+1995,12486718,Philadelphia,United States
+1995,12488048,Sendai,Japan
+1995,12493608,Ludwigshafen am Rhein,Germany
+1995,12518092,Vinhedo,Brazil
+1995,12529410,Joinville,Brazil
+1995,12538273,Neuss,Germany
+1995,12538694,Mülheim an der Ruhr,Germany
+1995,12541786,Böhl-Iggelheim,Germany
+1995,12553316,Cook,United States
+1995,12565070,Shizuishan Shì,China
+1995,12566999,Joinville,Brazil
+1995,12570322,Shanghai,China
+1995,12582450,Beijing,China
+1995,12585941,Krefeld,Germany
+1995,12595679,Hamburg,Germany
+1995,12608804,Kirrweiler (Pfalz),Germany
+1995,12613026,Quedlinburg,Germany
+1995,12978702,Yokohama,Japan
+1995,12990017,City of Cape Town,South Africa
+1995,12992917,Kösching,Germany
+1995,12996182,Odenthal,Germany
+1995,12997104,Selters (Westerwald),Germany
+1995,12998035,Beijing,China
+1995,13001261,Shanghai,China
+1995,13001379,Fußgönheim,Germany
+1995,13009280,Shanghai,China
+1995,13021036,Aachen,Germany
+1995,13029778,Frankfurt am Main,Germany
+1995,13048451,Joinville,Brazil
+1995,13053351,Lagny-sur-Marne,France
+1995,13057014,Otterstadt,Germany
+1995,13074225,Changsha,China
+1995,13084289,Hirakata,Japan
+1995,13093286,Liederbach am Taunus,Germany
+1995,13095775,Shenzhen,China
+1995,13104424,Hyderabad,India
+1995,13132286,Bad Dürkheim,Germany
+1995,13160361,Matriz,Brazil
+1995,13161884,Santo Amaro,Brazil
+1995,13167591,Shanghai,China
+1995,13180944,Marl,Germany
+1995,13315825,Paris,France
+1995,13315826,Paris,France
+1995,13347211,Yokohama,Japan
+1995,13430511,Nanjing,China
+1995,13431558,Speyer,Germany
+1995,13439113,London,United Kingdom
+1995,13459135,Leverkusen,Germany
+1995,13475465,Santiago,Chile
+1995,13476629,City of Johannesburg,South Africa
+1995,13476631,City of Johannesburg,South Africa
+1995,13476632,Ekurhuleni,South Africa
+1995,13477732,Istanbul,Turkey
+1995,13477733,Washington,United States
+1995,13477734,Clermont,United States
+1995,13477735,Multnomah,United States
+1995,13478442,Tokyo,Japan
+1995,13478443,Beijing,China
+1995,13478444,Beijing,China
+1995,13478445,Tokushima,Japan
+1995,13482216,Berlin,Germany
+1995,13482494,City of Johannesburg,South Africa
+1995,13482495,City of Johannesburg,South Africa
+1995,13487049,Araraquara,Brazil
+1995,13491925,Centro,Brazil
+1995,13493162,Botafogo,Brazil
+1995,13494545,Alcobendas,Spain
+1995,13494547,Distrito Federal,Mexico
+1995,13496153,Mirassol,Brazil
+1995,13496154,Araraquara,Brazil
+1995,13497147,Chengdu,China
+1995,13497148,Chengdu,China
+1995,13497161,Shanghai,China
+1995,13498230,Ludwigshafen am Rhein,Germany
+1995,13498315,Porto Alegre,Brazil
+1995,13498836,Nova Almeida,Brazil
+1995,13498837,Saint-Sulpice,Switzerland
+1995,13500169,Beijing,China
+1995,13501614,Gönnheim,Germany
+1995,13501615,Mbombela,South Africa
+1995,13501616,Limburgerhof,Germany
+1995,13503535,Xi'an,China
+1995,13522664,Hyderabad,India
+1995,13567363,Bangalore,India
+1995,13568521,Neuhofen,Germany
+1995,13572244,Beijing,China
+1995,13575260,Bangalore,India
+1995,13580051,Chengdu,China
+1995,15271826,Wuzhou,China
+1995,15328968,Leverkusen,Germany
+1995,15405386,Joinville,Brazil
+1995,15405563,Centro-Sul,Brazil
+1995,15419997,Jacareí,Brazil
+1995,15435699,Iperó,Brazil
+1995,15635031,Centro-Sul,Brazil
+1995,15695272,Amaralina,Brazil
+1995,15695273,Jardim Paulista,Brazil
+1995,15695274,Arapiraca,Brazil
+1995,15695275,Jardim Paulista,Brazil
+1995,15695316,Matriz,Brazil
+1995,15695317,Niterói,Brazil
+1995,15695338,Nova Almeida,Brazil
+1995,15695357,Goiás,Brazil
+1995,15695372,Santa Felicidade,Brazil
+1995,15695374,Ra 01,Brazil
+1995,15695385,Joinville,Brazil
+1995,15705893,Campinas,Brazil
+1995,15705895,São José dos Campos,Brazil
+1995,15705897,São José dos Campos,Brazil
+1995,15705898,Barao de Geraldo,Brazil
+1995,15705900,Presidente Prudente,Brazil
+1995,15705904,Volta Redonda,Brazil
+1995,15705910,Lorena,Brazil
+1995,15705913,Lorena,Brazil
+1995,15705914,Paris,France
+1995,15705916,Campinas,Brazil
+1995,15705917,Campinas,Brazil
+1995,15705921,Volta Redonda,Brazil
+1995,15705922,Pinheiral,Brazil
+1995,15705923,Volta Redonda,Brazil
+1995,15705924,Volta Redonda,Brazil
+1995,15705937,Copacabana,Brazil
+1995,15705939,Liberdade,Brazil
+1995,15705965,Petrópolis,Brazil
+1995,15705979,São José dos Pinhais,Brazil
+1995,15705988,Brazilia,Brazil
+1995,16476171,Vila Matilde,Brazil
+1995,16476373,Faridabad,India
+1995,16476377,Faridabad,India
+1995,16484838,Hyderabad,India
+1995,16494042,Suzhou,China
+1995,16494043,Beijing,China
+1995,16513339,Suzhou,China
+1995,16517859,Beijing,China
+1995,16517864,Beijing,China
+1995,16517865,Beijing,China
+1995,16538035,Göttingen,Germany
+1995,16539341,Pinhalzinho,Brazil
+1995,16549037,Changsha,China
+1995,16556242,Distrito Federal,Mexico
+1995,16558698,Itaquaquecetuba,Brazil
+1995,16561054,Cuernavaca,Mexico
+1995,16561055,Maule,France
+1995,16561386,City of Johannesburg,South Africa
+1995,16562664,Fuzhou,China
+1995,16563997,Nanjing,China
+1995,16566180,Beijing,China
+1995,16571438,Beijing,China
+1995,16573726,Baoding,China
+1995,16580166,Beijing,China
+1995,16593458,Beijing,China
+1995,16631858,Beijing,China
+1995,16772076,Beijing,China
+1995,16840281,Beijing,China
+1995,16965890,Shanghai,China
+1995,17940292,Beijing,China
+1995,17940622,Beijing,China
+1995,17941817,Guilin,China
+1995,17941985,Zhuzhou,China
+1995,17942566,Xi'an,China
+1995,17942771,Tianjin,China
+1995,17943826,Shanghai,China
+1995,17943827,Shanghai,China
+1995,17943828,Shanghai,China
+1995,17943833,Shijiazhuang,China
+1995,17943851,Luoyang,China
+1995,17943871,Beijing,China
+1995,17943872,Beijing,China
+1995,17943884,Xuzhou,China
+1995,17943885,Xuzhou,China
+1995,17943887,Xuzhou,China
+1995,17943921,Wenzhou,China
+1995,17943923,Wuhan,China
+1995,17943935,Beijing,China
+1995,17943936,Beijing,China
+1995,17943956,Shenzhen,China
+1995,17943958,Beijing,China
+1995,17943959,Harbin,China
+1995,17943963,Baoding,China
+1995,17943970,Beijing,China
+1995,17943982,Shenyang,China
+1995,17943985,Harbin,China
+1995,17943988,Hefei,China
+1995,17943990,Nanjing,China
+1995,17943992,Taiyuan,China
+1995,17943993,Taiyuan,China
+1995,17943994,Taiyuan,China
+1995,17943996,Taiyuan,China
+1995,17943998,Beijing,China
+1995,17944002,Xiamen,China
+1995,17944003,Xiamen,China
+1995,17944004,Xiamen,China
+1995,17944009,Zhengzhou,China
+1995,17944010,Xianyang,China
+1995,17944013,Lanzhou,China
+1995,17944022,Hangzhou,China
+1995,17944024,Tangshan,China
+1995,17944025,Lanzhou,China
+1995,17944029,Chengdu,China
+1995,17944030,Chengdu,China
+1995,17944031,Chengdu,China
+1995,17944032,Chengdu,China
+1995,17944033,Luoyang,China
+1995,17944034,Luoyang,China
+1995,17944035,Guiyang,China
+1995,17944043,Chengdu,China
+1995,17944048,Beijing,China
+1995,17944050,Beijing,China
+1995,17944051,Beijing,China
+1995,17944057,Xi'an,China
+1995,17944058,Xi'an,China
+1995,17944060,Xi'an,China
+1995,17944071,Tianshui,China
+1995,17944072,Tianshui,China
+1995,17944073,Tianshui,China
+1995,17944074,Tianshui,China
+1995,17944075,Tianshui,China
+1995,17944078,Shanghai,China
+1995,17944081,Shanghai,China
+1995,17944082,Shanghai,China
+1995,17944083,Shanghai,China
+1995,17944087,Beijing,China
+1995,17944091,Zhanjiang,China
+1995,17944093,Shanghai,China
+1995,17944096,Beijing,China
+1995,17944097,Beijing,China
+1995,17944098,Beijing,China
+1995,17944100,Suzhou,China
+1995,17944101,Suzhou,China
+1995,17944104,Beijing,China
+1995,17944106,Beijing,China
+1995,17944107,Beijing,China
+1995,17944135,Shanghai,China
+1995,17944136,Shanghai,China
+1995,17944140,Guiyang,China
+1995,17944142,Beijing,China
+1995,17944144,Beijing,China
+1995,17946690,Beijing,China
+1995,17992867,Changsha,China
+1995,18018625,Yangzhou,China
+1995,18025061,Zhumadian,China
+1995,18053806,Kunming,China
+1995,18069360,Beijing,China
+1995,18805164,Xiamen,China
+1995,18825618,Shanghai,China
+1995,19455242,Shanghai,China
+1995,19457506,Shenzhen,China
+1995,21050703,Ulm,Germany
+1995,23471307,Bursa,Turkey
+1995,23471705,Wuhan,China
+1995,23471706,Stuttgart,Germany
+1995,24237577,Beijing,China
+1995,24535126,Wissen,Germany
+1995,25005173,Vadodara,India
+1995,25560234,Bangalore,India
+1995,25638327,Olivet,France
+1995,25638328,City of Cape Town,South Africa
+1995,25638664,São José dos Campos,Brazil
+1995,25638665,Jacareí,Brazil
+1995,25638932,Shanghai,China
+1995,25638934,Shanghai,China
+1995,27622064,Freguesia do Ó,Brazil
+1995,28963569,City of Tshwane,South Africa
+1995,28965570,City of Johannesburg,South Africa
+1995,28966713,City of Johannesburg,South Africa
+1995,29512228,Saltillo,Mexico
+1995,29575802,Shijiazhuang,China
+1995,29577057,Querétaro,Mexico
+1995,29577058,Querétaro,Mexico
+1995,29577456,Tonalá,Mexico
+1995,30534742,Sagamihara,Japan
+1995,31268909,Beijing,China
+1995,32590381,Seoul,South Korea
+1995,32593297,Gao'an,China
+1995,32604736,Dalian,China
+1995,32604737,Nanjing,China
+1995,32604739,Dalian,China
+1995,32844709,Ulsan,China
+1995,32917747,Nanjing,China
+1995,33503445,Monterrey,Mexico
+1995,33503448,Distrito Federal,Mexico
+1995,33503449,Monclova,Mexico
+1995,37712796,City of Cape Town,South Africa
+1995,37740361,City of Cape Town,South Africa
+1995,37746523,Nova Almeida,Brazil
+1995,37755541,Distrito Federal,Mexico
+1995,40786952,Bragança Paulista,Brazil
+1995,44737060,Centro-Sul,Brazil
+1995,44867430,City of Cape Town,South Africa
+1995,44867431,City of Johannesburg,South Africa
+1995,44869325,Bragança Paulista,Brazil
+1995,44869326,Bragança Paulista,Brazil
+1995,44870583,Vila Isabel,Brazil
+1995,44872538,Danderyd,Sweden
+1995,44872539,Beijing,China
+1995,44873394,Piracicaba,Brazil
+1995,44874422,Jabaquara,Brazil
+1995,46980483,Delhi,India
+1995,46989716,Vadodara,India
+1995,46989754,Vadodara,India
+1995,47001194,Vadodara,India
+1995,47031594,Vadodara,India
+1995,47042119,Vadodara,India
+1995,47051303,City of Tshwane,South Africa
+1995,47071888,Vadodara,India
+1995,47122792,Delhi,India
+1995,47122899,Bombay,India
+1995,49098913,Valinhos,Brazil
+1995,49449726,KwaDukuza,South Africa
+1995,49698575,City of Johannesburg,South Africa

@@ -1,0 +1,124 @@
+city_1,country_1,city_2,country_2,weight,period
+Aachen,Germany,Brecht,Germany,1,1985-1989
+Aachen,Germany,Dortmund,Germany,1,1985-1989
+Aachen,Germany,Jülich,Germany,1,1985-1989
+Aachen,Germany,Lagoa,Brazil,1,1985-1989
+Aalen,Germany,Campinas,Brazil,2,1985-1989
+Aalen,Germany,Ditzingen,Germany,2,1985-1989
+Aalen,Germany,Gerlingen,Germany,2,1985-1989
+Aalen,Germany,Heimsheim,Germany,2,1985-1989
+Aalen,Germany,Remseck am Neckar,Germany,2,1985-1989
+Aalen,Germany,Stuttgart,Germany,4,1985-1989
+Aalen,Germany,Villeurbanne,France,2,1985-1989
+Allegheny,United States,Nanjing,China,2,1985-1989
+Antony,France,Beijing,China,1,1985-1989
+Antony,France,Mennecy,France,1,1985-1989
+Apodaca,Mexico,Monterrey,Mexico,7,1985-1989
+Apodaca,Mexico,San Pedro Garza García,Mexico,3,1985-1989
+Atizapán de Zaragoza,Mexico,Dallas,United States,1,1985-1989
+Atizapán de Zaragoza,Mexico,Distrito Federal,Mexico,1,1985-1989
+Atizapán de Zaragoza,Mexico,Tepotzotlán,Mexico,1,1985-1989
+Bad Dürkheim,Germany,Cederberg,South Africa,1,1985-1989
+Bad Dürkheim,Germany,Stellenbosch,South Africa,1,1985-1989
+Barra da Tijuca,Brazil,Madureira,Brazil,1,1985-1989
+Beijing,China,Essex,United States,4,1985-1989
+Beijing,China,Mennecy,France,1,1985-1989
+Beijing,China,Ramsey,United States,4,1985-1989
+Bhiwandi,India,Bombay,India,1,1985-1989
+Bhiwandi,India,Mumbai,India,2,1985-1989
+Bombay,India,Mumbai,India,2,1985-1989
+Botafogo,Brazil,Lagoa,Brazil,3,1985-1989
+Botafogo,Brazil,Pinheiros,Brazil,2,1985-1989
+Brecht,Germany,Dortmund,Germany,1,1985-1989
+Brecht,Germany,Jülich,Germany,1,1985-1989
+Brecht,Germany,Lagoa,Brazil,1,1985-1989
+Brussel,Belgium,Gent,Belgium,8,1985-1989
+Brussel,Belgium,León,Mexico,4,1985-1989
+Brussel,Belgium,Zemst,Belgium,4,1985-1989
+Camden,United States,Campinas,Brazil,1,1985-1989
+Camden,United States,Ribeirao Preto,Brazil,1,1985-1989
+Campinas,Brazil,Ditzingen,Germany,2,1985-1989
+Campinas,Brazil,Gerlingen,Germany,2,1985-1989
+Campinas,Brazil,Heimsheim,Germany,2,1985-1989
+Campinas,Brazil,Lyon,France,2,1985-1989
+Campinas,Brazil,Mornant,France,2,1985-1989
+Campinas,Brazil,Remseck am Neckar,Germany,2,1985-1989
+Campinas,Brazil,Ribeirao Preto,Brazil,1,1985-1989
+Campinas,Brazil,Stuttgart,Germany,8,1985-1989
+Campinas,Brazil,Villeurbanne,France,4,1985-1989
+Cederberg,South Africa,Stellenbosch,South Africa,1,1985-1989
+Centro,Brazil,Copacabana,Brazil,2,1985-1989
+Centro,Brazil,Joinville,Brazil,8,1985-1989
+Centro,Brazil,Paraíso,Brazil,2,1985-1989
+Chengalpattu,India,Karlsruhe,Germany,2,1985-1989
+Chengalpattu,India,Stutensee,Germany,2,1985-1989
+Chengdu,China,Stanislaus,United States,1,1985-1989
+Chittenden,United States,City of Cape Town,South Africa,2,1985-1989
+Coimbatore,India,Middlesex,United States,1,1985-1989
+Coimbatore,India,Suffolk,United States,2,1985-1989
+Copacabana,Brazil,Joinville,Brazil,13,1985-1989
+Copacabana,Brazil,Paraíso,Brazil,2,1985-1989
+Copacabana,Brazil,Tijuca,Brazil,1,1985-1989
+Copacabana,Brazil,Vila Mariana,Brazil,1,1985-1989
+Dallas,United States,Distrito Federal,Mexico,1,1985-1989
+Dallas,United States,Tepotzotlán,Mexico,1,1985-1989
+Delhi,India,Essex,United States,1,1985-1989
+Delhi,India,Hanau,Germany,1,1985-1989
+Delhi,India,Summit,United States,1,1985-1989
+Dist. Juchitan,Mexico,Tompkins,United States,1,1985-1989
+Distrito Federal,Mexico,New London,United States,1,1985-1989
+Distrito Federal,Mexico,Tepotzotlán,Mexico,1,1985-1989
+Ditzingen,Germany,Gerlingen,Germany,2,1985-1989
+Ditzingen,Germany,Heimsheim,Germany,2,1985-1989
+Ditzingen,Germany,Remseck am Neckar,Germany,2,1985-1989
+Ditzingen,Germany,Stuttgart,Germany,4,1985-1989
+Ditzingen,Germany,Villeurbanne,France,2,1985-1989
+Dortmund,Germany,Jülich,Germany,1,1985-1989
+Dortmund,Germany,Lagoa,Brazil,1,1985-1989
+Essex,United States,Ramsey,United States,2,1985-1989
+Essex,United States,Summit,United States,1,1985-1989
+Fairfield,United States,Mossel Bay,South Africa,1,1985-1989
+Fairfield,United States,Nama Khoi,South Africa,1,1985-1989
+Gagny,France,Paris,France,1,1985-1989
+Gagny,France,Se,Brazil,1,1985-1989
+Gent,Belgium,León,Mexico,4,1985-1989
+Gent,Belgium,Zemst,Belgium,4,1985-1989
+Gerlingen,Germany,Heimsheim,Germany,2,1985-1989
+Gerlingen,Germany,Remseck am Neckar,Germany,2,1985-1989
+Gerlingen,Germany,Stuttgart,Germany,4,1985-1989
+Gerlingen,Germany,Villeurbanne,France,2,1985-1989
+Göttingen,Germany,Nanjing,China,2,1985-1989
+Hamburg,Germany,Khunti,India,1,1985-1989
+Heimsheim,Germany,Remseck am Neckar,Germany,2,1985-1989
+Heimsheim,Germany,Stuttgart,Germany,4,1985-1989
+Heimsheim,Germany,Villeurbanne,France,2,1985-1989
+Joinville,Brazil,Paraíso,Brazil,8,1985-1989
+Joinville,Brazil,Tijuca,Brazil,5,1985-1989
+Joinville,Brazil,Vila Mariana,Brazil,5,1985-1989
+Jülich,Germany,Lagoa,Brazil,1,1985-1989
+Karlsruhe,Germany,Pune,India,12,1985-1989
+Karlsruhe,Germany,Stutensee,Germany,2,1985-1989
+Königstein,Germany,Mumbai,India,3,1985-1989
+Königstein,Germany,Thane,India,1,1985-1989
+León,Mexico,Zemst,Belgium,2,1985-1989
+Liestal,Switzerland,Pune,India,1,1985-1989
+Lyon,France,Mornant,France,2,1985-1989
+Lyon,France,Stuttgart,Germany,4,1985-1989
+Lyon,France,Villeurbanne,France,2,1985-1989
+Middlesex,United States,Suffolk,United States,2,1985-1989
+Monterrey,Mexico,San Pedro Garza García,Mexico,6,1985-1989
+Mornant,France,Stuttgart,Germany,4,1985-1989
+Mornant,France,Villeurbanne,France,2,1985-1989
+Mossel Bay,South Africa,Nama Khoi,South Africa,2,1985-1989
+Mossel Bay,South Africa,Stevens,United States,1,1985-1989
+Mumbai,India,Thane,India,3,1985-1989
+Nama Khoi,South Africa,Stevens,United States,1,1985-1989
+New York,United States,Santiago,Chile,1,1985-1989
+Orange,United States,Pima,United States,2,1985-1989
+Orange,United States,Zapopan,Mexico,1,1985-1989
+Paris,France,Se,Brazil,1,1985-1989
+Pima,United States,Zapopan,Mexico,2,1985-1989
+Remseck am Neckar,Germany,Stuttgart,Germany,4,1985-1989
+Remseck am Neckar,Germany,Villeurbanne,France,2,1985-1989
+Stuttgart,Germany,Villeurbanne,France,8,1985-1989
+Tijuca,Brazil,Vila Mariana,Brazil,1,1985-1989

@@ -1,0 +1,499 @@
+year,city,country_code,country_name
+2004,Ahmadabad,IN,India
+2004,Alachua,US,United States
+2004,Alameda,US,United States
+2004,Albany,US,United States
+2004,Alibag,IN,India
+2004,Alipur,IN,India
+2004,Allegheny,US,United States
+2004,Allerød,DK,Denmark
+2004,Alto de Pinheiros,BR,Brazil
+2004,Alwaye,IN,India
+2004,Ambad,IN,India
+2004,Ambala,IN,India
+2004,Amravati,IN,India
+2004,Anand,IN,India
+2004,Anqing,CN,China
+2004,Antony,FR,France
+2004,Antwerpen,BE,Belgium
+2004,Arapahoe,US,United States
+2004,Araxá,BR,Brazil
+2004,Aricanduva,BR,Brazil
+2004,Arth,CH,Switzerland
+2004,Ashti,IN,India
+2004,Atibaia,BR,Brazil
+2004,Aurangabad,IN,India
+2004,Baba Bakala,IN,India
+2004,Baltimore,US,United States
+2004,Bangalore,IN,India
+2004,Baramati,IN,India
+2004,Barao de Geraldo,BR,Brazil
+2004,Barra da Tijuca,BR,Brazil
+2004,Barra do Turvo,BR,Brazil
+2004,Basel,CH,Switzerland
+2004,Beijing,CN,China
+2004,Bela Vista,BR,Brazil
+2004,Bengui,BR,Brazil
+2004,Bergen,US,United States
+2004,Bernisse,NL,Netherlands
+2004,Betton,FR,France
+2004,Betul,IN,India
+2004,Bhavnagar,IN,India
+2004,Bhilwara,IN,India
+2004,Bhopal,IN,India
+2004,Blumenau,BR,Brazil
+2004,Bombay,IN,India
+2004,Boqueirão,BR,Brazil
+2004,Botafogo,BR,Brazil
+2004,Boulder,US,United States
+2004,Brazilia,BR,Brazil
+2004,Brodowski,BR,Brazil
+2004,Bronx,US,United States
+2004,Brossard,CA,Canada
+2004,Brussel,BE,Belgium
+2004,Bucks,US,United States
+2004,Burnaby,CA,Canada
+2004,Butanta,BR,Brazil
+2004,Butler,US,United States
+2004,Cajamar,BR,Brazil
+2004,Campinas,BR,Brazil
+2004,Campo Grande,BR,Brazil
+2004,Cape May,US,United States
+2004,Carrickfergus,GB,United Kingdom
+2004,Centro,BR,Brazil
+2004,Centro-Sul,BR,Brazil
+2004,Champaign,US,United States
+2004,Chandigarh,IN,India
+2004,Changchun,CN,China
+2004,Changsha,CN,China
+2004,Changzhou,CN,China
+2004,Chardonne,CH,Switzerland
+2004,Chengalpattu,IN,India
+2004,Chengdu,CN,China
+2004,Chengdu Shì,CN,China
+2004,Chester,US,United States
+2004,Chhindwara,IN,India
+2004,Chilgok,KR,South Korea
+2004,Chongqing,CN,China
+2004,Churchill,US,United States
+2004,Chuxiong,CN,China
+2004,Cidade Ademar,BR,Brazil
+2004,City of Cape Town,ZA,South Africa
+2004,City of Johannesburg,ZA,South Africa
+2004,City of Tshwane,ZA,South Africa
+2004,Coimbatore,IN,India
+2004,Coleraine,GB,United Kingdom
+2004,Consolação,BR,Brazil
+2004,Copacabana,BR,Brazil
+2004,Corinto,BR,Brazil
+2004,Craighead,US,United States
+2004,Cuddalore,IN,India
+2004,Cuernavaca,MX,Mexico
+2004,Cébazat,FR,France
+2004,Côte-Saint-Luc,CA,Canada
+2004,Dadri,IN,India
+2004,Daegu,KR,South Korea
+2004,Daejeon,KR,South Korea
+2004,Dalian,CN,China
+2004,Dane,US,United States
+2004,Davis,US,United States
+2004,DeKalb,US,United States
+2004,Delhi,IN,India
+2004,Delta,CA,Canada
+2004,Devakottai,IN,India
+2004,Dholka,IN,India
+2004,Dist. Pochutla,MX,Mexico
+2004,Distrito Federal,MX,Mexico
+2004,Dongguan,CN,China
+2004,Dongtai,CN,China
+2004,Dortmund,DE,Germany
+2004,Douglas,US,United States
+2004,Duque de Caxias,BR,Brazil
+2004,Durham,US,United States
+2004,Edingen-Neckarhausen,DE,Germany
+2004,Edmonton,CA,Canada
+2004,Egmore Nungabakkam,IN,India
+2004,Ekurhuleni,ZA,South Africa
+2004,Embu,BR,Brazil
+2004,Erechim,BR,Brazil
+2004,Erie,US,United States
+2004,Erlangen,DE,Germany
+2004,Essex,US,United States
+2004,Ethekwini,ZA,South Africa
+2004,Fairfax,US,United States
+2004,Fairfield,US,United States
+2004,Faridabad,IN,India
+2004,Fatehabad,IN,India
+2004,Fayette,US,United States
+2004,Flintbek,DE,Germany
+2004,Florence,US,United States
+2004,Florianopolis,BR,Brazil
+2004,Forsyth,US,United States
+2004,Fort Tondiarpet,IN,India
+2004,Franca,BR,Brazil
+2004,Franklin,US,United States
+2004,Frederick,US,United States
+2004,Fulton,US,United States
+2004,Fushun,CN,China
+2004,Fuzhou,CN,China
+2004,Gandhinagar,IN,India
+2004,Gao'an,CN,China
+2004,Ghaziabad,IN,India
+2004,Glasgow,GB,United Kingdom
+2004,Goheung,KR,South Korea
+2004,Governador Valadares,BR,Brazil
+2004,Greater Kokstad,ZA,South Africa
+2004,Greenville,US,United States
+2004,Gregory,US,United States
+2004,Guadalajara,MX,Mexico
+2004,Guanajuato,MX,Mexico
+2004,Guangzhou,CN,China
+2004,Guiyang,CN,China
+2004,Gurgaon,IN,India
+2004,Gurupi,BR,Brazil
+2004,Gwinnett,US,United States
+2004,Göttingen,DE,Germany
+2004,Hamburg,DE,Germany
+2004,Hamilton,CA,Canada
+2004,Handan shì,CN,China
+2004,Hangzhou,CN,China
+2004,Hanmakonda,IN,India
+2004,Harbin,CN,China
+2004,Harris,US,United States
+2004,Hartford,US,United States
+2004,Headingley,CA,Canada
+2004,Hefei,CN,China
+2004,Heidelberg,DE,Germany
+2004,Heihe,CN,China
+2004,Hennepin,US,United States
+2004,Heraklion,GR,Greece
+2004,Herenthout,BE,Belgium
+2004,Hertsmere,GB,United Kingdom
+2004,Hillsborough,US,United States
+2004,Huai'an,CN,China
+2004,Huitzilac,MX,Mexico
+2004,Huixquilucan,MX,Mexico
+2004,Hunchun,CN,China
+2004,Hunterdon,US,United States
+2004,Hyderabad,IN,India
+2004,Ilha do Governador,BR,Brazil
+2004,Indore,IN,India
+2004,Inhaúma,BR,Brazil
+2004,Ipiranga,BR,Brazil
+2004,Iretama,BR,Brazil
+2004,Isla Mujeres,MX,Mexico
+2004,Istanbul,TR,Turkey
+2004,Itapira,BR,Brazil
+2004,Itapoá,BR,Brazil
+2004,Jabaquara,BR,Brazil
+2004,Jacareí,BR,Brazil
+2004,Jackson,US,United States
+2004,Jagarepagua,BR,Brazil
+2004,Jaipur,IN,India
+2004,Jalna,IN,India
+2004,Jalpaiguri,IN,India
+2004,Jefferson,US,United States
+2004,Jeonju,KR,South Korea
+2004,Jinan,CN,China
+2004,Jindo,KR,South Korea
+2004,Jingmen,CN,China
+2004,Jinhua,CN,China
+2004,Johnson,US,United States
+2004,Joinville,BR,Brazil
+2004,Juziers,FR,France
+2004,Kalamazoo,US,United States
+2004,Kalka,IN,India
+2004,Kalyan,IN,India
+2004,Kanigiri,IN,India
+2004,Karimnagar,IN,India
+2004,Kashipur,IN,India
+2004,Kay,US,United States
+2004,Kendall,US,United States
+2004,Khammam,IN,India
+2004,King,US,United States
+2004,Kinhi Mahadeo,IN,India
+2004,Knox,US,United States
+2004,Kocaeli Merkezi,TR,Turkey
+2004,Kolkata,IN,India
+2004,Kovvur,IN,India
+2004,Kunming,CN,China
+2004,La Paz,MX,Mexico
+2004,Lafayette,US,United States
+2004,Lagoa,BR,Brazil
+2004,Laibin,CN,China
+2004,Langley,CA,Canada
+2004,Langley District Municipality,CA,Canada
+2004,Lanzhou,CN,China
+2004,Lapa,BR,Brazil
+2004,Larimer,US,United States
+2004,Lausanne,CH,Switzerland
+2004,León,MX,Mexico
+2004,Lianyungang,CN,China
+2004,Liaocheng,CN,China
+2004,Liberdade,BR,Brazil
+2004,Limeira,BR,Brazil
+2004,Lincoln,CA,Canada
+2004,Linyi,CN,China
+2004,Liupanshui,CN,China
+2004,Livingston,US,United States
+2004,Lorena,BR,Brazil
+2004,Los Angeles,US,United States
+2004,Lucknow,IN,India
+2004,Macedon Ranges,AU,Australia
+2004,Macomb,US,United States
+2004,Maharashtra,IN,India
+2004,Maldah,IN,India
+2004,Mangalore,IN,India
+2004,Mannargudi,IN,India
+2004,Marburg,DE,Germany
+2004,Marcy-l'Étoile,FR,France
+2004,Maricopa,US,United States
+2004,Marin,US,United States
+2004,Marrickville,AU,Australia
+2004,Marília,BR,Brazil
+2004,Matjhabeng,ZA,South Africa
+2004,Matriz,BR,Brazil
+2004,Mecklenburg,US,United States
+2004,Medak,IN,India
+2004,Medchal,IN,India
+2004,Meier,BR,Brazil
+2004,Meishan,CN,China
+2004,Melbourne,AU,Australia
+2004,Melesse,FR,France
+2004,Mercer,US,United States
+2004,Metepec,MX,Mexico
+2004,Meudon,FR,France
+2004,Mexicali,MX,Mexico
+2004,Miami-Dade,US,United States
+2004,Mid Suffolk,GB,United Kingdom
+2004,Middlesex,US,United States
+2004,Milwaukee,US,United States
+2004,Mirim doce,BR,Brazil
+2004,Moema,BR,Brazil
+2004,Monroe,US,United States
+2004,Monterrey,MX,Mexico
+2004,Montgomery,US,United States
+2004,Montréal,CA,Canada
+2004,Morangaba,BR,Brazil
+2004,Mordelles,FR,France
+2004,Morges,CH,Switzerland
+2004,Morris,US,United States
+2004,Morumbi,BR,Brazil
+2004,Mumbai,IN,India
+2004,Mundargi,IN,India
+2004,Muzaffarpur,IN,India
+2004,Mylapore Tiruvallikk,IN,India
+2004,Mysore,IN,India
+2004,N. 12,BR,Brazil
+2004,N. 8,BR,Brazil
+2004,Nagar Karnul,IN,India
+2004,Nagpur,IN,India
+2004,Nanchang,CN,China
+2004,Nanded,IN,India
+2004,Nanjing,CN,China
+2004,Narsapur,IN,India
+2004,Nashik,IN,India
+2004,Naucalpan de Juárez,MX,Mexico
+2004,Nelson Mandela Bay,ZA,South Africa
+2004,New Castle,US,United States
+2004,New Haven,US,United States
+2004,New London,US,United States
+2004,New York,US,United States
+2004,Neyyattinkara,IN,India
+2004,Niagara Falls,CA,Canada
+2004,Nicolás Romero,MX,Mexico
+2004,Ningbo,CN,China
+2004,Ninghe,CN,China
+2004,Niterói,BR,Brazil
+2004,Nkandla,ZA,South Africa
+2004,Nkonkobe,ZA,South Africa
+2004,Nordeste,BR,Brazil
+2004,Norfolk,US,United States
+2004,North Hertfordshire,GB,United Kingdom
+2004,Nuevo Laredo,MX,Mexico
+2004,Oakland,US,United States
+2004,Oberburg,CH,Switzerland
+2004,Old Heritage City,IN,India
+2004,Onondaga,US,United States
+2004,Orange,US,United States
+2004,Osaka,JP,Japan
+2004,Osasco,BR,Brazil
+2004,Pacé,FR,France
+2004,Palm Beach,US,United States
+2004,Pampulha,BR,Brazil
+2004,Panaji,IN,India
+2004,Paris,FR,France
+2004,Patos de Minas,BR,Brazil
+2004,Paud,IN,India
+2004,Paulínia,BR,Brazil
+2004,Penha,BR,Brazil
+2004,Perdizes,BR,Brazil
+2004,Pinhais,BR,Brazil
+2004,Pinheiros,BR,Brazil
+2004,Piracicaba,BR,Brazil
+2004,Pittsburg,US,United States
+2004,Portao,BR,Brazil
+2004,Porto Alegre,BR,Brazil
+2004,Presidente Prudente,BR,Brazil
+2004,Prince George's,US,United States
+2004,Pune,IN,India
+2004,Pylaia-Chortiatis,GR,Greece
+2004,Qingdao,CN,China
+2004,Qingzhou,CN,China
+2004,Qinhuangdao,CN,China
+2004,Qionglai,CN,China
+2004,Quanzhou,CN,China
+2004,Querétaro,MX,Mexico
+2004,Racine,US,United States
+2004,Raipur,IN,India
+2004,Ramos,BR,Brazil
+2004,Ramsey,US,United States
+2004,Ratlam,IN,India
+2004,Reimerswaal,NL,Netherlands
+2004,Riacho Grande,BR,Brazil
+2004,Ribeirao Preto,BR,Brazil
+2004,Richmond,US,United States
+2004,Rio Pequeno,BR,Brazil
+2004,Rockingham,US,United States
+2004,Rockland,US,United States
+2004,Rongshui Miao,CN,China
+2004,Rpa 3,BR,Brazil
+2004,Rueil-Malmaison,FR,France
+2004,Runnymede,GB,United Kingdom
+2004,Ryde,AU,Australia
+2004,Sacheon,KR,South Korea
+2004,Sacoma,BR,Brazil
+2004,Sagar,IN,India
+2004,Saint Charles,US,United States
+2004,Saint Louis,US,United States
+2004,Sambalpur,IN,India
+2004,San Andrés Cholula,MX,Mexico
+2004,San Bernardino,US,United States
+2004,San Diego,US,United States
+2004,San Francisco,US,United States
+2004,San Jode de Maipo,CL,Chile
+2004,San Mateo,US,United States
+2004,San Pedro Cholula,MX,Mexico
+2004,San Pedro Garza García,MX,Mexico
+2004,Sangareddi,IN,India
+2004,Santa Barbara,US,United States
+2004,Santa Clara,US,United States
+2004,Santana de Parnaíba,BR,Brazil
+2004,Santeny,FR,France
+2004,Santiago,CL,Chile
+2004,Santo Amaro,BR,Brazil
+2004,Santo André,BR,Brazil
+2004,Sapporo,JP,Japan
+2004,Saratoga,US,United States
+2004,Saúde,BR,Brazil
+2004,Schlieren,CH,Switzerland
+2004,Scott,US,United States
+2004,Se,BR,Brazil
+2004,Seosan,KR,South Korea
+2004,Seoul,KR,South Korea
+2004,Shanghai,CN,China
+2004,Shantou,CN,China
+2004,Shanwei,CN,China
+2004,Shaoxing,CN,China
+2004,Shelby,US,United States
+2004,Shenyang,CN,China
+2004,Shenzhen,CN,China
+2004,Shijiazhuang,CN,China
+2004,Sitamarhi,IN,India
+2004,Snohomish,US,United States
+2004,Somerset,US,United States
+2004,Stevenage,GB,United Kingdom
+2004,Stoddard,US,United States
+2004,Stokes,US,United States
+2004,Strafford,US,United States
+2004,Suffolk,US,United States
+2004,Suncheon,KR,South Korea
+2004,Surrey,CA,Canada
+2004,Surry,US,United States
+2004,Sussex,US,United States
+2004,Suzhou,CN,China
+2004,São Carlos,BR,Brazil
+2004,São José,BR,Brazil
+2004,São José do Rio Preto,BR,Brazil
+2004,São José dos Campos,BR,Brazil
+2004,São José dos Pinhais,BR,Brazil
+2004,São Lucas,BR,Brazil
+2004,São Vicente,BR,Brazil
+2004,Taizhou,CN,China
+2004,Tepotzotlán,MX,Mexico
+2004,Thane,IN,India
+2004,Tholen,NL,Netherlands
+2004,Tianjin,CN,China
+2004,Tijuana,MX,Mexico
+2004,Tijuca,BR,Brazil
+2004,Tindivanam,IN,India
+2004,Tippecanoe,US,United States
+2004,Tlalnepantla,MX,Mexico
+2004,Tlaltizapán,MX,Mexico
+2004,Toronto,CA,Canada
+2004,Tosu,JP,Japan
+2004,Tres Aliancas,BR,Brazil
+2004,Tulare,US,United States
+2004,Tultitlán,MX,Mexico
+2004,Turaiyur,IN,India
+2004,Tuttlingen,DE,Germany
+2004,U.T.P. Bueno,BR,Brazil
+2004,U.T.P. Campinas,BR,Brazil
+2004,U.T.P. Marista,BR,Brazil
+2004,U.T.P. Oeste,BR,Brazil
+2004,Udagamandalam,IN,India
+2004,Unidade Territorial I,BR,Brazil
+2004,Unidade Territorial II,BR,Brazil
+2004,Unidade Territorial VII,BR,Brazil
+2004,Union,US,United States
+2004,Vadodara,IN,India
+2004,Valparaíso,MX,Mexico
+2004,Vancouver,CA,Canada
+2004,Vanderburgh,US,United States
+2004,Varanasi,IN,India
+2004,Ventura,US,United States
+2004,Versailles,FR,France
+2004,Vijayawada,IN,India
+2004,Vila Andrade,BR,Brazil
+2004,Vila Brazil,BR,Brazil
+2004,Vila Formosa,BR,Brazil
+2004,Vila Guilherme,BR,Brazil
+2004,Vila Isabel,BR,Brazil
+2004,Vila Mariana,BR,Brazil
+2004,Vila Matilde,BR,Brazil
+2004,Vila Sonia,BR,Brazil
+2004,Villiers-sur-Marne,FR,France
+2004,Vinukonda,IN,India
+2004,Vishakhapatnam,IN,India
+2004,Wake,US,United States
+2004,Washington,US,United States
+2004,Washtenaw,US,United States
+2004,Waukesha,US,United States
+2004,Wealden,GB,United Kingdom
+2004,West Bengal,IN,India
+2004,Westchester,US,United States
+2004,Westmoreland,US,United States
+2004,Westmount,CA,Canada
+2004,Whatcom,US,United States
+2004,Wien,AT,Austria
+2004,Winnipeg,CA,Canada
+2004,Wuhan,CN,China
+2004,Wuxi,CN,China
+2004,Wuzhong,CN,China
+2004,Xi'an,CN,China
+2004,Xiamen,CN,China
+2004,Xining,CN,China
+2004,Ya'an,CN,China
+2004,Yancheng,CN,China
+2004,Yangzhou,CN,China
+2004,Yantai,CN,China
+2004,Yichang,CN,China
+2004,Yongin,KR,South Korea
+2004,Zapopan,MX,Mexico
+2004,Zengcheng,CN,China
+2004,Zhanjiang,CN,China
+2004,Zhengzhou,CN,China
+2004,Zhuzhou,CN,China
+2004,Zumpango,MX,Mexico
+2004,Zürich,CH,Switzerland
+2004,Çerkezköy,TR,Turkey

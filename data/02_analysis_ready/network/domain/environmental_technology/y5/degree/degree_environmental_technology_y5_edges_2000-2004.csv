@@ -1,0 +1,729 @@
+city_1,country_1,city_2,country_2,weight,period
+Alachua,United States,Lucknow,India,3,2000-2004
+Alachua,United States,Wuhan,China,2,2000-2004
+Alameda,United States,Bangalore,India,2,2000-2004
+Alameda,United States,Centro-Sul,Brazil,2,2000-2004
+Alameda,United States,Contra Costa,United States,1,2000-2004
+Alameda,United States,Montgomery,United States,3,2000-2004
+Alameda,United States,Norfolk,United States,1,2000-2004
+Alameda,United States,Orange,United States,1,2000-2004
+Alameda,United States,San Mateo,United States,1,2000-2004
+Alameda,United States,Santa Clara,United States,5,2000-2004
+Albany,United States,Bangalore,India,2,2000-2004
+Albany,United States,Erie,United States,1,2000-2004
+Albany,United States,Hamilton,United States,1,2000-2004
+Albany,United States,Mumbai,India,1,2000-2004
+Albany,United States,Rensselaer,United States,1,2000-2004
+Albany,United States,Saratoga,United States,1,2000-2004
+Albany,United States,Schenectady,United States,3,2000-2004
+Allegheny,United States,Bangalore,India,3,2000-2004
+Allegheny,United States,Orange,United States,3,2000-2004
+Allegheny,United States,Shanghai,China,1,2000-2004
+Allegheny,United States,Westmoreland,United States,1,2000-2004
+Alwar,India,Mumbai,India,1,2000-2004
+Alwar,India,Vinukonda,India,1,2000-2004
+Ambad,India,Delhi,India,2,2000-2004
+Ambad,India,Mercer,United States,1,2000-2004
+Ambad,India,Mumbai,India,3,2000-2004
+Anderson,United States,Shangyu,China,1,2000-2004
+Anekal,India,Bangalore,India,4,2000-2004
+Ankara,Turkey,Indian River,United States,4,2000-2004
+Ankara,Turkey,Mecklenburg,United States,2,2000-2004
+Ankara,Turkey,Merrimack,United States,1,2000-2004
+Ankara,Turkey,Midland,United States,1,2000-2004
+Ankara,Turkey,Santa Barbara,United States,16,2000-2004
+Anqing,China,Indian River,United States,1,2000-2004
+Anqing,China,Santa Barbara,United States,1,2000-2004
+Antofagasta,Chile,Santiago,Chile,1,2000-2004
+Arapahoe,United States,Centro,Brazil,1,2000-2004
+Arapahoe,United States,Larimer,United States,1,2000-2004
+Arapahoe,United States,Niterói,Brazil,1,2000-2004
+Arapahoe,United States,Petrópolis,Brazil,1,2000-2004
+Aruja,Brazil,Jardim Paulista,Brazil,2,2000-2004
+Aruja,Brazil,Rapperswil-Jona,Switzerland,1,2000-2004
+Aruja,Brazil,Wohlen,Switzerland,1,2000-2004
+Aruja,Brazil,Zürich,Switzerland,1,2000-2004
+Ashland,United States,Bangalore,India,2,2000-2004
+Atizapán de Zaragoza,Mexico,Distrito Federal,Mexico,1,2000-2004
+Atizapán de Zaragoza,Mexico,General Cepeda,Mexico,1,2000-2004
+Aubière,France,Hyderabad,India,4,2000-2004
+Aurangabad,India,Basel,Switzerland,2,2000-2004
+Aurangabad,India,Bombay,India,4,2000-2004
+Aurangabad,India,Dadri,India,5,2000-2004
+Aurangabad,India,Douglas,United States,3,2000-2004
+Aurangabad,India,Guntur,India,4,2000-2004
+Aurangabad,India,Kalyan,India,8,2000-2004
+Aurangabad,India,Melbourne,Australia,1,2000-2004
+Aurangabad,India,Mumbai,India,12,2000-2004
+Baden,Switzerland,Mumbai,India,1,2000-2004
+Bangalore,India,Beijing,China,2,2000-2004
+Bangalore,India,Bergen op Zoom,Netherlands,1,2000-2004
+Bangalore,India,Cobb,United States,2,2000-2004
+Bangalore,India,Contra Costa,United States,1,2000-2004
+Bangalore,India,Durham,United States,1,2000-2004
+Bangalore,India,El Dorado,United States,1,2000-2004
+Bangalore,India,Erie,United States,1,2000-2004
+Bangalore,India,Floreffe,Belgium,1,2000-2004
+Bangalore,India,Guntur,India,1,2000-2004
+Bangalore,India,Hamilton,United States,1,2000-2004
+Bangalore,India,Hubli,India,1,2000-2004
+Bangalore,India,Jefferson,United States,1,2000-2004
+Bangalore,India,Las Rozas de Madrid,Spain,3,2000-2004
+Bangalore,India,Los Angeles,United States,8,2000-2004
+Bangalore,India,Losone,Switzerland,2,2000-2004
+Bangalore,India,Middlesex,United States,8,2000-2004
+Bangalore,India,Montgomery,United States,1,2000-2004
+Bangalore,India,Namur,Belgium,1,2000-2004
+Bangalore,India,Norfolk,United States,1,2000-2004
+Bangalore,India,Oakland,United States,2,2000-2004
+Bangalore,India,Ongole,India,1,2000-2004
+Bangalore,India,Orange,United States,2,2000-2004
+Bangalore,India,Ottignies-Louvain-la-Neuve,Belgium,1,2000-2004
+Bangalore,India,Pune,India,3,2000-2004
+Bangalore,India,Ramanagaram,India,5,2000-2004
+Bangalore,India,Rensselaer,United States,1,2000-2004
+Bangalore,India,Rockland,United States,1,2000-2004
+Bangalore,India,Sacramento,United States,1,2000-2004
+Bangalore,India,Saint Louis,United States,2,2000-2004
+Bangalore,India,San Mateo,United States,1,2000-2004
+Bangalore,India,Santa Clara,United States,14,2000-2004
+Bangalore,India,Santa Cruz,United States,2,2000-2004
+Bangalore,India,Saratoga,United States,5,2000-2004
+Bangalore,India,Schenectady,United States,17,2000-2004
+Bangalore,India,Schoharie,United States,1,2000-2004
+Bangalore,India,Sonoma,United States,1,2000-2004
+Bangalore,India,Travis,United States,2,2000-2004
+Bangalore,India,Vanderburgh,United States,9,2000-2004
+Bangalore,India,Westchester,United States,2,2000-2004
+Bangu,Brazil,Meier,Brazil,1,2000-2004
+Baoshan,China,Wuchuan Gelao and Miao,China,1,2000-2004
+Barakpur,India,Ludwigsburg,Germany,1,2000-2004
+Barakpur,India,Stuttgart,Germany,1,2000-2004
+Barao de Geraldo,Brazil,Campinas,Brazil,1,2000-2004
+Barossa,Australia,Ekurhuleni,South Africa,1,2000-2004
+Barossa,Australia,Perth,Australia,1,2000-2004
+Barueri,Brazil,Santana de Parnaíba,Brazil,1,2000-2004
+Basel,Switzerland,Dadri,India,2,2000-2004
+Basel,Switzerland,Douglas,United States,6,2000-2004
+Basel,Switzerland,Melbourne,Australia,2,2000-2004
+Basti,India,Bazpur,India,3,2000-2004
+Basti,India,Nalbari,India,1,2000-2004
+Bazpur,India,Nalbari,India,3,2000-2004
+Beijing,China,Berlin,Germany,1,2000-2004
+Beijing,China,Bruchsal,Germany,1,2000-2004
+Beijing,China,Chilgok,South Korea,1,2000-2004
+Beijing,China,Cixi,China,6,2000-2004
+Beijing,China,Daejeon,South Korea,5,2000-2004
+Beijing,China,Ditzingen,Germany,1,2000-2004
+Beijing,China,Edemissen,Germany,1,2000-2004
+Beijing,China,Franklin,United States,2,2000-2004
+Beijing,China,Freiberg am Neckar,Germany,1,2000-2004
+Beijing,China,Goheung,South Korea,1,2000-2004
+Beijing,China,Gossau,Switzerland,1,2000-2004
+Beijing,China,Hall in Tirol,Austria,1,2000-2004
+Beijing,China,Hamamatsu,Japan,1,2000-2004
+Beijing,China,Hangzhou,China,1,2000-2004
+Beijing,China,Hannover,Germany,2,2000-2004
+Beijing,China,Hino,Japan,1,2000-2004
+Beijing,China,Kawasaki,Japan,1,2000-2004
+Beijing,China,Leimersheim,Germany,1,2000-2004
+Beijing,China,Leonberg,Germany,1,2000-2004
+Beijing,China,Maricopa,United States,2,2000-2004
+Beijing,China,Middlesex,United States,4,2000-2004
+Beijing,China,Monmouth,United States,2,2000-2004
+Beijing,China,Morris,United States,2,2000-2004
+Beijing,China,München,Germany,2,2000-2004
+Beijing,China,Sacheon,South Korea,1,2000-2004
+Beijing,China,Schenectady,United States,1,2000-2004
+Beijing,China,Seongnam,South Korea,3,2000-2004
+Beijing,China,Seosan,South Korea,1,2000-2004
+Beijing,China,Seoul,South Korea,3,2000-2004
+Beijing,China,Shanghai,China,9,2000-2004
+Beijing,China,Shenzhen,China,3,2000-2004
+Beijing,China,Somerset,United States,2,2000-2004
+Beijing,China,Sonoma,United States,1,2000-2004
+Beijing,China,Suwon,South Korea,1,2000-2004
+Beijing,China,Tokyo,Japan,1,2000-2004
+Beijing,China,Ulsan,China,1,2000-2004
+Beijing,China,Ulsan,South Korea,2,2000-2004
+Beijing,China,Wuhan,China,1,2000-2004
+Beijing,China,Zwolle,Netherlands,3,2000-2004
+Beijing,China,Zürich,Switzerland,2,2000-2004
+Bergen,United States,Shanghai,China,1,2000-2004
+Berlin,Germany,Bruchsal,Germany,1,2000-2004
+Berlin,Germany,Leimersheim,Germany,1,2000-2004
+Berlin,Germany,Saidapet,India,2,2000-2004
+Berlin,Germany,Taiyuan,China,2,2000-2004
+Bhavnagar,India,Dhandhuka,India,6,2000-2004
+Bhavnagar,India,Thane,India,2,2000-2004
+Bhubaneshwar,India,Trivandrum,India,12,2000-2004
+Bombay,India,Dadri,India,1,2000-2004
+Bombay,India,Kalyan,India,2,2000-2004
+Bombay,India,Mumbai,India,3,2000-2004
+Bonn,Germany,Juazeirinho,Brazil,1,2000-2004
+Bonn,Germany,Köln,Germany,1,2000-2004
+Botafogo,Brazil,Centro,Brazil,1,2000-2004
+Brazilia,Brazil,Centro,Brazil,1,2000-2004
+Brazilia,Brazil,Chelan,United States,1,2000-2004
+Brazoria,United States,Hangzhou,China,1,2000-2004
+Bruchsal,Germany,Leimersheim,Germany,1,2000-2004
+Butler,United States,Zengcheng,China,1,2000-2004
+Cadereyta Jiménez,Mexico,Medellín,Mexico,1,2000-2004
+Cadereyta Jiménez,Mexico,Rosales,Mexico,2,2000-2004
+Campinas,Brazil,Helsingborg,Sweden,1,2000-2004
+Campinas,Brazil,Höganäs,Sweden,1,2000-2004
+Campinas,Brazil,Jundiaí,Brazil,1,2000-2004
+Campinas,Brazil,Lejre,Denmark,1,2000-2004
+Campinas,Brazil,Middlesex,United States,1,2000-2004
+Campinas,Brazil,Orange,United States,1,2000-2004
+Campinas,Brazil,Pinheiros,Brazil,1,2000-2004
+Campo Belo,Brazil,Nova Almeida,Brazil,1,2000-2004
+Carlton,United States,Hangzhou,China,1,2000-2004
+Carlton,United States,Oakland,United States,1,2000-2004
+Cass,United States,Xi'an,China,3,2000-2004
+Castrop-Rauxel,Germany,Lappersdorf,Germany,1,2000-2004
+Castrop-Rauxel,Germany,Shenzhen,China,1,2000-2004
+Castrop-Rauxel,Germany,Sontheim an der Brenz,Germany,1,2000-2004
+Castrop-Rauxel,Germany,Zeitlarn,Germany,1,2000-2004
+Centro,Brazil,Corinto,Brazil,3,2000-2004
+Centro,Brazil,Florianopolis,Brazil,2,2000-2004
+Centro,Brazil,Jardim Paulista,Brazil,2,2000-2004
+Centro,Brazil,Joinville,Brazil,7,2000-2004
+Centro,Brazil,Larimer,United States,1,2000-2004
+Centro,Brazil,Mirim doce,Brazil,7,2000-2004
+Centro,Brazil,Niterói,Brazil,1,2000-2004
+Centro,Brazil,Paris,France,5,2000-2004
+Centro,Brazil,Petrópolis,Brazil,1,2000-2004
+Centro,Brazil,Se,Brazil,6,2000-2004
+Centro,Brazil,São Carlos,Brazil,2,2000-2004
+Centro,Brazil,Villiers-sur-Marne,France,2,2000-2004
+Centro-Sul,Brazil,Lagoa,Brazil,1,2000-2004
+Centro-Sul,Brazil,Meier,Brazil,1,2000-2004
+Centro-Sul,Brazil,Montgomery,United States,7,2000-2004
+Centro-Sul,Brazil,Nassau,United States,1,2000-2004
+Centro-Sul,Brazil,Santa Clara,United States,1,2000-2004
+Centro-Sul,Brazil,Toronto,Canada,1,2000-2004
+Centro-Sul,Brazil,Unidade Territorial I,Brazil,1,2000-2004
+Changchun,China,Conecuh,United States,1,2000-2004
+Changchun,China,Kingborough,Australia,1,2000-2004
+Changchun,China,Langweid a. Lech,Germany,1,2000-2004
+Changde,China,Edmonton,Canada,1,2000-2004
+Changsha,China,Indian River,United States,1,2000-2004
+Changsha,China,Placer,United States,1,2000-2004
+Changsha,China,Santa Barbara,United States,3,2000-2004
+Chantilly,France,Paris,France,2,2000-2004
+Chantilly,France,Se,Brazil,1,2000-2004
+Chengalpattu,India,Gopichettipalaiyam,India,1,2000-2004
+Chengalpattu,India,Mylapore Tiruvallikk,India,1,2000-2004
+Chester,United States,Delaware,United States,2,2000-2004
+Chester,United States,New Castle,United States,4,2000-2004
+Chester,United States,Shanghai,China,8,2000-2004
+Chiba,Japan,Qingdao,China,2,2000-2004
+Chiba,Japan,Sakura,Japan,1,2000-2004
+Chiba,Japan,Shanghai,China,1,2000-2004
+Chiba,Japan,Zhuhai,China,1,2000-2004
+Chilgok,South Korea,Daejeon,South Korea,3,2000-2004
+Chilgok,South Korea,Hangzhou,China,1,2000-2004
+Chilgok,South Korea,Sacheon,South Korea,1,2000-2004
+Chittenden,United States,Lucknow,India,2,2000-2004
+City of Cape Town,South Africa,Lollar,Germany,1,2000-2004
+City of Johannesburg,South Africa,City of Tshwane,South Africa,18,2000-2004
+City of Johannesburg,South Africa,Emfuleni,South Africa,2,2000-2004
+City of Johannesburg,South Africa,Ethekwini,South Africa,1,2000-2004
+City of Johannesburg,South Africa,Gila,United States,1,2000-2004
+City of Johannesburg,South Africa,Metsimaholo,South Africa,2,2000-2004
+City of Tshwane,South Africa,Ekurhuleni,South Africa,1,2000-2004
+City of Tshwane,South Africa,Ethekwini,South Africa,1,2000-2004
+City of Tshwane,South Africa,Gila,United States,1,2000-2004
+Cixi,China,Shanghai,China,2,2000-2004
+Cobb,United States,Durham,United States,1,2000-2004
+Cobb,United States,Santa Clara,United States,2,2000-2004
+Cobb,United States,Santa Cruz,United States,1,2000-2004
+Cobb,United States,Schenectady,United States,3,2000-2004
+Cobb,United States,Schoharie,United States,1,2000-2004
+Collin,United States,Dallas,United States,1,2000-2004
+Collin,United States,Fort Tondiarpet,India,2,2000-2004
+Collin,United States,Mylapore Tiruvallikk,India,1,2000-2004
+Collin,United States,San Mateo,United States,1,2000-2004
+Collin,United States,Santa Clara,United States,1,2000-2004
+Collin,United States,Shanghai,China,1,2000-2004
+Conecuh,United States,Kingborough,Australia,1,2000-2004
+Contra Costa,United States,Frederick,United States,1,2000-2004
+Contra Costa,United States,Hunterdon,United States,1,2000-2004
+Contra Costa,United States,La Roche-sur-Foron,France,1,2000-2004
+Contra Costa,United States,Lancy,Switzerland,1,2000-2004
+Contra Costa,United States,Mercer,United States,2,2000-2004
+Contra Costa,United States,Middlesex,United States,4,2000-2004
+Contra Costa,United States,Norfolk,United States,1,2000-2004
+Contra Costa,United States,Pima,United States,1,2000-2004
+Contra Costa,United States,Plymouth,United States,1,2000-2004
+Contra Costa,United States,Santa Clara,United States,1,2000-2004
+Contra Costa,United States,Shanghai,China,1,2000-2004
+Contra Costa,United States,Somerset,United States,2,2000-2004
+Contra Costa,United States,Troinex,Switzerland,1,2000-2004
+Contra Costa,United States,Viuz-en-Sallaz,France,1,2000-2004
+Corinto,Brazil,Mirim doce,Brazil,1,2000-2004
+Corinto,Brazil,Se,Brazil,2,2000-2004
+Coventry,United Kingdom,Dakota,United States,1,2000-2004
+Coventry,United Kingdom,Gurgaon,India,1,2000-2004
+Coventry,United Kingdom,Maricopa,United States,1,2000-2004
+Cuernavaca,Mexico,Distrito Federal,Mexico,6,2000-2004
+Cuttack,India,Mumbai,India,1,2000-2004
+Cuttack,India,Pune,India,1,2000-2004
+Dadri,India,Douglas,United States,3,2000-2004
+Dadri,India,Melbourne,Australia,1,2000-2004
+Dadri,India,Mumbai,India,1,2000-2004
+Daejeon,South Korea,Hangzhou,China,3,2000-2004
+Daejeon,South Korea,Sacheon,South Korea,3,2000-2004
+Daejeon,South Korea,Seosan,South Korea,2,2000-2004
+Daejeon,South Korea,Seoul,South Korea,4,2000-2004
+Daejeon,South Korea,Ulsan,China,4,2000-2004
+Daejeon,South Korea,Ulsan,South Korea,7,2000-2004
+Dakota,United States,Gurgaon,India,1,2000-2004
+Dakota,United States,Maricopa,United States,1,2000-2004
+Dalian,China,Harris,United States,4,2000-2004
+Dallas,United States,Shanghai,China,1,2000-2004
+Delaware,United States,New Castle,United States,6,2000-2004
+Delaware,United States,Saint Louis,United States,1,2000-2004
+Delaware,United States,Shanghai,China,12,2000-2004
+Delhi,India,Fairfax,United States,2,2000-2004
+Delhi,India,Fairfield,United States,1,2000-2004
+Delhi,India,Faridabad,India,8,2000-2004
+Delhi,India,Gurgaon,India,2,2000-2004
+Delhi,India,Hyderabad,India,10,2000-2004
+Delhi,India,Karimnagar,India,1,2000-2004
+Delhi,India,Kolkata,India,1,2000-2004
+Delhi,India,Lucknow,India,5,2000-2004
+Delhi,India,Mecklenburg,United States,1,2000-2004
+Delhi,India,Mercer,United States,2,2000-2004
+Delhi,India,Middlesex,United States,1,2000-2004
+Delhi,India,Montgomery,United States,5,2000-2004
+Delhi,India,Nagpur,India,1,2000-2004
+Delhi,India,New Castle,United States,1,2000-2004
+Delhi,India,Rockland,United States,1,2000-2004
+Delhi,India,Solano,United States,2,2000-2004
+Delhi,India,Westchester,United States,3,2000-2004
+Dhanbad,India,Kolkata,India,3,2000-2004
+Dhanbad,India,Nagpur,India,3,2000-2004
+Dhemaji,India,Shivpuri,India,5,2000-2004
+Dhemaji,India,Tezpur,India,1,2000-2004
+Distrito Federal,Mexico,Fossambault-sur-le-Lac,Canada,2,2000-2004
+Distrito Federal,Mexico,General Cepeda,Mexico,1,2000-2004
+Ditzingen,Germany,Edemissen,Germany,1,2000-2004
+Ditzingen,Germany,Freiberg am Neckar,Germany,1,2000-2004
+Ditzingen,Germany,Leonberg,Germany,1,2000-2004
+Douglas,United States,Melbourne,Australia,3,2000-2004
+Durham,United States,Santa Clara,United States,2,2000-2004
+Durham,United States,Santa Cruz,United States,1,2000-2004
+Düsseldorf,Germany,Höhr-Grenzhausen,Germany,1,2000-2004
+Düsseldorf,Germany,Jacareí,Brazil,2,2000-2004
+Düsseldorf,Germany,Mönchengladbach,Germany,1,2000-2004
+Düsseldorf,Germany,Neuss,Germany,1,2000-2004
+Edemissen,Germany,Freiberg am Neckar,Germany,1,2000-2004
+Edemissen,Germany,Leonberg,Germany,1,2000-2004
+Ekurhuleni,South Africa,Metsimaholo,South Africa,4,2000-2004
+Ekurhuleni,South Africa,Perth,Australia,1,2000-2004
+Ekurhuleni,South Africa,Saldanha Bay,South Africa,4,2000-2004
+El Dorado,United States,Sacramento,United States,1,2000-2004
+El Paso,United States,Nkonkobe,South Africa,1,2000-2004
+El Paso,United States,Oakland,United States,1,2000-2004
+El Paso,United States,Orange,United States,1,2000-2004
+El Paso,United States,Saginaw,United States,1,2000-2004
+Emfuleni,South Africa,Metsimaholo,South Africa,2,2000-2004
+Erie,United States,Hamilton,United States,1,2000-2004
+Erie,United States,Rensselaer,United States,1,2000-2004
+Erie,United States,Schenectady,United States,2,2000-2004
+Essex,United States,Hartford,United States,6,2000-2004
+Essex,United States,La Boisse,France,2,2000-2004
+Essex,United States,Maricopa,United States,1,2000-2004
+Essex,United States,Middlesex,United States,2,2000-2004
+Essex,United States,Nkonkobe,South Africa,1,2000-2004
+Essex,United States,Onondaga,United States,4,2000-2004
+Essex,United States,Shanghai,China,3,2000-2004
+Fairfax,United States,Roosendaal,Netherlands,1,2000-2004
+Fairfax,United States,Shanghai,China,2,2000-2004
+Fairfax,United States,Wood,United States,2,2000-2004
+Fairfield,United States,Middlesex,United States,1,2000-2004
+Fairfield,United States,Rockland,United States,1,2000-2004
+Fairfield,United States,Westchester,United States,3,2000-2004
+Floreffe,Belgium,Namur,Belgium,1,2000-2004
+Floreffe,Belgium,Ottignies-Louvain-la-Neuve,Belgium,1,2000-2004
+Florianopolis,Brazil,Jardim Paulista,Brazil,1,2000-2004
+Florianopolis,Brazil,Montgomery,United States,3,2000-2004
+Florianopolis,Brazil,New Castle,United States,1,2000-2004
+Florianopolis,Brazil,São Carlos,Brazil,1,2000-2004
+Fort Tondiarpet,India,Mylapore Tiruvallikk,India,2,2000-2004
+Fort Tondiarpet,India,San Mateo,United States,2,2000-2004
+Fort Tondiarpet,India,Santa Clara,United States,2,2000-2004
+Foshan,China,Santa Clara,United States,5,2000-2004
+Franca,Brazil,São Carlos,Brazil,2,2000-2004
+Frankfurt am Main,Germany,Gelnhausen,Germany,3,2000-2004
+Frankfurt am Main,Germany,Gründau,Germany,3,2000-2004
+Frankfurt am Main,Germany,Hanau,Germany,3,2000-2004
+Frankfurt am Main,Germany,Münchsteinach,Germany,3,2000-2004
+Frankfurt am Main,Germany,Xiamen,China,30,2000-2004
+Franklin,United States,Maricopa,United States,1,2000-2004
+Frederick,United States,Hunterdon,United States,1,2000-2004
+Frederick,United States,La Roche-sur-Foron,France,1,2000-2004
+Frederick,United States,Lancy,Switzerland,1,2000-2004
+Frederick,United States,Mercer,United States,2,2000-2004
+Frederick,United States,Middlesex,United States,4,2000-2004
+Frederick,United States,Pima,United States,1,2000-2004
+Frederick,United States,Plymouth,United States,1,2000-2004
+Frederick,United States,Shanghai,China,1,2000-2004
+Frederick,United States,Somerset,United States,2,2000-2004
+Frederick,United States,Troinex,Switzerland,1,2000-2004
+Frederick,United States,Viuz-en-Sallaz,France,1,2000-2004
+Freiberg am Neckar,Germany,Leonberg,Germany,1,2000-2004
+Gelnhausen,Germany,Gründau,Germany,3,2000-2004
+Gelnhausen,Germany,Hanau,Germany,3,2000-2004
+Gelnhausen,Germany,Münchsteinach,Germany,3,2000-2004
+Gelnhausen,Germany,Xiamen,China,30,2000-2004
+Gerlingen,Germany,Korntal-Münchingen,Germany,1,2000-2004
+Gerlingen,Germany,Stuttgart,Germany,1,2000-2004
+Gerlingen,Germany,Taicang,China,1,2000-2004
+Goheung,South Korea,Seoul,South Korea,1,2000-2004
+Goheung,South Korea,Suwon,South Korea,1,2000-2004
+Gopichettipalaiyam,India,Mylapore Tiruvallikk,India,1,2000-2004
+Greenville,United States,Saratoga,United States,2,2000-2004
+Greenville,United States,Schenectady,United States,1,2000-2004
+Greenville,United States,Shanghai,China,1,2000-2004
+Gregory,United States,Jackson,United States,1,2000-2004
+Gregory,United States,Kalamazoo,United States,1,2000-2004
+Gregory,United States,Livingston,United States,1,2000-2004
+Gregory,United States,Nkonkobe,South Africa,1,2000-2004
+Gregory,United States,Oakland,United States,1,2000-2004
+Gregory,United States,Stoddard,United States,1,2000-2004
+Gregory,United States,Washtenaw,United States,5,2000-2004
+Gründau,Germany,Hanau,Germany,3,2000-2004
+Gründau,Germany,Münchsteinach,Germany,3,2000-2004
+Gründau,Germany,Xiamen,China,30,2000-2004
+Guadalajara,Mexico,Gwinnett,United States,1,2000-2004
+Guadalajara,Mexico,Saint Louis,United States,1,2000-2004
+Guadalupe,Mexico,Hidalgo,United States,3,2000-2004
+Guadalupe,Mexico,Miami-Dade,United States,5,2000-2004
+Guadalupe,Mexico,Monterrey,Mexico,7,2000-2004
+Guadalupe,Mexico,San Pedro Garza García,Mexico,3,2000-2004
+Guarulhos,Brazil,Pampulha,Brazil,1,2000-2004
+Guntur,India,Hubli,India,1,2000-2004
+Guntur,India,Kalyan,India,2,2000-2004
+Guntur,India,Mumbai,India,2,2000-2004
+Gurgaon,India,Hochdorf-Assenheim,Germany,1,2000-2004
+Gurgaon,India,Karimnagar,India,2,2000-2004
+Gurgaon,India,Maricopa,United States,1,2000-2004
+Gurgaon,India,Nürnberg,Germany,1,2000-2004
+Gwinnett,United States,Saint Louis,United States,1,2000-2004
+Haifa,Israel,Jerusalem,Israel,1,2000-2004
+Haifa,Israel,Maharashtra,India,1,2000-2004
+Hamamatsu,Japan,Hino,Japan,1,2000-2004
+Hamamatsu,Japan,Kawasaki,Japan,1,2000-2004
+Hamamatsu,Japan,Tokyo,Japan,1,2000-2004
+Hamilton,United States,Pima,United States,2,2000-2004
+Hamilton,United States,Rensselaer,United States,1,2000-2004
+Hamilton,United States,Santiago,Chile,2,2000-2004
+Hamilton,United States,Schenectady,United States,2,2000-2004
+Hanau,Germany,Münchsteinach,Germany,3,2000-2004
+Hanau,Germany,Xiamen,China,30,2000-2004
+Hangzhou,China,Middlesex,United States,4,2000-2004
+Hangzhou,China,Oakland,United States,1,2000-2004
+Hangzhou,China,Sacheon,South Korea,1,2000-2004
+Hangzhou,China,Tianjin,China,2,2000-2004
+Hannover,Germany,München,Germany,1,2000-2004
+Haora,India,Tel Aviv,Israel,6,2000-2004
+Harbin,China,Keerbergen,Belgium,2,2000-2004
+Hartford,United States,La Boisse,France,3,2000-2004
+Hartford,United States,Middlesex,United States,3,2000-2004
+Hartford,United States,Onondaga,United States,6,2000-2004
+Hartford,United States,Shanghai,China,3,2000-2004
+Hefei,China,Los Angeles,United States,1,2000-2004
+Heihe,China,Orange,United States,3,2000-2004
+Helsingborg,Sweden,Höganäs,Sweden,1,2000-2004
+Helsingborg,Sweden,Lejre,Denmark,1,2000-2004
+Hidalgo,United States,Miami-Dade,United States,1,2000-2004
+Higashimatsuyama,Japan,Kawagoe,Japan,1,2000-2004
+Higashimatsuyama,Japan,Ninghe,China,1,2000-2004
+Hillsborough,United States,Santiago,Chile,7,2000-2004
+Hino,Japan,Kawasaki,Japan,1,2000-2004
+Hino,Japan,Tokyo,Japan,1,2000-2004
+Hitachi,Japan,Hitachinaka,Japan,2,2000-2004
+Hitachi,Japan,Nasrullahganj,India,1,2000-2004
+Hitachi,Japan,Tsuchiura,Japan,1,2000-2004
+Hitachinaka,Japan,Nasrullahganj,India,2,2000-2004
+Hitachinaka,Japan,Tsuchiura,Japan,2,2000-2004
+Hochdorf-Assenheim,Germany,Nürnberg,Germany,1,2000-2004
+Hubli,India,Hyderabad,India,3,2000-2004
+Hubli,India,Mumbai,India,1,2000-2004
+Hunterdon,United States,La Roche-sur-Foron,France,1,2000-2004
+Hunterdon,United States,Lancy,Switzerland,1,2000-2004
+Hunterdon,United States,Mercer,United States,2,2000-2004
+Hunterdon,United States,Middlesex,United States,4,2000-2004
+Hunterdon,United States,Pima,United States,1,2000-2004
+Hunterdon,United States,Plymouth,United States,1,2000-2004
+Hunterdon,United States,Shanghai,China,1,2000-2004
+Hunterdon,United States,Somerset,United States,2,2000-2004
+Hunterdon,United States,Troinex,Switzerland,1,2000-2004
+Hunterdon,United States,Viuz-en-Sallaz,France,1,2000-2004
+Hyderabad,India,Ku-ring-gai,Australia,4,2000-2004
+Hyderabad,India,Mumbai,India,3,2000-2004
+Hyderabad,India,Sagar,India,4,2000-2004
+Höganäs,Sweden,Lejre,Denmark,1,2000-2004
+Höhr-Grenzhausen,Germany,Jacareí,Brazil,2,2000-2004
+Höhr-Grenzhausen,Germany,Mönchengladbach,Germany,1,2000-2004
+Höhr-Grenzhausen,Germany,Neuss,Germany,1,2000-2004
+Ibes,Brazil,Nova Almeida,Brazil,1,2000-2004
+Ibes,Brazil,Pesquisar,Brazil,1,2000-2004
+Ibes,Brazil,Vila Velha,Brazil,3,2000-2004
+Ilha do Governador,Brazil,Vila Isabel,Brazil,1,2000-2004
+Indian River,United States,Placer,United States,1,2000-2004
+Indian River,United States,Santa Barbara,United States,12,2000-2004
+Itaitinga,Brazil,Middlesex,United States,1,2000-2004
+Itaitinga,Brazil,Monroe,United States,1,2000-2004
+Jacareí,Brazil,Mönchengladbach,Germany,2,2000-2004
+Jacareí,Brazil,Neuss,Germany,2,2000-2004
+Jacareí,Brazil,São José dos Campos,Brazil,1,2000-2004
+Jackson,United States,Kalamazoo,United States,1,2000-2004
+Jackson,United States,Livingston,United States,1,2000-2004
+Jackson,United States,Nkonkobe,South Africa,1,2000-2004
+Jackson,United States,Oakland,United States,1,2000-2004
+Jackson,United States,Stoddard,United States,1,2000-2004
+Jackson,United States,Washtenaw,United States,5,2000-2004
+Jamshedpur,India,Randwick,Australia,3,2000-2004
+Jardim Paulista,Brazil,Nova Almeida,Brazil,3,2000-2004
+Jardim Paulista,Brazil,Rapperswil-Jona,Switzerland,2,2000-2004
+Jardim Paulista,Brazil,São Carlos,Brazil,1,2000-2004
+Jardim Paulista,Brazil,Vila Mariana,Brazil,1,2000-2004
+Jardim Paulista,Brazil,Wohlen,Switzerland,2,2000-2004
+Jardim Paulista,Brazil,Zürich,Switzerland,2,2000-2004
+Jerusalem,Israel,Maharashtra,India,1,2000-2004
+Jorhat,India,Mylapore Tiruvallikk,India,2,2000-2004
+Juazeirinho,Brazil,Köln,Germany,1,2000-2004
+Jundiaí,Brazil,Pinheiros,Brazil,1,2000-2004
+Kalamazoo,United States,Livingston,United States,1,2000-2004
+Kalamazoo,United States,Nkonkobe,South Africa,1,2000-2004
+Kalamazoo,United States,Oakland,United States,1,2000-2004
+Kalamazoo,United States,Stoddard,United States,1,2000-2004
+Kalamazoo,United States,Washtenaw,United States,5,2000-2004
+Kalyan,India,Mumbai,India,8,2000-2004
+Kawagoe,Japan,Ninghe,China,1,2000-2004
+Kawasaki,Japan,Tokyo,Japan,1,2000-2004
+King,United States,Vinukonda,India,4,2000-2004
+Kolkata,India,Nagpur,India,1,2000-2004
+Korntal-Münchingen,Germany,Stuttgart,Germany,1,2000-2004
+Korntal-Münchingen,Germany,Taicang,China,1,2000-2004
+Ku-ring-gai,Australia,Sagar,India,1,2000-2004
+La Boisse,France,Middlesex,United States,1,2000-2004
+La Boisse,France,Onondaga,United States,2,2000-2004
+La Boisse,France,Shanghai,China,1,2000-2004
+La Roche-sur-Foron,France,Lancy,Switzerland,1,2000-2004
+La Roche-sur-Foron,France,Mercer,United States,2,2000-2004
+La Roche-sur-Foron,France,Middlesex,United States,4,2000-2004
+La Roche-sur-Foron,France,Pima,United States,1,2000-2004
+La Roche-sur-Foron,France,Plymouth,United States,1,2000-2004
+La Roche-sur-Foron,France,Shanghai,China,1,2000-2004
+La Roche-sur-Foron,France,Somerset,United States,2,2000-2004
+La Roche-sur-Foron,France,Troinex,Switzerland,1,2000-2004
+La Roche-sur-Foron,France,Viuz-en-Sallaz,France,1,2000-2004
+Lagoa,Brazil,Meier,Brazil,1,2000-2004
+Lagoa,Brazil,Unidade Territorial I,Brazil,1,2000-2004
+Lancy,Switzerland,Mercer,United States,2,2000-2004
+Lancy,Switzerland,Middlesex,United States,4,2000-2004
+Lancy,Switzerland,Pima,United States,1,2000-2004
+Lancy,Switzerland,Plymouth,United States,1,2000-2004
+Lancy,Switzerland,Shanghai,China,1,2000-2004
+Lancy,Switzerland,Somerset,United States,2,2000-2004
+Lancy,Switzerland,Troinex,Switzerland,1,2000-2004
+Lancy,Switzerland,Viuz-en-Sallaz,France,1,2000-2004
+Langedijk,Netherlands,Suzhou,China,1,2000-2004
+Lappersdorf,Germany,Shenzhen,China,1,2000-2004
+Lappersdorf,Germany,Sontheim an der Brenz,Germany,1,2000-2004
+Lappersdorf,Germany,Zeitlarn,Germany,1,2000-2004
+Larimer,United States,Niterói,Brazil,1,2000-2004
+Larimer,United States,Petrópolis,Brazil,1,2000-2004
+Las Rozas de Madrid,Spain,Schenectady,United States,1,2000-2004
+Las Rozas de Madrid,Spain,Vanderburgh,United States,1,2000-2004
+Leeds,United Kingdom,Phaltan,India,1,2000-2004
+Limeira,Brazil,Piracicaba,Brazil,2,2000-2004
+Livingston,United States,Nkonkobe,South Africa,1,2000-2004
+Livingston,United States,Oakland,United States,1,2000-2004
+Livingston,United States,Stoddard,United States,1,2000-2004
+Livingston,United States,Washtenaw,United States,5,2000-2004
+Lorain,United States,Montgomery,United States,1,2000-2004
+Lorain,United States,San Pedro Garza García,Mexico,1,2000-2004
+Lorain,United States,Williamson,United States,1,2000-2004
+Lorena,Brazil,Moji-Mirim,Brazil,2,2000-2004
+Los Angeles,United States,Nkonkobe,South Africa,2,2000-2004
+Los Angeles,United States,Washtenaw,United States,4,2000-2004
+Los Angeles,United States,Wayne,United States,4,2000-2004
+Lucknow,India,Pierzchnica,Poland,6,2000-2004
+Ludwigsburg,Germany,Stuttgart,Germany,1,2000-2004
+Maricopa,United States,Shanghai,China,1,2000-2004
+Mecklenburg,United States,Merrimack,United States,2,2000-2004
+Mecklenburg,United States,Midland,United States,2,2000-2004
+Mecklenburg,United States,New Castle,United States,1,2000-2004
+Meier,Brazil,Unidade Territorial I,Brazil,1,2000-2004
+Mercer,United States,Middlesex,United States,8,2000-2004
+Mercer,United States,Pima,United States,2,2000-2004
+Mercer,United States,Plymouth,United States,2,2000-2004
+Mercer,United States,Shanghai,China,2,2000-2004
+Mercer,United States,Somerset,United States,4,2000-2004
+Mercer,United States,Troinex,Switzerland,2,2000-2004
+Mercer,United States,Viuz-en-Sallaz,France,2,2000-2004
+Merrimack,United States,Midland,United States,1,2000-2004
+Middlesex,United States,Monmouth,United States,2,2000-2004
+Middlesex,United States,Monroe,United States,1,2000-2004
+Middlesex,United States,Onondaga,United States,2,2000-2004
+Middlesex,United States,Pima,United States,4,2000-2004
+Middlesex,United States,Plymouth,United States,4,2000-2004
+Middlesex,United States,Rockland,United States,1,2000-2004
+Middlesex,United States,Shanghai,China,9,2000-2004
+Middlesex,United States,Somerset,United States,8,2000-2004
+Middlesex,United States,Travis,United States,2,2000-2004
+Middlesex,United States,Troinex,Switzerland,4,2000-2004
+Middlesex,United States,Viuz-en-Sallaz,France,4,2000-2004
+Middlesex,United States,Westchester,United States,3,2000-2004
+Middlesex,United States,Worcester,United States,6,2000-2004
+Milwaukee,United States,Ozaukee,United States,2,2000-2004
+Milwaukee,United States,Shanghai,China,2,2000-2004
+Mirim doce,Brazil,Se,Brazil,2,2000-2004
+Monterrey,Mexico,Montgomery,United States,1,2000-2004
+Monterrey,Mexico,San Pedro Garza García,Mexico,11,2000-2004
+Monterrey,Mexico,Saratoga,United States,1,2000-2004
+Monterrey,Mexico,Schenectady,United States,2,2000-2004
+Montgomery,United States,Nassau,United States,2,2000-2004
+Montgomery,United States,New Castle,United States,3,2000-2004
+Montgomery,United States,San Pedro Garza García,Mexico,1,2000-2004
+Montgomery,United States,Santa Clara,United States,2,2000-2004
+Montgomery,United States,Saratoga,United States,1,2000-2004
+Montgomery,United States,Schenectady,United States,2,2000-2004
+Montgomery,United States,Solano,United States,1,2000-2004
+Montgomery,United States,Toronto,Canada,2,2000-2004
+Montgomery,United States,Williamson,United States,1,2000-2004
+Morris,United States,Somerset,United States,1,2000-2004
+Mumbai,India,Pune,India,1,2000-2004
+Mumbai,India,Saratoga,United States,1,2000-2004
+Mumbai,India,Vinukonda,India,1,2000-2004
+Mylapore Tiruvallikk,India,San Mateo,United States,1,2000-2004
+Mylapore Tiruvallikk,India,Santa Clara,United States,1,2000-2004
+Mönchengladbach,Germany,Neuss,Germany,1,2000-2004
+Münchsteinach,Germany,Xiamen,China,30,2000-2004
+Namhae,South Korea,Suwon,South Korea,2,2000-2004
+Namhae,South Korea,Tumen,China,2,2000-2004
+Namur,Belgium,Ottignies-Louvain-la-Neuve,Belgium,1,2000-2004
+Nasrullahganj,India,Tsuchiura,Japan,1,2000-2004
+Naucalpan de Juárez,Mexico,Nicolás Romero,Mexico,1,2000-2004
+Naucalpan de Juárez,Mexico,San Pedro Cholula,Mexico,1,2000-2004
+Naucalpan de Juárez,Mexico,Temixco,Mexico,1,2000-2004
+New Castle,United States,Saint Louis,United States,2,2000-2004
+New Castle,United States,Shanghai,China,24,2000-2004
+Nicolás Romero,Mexico,Temixco,Mexico,1,2000-2004
+Niterói,Brazil,Petrópolis,Brazil,1,2000-2004
+Niterói,Brazil,Ramos,Brazil,1,2000-2004
+Niterói,Brazil,São Carlos,Brazil,1,2000-2004
+Nkonkobe,South Africa,Oakland,United States,7,2000-2004
+Nkonkobe,South Africa,Orange,United States,1,2000-2004
+Nkonkobe,South Africa,Plymouth,United States,1,2000-2004
+Nkonkobe,South Africa,Saginaw,United States,1,2000-2004
+Nkonkobe,South Africa,Stoddard,United States,1,2000-2004
+Nkonkobe,South Africa,Tecumseh,Canada,2,2000-2004
+Nkonkobe,South Africa,Washtenaw,United States,10,2000-2004
+Nkonkobe,South Africa,Wayne,United States,5,2000-2004
+Norfolk,United States,Santa Clara,United States,1,2000-2004
+Noroeste,Brazil,Vancouver,Canada,1,2000-2004
+Nova Almeida,Brazil,Pesquisar,Brazil,1,2000-2004
+Nova Almeida,Brazil,Vila Velha,Brazil,3,2000-2004
+Oakland,United States,Orange,United States,1,2000-2004
+Oakland,United States,Saginaw,United States,1,2000-2004
+Oakland,United States,Saint Louis,United States,2,2000-2004
+Oakland,United States,Stoddard,United States,1,2000-2004
+Oakland,United States,Tecumseh,Canada,2,2000-2004
+Oakland,United States,Washtenaw,United States,6,2000-2004
+Onondaga,United States,Shanghai,China,2,2000-2004
+Orange,United States,Saginaw,United States,1,2000-2004
+Orange,United States,San Mateo,United States,1,2000-2004
+Orange,United States,Santa Clara,United States,4,2000-2004
+Orsay,France,Trs Lagoas,Brazil,1,2000-2004
+Orsay,France,Wageningen,Netherlands,1,2000-2004
+Ozaukee,United States,Shanghai,China,4,2000-2004
+Paris,France,Se,Brazil,2,2000-2004
+Paris,France,Villiers-sur-Marne,France,5,2000-2004
+Pesquisar,Brazil,Vila Velha,Brazil,3,2000-2004
+Pima,United States,Plymouth,United States,1,2000-2004
+Pima,United States,Santiago,Chile,3,2000-2004
+Pima,United States,Shanghai,China,1,2000-2004
+Pima,United States,Somerset,United States,2,2000-2004
+Pima,United States,Troinex,Switzerland,1,2000-2004
+Pima,United States,Viuz-en-Sallaz,France,1,2000-2004
+Pinellas,United States,Santa Clara,United States,1,2000-2004
+Pinellas,United States,Shanghai,China,1,2000-2004
+Placer,United States,Santa Barbara,United States,3,2000-2004
+Plymouth,United States,Shanghai,China,1,2000-2004
+Plymouth,United States,Somerset,United States,2,2000-2004
+Plymouth,United States,Troinex,Switzerland,1,2000-2004
+Plymouth,United States,Viuz-en-Sallaz,France,1,2000-2004
+Plymouth,United States,Wayne,United States,1,2000-2004
+Porto Alegre,Brazil,Vila Leopoldina,Brazil,3,2000-2004
+Qingdao,China,Sakura,Japan,2,2000-2004
+Qingdao,China,Shanghai,China,2,2000-2004
+Qingdao,China,Zhuhai,China,2,2000-2004
+Ramos,Brazil,São Carlos,Brazil,1,2000-2004
+Rapperswil-Jona,Switzerland,Wohlen,Switzerland,1,2000-2004
+Rapperswil-Jona,Switzerland,Zürich,Switzerland,1,2000-2004
+Rensselaer,United States,Schenectady,United States,2,2000-2004
+Ribeirao Preto,Brazil,Sertaozinho,Brazil,2,2000-2004
+Rockland,United States,Westchester,United States,5,2000-2004
+Roosendaal,Netherlands,Shanghai,China,2,2000-2004
+Roosendaal,Netherlands,Wood,United States,2,2000-2004
+Saint Louis,United States,Shanghai,China,4,2000-2004
+Sakura,Japan,Shanghai,China,1,2000-2004
+Sakura,Japan,Zhuhai,China,1,2000-2004
+San Bernardino,United States,Zengcheng,China,2,2000-2004
+San Luis Obispo,United States,Shantou,China,2,2000-2004
+San Mateo,United States,Santa Clara,United States,5,2000-2004
+San Pedro Garza García,Mexico,Williamson,United States,1,2000-2004
+Santa Clara,United States,Santa Cruz,United States,2,2000-2004
+Santa Clara,United States,Shanghai,China,2,2000-2004
+Santa Clara,United States,Shenyang,China,1,2000-2004
+Santa Clara,United States,Toronto,Canada,1,2000-2004
+Saratoga,United States,Schenectady,United States,23,2000-2004
+Saratoga,United States,Shanghai,China,8,2000-2004
+Saratoga,United States,Washington,United States,3,2000-2004
+Schenectady,United States,Schoharie,United States,3,2000-2004
+Schenectady,United States,Shanghai,China,12,2000-2004
+Schenectady,United States,Vanderburgh,United States,1,2000-2004
+Schenectady,United States,Washington,United States,5,2000-2004
+Se,Brazil,Strasbourg,France,2,2000-2004
+Se,Brazil,Valinhos,Brazil,10,2000-2004
+Seosan,South Korea,Seoul,South Korea,1,2000-2004
+Seosan,South Korea,Ulsan,China,1,2000-2004
+Seosan,South Korea,Ulsan,South Korea,2,2000-2004
+Seoul,South Korea,Suwon,South Korea,1,2000-2004
+Seoul,South Korea,Ulsan,China,3,2000-2004
+Seoul,South Korea,Ulsan,South Korea,8,2000-2004
+Shanghai,China,Shenzhen,China,3,2000-2004
+Shanghai,China,Somerset,United States,2,2000-2004
+Shanghai,China,Travis,United States,2,2000-2004
+Shanghai,China,Troinex,Switzerland,1,2000-2004
+Shanghai,China,Viuz-en-Sallaz,France,1,2000-2004
+Shanghai,China,Washington,United States,2,2000-2004
+Shanghai,China,Westmoreland,United States,1,2000-2004
+Shanghai,China,Wood,United States,4,2000-2004
+Shanghai,China,Worcester,United States,6,2000-2004
+Shanghai,China,Zhuhai,China,1,2000-2004
+Shenzhen,China,Sontheim an der Brenz,Germany,1,2000-2004
+Shenzhen,China,Zeitlarn,Germany,1,2000-2004
+Shivpuri,India,Tezpur,India,5,2000-2004
+Somerset,United States,Troinex,Switzerland,2,2000-2004
+Somerset,United States,Viuz-en-Sallaz,France,2,2000-2004
+Sontheim an der Brenz,Germany,Zeitlarn,Germany,1,2000-2004
+Stoddard,United States,Washtenaw,United States,5,2000-2004
+Strasbourg,France,Vila Sonia,Brazil,1,2000-2004
+Stuttgart,Germany,Taicang,China,1,2000-2004
+Suwon,South Korea,Tumen,China,2,2000-2004
+Suzhou,China,Xinyi,China,1,2000-2004
+Travis,United States,Worcester,United States,3,2000-2004
+Troinex,Switzerland,Viuz-en-Sallaz,France,1,2000-2004
+Trs Lagoas,Brazil,Wageningen,Netherlands,1,2000-2004
+Ulsan,China,Ulsan,South Korea,5,2000-2004
+Washtenaw,United States,Wayne,United States,5,2000-2004
+Wise,United States,Zengcheng,China,3,2000-2004
+Wohlen,Switzerland,Zürich,Switzerland,1,2000-2004

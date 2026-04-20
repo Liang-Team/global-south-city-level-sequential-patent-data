@@ -1,0 +1,57 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1992,Alachua,US,United States,Miyazaki,JP,Japan,5
+1992,Alachua,US,United States,Viçosa,BR,Brazil,5
+1992,Beijing,CN,China,Cataguases,BR,Brazil,1
+1992,Beijing,CN,China,Gif-sur-Yvette,FR,France,3
+1992,Beijing,CN,China,Gometz-la-Ville,FR,France,2
+1992,Beijing,CN,China,Hilden,DE,Germany,2
+1992,Beijing,CN,China,Juvisy-sur-Orge,FR,France,1
+1992,Beijing,CN,China,Les Ulis,FR,France,4
+1992,Beijing,CN,China,Morsang-sur-Orge,FR,France,1
+1992,Beijing,CN,China,Palaiseau,FR,France,2
+1992,Beijing,CN,China,Wuppertal,DE,Germany,4
+1992,Bombay,IN,India,Mumbai,IN,India,1
+1992,Brisbane,AU,Australia,Foshan,CN,China,2
+1992,Brisbane,AU,Australia,Redland,AU,Australia,1
+1992,Cadereyta Jiménez,MX,Mexico,León,MX,Mexico,3
+1992,Cadereyta Jiménez,MX,Mexico,Zapopan,MX,Mexico,3
+1992,Cataguases,BR,Brazil,Gif-sur-Yvette,FR,France,1
+1992,Cataguases,BR,Brazil,Gometz-la-Ville,FR,France,1
+1992,Cataguases,BR,Brazil,Hilden,DE,Germany,1
+1992,Cataguases,BR,Brazil,Juvisy-sur-Orge,FR,France,1
+1992,Cataguases,BR,Brazil,Les Ulis,FR,France,2
+1992,Cataguases,BR,Brazil,Palaiseau,FR,France,1
+1992,Cataguases,BR,Brazil,Wuppertal,DE,Germany,2
+1992,Foshan,CN,China,Redland,AU,Australia,2
+1992,Gif-sur-Yvette,FR,France,Gometz-la-Ville,FR,France,3
+1992,Gif-sur-Yvette,FR,France,Hilden,DE,Germany,3
+1992,Gif-sur-Yvette,FR,France,Juvisy-sur-Orge,FR,France,1
+1992,Gif-sur-Yvette,FR,France,Les Ulis,FR,France,6
+1992,Gif-sur-Yvette,FR,France,Morsang-sur-Orge,FR,France,2
+1992,Gif-sur-Yvette,FR,France,Palaiseau,FR,France,3
+1992,Gif-sur-Yvette,FR,France,Wuppertal,DE,Germany,6
+1992,Gometz-la-Ville,FR,France,Hilden,DE,Germany,2
+1992,Gometz-la-Ville,FR,France,Juvisy-sur-Orge,FR,France,1
+1992,Gometz-la-Ville,FR,France,Les Ulis,FR,France,4
+1992,Gometz-la-Ville,FR,France,Morsang-sur-Orge,FR,France,1
+1992,Gometz-la-Ville,FR,France,Palaiseau,FR,France,2
+1992,Gometz-la-Ville,FR,France,Wuppertal,DE,Germany,4
+1992,Hilden,DE,Germany,Juvisy-sur-Orge,FR,France,1
+1992,Hilden,DE,Germany,Les Ulis,FR,France,4
+1992,Hilden,DE,Germany,Morsang-sur-Orge,FR,France,1
+1992,Hilden,DE,Germany,Palaiseau,FR,France,2
+1992,Hilden,DE,Germany,Wuppertal,DE,Germany,4
+1992,Howard,US,United States,Shanghai,CN,China,4
+1992,Juvisy-sur-Orge,FR,France,Les Ulis,FR,France,2
+1992,Juvisy-sur-Orge,FR,France,Palaiseau,FR,France,1
+1992,Juvisy-sur-Orge,FR,France,Wuppertal,DE,Germany,2
+1992,Königstein im Taunus,DE,Germany,Mumbai,IN,India,3
+1992,Les Ulis,FR,France,Morsang-sur-Orge,FR,France,2
+1992,Les Ulis,FR,France,Palaiseau,FR,France,4
+1992,Les Ulis,FR,France,Wuppertal,DE,Germany,8
+1992,León,MX,Mexico,Zapopan,MX,Mexico,1
+1992,Miyazaki,JP,Japan,Viçosa,BR,Brazil,1
+1992,Morsang-sur-Orge,FR,France,Palaiseau,FR,France,1
+1992,Morsang-sur-Orge,FR,France,Wuppertal,DE,Germany,2
+1992,New Haven,US,United States,Se,BR,Brazil,1
+1992,Palaiseau,FR,France,Wuppertal,DE,Germany,4

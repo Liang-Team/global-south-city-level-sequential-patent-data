@@ -1,0 +1,60 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1994,Almoloya de Juárez,MX,Mexico,Atizapán de Zaragoza,MX,Mexico,2
+1994,Almoloya de Juárez,MX,Mexico,Distrito Federal,MX,Mexico,4
+1994,Almoloya de Juárez,MX,Mexico,Naucalpan de Juárez,MX,Mexico,2
+1994,Antwerpen,BE,Belgium,Bracknell Forest,GB,United Kingdom,1
+1994,Antwerpen,BE,Belgium,Ekurhuleni,ZA,South Africa,1
+1994,Antwerpen,BE,Belgium,Frederick,US,United States,1
+1994,Antwerpen,BE,Belgium,Oostende,BE,Belgium,1
+1994,Antwerpen,BE,Belgium,Würzburg,DE,Germany,2
+1994,Atizapán de Zaragoza,MX,Mexico,Distrito Federal,MX,Mexico,2
+1994,Atizapán de Zaragoza,MX,Mexico,Naucalpan de Juárez,MX,Mexico,1
+1994,Bangalore,IN,India,Bhopal,IN,India,3
+1994,Bangalore,IN,India,Los Angeles,US,United States,2
+1994,Beijing,CN,China,Chester,US,United States,1
+1994,Beijing,CN,China,Delaware,US,United States,1
+1994,Beijing,CN,China,Edmonton,CA,Canada,4
+1994,Beijing,CN,China,Hidaka,JP,Japan,4
+1994,Beijing,CN,China,Tokushima,JP,Japan,8
+1994,Bhopal,IN,India,Nara,JP,Japan,3
+1994,Bhopal,IN,India,Uji,JP,Japan,2
+1994,Bracknell Forest,GB,United Kingdom,Ekurhuleni,ZA,South Africa,1
+1994,Bracknell Forest,GB,United Kingdom,Frederick,US,United States,1
+1994,Bracknell Forest,GB,United Kingdom,Oostende,BE,Belgium,1
+1994,Bracknell Forest,GB,United Kingdom,Würzburg,DE,Germany,2
+1994,Chester,US,United States,Delaware,US,United States,1
+1994,Chorasi,IN,India,Dehra Dun,IN,India,6
+1994,City of Cape Town,ZA,South Africa,Ethekwini,ZA,South Africa,2
+1994,City of Johannesburg,ZA,South Africa,Yokohama,JP,Japan,1
+1994,Delhi,IN,India,Fort Bend,US,United States,3
+1994,Delhi,IN,India,Hägglingen,CH,Switzerland,1
+1994,Delhi,IN,India,Montgomery,US,United States,3
+1994,Delhi,IN,India,Saint Louis,US,United States,1
+1994,Delhi,IN,India,Zollikofen,CH,Switzerland,1
+1994,Distrito Federal,MX,Mexico,Naucalpan de Juárez,MX,Mexico,2
+1994,Dutchess,US,United States,Pune,IN,India,4
+1994,Dutchess,US,United States,Westchester,US,United States,8
+1994,Edmonton,CA,Canada,Hidaka,JP,Japan,1
+1994,Edmonton,CA,Canada,Tokushima,JP,Japan,2
+1994,Ekurhuleni,ZA,South Africa,Frederick,US,United States,1
+1994,Ekurhuleni,ZA,South Africa,Oostende,BE,Belgium,1
+1994,Ekurhuleni,ZA,South Africa,Würzburg,DE,Germany,2
+1994,Frederick,US,United States,Oostende,BE,Belgium,1
+1994,Frederick,US,United States,Würzburg,DE,Germany,2
+1994,Hidaka,JP,Japan,Tokushima,JP,Japan,2
+1994,Hidalgo,US,United States,Polk,US,United States,1
+1994,Hidalgo,US,United States,Rosales,MX,Mexico,1
+1994,Hägglingen,CH,Switzerland,Zollikofen,CH,Switzerland,1
+1994,Montgomery,US,United States,Saint Louis,US,United States,3
+1994,Nara,JP,Japan,Uji,JP,Japan,6
+1994,Oostende,BE,Belgium,Würzburg,DE,Germany,2
+1994,Ouachita,US,United States,Putnam,US,United States,1
+1994,Ouachita,US,United States,Se,BR,Brazil,1
+1994,Patras,GR,Greece,Xiamen,CN,China,1
+1994,Polk,US,United States,Rosales,MX,Mexico,1
+1994,Pune,IN,India,Westchester,US,United States,2
+1994,Putnam,US,United States,Se,BR,Brazil,1
+1994,San Diego,US,United States,Tijuana,MX,Mexico,1
+1994,Shenyang Shì,CN,China,Täby,SE,Sweden,1
+1994,Shenyang Shì,CN,China,Värmdö,SE,Sweden,1
+1994,Täby,SE,Sweden,Värmdö,SE,Sweden,1

@@ -1,0 +1,1208 @@
+year,person_id,city,country
+1994,0,Beijing,China
+1994,572486,Hangzhou,China
+1994,572487,Hangzhou,China
+1994,572488,Hangzhou,China
+1994,572489,Hangzhou,China
+1994,572490,Hangzhou,China
+1994,572491,Hangzhou,China
+1994,1378473,Barber,United States
+1994,1378474,Lake,United States
+1994,1378475,Mons,Belgium
+1994,1378476,Campinas,Brazil
+1994,1378477,Zuienkerke,Belgium
+1994,2167001,Barber,United States
+1994,2167002,Orange,United States
+1994,2167003,Mons,Belgium
+1994,2167004,Campinas,Brazil
+1994,2167005,Zuienkerke,Belgium
+1994,2206631,Lake,United States
+1994,2791712,Lagoa,Brazil
+1994,3102365,Mumbai,India
+1994,3230395,Wuppertal,Germany
+1994,3234138,Lindlar,Germany
+1994,3234139,Overath,Germany
+1994,3234145,Wuppertal,Germany
+1994,3268614,Le Pecq,France
+1994,3274862,Ahmadabad,India
+1994,3274863,Ahmadabad,India
+1994,3274967,Königstein im Taunus,Germany
+1994,3310346,Hamburg,Germany
+1994,3310347,Perşembe,Turkey
+1994,3322115,Mumbai,India
+1994,3323223,City of Johannesburg,South Africa
+1994,3324003,Naucalpan de Juárez,Mexico
+1994,3324321,Eppstein,Germany
+1994,3331159,Idstein,Germany
+1994,3335345,Ekurhuleni,South Africa
+1994,3337407,Shanghai,China
+1994,3337408,Shanghai,China
+1994,3337409,Shanghai,China
+1994,3337410,Shanghai,China
+1994,3339001,Ahmadabad,India
+1994,3339002,Ahmadabad,India
+1994,3342364,Oyabe,Japan
+1994,3342365,Fairfield,United States
+1994,3342366,Wuppertal,Germany
+1994,3342367,Wuppertal,Germany
+1994,3342368,Beijing,China
+1994,3342369,Lindlar,Germany
+1994,3342370,Overath,Germany
+1994,3342371,Lohmar,Germany
+1994,3342375,Beijing,China
+1994,3342376,Overath,Germany
+1994,3342384,Oyabe,Japan
+1994,3342385,Fairfield,United States
+1994,3342386,Wuppertal,Germany
+1994,3342387,Beijing,China
+1994,3346862,Distrito Federal,Mexico
+1994,3346863,Distrito Federal,Mexico
+1994,3347823,Campinas,Brazil
+1994,3347824,Campinas,Brazil
+1994,3352408,City of Johannesburg,South Africa
+1994,3353591,City of Johannesburg,South Africa
+1994,3354478,City of Tshwane,South Africa
+1994,3354940,City of Tshwane,South Africa
+1994,3354950,Nashik,India
+1994,3355274,City of Johannesburg,South Africa
+1994,3355618,Neyyattinkara,India
+1994,3355619,Neyyattinkara,India
+1994,3355620,Neyyattinkara,India
+1994,3355621,Neyyattinkara,India
+1994,3355622,Neyyattinkara,India
+1994,3356275,Tsantsabane,South Africa
+1994,3357126,Alipur,India
+1994,3357696,Bangalore,India
+1994,3357865,Hyderabad,India
+1994,3357866,Hyderabad,India
+1994,3357867,Hyderabad,India
+1994,3358685,São José dos Campos,Brazil
+1994,3358686,Jacareí,Brazil
+1994,3358687,Park,United States
+1994,3359117,Mile,China
+1994,3359118,Mile,China
+1994,3359565,Ekurhuleni,South Africa
+1994,3360176,Delhi,India
+1994,3360784,City of Johannesburg,South Africa
+1994,3360785,City of Johannesburg,South Africa
+1994,3360786,City of Johannesburg,South Africa
+1994,3361022,São José dos Campos,Brazil
+1994,3361485,Dehra Dun,India
+1994,3361486,Dehra Dun,India
+1994,3361487,Dehra Dun,India
+1994,3361488,Dehra Dun,India
+1994,3361489,Dehra Dun,India
+1994,3361490,Dehra Dun,India
+1994,3361491,Bombay,India
+1994,3361989,City of Cape Town,South Africa
+1994,3362133,Botafogo,Brazil
+1994,3362134,Meier,Brazil
+1994,3362529,Matjhabeng,South Africa
+1994,3363768,City of Cape Town,South Africa
+1994,3363769,Ethekwini,South Africa
+1994,3363770,Ethekwini,South Africa
+1994,3366360,Delhi,India
+1994,3366361,Delhi,India
+1994,3367438,Bangalore,India
+1994,3367439,Bangalore,India
+1994,3367440,Bangalore,India
+1994,3367441,Bangalore,India
+1994,3367442,Bangalore,India
+1994,3367443,Bangalore,India
+1994,3367444,Bangalore,India
+1994,3367445,Bangalore,India
+1994,3367446,Bangalore,India
+1994,3367447,Bangalore,India
+1994,3367448,Bangalore,India
+1994,3368109,City of Johannesburg,South Africa
+1994,3372440,Porto Alegre,Brazil
+1994,3372441,Rueil-Malmaison,France
+1994,3376281,Patras,Greece
+1994,3376287,Xiamen,China
+1994,3376403,Ahmadabad,India
+1994,3376404,Ahmadabad,India
+1994,3376684,Lake,United States
+1994,3376685,Mons,Belgium
+1994,3376686,Campinas,Brazil
+1994,3376687,Zuienkerke,Belgium
+1994,3417808,Ekurhuleni,South Africa
+1994,3420209,Huzhou,China
+1994,3420210,Beijing,China
+1994,3420211,Huzhou,China
+1994,3421479,Toluca,Mexico
+1994,3421480,Wülfrath,Germany
+1994,3423888,Puebla,Mexico
+1994,3423889,Lübeck,Germany
+1994,3424236,Ekurhuleni,South Africa
+1994,3425683,Idstein,Germany
+1994,3425684,Thane,India
+1994,3429947,São Cristóvão,Brazil
+1994,3430546,Umtshezi,South Africa
+1994,3433955,Porto Alegre,Brazil
+1994,3433956,Ubstadt-Weiher,Germany
+1994,3435585,São Carlos,Brazil
+1994,3439335,Weiler-Simmerberg,Germany
+1994,3439336,Antalya,Turkey
+1994,3439711,Santo Amaro,Brazil
+1994,3439712,Santo Amaro,Brazil
+1994,3445274,Barao de Geraldo,Brazil
+1994,3456814,Rio Comprido,Brazil
+1994,3456815,Lagoa,Brazil
+1994,3456816,Valencia,Spain
+1994,3462353,São José dos Campos,Brazil
+1994,3462354,São José dos Campos,Brazil
+1994,3462355,São José,Brazil
+1994,3462895,Meier,Brazil
+1994,3462896,Meier,Brazil
+1994,3469286,Jagarepagua,Brazil
+1994,3469287,Botafogo,Brazil
+1994,3469288,Ipiiba,Brazil
+1994,3470283,Ponte Rasa,Brazil
+1994,3487081,São José dos Campos,Brazil
+1994,3510139,Nantong,China
+1994,3510190,Wangen im Allgäu,Germany
+1994,3510191,Rongshui Miao,China
+1994,3520927,São João d'Aliança,Brazil
+1994,3522117,Bangalore,India
+1994,3522118,Södertälje,Sweden
+1994,3524950,Foshan,China
+1994,3529481,Moema,Brazil
+1994,3535103,Novo Hamburgo,Brazil
+1994,4239093,Mons,Belgium
+1994,4239094,Zuienkerke,Belgium
+1994,5226527,Shanghai,China
+1994,5234164,Hingoli,India
+1994,5243537,Ramsey,United States
+1994,5247159,Westchester,United States
+1994,5250728,Nkonkobe,South Africa
+1994,5250729,Plymouth,United States
+1994,5252056,Würzburg,Germany
+1994,5252058,Frederick,United States
+1994,5269491,Putnam,United States
+1994,5273219,Alachua,United States
+1994,5283798,Tokushima,Japan
+1994,5290498,Distrito Federal,Mexico
+1994,5290503,Alameda,United States
+1994,5290504,Alameda,United States
+1994,5290506,Montgomery,United States
+1994,5328178,San Mateo,United States
+1994,5328182,Santa Clara,United States
+1994,5337111,Dallas,United States
+1994,5357052,Lake,United States
+1994,5357054,Middlesex,United States
+1994,5365058,Collin,United States
+1994,5375174,Dane,United States
+1994,5386430,Nye,United States
+1994,5390414,Novara,Italy
+1994,5393919,Delaware,United States
+1994,5401502,Nkonkobe,South Africa
+1994,5401505,Nkonkobe,South Africa
+1994,5409838,Nara,Japan
+1994,5414798,Bangalore,India
+1994,5429445,City of Johannesburg,South Africa
+1994,5439181,Delhi,India
+1994,5439182,Delhi,India
+1994,5448072,Ingham,United States
+1994,5451828,San Diego,United States
+1994,5456033,Ouachita,United States
+1994,5460692,Fort Bend,United States
+1994,5464768,Gent,Belgium
+1994,5466279,Nara,Japan
+1994,5477249,Charlottesville,United States
+1994,5502312,Ingham,United States
+1994,5549972,Dutchess,United States
+1994,5562803,Hingoli,India
+1994,5567347,Pune,India
+1994,5583315,Joinville,Brazil
+1994,5583436,Payne,United States
+1994,5585164,Nkonkobe,South Africa
+1994,5585165,Nkonkobe,South Africa
+1994,5585166,Nkonkobe,South Africa
+1994,5611719,Thane,India
+1994,5611720,Middlesex,United States
+1994,5611721,Los Angeles,United States
+1994,5611722,Fairfield,United States
+1994,5611723,Los Angeles,United States
+1994,5619033,Charlottesville,United States
+1994,5644244,Santa Clara,United States
+1994,5645604,Orange,United States
+1994,5647392,Seeheim-Jugenheim,Germany
+1994,5647394,Rödermark,Germany
+1994,5653870,Pune,India
+1994,5664084,Hamilton,United States
+1994,5669507,Amherstburg,Canada
+1994,5669508,Nkonkobe,South Africa
+1994,5669509,Fraser-Fort George F,Canada
+1994,5690821,Los Angeles,United States
+1994,5692639,Distrito Federal,Mexico
+1994,5710572,Campinas,Brazil
+1994,5710573,Campinas,Brazil
+1994,5710574,Indaiatuba,Brazil
+1994,5720083,Westchester,United States
+1994,5727662,Fort Bend,United States
+1994,5730902,Dutchess,United States
+1994,5748855,Rosales,Mexico
+1994,5752442,Marin,United States
+1994,5757240,Corinto,Brazil
+1994,5757241,Corinto,Brazil
+1994,5774514,Nice,France
+1994,5785053,Montgomery,United States
+1994,5785054,Montgomery,United States
+1994,5795330,Santa Bárbara d'Oeste,Brazil
+1994,5836344,Nkonkobe,South Africa
+1994,5868860,Monmouth,United States
+1994,5868861,Livingston,United States
+1994,5873469,Se,Brazil
+1994,5878593,Wuppertal,Germany
+1994,5928305,Santa Clara,United States
+1994,5958854,City of Cape Town,South Africa
+1994,5961904,Lake,United States
+1994,5974366,Shanghai,China
+1994,5974367,Montgomery,United States
+1994,5974368,Montgomery,United States
+1994,5984798,Tolland,United States
+1994,5986501,Steuben,United States
+1994,5993163,Saltillo,Mexico
+1994,6006057,Dallas,United States
+1994,6012263,Rueil-Malmaison,France
+1994,6016960,Se,Brazil
+1994,6038862,Pune,India
+1994,6038863,Pune,India
+1994,6100366,Hamilton,United States
+1994,6100368,Hamilton,United States
+1994,6100704,Boulder,United States
+1994,6119070,Heidelberg,Germany
+1994,6146285,Bangalore,India
+1994,6156465,Lewes,United Kingdom
+1994,6177720,Rustenburg,South Africa
+1994,6177722,Rustenburg,South Africa
+1994,6200017,Nkonkobe,South Africa
+1994,6259774,Milwaukee,United States
+1994,6320237,Collin,United States
+1994,6324597,Dallas,United States
+1994,6353755,City of Johannesburg,South Africa
+1994,6372335,Steuben,United States
+1994,6377560,Lake,United States
+1994,6395925,Arapahoe,United States
+1994,6401820,Oakland,United States
+1994,6413573,City of Cape Town,South Africa
+1994,6425368,Overath,Germany
+1994,6425370,Lindlar,Germany
+1994,6425371,Wuppertal,Germany
+1994,6425372,Lohmar,Germany
+1994,6425373,Beijing,China
+1994,6454729,Schenectady,United States
+1994,6454731,Oakland,United States
+1994,6466092,Feuerthalen,Switzerland
+1994,6473913,Nara,Japan
+1994,6479942,Beijing,China
+1994,6484217,Beijing,China
+1994,6484218,Beijing,China
+1994,6511269,Beijing,China
+1994,6511271,Beijing,China
+1994,6536621,Kobe,Japan
+1994,6547805,Bangalore,India
+1994,6547806,Allegheny,United States
+1994,6592462,Suffolk,United States
+1994,6593342,Dutchess,United States
+1994,6601284,Dutchess,United States
+1994,6641540,Bhopal,India
+1994,6641541,Bhopal,India
+1994,6641542,Bhopal,India
+1994,6653841,Santa Clara,United States
+1994,6660510,Dallas,United States
+1994,6661768,Se,Brazil
+1994,6684896,Se,Brazil
+1994,6687598,City of Johannesburg,South Africa
+1994,6698852,Marin,United States
+1994,6698853,Alameda,United States
+1994,6698854,Alameda,United States
+1994,6698855,Alameda,United States
+1994,6698856,Santa Clara,United States
+1994,6698857,Contra Costa,United States
+1994,6704702,Santiago,Chile
+1994,6705165,Beijing,China
+1994,6705166,Beijing,China
+1994,6705167,Westchester,United States
+1994,6705168,Westchester,United States
+1994,6712324,Regina,Canada
+1994,6712325,Querétaro,Mexico
+1994,6717627,Nkonkobe,South Africa
+1994,6727437,Allegheny,United States
+1994,6727438,Masilonyana,South Africa
+1994,6727439,Govan Mbeki,South Africa
+1994,6727440,Masilonyana,South Africa
+1994,6727441,Masilonyana,South Africa
+1994,6727442,Emfuleni,South Africa
+1994,6734415,Bangalore,India
+1994,6738915,Dallas,United States
+1994,6740517,Piracicaba,Brazil
+1994,6740518,Middlesex,United States
+1994,6740519,Middlesex,United States
+1994,6740520,Burlington,United States
+1994,6740521,Middlesex,United States
+1994,6743273,City of Johannesburg,South Africa
+1994,6743274,City of Tshwane,South Africa
+1994,6743275,City of Tshwane,South Africa
+1994,6749705,Perambur Purasavakam,India
+1994,6752942,Rustenburg,South Africa
+1994,6759784,Distrito Federal,Mexico
+1994,6759785,Distrito Federal,Mexico
+1994,6768997,Centro,Brazil
+1994,6769830,Shanghai,China
+1994,6770638,Shanghai,China
+1994,6770639,Jinan,China
+1994,6770640,Shanghai,China
+1994,6773632,Istanbul,Turkey
+1994,6779590,Oostende,Belgium
+1994,6780127,Changde,China
+1994,6780321,Jaipur,India
+1994,6780322,Saitama,Japan
+1994,6780323,Saitama,Japan
+1994,6780324,Niigata,Japan
+1994,6780325,Saitama,Japan
+1994,6781385,Antwerpen,Belgium
+1994,6781386,Bracknell Forest,United Kingdom
+1994,6781387,Würzburg,Germany
+1994,6781388,Ekurhuleni,South Africa
+1994,6782207,Ekurhuleni,South Africa
+1994,6788106,Porto Alegre,Brazil
+1994,6788532,Charlottesville,United States
+1994,6788868,Porto Alegre,Brazil
+1994,6788869,Monongalia,United States
+1994,6790098,City of Johannesburg,South Africa
+1994,6790099,City of Tshwane,South Africa
+1994,6791710,Beijing,China
+1994,6791711,Fort Tondiarpet,India
+1994,6791712,Oakland,United States
+1994,6792909,City of Johannesburg,South Africa
+1994,6793349,Bhopal,India
+1994,6793350,Norfolk,United States
+1994,6793351,Middlesex,United States
+1994,6793997,City of Johannesburg,South Africa
+1994,6799892,Karnaprayag,India
+1994,6799893,Alameda,United States
+1994,6799894,Middlesex,United States
+1994,6801690,Distrito Federal,Mexico
+1994,6801691,Cuernavaca,Mexico
+1994,6801692,Tultitlán,Mexico
+1994,6801693,Toluca,Mexico
+1994,6801694,Cuernavaca,Mexico
+1994,6801695,Reforma,Mexico
+1994,6801696,San Mateo,United States
+1994,6801697,Santa Clara,United States
+1994,6801698,San Mateo,United States
+1994,6801699,San Mateo,United States
+1994,6801700,Santa Clara,United States
+1994,6801701,Santa Clara,United States
+1994,6801702,Santa Clara,United States
+1994,6801703,San Mateo,United States
+1994,6801704,Contra Costa,United States
+1994,6801705,San Mateo,United States
+1994,6801791,Tlaltizapán,Mexico
+1994,6801792,Cuernavaca,Mexico
+1994,6801845,Distrito Federal,Mexico
+1994,6801846,Distrito Federal,Mexico
+1994,6803488,Trichur,India
+1994,6815586,Bangalore,India
+1994,6818937,Shanghai,China
+1994,6819331,Beijing,China
+1994,6819332,Boulder,United States
+1994,6820815,Guangzhou,China
+1994,6820816,Guangzhou,China
+1994,6820817,Guangzhou,China
+1994,6820818,Guangzhou,China
+1994,6820819,Ocean,United States
+1994,6820820,Alameda,United States
+1994,6823547,Delhi,India
+1994,6823548,Saint Louis,United States
+1994,6823549,Montgomery,United States
+1994,6823550,Montgomery,United States
+1994,6823551,Montgomery,United States
+1994,6826528,Shanghai,China
+1994,6826921,Hidaka,Japan
+1994,6827740,Sanganer,India
+1994,6827741,Sanganer,India
+1994,6828041,Mogi das Cruzes,Brazil
+1994,6839983,Distrito Federal,Mexico
+1994,6839984,Distrito Federal,Mexico
+1994,6839985,Distrito Federal,Mexico
+1994,6840806,Hingoli,India
+1994,6840807,Hingoli,India
+1994,6840808,Hingoli,India
+1994,6840809,Hingoli,India
+1994,6840810,Göteborg,Sweden
+1994,6840811,Hingoli,India
+1994,6840812,Göteborg,Sweden
+1994,6844235,Lago Norte,Brazil
+1994,6849914,São José dos Campos,Brazil
+1994,6849915,São José dos Campos,Brazil
+1994,6849916,São José dos Campos,Brazil
+1994,6849917,Mercer,United States
+1994,6849918,Middlesex,United States
+1994,6850559,Cuernavaca,Mexico
+1994,6850560,Cuernavaca,Mexico
+1994,6850561,Súchil,Mexico
+1994,6850562,Súchil,Mexico
+1994,6850563,Súchil,Mexico
+1994,6850564,Cuernavaca,Mexico
+1994,6850565,Súchil,Mexico
+1994,6852103,Nkonkobe,South Africa
+1994,6853743,Querétaro,Mexico
+1994,6853744,Querétaro,Mexico
+1994,6853745,Querétaro,Mexico
+1994,6860231,Distrito Federal,Mexico
+1994,6860232,Distrito Federal,Mexico
+1994,6860616,City of Tshwane,South Africa
+1994,6864572,Nkonkobe,South Africa
+1994,6880653,Saint-Jeannet,France
+1994,6880654,Campinas,Brazil
+1994,6880655,Campinas,Brazil
+1994,6880656,São Caetano do Sul,Brazil
+1994,6880657,Campinas,Brazil
+1994,6884288,City of Johannesburg,South Africa
+1994,6906263,Nezahualcóyotl,Mexico
+1994,6906264,Charlottesville,United States
+1994,6914638,Huitzilac,Mexico
+1994,6914820,Beijing,China
+1994,6916916,Polk,United States
+1994,6925511,Se,Brazil
+1994,6929053,Monclova,Mexico
+1994,6932120,Guadalajara,Mexico
+1994,6932121,Middlesex,United States
+1994,6934812,Beijing,China
+1994,6939203,Pune,India
+1994,6941643,Solapur,India
+1994,6943792,Maribyrnong,Australia
+1994,6948695,Se,Brazil
+1994,6948696,Se,Brazil
+1994,6950832,Beijing,China
+1994,6950833,Chester,United States
+1994,6951035,Fort Bend,United States
+1994,6951630,Sonoma,United States
+1994,6954930,Delhi,India
+1994,6954931,Fort Bend,United States
+1994,6970517,Torreón,Mexico
+1994,6974045,Wayne,United States
+1994,6983485,Distrito Federal,Mexico
+1994,6988790,Nkonkobe,South Africa
+1994,6996936,Stuttgart,Germany
+1994,6996937,Buchholz in der Nordheide,Germany
+1994,6996938,Stuttgart,Germany
+1994,6996939,Shanghai,China
+1994,6999351,Harelbeke,Belgium
+1994,6999352,Brussel,Belgium
+1994,6999353,Zedelgem,Belgium
+1994,6999354,Brazileia,Brazil
+1994,6999355,Brazileia,Brazil
+1994,7003155,Tsantsabane,South Africa
+1994,7007704,Wuhan,China
+1994,7023466,Roßdorf,Germany
+1994,7023467,São Leopoldo,Brazil
+1994,7024651,Pune,India
+1994,7024652,Westchester,United States
+1994,7024816,Santo André,Brazil
+1994,7024817,Se,Brazil
+1994,7024818,Santo André,Brazil
+1994,7027001,Centro,Brazil
+1994,7033677,Waldshut-Tiengen,Germany
+1994,7033678,Hohentengen am Hochrhein,Germany
+1994,7033679,Oberentfelden,Switzerland
+1994,7033680,Zürich,Switzerland
+1994,7033681,Hyderabad,India
+1994,7033682,Lake,United States
+1994,7033683,Lake,United States
+1994,7033684,Lake,United States
+1994,7033685,Lake,United States
+1994,7033686,Lake,United States
+1994,7034033,Pune,India
+1994,7034034,Santa Cruz,United States
+1994,7034035,Santa Clara,United States
+1994,7034036,Santa Clara,United States
+1994,7034037,Santa Clara,United States
+1994,7034038,Santa Clara,United States
+1994,7038980,Saltillo,Mexico
+1994,7038981,Saltillo,Mexico
+1994,7038982,Saltillo,Mexico
+1994,7039007,Querétaro,Mexico
+1994,7039008,Saltillo,Mexico
+1994,7040611,Centro,Brazil
+1994,7048392,Zuienkerke,Belgium
+1994,7048393,Mons,Belgium
+1994,7048394,Campinas,Brazil
+1994,7048395,Elbert,United States
+1994,7048396,Lake,United States
+1994,7051250,São Bernardo do Campo,Brazil
+1994,7053812,Monterrey,Mexico
+1994,7054543,City of Tshwane,South Africa
+1994,7057562,South Lanarkshire,United Kingdom
+1994,7057563,South Lanarkshire,United Kingdom
+1994,7057564,City of Johannesburg,South Africa
+1994,7066293,Berlin,Germany
+1994,7078685,Se,Brazil
+1994,7078686,Hamilton,United States
+1994,7078687,Hamilton,United States
+1994,7078688,Hamilton,United States
+1994,7080142,Ninghe,China
+1994,7080143,Ninghe,China
+1994,7080144,Honjō,Japan
+1994,7080145,Itano,Japan
+1994,7080146,Tokushima,Japan
+1994,7080147,Honjō,Japan
+1994,7085946,Hamilton,United States
+1994,7086414,Neves,Brazil
+1994,7086415,Centro,Brazil
+1994,7088388,São Carlos,Brazil
+1994,7088389,Philadelphia,United States
+1994,7094134,Distrito Federal,Mexico
+1994,7094135,Distrito Federal,Mexico
+1994,7094136,Distrito Federal,Mexico
+1994,7113114,Hyderabad,India
+1994,7113115,Hyderabad,India
+1994,7113116,Hyderabad,India
+1994,7113269,Zapopan,Mexico
+1994,7113270,Montgomery,United States
+1994,7115267,Hangzhou,China
+1994,7115268,Los Angeles,United States
+1994,7115269,Los Angeles,United States
+1994,7117746,Mumbai,India
+1994,7117747,Whatcom,United States
+1994,7117748,Hennepin,United States
+1994,7117749,Hennepin,United States
+1994,7118067,Jardim Paulista,Brazil
+1994,7119305,Guadalajara,Mexico
+1994,7120608,Huixquilucan,Mexico
+1994,7120609,Huixquilucan,Mexico
+1994,7136810,Ensenada,Mexico
+1994,7144323,New York,United States
+1994,7146999,Shijiazhuang,China
+1994,7148115,Beijing,China
+1994,7148620,Se,Brazil
+1994,7153305,Ethekwini,South Africa
+1994,7154529,Monterrey,Mexico
+1994,7158599,Beijing,China
+1994,7158600,Beijing,China
+1994,7174534,Se,Brazil
+1994,7183627,Amherstburg,Canada
+1994,7183628,Nkonkobe,South Africa
+1994,7185922,Beijing,China
+1994,7185923,Fayette,United States
+1994,7187937,Ulianópolis,Brazil
+1994,7191310,Ku-ring-gai,Australia
+1994,7191311,Beijing,China
+1994,7191921,Se,Brazil
+1994,7192271,Pune,India
+1994,7193723,Se,Brazil
+1994,7195916,Roorkee,India
+1994,7195917,Roorkee,India
+1994,7195927,Roorkee,India
+1994,7195928,Roorkee,India
+1994,7196933,City of Cape Town,South Africa
+1994,7196934,City of Cape Town,South Africa
+1994,7196935,City of Cape Town,South Africa
+1994,7197524,Nelson Mandela Bay,South Africa
+1994,7200601,Se,Brazil
+1994,7200602,Se,Brazil
+1994,7200603,Washtenaw,United States
+1994,7205432,City of Johannesburg,South Africa
+1994,7211319,Monterrey,Mexico
+1994,7216106,Cadereyta Jiménez,Mexico
+1994,7216107,Cadereyta Jiménez,Mexico
+1994,7216108,Cadereyta Jiménez,Mexico
+1994,7218663,Delhi,India
+1994,7218664,Montgomery,United States
+1994,7218665,Saint Louis,United States
+1994,7229803,Delhi,India
+1994,7229804,Delhi,India
+1994,7229805,Delhi,India
+1994,7229815,Delhi,India
+1994,7229816,Delhi,India
+1994,7234265,Se,Brazil
+1994,7234266,Se,Brazil
+1994,7246315,Beijing,China
+1994,7246316,Beijing,China
+1994,7246317,Beijing,China
+1994,7250961,Se,Brazil
+1994,7258491,Ekurhuleni,South Africa
+1994,7258492,Ekurhuleni,South Africa
+1994,7265428,Emfuleni,South Africa
+1994,7270332,Istanbul,Turkey
+1994,7270333,Arapahoe,United States
+1994,7273431,Shanghai,China
+1994,7275105,U.T.P. Oeste,Brazil
+1994,7277998,Pune,India
+1994,7278261,Shenzhen,China
+1994,7278739,Bangalore,India
+1994,7285385,U.T.P. Pedro Ludovico/Bela Vista/Jardim das Esmeraldas,Brazil
+1994,7286697,Distrito Federal,Mexico
+1994,7287034,City of Johannesburg,South Africa
+1994,7292080,Santa Clara,United States
+1994,7294891,Ekurhuleni,South Africa
+1994,7297282,Ethekwini,South Africa
+1994,7297283,Ethekwini,South Africa
+1994,7297284,Ethekwini,South Africa
+1994,7298140,Kanpur,India
+1994,7298141,Middlesex,United States
+1994,7298142,Hamilton,United States
+1994,7298589,Mumbai,India
+1994,7298590,Matsudo,Japan
+1994,7298591,Adams,United States
+1994,7300809,Rustenburg,South Africa
+1994,7300810,Rustenburg,South Africa
+1994,7300811,Rustenburg,South Africa
+1994,7305169,Monterrey,Mexico
+1994,7305170,San Pedro Garza García,Mexico
+1994,7310863,Beijing,China
+1994,7321993,Dehra Dun,India
+1994,7321994,Dehra Dun,India
+1994,7321995,Dehra Dun,India
+1994,7321996,Chorasi,India
+1994,7321997,Dehra Dun,India
+1994,7321998,Dehra Dun,India
+1994,7321999,Dehra Dun,India
+1994,7325049,Changchun,China
+1994,7325050,Changchun,China
+1994,7325051,Changchun,China
+1994,7325052,Changchun,China
+1994,7337934,Tsukuba,Japan
+1994,7337935,Tsukuba,Japan
+1994,7338858,Hangzhou,China
+1994,7338859,Santa Clara,United States
+1994,7340250,Medinipur,India
+1994,7346048,Berlin,Germany
+1994,7348140,The Msunduzi,South Africa
+1994,7350892,Beijing,China
+1994,7352150,City of Cape Town,South Africa
+1994,7358343,Zapopan,Mexico
+1994,7362702,Mexicali,Mexico
+1994,7365218,Nkonkobe,South Africa
+1994,7365219,Nkonkobe,South Africa
+1994,7365220,Oakland,United States
+1994,7365221,Washtenaw,United States
+1994,7366126,Querétaro,Mexico
+1994,7366127,Querétaro,Mexico
+1994,7367346,Mérida,Mexico
+1994,7367347,Tlalnepantla,Mexico
+1994,7375567,Almoloya de Juárez,Mexico
+1994,7375568,Almoloya de Juárez,Mexico
+1994,7375569,Atizapán de Zaragoza,Mexico
+1994,7375570,Huixquilucan,Mexico
+1994,7375571,Toluca,Mexico
+1994,7375572,Distrito Federal,Mexico
+1994,7376322,Pune,India
+1994,7376323,Pune,India
+1994,7376324,Hartford,United States
+1994,7384221,Shenzhen,China
+1994,7384328,Beijing,China
+1994,7388949,City of Johannesburg,South Africa
+1994,7388950,City of Johannesburg,South Africa
+1994,7390061,Brazilia,Brazil
+1994,7393810,Rueil-Malmaison,France
+1994,7398658,Pune,India
+1994,7398659,Pune,India
+1994,7398660,Pune,India
+1994,7405493,Bangalore,India
+1994,7405494,Bangalore,India
+1994,7405495,Los Angeles,United States
+1994,7413218,Almoloya de Juárez,Mexico
+1994,7413219,Almoloya de Juárez,Mexico
+1994,7413220,Atizapán de Zaragoza,Mexico
+1994,7413221,Naucalpan de Juárez,Mexico
+1994,7413222,Distrito Federal,Mexico
+1994,7413223,Distrito Federal,Mexico
+1994,7414489,Cuernavaca,Mexico
+1994,7417993,Xi'an,China
+1994,7417994,Xi'an,China
+1994,7417995,Xi'an,China
+1994,7423696,Se,Brazil
+1994,7423697,Se,Brazil
+1994,7427276,Hingoli,India
+1994,7427277,Hingoli,India
+1994,7435180,City of Cape Town,South Africa
+1994,7437114,Guadalajara,Mexico
+1994,7437115,Guadalajara,Mexico
+1994,7437457,Santa Clara,United States
+1994,7449383,Distrito Federal,Mexico
+1994,7451034,Santiago,Chile
+1994,7458330,Jilin,China
+1994,7458331,Seoul,South Korea
+1994,7458578,Kanpur,India
+1994,7461046,City of Johannesburg,South Africa
+1994,7461047,City of Johannesburg,South Africa
+1994,7461159,Niterói,Brazil
+1994,7461160,Petrópolis,Brazil
+1994,7461161,Centro,Brazil
+1994,7461162,São Mateus do Sul,Brazil
+1994,7464675,Guadalajara,Mexico
+1994,7464676,Guadalajara,Mexico
+1994,7464677,Guadalajara,Mexico
+1994,7468902,Campinas,Brazil
+1994,7468903,Centro,Brazil
+1994,7468904,Wake,United States
+1994,7468905,Wake,United States
+1994,7468906,Wake,United States
+1994,7468907,Wake,United States
+1994,7469577,Se,Brazil
+1994,7469952,Rustenburg,South Africa
+1994,7471630,Se,Brazil
+1994,7472179,City of Cape Town,South Africa
+1994,7472710,Sakoli,India
+1994,7475276,Centro,Brazil
+1994,7481214,Viçosa,Brazil
+1994,7483238,Delhi,India
+1994,7486253,Porto Alegre,Brazil
+1994,7486977,Cadereyta Jiménez,Mexico
+1994,7486978,Cadereyta Jiménez,Mexico
+1994,7486979,Cadereyta Jiménez,Mexico
+1994,7486980,Cadereyta Jiménez,Mexico
+1994,7490808,City of Johannesburg,South Africa
+1994,7496001,Joinville,Brazil
+1994,7496002,Joinville,Brazil
+1994,7497927,Beijing,China
+1994,7497928,Beijing,China
+1994,7499030,Lagoa,Brazil
+1994,7502453,Hidalgo,United States
+1994,7505836,City of Tshwane,South Africa
+1994,7507886,Thurrock,United Kingdom
+1994,7508051,Cuernavaca,Mexico
+1994,7508447,Wake,United States
+1994,7510222,Shanghai,China
+1994,7516925,Mumbai,India
+1994,7516926,Harris,United States
+1994,7516927,Nye,United States
+1994,7516928,Harris,United States
+1994,7517380,Shanghai,China
+1994,7517381,Los Angeles,United States
+1994,7519237,Beijing,China
+1994,7525538,Campinas,Brazil
+1994,7525539,Wake,United States
+1994,7525540,Wake,United States
+1994,7525541,Dallas,United States
+1994,7525542,Wake,United States
+1994,7528372,Bangalore,India
+1994,7528373,Harris,United States
+1994,7528374,Fort Bend,United States
+1994,7529193,Delhi,India
+1994,7529194,Oktibbeha,United States
+1994,7536533,Santiago,Chile
+1994,7541221,Nkonkobe,South Africa
+1994,7541761,Naucalpan de Juárez,Mexico
+1994,7549169,San Carlos,Mexico
+1994,7549170,San Andrés Cholula,Mexico
+1994,7549171,Distrito Federal,Mexico
+1994,7549172,Río Blanco,Mexico
+1994,7549173,Morelia,Mexico
+1994,7549174,Naucalpan de Juárez,Mexico
+1994,7549226,Valle Hermoso,Mexico
+1994,7549227,San Andrés Cholula,Mexico
+1994,7549229,Río Blanco,Mexico
+1994,7549230,Morelia,Mexico
+1994,7549231,Atoyatempan,Mexico
+1994,7555739,Ekurhuleni,South Africa
+1994,7559393,Abaqulusi,South Africa
+1994,7559784,City of Johannesburg,South Africa
+1994,7562256,Ahmadabad,India
+1994,7562257,Ahmadabad,India
+1994,7572581,Valle Hermoso,Mexico
+1994,7572583,San Andrés Cholula,Mexico
+1994,7572584,Atoyatempan,Mexico
+1994,7574731,Emalahleni,South Africa
+1994,7576393,Se,Brazil
+1994,7576452,Beijing,China
+1994,7577282,City of Johannesburg,South Africa
+1994,7578558,City of Johannesburg,South Africa
+1994,7580866,San Diego,United States
+1994,7581529,Beijing,China
+1994,7583882,Mumbai,India
+1994,7585783,Mumbai,India
+1994,7585784,New Castle,United States
+1994,7585785,New Castle,United States
+1994,7585786,New London,United States
+1994,7585787,New Castle,United States
+1994,7585788,Chester,United States
+1994,7586610,Tijuana,Mexico
+1994,7586611,San Diego,United States
+1994,7594425,Knox,United States
+1994,7594426,City of Johannesburg,South Africa
+1994,7596530,Distrito Federal,Mexico
+1994,7600507,Mumbai,India
+1994,7604608,Beijing,China
+1994,7604609,Ingham,United States
+1994,7604610,Ingham,United States
+1994,7617749,Palm Beach,United States
+1994,7617750,Broward,United States
+1994,7617751,City of Tshwane,South Africa
+1994,7620006,Centro,Brazil
+1994,7620007,Centro,Brazil
+1994,7620170,Santos,Brazil
+1994,7620171,Centro,Brazil
+1994,7620172,Santos,Brazil
+1994,7628259,Ninghe,China
+1994,7628260,Ninghe,China
+1994,7628261,Ninghe,China
+1994,7628262,Ninghe,China
+1994,7628263,Ninghe,China
+1994,7628264,Ninghe,China
+1994,7632409,Shivpuri,India
+1994,7640543,City of Tshwane,South Africa
+1994,7649571,Beijing,China
+1994,7649572,Beijing,China
+1994,7649573,Beijing,China
+1994,7649574,Beijing,China
+1994,7649575,Edmonton,Canada
+1994,7649576,Tokushima,Japan
+1994,7649577,Tokushima,Japan
+1994,7653520,Santiago,Chile
+1994,7662153,São Pedro da Aldeia,Brazil
+1994,7662830,Nkonkobe,South Africa
+1994,7662831,Nkonkobe,South Africa
+1994,7662974,Xi'an,China
+1994,7666352,Kullu,India
+1994,7666353,San Diego,United States
+1994,7668046,Nkandla,South Africa
+1994,7668047,Rustenburg,South Africa
+1994,7677173,Zapopan,Mexico
+1994,7685100,San Mateo,United States
+1994,7685101,Santa Clara,United States
+1994,7685102,Santa Clara,United States
+1994,7685103,San Francisco,United States
+1994,7685104,San Mateo,United States
+1994,7686254,Donato,Italy
+1994,7686255,Tinsukia,India
+1994,7687579,Fairfield,United States
+1994,7689143,Kobe,Japan
+1994,7690318,Uji,Japan
+1994,7690319,Uji,Japan
+1994,7690320,Bhopal,India
+1994,7693541,Shenzhen,China
+1994,7695396,João Pessoa,Brazil
+1994,7702058,Delhi,India
+1994,7705115,Beijing,China
+1994,7715610,Pune,India
+1994,7715614,Pune,India
+1994,7715645,Se,Brazil
+1994,7722324,San Andrés Cholula,Mexico
+1994,7722325,Harris,United States
+1994,7726432,Beijing,China
+1994,7726433,Beijing,China
+1994,7726434,Beijing,China
+1994,7726435,Beijing,China
+1994,7726436,Beijing,China
+1994,7738437,Changchun,China
+1994,7738438,Changchun,China
+1994,7740396,Porto Alegre,Brazil
+1994,7740397,Botafogo,Brazil
+1994,7750321,Mississauga,Canada
+1994,7750322,Toronto,Canada
+1994,7750323,Beijing,China
+1994,7750324,Beijing,China
+1994,7754959,Gent,Belgium
+1994,7754960,Gent,Belgium
+1994,7754961,Centro,Brazil
+1994,7757429,Emfuleni,South Africa
+1994,7757430,Emfuleni,South Africa
+1994,7757431,Emfuleni,South Africa
+1994,7762547,Centro,Brazil
+1994,7762548,Charlottesville,United States
+1994,7762549,Charlottesville,United States
+1994,7765494,City of Tshwane,South Africa
+1994,7772708,Bangalore,India
+1994,7783346,City of Cape Town,South Africa
+1994,7783347,City of Cape Town,South Africa
+1994,7791951,Pune,India
+1994,7791952,Pune,India
+1994,7791953,Pune,India
+1994,7861015,Chengdu,China
+1994,7996967,Harbin,China
+1994,8007199,Panzhihua,China
+1994,8007200,Panzhihua,China
+1994,8007201,Panzhihua,China
+1994,8089368,Nelson Mandela Bay,South Africa
+1994,8095296,Centro,Brazil
+1994,8113725,Zollikofen,Switzerland
+1994,8113726,Hägglingen,Switzerland
+1994,8113727,Delhi,India
+1994,8177695,Beijing,China
+1994,8177696,Beijing,China
+1994,8177697,Beijing,China
+1994,8204438,Beijing,China
+1994,8204439,Beijing,China
+1994,8204440,Beijing,China
+1994,8204441,Beijing,China
+1994,8222834,Delhi,India
+1994,8222835,Delhi,India
+1994,8222836,Delhi,India
+1994,8314155,Hyderabad,India
+1994,8314156,Hyderabad,India
+1994,8314157,Hyderabad,India
+1994,8314158,Hyderabad,India
+1994,8314159,Hyderabad,India
+1994,8407086,São Bernardo do Campo,Brazil
+1994,8414967,Santo Amaro,Brazil
+1994,8417750,Centro,Brazil
+1994,8442309,Fushun,China
+1994,8442310,Fushun,China
+1994,8442311,Fushun,China
+1994,8442312,Fushun,China
+1994,8442313,Fushun,China
+1994,8442314,Fushun,China
+1994,8445885,Goioxim,Brazil
+1994,8458854,Porto Alegre,Brazil
+1994,8467519,Beijing,China
+1994,8490494,Beijing,China
+1994,8499622,City of Johannesburg,South Africa
+1994,8499623,City of Johannesburg,South Africa
+1994,8632239,Emalahleni,South Africa
+1994,8632240,Madibeng,South Africa
+1994,8638537,City of Tshwane,South Africa
+1994,8654084,Centro,Brazil
+1994,8725060,Centro,Brazil
+1994,8739993,Shanghai,China
+1994,8753351,Beijing,China
+1994,8753352,Beijing,China
+1994,8753353,Beijing,China
+1994,8766778,Shenyang,China
+1994,8808142,Fushun,China
+1994,8808143,Fushun,China
+1994,8808144,Fushun,China
+1994,8808145,Fushun,China
+1994,8886907,Niterói,Brazil
+1994,8938287,Beijing,China
+1994,8938288,Beijing,China
+1994,8938289,Beijing,China
+1994,8938290,Beijing,China
+1994,8938291,Beijing,China
+1994,8938292,Beijing,China
+1994,8938293,Beijing,China
+1994,9029622,Delhi,India
+1994,9430471,Campinas,Brazil
+1994,9430472,Campinas,Brazil
+1994,9463155,Shanghai,China
+1994,9463156,Shanghai,China
+1994,9463157,Shanghai,China
+1994,9555587,Bragança Paulista,Brazil
+1994,9555588,Pedra Bela,Brazil
+1994,9555589,Bragança Paulista,Brazil
+1994,9559341,Fushun,China
+1994,9559342,Fushun,China
+1994,9559343,Fushun,China
+1994,9559344,Fushun,China
+1994,9559345,Fushun,China
+1994,9559346,Fushun,China
+1994,9559347,Fushun,China
+1994,9559348,Fushun,China
+1994,9587786,São Caetano do Sul,Brazil
+1994,9747060,Salto,Brazil
+1994,9747061,Campinas,Brazil
+1994,9804855,"Cochrane, Unorganized, North Part",Canada
+1994,9982969,Xinghua,China
+1994,10079105,City of Johannesburg,South Africa
+1994,10079106,Beaufort West,South Africa
+1994,10160609,Salto,Brazil
+1994,10160610,Campinas,Brazil
+1994,10160611,Campinas,Brazil
+1994,10401713,Hingoli,India
+1994,12477867,Ludwigshafen am Rhein,Germany
+1994,12505836,Beijing,China
+1994,12518092,Vinhedo,Brazil
+1994,12533026,Speyer,Germany
+1994,12538141,Bombay,India
+1994,12565070,Beijing,China
+1994,12566981,Joinville,Brazil
+1994,12692965,Sevilla,Spain
+1994,12976210,Tübingen,Germany
+1994,12978925,Helong,China
+1994,12981615,Tours,France
+1994,12990017,City of Cape Town,South Africa
+1994,12990018,Berlin,Germany
+1994,12998035,Beijing,China
+1994,13000597,Saúde,Brazil
+1994,13009280,Shanghai,China
+1994,13009524,Sarstedt,Germany
+1994,13032151,Toyonaka,Japan
+1994,13048450,Joinville,Brazil
+1994,13059005,Nanjing,China
+1994,13074225,Changsha,China
+1994,13162741,Nanjing,China
+1994,13411776,Campinas,Brazil
+1994,13430511,Wuhan,China
+1994,13436008,Tijuca,Brazil
+1994,13436009,Tijuca,Brazil
+1994,13455177,Ekurhuleni,South Africa
+1994,13456784,Rancho Alegre,Brazil
+1994,13459911,Stockholm,Sweden
+1994,13460566,Nova Almeida,Brazil
+1994,13473282,Santa Clara,United States
+1994,13473655,Tijuca,Brazil
+1994,13473657,Santa Bárbara d'Oeste,Brazil
+1994,13473662,Centro,Brazil
+1994,13477609,Buttigliera Alta,Italy
+1994,13477610,Joinville,Brazil
+1994,13477611,Joinville,Brazil
+1994,13477612,Berrien,United States
+1994,13478984,São Francisco de Paula,Brazil
+1994,13480464,Hefei,China
+1994,13481595,Beijing,China
+1994,13483622,Shanghai,China
+1994,13483623,Shanghai,China
+1994,13483624,Shanghai,China
+1994,13483625,Shanghai,China
+1994,13483626,Shanghai,China
+1994,13483627,Shanghai,China
+1994,13483628,Shanghai,China
+1994,13483629,Ami,Japan
+1994,13491925,Centro,Brazil
+1994,13499085,Shanghai,China
+1994,15271826,Wuzhou,China
+1994,15334764,Temuco,Chile
+1994,15334766,Sevilla,Spain
+1994,15389748,Joinville,Brazil
+1994,15389772,Joinville,Brazil
+1994,15686488,Joinville,Brazil
+1994,15686502,Terra Rica,Brazil
+1994,15686503,Queluz,Brazil
+1994,15686515,Ribeirao Preto,Brazil
+1994,15686549,São Bernardo do Campo,Brazil
+1994,15686565,Nova Almeida,Brazil
+1994,15695243,Botafogo,Brazil
+1994,15695255,Se,Brazil
+1994,15695256,Itaim Bibi,Brazil
+1994,15695257,Se,Brazil
+1994,15695292,Joinville,Brazil
+1994,15695301,Jardim Angela,Brazil
+1994,15695302,Vila Mariana,Brazil
+1994,15695327,Se,Brazil
+1994,15695328,Se,Brazil
+1994,15695338,Nova Almeida,Brazil
+1994,15695343,Porto Alegre,Brazil
+1994,15695344,Barra da Tijuca,Brazil
+1994,15695360,Copacabana,Brazil
+1994,15695378,Joinville,Brazil
+1994,15695379,Joinville,Brazil
+1994,15695385,Joinville,Brazil
+1994,15695395,Joinville,Brazil
+1994,16170388,City of Johannesburg,South Africa
+1994,16212089,Jagarepagua,Brazil
+1994,16446779,Bragança Paulista,Brazil
+1994,16451368,Faridabad,India
+1994,16459933,Jinan,China
+1994,16460315,Porto Alegre,Brazil
+1994,16462647,City of Cape Town,South Africa
+1994,16462648,City of Cape Town,South Africa
+1994,16470959,Istanbul,Turkey
+1994,16475109,City of Johannesburg,South Africa
+1994,16475111,Yokohama,Japan
+1994,16482459,Rustenburg,South Africa
+1994,16496185,Nuthetal,Germany
+1994,16496186,Haninge,Sweden
+1994,16502641,Chengdu,China
+1994,16502643,Beijing,China
+1994,16502644,Shanghai,China
+1994,16507145,Haikou,China
+1994,16507146,Haikou,China
+1994,16509723,Taiyuan,China
+1994,16525327,Beijing,China
+1994,16527239,São José dos Campos,Brazil
+1994,16531358,Shenzhen,China
+1994,16531359,Shenzhen,China
+1994,16531360,Shenzhen,China
+1994,16535255,Kunming,China
+1994,16593458,Beijing,China
+1994,16772076,Beijing,China
+1994,16861520,Jinan,China
+1994,17518173,Shanghai,China
+1994,17939090,Nanjing,China
+1994,17939811,Changsha,China
+1994,17940315,Shanghai,China
+1994,17940622,Beijing,China
+1994,17941424,Shenzhen,China
+1994,17942771,Tianjin,China
+1994,17943662,Shenzhen,China
+1994,17943663,Shenzhen,China
+1994,17943732,Beijing,China
+1994,17943735,Loudi,China
+1994,17943736,Wuxi,China
+1994,17943737,Shenzhen,China
+1994,17943742,Nanjing,China
+1994,17943745,Xi'an,China
+1994,17943773,Chongqing,China
+1994,17943774,Chongqing,China
+1994,17943797,Zhanjiang,China
+1994,17943824,Beijing,China
+1994,17943826,Shanghai,China
+1994,17943827,Shanghai,China
+1994,17943828,Shanghai,China
+1994,17943841,Xingtai shì,China
+1994,17943844,Shanghai,China
+1994,17943845,Shanghai,China
+1994,17943847,Shanghai,China
+1994,17943848,Shanghai,China
+1994,17943849,Shanghai,China
+1994,17943853,Zhuhai,China
+1994,17943856,Changsha,China
+1994,17943861,Shijiazhuang,China
+1994,17943871,Beijing,China
+1994,17943872,Beijing,China
+1994,17943877,Kunming,China
+1994,17943883,Jinzhong,China
+1994,17943888,Shanghai,China
+1994,17943911,Chongqing,China
+1994,17943912,Wenzhou,China
+1994,17943914,Beijing,China
+1994,17943915,Beijing,China
+1994,17943916,Beijing,China
+1994,17943917,Beijing,China
+1994,17943919,Beijing,China
+1994,17943920,Beijing,China
+1994,17943924,Shanghai,China
+1994,17943940,Zhaoqing,China
+1994,17943942,Nanjing,China
+1994,17943943,Nanjing,China
+1994,17943944,Nanjing,China
+1994,17943945,Nanjing,China
+1994,17943946,Nanjing,China
+1994,17943947,Beijing,China
+1994,17943958,Beijing,China
+1994,17943959,Harbin,China
+1994,17943966,Zhuhai,China
+1994,17943967,Zhuhai,China
+1994,17943979,Shanghai,China
+1994,17946690,Nanjing,China
+1994,17954648,Beijing,China
+1994,17956501,Hefei,China
+1994,17985982,Beijing,China
+1994,18018625,Taiyuan,China
+1994,18025061,Wuhan,China
+1994,18053806,Changsha,China
+1994,19459868,Fuzhou,China
+1994,23264428,Ulsan,China
+1994,23305796,Rio Comprido,Brazil
+1994,24978490,Ya'an,China
+1994,24978491,Chengdu,China
+1994,25008445,Tianjin,China
+1994,25557821,Oyabe,Japan
+1994,25557822,Fairfield,United States
+1994,25557823,Wuppertal,Germany
+1994,25557824,Wuppertal,Germany
+1994,25557825,Beijing,China
+1994,25557826,Lindlar,Germany
+1994,25557827,Rösrath,Germany
+1994,25557828,Lohmar,Germany
+1994,28962890,Deyang,China
+1994,28965241,City of Johannesburg,South Africa
+1994,29512228,Saltillo,Mexico
+1994,29575855,Beijing,China
+1994,29575856,Beijing,China
+1994,29575857,Beijing,China
+1994,29575858,Beijing,China
+1994,31262846,Yokohama,Japan
+1994,31262847,Hangzhou,China
+1994,31262848,Hidaka,Japan
+1994,32593297,Gao'an,China
+1994,32900980,Ulsan,China
+1994,33894296,Nelson Mandela Bay,South Africa
+1994,35173732,Täby,Sweden
+1994,35173733,Shenyang Shì,China
+1994,35173734,Värmdö,Sweden
+1994,37665978,Santa Clara,United States
+1994,37700140,Xi'an,China

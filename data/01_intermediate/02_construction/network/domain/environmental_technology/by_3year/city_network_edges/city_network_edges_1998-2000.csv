@@ -1,0 +1,241 @@
+city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight,period
+Alameda,US,United States,Beijing,CN,China,1,1998-2000
+Alameda,US,United States,Pima,US,United States,1,1998-2000
+Alameda,US,United States,Polk,US,United States,1,1998-2000
+Alipur,IN,India,Cheshire East,GB,United Kingdom,1,1998-2000
+Alipur,IN,India,Heiligenhaus,DE,Germany,1,1998-2000
+Alipur,IN,India,Lehigh,US,United States,2,1998-2000
+Alipur,IN,India,London,GB,United Kingdom,1,1998-2000
+Alipur,IN,India,Norfolk,US,United States,1,1998-2000
+Alipur,IN,India,Wycombe,GB,United Kingdom,1,1998-2000
+Allegheny,US,United States,Bangalore,IN,India,3,1998-2000
+Allegheny,US,United States,Orange,US,United States,3,1998-2000
+Anderson,US,United States,Shangyu,CN,China,1,1998-2000
+Ankara,TR,Turkey,Istanbul,TR,Turkey,1,1998-2000
+Ankara,TR,Turkey,Norfolk,US,United States,1,1998-2000
+Ankara,TR,Turkey,San Mateo,US,United States,1,1998-2000
+Aramberri,MX,Mexico,Winnipeg,CA,Canada,1,1998-2000
+Araraquara,BR,Brazil,Itaim Bibi,BR,Brazil,1,1998-2000
+Araraquara,BR,Brazil,Moema,BR,Brazil,1,1998-2000
+Araraquara,BR,Brazil,Saúde,BR,Brazil,3,1998-2000
+Aurangabad,IN,India,Bombay,IN,India,4,1998-2000
+Aurangabad,IN,India,Dadri,IN,India,4,1998-2000
+Aurangabad,IN,India,Guntur,IN,India,4,1998-2000
+Aurangabad,IN,India,Kalyan,IN,India,8,1998-2000
+Aurangabad,IN,India,Mumbai,IN,India,12,1998-2000
+Ba,CN,China,Orange,US,United States,1,1998-2000
+Bangalore,IN,India,Cobb,US,United States,1,1998-2000
+Bangalore,IN,India,Durham,US,United States,1,1998-2000
+Bangalore,IN,India,Lucknow,IN,India,3,1998-2000
+Bangalore,IN,India,Oakland,US,United States,1,1998-2000
+Bangalore,IN,India,Orange,US,United States,1,1998-2000
+Bangalore,IN,India,Pune,IN,India,3,1998-2000
+Bangalore,IN,India,Ramanagaram,IN,India,5,1998-2000
+Bangalore,IN,India,Saint Louis,US,United States,1,1998-2000
+Bangalore,IN,India,Santa Clara,US,United States,2,1998-2000
+Bangalore,IN,India,Santa Cruz,US,United States,1,1998-2000
+Basti,IN,India,Bazpur,IN,India,3,1998-2000
+Basti,IN,India,Nalbari,IN,India,1,1998-2000
+Bazpur,IN,India,Nalbari,IN,India,3,1998-2000
+Beijing,CN,China,Changchun,CN,China,1,1998-2000
+Beijing,CN,China,Changsha,CN,China,2,1998-2000
+Beijing,CN,China,Contra Costa,US,United States,2,1998-2000
+Beijing,CN,China,Daejeon,KR,South Korea,2,1998-2000
+Beijing,CN,China,Goheung,KR,South Korea,2,1998-2000
+Beijing,CN,China,Lee,US,United States,6,1998-2000
+Beijing,CN,China,Pima,US,United States,1,1998-2000
+Beijing,CN,China,Polk,US,United States,1,1998-2000
+Beijing,CN,China,Seoul,KR,South Korea,3,1998-2000
+Beijing,CN,China,Shanghai,CN,China,4,1998-2000
+Beijing,CN,China,Suwon,KR,South Korea,1,1998-2000
+Beijing,CN,China,Wonju,KR,South Korea,1,1998-2000
+Beijing,CN,China,Zhenjiang,CN,China,2,1998-2000
+Bergen,US,United States,Shanghai,CN,China,1,1998-2000
+Bhavnagar,IN,India,Dhandhuka,IN,India,6,1998-2000
+Bhavnagar,IN,India,Thane,IN,India,2,1998-2000
+Bhopal,IN,India,Nara,JP,Japan,3,1998-2000
+Bhubaneshwar,IN,India,Trivandrum,IN,India,12,1998-2000
+Birmenstorf,CH,Switzerland,Hausen,CH,Switzerland,1,1998-2000
+Birmenstorf,CH,Switzerland,Tianjin,CN,China,1,1998-2000
+Bombay,IN,India,Dadri,IN,India,1,1998-2000
+Bombay,IN,India,Mumbai,IN,India,1,1998-2000
+Bucks,US,United States,Santiago,CL,Chile,2,1998-2000
+Burgberg i. Allgäu,DE,Germany,Shanghai,CN,China,1,1998-2000
+Cadereyta Jiménez,MX,Mexico,Medellín,MX,Mexico,1,1998-2000
+Carlton,US,United States,Hangzhou,CN,China,1,1998-2000
+Carlton,US,United States,Oakland,US,United States,1,1998-2000
+Centro,BR,Brazil,Geesthacht,DE,Germany,1,1998-2000
+Centro,BR,Brazil,Hamburg,DE,Germany,1,1998-2000
+Centro,BR,Brazil,Varzea do Caldas,BR,Brazil,36,1998-2000
+Centro-Sul,BR,Brazil,Lauro de Freitas,BR,Brazil,1,1998-2000
+Changchun,CN,China,Daejeon,KR,South Korea,2,1998-2000
+Changchun,CN,China,Goheung,KR,South Korea,4,1998-2000
+Changchun,CN,China,Seoul,KR,South Korea,1,1998-2000
+Changsha,CN,China,Zhenjiang,CN,China,1,1998-2000
+Cheshire East,GB,United Kingdom,Heiligenhaus,DE,Germany,1,1998-2000
+Cheshire East,GB,United Kingdom,Lehigh,US,United States,1,1998-2000
+Cheshire East,GB,United Kingdom,London,GB,United Kingdom,1,1998-2000
+Cheshire East,GB,United Kingdom,Wycombe,GB,United Kingdom,1,1998-2000
+City of Johannesburg,ZA,South Africa,Ekurhuleni,ZA,South Africa,3,1998-2000
+City of Johannesburg,ZA,South Africa,Emfuleni,ZA,South Africa,1,1998-2000
+City of Johannesburg,ZA,South Africa,Lander,US,United States,1,1998-2000
+City of Johannesburg,ZA,South Africa,Metsimaholo,ZA,South Africa,2,1998-2000
+Cleveland,US,United States,Ninghe,CN,China,2,1998-2000
+Coatzacoalcos,MX,Mexico,Nueces,US,United States,1,1998-2000
+Cobb,US,United States,Durham,US,United States,1,1998-2000
+Cobb,US,United States,Santa Clara,US,United States,2,1998-2000
+Cobb,US,United States,Santa Cruz,US,United States,1,1998-2000
+Cook,US,United States,Rosales,MX,Mexico,2,1998-2000
+Copacabana,BR,Brazil,Viçosa,BR,Brazil,1,1998-2000
+Dadri,IN,India,Mumbai,IN,India,1,1998-2000
+Daejeon,KR,South Korea,Goheung,KR,South Korea,5,1998-2000
+Daejeon,KR,South Korea,Seoul,KR,South Korea,2,1998-2000
+Dalian,CN,China,Harris,US,United States,4,1998-2000
+Dalian,CN,China,Tokyo,JP,Japan,4,1998-2000
+Dalian,CN,China,Yokohama,JP,Japan,24,1998-2000
+Delhi,IN,India,Faridabad,IN,India,31,1998-2000
+Delhi,IN,India,Hyderabad,IN,India,10,1998-2000
+Delhi,IN,India,Kolkata,IN,India,1,1998-2000
+Delhi,IN,India,Lalpur,IN,India,1,1998-2000
+Delhi,IN,India,Lucknow,IN,India,5,1998-2000
+Dona Ana,US,United States,El Paso,US,United States,2,1998-2000
+Dona Ana,US,United States,Franklin,US,United States,1,1998-2000
+Dona Ana,US,United States,Juárez,MX,Mexico,1,1998-2000
+Durham,US,United States,Santa Clara,US,United States,2,1998-2000
+Durham,US,United States,Santa Cruz,US,United States,1,1998-2000
+Dülmen,DE,Germany,Shanghai,CN,China,1,1998-2000
+Ekurhuleni,ZA,South Africa,Emfuleni,ZA,South Africa,1,1998-2000
+Ekurhuleni,ZA,South Africa,Metsimaholo,ZA,South Africa,2,1998-2000
+Ekurhuleni,ZA,South Africa,Mogale City,ZA,South Africa,2,1998-2000
+El Paso,US,United States,Franklin,US,United States,2,1998-2000
+El Paso,US,United States,Juárez,MX,Mexico,2,1998-2000
+El Paso,US,United States,Nkonkobe,ZA,South Africa,1,1998-2000
+El Paso,US,United States,Oakland,US,United States,1,1998-2000
+El Paso,US,United States,Orange,US,United States,1,1998-2000
+El Paso,US,United States,Rosales,MX,Mexico,1,1998-2000
+El Paso,US,United States,Saginaw,US,United States,1,1998-2000
+Emfuleni,ZA,South Africa,Metsimaholo,ZA,South Africa,2,1998-2000
+Erie,US,United States,Essex,US,United States,1,1998-2000
+Erie,US,United States,Fairfield,US,United States,1,1998-2000
+Erie,US,United States,Hall,US,United States,1,1998-2000
+Erie,US,United States,Orange,US,United States,1,1998-2000
+Erie,US,United States,Se,BR,Brazil,1,1998-2000
+Erie,US,United States,Ward,US,United States,1,1998-2000
+Erie,US,United States,Westchester,US,United States,1,1998-2000
+Essex,US,United States,Fairfield,US,United States,1,1998-2000
+Essex,US,United States,Hall,US,United States,1,1998-2000
+Essex,US,United States,Orange,US,United States,1,1998-2000
+Essex,US,United States,Se,BR,Brazil,1,1998-2000
+Essex,US,United States,Ward,US,United States,1,1998-2000
+Essex,US,United States,Westchester,US,United States,1,1998-2000
+Fairfield,US,United States,Hall,US,United States,1,1998-2000
+Fairfield,US,United States,Orange,US,United States,1,1998-2000
+Fairfield,US,United States,Se,BR,Brazil,1,1998-2000
+Fairfield,US,United States,Ward,US,United States,1,1998-2000
+Fairfield,US,United States,Westchester,US,United States,1,1998-2000
+Faridabad,IN,India,Lalpur,IN,India,4,1998-2000
+Franklin,US,United States,Juárez,MX,Mexico,1,1998-2000
+Freguesia do Ó,BR,Brazil,Tucuruvi,BR,Brazil,1,1998-2000
+Geesthacht,DE,Germany,Hamburg,DE,Germany,3,1998-2000
+Geesthacht,DE,Germany,Lauenburg/Elbe,DE,Germany,2,1998-2000
+Geesthacht,DE,Germany,Vila Isabel,BR,Brazil,2,1998-2000
+Goheung,KR,South Korea,Seoul,KR,South Korea,2,1998-2000
+Guadalupe,MX,Mexico,Monterrey,MX,Mexico,6,1998-2000
+Guadalupe,MX,Mexico,San Pedro Garza García,MX,Mexico,3,1998-2000
+Guntur,IN,India,Kalyan,IN,India,2,1998-2000
+Guntur,IN,India,Mumbai,IN,India,2,1998-2000
+Gurgaon,IN,India,Kirchheim b. München,DE,Germany,1,1998-2000
+Hall,US,United States,Orange,US,United States,1,1998-2000
+Hall,US,United States,Se,BR,Brazil,1,1998-2000
+Hall,US,United States,Ward,US,United States,1,1998-2000
+Hall,US,United States,Westchester,US,United States,1,1998-2000
+Hamburg,DE,Germany,Lauenburg/Elbe,DE,Germany,1,1998-2000
+Hamburg,DE,Germany,Porto Alegre,BR,Brazil,1,1998-2000
+Hamburg,DE,Germany,Vila Isabel,BR,Brazil,1,1998-2000
+Hangzhou,CN,China,Montgomery,US,United States,2,1998-2000
+Hangzhou,CN,China,Oakland,US,United States,1,1998-2000
+Hangzhou,CN,China,Santa Clara,US,United States,1,1998-2000
+Hausen,CH,Switzerland,Tianjin,CN,China,1,1998-2000
+Heiligenhaus,DE,Germany,Lehigh,US,United States,1,1998-2000
+Heiligenhaus,DE,Germany,London,GB,United Kingdom,1,1998-2000
+Heiligenhaus,DE,Germany,Wycombe,GB,United Kingdom,1,1998-2000
+Istanbul,TR,Turkey,Norfolk,US,United States,1,1998-2000
+Istanbul,TR,Turkey,San Mateo,US,United States,1,1998-2000
+Itaim Bibi,BR,Brazil,Moema,BR,Brazil,1,1998-2000
+Itaim Bibi,BR,Brazil,Saúde,BR,Brazil,3,1998-2000
+Jardim Paulista,BR,Brazil,Nova Almeida,BR,Brazil,1,1998-2000
+Jinhua,CN,China,Zhenjiang,CN,China,1,1998-2000
+Johnson,US,United States,Prentiss,US,United States,2,1998-2000
+Johnson,US,United States,Pune,IN,India,2,1998-2000
+Joinville,BR,Brazil,Pirabeiraba,BR,Brazil,8,1998-2000
+Kalyan,IN,India,Mumbai,IN,India,4,1998-2000
+Kunming,CN,China,Wayne,US,United States,1,1998-2000
+Lagoa,BR,Brazil,Vila Isabel,BR,Brazil,2,1998-2000
+Langedijk,NL,Netherlands,Suzhou,CN,China,1,1998-2000
+Lauenburg/Elbe,DE,Germany,Vila Isabel,BR,Brazil,1,1998-2000
+Lehigh,US,United States,London,GB,United Kingdom,1,1998-2000
+Lehigh,US,United States,Norfolk,US,United States,1,1998-2000
+Lehigh,US,United States,Wycombe,GB,United Kingdom,1,1998-2000
+London,GB,United Kingdom,Wycombe,GB,United Kingdom,1,1998-2000
+Lorena,BR,Brazil,Moji-Mirim,BR,Brazil,3,1998-2000
+Los Angeles,US,United States,Nkonkobe,ZA,South Africa,1,1998-2000
+Los Angeles,US,United States,Oakland,US,United States,1,1998-2000
+Lucknow,IN,India,Mohanlalganj,IN,India,3,1998-2000
+Lucknow,IN,India,Pierzchnica,PL,Poland,6,1998-2000
+Middlesex,US,United States,Suffolk,US,United States,1,1998-2000
+Middlesex,US,United States,Thane,IN,India,1,1998-2000
+Moema,BR,Brazil,Saúde,BR,Brazil,3,1998-2000
+Montenegro,BR,Brazil,Triunfo,BR,Brazil,2,1998-2000
+Monterrey,MX,Mexico,San Pedro Garza García,MX,Mexico,9,1998-2000
+Montgomery,US,United States,Pima,US,United States,1,1998-2000
+Montgomery,US,United States,Santa Clara,US,United States,2,1998-2000
+Montgomery,US,United States,Santiago,CL,Chile,1,1998-2000
+Montgomery,US,United States,Shanghai,CN,China,1,1998-2000
+Namhae,KR,South Korea,Suwon,KR,South Korea,1,1998-2000
+Namhae,KR,South Korea,Tumen,CN,China,1,1998-2000
+Neyyattinkara,IN,India,Trivandrum,IN,India,2,1998-2000
+Nkonkobe,ZA,South Africa,Oakland,US,United States,5,1998-2000
+Nkonkobe,ZA,South Africa,Orange,US,United States,1,1998-2000
+Nkonkobe,ZA,South Africa,Saginaw,US,United States,1,1998-2000
+Nkonkobe,ZA,South Africa,Tecumseh,CA,Canada,2,1998-2000
+Nkonkobe,ZA,South Africa,Washtenaw,US,United States,2,1998-2000
+Nkonkobe,ZA,South Africa,Wayne,US,United States,2,1998-2000
+Norfolk,US,United States,San Mateo,US,United States,1,1998-2000
+Oakland,US,United States,Orange,US,United States,1,1998-2000
+Oakland,US,United States,Saginaw,US,United States,1,1998-2000
+Oakland,US,United States,Saint Louis,US,United States,1,1998-2000
+Oakland,US,United States,Tecumseh,CA,Canada,2,1998-2000
+Orange,US,United States,Saginaw,US,United States,1,1998-2000
+Orange,US,United States,Se,BR,Brazil,1,1998-2000
+Orange,US,United States,Ward,US,United States,1,1998-2000
+Orange,US,United States,Westchester,US,United States,1,1998-2000
+Orsay,FR,France,Trs Lagoas,BR,Brazil,1,1998-2000
+Orsay,FR,France,Wageningen,NL,Netherlands,1,1998-2000
+Pima,US,United States,Polk,US,United States,1,1998-2000
+Pima,US,United States,Santiago,CL,Chile,1,1998-2000
+Pohang,KR,South Korea,Seoul,KR,South Korea,1,1998-2000
+Pohang,KR,South Korea,Ulsan,CN,China,1,1998-2000
+Prentiss,US,United States,Pune,IN,India,1,1998-2000
+Pune,IN,India,Sasvad,IN,India,2,1998-2000
+Pune,IN,India,Schenectady,US,United States,2,1998-2000
+San Bernardino,US,United States,Zengcheng,CN,China,1,1998-2000
+San Diego,US,United States,Shanghai,CN,China,3,1998-2000
+Santa Clara,US,United States,Santa Cruz,US,United States,2,1998-2000
+Santa Clara,US,United States,Shanghai,CN,China,1,1998-2000
+Santo André,BR,Brazil,Se,BR,Brazil,1,1998-2000
+Sasvad,IN,India,Schenectady,US,United States,4,1998-2000
+Se,BR,Brazil,Ward,US,United States,1,1998-2000
+Se,BR,Brazil,Westchester,US,United States,1,1998-2000
+Seoul,KR,South Korea,Suwon,KR,South Korea,1,1998-2000
+Seoul,KR,South Korea,Ulsan,CN,China,1,1998-2000
+Seoul,KR,South Korea,Wonju,KR,South Korea,1,1998-2000
+Shanghai,CN,China,Shenzhen,CN,China,1,1998-2000
+Strasbourg,FR,France,Vila Sonia,BR,Brazil,1,1998-2000
+Suffolk,US,United States,Thane,IN,India,1,1998-2000
+Suwon,KR,South Korea,Tumen,CN,China,1,1998-2000
+Suwon,KR,South Korea,Wonju,KR,South Korea,1,1998-2000
+Tokyo,JP,Japan,Yokohama,JP,Japan,24,1998-2000
+Trs Lagoas,BR,Brazil,Wageningen,NL,Netherlands,1,1998-2000
+Ward,US,United States,Westchester,US,United States,1,1998-2000
+Washtenaw,US,United States,Wayne,US,United States,1,1998-2000
+Xinghua,CN,China,York,US,United States,1,1998-2000

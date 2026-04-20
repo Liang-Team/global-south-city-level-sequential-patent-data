@@ -1,0 +1,49 @@
+year,city_1,country_1,city_2,country_2,weight
+1986,Aachen,Germany,Brecht,Germany,1
+1986,Aachen,Germany,Dortmund,Germany,1
+1986,Aachen,Germany,Jülich,Germany,1
+1986,Aachen,Germany,Lagoa,Brazil,1
+1986,Apodaca,Mexico,Monterrey,Mexico,2
+1986,Apodaca,Mexico,San Pedro Garza García,Mexico,1
+1986,Beijing,China,Essex,United States,2
+1986,Beijing,China,Ramsey,United States,2
+1986,Brecht,Germany,Dortmund,Germany,1
+1986,Brecht,Germany,Jülich,Germany,1
+1986,Brecht,Germany,Lagoa,Brazil,1
+1986,Brussel,Belgium,Gent,Belgium,8
+1986,Brussel,Belgium,León,Mexico,4
+1986,Brussel,Belgium,Zemst,Belgium,4
+1986,Campinas,Brazil,Lyon,France,1
+1986,Campinas,Brazil,Mornant,France,1
+1986,Campinas,Brazil,Stuttgart,Germany,2
+1986,Campinas,Brazil,Villeurbanne,France,1
+1986,Centro,Brazil,Copacabana,Brazil,2
+1986,Centro,Brazil,Joinville,Brazil,8
+1986,Centro,Brazil,Paraíso,Brazil,2
+1986,Chengdu,China,Stanislaus,United States,1
+1986,Copacabana,Brazil,Joinville,Brazil,13
+1986,Copacabana,Brazil,Paraíso,Brazil,2
+1986,Copacabana,Brazil,Tijuca,Brazil,1
+1986,Copacabana,Brazil,Vila Mariana,Brazil,1
+1986,Dortmund,Germany,Jülich,Germany,1
+1986,Dortmund,Germany,Lagoa,Brazil,1
+1986,Essex,United States,Ramsey,United States,1
+1986,Fairfield,United States,Mossel Bay,South Africa,1
+1986,Fairfield,United States,Nama Khoi,South Africa,1
+1986,Gent,Belgium,León,Mexico,4
+1986,Gent,Belgium,Zemst,Belgium,4
+1986,Joinville,Brazil,Paraíso,Brazil,8
+1986,Joinville,Brazil,Tijuca,Brazil,5
+1986,Joinville,Brazil,Vila Mariana,Brazil,5
+1986,Jülich,Germany,Lagoa,Brazil,1
+1986,León,Mexico,Zemst,Belgium,2
+1986,Lyon,France,Mornant,France,1
+1986,Lyon,France,Stuttgart,Germany,2
+1986,Lyon,France,Villeurbanne,France,1
+1986,Monterrey,Mexico,San Pedro Garza García,Mexico,2
+1986,Mornant,France,Stuttgart,Germany,2
+1986,Mornant,France,Villeurbanne,France,1
+1986,Mossel Bay,South Africa,Nama Khoi,South Africa,1
+1986,New York,United States,Santiago,Chile,1
+1986,Stuttgart,Germany,Villeurbanne,France,2
+1986,Tijuca,Brazil,Vila Mariana,Brazil,1

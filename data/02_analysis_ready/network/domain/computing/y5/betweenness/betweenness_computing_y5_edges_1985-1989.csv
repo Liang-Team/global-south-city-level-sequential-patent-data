@@ -1,0 +1,44 @@
+city_1,country_1,city_2,country_2,weight,period
+Alameda,United States,Distrito Federal,Mexico,6,1985-1989
+Alameda,United States,Santa Clara,United States,3,1985-1989
+Allahabad,India,Santa Clara,United States,1,1985-1989
+Bangalore,India,Hachiōji,Japan,1,1985-1989
+Bangalore,India,Kawasaki,Japan,1,1985-1989
+Bangalore,India,Kodaira,Japan,1,1985-1989
+Bangalore,India,Kokubunji,Japan,1,1985-1989
+Bangalore,India,Odawara,Japan,4,1985-1989
+Bangalore,India,Santa Clara,United States,2,1985-1989
+Bangalore,India,Tachikawa,Japan,1,1985-1989
+Centro,Brazil,Paris,France,2,1985-1989
+Centro,Brazil,Saulx-les-Chartreux,France,2,1985-1989
+City of Johannesburg,South Africa,München,Germany,1,1985-1989
+Delhi,India,King,United States,3,1985-1989
+Distrito Federal,Mexico,Santa Clara,United States,2,1985-1989
+Hachiōji,Japan,Kawasaki,Japan,1,1985-1989
+Hachiōji,Japan,Kodaira,Japan,1,1985-1989
+Hachiōji,Japan,Kokubunji,Japan,1,1985-1989
+Hachiōji,Japan,Odawara,Japan,4,1985-1989
+Hachiōji,Japan,Tachikawa,Japan,1,1985-1989
+Hinds,United States,Nkonkobe,South Africa,1,1985-1989
+Hinds,United States,Wayne,United States,1,1985-1989
+Istanbul,Turkey,Waterloo,Canada,1,1985-1989
+Kawasaki,Japan,Kodaira,Japan,1,1985-1989
+Kawasaki,Japan,Kokubunji,Japan,1,1985-1989
+Kawasaki,Japan,Odawara,Japan,4,1985-1989
+Kawasaki,Japan,Tachikawa,Japan,1,1985-1989
+Kodaira,Japan,Kokubunji,Japan,1,1985-1989
+Kodaira,Japan,Odawara,Japan,4,1985-1989
+Kodaira,Japan,Tachikawa,Japan,1,1985-1989
+Kokubunji,Japan,Odawara,Japan,4,1985-1989
+Kokubunji,Japan,Tachikawa,Japan,1,1985-1989
+Lagoa,Brazil,Meier,Brazil,1,1985-1989
+Lagoa,Brazil,Paris,France,1,1985-1989
+Lagoa,Brazil,Saulx-les-Chartreux,France,1,1985-1989
+Los Angeles,United States,São Carlos,Brazil,1,1985-1989
+Meier,Brazil,Paris,France,1,1985-1989
+Meier,Brazil,Saulx-les-Chartreux,France,1,1985-1989
+Morris,United States,Shanghai,China,1,1985-1989
+Nanjing,China,Onondaga,United States,1,1985-1989
+Nkonkobe,South Africa,Wayne,United States,2,1985-1989
+Odawara,Japan,Tachikawa,Japan,4,1985-1989
+Paris,France,Saulx-les-Chartreux,France,2,1985-1989

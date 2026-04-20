@@ -1,0 +1,59 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1993,Alameda,US,United States,Distrito Federal,MX,Mexico,16
+1993,Alameda,US,United States,Montgomery,US,United States,7
+1993,Alameda,US,United States,Naucalpan de Juárez,MX,Mexico,2
+1993,Alameda,US,United States,Philadelphia,US,United States,7
+1993,Alameda,US,United States,Santa Clara,US,United States,18
+1993,Anoka,US,United States,Bangalore,IN,India,2
+1993,Arluno,IT,Italy,Bellano,IT,Italy,1
+1993,Arluno,IT,Italy,Campobasso,IT,Italy,1
+1993,Arluno,IT,Italy,Milano,IT,Italy,1
+1993,Arluno,IT,Italy,Porto Alegre,BR,Brazil,1
+1993,Bangalore,IN,India,Collin,US,United States,1
+1993,Bangalore,IN,India,San Francisco,US,United States,5
+1993,Beijing,CN,China,Besana In Brianza,IT,Italy,1
+1993,Beijing,CN,China,Suffolk,US,United States,1
+1993,Bellano,IT,Italy,Campobasso,IT,Italy,1
+1993,Bellano,IT,Italy,Milano,IT,Italy,1
+1993,Bellano,IT,Italy,Porto Alegre,BR,Brazil,1
+1993,Besana In Brianza,IT,Italy,Suffolk,US,United States,1
+1993,Botafogo,BR,Brazil,Jagarepagua,BR,Brazil,1
+1993,Botafogo,BR,Brazil,Rio Comprido,BR,Brazil,1
+1993,Botafogo,BR,Brazil,Vila Isabel,BR,Brazil,1
+1993,Bronx,US,United States,Campinas,BR,Brazil,1
+1993,Bronx,US,United States,Saint-Jeannet,FR,France,1
+1993,Campinas,BR,Brazil,Saint-Jeannet,FR,France,1
+1993,Campobasso,IT,Italy,Milano,IT,Italy,1
+1993,Campobasso,IT,Italy,Porto Alegre,BR,Brazil,1
+1993,City of Johannesburg,ZA,South Africa,City of Tshwane,ZA,South Africa,19
+1993,City of Johannesburg,ZA,South Africa,Rustenburg,ZA,South Africa,1
+1993,City of Tshwane,ZA,South Africa,Matjhabeng,ZA,South Africa,10
+1993,Distrito Federal,MX,Mexico,Montgomery,US,United States,2
+1993,Distrito Federal,MX,Mexico,Naucalpan de Juárez,MX,Mexico,1
+1993,Distrito Federal,MX,Mexico,Philadelphia,US,United States,2
+1993,Distrito Federal,MX,Mexico,Santa Clara,US,United States,6
+1993,Dutchess,US,United States,Kolkata,IN,India,6
+1993,Essex,US,United States,Hyderabad,IN,India,1
+1993,Essex,US,United States,Middlesex,US,United States,1
+1993,Fort Bend,US,United States,Harris,US,United States,21
+1993,Fort Bend,US,United States,Nalgonda,IN,India,11
+1993,Harris,US,United States,Nalgonda,IN,India,11
+1993,Hyderabad,IN,India,Middlesex,US,United States,1
+1993,Jagarepagua,BR,Brazil,Rio Comprido,BR,Brazil,1
+1993,Jagarepagua,BR,Brazil,Vila Isabel,BR,Brazil,1
+1993,Milano,IT,Italy,Porto Alegre,BR,Brazil,1
+1993,Montgomery,US,United States,Philadelphia,US,United States,1
+1993,Montgomery,US,United States,Santa Clara,US,United States,2
+1993,Naucalpan de Juárez,MX,Mexico,Santa Clara,US,United States,2
+1993,Philadelphia,US,United States,Santa Clara,US,United States,2
+1993,Plymouth,US,United States,Rosales,MX,Mexico,1
+1993,Plymouth,US,United States,Stanislaus,US,United States,1
+1993,Plymouth,US,United States,Wayne,US,United States,1
+1993,Puducherry,IN,India,Santa Clara,US,United States,1
+1993,Puducherry,IN,India,Travis,US,United States,1
+1993,Rio Comprido,BR,Brazil,Vila Isabel,BR,Brazil,1
+1993,Rosales,MX,Mexico,Stanislaus,US,United States,1
+1993,Rosales,MX,Mexico,Wayne,US,United States,1
+1993,Santa Clara,US,United States,Travis,US,United States,1
+1993,Santa Clara,US,United States,Xi'an,CN,China,2
+1993,Stanislaus,US,United States,Wayne,US,United States,1

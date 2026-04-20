@@ -1,0 +1,70 @@
+year,city_1,country_1,city_2,country_2,weight
+1990,Alachua,United States,Ambad,India,6
+1990,Alachua,United States,Beijing,China,1
+1990,Alachua,United States,Broward,United States,1
+1990,Alachua,United States,Gila,United States,3
+1990,Alachua,United States,Hillsborough,United States,6
+1990,Alachua,United States,Los Angeles,United States,3
+1990,Alachua,United States,Middlesex,United States,6
+1990,Alachua,United States,San Diego,United States,3
+1990,Alachua,United States,Santa Barbara,United States,3
+1990,Alameda,United States,Contra Costa,United States,1
+1990,Alameda,United States,Dane,United States,2
+1990,Alameda,United States,Tai'an,China,1
+1990,Ambad,India,Gila,United States,1
+1990,Ambad,India,Hillsborough,United States,2
+1990,Ambad,India,Los Angeles,United States,1
+1990,Ambad,India,Middlesex,United States,2
+1990,Ambad,India,San Diego,United States,1
+1990,Ambad,India,Santa Barbara,United States,1
+1990,Beijing,China,Broward,United States,1
+1990,Beijing,China,Hennepin,United States,1
+1990,Chatham-Kent,Canada,Conecuh,United States,1
+1990,Chatham-Kent,Canada,Guelph,Canada,1
+1990,Chatham-Kent,Canada,Kings,United States,1
+1990,Chatham-Kent,Canada,Los Angeles,United States,1
+1990,Chatham-Kent,Canada,Mississauga,Canada,1
+1990,Chatham-Kent,Canada,Nkonkobe,South Africa,1
+1990,Conecuh,United States,Guelph,Canada,1
+1990,Conecuh,United States,Kings,United States,1
+1990,Conecuh,United States,Los Angeles,United States,1
+1990,Conecuh,United States,Mississauga,Canada,1
+1990,Conecuh,United States,Nkonkobe,South Africa,1
+1990,Contra Costa,United States,Dane,United States,2
+1990,Contra Costa,United States,Tai'an,China,1
+1990,Cuauhtémoc,Mexico,Davidson,United States,1
+1990,Cuauhtémoc,Mexico,Tijuana,Mexico,1
+1990,Dane,United States,Tai'an,China,2
+1990,Davidson,United States,Tijuana,Mexico,1
+1990,Distrito Federal,Mexico,Naucalpan de Juárez,Mexico,1
+1990,Gila,United States,Hillsborough,United States,1
+1990,Gila,United States,Middlesex,United States,1
+1990,Gila,United States,San Diego,United States,1
+1990,Guelph,Canada,Kings,United States,1
+1990,Guelph,Canada,Los Angeles,United States,1
+1990,Guelph,Canada,Mississauga,Canada,1
+1990,Guelph,Canada,Nkonkobe,South Africa,1
+1990,Hillsborough,United States,Los Angeles,United States,1
+1990,Hillsborough,United States,Middlesex,United States,2
+1990,Hillsborough,United States,San Diego,United States,1
+1990,Hillsborough,United States,Santa Barbara,United States,1
+1990,Idstein,Germany,Königstein,Germany,1
+1990,Idstein,Germany,Mumbai,India,5
+1990,Ilha do Governador,Brazil,Jagarepagua,Brazil,1
+1990,Ilha do Governador,Brazil,Lagoa,Brazil,1
+1990,Jagarepagua,Brazil,Lagoa,Brazil,1
+1990,King,United States,Mumbai,India,1
+1990,Kings,United States,Los Angeles,United States,1
+1990,Kings,United States,Mississauga,Canada,1
+1990,Kings,United States,Nkonkobe,South Africa,1
+1990,Königstein,Germany,Mumbai,India,9
+1990,Lagoa,Brazil,München,Germany,1
+1990,Lagoa,Brazil,São João d'Aliança,Brazil,1
+1990,Los Angeles,United States,Middlesex,United States,1
+1990,Los Angeles,United States,Mississauga,Canada,1
+1990,Los Angeles,United States,Nkonkobe,South Africa,1
+1990,Los Angeles,United States,Santa Barbara,United States,1
+1990,Middlesex,United States,San Diego,United States,1
+1990,Middlesex,United States,Santa Barbara,United States,1
+1990,Mississauga,Canada,Nkonkobe,South Africa,1
+1990,München,Germany,São João d'Aliança,Brazil,1

@@ -1,0 +1,40 @@
+year,city_1,country_1,city_2,country_2,weight
+1991,Alachua,United States,Los Angeles,United States,6
+1991,Alachua,United States,Middlesex,United States,6
+1991,Alachua,United States,Saint Louis,United States,6
+1991,Alachua,United States,San Diego,United States,6
+1991,Alachua,United States,Thane,India,6
+1991,Ankara,Turkey,Istanbul,Turkey,8
+1991,Atizapán de Zaragoza,Mexico,Tlalnepantla,Mexico,1
+1991,Bad Langensalza,Germany,Bad Saarow,Germany,1
+1991,Bad Langensalza,Germany,Bangalore,India,1
+1991,Bad Langensalza,Germany,Berlin,Germany,2
+1991,Bad Langensalza,Germany,Greifswald,Germany,1
+1991,Bad Saarow,Germany,Bangalore,India,1
+1991,Bad Saarow,Germany,Berlin,Germany,2
+1991,Bad Saarow,Germany,Greifswald,Germany,1
+1991,Bangalore,India,Berlin,Germany,2
+1991,Bangalore,India,Greifswald,Germany,1
+1991,Bergen,United States,Fort Tondiarpet,India,1
+1991,Berlin,Germany,Greifswald,Germany,2
+1991,Centro,Brazil,Paris,France,4
+1991,Chester,United States,Montgomery,United States,1
+1991,Chester,United States,Pen,India,1
+1991,City of Johannesburg,South Africa,Verviers,Belgium,1
+1991,Eschwege,Germany,Ethekwini,South Africa,1
+1991,Essex,United States,Santiago,Chile,1
+1991,Galveston,United States,Se,Brazil,2
+1991,Los Angeles,United States,Middlesex,United States,2
+1991,Los Angeles,United States,Saint Louis,United States,2
+1991,Los Angeles,United States,San Diego,United States,2
+1991,Los Angeles,United States,Thane,India,2
+1991,Middlesex,United States,Saint Louis,United States,2
+1991,Middlesex,United States,San Diego,United States,2
+1991,Middlesex,United States,Thane,India,2
+1991,Montgomery,United States,Pen,India,1
+1991,Puente Alto,Chile,Santiago,Chile,2
+1991,Puente Alto,Chile,Westchester,United States,2
+1991,Saint Louis,United States,San Diego,United States,2
+1991,Saint Louis,United States,Thane,India,2
+1991,San Diego,United States,Thane,India,2
+1991,Santiago,Chile,Westchester,United States,2

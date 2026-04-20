@@ -1,0 +1,141 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1998,Alameda,US,United States,Bangalore,IN,India,2
+1998,Alameda,US,United States,Hyderabad,IN,India,1
+1998,Alameda,US,United States,Santa Clara,US,United States,4
+1998,Allegheny,US,United States,Ankara,TR,Turkey,2
+1998,Allegheny,US,United States,Bangalore,IN,India,3
+1998,Allegheny,US,United States,Fairfax,US,United States,2
+1998,Allegheny,US,United States,New York,US,United States,2
+1998,Allegheny,US,United States,Orange,US,United States,3
+1998,Allegheny,US,United States,Union,US,United States,2
+1998,Ankara,TR,Turkey,Dunn,US,United States,1
+1998,Ankara,TR,Turkey,Fairfax,US,United States,2
+1998,Ankara,TR,Turkey,Harris,US,United States,1
+1998,Ankara,TR,Turkey,Middlesex,US,United States,1
+1998,Ankara,TR,Turkey,Monroe,US,United States,1
+1998,Ankara,TR,Turkey,New York,US,United States,2
+1998,Ankara,TR,Turkey,Union,US,United States,2
+1998,Arlington,US,United States,Coos,US,United States,1
+1998,Arlington,US,United States,Essex,US,United States,2
+1998,Arlington,US,United States,Middlesex,US,United States,1
+1998,Arlington,US,United States,Mumbai,IN,India,1
+1998,Bangalore,IN,India,Dallas,US,United States,1
+1998,Bangalore,IN,India,Delhi,IN,India,1
+1998,Bangalore,IN,India,Karlsfeld,DE,Germany,1
+1998,Bangalore,IN,India,Nellore,IN,India,1
+1998,Bangalore,IN,India,Orange,US,United States,1
+1998,Bangalore,IN,India,Ramsey,US,United States,2
+1998,Bangalore,IN,India,Santa Clara,US,United States,6
+1998,Bangalore,IN,India,Somerset,US,United States,1
+1998,Bangalore,IN,India,Union,US,United States,1
+1998,Beijing,CN,China,Castrop-Rauxel,DE,Germany,1
+1998,Beijing,CN,China,King,US,United States,8
+1998,Beijing,CN,China,Santa Clara,US,United States,1
+1998,Beijing,CN,China,Wuppertal,DE,Germany,1
+1998,Bristol,US,United States,Middlesex,US,United States,1
+1998,Bristol,US,United States,Nanjing,CN,China,1
+1998,Bristol,US,United States,Norfolk,US,United States,3
+1998,Bristol,US,United States,San Benito,US,United States,1
+1998,Bristol,US,United States,Santa Clara,US,United States,1
+1998,Bristol,US,United States,Santa Cruz,US,United States,1
+1998,Bristol,US,United States,Seneca,US,United States,1
+1998,Bristol,US,United States,Worcester,US,United States,1
+1998,Castrop-Rauxel,DE,Germany,Wuppertal,DE,Germany,1
+1998,Centro,BR,Brazil,Santa Clara,US,United States,1
+1998,Centro,BR,Brazil,Tompkins,US,United States,1
+1998,Coimbatore,IN,India,Delhi,IN,India,1
+1998,Cook,US,United States,Yenişehir,TR,Turkey,1
+1998,Coos,US,United States,Essex,US,United States,2
+1998,Coos,US,United States,Middlesex,US,United States,1
+1998,Coos,US,United States,Mumbai,IN,India,1
+1998,Delhi,IN,India,Orange,US,United States,4
+1998,Delhi,IN,India,Santa Clara,US,United States,5
+1998,Delhi,IN,India,Travis,US,United States,2
+1998,Delhi,IN,India,Wake,US,United States,2
+1998,Delhi,IN,India,Westchester,US,United States,2
+1998,Distrito Federal,MX,Mexico,Longueil,CA,Canada,1
+1998,Distrito Federal,MX,Mexico,Montréal,CA,Canada,5
+1998,Distrito Federal,MX,Mexico,Verdun,CA,Canada,1
+1998,Drakenstein,ZA,South Africa,Maricopa,US,United States,3
+1998,Ekurhuleni,ZA,South Africa,Haarlem,NL,Netherlands,1
+1998,Essex,US,United States,Middlesex,US,United States,2
+1998,Essex,US,United States,Mumbai,IN,India,2
+1998,Fairfax,US,United States,New York,US,United States,2
+1998,Fairfax,US,United States,Union,US,United States,2
+1998,Franklin,US,United States,Harris,US,United States,1
+1998,Franklin,US,United States,Multnomah,US,United States,1
+1998,Franklin,US,United States,Mumbai,IN,India,2
+1998,Franklin,US,United States,Union,US,United States,1
+1998,Guadalajara,MX,Mexico,Shelby,US,United States,1
+1998,Harris,US,United States,Monroe,US,United States,1
+1998,Harris,US,United States,Multnomah,US,United States,1
+1998,Harris,US,United States,Mumbai,IN,India,2
+1998,Harris,US,United States,Union,US,United States,1
+1998,Hyderabad,IN,India,Santa Clara,US,United States,2
+1998,Hyderabad,IN,India,Westchester,US,United States,2
+1998,King,US,United States,Santa Clara,US,United States,2
+1998,Linn,US,United States,Mumbai,IN,India,2
+1998,Linn,US,United States,Washington,US,United States,2
+1998,Longueil,CA,Canada,Montréal,CA,Canada,5
+1998,Longueil,CA,Canada,Verdun,CA,Canada,1
+1998,Middlesex,US,United States,Mumbai,IN,India,1
+1998,Middlesex,US,United States,Nanjing,CN,China,1
+1998,Middlesex,US,United States,Norfolk,US,United States,3
+1998,Middlesex,US,United States,Philadelphia,US,United States,1
+1998,Middlesex,US,United States,San Benito,US,United States,1
+1998,Middlesex,US,United States,Santa Clara,US,United States,2
+1998,Middlesex,US,United States,Santa Cruz,US,United States,1
+1998,Middlesex,US,United States,Seneca,US,United States,1
+1998,Middlesex,US,United States,Shanghai,CN,China,1
+1998,Middlesex,US,United States,Worcester,US,United States,1
+1998,Montréal,CA,Canada,Nadadores,MX,Mexico,1
+1998,Montréal,CA,Canada,Verdun,CA,Canada,5
+1998,Multnomah,US,United States,Mumbai,IN,India,2
+1998,Multnomah,US,United States,Union,US,United States,1
+1998,Mumbai,IN,India,Pune,IN,India,1
+1998,Mumbai,IN,India,Santa Clara,US,United States,5
+1998,Mumbai,IN,India,Travis,US,United States,2
+1998,Mumbai,IN,India,Union,US,United States,2
+1998,Mumbai,IN,India,Wake,US,United States,10
+1998,Mumbai,IN,India,Washington,US,United States,1
+1998,Nanjing,CN,China,Norfolk,US,United States,3
+1998,Nanjing,CN,China,San Benito,US,United States,1
+1998,Nanjing,CN,China,Santa Clara,US,United States,1
+1998,Nanjing,CN,China,Santa Cruz,US,United States,1
+1998,Nanjing,CN,China,Seneca,US,United States,1
+1998,Nanjing,CN,China,Worcester,US,United States,1
+1998,New York,US,United States,Union,US,United States,2
+1998,Nkonkobe,ZA,South Africa,Wuhan,CN,China,1
+1998,Norfolk,US,United States,San Benito,US,United States,3
+1998,Norfolk,US,United States,Santa Clara,US,United States,3
+1998,Norfolk,US,United States,Santa Cruz,US,United States,3
+1998,Norfolk,US,United States,Seneca,US,United States,3
+1998,Norfolk,US,United States,Worcester,US,United States,3
+1998,Philadelphia,US,United States,Santa Clara,US,United States,1
+1998,Philadelphia,US,United States,Shanghai,CN,China,1
+1998,Pune,IN,India,San Francisco,US,United States,2
+1998,Pune,IN,India,Santa Clara,US,United States,7
+1998,San Benito,US,United States,Santa Clara,US,United States,1
+1998,San Benito,US,United States,Santa Cruz,US,United States,1
+1998,San Benito,US,United States,Seneca,US,United States,1
+1998,San Benito,US,United States,Worcester,US,United States,1
+1998,San Diego,US,United States,Tijuana,MX,Mexico,1
+1998,San Francisco,US,United States,Santa Clara,US,United States,8
+1998,Santa Clara,US,United States,Santa Cruz,US,United States,1
+1998,Santa Clara,US,United States,Scott,US,United States,1
+1998,Santa Clara,US,United States,Seneca,US,United States,1
+1998,Santa Clara,US,United States,Shanghai,CN,China,1
+1998,Santa Clara,US,United States,Tompkins,US,United States,1
+1998,Santa Clara,US,United States,Travis,US,United States,4
+1998,Santa Clara,US,United States,Wake,US,United States,4
+1998,Santa Clara,US,United States,Westchester,US,United States,2
+1998,Santa Clara,US,United States,Worcester,US,United States,1
+1998,Santa Clara,US,United States,Xi'an,CN,China,3
+1998,Santa Clara,US,United States,Zapopan,MX,Mexico,1
+1998,Santa Cruz,US,United States,Seneca,US,United States,1
+1998,Santa Cruz,US,United States,Worcester,US,United States,1
+1998,Santa Rita do Sapucaí,BR,Brazil,Turmalina,BR,Brazil,1
+1998,Scott,US,United States,Zapopan,MX,Mexico,1
+1998,Seneca,US,United States,Worcester,US,United States,1
+1998,Somerset,US,United States,Union,US,United States,1
+1998,Travis,US,United States,Wake,US,United States,11

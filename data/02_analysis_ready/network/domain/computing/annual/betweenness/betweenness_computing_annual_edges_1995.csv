@@ -1,0 +1,39 @@
+year,city_1,country_1,city_2,country_2,weight
+1995,Bangalore,India,Boulder,United States,1
+1995,Bangalore,India,Collin,United States,1
+1995,Bangalore,India,Dallas,United States,3
+1995,Bangalore,India,Santa Clara,United States,1
+1995,Bangalore,India,Travis,United States,3
+1995,Boulder,United States,Travis,United States,3
+1995,Brussel,Belgium,Leuven,Belgium,2
+1995,Brussel,Belgium,Se,Brazil,1
+1995,Campinas,Brazil,Schenectady,United States,1
+1995,City of Johannesburg,China,Gao'an,China,1
+1995,Collin,United States,Dallas,United States,3
+1995,Cook,United States,Macomb,United States,1
+1995,Cook,United States,Maricopa,United States,1
+1995,Cook,United States,Nadadores,Mexico,1
+1995,Cook,United States,Oakland,United States,5
+1995,Fujisawa,Japan,Kawasaki,Japan,2
+1995,Fujisawa,Japan,Se,Brazil,1
+1995,Fujisawa,Japan,Yokohama,Japan,5
+1995,Haifa,Israel,Ninghe,China,1
+1995,Kawasaki,Japan,Se,Brazil,2
+1995,Kawasaki,Japan,Yokohama,Japan,10
+1995,Leuven,Belgium,Se,Brazil,2
+1995,Liberdade,Brazil,Lincoln,United States,1
+1995,Los Angeles,United States,Saint Mary's,United States,3
+1995,Los Angeles,United States,Stafford,United States,1
+1995,Los Angeles,United States,Zaragoza,Mexico,1
+1995,Macomb,United States,Maricopa,United States,1
+1995,Macomb,United States,Nadadores,Mexico,1
+1995,Macomb,United States,Oakland,United States,5
+1995,Maricopa,United States,Mumbai,India,3
+1995,Maricopa,United States,Nadadores,Mexico,1
+1995,Maricopa,United States,Oakland,United States,5
+1995,Nadadores,Mexico,Oakland,United States,5
+1995,Ribeirao Preto,Brazil,Sertaozinho,Brazil,6
+1995,Saint Mary's,United States,Stafford,United States,3
+1995,Saint Mary's,United States,Zaragoza,Mexico,3
+1995,Se,Brazil,Yokohama,Japan,5
+1995,Stafford,United States,Zaragoza,Mexico,1

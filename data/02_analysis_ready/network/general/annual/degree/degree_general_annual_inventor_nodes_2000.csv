@@ -1,0 +1,3808 @@
+year,person_id,city,country
+2000,0,Shanghai,China
+2000,110855,Piracicaba,Brazil
+2000,110856,Piracicaba,Brazil
+2000,110857,Piracicaba,Brazil
+2000,135476,Shenzhen,China
+2000,135477,Shenzhen,China
+2000,135478,Shenzhen,China
+2000,135479,Shenzhen,China
+2000,135480,Shenzhen,China
+2000,135601,Cotia,Brazil
+2000,158140,Campinas,Brazil
+2000,158202,Itapira,Brazil
+2000,158203,Itapira,Brazil
+2000,159321,Shenzhen,China
+2000,159390,Shenzhen,China
+2000,159649,Hangzhou,China
+2000,159650,Hangzhou,China
+2000,159651,Hangzhou,China
+2000,159652,Hangzhou,China
+2000,159653,Hangzhou,China
+2000,159654,Hangzhou,China
+2000,159655,Hangzhou,China
+2000,159656,Hangzhou,China
+2000,159657,Hangzhou,China
+2000,159658,Hangzhou,China
+2000,159659,Hangzhou,China
+2000,159660,Hangzhou,China
+2000,159661,Hangzhou,China
+2000,159662,Hangzhou,China
+2000,159663,Hangzhou,China
+2000,159664,Hangzhou,China
+2000,162056,Bartow,United States
+2000,218580,Lucknow,India
+2000,218581,Lucknow,India
+2000,218582,Lucknow,India
+2000,218583,Lucknow,India
+2000,218584,Lucknow,India
+2000,218585,Lucknow,India
+2000,218586,Lucknow,India
+2000,218587,Lucknow,India
+2000,218588,Lucknow,India
+2000,218589,Lucknow,India
+2000,218590,Lucknow,India
+2000,218591,Lucknow,India
+2000,248272,Shenzhen,China
+2000,248273,Shenzhen,China
+2000,248274,Shenzhen,China
+2000,248275,Shenzhen,China
+2000,273834,Birmenstorf,Switzerland
+2000,273835,Wettingen,Switzerland
+2000,279264,Haikou,China
+2000,279265,Haikou,China
+2000,279266,Haikou,China
+2000,279267,Haikou,China
+2000,279268,Haikou,China
+2000,279269,Haikou,China
+2000,310903,Lexington,United States
+2000,310904,Fayette,United States
+2000,310905,Fayette,United States
+2000,310906,Fayette,United States
+2000,310907,Bangalore,India
+2000,311407,Shenzhen,China
+2000,311529,Shenzhen,China
+2000,311530,Shenzhen,China
+2000,311531,Shenzhen,China
+2000,311873,Shenzhen,China
+2000,381754,Changchun,China
+2000,381755,Changchun,China
+2000,398437,Hyderabad,India
+2000,398438,Hyderabad,India
+2000,398439,Hyderabad,India
+2000,398440,Hyderabad,India
+2000,398441,Hyderabad,India
+2000,423078,Beijing,China
+2000,433032,Shanghai,China
+2000,433033,Qingdao,China
+2000,433034,Espoo,Finland
+2000,438296,Perdizes,Brazil
+2000,438297,Campinas,Brazil
+2000,438298,Vila Sonia,Brazil
+2000,438312,Perdizes,Brazil
+2000,438313,Campinas,Brazil
+2000,438423,Perdizes,Brazil
+2000,438424,Campinas,Brazil
+2000,482622,Planaltina,Brazil
+2000,484329,Entroncamento,Brazil
+2000,484330,Nancy,France
+2000,486588,Beijing,China
+2000,486589,Beijing,China
+2000,486590,Beijing,China
+2000,486591,Beijing,China
+2000,486592,Beijing,China
+2000,486593,Beijing,China
+2000,486594,Beijing,China
+2000,486595,Beijing,China
+2000,486596,Beijing,China
+2000,487308,Beijing,China
+2000,487528,Beijing,China
+2000,487529,Beijing,China
+2000,487530,Beijing,China
+2000,487531,Beijing,China
+2000,487532,Beijing,China
+2000,487533,Beijing,China
+2000,487534,Beijing,China
+2000,487535,Beijing,China
+2000,487536,Beijing,China
+2000,592094,Beijing,China
+2000,592095,Santa Clara,United States
+2000,592096,Santa Clara,United States
+2000,592097,Santa Clara,United States
+2000,592098,Beijing,China
+2000,592099,Santa Clara,United States
+2000,596976,Ningbo,China
+2000,615165,Mainz,Germany
+2000,615166,Mainz,Germany
+2000,615167,Saint-Maur-des-Fossés,France
+2000,615168,Pune,India
+2000,646710,Schopfheim,Germany
+2000,646711,Birsfelden,Switzerland
+2000,658744,Vaterstetten,Germany
+2000,660539,Beijing,China
+2000,660540,Beijing,China
+2000,660541,Beijing,China
+2000,660542,Beijing,China
+2000,676722,Dalian,China
+2000,686079,Bangalore,India
+2000,686080,Bangalore,India
+2000,724281,Jinan,China
+2000,734063,Kobe,Japan
+2000,734064,Beijing,China
+2000,734066,Kobe,Japan
+2000,735580,Matão,Brazil
+2000,783922,Cruz Alta,Brazil
+2000,787859,City of Cape Town,South Africa
+2000,790731,Hamburg,Germany
+2000,790732,Porto Alegre,Brazil
+2000,791423,Mumbai,India
+2000,791424,Thane,India
+2000,791425,Bombay,India
+2000,792136,Beijing,China
+2000,792137,Beijing,China
+2000,792138,Beijing,China
+2000,794582,Jardim Paulista,Brazil
+2000,794583,Vicente de Carvalho,Brazil
+2000,794846,Ekurhuleni,South Africa
+2000,794847,Bad Wildungen,Germany
+2000,794848,Bayreuth,Germany
+2000,794849,Obersulm,Germany
+2000,798066,Jardim Paulista,Brazil
+2000,798067,Vicente de Carvalho,Brazil
+2000,798068,Mooca,Brazil
+2000,798861,City of Cape Town,South Africa
+2000,800191,Lucknow,India
+2000,800192,Lucknow,India
+2000,802541,Hyderabad,India
+2000,805219,Egmore Nungabakkam,India
+2000,808092,Varto,Turkey
+2000,812492,Cotia,Brazil
+2000,812493,Jardim Paulista,Brazil
+2000,812494,Cursino,Brazil
+2000,821201,Dongtai,China
+2000,821859,Williamson,United States
+2000,821860,Collin,United States
+2000,821861,Collin,United States
+2000,821862,Collin,United States
+2000,821863,Collin,United States
+2000,821864,Collin,United States
+2000,821865,Collin,United States
+2000,821866,Egmore Nungabakkam,India
+2000,821867,Collin,United States
+2000,821868,Dallas,United States
+2000,822783,Beijing,China
+2000,825351,Pune,India
+2000,825352,Pune,India
+2000,825353,Pune,India
+2000,825354,Pune,India
+2000,825355,Pune,India
+2000,827765,City of Johannesburg,South Africa
+2000,827766,City of Johannesburg,South Africa
+2000,828021,Delhi,India
+2000,828022,Delhi,India
+2000,828203,Milano,Italy
+2000,828966,Milano,Italy
+2000,828967,Mauá,Brazil
+2000,829030,Se,Brazil
+2000,829031,Se,Brazil
+2000,830004,Guigang,China
+2000,830640,Vlaardingen,Netherlands
+2000,830641,Ede,Netherlands
+2000,830642,Bombay,India
+2000,831229,Bangalore,India
+2000,831230,Bangalore,India
+2000,831231,Bangalore,India
+2000,831232,Bangalore,India
+2000,831233,Ramanagaram,India
+2000,831234,Bangalore,India
+2000,835554,Jackson,United States
+2000,835783,São José dos Campos,Brazil
+2000,835784,Saginaw,United States
+2000,835785,Ingham,United States
+2000,836057,Changsha,China
+2000,836058,Changsha,China
+2000,836059,Changsha,China
+2000,836060,Changsha,China
+2000,836061,Changsha,China
+2000,836062,Changsha,China
+2000,836063,Changsha,China
+2000,836064,Changsha,China
+2000,836065,Changsha,China
+2000,836066,Changsha,China
+2000,838525,Lucknow,India
+2000,838526,Lucknow,India
+2000,838527,Lucknow,India
+2000,838528,Lucknow,India
+2000,838529,Lucknow,India
+2000,838530,Lucknow,India
+2000,838531,Lucknow,India
+2000,838532,Lucknow,India
+2000,838533,Lucknow,India
+2000,838534,Lucknow,India
+2000,838535,Lucknow,India
+2000,838536,Lucknow,India
+2000,838537,Lucknow,India
+2000,838538,Lucknow,India
+2000,839032,Lucknow,India
+2000,839033,Lucknow,India
+2000,839034,Lucknow,India
+2000,839035,Lucknow,India
+2000,839036,Lucknow,India
+2000,839037,Lucknow,India
+2000,839038,Lucknow,India
+2000,839039,Lucknow,India
+2000,839040,Lucknow,India
+2000,839116,Hyderabad,India
+2000,839117,Hyderabad,India
+2000,839118,Hyderabad,India
+2000,839119,Hyderabad,India
+2000,839120,Hyderabad,India
+2000,839121,Hyderabad,India
+2000,839122,Hyderabad,India
+2000,839183,Hyderabad,India
+2000,839184,Hyderabad,India
+2000,839185,Hyderabad,India
+2000,839186,Hyderabad,India
+2000,839187,Hyderabad,India
+2000,839236,Hyderabad,India
+2000,839237,Hyderabad,India
+2000,839238,Hyderabad,India
+2000,839239,Hyderabad,India
+2000,844918,Rongshui Miao,China
+2000,845449,Ekurhuleni,South Africa
+2000,845450,Reading,United Kingdom
+2000,846184,Putian,China
+2000,846185,Zhuzhou,China
+2000,846186,Zhuzhou,China
+2000,846187,Qinglong,China
+2000,848506,Hyderabad,India
+2000,848507,Hyderabad,India
+2000,848508,Hyderabad,India
+2000,848509,Hyderabad,India
+2000,850210,Taubaté,Brazil
+2000,850824,Mumbai,India
+2000,850825,Mumbai,India
+2000,850826,Mumbai,India
+2000,852434,City of Tshwane,South Africa
+2000,852763,Consolação,Brazil
+2000,854361,Hyderabad,India
+2000,854362,Hyderabad,India
+2000,854363,Hyderabad,India
+2000,854364,Hyderabad,India
+2000,854365,Hyderabad,India
+2000,858490,Panaji,India
+2000,858491,Panaji,India
+2000,858492,Panaji,India
+2000,858493,Panaji,India
+2000,865160,Lapa,Brazil
+2000,867375,Eschentzwiller,France
+2000,867376,Grenzach-Wyhlen,Germany
+2000,867377,Fischingen,Germany
+2000,867378,Mumbai,India
+2000,867379,Bolpur,India
+2000,867380,Bombay,India
+2000,867381,Mumbai,India
+2000,867382,Bangalore,India
+2000,867515,Tianjin,China
+2000,867516,Hausen,Switzerland
+2000,867517,Tianjin,China
+2000,867913,Birmenstorf,Switzerland
+2000,867914,Mülligen,Switzerland
+2000,870972,Lucknow,India
+2000,870973,Lucknow,India
+2000,870974,Lucknow,India
+2000,870975,Lucknow,India
+2000,870976,Lucknow,India
+2000,870977,Lucknow,India
+2000,883201,Beijing,China
+2000,885501,Qixia,China
+2000,885502,Qixia,China
+2000,885503,Qixia,China
+2000,885504,Qixia,China
+2000,886576,Dholka,India
+2000,886587,Hyderabad,India
+2000,886588,Hyderabad,India
+2000,886589,Hyderabad,India
+2000,886590,Hyderabad,India
+2000,886591,Hyderabad,India
+2000,888990,Delhi,India
+2000,888991,Delhi,India
+2000,888992,Delhi,India
+2000,888993,Delhi,India
+2000,888994,Delhi,India
+2000,888995,Delhi,India
+2000,888996,Delhi,India
+2000,893626,Bangalore,India
+2000,893638,Delhi,India
+2000,893639,Delhi,India
+2000,894935,City of Cape Town,South Africa
+2000,901965,Beijing,China
+2000,913597,Faridabad,India
+2000,913598,Faridabad,India
+2000,913599,Faridabad,India
+2000,913600,Faridabad,India
+2000,913601,Faridabad,India
+2000,913602,Faridabad,India
+2000,913603,Faridabad,India
+2000,913604,Faridabad,India
+2000,913605,Faridabad,India
+2000,913606,Faridabad,India
+2000,913607,Delhi,India
+2000,913608,Faridabad,India
+2000,915163,Beijing,China
+2000,915164,Santa Clara,United States
+2000,915165,Santa Clara,United States
+2000,915166,Beijing,China
+2000,915167,Santa Clara,United States
+2000,915168,Santa Clara,United States
+2000,917847,Beijing,China
+2000,917848,Beijing,China
+2000,917849,Santa Clara,United States
+2000,917850,Santa Clara,United States
+2000,917851,Beijing,China
+2000,917852,Santa Clara,United States
+2000,917853,Beijing,China
+2000,917854,Santa Clara,United States
+2000,917855,Beijing,China
+2000,917856,Santa Clara,United States
+2000,917857,Beijing,China
+2000,917858,Santa Clara,United States
+2000,917859,Santa Clara,United States
+2000,920208,Somerset,United States
+2000,920209,Collin,United States
+2000,920210,Thane,India
+2000,920211,Middlesex,United States
+2000,923048,Beijing,China
+2000,923867,Thane,India
+2000,923868,Thane,India
+2000,923869,Thane,India
+2000,923870,Thane,India
+2000,923871,Lucknow,India
+2000,923872,Lucknow,India
+2000,923873,Lucknow,India
+2000,923874,Lucknow,India
+2000,923875,Lucknow,India
+2000,923876,Lucknow,India
+2000,924176,Torbalı,Turkey
+2000,924177,Torbalı,Turkey
+2000,924178,Torbalı,Turkey
+2000,925276,Beijing,China
+2000,925278,Beijing,China
+2000,931039,Hyderabad,India
+2000,931040,Hyderabad,India
+2000,931041,Hyderabad,India
+2000,931042,Hyderabad,India
+2000,931060,Mumbai,India
+2000,931061,Mumbai,India
+2000,933771,Mumbai,India
+2000,933772,Mumbai,India
+2000,952778,Mumbai,India
+2000,952779,Mumbai,India
+2000,952780,Mumbai,India
+2000,955554,Istanbul,Turkey
+2000,955555,Istanbul,Turkey
+2000,958647,Jaguariúna,Brazil
+2000,958648,Sorocaba,Brazil
+2000,962633,City of Tshwane,South Africa
+2000,967935,Delhi,India
+2000,967936,Delhi,India
+2000,967937,Gurgaon,India
+2000,967938,Delhi,India
+2000,976554,Stockholm,Sweden
+2000,976556,Uppsala,Sweden
+2000,979762,Porto Alegre,Brazil
+2000,985029,Guilin,China
+2000,985030,Beijing,China
+2000,989621,Lucknow,India
+2000,989622,Lucknow,India
+2000,989623,Lucknow,India
+2000,989624,Lucknow,India
+2000,989625,Lucknow,India
+2000,989626,Lucknow,India
+2000,989627,Lucknow,India
+2000,989628,Lucknow,India
+2000,989629,Lucknow,India
+2000,989630,Lucknow,India
+2000,989631,Lucknow,India
+2000,989632,Lucknow,India
+2000,989633,Lucknow,India
+2000,989634,Lucknow,India
+2000,989635,Lucknow,India
+2000,989644,Aurangabad,India
+2000,989645,Aurangabad,India
+2000,989646,Aurangabad,India
+2000,990311,Istanbul,Turkey
+2000,990312,Istanbul,Turkey
+2000,990313,Istanbul,Turkey
+2000,990790,Kolkata,India
+2000,990791,Kolkata,India
+2000,990792,Kolkata,India
+2000,990793,Kolkata,India
+2000,990795,Hyderabad,India
+2000,990796,Hyderabad,India
+2000,990797,Hyderabad,India
+2000,990798,Hyderabad,India
+2000,990803,Ludhiana,India
+2000,990808,Istanbul,Turkey
+2000,990809,Istanbul,Turkey
+2000,990939,Bhavnagar,India
+2000,990940,Bhubaneshwar,India
+2000,991386,Mumbai,India
+2000,992967,Dhandhuka,India
+2000,992968,Dhandhuka,India
+2000,992969,Dhandhuka,India
+2000,992970,Dhandhuka,India
+2000,992971,Bhavnagar,India
+2000,992972,Dhandhuka,India
+2000,992973,Dhandhuka,India
+2000,1004605,Boğazlıyan,Turkey
+2000,1004606,Boğazlıyan,Turkey
+2000,1004607,Boğazlıyan,Turkey
+2000,1011395,Jardim Paulista,Brazil
+2000,1011396,Campinas,Brazil
+2000,1015898,Huai'an,China
+2000,1016743,Offenbach am Main,Germany
+2000,1016744,Gelnhausen,Germany
+2000,1016745,Santa Cruz,Brazil
+2000,1021875,Sa'gya,China
+2000,1021876,Sa'gya,China
+2000,1051911,Delhi,India
+2000,1051912,Delhi,India
+2000,1053558,Campinas,Brazil
+2000,1054074,Campinas,Brazil
+2000,1054903,Campinas,Brazil
+2000,1058311,Suzhou,China
+2000,1058600,Shenzhen,China
+2000,1063619,Dalian,China
+2000,1063620,Dalian,China
+2000,1063621,Dalian,China
+2000,1063622,Dalian,China
+2000,1063623,Dalian,China
+2000,1063624,Dalian,China
+2000,1063625,Dalian,China
+2000,1064743,Quinta R.A,Brazil
+2000,1064744,Quinta R.A,Brazil
+2000,1064745,Quinta R.A,Brazil
+2000,1064746,Quinta R.A,Brazil
+2000,1064747,Quinta R.A,Brazil
+2000,1064748,Quinta R.A,Brazil
+2000,1065467,São José dos Campos,Brazil
+2000,1065892,Shertallai,India
+2000,1067148,Albemarle,United States
+2000,1067149,São José dos Campos,Brazil
+2000,1067150,Lorena,Brazil
+2000,1072397,Beijing,China
+2000,1072398,Beijing,China
+2000,1076503,Santo André,Brazil
+2000,1079240,Porto Alegre,Brazil
+2000,1089599,Nanjing,China
+2000,1094470,Shenzhen,China
+2000,1095120,Cona,China
+2000,1110087,Flores da Cunha,Brazil
+2000,1110799,City of Cape Town,South Africa
+2000,1132034,Matriz,Brazil
+2000,1132099,Shenzhen,China
+2000,1134313,Tswaing,South Africa
+2000,1135603,Kolkata,India
+2000,1135604,Ramanagaram,India
+2000,1140852,Arese,Italy
+2000,1140853,Istanbul,Turkey
+2000,1140855,Barcelona,Spain
+2000,1142122,Nicolás Romero,Mexico
+2000,1147639,Shenzhen,China
+2000,1157662,Mumbai,India
+2000,1157663,Thane,India
+2000,1157664,Mumbai,India
+2000,1161826,Ethekwini,South Africa
+2000,1161827,Ethekwini,South Africa
+2000,1162831,Baba Bakala,India
+2000,1162832,Delhi,India
+2000,1162833,Faridabad,India
+2000,1163808,San Diego,United States
+2000,1163809,San Diego,United States
+2000,1163810,Beijing,China
+2000,1163811,San Diego,United States
+2000,1164424,Arese,Italy
+2000,1164425,Istanbul,Turkey
+2000,1164427,Barcelona,Spain
+2000,1166410,Beijing,China
+2000,1166411,Beijing,China
+2000,1167017,Kullu,India
+2000,1167018,Delhi,India
+2000,1167019,Delhi,India
+2000,1167020,Baba Bakala,India
+2000,1196638,Yangzhou,China
+2000,1561097,Nanjing,China
+2000,1561098,Nanjing,China
+2000,1561099,Nanjing,China
+2000,1561100,Nanjing,China
+2000,1561101,Nanjing,China
+2000,1561102,Huai'an,China
+2000,4480993,São José dos Campos,Brazil
+2000,4480994,Jackson,United States
+2000,4482582,São José dos Campos,Brazil
+2000,4482584,Jackson,United States
+2000,5209785,Campinas,Brazil
+2000,5214904,Beijing,China
+2000,5219536,Delhi,India
+2000,5225644,Beijing,China
+2000,5225647,Beijing,China
+2000,5225654,Beijing,China
+2000,5226299,Beijing,China
+2000,5226301,Beijing,China
+2000,5227143,Beijing,China
+2000,5237891,King,United States
+2000,5237894,Beijing,China
+2000,5240094,Dupage,United States
+2000,5240097,Cook,United States
+2000,5244815,Waukesha,United States
+2000,5248681,Wicomico,United States
+2000,5251716,Delhi,India
+2000,5251718,Delhi,India
+2000,5251722,Delhi,India
+2000,5251849,Franklin,United States
+2000,5251850,Franklin,United States
+2000,5255451,Santa Clara,United States
+2000,5260165,Beijing,China
+2000,5262289,Monmouth,United States
+2000,5263046,Nürnberg,Germany
+2000,5263331,Weinheim,Germany
+2000,5263332,Ludwigshafen am Rhein,Germany
+2000,5263333,Obrigheim,Germany
+2000,5263334,Speyer,Germany
+2000,5267820,Suwon,South Korea
+2000,5267821,Tumen,China
+2000,5267822,Namhae,South Korea
+2000,5268998,Alameda,United States
+2000,5270712,Butler,United States
+2000,5271385,Dongguan,China
+2000,5278292,Beijing,China
+2000,5278293,Beijing,China
+2000,5278294,Beijing,China
+2000,5278295,Beijing,China
+2000,5278296,Beijing,China
+2000,5278297,Beijing,China
+2000,5278298,Beijing,China
+2000,5278299,Beijing,China
+2000,5278300,Beijing,China
+2000,5278301,Beijing,China
+2000,5278302,Beijing,China
+2000,5278303,Beijing,China
+2000,5279727,Mercer,United States
+2000,5280982,Rockland,United States
+2000,5285858,Passo Fundo,Brazil
+2000,5287455,Tampico,Mexico
+2000,5287456,Toluca,Mexico
+2000,5287457,Atizapán de Zaragoza,Mexico
+2000,5295112,Nkonkobe,South Africa
+2000,5301621,San Mateo,United States
+2000,5305201,Harris,United States
+2000,5307142,Hartford,United States
+2000,5310125,Beijing,China
+2000,5310127,Mercer,United States
+2000,5318776,New York,United States
+2000,5322203,Harrison,United States
+2000,5325171,Beijing,China
+2000,5325172,Beijing,China
+2000,5326112,Ghaziabad,India
+2000,5350950,Santa Clara,United States
+2000,5354119,Essex,United States
+2000,5357079,Ankang,China
+2000,5357080,Ankang,China
+2000,5357483,San Mateo,United States
+2000,5358861,Hangzhou,China
+2000,5358988,Beijing,China
+2000,5363272,Wayne,United States
+2000,5369533,São Bernardo do Campo,Brazil
+2000,5370297,Hyderabad,India
+2000,5370299,Hyderabad,India
+2000,5370300,Hyderabad,India
+2000,5370301,Hyderabad,India
+2000,5372603,El Paso,United States
+2000,5373995,Ryde,Australia
+2000,5373996,Nuevo Laredo,Mexico
+2000,5373997,Winnipeg,Canada
+2000,5375828,Hyderabad,India
+2000,5401281,Bangalore,India
+2000,5411066,Eschentzwiller,France
+2000,5411067,Muttenz,Switzerland
+2000,5411068,Grenzach-Wyhlen,Germany
+2000,5411070,Schopfheim,Germany
+2000,5411444,Cook,United States
+2000,5411677,San Diego,United States
+2000,5415797,Bangalore,India
+2000,5415875,Washington,United States
+2000,5419790,Beijing,China
+2000,5419791,Beijing,China
+2000,5423033,Beijing,China
+2000,5423593,Santa Clara,United States
+2000,5423594,Santa Clara,United States
+2000,5423596,Santa Clara,United States
+2000,5423597,Santa Clara,United States
+2000,5425947,Porto Alegre,Brazil
+2000,5430533,Nagano,Japan
+2000,5431352,Beijing,China
+2000,5431353,Beijing,China
+2000,5435669,Lucknow,India
+2000,5435671,Lucknow,India
+2000,5435672,Lucknow,India
+2000,5439349,Ravensburg,Germany
+2000,5440290,Mumbai,India
+2000,5448235,São Bernardo do Campo,Brazil
+2000,5449727,Se,Brazil
+2000,5452629,Bangalore,India
+2000,5453240,Lake,United States
+2000,5458694,Tecumseh,Canada
+2000,5460677,Fayette,United States
+2000,5467621,Beijing,China
+2000,5467622,Santa Clara,United States
+2000,5468784,Lesa,Italy
+2000,5468786,Milano,Italy
+2000,5469505,Hyderabad,India
+2000,5474298,Bangalore,India
+2000,5478950,Milwaukee,United States
+2000,5480777,Heidenheim an der Brenz,Germany
+2000,5482359,Salto,Brazil
+2000,5486335,Delhi,India
+2000,5491796,Santa Clara,United States
+2000,5492860,Madison,United States
+2000,5497156,Alameda,United States
+2000,5498288,Beijing,China
+2000,5507806,Delhi,India
+2000,5507809,Delhi,India
+2000,5515877,Onondaga,United States
+2000,5522573,Ankang,China
+2000,5525596,Snohomish,United States
+2000,5525598,Pocahontas,United States
+2000,5525599,King,United States
+2000,5527973,Santa Clara,United States
+2000,5548245,Nezahualcóyotl,Mexico
+2000,5551240,East Riding of Yorkshire,United Kingdom
+2000,5567332,Vinukonda,India
+2000,5567333,Vinukonda,India
+2000,5567336,Vinukonda,India
+2000,5571576,Hyderabad,India
+2000,5571578,Hyderabad,India
+2000,5573745,Nagano,Japan
+2000,5573908,Harris,United States
+2000,5574134,London,United Kingdom
+2000,5574869,Shenzhen,China
+2000,5579198,Beijing,China
+2000,5579199,Beijing,China
+2000,5579351,Ankang,China
+2000,5579354,Ankang,China
+2000,5580013,Beijing,China
+2000,5583524,Beijing,China
+2000,5585189,Nkonkobe,South Africa
+2000,5585190,Tecumseh,Canada
+2000,5608495,Beijing,China
+2000,5609000,Boucherville,Canada
+2000,5609601,Somerset,United States
+2000,5609777,Lake,United States
+2000,5616685,Delhi,India
+2000,5621129,Oakland,United States
+2000,5621559,Bangalore,India
+2000,5626302,Cuernavaca,Mexico
+2000,5630000,Shenzhen,China
+2000,5631171,Beijing,China
+2000,5633056,Maricopa,United States
+2000,5637637,Orange,United States
+2000,5645186,Santa Clara,United States
+2000,5646011,Delhi,India
+2000,5650887,Hyderabad,India
+2000,5650888,Hyderabad,India
+2000,5650889,Hyderabad,India
+2000,5650890,Hyderabad,India
+2000,5650891,Hyderabad,India
+2000,5650892,Hyderabad,India
+2000,5650893,Hyderabad,India
+2000,5650894,Hyderabad,India
+2000,5653870,Pune,India
+2000,5656434,Distrito Federal,Mexico
+2000,5656511,San Diego,United States
+2000,5658196,Changchun,China
+2000,5658484,Bangalore,India
+2000,5663506,Travis,United States
+2000,5665332,Harris,United States
+2000,5667668,Delhi,India
+2000,5668334,Harthausen,Germany
+2000,5668336,Gönnheim,Germany
+2000,5668337,Otterstadt,Germany
+2000,5668338,Mertesheim,Germany
+2000,5668339,Böhl-Iggelheim,Germany
+2000,5671681,Juárez,Mexico
+2000,5684693,Akashi,Japan
+2000,5685430,Beijing,China
+2000,5685492,Distrito Federal,Mexico
+2000,5695268,Shenzhen,China
+2000,5697077,Barnstable,United States
+2000,5697079,Barnstable,United States
+2000,5697447,Guadalajara,Mexico
+2000,5703398,Pune,India
+2000,5703399,Pune,India
+2000,5703400,Pune,India
+2000,5703401,Pune,India
+2000,5708204,Vinukonda,India
+2000,5711389,Louisa,United States
+2000,5719245,Fort Tondiarpet,India
+2000,5719248,King,United States
+2000,5721629,Beijing,China
+2000,5731131,Montgomery,United States
+2000,5733544,Osaka,Japan
+2000,5733545,Osaka,Japan
+2000,5733935,Bexar,United States
+2000,5734007,Polk,United States
+2000,5734008,Hernando,United States
+2000,5734009,Polk,United States
+2000,5735232,Santa Clara,United States
+2000,5753216,Beijing,China
+2000,5754515,Santa Clara,United States
+2000,5758232,Beijing,China
+2000,5758981,Salto,Brazil
+2000,5759920,Niagara,United States
+2000,5764486,Delhi,India
+2000,5765394,Westchester,United States
+2000,5773596,Harris,United States
+2000,5774441,Faridabad,India
+2000,5774444,Faridabad,India
+2000,5774446,Faridabad,India
+2000,5777926,San Diego,United States
+2000,5779403,Bhavnagar,India
+2000,5786514,Citrus,United States
+2000,5786632,Vaughan,Canada
+2000,5786780,Nkonkobe,South Africa
+2000,5791911,Oakland,United States
+2000,5799787,Lucknow,India
+2000,5799789,Lucknow,India
+2000,5799790,Lucknow,India
+2000,5803343,San Pedro Garza García,Mexico
+2000,5805652,Nkonkobe,South Africa
+2000,5815340,Stafford,United States
+2000,5815414,Bergen,United States
+2000,5816903,Maribyrnong,Australia
+2000,5822082,Wycombe,United Kingdom
+2000,5826316,Dupage,United States
+2000,5828099,Delhi,India
+2000,5828322,Delhi,India
+2000,5831064,Delhi,India
+2000,5832184,Trivandrum,India
+2000,5834227,Beijing,China
+2000,5840641,Beijing,China
+2000,5842183,Bangalore,India
+2000,5842184,Bangalore,India
+2000,5847499,Faridabad,India
+2000,5852972,Pune,India
+2000,5853215,Shanghai,China
+2000,5869270,Lucknow,India
+2000,5869272,Lucknow,India
+2000,5869274,Lucknow,India
+2000,5869275,Lucknow,India
+2000,5869276,Lucknow,India
+2000,5869277,Lucknow,India
+2000,5871353,Hyderabad,India
+2000,5871354,Hyderabad,India
+2000,5878762,Middlesex,United States
+2000,5880796,Hangzhou,China
+2000,5889089,Huai'an,China
+2000,5890622,Racine,United States
+2000,5892145,Münster,Germany
+2000,5899109,Santa Clara,United States
+2000,5905942,Union,United States
+2000,5909603,Chatham-Kent,Canada
+2000,5909604,Nkonkobe,South Africa
+2000,5915943,Changchun,China
+2000,5916587,Headingley,Canada
+2000,5923941,Beijing,China
+2000,5926564,Santa Clara,United States
+2000,5928304,Hangzhou,China
+2000,5928305,Santa Clara,United States
+2000,5928306,Santa Clara,United States
+2000,5933399,Querétaro,Mexico
+2000,5936350,Contra Costa,United States
+2000,5936465,Delhi,India
+2000,5943638,Bangalore,India
+2000,5944633,Dongguan,China
+2000,5945711,Hernando,United States
+2000,5970399,El Paso,United States
+2000,5975015,Haßloch,Germany
+2000,5981284,Faridabad,India
+2000,5981474,Toronto,Canada
+2000,5981475,Muscogee,United States
+2000,5982411,Lake,United States
+2000,5982535,Amherstburg,Canada
+2000,5982660,Howard,United States
+2000,5983820,Bangalore,India
+2000,5983821,Bangalore,India
+2000,5985126,West Berkshire,United Kingdom
+2000,5988668,Lucknow,India
+2000,5988669,Lucknow,India
+2000,5990781,Milano,Italy
+2000,5994315,Tippecanoe,United States
+2000,5994316,Tippecanoe,United States
+2000,6007505,DeKalb,United States
+2000,6008862,Beijing,China
+2000,6009777,Franklin,United States
+2000,6021422,Allegheny,United States
+2000,6025610,New York,United States
+2000,6032946,Hennepin,United States
+2000,6038882,Pune,India
+2000,6041342,Orange,United States
+2000,6041875,Suffolk,United States
+2000,6052321,Ramsey,United States
+2000,6057052,Pune,India
+2000,6057412,Prince William,United States
+2000,6062849,Beijing,China
+2000,6068939,Juárez,Mexico
+2000,6068940,Juárez,Mexico
+2000,6068941,Juárez,Mexico
+2000,6068942,Juárez,Mexico
+2000,6078514,Pulaski,United States
+2000,6081377,Lorena,Brazil
+2000,6089813,Kenosha,United States
+2000,6096634,Vigo,United States
+2000,6097391,Corsico,Italy
+2000,6098419,DeKalb,United States
+2000,6100722,Saskatoon,Canada
+2000,6100723,Guelph,Canada
+2000,6106310,King,United States
+2000,6106311,King,United States
+2000,6106312,King,United States
+2000,6114228,Dongguan,China
+2000,6122167,King,United States
+2000,6126694,Beijing,China
+2000,6126695,Beijing,China
+2000,6127539,Shenzhen,China
+2000,6130946,Harris,United States
+2000,6142595,Se,Brazil
+2000,6146285,Bangalore,India
+2000,6148510,San Diego,United States
+2000,6153713,Lucknow,India
+2000,6153714,Lucknow,India
+2000,6155381,Beijing,China
+2000,6155765,Vinukonda,India
+2000,6158851,Lucknow,India
+2000,6160668,San Diego,United States
+2000,6160671,San Diego,United States
+2000,6164657,Delhi,India
+2000,6168513,Delhi,India
+2000,6168514,Delhi,India
+2000,6171603,Lucknow,India
+2000,6171604,Lucknow,India
+2000,6171605,Lucknow,India
+2000,6171607,Lucknow,India
+2000,6172794,Lucknow,India
+2000,6172795,Lucknow,India
+2000,6172798,Lucknow,India
+2000,6179015,Vinukonda,India
+2000,6179200,City of Tshwane,South Africa
+2000,6183784,Stockholm,Sweden
+2000,6188141,Centro,Brazil
+2000,6188142,Moscow City,Russia
+2000,6188143,Richmond,United States
+2000,6190545,Milwaukee,United States
+2000,6202749,Delhi,India
+2000,6209049,Nueces,United States
+2000,6209815,Shanghai,China
+2000,6209816,Shanghai,China
+2000,6216931,Lucknow,India
+2000,6216932,Lucknow,India
+2000,6222461,San Mateo,United States
+2000,6224401,Talcher,India
+2000,6224663,Vinukonda,India
+2000,6226931,Delhi,India
+2000,6226932,Westchester,United States
+2000,6230626,Centro,Brazil
+2000,6230627,Centro,Brazil
+2000,6233804,Beijing,China
+2000,6238123,Loudoun,United States
+2000,6240610,King,United States
+2000,6244025,Tianjin,China
+2000,6244026,Tianjin,China
+2000,6245752,Ahmadabad,India
+2000,6253135,City of Johannesburg,South Africa
+2000,6256296,Buffalo City,South Africa
+2000,6258006,El Paso,United States
+2000,6261766,Porto Alegre,Brazil
+2000,6261767,Porto Alegre,Brazil
+2000,6267982,Shanghai,China
+2000,6267983,Ross,United States
+2000,6268962,San Mateo,United States
+2000,6268963,San Mateo,United States
+2000,6268964,San Mateo,United States
+2000,6269360,Beijing,China
+2000,6269361,Beijing,China
+2000,6275199,Lucknow,India
+2000,6275202,Gurgaon,India
+2000,6282906,Westchester,United States
+2000,6286407,Franklin,United States
+2000,6286750,Okazaki,Japan
+2000,6286751,Tijuana,Mexico
+2000,6293605,Montgomery,United States
+2000,6297249,Bangalore,India
+2000,6300113,King,United States
+2000,6302519,Santa Clara,United States
+2000,6302520,Santa Clara,United States
+2000,6304679,Alipur,India
+2000,6304680,Alipur,India
+2000,6304681,Alipur,India
+2000,6304682,Alipur,India
+2000,6304683,Alipur,India
+2000,6306860,Howard,United States
+2000,6319289,Beijing,China
+2000,6320577,Beijing,China
+2000,6326266,Mercer,United States
+2000,6334024,Lehigh,United States
+2000,6336743,Travis,United States
+2000,6337392,Mumbai,India
+2000,6337393,Aurangabad,India
+2000,6346089,Waller,United States
+2000,6346092,Lake,United States
+2000,6346106,Lake,United States
+2000,6350608,Beijing,China
+2000,6350610,Beijing,China
+2000,6350616,Beijing,China
+2000,6350620,Yichun,China
+2000,6359538,Beijing,China
+2000,6371903,Nkonkobe,South Africa
+2000,6376061,Beijing,China
+2000,6376062,King,United States
+2000,6376064,Santa Clara,United States
+2000,6377550,Dholka,India
+2000,6377551,Kenosha,United States
+2000,6377552,Kenosha,United States
+2000,6377553,Lake,United States
+2000,6377554,Lake,United States
+2000,6377555,Lake,United States
+2000,6377556,Cape May,United States
+2000,6377557,Cook,United States
+2000,6377558,Medina,United States
+2000,6377559,Kenosha,United States
+2000,6377560,Lake,United States
+2000,6377596,Fayette,United States
+2000,6378719,Querétaro,Mexico
+2000,6384357,Lucknow,India
+2000,6384358,Lucknow,India
+2000,6384359,Lucknow,India
+2000,6384360,Lucknow,India
+2000,6384361,Lucknow,India
+2000,6384362,Lucknow,India
+2000,6403384,Alipur,India
+2000,6403385,Lehigh,United States
+2000,6403446,Norfolk,United States
+2000,6412380,Middlesex,United States
+2000,6412685,Cadereyta Jiménez,Mexico
+2000,6427514,San Diego,United States
+2000,6430597,Delhi,India
+2000,6443143,Washington,United States
+2000,6443800,Hyderabad,India
+2000,6443801,Hyderabad,India
+2000,6451557,Beijing,China
+2000,6452773,Westchester,United States
+2000,6452774,Westchester,United States
+2000,6456269,Ettlingen,Germany
+2000,6456567,Santa Clara,United States
+2000,6466093,Feuerthalen,Switzerland
+2000,6466816,Beijing,China
+2000,6466817,Beijing,China
+2000,6469326,East Baton Rouge,United States
+2000,6475765,King,United States
+2000,6479652,Pune,India
+2000,6494189,Nkonkobe,South Africa
+2000,6495510,Beijing,China
+2000,6495511,Beijing,China
+2000,6495515,Beijing,China
+2000,6508986,Nkonkobe,South Africa
+2000,6516678,Nanjing,China
+2000,6520605,Beijing,China
+2000,6520609,Beijing,China
+2000,6529958,Shanghai,China
+2000,6529959,Jinhua,China
+2000,6535679,Karaikkudi,India
+2000,6535680,Karaikkudi,India
+2000,6535681,Karaikkudi,India
+2000,6535682,Karaikkudi,India
+2000,6539168,Faridabad,India
+2000,6558606,Vinukonda,India
+2000,6584771,Xinghua,China
+2000,6586211,Beijing,China
+2000,6596930,Schenectady,United States
+2000,6597650,Bangalore,India
+2000,6601078,Pune,India
+2000,6603402,Guadalajara,Mexico
+2000,6603963,Beijing,China
+2000,6622912,Shanghai,China
+2000,6622913,Shanghai,China
+2000,6627862,New London,United States
+2000,6627863,City of Tshwane,South Africa
+2000,6627864,City of Tshwane,South Africa
+2000,6640737,Nueces,United States
+2000,6659185,Jagadhri,India
+2000,6661215,Delhi,India
+2000,6671408,Nürnberg,Germany
+2000,6675517,Lucknow,India
+2000,6675518,Lucknow,India
+2000,6685690,Shanghai,China
+2000,6685692,Travis,United States
+2000,6689530,Delhi,India
+2000,6701110,Chengdu,China
+2000,6701111,Chengdu,China
+2000,6703240,Waukesha,United States
+2000,6703241,Essex,United States
+2000,6703243,Milwaukee,United States
+2000,6703244,Washington,United States
+2000,6703245,Milwaukee,United States
+2000,6703246,Waukesha,United States
+2000,6709817,San Mateo,United States
+2000,6712995,Lucknow,India
+2000,6713149,Lund,Sweden
+2000,6721163,Ghaziabad,India
+2000,6721164,Ghaziabad,India
+2000,6721165,Ghaziabad,India
+2000,6721166,Ghaziabad,India
+2000,6721167,Ghaziabad,India
+2000,6721168,Ghaziabad,India
+2000,6721198,Mercer,United States
+2000,6729858,Beijing,China
+2000,6736326,Hyderabad,India
+2000,6736397,Hradec Králové,Czech Republic
+2000,6744482,Himeji,Japan
+2000,6758261,Bangalore,India
+2000,6758302,Travis,United States
+2000,6764428,Härryda,Sweden
+2000,6776943,San Diego,United States
+2000,6779044,Dadri,India
+2000,6798984,Santa Clara,United States
+2000,6804607,Gurgaon,India
+2000,6809128,Santa Clara,United States
+2000,6809129,Santa Clara,United States
+2000,6809695,Rosales,Mexico
+2000,6815297,São José dos Campos,Brazil
+2000,6815298,Jacareí,Brazil
+2000,6815299,São José dos Campos,Brazil
+2000,6815300,Middlesex,United States
+2000,6815932,Oakland,United States
+2000,6822372,Pune,India
+2000,6835104,Dadri,India
+2000,6835105,Lucknow,India
+2000,6835106,Dadri,India
+2000,6836314,Beijing,China
+2000,6836315,Beijing,China
+2000,6836622,Beijing,China
+2000,6845724,Hangzhou,China
+2000,6850977,Dongguan,China
+2000,6853187,Lakeshore,Canada
+2000,6855321,Medinipur,India
+2000,6856144,Alipur,India
+2000,6868672,Waukesha,United States
+2000,6869940,San Diego,United States
+2000,6873691,Beijing,China
+2000,6878726,Varanasi,India
+2000,6884897,Beijing,China
+2000,6884898,Beijing,China
+2000,6884899,Beijing,China
+2000,6903947,Ningbo,China
+2000,6914230,Santa Clara,United States
+2000,6914820,Beijing,China
+2000,6914821,Beijing,China
+2000,6914823,San Diego,United States
+2000,6919203,Centro,Brazil
+2000,6919204,Travis,United States
+2000,6919205,Travis,United States
+2000,6927224,Pune,India
+2000,6937056,Ghaziabad,India
+2000,6955415,San Diego,United States
+2000,6983592,Beijing,China
+2000,6997812,El Paso,United States
+2000,7003913,Araraquara,Brazil
+2000,7011173,Delhi,India
+2000,7021851,Palampur,India
+2000,7021852,Palampur,India
+2000,7021853,Palampur,India
+2000,7023133,Johnson,United States
+2000,7036356,Talcahuano,Chile
+2000,7036357,Santiago,Chile
+2000,7045240,Rosales,Mexico
+2000,7071402,Essex,United States
+2000,7072346,Horsens,Denmark
+2000,7072347,Istanbul,Turkey
+2000,7072348,Istanbul,Turkey
+2000,7079168,Shenzhen,China
+2000,7079904,Ba,China
+2000,7084072,Mumbai,India
+2000,7097503,El Paso,United States
+2000,7114756,San Diego,United States
+2000,7119606,São Carlos,Brazil
+2000,7119607,Se,Brazil
+2000,7119608,São Carlos,Brazil
+2000,7140974,Racine,United States
+2000,7150580,Delhi,India
+2000,7162656,Ghaziabad,India
+2000,7168940,Nanning,China
+2000,7175638,Hyderabad,India
+2000,7176622,San Mateo,United States
+2000,7194800,São Carlos,Brazil
+2000,7194801,São Carlos,Brazil
+2000,7201119,Delhi,India
+2000,7207588,King,United States
+2000,7218685,Lucknow,India
+2000,7219964,Lucknow,India
+2000,7224103,Lucknow,India
+2000,7224307,Lucknow,India
+2000,7229753,Matriz,Brazil
+2000,7238761,Pune,India
+2000,7238762,Pune,India
+2000,7238763,Pune,India
+2000,7240840,La Buisse,France
+2000,7240842,Distrito Federal,Mexico
+2000,7240843,Franklin,United States
+2000,7240844,Franklin,United States
+2000,7240845,Bergen,United States
+2000,7245050,Oakland,United States
+2000,7245051,Nkonkobe,South Africa
+2000,7245052,Saginaw,United States
+2000,7245053,El Paso,United States
+2000,7245054,Orange,United States
+2000,7254171,Ji An,China
+2000,7256139,Lucknow,India
+2000,7272782,Faridabad,India
+2000,7277230,Westchester,United States
+2000,7278427,Budapesti,Hungary
+2000,7283057,Shimla,India
+2000,7283228,Santa Clara,United States
+2000,7284278,San Diego,United States
+2000,7292848,City of Tshwane,South Africa
+2000,7292849,City of Tshwane,South Africa
+2000,7295789,Beijing,China
+2000,7296938,Hillsborough,United States
+2000,7296939,King,United States
+2000,7296940,Beijing,China
+2000,7297848,Beijing,China
+2000,7299668,Lucknow,India
+2000,7299671,Lucknow,India
+2000,7315267,Leipzig,Germany
+2000,7315269,Chandigarh,India
+2000,7315739,Maricopa,United States
+2000,7319591,Pune,India
+2000,7319592,Pune,India
+2000,7319593,Pune,India
+2000,7319594,Pune,India
+2000,7319596,Alameda,United States
+2000,7320763,Lucknow,India
+2000,7320827,Guadalajara,Mexico
+2000,7323722,Tokyo,Japan
+2000,7348054,Pune,India
+2000,7384504,Baienfurt,Germany
+2000,7398907,Dongguan,China
+2000,7398908,Dongguan,China
+2000,7402181,City of Johannesburg,South Africa
+2000,7402182,City of Johannesburg,South Africa
+2000,7402183,City of Johannesburg,South Africa
+2000,7406527,Delhi,India
+2000,7409017,Palampur,India
+2000,7410309,Monterrey,Mexico
+2000,7410810,Lucknow,India
+2000,7410811,Lucknow,India
+2000,7410814,Lucknow,India
+2000,7413320,Santa Clara,United States
+2000,7413323,Bangalore,India
+2000,7413324,Bangalore,India
+2000,7413325,Bangalore,India
+2000,7413326,Kakinada,India
+2000,7417555,Beijing,China
+2000,7417556,Beijing,China
+2000,7422842,Bangalore,India
+2000,7424755,Guadalajara,Mexico
+2000,7424757,Guadalajara,Mexico
+2000,7428633,Ekurhuleni,South Africa
+2000,7431621,Se,Brazil
+2000,7459102,Campinas,Brazil
+2000,7461160,Petrópolis,Brazil
+2000,7488304,Hartford,United States
+2000,7488600,Shenzhen,China
+2000,7488994,Westchester,United States
+2000,7496182,Campos Elyseos,Brazil
+2000,7510269,Nkonkobe,South Africa
+2000,7518097,Lucknow,India
+2000,7519640,Zengcheng,China
+2000,7519641,San Bernardino,United States
+2000,7525198,Delhi,India
+2000,7527573,Guadalajara,Mexico
+2000,7527574,Guadalajara,Mexico
+2000,7535570,Metsimaholo,South Africa
+2000,7535571,Metsimaholo,South Africa
+2000,7535572,Metsimaholo,South Africa
+2000,7538917,Delhi,India
+2000,7538918,Westchester,United States
+2000,7539374,Guadalajara,Mexico
+2000,7552964,Lucknow,India
+2000,7552965,Lucknow,India
+2000,7552966,Lucknow,India
+2000,7552967,Lucknow,India
+2000,7554078,Pune,India
+2000,7559294,Alameda,United States
+2000,7582124,Monmouth,United States
+2000,7585420,Delhi,India
+2000,7585421,Delhi,India
+2000,7588969,San Diego,United States
+2000,7595823,Centro,Brazil
+2000,7595824,Centro,Brazil
+2000,7595827,Centro,Brazil
+2000,7596040,Lucknow,India
+2000,7596041,Lucknow,India
+2000,7596045,Lucknow,India
+2000,7604988,Washington,United States
+2000,7606155,Bangalore,India
+2000,7612111,Ambad,India
+2000,7614054,Lucknow,India
+2000,7614056,Lucknow,India
+2000,7614057,Lucknow,India
+2000,7631561,Delhi,India
+2000,7635821,Mumbai,India
+2000,7636158,Beijing,China
+2000,7638419,Monroe,United States
+2000,7643199,El Paso,United States
+2000,7657130,Fort Tondiarpet,India
+2000,7660968,Shanghai,China
+2000,7689282,Guadalajara,Mexico
+2000,7690120,Shanghai,China
+2000,7731606,San Diego,United States
+2000,7739261,Guadalajara,Mexico
+2000,7749078,Guadalajara,Mexico
+2000,7751682,Nkonkobe,South Africa
+2000,7753271,Nkonkobe,South Africa
+2000,7758591,Se,Brazil
+2000,7774202,Delhi,India
+2000,7781327,Vinukonda,India
+2000,7792161,Bangalore,India
+2000,7796255,Oakland,United States
+2000,7797631,Santa Clara,United States
+2000,7798335,Dongguan,China
+2000,7798336,Dongguan,China
+2000,7801326,Wirral,United Kingdom
+2000,7804007,Alameda,United States
+2000,7809042,Bangalore,India
+2000,7815033,Philadelphia,United States
+2000,7827940,Hartford,United States
+2000,7831644,Hangzhou,China
+2000,7839731,Santa Clara,United States
+2000,7842540,San Bernardino,United States
+2000,7842541,Monroe,United States
+2000,7842542,Monroe,United States
+2000,7851352,Nkandla,South Africa
+2000,7855774,Beijing,China
+2000,7857851,Hyderabad,India
+2000,7875178,Delhi,India
+2000,7875190,Bergen,United States
+2000,7884680,Fayette,United States
+2000,7886998,Bangalore,India
+2000,7891157,Bangalore,India
+2000,7898485,Chester,United States
+2000,7920845,Shanghai,China
+2000,7921490,King,United States
+2000,7921491,King,United States
+2000,7921492,Beijing,China
+2000,7921494,King,United States
+2000,7921561,Bangalore,India
+2000,7932517,Bangalore,India
+2000,7932519,Bangalore,India
+2000,7932520,Bangalore,India
+2000,7935347,Dongguan,China
+2000,7941287,London,United Kingdom
+2000,7941288,Mumbai,India
+2000,7941656,Delhi,India
+2000,7949621,Harris,United States
+2000,7959584,Lucknow,India
+2000,7969402,City of Johannesburg,South Africa
+2000,7974237,Nagpur,India
+2000,7974238,Nagpur,India
+2000,7979660,Middlesex,United States
+2000,7979886,Bangalore,India
+2000,7980044,Gurgaon,India
+2000,7989043,Westchester,United States
+2000,7993360,Barueri,Brazil
+2000,7993962,Mudanjiang,China
+2000,8006377,Helsinki,Finland
+2000,8008241,Gurgaon,India
+2000,8017384,São Mateus do Sul,Brazil
+2000,8017386,Niterói,Brazil
+2000,8024724,Dalian,China
+2000,8052466,Bangalore,India
+2000,8053472,Lucknow,India
+2000,8053473,Lucknow,India
+2000,8053474,Lucknow,India
+2000,8056555,Baba Bakala,India
+2000,8075888,Beijing,China
+2000,8081335,Eindhoven,Netherlands
+2000,8099196,Montgomery,United States
+2000,8108101,Nkonkobe,South Africa
+2000,8109778,Macomb,United States
+2000,8113070,Harrison,United States
+2000,8129030,Shanghai,China
+2000,8138803,Nkonkobe,South Africa
+2000,8166667,Se,Brazil
+2000,8172110,Montgomery,United States
+2000,8172484,Ada,United States
+2000,8173329,Rostock,Germany
+2000,8173330,Weinheim,Germany
+2000,8191527,Pune,India
+2000,8192068,San Diego,United States
+2000,8192069,Montgomery,United States
+2000,8193820,Beijing,China
+2000,8199654,Cadereyta Jiménez,Mexico
+2000,8199656,Cadereyta Jiménez,Mexico
+2000,8207644,Cadereyta Jiménez,Mexico
+2000,8213548,Beijing,China
+2000,8217622,Delhi,India
+2000,8218116,Westchester,United States
+2000,8219756,Rohrendorf bei Krems,Austria
+2000,8222441,Beijing,China
+2000,8224127,Albany,United States
+2000,8225165,HaZafon,Israel
+2000,8225726,Mercer,United States
+2000,8233752,Hyderabad,India
+2000,8244710,Cadereyta Jiménez,Mexico
+2000,8244711,Cadereyta Jiménez,Mexico
+2000,8244712,Nadadores,Mexico
+2000,8292251,Chittenden,United States
+2000,8294705,Ottawa,Canada
+2000,8306566,City of Tshwane,South Africa
+2000,8315608,Bangalore,India
+2000,8316371,City of Tshwane,South Africa
+2000,8325864,Matriz,Brazil
+2000,8328975,Sullivan,United States
+2000,8332676,Jaipur,India
+2000,8338416,San Mateo,United States
+2000,8341836,Faridabad,India
+2000,8341837,Faridabad,India
+2000,8341838,Faridabad,India
+2000,8341839,Faridabad,India
+2000,8341840,Faridabad,India
+2000,8346408,Wuhan,China
+2000,8346852,Ninghe,China
+2000,8347918,Shanghai,China
+2000,8347919,Bergen,United States
+2000,8348599,Bühl,Germany
+2000,8348600,San Andrés Cholula,Mexico
+2000,8357286,Beijing,China
+2000,8358973,Guadalajara,Mexico
+2000,8359728,Ninghe,China
+2000,8362490,Rosales,Mexico
+2000,8362491,Rosales,Mexico
+2000,8363254,Chotila,India
+2000,8363255,Mumbai,India
+2000,8363256,Delhi,India
+2000,8363594,Mumbai,India
+2000,8363595,Mumbai,India
+2000,8365647,Mumbai,India
+2000,8367994,San Diego,United States
+2000,8368814,Oakland,United States
+2000,8370660,Bangalore,India
+2000,8370661,Pune,India
+2000,8370662,Pune,India
+2000,8370663,Pune,India
+2000,8372305,Beijing,China
+2000,8372579,Juárez,Mexico
+2000,8372648,Rosales,Mexico
+2000,8376809,King,United States
+2000,8377420,Ninghe,China
+2000,8377421,Ninghe,China
+2000,8393560,Centro,Mexico
+2000,8394223,Lucknow,India
+2000,8394224,Lucknow,India
+2000,8394225,Lucknow,India
+2000,8394359,Pune,India
+2000,8394360,Pune,India
+2000,8395114,Faridabad,India
+2000,8395115,Faridabad,India
+2000,8395116,Faridabad,India
+2000,8395262,Monterrey,Mexico
+2000,8397334,Pune,India
+2000,8400671,Nkonkobe,South Africa
+2000,8400672,Nkonkobe,South Africa
+2000,8400673,Saint Clair,United States
+2000,8400674,Wayne,United States
+2000,8400675,Oakland,United States
+2000,8400677,Los Angeles,United States
+2000,8400678,Marshall,United States
+2000,8400724,Perdizes,Brazil
+2000,8401335,Se,Brazil
+2000,8405204,Santana de Parnaíba,Brazil
+2000,8405205,Churchill,United States
+2000,8405206,Oktibbeha,United States
+2000,8406694,Nkandla,South Africa
+2000,8407177,Centro,Brazil
+2000,8407178,Se,Brazil
+2000,8407179,Centro,Brazil
+2000,8410552,Nkonkobe,South Africa
+2000,8417161,Mysore,India
+2000,8417162,Mysore,India
+2000,8417163,Mysore,India
+2000,8420043,Ninghe,China
+2000,8422130,Centro,Brazil
+2000,8430041,Putian,China
+2000,8430045,Marin,United States
+2000,8430046,Travis,United States
+2000,8430047,Contra Costa,United States
+2000,8432015,Beijing,China
+2000,8437571,Orange,United States
+2000,8438586,Santa Clara,United States
+2000,8438587,Fort Tondiarpet,India
+2000,8438803,Caledon,Canada
+2000,8438804,Nkonkobe,South Africa
+2000,8438805,Aurora,Canada
+2000,8438806,Ward,United States
+2000,8440127,Ada,United States
+2000,8441558,Zhanjiang,China
+2000,8441856,Ekurhuleni,South Africa
+2000,8441857,Ekurhuleni,South Africa
+2000,8442202,City of Tshwane,South Africa
+2000,8442203,City of Tshwane,South Africa
+2000,8442337,Hangzhou,China
+2000,8442338,Oakland,United States
+2000,8442339,Carlton,United States
+2000,8444275,Alameda,United States
+2000,8450139,Tompkins,United States
+2000,8450140,Clarke,United States
+2000,8450141,Sanming,China
+2000,8452983,Mumbai,India
+2000,8453032,City of Johannesburg,South Africa
+2000,8453537,Bangalore,India
+2000,8465216,Delhi,India
+2000,8465217,Santa Clara,United States
+2000,8468585,North Bay,Canada
+2000,8468586,City of Johannesburg,South Africa
+2000,8472200,Ba,China
+2000,8478658,Delhi,India
+2000,8478659,Delhi,India
+2000,8478660,Delhi,India
+2000,8478661,Delhi,India
+2000,8478662,Delhi,India
+2000,8482386,Bombay,India
+2000,8482387,Bombay,India
+2000,8482388,Mumbai,India
+2000,8482592,City of Tshwane,South Africa
+2000,8482641,Varanasi,India
+2000,8485745,Querétaro,Mexico
+2000,8489926,Beijing,China
+2000,8489927,Beijing,China
+2000,8491639,Santa Clara,United States
+2000,8493347,Monterrey,Mexico
+2000,8493348,Monterrey,Mexico
+2000,8493349,Monterrey,Mexico
+2000,8493350,Monterrey,Mexico
+2000,8493351,Guadalupe,Mexico
+2000,8493829,Santa Clara,United States
+2000,8493830,City of Cape Town,South Africa
+2000,8495288,Shanghai,China
+2000,8497380,Bangalore,India
+2000,8501527,Albany,United States
+2000,8501528,Albany,United States
+2000,8502380,Hyderabad,India
+2000,8502381,Hyderabad,India
+2000,8505213,Nassau,United States
+2000,8505714,Hingoli,India
+2000,8505715,Hingoli,India
+2000,8506368,Shanghai,China
+2000,8519406,Atoyatempan,Mexico
+2000,8523536,Hyderabad,India
+2000,8523537,Hartford,United States
+2000,8523538,Worcester,United States
+2000,8524842,Ekurhuleni,South Africa
+2000,8525202,Shanghai,China
+2000,8528589,Ninghe,China
+2000,8528590,Ninghe,China
+2000,8534667,Allahabad,India
+2000,8534668,Santa Clara,United States
+2000,8534669,Monterey,United States
+2000,8534670,Santa Clara,United States
+2000,8534671,Santa Clara,United States
+2000,8538160,Middlesex,United States
+2000,8542707,Juárez,Mexico
+2000,8542708,Montgomery,United States
+2000,8542709,Juárez,Mexico
+2000,8542710,Juárez,Mexico
+2000,8545814,Monmouth,United States
+2000,8549441,Ankara,Turkey
+2000,8550267,Durham,United States
+2000,8550269,Santa Cruz,United States
+2000,8550270,Cobb,United States
+2000,8550271,Bangalore,India
+2000,8551647,Bangalore,India
+2000,8553026,Amherstburg,Canada
+2000,8553027,Tecumseh,Canada
+2000,8553028,Nkonkobe,South Africa
+2000,8553029,Oakland,United States
+2000,8553030,Wayne,United States
+2000,8553031,Oakland,United States
+2000,8553032,Oakland,United States
+2000,8554612,Delhi,India
+2000,8555257,Alipur,India
+2000,8559723,Shanghai,China
+2000,8561632,Modautal,Germany
+2000,8561633,Ankara,Turkey
+2000,8561634,Fayette,United States
+2000,8566541,Pune,India
+2000,8566542,Fort Bend,United States
+2000,8567071,Monterey,United States
+2000,8569223,Faridabad,India
+2000,8569224,Dhanbad,India
+2000,8569225,Dhanbad,India
+2000,8569226,Dhanbad,India
+2000,8569227,Faridabad,India
+2000,8569228,Faridabad,India
+2000,8569229,Dhanbad,India
+2000,8569230,Dhanbad,India
+2000,8569231,Faridabad,India
+2000,8569232,Faridabad,India
+2000,8569233,Faridabad,India
+2000,8569234,Dhanbad,India
+2000,8569235,Dhanbad,India
+2000,8569236,Dhanbad,India
+2000,8569327,Beijing,China
+2000,8570377,Shanghai,China
+2000,8570378,Washtenaw,United States
+2000,8573250,Medellín,Mexico
+2000,8573320,Delhi,India
+2000,8573321,Delhi,India
+2000,8573322,Delhi,India
+2000,8573323,Delhi,India
+2000,8573324,Delhi,India
+2000,8573325,Delhi,India
+2000,8573326,Delhi,India
+2000,8573327,Delhi,India
+2000,8573328,Delhi,India
+2000,8573614,Juárez,Mexico
+2000,8573615,Juárez,Mexico
+2000,8574958,Lucknow,India
+2000,8578584,City of Cape Town,South Africa
+2000,8578893,Ankara,Turkey
+2000,8578894,New York,United States
+2000,8578895,Bronx,United States
+2000,8578896,Santa Clara,United States
+2000,8580632,Mbombela,South Africa
+2000,8583721,Shenyang Shì,China
+2000,8591540,Shanghai,China
+2000,8591541,Shanghai,China
+2000,8593993,Franklin,United States
+2000,8593994,Huixquilucan,Mexico
+2000,8597159,Ghaziabad,India
+2000,8602217,Bangalore,India
+2000,8602218,Mercer,United States
+2000,8602843,Santiago,Mexico
+2000,8602844,Santiago,Mexico
+2000,8606865,Yantai,China
+2000,8607918,Berks,United States
+2000,8607919,Indaka,South Africa
+2000,8608201,Guangzhou,China
+2000,8608202,Coimbatore,India
+2000,8608209,China,Mexico
+2000,8626081,Mumbai,India
+2000,8626082,Bangalore,India
+2000,8626083,Bangalore,India
+2000,8627950,Santa Clara,United States
+2000,8627951,Santa Clara,United States
+2000,8627952,Santa Clara,United States
+2000,8630002,Carver,United States
+2000,8630003,Hennepin,United States
+2000,8630004,Anoka,United States
+2000,8632312,Coimbatore,India
+2000,8632313,Franklin,United States
+2000,8632314,Wake,United States
+2000,8632315,Charlottesville,United States
+2000,8636487,Rpa 3,Brazil
+2000,8646141,Bangalore,India
+2000,8651172,Toronto,Canada
+2000,8651173,Asansol,India
+2000,8651174,HaMerkaz,Israel
+2000,8656260,Lucknow,India
+2000,8656290,Lucknow,India
+2000,8656291,Lucknow,India
+2000,8656292,Lucknow,India
+2000,8656293,Lucknow,India
+2000,8656723,Nkonkobe,South Africa
+2000,8661778,Bangalore,India
+2000,8662611,Zhongshan,China
+2000,8673724,Bangalore,India
+2000,8675366,HaMerkaz,Israel
+2000,8677100,Delhi,India
+2000,8678060,Beijing,China
+2000,8678338,Mylapore Tiruvallikk,India
+2000,8678339,Santa Clara,United States
+2000,8678466,Lucknow,India
+2000,8678467,Lucknow,India
+2000,8680236,Hyderabad,India
+2000,8680237,Hyderabad,India
+2000,8680238,Hyderabad,India
+2000,8680256,Hyderabad,India
+2000,8680614,Talcher,India
+2000,8681105,Trivandrum,India
+2000,8681106,Trivandrum,India
+2000,8681107,Trivandrum,India
+2000,8681108,Bhubaneshwar,India
+2000,8681109,Bhubaneshwar,India
+2000,8681110,Bhubaneshwar,India
+2000,8681111,Trivandrum,India
+2000,8681135,Delhi,India
+2000,8681146,Lucknow,India
+2000,8681147,Lucknow,India
+2000,8681148,Lucknow,India
+2000,8681149,Lucknow,India
+2000,8681154,Lucknow,India
+2000,8681155,Lucknow,India
+2000,8681160,Lucknow,India
+2000,8681161,Lucknow,India
+2000,8681167,Lucknow,India
+2000,8682704,Lucknow,India
+2000,8682705,Lucknow,India
+2000,8682706,Lucknow,India
+2000,8682707,Lucknow,India
+2000,8682708,Lucknow,India
+2000,8682900,Centro,Mexico
+2000,8682910,Querétaro,Mexico
+2000,8682911,Querétaro,Mexico
+2000,8683740,Delhi,India
+2000,8684664,Ensenada,Mexico
+2000,8684665,La Paz,Mexico
+2000,8686332,Bangalore,India
+2000,8686333,Fort Tondiarpet,India
+2000,8686334,Bangalore,India
+2000,8687296,Beijing,China
+2000,8687297,Allegheny,United States
+2000,8689027,Lucknow,India
+2000,8689028,Lucknow,India
+2000,8689029,Lucknow,India
+2000,8689030,Lucknow,India
+2000,8689031,Lucknow,India
+2000,8689506,Allegheny,United States
+2000,8690689,San Andrés Cholula,Mexico
+2000,8690690,Erongarícuaro,Mexico
+2000,8690699,Atizapán de Zaragoza,Mexico
+2000,8690712,San Luis Potosí,Mexico
+2000,8690713,San Luis Potosí,Mexico
+2000,8691146,Lucknow,India
+2000,8691147,Lucknow,India
+2000,8691148,Lucknow,India
+2000,8691149,Lucknow,India
+2000,8691545,Allahabad,India
+2000,8691546,Allahabad,India
+2000,8691547,Allahabad,India
+2000,8691548,Allahabad,India
+2000,8691821,Lucknow,India
+2000,8691822,Lucknow,India
+2000,8691823,Lucknow,India
+2000,8691824,Lucknow,India
+2000,8691825,Lucknow,India
+2000,8691826,Lucknow,India
+2000,8691827,Lucknow,India
+2000,8692130,Lucknow,India
+2000,8692131,Lucknow,India
+2000,8692132,Lucknow,India
+2000,8692133,Lucknow,India
+2000,8692134,Lucknow,India
+2000,8692135,Lucknow,India
+2000,8692143,Talcher,India
+2000,8692144,Talcher,India
+2000,8692145,Talcher,India
+2000,8693453,Delhi,India
+2000,8693461,Delhi,India
+2000,8693535,Pune,India
+2000,8693536,Pune,India
+2000,8693537,Pune,India
+2000,8693983,Hyderabad,India
+2000,8693984,Hyderabad,India
+2000,8695651,Shanghai,China
+2000,8697688,King,United States
+2000,8697689,King,United States
+2000,8697903,Hyderabad,India
+2000,8697904,Hyderabad,India
+2000,8697905,Hyderabad,India
+2000,8697906,Hyderabad,India
+2000,8698357,Ürümqi,China
+2000,8698358,Ürümqi,China
+2000,8698359,Ürümqi,China
+2000,8698360,Ürümqi,China
+2000,8698361,Ürümqi,China
+2000,8698420,Vinukonda,India
+2000,8698421,Vinukonda,India
+2000,8698422,Vinukonda,India
+2000,8700085,Lucknow,India
+2000,8700343,Lucknow,India
+2000,8700344,Lucknow,India
+2000,8700345,Lucknow,India
+2000,8700346,Lucknow,India
+2000,8701459,Vinukonda,India
+2000,8701460,Vinukonda,India
+2000,8701461,Vinukonda,India
+2000,8701908,HaMerkaz,Israel
+2000,8701909,HaMerkaz,Israel
+2000,8701910,Bangalore,India
+2000,8701911,Santa Clara,United States
+2000,8702070,Lucknow,India
+2000,8702071,Lucknow,India
+2000,8702072,Lucknow,India
+2000,8703140,Lucknow,India
+2000,8703676,Zhuhai,China
+2000,8703693,Bangalore,India
+2000,8704508,Distrito Federal,Mexico
+2000,8705184,Pune,India
+2000,8707383,Lucknow,India
+2000,8707384,Pulaski,United States
+2000,8708719,Lucknow,India
+2000,8708720,Lucknow,India
+2000,8710356,Juárez,Mexico
+2000,8710606,Saltillo,Mexico
+2000,8710854,Nkonkobe,South Africa
+2000,8710855,Leamington,Canada
+2000,8712644,Shangyu,China
+2000,8712645,Anderson,United States
+2000,8713220,Ji An,China
+2000,8714942,Mumbai,India
+2000,8714943,Mumbai,India
+2000,8714944,Thane,India
+2000,8716730,Lucknow,India
+2000,8719512,Hyderabad,India
+2000,8723727,Ada,United States
+2000,8724033,Nanjing,China
+2000,8724070,Nanjing,China
+2000,8724941,Oslo,Norway
+2000,8724942,Oslo,Norway
+2000,8724943,Oslo,Norway
+2000,8724944,Barasat,India
+2000,8724945,Kay,United States
+2000,8725500,Nagpur,India
+2000,8725800,Beijing,China
+2000,8725801,Beijing,China
+2000,8725802,Beijing,China
+2000,8730382,Härryda,Sweden
+2000,8730383,Bhabua,India
+2000,8731489,Monterrey,Mexico
+2000,8731490,Cook,United States
+2000,8731491,Cook,United States
+2000,8733394,Nkonkobe,South Africa
+2000,8735007,Shanghai,China
+2000,8735008,Shanghai,China
+2000,8735009,Shanghai,China
+2000,8735010,Shanghai,China
+2000,8735011,Missoula,United States
+2000,8737645,Whitman,United States
+2000,8743768,Distrito Federal,Mexico
+2000,8743769,Middlesex,United States
+2000,8743770,Fayette,United States
+2000,8743771,Fayette,United States
+2000,8744155,Hyderabad,India
+2000,8744297,Bangalore,India
+2000,8745012,Santa Clara,United States
+2000,8745425,Travis,United States
+2000,8745426,Travis,United States
+2000,8745427,Comal,United States
+2000,8745428,Bexar,United States
+2000,8746111,Lund,Sweden
+2000,8746112,Lund,Sweden
+2000,8746113,Stellenbosch,South Africa
+2000,8746114,Stellenbosch,South Africa
+2000,8750345,Thane,India
+2000,8752726,Ekurhuleni,South Africa
+2000,8758097,Mumbai,India
+2000,8759917,Pune,India
+2000,8761367,Bangalore,India
+2000,8761368,Bangalore,India
+2000,8761369,Bangalore,India
+2000,8761370,Bangalore,India
+2000,8761371,Cumberland,United States
+2000,8761447,Bangalore,India
+2000,8761880,Shenzhen,China
+2000,8761881,Sagamihara,Japan
+2000,8770040,Auckland,New Zealand
+2000,8770041,Istanbul,Turkey
+2000,8770042,Essex,United States
+2000,8770043,Hennepin,United States
+2000,8770044,Hennepin,United States
+2000,8770045,Hennepin,United States
+2000,8770046,Hennepin,United States
+2000,8770047,Essex,United States
+2000,8771576,Beijing,China
+2000,8771577,San Diego,United States
+2000,8773292,Monroe,United States
+2000,8778170,Delhi,India
+2000,8781046,Hyderabad,India
+2000,8781047,Hyderabad,India
+2000,8781048,Hyderabad,India
+2000,8784326,Xinmin,China
+2000,8784327,Xinmin,China
+2000,8784328,Xinmin,China
+2000,8784329,Montgomery,United States
+2000,8784333,Xinmin,China
+2000,8793386,Arlington,United States
+2000,8793387,Arlington,United States
+2000,8799525,Beijing,China
+2000,8803221,Haifa,Israel
+2000,8817216,Beijing,China
+2000,8817217,Jinhua,China
+2000,8820551,Shanghai,China
+2000,8820552,Shanghai,China
+2000,8824256,Bangalore,India
+2000,8824257,San Diego,United States
+2000,8827252,Hachiōji,Japan
+2000,8834140,Wirral,United Kingdom
+2000,8834141,Bergen,United States
+2000,8834142,Bergen,United States
+2000,8836194,Bangalore,India
+2000,8836851,Wirral,United Kingdom
+2000,8836852,Wirral,United Kingdom
+2000,8837304,Changshu,China
+2000,8839631,Copacabana,Brazil
+2000,8839632,Viçosa,Brazil
+2000,8839975,Toledo,Brazil
+2000,8846966,City of Cape Town,South Africa
+2000,8847182,Beijing,China
+2000,8852624,Beijing,China
+2000,8854027,Shanghai,China
+2000,8854029,Santa Clara,United States
+2000,8862994,Itumbiara,Brazil
+2000,8875942,Oakland,United States
+2000,8878198,Bangalore,India
+2000,8878199,Santa Clara,United States
+2000,8878406,Cadereyta Jiménez,Mexico
+2000,8878989,Nanjing,China
+2000,8882872,Tijuana,Mexico
+2000,8882881,Hartford,United States
+2000,8884407,Minatitlán,Mexico
+2000,8885306,São José dos Campos,Brazil
+2000,8885307,Campinas,Brazil
+2000,8885308,São José dos Campos,Brazil
+2000,8885309,São José dos Campos,Brazil
+2000,8885310,São José dos Campos,Brazil
+2000,8885311,Presidente Prudente,Brazil
+2000,8885312,São José dos Campos,Brazil
+2000,8885966,Aurangabad,India
+2000,8885967,Guntur,India
+2000,8885968,Kalyan,India
+2000,8885969,Kalyan,India
+2000,8885970,Aurangabad,India
+2000,8885971,Aurangabad,India
+2000,8885972,Mumbai,India
+2000,8889417,Campinas,Brazil
+2000,8889418,Campinas,Brazil
+2000,8889419,Campinas,Brazil
+2000,8889420,Campinas,Brazil
+2000,8889421,Campinas,Brazil
+2000,8890113,Hyderabad,India
+2000,8892142,Rosales,Mexico
+2000,8892334,Juárez,Mexico
+2000,8892335,Juárez,Mexico
+2000,8892336,Juárez,Mexico
+2000,8894825,Yokohama,Japan
+2000,8899841,New York,United States
+2000,8899842,Dutchess,United States
+2000,8900788,Auckland,New Zealand
+2000,8900789,Auckland,New Zealand
+2000,8900790,Se,Brazil
+2000,8901659,Harris,United States
+2000,8908496,Monmouth,United States
+2000,8909932,Shanghai,China
+2000,8909933,Shanghai,China
+2000,8909934,Orange,United States
+2000,8909935,Los Angeles,United States
+2000,8910210,Tijuana,Mexico
+2000,8910211,San Diego,United States
+2000,8910212,San Diego,United States
+2000,8910885,Bombay,India
+2000,8910886,Passaic,United States
+2000,8913196,City of Johannesburg,South Africa
+2000,8917008,Santa Clara,United States
+2000,8918053,Mobile,United States
+2000,8926923,Mumbai,India
+2000,8926924,Mumbai,India
+2000,8929289,Nadadores,Mexico
+2000,8929290,Chelan,United States
+2000,8929291,Blue Earth,United States
+2000,8929292,Blue Earth,United States
+2000,8929779,Fischingen,Germany
+2000,8929780,Mumbai,India
+2000,8929782,Mumbai,India
+2000,8930361,Calgary,Canada
+2000,8930362,City of Tshwane,South Africa
+2000,8932093,Bangalore,India
+2000,8933078,Delhi,India
+2000,8933079,Delhi,India
+2000,8936186,Porto Alegre,Brazil
+2000,8936187,Lancaster,United States
+2000,8936188,Adams,United States
+2000,8936683,Shanghai,China
+2000,8936684,Milwaukee,United States
+2000,8936688,Milwaukee,United States
+2000,8940173,City of Cape Town,South Africa
+2000,8941200,Delhi,India
+2000,8943108,Champaign,United States
+2000,8945657,Taiyuan,China
+2000,8949487,Se,Brazil
+2000,8949542,Mumbai,India
+2000,8956601,Distrito Federal,Mexico
+2000,8957199,Orsay,France
+2000,8957200,Trs Lagoas,Brazil
+2000,8957201,Wageningen,Netherlands
+2000,8959861,King,United States
+2000,8963661,Shanghai,China
+2000,8971391,Beijing,China
+2000,8974862,Westchester,United States
+2000,8981640,City of Tshwane,South Africa
+2000,8989110,Beijing,China
+2000,8990669,Santiago,Mexico
+2000,8990670,Corregidora,Mexico
+2000,8990671,Querétaro,Mexico
+2000,8990672,San Agustín Tlaxiaca,Mexico
+2000,8992028,Ekurhuleni,South Africa
+2000,8992029,Ekurhuleni,South Africa
+2000,8992897,Santiago,Mexico
+2000,8994506,Dadri,India
+2000,8994507,Ghaziabad,India
+2000,8996244,City of Johannesburg,South Africa
+2000,9002679,Orange,United States
+2000,9014112,Delhi,India
+2000,9015295,Union,United States
+2000,9016563,Bangalore,India
+2000,9016564,Bangalore,India
+2000,9016565,Bangalore,India
+2000,9017680,Zengcheng,China
+2000,9020422,Porto Alegre,Brazil
+2000,9028757,Distrito Federal,Mexico
+2000,9028758,Distrito Federal,Mexico
+2000,9032655,Badiraguato,Mexico
+2000,9032656,Badiraguato,Mexico
+2000,9032657,Cadereyta Jiménez,Mexico
+2000,9033612,Medellín,Mexico
+2000,9033613,Cadereyta Jiménez,Mexico
+2000,9043515,São Bernardo do Campo,Brazil
+2000,9052773,City of Tshwane,South Africa
+2000,9052774,Ekurhuleni,South Africa
+2000,9054957,Beijing,China
+2000,9057798,Mumbai,India
+2000,9057799,Fairfield,United States
+2000,9057800,Fairfield,United States
+2000,9059878,Hosur,India
+2000,9059879,Bangalore,India
+2000,9059880,Bangalore,India
+2000,9059881,Talcher,India
+2000,9059882,Bangalore,India
+2000,9060701,San Luis Potosí,Mexico
+2000,9060702,San Luis Potosí,Mexico
+2000,9061162,San Luis Potosí,Mexico
+2000,9062694,Nkonkobe,South Africa
+2000,9062695,Lakeshore,Canada
+2000,9062696,Nkonkobe,South Africa
+2000,9065819,King,United States
+2000,9065820,King,United States
+2000,9065821,King,United States
+2000,9065822,King,United States
+2000,9067701,Bangalore,India
+2000,9067702,Bangalore,India
+2000,9067703,San Diego,United States
+2000,9068872,Se,Brazil
+2000,9072649,Alipur,India
+2000,9072650,Alipur,India
+2000,9072651,Haora,India
+2000,9072652,Alipur,India
+2000,9073202,Beijing,China
+2000,9074917,Bangalore,India
+2000,9077334,Hefei,China
+2000,9077335,Beijing,China
+2000,9077679,Dalian,China
+2000,9077680,Dalian,China
+2000,9078706,Querétaro,Mexico
+2000,9078921,Chizhou,China
+2000,9079238,Rpa 4,Brazil
+2000,9079239,Seminole,United States
+2000,9085696,Beijing,China
+2000,9086782,Beijing,China
+2000,9099233,Se,Brazil
+2000,9099234,De Bilt,Netherlands
+2000,9099235,Monmouth,United States
+2000,9099236,Monmouth,United States
+2000,9099237,Monmouth,United States
+2000,9100337,Bangalore,India
+2000,9100338,New York,United States
+2000,9100339,Fayette,United States
+2000,9112025,Victoria,Canada
+2000,9112026,Beijing,China
+2000,9112027,Beijing,China
+2000,9114135,Ürümqi,China
+2000,9114136,Ürümqi,China
+2000,9114137,Ürümqi,China
+2000,9114138,Ürümqi,China
+2000,9116992,Beijing,China
+2000,9116993,Beijing,China
+2000,9116994,Beijing,China
+2000,9118974,Zhuhai,China
+2000,9121100,Xingtai,China
+2000,9121102,Contra Costa,United States
+2000,9121103,San Mateo,United States
+2000,9121134,Beijing,China
+2000,9121135,King,United States
+2000,9121822,Beijing,China
+2000,9121823,King,United States
+2000,9122487,Amstetten,Austria
+2000,9122488,Sankt Pölten,Austria
+2000,9122489,Böheimkirchen,Austria
+2000,9122490,Chester,United States
+2000,9122491,New Castle,United States
+2000,9123529,Dalian,China
+2000,9123530,Dalian,China
+2000,9126335,Xinmin,China
+2000,9127489,São Paulo,Brazil
+2000,9132414,Medinipur,India
+2000,9132415,Hyderabad,India
+2000,9133023,Beijing,China
+2000,9133024,Maricopa,United States
+2000,9133025,El Paso,United States
+2000,9133523,San Mateo,United States
+2000,9134046,Gurgaon,India
+2000,9140844,Tiruchchirappalli,India
+2000,9140845,Somerset,United States
+2000,9140846,Queens,United States
+2000,9140847,Bergen,United States
+2000,9150831,Delhi,India
+2000,9150832,Delhi,India
+2000,9151484,Cadereyta Jiménez,Mexico
+2000,9151485,Cadereyta Jiménez,Mexico
+2000,9152598,Nkonkobe,South Africa
+2000,9156903,Niterói,Brazil
+2000,9160403,Delhi,India
+2000,9160404,Delhi,India
+2000,9160405,Mumbai,India
+2000,9160406,Delhi,India
+2000,9160407,Vinukonda,India
+2000,9161652,South Cambridgeshire,United Kingdom
+2000,9161653,South Cambridgeshire,United Kingdom
+2000,9163558,Tlalnepantla,Mexico
+2000,9163559,Distrito Federal,Mexico
+2000,9164467,Hyderabad,India
+2000,9164468,Hyderabad,India
+2000,9164469,Hyderabad,India
+2000,9166038,Dalian,China
+2000,9166039,Dalian,China
+2000,9166040,Dalian,China
+2000,9168479,Oakland,United States
+2000,9168506,Bangalore,India
+2000,9168507,Vellore,India
+2000,9169398,Bangalore,India
+2000,9170116,Beijing,China
+2000,9170117,Beijing,China
+2000,9170118,Beijing,China
+2000,9170119,Beijing,China
+2000,9170946,Bangalore,India
+2000,9172174,Nkonkobe,South Africa
+2000,9172175,Denver,United States
+2000,9172894,Bergen,United States
+2000,9172895,Fairfield,United States
+2000,9174251,Se,Brazil
+2000,9174252,Sesto San Giovanni,Italy
+2000,9176951,Santa Clara,United States
+2000,9176952,City of Tshwane,South Africa
+2000,9184158,Centro,Brazil
+2000,9184159,Centro,Brazil
+2000,9186733,Mumbai,India
+2000,9187764,Zaozhuang,China
+2000,9187765,Sinan,China
+2000,9187766,Zaozhuang,China
+2000,9189391,Anqing,China
+2000,9191408,King,United States
+2000,9196160,Lanzhou,China
+2000,9196162,Kobe,Japan
+2000,9196163,Shirataka,Japan
+2000,9196164,Nara,Japan
+2000,9198150,Saint-Quentin,France
+2000,9198151,Bangalore,India
+2000,9198152,Hosur,India
+2000,9198153,Bangalore,India
+2000,9198154,Bangalore,India
+2000,9198155,Bangalore,India
+2000,9213236,Warren,United States
+2000,9213237,Stevens,United States
+2000,9213238,Bangalore,India
+2000,9213239,Warren,United States
+2000,9213240,Middlesex,United States
+2000,9213241,Stevens,United States
+2000,9215934,Oakland,United States
+2000,9218953,Centro,Brazil
+2000,9218954,Centro,Brazil
+2000,9222336,Beijing,China
+2000,9224198,Reading,United Kingdom
+2000,9224199,Ekurhuleni,South Africa
+2000,9226781,Westchester,United States
+2000,9227075,Nelson Mandela Bay,South Africa
+2000,9227584,Beijing,China
+2000,9229970,Mumbai,India
+2000,9237177,Ghaziabad,India
+2000,9237178,Ghaziabad,India
+2000,9237179,Delhi,India
+2000,9237180,Delhi,India
+2000,9237181,Ghaziabad,India
+2000,9238241,Centro,Brazil
+2000,9238242,Centro,Brazil
+2000,9238243,Centro,Brazil
+2000,9243552,Cadereyta Jiménez,Mexico
+2000,9244847,Wuchang,China
+2000,9244848,Wuchang,China
+2000,9248451,Kakinada,India
+2000,9249308,Butler,United States
+2000,9249309,Ninghe,China
+2000,9249390,Cass,United States
+2000,9252547,Dongguan,China
+2000,9252548,Dongguan,China
+2000,9253075,Coyotepec,Mexico
+2000,9253076,Coyotepec,Mexico
+2000,9253077,Coyotepec,Mexico
+2000,9253078,Coyotepec,Mexico
+2000,9253079,Coyotepec,Mexico
+2000,9253999,Shenzhen,China
+2000,9256863,Buffalo City,South Africa
+2000,9258922,Se,Brazil
+2000,9259955,Delhi,India
+2000,9261514,Dehra Dun,India
+2000,9261853,Jaguaré,Brazil
+2000,9261854,Orange,United States
+2000,9261855,Riverside,United States
+2000,9272842,Oakland,United States
+2000,9272843,Saint Louis,United States
+2000,9277414,Bangalore,India
+2000,9277415,Bangalore,India
+2000,9277416,Bangalore,India
+2000,9277417,Bangalore,India
+2000,9277418,Bangalore,India
+2000,9278055,Santa Clara,United States
+2000,9280391,Foshan,China
+2000,9280392,Foshan,China
+2000,9280393,Foshan,China
+2000,9280394,Foshan,China
+2000,9280981,San Andrés Cholula,Mexico
+2000,9287523,Dongguan,China
+2000,9290969,Jinhua,China
+2000,9292000,Shanghai,China
+2000,9292001,Contra Costa,United States
+2000,9292488,San Diego,United States
+2000,9292495,Santa Clara,United States
+2000,9293196,Porto Alegre,Brazil
+2000,9293197,Cadereyta Jiménez,Mexico
+2000,9293578,Shanghai,China
+2000,9293642,Mumbai,India
+2000,9293643,Mumbai,India
+2000,9293644,Mumbai,India
+2000,9293645,Mumbai,India
+2000,9294215,Cadereyta Jiménez,Mexico
+2000,9294233,Monterrey,Mexico
+2000,9294247,Washington,United States
+2000,9296932,Araraquara,Brazil
+2000,9297677,Alameda,United States
+2000,9297678,Shanghai,China
+2000,9297679,Lehigh,United States
+2000,9299333,Shanghai,China
+2000,9303325,Riverside,United States
+2000,9303522,Shenzhen,China
+2000,9303578,Shenzhen,China
+2000,9304467,Beijing,China
+2000,9310418,Waukesha,United States
+2000,9322528,Douglas,United States
+2000,9327276,Beijing,China
+2000,9329200,Orange,United States
+2000,9329201,Orange,United States
+2000,9329202,Delhi,India
+2000,9329203,Orange,United States
+2000,9329204,Delhi,India
+2000,9330093,Santa Cruz,United States
+2000,9330094,Delhi,India
+2000,9330804,Orange,United States
+2000,9330805,Monterey,United States
+2000,9330806,Santa Cruz,United States
+2000,9330807,Orange,United States
+2000,9330808,Orange,United States
+2000,9334779,Delhi,India
+2000,9334780,Ghaziabad,India
+2000,9334781,Ahmadabad,India
+2000,9335077,Ranchi,India
+2000,9336118,Corinto,Brazil
+2000,9336119,Rio Bananal,Brazil
+2000,9336120,Rio Bananal,Brazil
+2000,9336121,Rio Bananal,Brazil
+2000,9337363,Beijing,China
+2000,9338395,Bangalore,India
+2000,9338474,Monterrey,Mexico
+2000,9338475,San Pedro Garza García,Mexico
+2000,9338476,Monterrey,Mexico
+2000,9338477,Monterrey,Mexico
+2000,9342752,Se,Brazil
+2000,9347251,Hyderabad,India
+2000,9347252,Hyderabad,India
+2000,9347253,Hyderabad,India
+2000,9349114,Vinukonda,India
+2000,9350569,City of Cape Town,South Africa
+2000,9350952,Indore,India
+2000,9354064,Egedal,Denmark
+2000,9354065,København,Denmark
+2000,9354066,København,Denmark
+2000,9355977,San Diego,United States
+2000,9355978,Beijing,China
+2000,9360117,Bangalore,India
+2000,9362476,Tianjin,China
+2000,9362477,Tianjin,China
+2000,9362478,Tianjin,China
+2000,9362949,Lucknow,India
+2000,9366137,Ambad,India
+2000,9367087,Bhavnagar,India
+2000,9367088,Bhavnagar,India
+2000,9367089,Bhavnagar,India
+2000,9367090,Bhavnagar,India
+2000,9367091,Bhavnagar,India
+2000,9367092,Bhavnagar,India
+2000,9369324,Coimbatore,India
+2000,9372876,Macomb,United States
+2000,9373151,Faridabad,India
+2000,9373152,Faridabad,India
+2000,9373153,Faridabad,India
+2000,9373154,Delhi,India
+2000,9373155,Faridabad,India
+2000,9373156,Faridabad,India
+2000,9373157,Faridabad,India
+2000,9373158,Faridabad,India
+2000,9378767,Delhi,India
+2000,9378768,Delhi,India
+2000,9378769,Delhi,India
+2000,9378770,Delhi,India
+2000,9378783,Bangalore,India
+2000,9383673,Cook,United States
+2000,9383674,Delhi,India
+2000,9383675,Cook,United States
+2000,9384549,Xide,China
+2000,9389899,Shanghai,China
+2000,9389900,Lake,United States
+2000,9389901,Kanawha,United States
+2000,9393583,Pune,India
+2000,9393740,Rosales,Mexico
+2000,9393741,El Paso,United States
+2000,9393742,El Paso,United States
+2000,9397006,Cook,United States
+2000,9397513,Ghaziabad,India
+2000,9397514,Ghaziabad,India
+2000,9397515,Ghaziabad,India
+2000,9398454,Bangalore,India
+2000,9400849,Shanghai,China
+2000,9400850,Suffolk,United States
+2000,9400851,Cook,United States
+2000,9400852,Lake,United States
+2000,9400853,Suffolk,United States
+2000,9401756,Mulegé,Mexico
+2000,9402599,Comondú,Mexico
+2000,9406016,Bangalore,India
+2000,9408265,Huixquilucan,Mexico
+2000,9410502,Shanghai,China
+2000,9416206,Seoul,South Korea
+2000,9416207,Seoul,South Korea
+2000,9416929,Lucknow,India
+2000,9417582,San Mateo,United States
+2000,9417583,Santa Clara,United States
+2000,9424690,Campinas,Brazil
+2000,9425255,Monterrey,Mexico
+2000,9430518,Vinukonda,India
+2000,9430519,Vinukonda,India
+2000,9430520,Sullivan,United States
+2000,9430958,Dongguan,China
+2000,9430959,Fuzhou,China
+2000,9431040,Bombay,India
+2000,9431744,Shenyang Shì,China
+2000,9434259,Tai An,China
+2000,9435675,Fuzhou,China
+2000,9435676,Fuzhou,China
+2000,9435677,Fuzhou,China
+2000,9435678,Fuzhou,China
+2000,9437140,Santa Clara,United States
+2000,9437141,Johnson,United States
+2000,9437142,Montgomery,United States
+2000,9437143,Santa Clara,United States
+2000,9437144,Santa Clara,United States
+2000,9437145,Santa Clara,United States
+2000,9437146,Santa Clara,United States
+2000,9437147,Alameda,United States
+2000,9437148,Santa Clara,United States
+2000,9437149,Alipur,India
+2000,9437150,Alameda,United States
+2000,9437151,San Mateo,United States
+2000,9437152,Delhi,India
+2000,9437168,Ankara,Turkey
+2000,9439153,City of Cape Town,South Africa
+2000,9439154,City of Cape Town,South Africa
+2000,9439157,Stellenbosch,South Africa
+2000,9439158,City of Cape Town,South Africa
+2000,9440061,Beijing,China
+2000,9440484,Nketoana,South Africa
+2000,9443098,Bangalore,India
+2000,9462752,Bahraich,India
+2000,9464654,Mumbai,India
+2000,9464795,Alipur,India
+2000,9464796,Alipur,India
+2000,9464797,Alipur,India
+2000,9473375,San Diego,United States
+2000,9475040,San Pedro Garza García,Mexico
+2000,9475041,Polk,United States
+2000,9477096,San Diego,United States
+2000,9477620,Tecumseh,Canada
+2000,9479712,Centro,Brazil
+2000,9480175,Oakland,United States
+2000,9482361,Delhi,India
+2000,9482362,Gadarwara,India
+2000,9482363,Mumbai,India
+2000,9485641,Rio Ibanez,Chile
+2000,9485701,Nkonkobe,South Africa
+2000,9485702,Nkonkobe,South Africa
+2000,9485703,Wayne,United States
+2000,9485704,Washtenaw,United States
+2000,9486226,Distrito Federal,Mexico
+2000,9487751,Shanghai,China
+2000,9487752,Shanghai,China
+2000,9487753,Shanghai,China
+2000,9487771,Bangalore,India
+2000,9487773,Bangalore,India
+2000,9490247,Westchester,United States
+2000,9490274,Suffolk,United States
+2000,9502613,Nkonkobe,South Africa
+2000,9503573,City of Tshwane,South Africa
+2000,9505114,Pune,India
+2000,9506822,Nadadores,Mexico
+2000,9507529,Wallisellen,Switzerland
+2000,9507929,Beijing,China
+2000,9507930,San Diego,United States
+2000,9510792,Beijing,China
+2000,9510796,Beijing,China
+2000,9510798,Beijing,China
+2000,9513820,Fort Tondiarpet,India
+2000,9513821,Hosur,India
+2000,9513822,Bangalore,India
+2000,9513823,Tiruttani,India
+2000,9514106,Guangzhou,China
+2000,9515662,Vishakhapatnam,India
+2000,9517820,Santiago,Chile
+2000,9517821,San Bernardo,Chile
+2000,9519462,Changde,China
+2000,9519463,Changde,China
+2000,9521817,Lucknow,India
+2000,9522944,Tubutama,Mexico
+2000,9522945,Tubutama,Mexico
+2000,9522946,Hamilton,United States
+2000,9522947,Howard,United States
+2000,9522948,Rock,United States
+2000,9522949,Monterey,United States
+2000,9525366,City of Cape Town,South Africa
+2000,9525367,City of Cape Town,South Africa
+2000,9525368,City of Cape Town,South Africa
+2000,9525369,City of Cape Town,South Africa
+2000,9525852,Istanbul,Turkey
+2000,9530934,Tecumseh,Canada
+2000,9531407,Istanbul,Turkey
+2000,9537220,Cadereyta Jiménez,Mexico
+2000,9537645,Hyderabad,India
+2000,9537646,Hyderabad,India
+2000,9537647,Hyderabad,India
+2000,9542483,Centro,Brazil
+2000,9542484,Centro,Brazil
+2000,9542485,Centro,Brazil
+2000,9542835,Corinto,Brazil
+2000,9542836,Rio Bananal,Brazil
+2000,9545015,Corinto,Brazil
+2000,9545016,Se,Brazil
+2000,9546716,Solano,United States
+2000,9547030,Whitman,United States
+2000,9550996,Nkonkobe,South Africa
+2000,9550997,Nkonkobe,South Africa
+2000,9553230,Nanning,China
+2000,9554114,Santa Clara,United States
+2000,9554115,Bangalore,India
+2000,9554116,Santa Clara,United States
+2000,9555399,Chizhou,China
+2000,9556285,Nanning,China
+2000,9559811,Fort Tondiarpet,India
+2000,9560041,Lucknow,India
+2000,9560042,Delhi,India
+2000,9560043,Delhi,India
+2000,9560044,Delhi,India
+2000,9562168,Wuhan,China
+2000,9562169,Wuhan,China
+2000,9562170,Wuhan,China
+2000,9562171,Wuhan,China
+2000,9562172,Wuhan,China
+2000,9564195,Bangalore,India
+2000,9564196,Bangalore,India
+2000,9566783,Vinukonda,India
+2000,9566784,Vinukonda,India
+2000,9566785,Vinukonda,India
+2000,9566786,Vinukonda,India
+2000,9571648,Arnstadt,Germany
+2000,9572176,Santiago,Chile
+2000,9573727,Ninghe,China
+2000,9575470,Heraklion,Greece
+2000,9586893,Burnaby,Canada
+2000,9589368,Beijing,China
+2000,9592308,Bangalore,India
+2000,9592309,Dallas,United States
+2000,9597808,Bangalore,India
+2000,9600302,Rosales,Mexico
+2000,9602200,City of Cape Town,South Africa
+2000,9602242,City of Cape Town,South Africa
+2000,9602375,Hyderabad,India
+2000,9604984,Tai An,China
+2000,9604986,Guangzhou,China
+2000,9604987,Guangzhou,China
+2000,9604988,Linhai,China
+2000,9606262,San Luis Potosí,Mexico
+2000,9606263,Monterrey,Mexico
+2000,9606264,San Luis Potosí,Mexico
+2000,9606265,Cadereyta Jiménez,Mexico
+2000,9606266,Cadereyta Jiménez,Mexico
+2000,9606326,Juárez,Mexico
+2000,9607545,Ninghe,China
+2000,9607726,Ninghe,China
+2000,9608280,Nicolás Romero,Mexico
+2000,9612773,Delhi,India
+2000,9612774,Delhi,India
+2000,9612775,Delhi,India
+2000,9615644,Bangalore,India
+2000,9616594,Ixtlahuacán del Río,Mexico
+2000,9622300,Vinukonda,India
+2000,9622577,Delhi,India
+2000,9624256,Dadri,India
+2000,9624257,Jamnagar,India
+2000,9624258,Dadri,India
+2000,9624259,Delhi,India
+2000,9625605,Nadadores,Mexico
+2000,9628424,Bangalore,India
+2000,9630401,Beijing,China
+2000,9633831,Mumbai,India
+2000,9633832,Mumbai,India
+2000,9634356,Alameda,United States
+2000,9634357,Bangalore,India
+2000,9634358,Alameda,United States
+2000,9640840,Se,Brazil
+2000,9641790,Ningbo,China
+2000,9651949,Se,Brazil
+2000,9652307,Ambad,India
+2000,9652308,Ambad,India
+2000,9652309,Ambad,India
+2000,9653964,Saint Louis,United States
+2000,9653965,Travis,United States
+2000,9653966,Boulder,United States
+2000,9653967,Wake,United States
+2000,9655676,Lafayette,United States
+2000,9655678,Sullivan,United States
+2000,9655679,Oldham,United States
+2000,9656176,Guadalajara,Mexico
+2000,9661440,Shanghai,China
+2000,9661441,New York,United States
+2000,9661453,Saltillo,Mexico
+2000,9662651,Nkonkobe,South Africa
+2000,9662652,Nkonkobe,South Africa
+2000,9662653,Tecumseh,Canada
+2000,9662654,Lakeshore,Canada
+2000,9664547,Delhi,India
+2000,9670792,Takasago,Japan
+2000,9670793,Vadodara,India
+2000,9671095,Buffalo City,South Africa
+2000,9671113,Istanbul,Turkey
+2000,9673111,Ribeirao Preto,Brazil
+2000,9675215,Santa Clara,United States
+2000,9675216,Westchester,United States
+2000,9676894,Hyderabad,India
+2000,9676895,Hyderabad,India
+2000,9677182,Hyderabad,India
+2000,9677183,Hyderabad,India
+2000,9683074,Alipur,India
+2000,9683075,Alipur,India
+2000,9683076,Alipur,India
+2000,9683101,Alipur,India
+2000,9690174,Hyderabad,India
+2000,9690175,Hyderabad,India
+2000,9690176,Pune,India
+2000,9690177,Pune,India
+2000,9690181,Pune,India
+2000,9690182,Pune,India
+2000,9690183,Pune,India
+2000,9690184,Pune,India
+2000,9690185,Pune,India
+2000,9690186,Pune,India
+2000,9690187,Pune,India
+2000,9690188,Pune,India
+2000,9694110,Bangalore,India
+2000,9694111,Bangalore,India
+2000,9694112,Bangalore,India
+2000,9694270,Bangalore,India
+2000,9697629,Istanbul,Turkey
+2000,9697630,Istanbul,Turkey
+2000,9698234,Ninghe,China
+2000,9700985,Centro-Sul,Brazil
+2000,9701375,Medinipur,India
+2000,9701376,Medinipur,India
+2000,9702565,Haora,India
+2000,9702566,Alipur,India
+2000,9713398,Centro,Brazil
+2000,9715168,Ekurhuleni,South Africa
+2000,9715658,San Pedro Garza García,Mexico
+2000,9715659,Guadalupe,Mexico
+2000,9715660,Monterrey,Mexico
+2000,9717592,Delhi,India
+2000,9717593,Delhi,India
+2000,9717884,Istanbul,Turkey
+2000,9722079,King,United States
+2000,9725188,Havant,United Kingdom
+2000,9725588,Bangalore,India
+2000,9730294,Douglas,United States
+2000,9734129,Lucknow,India
+2000,9734130,Sacramento,United States
+2000,9734131,Washington,United States
+2000,9742946,Lucknow,India
+2000,9743339,Mumbai,India
+2000,9743340,Yokohama,Japan
+2000,9743341,Harris,United States
+2000,9746272,City of Tshwane,South Africa
+2000,9748882,Guangzhou,China
+2000,9749826,Jinan,China
+2000,9751774,Nkonkobe,South Africa
+2000,9751775,Tecumseh,Canada
+2000,9756427,City of Johannesburg,South Africa
+2000,9756853,Querétaro,Mexico
+2000,9756854,Querétaro,Mexico
+2000,9757417,Pune,India
+2000,9757707,City of Tshwane,South Africa
+2000,9759150,Se,Brazil
+2000,9759583,Medellín,Mexico
+2000,9759584,Medellín,Mexico
+2000,9759585,Medellín,Mexico
+2000,9759586,Nueces,United States
+2000,9761743,Zengcheng,China
+2000,9761744,Taishan,China
+2000,9761745,Zengcheng,China
+2000,9762120,Ninghe,China
+2000,9762132,Beijing,China
+2000,9762133,Beijing,China
+2000,9762134,Beijing,China
+2000,9763559,Haining,China
+2000,9768632,Lucknow,India
+2000,9768633,Lucknow,India
+2000,9768634,Lucknow,India
+2000,9768635,Lucknow,India
+2000,9768636,Lucknow,India
+2000,9768637,Lucknow,India
+2000,9769848,Bangalore,India
+2000,9782248,Shenzhen,China
+2000,9783018,Guadalajara,Mexico
+2000,9786363,Santa Clara,United States
+2000,9786364,Santa Clara,United States
+2000,9786365,Bangalore,India
+2000,9786366,Santa Clara,United States
+2000,9786672,Shenzhen,China
+2000,9789624,Bangalore,India
+2000,9789625,Bhubaneshwar,India
+2000,9789626,Fort Tondiarpet,India
+2000,9789627,Santa Clara,United States
+2000,9789925,Shenzhen,China
+2000,9790364,Hyderabad,India
+2000,9790365,Hyderabad,India
+2000,9790795,King,United States
+2000,9790796,King,United States
+2000,9791786,Delhi,India
+2000,9797882,Pune,India
+2000,9799352,Lucknow,India
+2000,9799353,Morris,United States
+2000,9799788,Bangalore,India
+2000,9799789,San Diego,United States
+2000,9799790,Alameda,United States
+2000,9799791,Brazoria,United States
+2000,9800073,Delhi,India
+2000,9803680,Delhi,India
+2000,9804745,Fort Tondiarpet,India
+2000,9804746,Santa Clara,United States
+2000,9805016,Zibo,China
+2000,9805017,Zibo,China
+2000,9805913,Santa Bárbara d'Oeste,Brazil
+2000,9807538,Bangalore,India
+2000,9810613,Ankang,China
+2000,9810614,Ankang,China
+2000,9811427,Santa Clara,United States
+2000,9814061,Juárez,Mexico
+2000,9814062,El Paso,United States
+2000,9825007,Beijing,China
+2000,9846833,Beijing,China
+2000,9846834,Beijing,China
+2000,9872801,Lanzhou,China
+2000,9872802,Lanzhou,China
+2000,9872803,Lanzhou,China
+2000,9872804,Lanzhou,China
+2000,9872805,Lanzhou,China
+2000,9880975,Beijing,China
+2000,9880976,Beijing,China
+2000,9895999,Shenzhen,China
+2000,9896000,Shenzhen,China
+2000,9911461,Dadri,India
+2000,9911462,Delhi,India
+2000,9911463,Delhi,India
+2000,9911464,Delhi,India
+2000,9928992,Erode,India
+2000,9928993,Erode,India
+2000,9928994,Coimbatore,India
+2000,9935957,Xiamen,China
+2000,9960928,Tatuape,Brazil
+2000,9976477,Distrito Federal,Mexico
+2000,9991994,Se,Brazil
+2000,9992536,Santo André,Brazil
+2000,9997254,Bangalore,India
+2000,10000813,Yantai,China
+2000,10000814,Yantai,China
+2000,10000815,Yantai,China
+2000,10000816,Yantai,China
+2000,10000817,Yantai,China
+2000,10022278,Nanjing,China
+2000,10024685,Beijing,China
+2000,10036933,Whitchurch-Stouffville,Canada
+2000,10051559,Nanning,China
+2000,10055746,Orange,United States
+2000,10055747,Dongguan,China
+2000,10055748,Dongguan,China
+2000,10055749,Dongguan,China
+2000,10056265,Nalbari,India
+2000,10056266,Bazpur,India
+2000,10056267,Bazpur,India
+2000,10056268,Basti,India
+2000,10056269,Bazpur,India
+2000,10056959,Dongguan,China
+2000,10072122,Petrópolis,Brazil
+2000,10072451,Se,Brazil
+2000,10089548,North Vancouver City,Canada
+2000,10093435,Nanning,China
+2000,10093580,Delhi,India
+2000,10093581,Delhi,India
+2000,10093582,Delhi,India
+2000,10119609,Beijing,China
+2000,10119610,Beijing,China
+2000,10119611,Beijing,China
+2000,10119612,Beijing,China
+2000,10154239,Shenzhen,China
+2000,10168249,Nanjing,China
+2000,10168250,Nanjing,China
+2000,10168251,Nanjing,China
+2000,10168252,Nanjing,China
+2000,10168253,Nanjing,China
+2000,10169074,Beijing,China
+2000,10171042,Xi'an,China
+2000,10171043,Xi'an,China
+2000,10171044,Xi'an,China
+2000,10171045,Xi'an,China
+2000,10171046,Xi'an,China
+2000,10171047,Xi'an,China
+2000,10171048,Xi'an,China
+2000,10171049,Xi'an,China
+2000,10175146,Beijing,China
+2000,10175147,Beijing,China
+2000,10175258,Kovvur,India
+2000,10178509,Shanghai,China
+2000,10187624,Beijing,China
+2000,10187625,Beijing,China
+2000,10187626,Beijing,China
+2000,10187627,Beijing,China
+2000,10187628,Beijing,China
+2000,10187629,Beijing,China
+2000,10187630,Beijing,China
+2000,10187631,Beijing,China
+2000,10188104,Shenzhen,China
+2000,10199394,Se,Brazil
+2000,10199634,Beijing,China
+2000,10199635,Beijing,China
+2000,10199636,Beijing,China
+2000,10199637,Beijing,China
+2000,10231970,Changchun,China
+2000,10231971,Changchun,China
+2000,10231972,Changchun,China
+2000,10231973,Changchun,China
+2000,10254658,Xiangfan,China
+2000,10254659,Xiangfan,China
+2000,10254660,Xiangfan,China
+2000,10254661,Xiangfan,China
+2000,10273466,Se,Brazil
+2000,10312569,Se,Brazil
+2000,10312570,Se,Brazil
+2000,10312571,Se,Brazil
+2000,10312572,Se,Brazil
+2000,10312573,Se,Brazil
+2000,10322460,Tianjin,China
+2000,10322461,Tianjin,China
+2000,10322462,Tianjin,China
+2000,10322463,Tianjin,China
+2000,10322464,Tianjin,China
+2000,10322465,Tianjin,China
+2000,10322466,Tianjin,China
+2000,10322467,Tianjin,China
+2000,10322468,Tianjin,China
+2000,10336430,Beijing,China
+2000,10336431,Beijing,China
+2000,10336432,Beijing,China
+2000,10336433,Beijing,China
+2000,10336434,Beijing,China
+2000,10336435,Beijing,China
+2000,10336436,Beijing,China
+2000,10343458,Porto Alegre,Brazil
+2000,10345629,Tianjin,China
+2000,10345630,Tianjin,China
+2000,10345631,Tianjin,China
+2000,10345632,Tianjin,China
+2000,10345633,Tianjin,China
+2000,10346081,Shenzhen,China
+2000,10356236,Beijing,China
+2000,10359843,Se,Brazil
+2000,10359844,Peoria,United States
+2000,10359845,Suffolk,United States
+2000,10422278,Istanbul,Turkey
+2000,10422279,Istanbul,Turkey
+2000,10422280,Istanbul,Turkey
+2000,10422314,Kandıra,Turkey
+2000,10439220,Shanghai,China
+2000,10439221,Shanghai,China
+2000,10487413,Se,Brazil
+2000,10487423,Se,Brazil
+2000,10489904,Se,Brazil
+2000,10494819,Centro,Brazil
+2000,10494820,Centro,Brazil
+2000,10494821,Centro,Brazil
+2000,10507235,City of Tshwane,South Africa
+2000,10541770,Hangzhou,China
+2000,10555624,Beijing,China
+2000,10586083,Changchun,China
+2000,10600087,Tiruvalla,India
+2000,10601542,Kottayam,India
+2000,10601543,Quilon,India
+2000,10601544,Pala (Lalam),India
+2000,10617082,Tepotzotlán,Mexico
+2000,10649415,Distrito Federal,Mexico
+2000,10649416,Atizapán de Zaragoza,Mexico
+2000,10649417,Distrito Federal,Mexico
+2000,10649418,Distrito Federal,Mexico
+2000,10649419,Distrito Federal,Mexico
+2000,10654863,Beijing,China
+2000,10654864,Beijing,China
+2000,10666056,Tremembé,Brazil
+2000,10676681,Beijing,China
+2000,10713871,Beijing,China
+2000,10713872,Beijing,China
+2000,10713873,Beijing,China
+2000,10717973,Beijing,China
+2000,10717974,Beijing,China
+2000,10717975,Beijing,China
+2000,10717976,Beijing,China
+2000,10733313,Distrito Federal,Mexico
+2000,10753310,Zhengzhou,China
+2000,10753311,Zhengzhou,China
+2000,10753312,Zhengzhou,China
+2000,10753313,Zhengzhou,China
+2000,10823072,Westchester,United States
+2000,10823073,Haralson,United States
+2000,10845366,Beijing,China
+2000,10864671,Fairfield,United States
+2000,10868920,Pune,India
+2000,10868921,Pune,India
+2000,10868922,Pune,India
+2000,10883697,Shanghai,China
+2000,11035522,Albany,United States
+2000,11035639,Santa Clara,United States
+2000,11035640,Beijing,China
+2000,11252310,Richmond,United States
+2000,11252311,Richmond,United States
+2000,11252312,City of Johannesburg,South Africa
+2000,11252313,Richmond,United States
+2000,11267370,Delhi,India
+2000,11366925,Guadalajara,Mexico
+2000,11366926,Guadalajara,Mexico
+2000,11895483,San Mateo,United States
+2000,12469994,Amöneburg,Germany
+2000,12471086,Beijing,China
+2000,12471295,Beijing,China
+2000,12475627,Santa Clara,United States
+2000,12477143,Hattingen,Germany
+2000,12478298,Beijing,China
+2000,12478820,Delhi,India
+2000,12486714,Beijing,China
+2000,12493419,Burgberg i. Allgäu,Germany
+2000,12500331,Tianjin,China
+2000,12501179,Lianyungang,China
+2000,12505626,Shenzhen,China
+2000,12521502,Schönaich,Germany
+2000,12524341,Vadodara,India
+2000,12525474,Bombay,India
+2000,12526382,Gurgaon,India
+2000,12526388,Ghosi,India
+2000,12527091,Ljubljana,Slovenia
+2000,12529410,Joinville,Brazil
+2000,12529415,Mauá,Brazil
+2000,12529754,Xiangtan,China
+2000,12533915,Shenzhen,China
+2000,12539292,Eindhoven,Netherlands
+2000,12539303,Gurgaon,India
+2000,12542356,Beijing,China
+2000,12550995,Durham,United States
+2000,12551311,Oulu,Finland
+2000,12561889,Nanchang,China
+2000,12562462,Bombay,India
+2000,12562945,Dadri,India
+2000,12570322,Shanghai,China
+2000,12571405,Delhi,India
+2000,12575770,Beijing,China
+2000,12577584,Beijing,China
+2000,12582531,Emsdetten,Germany
+2000,12583130,Greven,Germany
+2000,12590691,Dadri,India
+2000,12596370,Landau in der Pfalz,Germany
+2000,12601971,Beijing,China
+2000,12602426,Ghaziabad,India
+2000,12602428,Delhi,India
+2000,12606433,Wenzhou,China
+2000,12606434,Wenzhou,China
+2000,12606435,Wenzhou,China
+2000,12606652,La Celle-Saint-Cloud,France
+2000,12608285,Dietzenbach,Germany
+2000,12611930,Beijing,China
+2000,12618151,Wuhan,China
+2000,12618152,Beijing,China
+2000,12619714,Vargem,Brazil
+2000,12619716,Bela Vista,Brazil
+2000,12621178,Beijing,China
+2000,12623730,Lucknow,India
+2000,12623732,Pierzchnica,Poland
+2000,12623733,Lucknow,India
+2000,12626149,Shanghai,China
+2000,12626374,Lagoa,Brazil
+2000,12636683,Ansoeng,South Korea
+2000,12687694,Pindorama,Brazil
+2000,12687885,São Bernardo do Campo,Brazil
+2000,12689232,San Pedro Cholula,Mexico
+2000,12689979,Le Chesnay,France
+2000,12690733,Jardim Paulista,Brazil
+2000,12690794,Barra da Tijuca,Brazil
+2000,12691177,Beijing,China
+2000,12691178,Beijing,China
+2000,12691179,Beijing,China
+2000,12691180,Beijing,China
+2000,12691181,Beijing,China
+2000,12691182,Beijing,China
+2000,12691183,Beijing,China
+2000,12691611,Joinville,Brazil
+2000,12691683,Santo André,Brazil
+2000,12692360,Joinville,Brazil
+2000,12692361,Joinville,Brazil
+2000,12693522,Medchal,India
+2000,12694691,Campo Grande,Brazil
+2000,12694692,Jordanesia,Brazil
+2000,12697591,Gar,China
+2000,12698936,Valinhos,Brazil
+2000,12707173,Lucknow,India
+2000,12970273,City of Cape Town,South Africa
+2000,12972173,Vaterstetten,Germany
+2000,12972676,Suzhou,China
+2000,12974785,Jardim Belval,Brazil
+2000,12975874,Strasbourg,France
+2000,12979018,Shanghai,China
+2000,12985682,Dormagen,Germany
+2000,12985822,Mumbai,India
+2000,12986432,Espoo,Finland
+2000,12986965,Ludwigshafen am Rhein,Germany
+2000,12988120,Bangalore,India
+2000,12988121,Bangalore,India
+2000,12988740,City of Tshwane,South Africa
+2000,12990401,Bangalore,India
+2000,12990402,Bangalore,India
+2000,12990403,Bangalore,India
+2000,12990404,Bangalore,India
+2000,12990405,Bangalore,India
+2000,12990783,Shanghai,China
+2000,12990784,Beijing,China
+2000,12991324,San Diego,United States
+2000,12991731,Bangalore,India
+2000,12991733,Bangalore,India
+2000,12992747,Stuttgart,Germany
+2000,12992748,Arnsberg,Germany
+2000,12994772,Beijing,China
+2000,12998854,Beijing,China
+2000,12998858,Beijing,China
+2000,12999150,Delhi,India
+2000,13000597,Saúde,Brazil
+2000,13001261,Beijing,China
+2000,13001263,Beijing,China
+2000,13001379,Fußgönheim,Germany
+2000,13001382,Limburgerhof,Germany
+2000,13001946,Saúde,Brazil
+2000,13002332,Panaji,India
+2000,13002335,Mumbai,India
+2000,13003968,Mysore,India
+2000,13003969,Mysore,India
+2000,13003970,Mysore,India
+2000,13003971,Mysore,India
+2000,13003972,Mysore,India
+2000,13005373,Tatuape,Brazil
+2000,13005374,Se,Brazil
+2000,13005375,Campinas,Brazil
+2000,13005383,Santana de Parnaíba,Brazil
+2000,13005530,Erkrath,Germany
+2000,13006134,Gelsenkirchen,Germany
+2000,13006933,Dadri,India
+2000,13007902,København,Denmark
+2000,13007903,København,Denmark
+2000,13007981,Nala,South Africa
+2000,13009279,Nanjing,China
+2000,13009280,Shanghai,China
+2000,13009281,Shanghai,China
+2000,13009282,Taizhou,China
+2000,13009283,Shenzhen,China
+2000,13009724,Mumbai,India
+2000,13010701,Jiutepec,Mexico
+2000,13010702,Tultitlán,Mexico
+2000,13011373,Haan,Germany
+2000,13011637,Naucalpan de Juárez,Mexico
+2000,13014223,Joinville,Brazil
+2000,13015525,Ceyhan,Turkey
+2000,13017080,Mambalam Gundy,India
+2000,13018520,Gebze,Turkey
+2000,13018926,Guangzhou,China
+2000,13020582,Kocaeli Merkezi,Turkey
+2000,13022729,Bombay,India
+2000,13022730,Bombay,India
+2000,13023206,Enez,Turkey
+2000,13023899,Thane,India
+2000,13023900,Thane,India
+2000,13024554,City of Johannesburg,South Africa
+2000,13033825,Gönnheim,Germany
+2000,13042592,Beijing,China
+2000,13047242,Joinville,Brazil
+2000,13047273,Beijing,China
+2000,13047274,Beijing,China
+2000,13047905,Shanghai,China
+2000,13048449,Ituiutaba,Brazil
+2000,13048450,Joinville,Brazil
+2000,13048451,Joinville,Brazil
+2000,13048452,Joinville,Brazil
+2000,13048458,São José dos Campos,Brazil
+2000,13048459,Jardim Paulista,Brazil
+2000,13048462,São José dos Campos,Brazil
+2000,13054183,Neyyattinkara,India
+2000,13054866,Edesheim,Germany
+2000,13054867,Istanbul,Turkey
+2000,13056117,Hohen Neuendorf,Germany
+2000,13056324,Gurgaon,India
+2000,13056325,Wien,Austria
+2000,13058073,Harris,United States
+2000,13059005,Shenzhen,China
+2000,13059585,Kelkheim (Taunus),Germany
+2000,13059587,Distrito Federal,Mexico
+2000,13059588,Distrito Federal,Mexico
+2000,13060060,Tianjin,China
+2000,13060238,Itapira,Brazil
+2000,13060239,Itapira,Brazil
+2000,13064065,Shenzhen,China
+2000,13064702,Shenzhen,China
+2000,13065881,Göteborg,Sweden
+2000,13067059,Dörtyol,Turkey
+2000,13067060,Caldonazzo,Italy
+2000,13067061,Milano,Italy
+2000,13067606,Trivandrum,India
+2000,13068215,Delhi,India
+2000,13068216,Hapur,India
+2000,13070464,Wuhan,China
+2000,13070866,Gurgaon,India
+2000,13073086,Vogtei,Germany
+2000,13089322,Beijing,China
+2000,13091451,Lucknow,India
+2000,13095775,Shenzhen,China
+2000,13100748,Iserlohn,Germany
+2000,13103899,Hattingen,Germany
+2000,13105176,Joinville,Brazil
+2000,13106279,Joinville,Brazil
+2000,13110393,San Diego,United States
+2000,13117857,Nanjing,China
+2000,13128542,Delhi,India
+2000,13132703,City of Tshwane,South Africa
+2000,13137517,Shanghai,China
+2000,13137519,Shanghai,China
+2000,13139066,Beijing,China
+2000,13139529,Hattersheim am Main,Germany
+2000,13139531,Santiago,Chile
+2000,13139533,Santiago,Chile
+2000,13161884,Santo Amaro,Brazil
+2000,13162740,Shenzhen,China
+2000,13163479,Shanghai,China
+2000,13163658,Beijing,China
+2000,13166594,Frankfurt am Main,Germany
+2000,13167586,Beijing,China
+2000,13174313,Santiago,Chile
+2000,13177999,Pfaffenhofen a.d. Ilm,Germany
+2000,13179145,Gefrees,Germany
+2000,13180772,Beijing,China
+2000,13435494,Vancouver,Canada
+2000,13476418,City of Johannesburg,South Africa
+2000,13491925,Centro,Brazil
+2000,13526530,Ahmadabad,India
+2000,13531900,Langedijk,Netherlands
+2000,13560853,San Diego,United States
+2000,13560997,Naucalpan de Juárez,Mexico
+2000,13566021,City of Tshwane,South Africa
+2000,13566023,Oberding,Germany
+2000,13572244,Beijing,China
+2000,13579965,San Diego,United States
+2000,15342595,Shanghai,China
+2000,15344889,Middlesex,United States
+2000,15344890,Delhi,India
+2000,15345708,Dholka,India
+2000,15345709,Faridabad,India
+2000,15345711,Kalka,India
+2000,15389400,Alfenas,Brazil
+2000,15389458,Saúde,Brazil
+2000,15389513,Guararema,Brazil
+2000,15389559,Jundiaí,Brazil
+2000,15389570,Moji-Mirim,Brazil
+2000,15389575,Joinville,Brazil
+2000,15389605,Vila Prudente,Brazil
+2000,15389606,Se,Brazil
+2000,15389607,Se,Brazil
+2000,15389610,Canoas,Brazil
+2000,15389640,Vila Mariana,Brazil
+2000,15389695,Botafogo,Brazil
+2000,15389696,Copacabana,Brazil
+2000,15389708,São Paulo,Brazil
+2000,15389746,Centro-Sul,Brazil
+2000,15389748,Joinville,Brazil
+2000,15389861,Vila Mariana,Brazil
+2000,15389867,Vila Mariana,Brazil
+2000,15405360,Centro-Sul,Brazil
+2000,15405363,Santa Felicidade,Brazil
+2000,15405366,Botafogo,Brazil
+2000,15405368,Se,Brazil
+2000,15405370,Piracicaba,Brazil
+2000,15405375,Rio Claro,Brazil
+2000,15405376,Rio Claro,Brazil
+2000,15405385,Joinville,Brazil
+2000,15405386,Joinville,Brazil
+2000,15405388,Perdizes,Brazil
+2000,15405393,Joinville,Brazil
+2000,15405394,Jardim São Luis,Brazil
+2000,15405395,Jardim Paulista,Brazil
+2000,15405396,Jardim São Luis,Brazil
+2000,15405405,U.T.P. Sul,Brazil
+2000,15405409,Belém,Brazil
+2000,15405410,Botafogo,Brazil
+2000,15405436,Matriz,Brazil
+2000,15405439,Copacabana,Brazil
+2000,15405440,Pinheiros,Brazil
+2000,15405450,São José dos Campos,Brazil
+2000,15405451,Jacareí,Brazil
+2000,15405452,São José dos Campos,Brazil
+2000,15405457,Porto Alegre,Brazil
+2000,15405459,U.T.P. Campinas,Brazil
+2000,15405462,Pinheiros,Brazil
+2000,15405469,Limeira,Brazil
+2000,15405470,Limeira,Brazil
+2000,15405476,Araraquara,Brazil
+2000,15405477,Vila Xavier,Brazil
+2000,15405478,Vila Mariana,Brazil
+2000,15405479,Araraquara,Brazil
+2000,15405480,Araraquara,Brazil
+2000,15405481,Araraquara,Brazil
+2000,15405482,Araraquara,Brazil
+2000,15405488,Viçosa,Brazil
+2000,15405489,Viçosa,Brazil
+2000,15405490,Coimbra,Brazil
+2000,15405492,Viçosa,Brazil
+2000,15405493,Viçosa,Brazil
+2000,15405520,Porto Alegre,Brazil
+2000,15405526,Vila Sonia,Brazil
+2000,15405550,Jardim Paulista,Brazil
+2000,15405551,Nova Almeida,Brazil
+2000,15405557,Copacabana,Brazil
+2000,15405563,Centro-Sul,Brazil
+2000,15405568,Consolação,Brazil
+2000,15405589,Joinville,Brazil
+2000,15405593,Carapina,Brazil
+2000,15405595,Carapina,Brazil
+2000,15405601,Joinville,Brazil
+2000,15405604,Joinville,Brazil
+2000,15405605,Joinville,Brazil
+2000,15405606,Joinville,Brazil
+2000,15405607,Joinville,Brazil
+2000,15405608,Pirabeiraba,Brazil
+2000,15405609,Joinville,Brazil
+2000,15405611,Joinville,Brazil
+2000,15405618,Limeira,Brazil
+2000,15405643,Centro-Sul,Brazil
+2000,15405644,Noroeste,Brazil
+2000,15405660,Ipiranga,Brazil
+2000,15405686,Engenheiro Paulo de Frontin,Brazil
+2000,15405688,Tijuca,Brazil
+2000,15405689,Itapoá,Brazil
+2000,15405698,Vila Isabel,Brazil
+2000,15405699,Vila Isabel,Brazil
+2000,15405700,Lagoa,Brazil
+2000,15405710,São José dos Campos,Brazil
+2000,15405711,São José dos Campos,Brazil
+2000,15405712,São José dos Campos,Brazil
+2000,15405713,São José dos Campos,Brazil
+2000,15405714,São José dos Campos,Brazil
+2000,15405715,Se,Brazil
+2000,15405717,Se,Brazil
+2000,15405718,Se,Brazil
+2000,15405722,São José dos Campos,Brazil
+2000,15405723,São José dos Campos,Brazil
+2000,15405737,Blumenau,Brazil
+2000,15405741,Meier,Brazil
+2000,15405743,Vila Andrade,Brazil
+2000,15405749,Centro,Brazil
+2000,15405750,Centro,Brazil
+2000,15405751,Centro,Brazil
+2000,15405763,Pedro Leopoldo,Brazil
+2000,15405766,Joinville,Brazil
+2000,15405775,Joinville,Brazil
+2000,15405776,Joinville,Brazil
+2000,15405777,Joinville,Brazil
+2000,15405778,Joinville,Brazil
+2000,15405797,Santa Cecília,Brazil
+2000,15405798,Saúde,Brazil
+2000,15570150,Daqina,China
+2000,16388235,Guangzhou,China
+2000,16403136,Tianjin,China
+2000,16403139,Tianjin,China
+2000,16423626,Centro,Brazil
+2000,16468939,Higashiyamato,Japan
+2000,16536743,Hidaka,Japan
+2000,16569641,Shanghai,China
+2000,16572281,Ekurhuleni,South Africa
+2000,16590829,Beijing,China
+2000,16629702,Lucknow,India
+2000,16630498,Tianjin,China
+2000,16631858,Beijing,China
+2000,16644054,Nanjing,China
+2000,16646359,Bangalore,India
+2000,16654277,Chengdu,China
+2000,16656748,Wuhan,China
+2000,16667876,Alameda,United States
+2000,16668924,Beijing,China
+2000,16674585,Shanghai,China
+2000,16679282,City of Johannesburg,South Africa
+2000,16680025,Beijing,China
+2000,16682344,Fuzhou,China
+2000,16684313,Beijing,China
+2000,16684314,Beijing,China
+2000,16690788,Shenzhen,China
+2000,16695103,Beijing,China
+2000,16695104,Beijing,China
+2000,16695106,Beijing,China
+2000,16709428,Delhi,India
+2000,16709429,Delhi,India
+2000,16709528,Distrito Federal,Mexico
+2000,16709529,Distrito Federal,Mexico
+2000,16714300,Guiyang,China
+2000,16715219,Dongtai,China
+2000,16722330,Delhi,India
+2000,16724854,Beijing,China
+2000,16724856,Beijing,China
+2000,16727611,Hyderabad,India
+2000,16727612,Delhi,India
+2000,16727613,Hyderabad,India
+2000,16727615,Hyderabad,India
+2000,16727616,Hyderabad,India
+2000,16727617,Delhi,India
+2000,16727624,Hyderabad,India
+2000,16729386,Anshan,China
+2000,16731823,Shanghai,China
+2000,16731824,Shanghai,China
+2000,16734361,Shanghai,China
+2000,16734505,Gurgaon,India
+2000,16735915,Nanjing,China
+2000,16737841,Beijing,China
+2000,16737842,San Diego,United States
+2000,16738001,Mumbai,India
+2000,16740907,Changchun,China
+2000,16741619,Hyderabad,India
+2000,16741620,Ghaziabad,India
+2000,16742301,Bristol,United States
+2000,16745488,Shenzhen,China
+2000,16745489,Shenzhen,China
+2000,16746052,Gurgaon,India
+2000,16746053,Gurgaon,India
+2000,16747989,Hengyang Shì,China
+2000,16752225,Beijing,China
+2000,16752226,Beijing,China
+2000,16752227,Beijing,China
+2000,16752228,Beijing,China
+2000,16756384,Shanghai,China
+2000,16756385,Shanghai,China
+2000,16756386,Shanghai,China
+2000,16756387,Shanghai,China
+2000,16757034,Beijing,China
+2000,16757658,Jiaozuo,China
+2000,16760131,Durmersheim,Germany
+2000,16761959,Rijswijk,Netherlands
+2000,16775983,Dadri,India
+2000,16775984,Delhi,India
+2000,16779493,'s-Gravenhage,Netherlands
+2000,16788188,Zhuhai,China
+2000,16796245,Shanghai,China
+2000,16796246,Shanghai,China
+2000,16810036,Delhi,India
+2000,16813057,Dietzenbach,Germany
+2000,16818819,Kolkata,India
+2000,16822662,Yulin,China
+2000,16823248,Delhi,India
+2000,16839258,Shenyang,China
+2000,16845239,Guangzhou,China
+2000,16854849,Lucknow,India
+2000,16856335,Shenzhen,China
+2000,16867667,Shanghai,China
+2000,16869645,Beijing,China
+2000,16871453,Shanghai,China
+2000,16875130,Beijing,China
+2000,16878472,Shenzhen,China
+2000,16909158,Beijing,China
+2000,16929764,Beijing,China
+2000,16946768,Shanghai,China
+2000,16960823,Tianjin,China
+2000,16963414,Beijing,China
+2000,16967987,Naucalpan de Juárez,Mexico
+2000,17411036,Stuttgart,Germany
+2000,17518173,Shanghai,China
+2000,17938943,Tianjin,China
+2000,17938944,Beijing,China
+2000,17938945,Beijing,China
+2000,17938946,Tianjin,China
+2000,17938947,Tianjin,China
+2000,17938971,Taiyuan,China
+2000,17938975,Wuhan,China
+2000,17938997,Shanghai,China
+2000,17938998,Shanghai,China
+2000,17939017,Nanjing,China
+2000,17939024,Beijing,China
+2000,17939040,Wuhu,China
+2000,17939041,Ningbo,China
+2000,17939064,Shenzhen,China
+2000,17939072,Beijing,China
+2000,17939073,Beijing,China
+2000,17939076,Shanghai,China
+2000,17939090,Nanjing,China
+2000,17939106,Foshan,China
+2000,17939121,Beijing,China
+2000,17939122,Beijing,China
+2000,17939123,Beijing,China
+2000,17939124,Beijing,China
+2000,17939125,Beijing,China
+2000,17939126,Beijing,China
+2000,17939127,Beijing,China
+2000,17939142,Suzhou,China
+2000,17939148,Liuyang,China
+2000,17939152,Beijing,China
+2000,17939179,Shenzhen,China
+2000,17939180,Shenzhen,China
+2000,17939194,Shanghai,China
+2000,17939195,Shanghai,China
+2000,17939196,Shanghai,China
+2000,17939197,Shanghai,China
+2000,17939198,Shanghai,China
+2000,17939206,Shenzhen,China
+2000,17939235,Wuhan,China
+2000,17939241,Shenzhen,China
+2000,17939244,Changsha,China
+2000,17939249,Suzhou,China
+2000,17939262,Anshan,China
+2000,17939263,Anshan,China
+2000,17939267,Shenzhen,China
+2000,17939268,Beijing,China
+2000,17939273,Beijing,China
+2000,17939274,Beijing,China
+2000,17939282,Beijing,China
+2000,17939290,Beijing,China
+2000,17939291,Beijing,China
+2000,17939292,Beijing,China
+2000,17939293,Beijing,China
+2000,17939295,Beijing,China
+2000,17939316,Beijing,China
+2000,17939317,Shenzhen,China
+2000,17939322,Guangzhou,China
+2000,17939332,Beijing,China
+2000,17939345,Shenzhen,China
+2000,17939400,Beijing,China
+2000,17939417,Foshan,China
+2000,17939430,Shenyang,China
+2000,17939431,Shenyang,China
+2000,17939432,Shenyang,China
+2000,17939433,Shenyang,China
+2000,17939434,Shenyang,China
+2000,17939439,Shenzhen,China
+2000,17939448,Zhanjiang,China
+2000,17939449,Beijing,China
+2000,17939459,Guangzhou,China
+2000,17939468,Tianjin,China
+2000,17939469,Tianjin,China
+2000,17939470,Tianjin,China
+2000,17939471,Tianjin,China
+2000,17939486,Wuhan,China
+2000,17939494,Beijing,China
+2000,17939503,Xiamen,China
+2000,17939504,Xiamen,China
+2000,17939505,Xiamen,China
+2000,17939506,Xiamen,China
+2000,17939508,Xiamen,China
+2000,17939509,Xiamen,China
+2000,17939510,Xiamen,China
+2000,17939536,Shenyang,China
+2000,17939537,Shenyang,China
+2000,17939538,Shenyang,China
+2000,17939562,Shanghai,China
+2000,17939563,Shanghai,China
+2000,17939567,Beijing,China
+2000,17939573,Fuzhou,China
+2000,17939574,Fuzhou,China
+2000,17939582,Nanjing,China
+2000,17939583,Echeng,China
+2000,17939587,Guangzhou,China
+2000,17939599,Daye,China
+2000,17939601,Beijing,China
+2000,17939602,Beijing,China
+2000,17939603,Beijing,China
+2000,17939606,Beijing,China
+2000,17939608,Beijing,China
+2000,17939609,Beijing,China
+2000,17939610,Beijing,China
+2000,17939617,Guangzhou,China
+2000,17939618,Guangzhou,China
+2000,17939629,Beijing,China
+2000,17939634,Longnan,China
+2000,17939635,Shenzhen,China
+2000,17939638,Shenzhen,China
+2000,17939639,Shenzhen,China
+2000,17939642,Beijing,China
+2000,17939643,Beijing,China
+2000,17939644,Xi'an,China
+2000,17939645,Beijing,China
+2000,17939648,Los Angeles,United States
+2000,17939649,Nanjing,China
+2000,17939650,Nanjing,China
+2000,17939659,Shanghai,China
+2000,17939664,Shanghai,China
+2000,17939665,Changsha,China
+2000,17939667,Luoyang,China
+2000,17939678,Beijing,China
+2000,17939686,Ningbo,China
+2000,17939687,Lianyungang,China
+2000,17939693,Beijing,China
+2000,17939703,Hangzhou,China
+2000,17939709,Changchun,China
+2000,17939711,Beijing,China
+2000,17939718,Guangzhou,China
+2000,17939720,Nanjing,China
+2000,17939721,Nanjing,China
+2000,17939722,Nanjing,China
+2000,17939723,Nanjing,China
+2000,17939734,Shanghai,China
+2000,17939735,Changchun,China
+2000,17939740,Donggang,China
+2000,17939753,Deyang,China
+2000,17939756,Shenzhen,China
+2000,17939759,Chongqing,China
+2000,17939767,Guangzhou,China
+2000,17939778,Shenzhen,China
+2000,17939782,Shenzhen,China
+2000,17939783,Shenzhen,China
+2000,17939785,Beijing,China
+2000,17939790,Xiamen,China
+2000,17939802,Hangzhou,China
+2000,17939803,Hangzhou,China
+2000,17939804,Longfang,China
+2000,17939806,Beijing,China
+2000,17939807,Beijing,China
+2000,17939808,Beijing,China
+2000,17939809,Ziyang,China
+2000,17939810,Chengdu,China
+2000,17939811,Chengdu,China
+2000,17939812,Jinan,China
+2000,17939813,Jinan,China
+2000,17939814,Jinan,China
+2000,17939815,Jinan,China
+2000,17939817,Beijing,China
+2000,17939819,Shanghai,China
+2000,17939830,Yulin,China
+2000,17939834,Shenzhen,China
+2000,17939835,Shenzhen,China
+2000,17939841,Shanghai,China
+2000,17939842,Shanghai,China
+2000,17939843,Shanghai,China
+2000,17939844,Shanghai,China
+2000,17939845,Malmö,Sweden
+2000,17939846,Shanghai,China
+2000,17939856,Beijing,China
+2000,17939857,Beijing,China
+2000,17939858,Beijing,China
+2000,17939859,Beijing,China
+2000,17939860,Beijing,China
+2000,17939861,Beijing,China
+2000,17939862,Beijing,China
+2000,17939865,Binxian,China
+2000,17939866,Binxian,China
+2000,17939867,Binxian,China
+2000,17939868,Binxian,China
+2000,17939869,Binxian,China
+2000,17939870,Shenzhen,China
+2000,17939880,Beijing,China
+2000,17939881,Shenzhen,China
+2000,17939884,Beijing,China
+2000,17939885,Beijing,China
+2000,17939888,Changsha,China
+2000,17939891,Chongqing,China
+2000,17939894,Chengdu,China
+2000,17939895,Shenzhen,China
+2000,17939896,Shenzhen,China
+2000,17939897,Shenzhen,China
+2000,17939898,Shenzhen,China
+2000,17939899,Shenzhen,China
+2000,17939900,Beijing,China
+2000,17939901,Zhuhai,China
+2000,17939902,Zhuhai,China
+2000,17939906,Bremen,Germany
+2000,17939913,Dongtai,China
+2000,17939933,Chongqing,China
+2000,17939936,Nantong,China
+2000,17939937,Tianjin,China
+2000,17939947,Beijing,China
+2000,17939948,Ningbo,China
+2000,17939950,Shanghai,China
+2000,17939951,Shanghai,China
+2000,17939952,Nanning,China
+2000,17939961,Wuhan,China
+2000,17939962,Wuhan,China
+2000,17939963,Wuhan,China
+2000,17939964,Wuhan,China
+2000,17939974,Beijing,China
+2000,17939982,Hangzhou,China
+2000,17939983,Beijing,China
+2000,17939995,Beijing,China
+2000,17939997,Beijing,China
+2000,17939998,Beijing,China
+2000,17940005,Shanghai,China
+2000,17940011,Xi'an,China
+2000,17940022,Beijing,China
+2000,17940027,Dalian,China
+2000,17940028,Dalian,China
+2000,17940029,Dalian,China
+2000,17940032,Beijing,China
+2000,17940043,Qingdao,China
+2000,17940044,Qingdao,China
+2000,17940048,Shenyang,China
+2000,17940049,Shenyang,China
+2000,17940050,Shenyang,China
+2000,17940051,Shanghai,China
+2000,17940052,Shanghai,China
+2000,17940053,Shanghai,China
+2000,17940066,Shanghai,China
+2000,17940073,Shenzhen,China
+2000,17940074,Shenzhen,China
+2000,17940079,Beijing,China
+2000,17940080,Beijing,China
+2000,17940081,Beijing,China
+2000,17940084,Beijing,China
+2000,17940087,Beijing,China
+2000,17940090,Zhengzhou,China
+2000,17940092,Guangzhou,China
+2000,17940094,Beijing,China
+2000,17940097,Beijing,China
+2000,17940098,Beijing,China
+2000,17940111,Shenzhen,China
+2000,17940112,Shenzhen,China
+2000,17940116,Qingdao,China
+2000,17940120,Beijing,China
+2000,17940121,Beijing,China
+2000,17940122,Beijing,China
+2000,17940151,Shanghai,China
+2000,17940152,Shanghai,China
+2000,17940153,Shanghai,China
+2000,17940154,Shanghai,China
+2000,17940162,Shanghai,China
+2000,17940163,Shanghai,China
+2000,17940184,Longyan,China
+2000,17940185,Shanghai,China
+2000,17940188,Nanjing,China
+2000,17940189,Nanjing,China
+2000,17940190,Nanjing,China
+2000,17940191,Nanjing,China
+2000,17940192,Nanjing,China
+2000,17940193,Nanjing,China
+2000,17940194,Nanjing,China
+2000,17940195,Nanjing,China
+2000,17940206,Guangzhou,China
+2000,17940207,Guangzhou,China
+2000,17940209,Guangzhou,China
+2000,17940210,Guangzhou,China
+2000,17940216,Beijing,China
+2000,17940227,Beijing,China
+2000,17940234,Shenzhen,China
+2000,17940235,Shenzhen,China
+2000,17940236,Shenzhen,China
+2000,17940237,Shenzhen,China
+2000,17940240,Beijing,China
+2000,17940264,Qinhuangdao,China
+2000,17940269,Chengde,China
+2000,17940271,Shanghai,China
+2000,17940280,Jinzhou,China
+2000,17940302,Chengdu,China
+2000,17940303,Changchun,China
+2000,17940306,Lanzhou,China
+2000,17940310,Shanghai,China
+2000,17940312,Shanghai,China
+2000,17940314,Shanghai,China
+2000,17940315,Shanghai,China
+2000,17940331,Suzhou,China
+2000,17940337,Beijing,China
+2000,17940338,Beijing,China
+2000,17940339,Beijing,China
+2000,17940341,Beijing,China
+2000,17940342,Beijing,China
+2000,17940344,Beijing,China
+2000,17940346,Beijing,China
+2000,17940349,Changji,China
+2000,17940350,Changji,China
+2000,17940351,Changji,China
+2000,17940352,Changji,China
+2000,17940353,Changji,China
+2000,17940356,Nanchang,China
+2000,17940367,Beijing,China
+2000,17940368,Beijing,China
+2000,17940369,Beijing,China
+2000,17940370,Beijing,China
+2000,17940373,Mengzi,China
+2000,17940386,Kunming,China
+2000,17940387,Kunming,China
+2000,17940392,Beijing,China
+2000,17940393,Beijing,China
+2000,17940394,Beijing,China
+2000,17940401,Beijing,China
+2000,17940402,Beijing,China
+2000,17940403,Beijing,China
+2000,17940405,Dongguan,China
+2000,17940420,Dalian,China
+2000,17940421,Dalian,China
+2000,17940422,Dalian,China
+2000,17940423,Dalian,China
+2000,17940439,Hangzhou,China
+2000,17940440,Hangzhou,China
+2000,17940441,Hangzhou,China
+2000,17940456,Guangzhou,China
+2000,17940457,Guangzhou,China
+2000,17940463,Beijing,China
+2000,17940464,Beijing,China
+2000,17940465,Beijing,China
+2000,17940466,Beijing,China
+2000,17940467,Beijing,China
+2000,17940485,Beijing,China
+2000,17940486,Beijing,China
+2000,17940487,Beijing,China
+2000,17940488,Beijing,China
+2000,17940489,Beijing,China
+2000,17940492,Tianjin,China
+2000,17940493,Tianjin,China
+2000,17940501,Shanghai,China
+2000,17940502,Shanghai,China
+2000,17940503,Beijing,China
+2000,17940504,Beijing,China
+2000,17940505,Santa Clara,United States
+2000,17940506,Beijing,China
+2000,17940508,Nantong,China
+2000,17940509,Chengdu,China
+2000,17940514,Guangzhou,China
+2000,17940515,Guangzhou,China
+2000,17940516,Guangzhou,China
+2000,17940518,Shenzhen,China
+2000,17940519,Shenzhen,China
+2000,17940701,Tianjin,China
+2000,17940702,Tianjin,China
+2000,17943964,Shenzhen,China
+2000,17944303,Anyang,China
+2000,17946690,Beijing,China
+2000,17951083,Beijing,China
+2000,17954648,Shenzhen,China
+2000,17956501,Beijing,China
+2000,17976782,Guangzhou,China
+2000,19453770,Shanghai,China
+2000,19454444,Beijing,China
+2000,19454665,Shanghai,China
+2000,19456261,Shanghai,China
+2000,19457180,Shanghai,China
+2000,19459106,Shanghai,China
+2000,21054477,Bursa,Turkey
+2000,21054478,Rutesheim,Germany
+2000,21054925,Vaihingen an der Enz,Germany
+2000,21055744,Korntal-Münchingen,Germany
+2000,21055745,Campinas,Brazil
+2000,21055746,Stuttgart,Germany
+2000,21055810,Bursa,Turkey
+2000,21055811,Bursa,Turkey
+2000,23476685,Bursa,Turkey
+2000,24047986,Cursino,Brazil
+2000,24048673,Voerde (Niederrhein),Germany
+2000,24049426,Mumbai,India
+2000,24050112,Tiruvannamalai,India
+2000,24054375,Marburg,Germany
+2000,24058759,Shanghai,China
+2000,24069058,Kunming,China
+2000,24076415,Bombay,India
+2000,24540845,Suzhou,China
+2000,24575268,Bhavnagar,India
+2000,24580003,Shanghai,China
+2000,24581710,Beijing,China
+2000,24581711,Beijing,China
+2000,24584775,Beijing,China
+2000,24584776,Beijing,China
+2000,24584779,Beijing,China
+2000,24586718,Beijing,China
+2000,24586719,Beijing,China
+2000,24589303,Porto Alegre,Brazil
+2000,24590432,Beijing,China
+2000,25521298,Stellenbosch,South Africa
+2000,25555048,Hyderabad,India
+2000,25555049,Hyderabad,India
+2000,25583910,Shanghai,China
+2000,25583911,Schoten,Belgium
+2000,25585537,Kolkata,India
+2000,25586086,Shanghai,China
+2000,25592782,Shanghai,China
+2000,25592807,Santiago,Chile
+2000,26482343,Tampere,Finland
+2000,26491932,Tampere,Finland
+2000,26498927,Hatay Merkezi,Turkey
+2000,26498928,Tampere,Finland
+2000,26498929,Tampere,Finland
+2000,26503005,Guilin,China
+2000,26503007,Pertteli,Finland
+2000,26504177,Tocopilla,Chile
+2000,26504178,Tocopilla,Chile
+2000,26504179,Tocopilla,Chile
+2000,26504180,Tocopilla,Chile
+2000,26504181,Tocopilla,Chile
+2000,28936412,Thane,India
+2000,29562012,Stellenbosch,South Africa
+2000,29562013,Metsimaholo,South Africa
+2000,29562174,KwaDukuza,South Africa
+2000,29562425,Stellenbosch,South Africa
+2000,29562426,Lund,Sweden
+2000,29562503,Mylapore Tiruvallikk,India
+2000,29562622,City of Tshwane,South Africa
+2000,29563995,City of Johannesburg,South Africa
+2000,29564158,Canoas,Brazil
+2000,29564399,Beijing,China
+2000,29564400,Beijing,China
+2000,29564695,Distrito Federal,Mexico
+2000,29565291,City of Johannesburg,South Africa
+2000,29565842,Suzhou,China
+2000,29565925,Lorena,Brazil
+2000,29565926,Lorena,Brazil
+2000,29566154,Shanghai,China
+2000,29566182,Bangalore,India
+2000,29566236,Saltillo,Mexico
+2000,29566237,Saltillo,Mexico
+2000,29566238,Saltillo,Mexico
+2000,29566239,Saltillo,Mexico
+2000,29567918,Bangalore,India
+2000,29569341,Bhavnagar,India
+2000,29570315,Lucknow,India
+2000,29599963,Aurangabad,India
+2000,29600439,Aurangabad,India
+2000,29600441,Aurangabad,India
+2000,29600729,Bombay,India
+2000,29724042,Mumbai,India
+2000,29724076,Lucknow,India
+2000,29724077,Lucknow,India
+2000,29724111,Delhi,India
+2000,29724112,Delhi,India
+2000,29724113,Delhi,India
+2000,29724115,Delhi,India
+2000,29724116,Bangalore,India
+2000,29724141,Delhi,India
+2000,29724250,Vadodara,India
+2000,29724277,Vadodara,India
+2000,29724432,Mumbai,India
+2000,29724433,Aurangabad,India
+2000,30542219,Guadalajara,Mexico
+2000,30542221,Alameda,United States
+2000,32878359,Daejeon,South Korea
+2000,33002332,Goheung,South Korea
+2000,33003066,Ulsan,China
+2000,33018130,Seoul,South Korea
+2000,33035663,Daegu,South Korea
+2000,33047503,Ulsan,China
+2000,33091291,Busan,South Korea
+2000,33099714,Nonsan,South Korea
+2000,33110000,Hunchun,China
+2000,33483258,Atizapán de Zaragoza,Mexico
+2000,33483259,Distrito Federal,Mexico
+2000,33483290,Distrito Federal,Mexico
+2000,33483291,Distrito Federal,Mexico
+2000,33483292,Distrito Federal,Mexico
+2000,33483294,Distrito Federal,Mexico
+2000,33483295,Distrito Federal,Mexico
+2000,33483299,Naucalpan de Juárez,Mexico
+2000,33483300,Naucalpan de Juárez,Mexico
+2000,33483341,Distrito Federal,Mexico
+2000,33483351,Distrito Federal,Mexico
+2000,33483384,Tehuacán,Mexico
+2000,33483385,Tehuacán,Mexico
+2000,33483386,Zapotitlán,Mexico
+2000,33483411,Guadalajara,Mexico
+2000,33483412,Teuchitlán,Mexico
+2000,34899364,City of Tshwane,South Africa
+2000,35205973,Beijing,China
+2000,36668006,Denizli Merkez,Turkey
+2000,36668021,Istanbul,Turkey
+2000,36729947,Shenzhen,China
+2000,36984584,Changzhou,China
+2000,37000789,Beijing,China
+2000,37000790,Beijing,China
+2000,37001402,Matriz,Brazil
+2000,37001403,Matriz,Brazil
+2000,37001404,Ventura,United States
+2000,37001609,García,Mexico
+2000,37001610,García,Mexico
+2000,37001611,García,Mexico
+2000,37001612,Harris,United States
+2000,37001613,Sidney,Canada
+2000,37031746,Nanjing,China
+2000,37043655,Beijing,China
+2000,37063669,Shanghai,China
+2000,37063670,Shanghai,China
+2000,37064186,Alameda,United States
+2000,37064187,Zhuhai,China
+2000,38280642,Jardim Paulista,Brazil
+2000,39944709,Ekurhuleni,South Africa
+2000,44770972,Copacabana,Brazil
+2000,44771824,Dadri,India
+2000,44771825,Dadri,India
+2000,44771826,Dadri,India
+2000,44771827,Dadri,India
+2000,44771828,Dadri,India
+2000,44771829,Dadri,India
+2000,44772170,Lhasa,China
+2000,44774766,Bala,Turkey
+2000,44774818,Mumbai,India
+2000,44774819,Mumbai,India
+2000,44774820,Jalna,India
+2000,46949984,Changsha,China
+2000,46952637,Yichun,China
+2000,47014414,Perambur Purasavakam,India
+2000,47032058,Perambur Purasavakam,India
+2000,47138788,Perambur Purasavakam,India
+2000,47492028,San Nicolás de los Garza,Mexico
+2000,48091884,Calhoun,United States
+2000,48128765,Ingham,United States
+2000,49098444,Barra da Tijuca,Brazil
+2000,49104695,Joinville,Brazil
+2000,49120929,Duyun,China
+2000,49123480,Shanghai,China
+2000,49133953,Beijing,China
+2000,49140858,Shenzhen,China
+2000,49170205,Duyun,China
+2000,49286522,Shenzhen,China
+2000,49287592,Shanghai,China
+2000,49301767,Duyun,China
+2000,51698654,Centro-Sul,Brazil
+2000,51699059,São José dos Campos,Brazil
+2000,51769022,Estação,Brazil
+2000,51800775,Estação,Brazil
+2000,51814674,Osório,Brazil
+2000,51833893,Joinville,Brazil
+2000,51840591,São José dos Campos,Brazil
+2000,51843296,Butanta,Brazil
+2000,51902601,Pampulha,Brazil
+2000,51903163,Consolação,Brazil
+2000,51914044,Liberdade,Brazil
+2000,51957153,São José dos Campos,Brazil
+2000,52066911,Piracicaba,Brazil
+2000,52218537,Campinas,Brazil
+2000,52801407,Lagoa,Brazil
+2000,52883803,Centro-Sul,Brazil
+2000,52884277,Centro-Sul,Brazil
+2000,52904600,Franca,Brazil
+2000,52971546,Matriz,Brazil
+2000,53025516,Joinville,Brazil
+2000,53101516,Centro-Sul,Brazil
+2000,53296970,Oeste,Brazil

@@ -1,0 +1,288 @@
+city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight,period
+Alachua,US,United States,Ambad,IN,India,9,1989-1991
+Alachua,US,United States,Beijing,CN,China,1,1989-1991
+Alachua,US,United States,Broward,US,United States,1,1989-1991
+Alachua,US,United States,Gila,US,United States,3,1989-1991
+Alachua,US,United States,Hillsborough,US,United States,6,1989-1991
+Alachua,US,United States,Los Angeles,US,United States,12,1989-1991
+Alachua,US,United States,Middlesex,US,United States,15,1989-1991
+Alachua,US,United States,Saint Louis,US,United States,9,1989-1991
+Alachua,US,United States,San Diego,US,United States,9,1989-1991
+Alachua,US,United States,Santa Barbara,US,United States,3,1989-1991
+Alachua,US,United States,Sheridan,US,United States,3,1989-1991
+Alachua,US,United States,Thane,IN,India,6,1989-1991
+Alameda,US,United States,Contra Costa,US,United States,1,1989-1991
+Alameda,US,United States,Dane,US,United States,2,1989-1991
+Alameda,US,United States,Tai'an,CN,China,1,1989-1991
+Alling,DE,Germany,Gauting,DE,Germany,1,1989-1991
+Alling,DE,Germany,Mazatlán,MX,Mexico,1,1989-1991
+Alling,DE,Germany,München,DE,Germany,1,1989-1991
+Alling,DE,Germany,New York,US,United States,1,1989-1991
+Ambad,IN,India,Gila,US,United States,1,1989-1991
+Ambad,IN,India,Hillsborough,US,United States,2,1989-1991
+Ambad,IN,India,Los Angeles,US,United States,2,1989-1991
+Ambad,IN,India,Middlesex,US,United States,3,1989-1991
+Ambad,IN,India,Saint Louis,US,United States,1,1989-1991
+Ambad,IN,India,San Diego,US,United States,1,1989-1991
+Ambad,IN,India,Santa Barbara,US,United States,1,1989-1991
+Ambad,IN,India,Sheridan,US,United States,1,1989-1991
+Ankara,TR,Turkey,Istanbul,TR,Turkey,8,1989-1991
+Atizapán de Zaragoza,MX,Mexico,Tlalnepantla,MX,Mexico,1,1989-1991
+Bad Langensalza,DE,Germany,Bad Saarow,DE,Germany,1,1989-1991
+Bad Langensalza,DE,Germany,Bangalore,IN,India,1,1989-1991
+Bad Langensalza,DE,Germany,Berlin,DE,Germany,2,1989-1991
+Bad Langensalza,DE,Germany,Greifswald,DE,Germany,1,1989-1991
+Bad Saarow,DE,Germany,Bangalore,IN,India,1,1989-1991
+Bad Saarow,DE,Germany,Berlin,DE,Germany,2,1989-1991
+Bad Saarow,DE,Germany,Greifswald,DE,Germany,1,1989-1991
+Bangalore,IN,India,Berlin,DE,Germany,2,1989-1991
+Bangalore,IN,India,Greifswald,DE,Germany,1,1989-1991
+Bangalore,IN,India,Perambur Purasavakam,IN,India,3,1989-1991
+Barao de Geraldo,BR,Brazil,Birigui,BR,Brazil,1,1989-1991
+Beijing,CN,China,Broward,US,United States,1,1989-1991
+Beijing,CN,China,Burlington,US,United States,2,1989-1991
+Beijing,CN,China,Camden,US,United States,1,1989-1991
+Beijing,CN,China,Dakota,US,United States,1,1989-1991
+Beijing,CN,China,Douglas,US,United States,1,1989-1991
+Beijing,CN,China,Epalinges,CH,Switzerland,1,1989-1991
+Beijing,CN,China,Hennepin,US,United States,2,1989-1991
+Beijing,CN,China,Montgomery,US,United States,4,1989-1991
+Beijing,CN,China,New Haven,US,United States,1,1989-1991
+Beijing,CN,China,Oakland,US,United States,1,1989-1991
+Beijing,CN,China,Prince George's,US,United States,1,1989-1991
+Beijing,CN,China,Sydney,AU,Australia,1,1989-1991
+Bergen,US,United States,Fort Tondiarpet,IN,India,1,1989-1991
+Berlin,DE,Germany,City of Cape Town,ZA,South Africa,1,1989-1991
+Berlin,DE,Germany,City of Tshwane,ZA,South Africa,3,1989-1991
+Berlin,DE,Germany,Cuernavaca,MX,Mexico,2,1989-1991
+Berlin,DE,Germany,Greifswald,DE,Germany,2,1989-1991
+Berlin,DE,Germany,Quedlinburg,DE,Germany,1,1989-1991
+Bhiwandi,IN,India,Bombay,IN,India,1,1989-1991
+Bhiwandi,IN,India,Mumbai,IN,India,2,1989-1991
+Bombay,IN,India,Eschborn,DE,Germany,1,1989-1991
+Bombay,IN,India,Frankfurt am Main,DE,Germany,2,1989-1991
+Bombay,IN,India,Hofheim am Taunus,DE,Germany,1,1989-1991
+Bombay,IN,India,Holzappel,DE,Germany,1,1989-1991
+Bombay,IN,India,Kriftel,DE,Germany,1,1989-1991
+Bombay,IN,India,Mumbai,IN,India,8,1989-1991
+Bombay,IN,India,Westheide,DE,Germany,1,1989-1991
+Bonfim Paulista,BR,Brazil,London,GB,United Kingdom,1,1989-1991
+Bonfim Paulista,BR,Brazil,Saint Albans,GB,United Kingdom,1,1989-1991
+Brazilia,BR,Brazil,Brussel,BE,Belgium,1,1989-1991
+Brazilia,BR,Brazil,Harelbeke,BE,Belgium,1,1989-1991
+Brazilia,BR,Brazil,Lago Norte,BR,Brazil,1,1989-1991
+Brazilia,BR,Brazil,Los Angeles,US,United States,1,1989-1991
+Brazilia,BR,Brazil,Zedelgem,BE,Belgium,1,1989-1991
+Bronx,US,United States,Cuernavaca,MX,Mexico,1,1989-1991
+Brussel,BE,Belgium,Destelbergen,BE,Belgium,2,1989-1991
+Brussel,BE,Belgium,Gent,BE,Belgium,7,1989-1991
+Brussel,BE,Belgium,Harelbeke,BE,Belgium,1,1989-1991
+Brussel,BE,Belgium,Iguala de la Independencia,MX,Mexico,2,1989-1991
+Brussel,BE,Belgium,Lago Norte,BR,Brazil,1,1989-1991
+Brussel,BE,Belgium,Lagoa,BR,Brazil,1,1989-1991
+Brussel,BE,Belgium,Los Angeles,US,United States,1,1989-1991
+Brussel,BE,Belgium,Zedelgem,BE,Belgium,1,1989-1991
+Brussel,BE,Belgium,Zemst,BE,Belgium,2,1989-1991
+Burlington,US,United States,Camden,US,United States,2,1989-1991
+Burlington,US,United States,Oakland,US,United States,2,1989-1991
+Burlington,US,United States,Prince George's,US,United States,2,1989-1991
+Camden,US,United States,Oakland,US,United States,1,1989-1991
+Camden,US,United States,Prince George's,US,United States,1,1989-1991
+Centro,BR,Brazil,Paris,FR,France,4,1989-1991
+Chatham-Kent,CA,Canada,Conecuh,US,United States,1,1989-1991
+Chatham-Kent,CA,Canada,Guelph,CA,Canada,1,1989-1991
+Chatham-Kent,CA,Canada,Kings,US,United States,1,1989-1991
+Chatham-Kent,CA,Canada,Los Angeles,US,United States,1,1989-1991
+Chatham-Kent,CA,Canada,Mississauga,CA,Canada,1,1989-1991
+Chatham-Kent,CA,Canada,Nkonkobe,ZA,South Africa,1,1989-1991
+Chester,US,United States,Montgomery,US,United States,1,1989-1991
+Chester,US,United States,Pen,IN,India,1,1989-1991
+City of Cape Town,ZA,South Africa,Quedlinburg,DE,Germany,1,1989-1991
+City of Johannesburg,ZA,South Africa,Verviers,BE,Belgium,1,1989-1991
+Conecuh,US,United States,Guelph,CA,Canada,1,1989-1991
+Conecuh,US,United States,Kings,US,United States,1,1989-1991
+Conecuh,US,United States,Los Angeles,US,United States,1,1989-1991
+Conecuh,US,United States,Mississauga,CA,Canada,1,1989-1991
+Conecuh,US,United States,Nkonkobe,ZA,South Africa,1,1989-1991
+Contra Costa,US,United States,Dane,US,United States,2,1989-1991
+Contra Costa,US,United States,Tai'an,CN,China,1,1989-1991
+Cuauhtémoc,MX,Mexico,Davidson,US,United States,1,1989-1991
+Cuauhtémoc,MX,Mexico,Tijuana,MX,Mexico,1,1989-1991
+Cuernavaca,MX,Mexico,Distrito Federal,MX,Mexico,1,1989-1991
+Cuernavaca,MX,Mexico,Johnson,US,United States,1,1989-1991
+Cuernavaca,MX,Mexico,Monterrey,MX,Mexico,1,1989-1991
+Cuernavaca,MX,Mexico,New York,US,United States,1,1989-1991
+Dallas,US,United States,Hyderabad,IN,India,4,1989-1991
+Dallas,US,United States,Travis,US,United States,8,1989-1991
+Dane,US,United States,Tai'an,CN,China,2,1989-1991
+Darmstadt,DE,Germany,Eschborn,DE,Germany,1,1989-1991
+Darmstadt,DE,Germany,Frankfurt am Main,DE,Germany,1,1989-1991
+Darmstadt,DE,Germany,Hattersheim am Main,DE,Germany,1,1989-1991
+Darmstadt,DE,Germany,Hofheim am Taunus,DE,Germany,1,1989-1991
+Darmstadt,DE,Germany,Holzappel,DE,Germany,1,1989-1991
+Darmstadt,DE,Germany,Mumbai,IN,India,1,1989-1991
+Davidson,US,United States,Tijuana,MX,Mexico,1,1989-1991
+Destelbergen,BE,Belgium,Gent,BE,Belgium,2,1989-1991
+Destelbergen,BE,Belgium,Iguala de la Independencia,MX,Mexico,1,1989-1991
+Destelbergen,BE,Belgium,Zemst,BE,Belgium,1,1989-1991
+Distrito Federal,MX,Mexico,Ikeda,JP,Japan,1,1989-1991
+Distrito Federal,MX,Mexico,Kyoto,JP,Japan,1,1989-1991
+Distrito Federal,MX,Mexico,Madrid,ES,Spain,1,1989-1991
+Distrito Federal,MX,Mexico,Monterrey,MX,Mexico,1,1989-1991
+Distrito Federal,MX,Mexico,Naucalpan de Juárez,MX,Mexico,1,1989-1991
+Distrito Federal,MX,Mexico,Rpa 3,BR,Brazil,1,1989-1991
+Distrito Federal,MX,Mexico,Suita,JP,Japan,1,1989-1991
+Dongying,CN,China,Honjō,JP,Japan,2,1989-1991
+Dongying,CN,China,Tokushima,JP,Japan,2,1989-1991
+Dongying,CN,China,Tokyo,JP,Japan,1,1989-1991
+Dongying,CN,China,Zhuhai,CN,China,1,1989-1991
+Douglas,US,United States,Epalinges,CH,Switzerland,1,1989-1991
+Douglas,US,United States,Montgomery,US,United States,4,1989-1991
+Douglas,US,United States,New Haven,US,United States,1,1989-1991
+Douglas,US,United States,Sydney,AU,Australia,1,1989-1991
+Epalinges,CH,Switzerland,Montgomery,US,United States,4,1989-1991
+Epalinges,CH,Switzerland,New Haven,US,United States,1,1989-1991
+Epalinges,CH,Switzerland,Sydney,AU,Australia,1,1989-1991
+Eschborn,DE,Germany,Frankfurt am Main,DE,Germany,3,1989-1991
+Eschborn,DE,Germany,Hattersheim am Main,DE,Germany,1,1989-1991
+Eschborn,DE,Germany,Hofheim am Taunus,DE,Germany,2,1989-1991
+Eschborn,DE,Germany,Holzappel,DE,Germany,2,1989-1991
+Eschborn,DE,Germany,Kriftel,DE,Germany,1,1989-1991
+Eschborn,DE,Germany,Mumbai,IN,India,1,1989-1991
+Eschborn,DE,Germany,Westheide,DE,Germany,1,1989-1991
+Eschwege,DE,Germany,Ethekwini,ZA,South Africa,1,1989-1991
+Essex,US,United States,Santiago,CL,Chile,1,1989-1991
+Ethekwini,ZA,South Africa,Weidenbach,DE,Germany,2,1989-1991
+Frankfurt am Main,DE,Germany,Hattersheim am Main,DE,Germany,1,1989-1991
+Frankfurt am Main,DE,Germany,Hofheim am Taunus,DE,Germany,3,1989-1991
+Frankfurt am Main,DE,Germany,Holzappel,DE,Germany,3,1989-1991
+Frankfurt am Main,DE,Germany,Kriftel,DE,Germany,2,1989-1991
+Frankfurt am Main,DE,Germany,Mumbai,IN,India,1,1989-1991
+Frankfurt am Main,DE,Germany,Westheide,DE,Germany,2,1989-1991
+Furesø,DK,Denmark,Gentofte,DK,Denmark,2,1989-1991
+Furesø,DK,Denmark,Matriz,BR,Brazil,2,1989-1991
+Furesø,DK,Denmark,Sefton,GB,United Kingdom,1,1989-1991
+Galveston,US,United States,Se,BR,Brazil,2,1989-1991
+Gauting,DE,Germany,Mazatlán,MX,Mexico,1,1989-1991
+Gauting,DE,Germany,München,DE,Germany,1,1989-1991
+Gauting,DE,Germany,New York,US,United States,1,1989-1991
+Gent,BE,Belgium,Iguala de la Independencia,MX,Mexico,2,1989-1991
+Gent,BE,Belgium,Lagoa,BR,Brazil,3,1989-1991
+Gent,BE,Belgium,Zemst,BE,Belgium,2,1989-1991
+Gentofte,DK,Denmark,Matriz,BR,Brazil,4,1989-1991
+Gentofte,DK,Denmark,Sefton,GB,United Kingdom,2,1989-1991
+Gila,US,United States,Hillsborough,US,United States,1,1989-1991
+Gila,US,United States,Middlesex,US,United States,1,1989-1991
+Gila,US,United States,San Diego,US,United States,1,1989-1991
+Guelph,CA,Canada,Kings,US,United States,1,1989-1991
+Guelph,CA,Canada,Los Angeles,US,United States,1,1989-1991
+Guelph,CA,Canada,Mississauga,CA,Canada,1,1989-1991
+Guelph,CA,Canada,Nkonkobe,ZA,South Africa,1,1989-1991
+Guilin,CN,China,Ingham,US,United States,2,1989-1991
+Gujō,JP,Japan,Kitamoto,JP,Japan,1,1989-1991
+Gujō,JP,Japan,Nagaoka,JP,Japan,1,1989-1991
+Gujō,JP,Japan,Saitama,JP,Japan,1,1989-1991
+Gujō,JP,Japan,Shizuoka,JP,Japan,1,1989-1991
+Gujō,JP,Japan,Zhoukou,CN,China,5,1989-1991
+Harelbeke,BE,Belgium,Lago Norte,BR,Brazil,1,1989-1991
+Harelbeke,BE,Belgium,Los Angeles,US,United States,1,1989-1991
+Harelbeke,BE,Belgium,Zedelgem,BE,Belgium,1,1989-1991
+Hattersheim am Main,DE,Germany,Hofheim am Taunus,DE,Germany,1,1989-1991
+Hattersheim am Main,DE,Germany,Holzappel,DE,Germany,1,1989-1991
+Hattersheim am Main,DE,Germany,Mumbai,IN,India,1,1989-1991
+Hillsborough,US,United States,Los Angeles,US,United States,1,1989-1991
+Hillsborough,US,United States,Middlesex,US,United States,2,1989-1991
+Hillsborough,US,United States,San Diego,US,United States,1,1989-1991
+Hillsborough,US,United States,Santa Barbara,US,United States,1,1989-1991
+Hingoli,IN,India,Sollentuna,SE,Sweden,1,1989-1991
+Hofheim am Taunus,DE,Germany,Holzappel,DE,Germany,2,1989-1991
+Hofheim am Taunus,DE,Germany,Kriftel,DE,Germany,1,1989-1991
+Hofheim am Taunus,DE,Germany,Mumbai,IN,India,1,1989-1991
+Hofheim am Taunus,DE,Germany,Westheide,DE,Germany,1,1989-1991
+Holzappel,DE,Germany,Kriftel,DE,Germany,1,1989-1991
+Holzappel,DE,Germany,Mumbai,IN,India,1,1989-1991
+Holzappel,DE,Germany,Westheide,DE,Germany,1,1989-1991
+Honjō,JP,Japan,Tokushima,JP,Japan,4,1989-1991
+Honjō,JP,Japan,Tokyo,JP,Japan,2,1989-1991
+Honjō,JP,Japan,Zhuhai,CN,China,2,1989-1991
+Hyderabad,IN,India,Travis,US,United States,4,1989-1991
+Idstein,DE,Germany,Königstein,DE,Germany,1,1989-1991
+Idstein,DE,Germany,Mumbai,IN,India,5,1989-1991
+Iguala de la Independencia,MX,Mexico,Zemst,BE,Belgium,1,1989-1991
+Ikeda,JP,Japan,Kyoto,JP,Japan,1,1989-1991
+Ikeda,JP,Japan,Suita,JP,Japan,1,1989-1991
+Ilha do Governador,BR,Brazil,Jagarepagua,BR,Brazil,1,1989-1991
+Ilha do Governador,BR,Brazil,Lagoa,BR,Brazil,1,1989-1991
+Istanbul,TR,Turkey,London,GB,United Kingdom,2,1989-1991
+Jagarepagua,BR,Brazil,Lagoa,BR,Brazil,1,1989-1991
+King,US,United States,Mumbai,IN,India,1,1989-1991
+Kings,US,United States,Los Angeles,US,United States,1,1989-1991
+Kings,US,United States,Mississauga,CA,Canada,1,1989-1991
+Kings,US,United States,Nkonkobe,ZA,South Africa,1,1989-1991
+Kitamoto,JP,Japan,Nagaoka,JP,Japan,1,1989-1991
+Kitamoto,JP,Japan,Saitama,JP,Japan,1,1989-1991
+Kitamoto,JP,Japan,Shizuoka,JP,Japan,1,1989-1991
+Kitamoto,JP,Japan,Zhoukou,CN,China,5,1989-1991
+Kriftel,DE,Germany,Westheide,DE,Germany,1,1989-1991
+Kyoto,JP,Japan,Suita,JP,Japan,1,1989-1991
+Königstein,DE,Germany,Mumbai,IN,India,10,1989-1991
+Lafayette,US,United States,New London,US,United States,1,1989-1991
+Lafayette,US,United States,Thane,IN,India,1,1989-1991
+Lago Norte,BR,Brazil,Los Angeles,US,United States,1,1989-1991
+Lago Norte,BR,Brazil,Zedelgem,BE,Belgium,1,1989-1991
+Lagoa,BR,Brazil,München,DE,Germany,1,1989-1991
+Lagoa,BR,Brazil,São João d'Aliança,BR,Brazil,1,1989-1991
+Lake,US,United States,Nkonkobe,ZA,South Africa,1,1989-1991
+Lake,US,United States,Oakland,US,United States,1,1989-1991
+Lake,US,United States,Whatcom,US,United States,1,1989-1991
+London,GB,United Kingdom,Saint Albans,GB,United Kingdom,1,1989-1991
+Los Angeles,US,United States,Middlesex,US,United States,4,1989-1991
+Los Angeles,US,United States,Mississauga,CA,Canada,1,1989-1991
+Los Angeles,US,United States,Nkonkobe,ZA,South Africa,1,1989-1991
+Los Angeles,US,United States,Saint Louis,US,United States,3,1989-1991
+Los Angeles,US,United States,San Diego,US,United States,2,1989-1991
+Los Angeles,US,United States,Santa Barbara,US,United States,1,1989-1991
+Los Angeles,US,United States,Sheridan,US,United States,1,1989-1991
+Los Angeles,US,United States,Thane,IN,India,2,1989-1991
+Los Angeles,US,United States,Zedelgem,BE,Belgium,1,1989-1991
+Magny-les-Hameaux,FR,France,Saint-Martin-d'Uriage,FR,France,2,1989-1991
+Magny-les-Hameaux,FR,France,São Carlos,BR,Brazil,1,1989-1991
+Matriz,BR,Brazil,Sefton,GB,United Kingdom,2,1989-1991
+Mazatlán,MX,Mexico,München,DE,Germany,1,1989-1991
+Mazatlán,MX,Mexico,New York,US,United States,1,1989-1991
+Middlesex,US,United States,Saint Louis,US,United States,3,1989-1991
+Middlesex,US,United States,San Diego,US,United States,3,1989-1991
+Middlesex,US,United States,Santa Barbara,US,United States,1,1989-1991
+Middlesex,US,United States,Sheridan,US,United States,1,1989-1991
+Middlesex,US,United States,Thane,IN,India,2,1989-1991
+Mississauga,CA,Canada,Nkonkobe,ZA,South Africa,1,1989-1991
+Montgomery,US,United States,New Haven,US,United States,4,1989-1991
+Montgomery,US,United States,Pen,IN,India,1,1989-1991
+Montgomery,US,United States,Sydney,AU,Australia,4,1989-1991
+München,DE,Germany,New York,US,United States,1,1989-1991
+München,DE,Germany,São João d'Aliança,BR,Brazil,1,1989-1991
+Nagaoka,JP,Japan,Saitama,JP,Japan,1,1989-1991
+Nagaoka,JP,Japan,Shizuoka,JP,Japan,1,1989-1991
+Nagaoka,JP,Japan,Zhoukou,CN,China,5,1989-1991
+New Haven,US,United States,Sydney,AU,Australia,1,1989-1991
+New London,US,United States,Thane,IN,India,1,1989-1991
+Nkonkobe,ZA,South Africa,Oakland,US,United States,1,1989-1991
+Nkonkobe,ZA,South Africa,Whatcom,US,United States,1,1989-1991
+Oakland,US,United States,Prince George's,US,United States,1,1989-1991
+Oakland,US,United States,Whatcom,US,United States,1,1989-1991
+Puente Alto,CL,Chile,Santiago,CL,Chile,2,1989-1991
+Puente Alto,CL,Chile,Westchester,US,United States,2,1989-1991
+Ra 01,BR,Brazil,Ra 04,BR,Brazil,4,1989-1991
+Saint Louis,US,United States,San Diego,US,United States,2,1989-1991
+Saint Louis,US,United States,Sheridan,US,United States,1,1989-1991
+Saint Louis,US,United States,Thane,IN,India,2,1989-1991
+Saint-Martin-d'Uriage,FR,France,São Carlos,BR,Brazil,4,1989-1991
+Saitama,JP,Japan,Shizuoka,JP,Japan,1,1989-1991
+Saitama,JP,Japan,Zhoukou,CN,China,5,1989-1991
+San Diego,US,United States,Thane,IN,India,2,1989-1991
+Santiago,CL,Chile,Westchester,US,United States,2,1989-1991
+Se,BR,Brazil,São José dos Campos,BR,Brazil,1,1989-1991
+Shizuoka,JP,Japan,Zhoukou,CN,China,5,1989-1991
+Tokushima,JP,Japan,Tokyo,JP,Japan,2,1989-1991
+Tokushima,JP,Japan,Zhuhai,CN,China,2,1989-1991
+Tokyo,JP,Japan,Zhuhai,CN,China,1,1989-1991

@@ -1,0 +1,91 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1997,Alameda,US,United States,Beijing,CN,China,2
+1997,Alameda,US,United States,Contra Costa,US,United States,5
+1997,Alameda,US,United States,Distrito Federal,MX,Mexico,4
+1997,Alameda,US,United States,Marin,US,United States,4
+1997,Alameda,US,United States,Montgomery,US,United States,4
+1997,Alameda,US,United States,Mumbai,IN,India,2
+1997,Alameda,US,United States,Nanded,IN,India,2
+1997,Alameda,US,United States,Raipur,IN,India,2
+1997,Alameda,US,United States,Santa Clara,US,United States,6
+1997,Anoka,US,United States,Bangalore,IN,India,4
+1997,Anoka,US,United States,Ramsey,US,United States,6
+1997,Arluno,IT,Italy,Milano,IT,Italy,1
+1997,Arluno,IT,Italy,Tirthalli,IN,India,1
+1997,Arluno,IT,Italy,Viadana,IT,Italy,1
+1997,Bangalore,IN,India,Dallas,US,United States,3
+1997,Bangalore,IN,India,DeKalb,US,United States,1
+1997,Bangalore,IN,India,Dutchess,US,United States,6
+1997,Bangalore,IN,India,Gwinnett,US,United States,1
+1997,Bangalore,IN,India,Larimer,US,United States,1
+1997,Bangalore,IN,India,Nagano,JP,Japan,4
+1997,Bangalore,IN,India,Ramsey,US,United States,6
+1997,Bangalore,IN,India,Santa Clara,US,United States,7
+1997,Bangalore,IN,India,Tippecanoe,US,United States,1
+1997,Bangalore,IN,India,Westchester,US,United States,4
+1997,Beijing,CN,China,Contra Costa,US,United States,5
+1997,Beijing,CN,China,Dupage,US,United States,1
+1997,Beijing,CN,China,Lake,US,United States,1
+1997,Beijing,CN,China,San Diego,US,United States,1
+1997,Beijing,CN,China,Travis,US,United States,5
+1997,Bovenden,DE,Germany,City of Tshwane,ZA,South Africa,1
+1997,Bovenden,DE,Germany,Friedland,DE,Germany,1
+1997,Bovenden,DE,Germany,Norfolk,US,United States,1
+1997,Campinas,BR,Brazil,Palm Beach,US,United States,2
+1997,City of Tshwane,ZA,South Africa,Ekurhuleni,ZA,South Africa,1
+1997,City of Tshwane,ZA,South Africa,Friedland,DE,Germany,1
+1997,City of Tshwane,ZA,South Africa,Hampshire,US,United States,1
+1997,City of Tshwane,ZA,South Africa,Merrimack,US,United States,1
+1997,City of Tshwane,ZA,South Africa,Norfolk,US,United States,1
+1997,Collin,US,United States,Dallas,US,United States,2
+1997,Collin,US,United States,Fort Tondiarpet,IN,India,1
+1997,Collin,US,United States,Monterrey,MX,Mexico,1
+1997,Dallas,US,United States,Fort Tondiarpet,IN,India,1
+1997,Dallas,US,United States,Monterrey,MX,Mexico,1
+1997,DeKalb,US,United States,Gwinnett,US,United States,1
+1997,Distrito Federal,MX,Mexico,Marin,US,United States,1
+1997,Distrito Federal,MX,Mexico,Montgomery,US,United States,1
+1997,Distrito Federal,MX,Mexico,Santa Clara,US,United States,1
+1997,Dupage,US,United States,Lake,US,United States,1
+1997,Dupage,US,United States,San Diego,US,United States,1
+1997,Dutchess,US,United States,Westchester,US,United States,8
+1997,El Paso,US,United States,Rosales,MX,Mexico,2
+1997,Franklin,US,United States,Fremont,US,United States,1
+1997,Franklin,US,United States,Harris,US,United States,1
+1997,Franklin,US,United States,Mumbai,IN,India,2
+1997,Franklin,US,United States,Union,US,United States,1
+1997,Fremont,US,United States,Harris,US,United States,1
+1997,Fremont,US,United States,Mumbai,IN,India,2
+1997,Fremont,US,United States,Union,US,United States,1
+1997,Friedland,DE,Germany,Norfolk,US,United States,1
+1997,Hampshire,US,United States,Merrimack,US,United States,1
+1997,Harris,US,United States,Mumbai,IN,India,2
+1997,Harris,US,United States,Union,US,United States,1
+1997,Hingoli,IN,India,Huddinge,SE,Sweden,2
+1997,Hingoli,IN,India,Hässleholm,SE,Sweden,2
+1997,Huddinge,SE,Sweden,Hässleholm,SE,Sweden,1
+1997,Lake,US,United States,San Diego,US,United States,1
+1997,Larimer,US,United States,Tippecanoe,US,United States,1
+1997,Marin,US,United States,Montgomery,US,United States,1
+1997,Marin,US,United States,Santa Clara,US,United States,1
+1997,Milano,IT,Italy,Tirthalli,IN,India,1
+1997,Milano,IT,Italy,Viadana,IT,Italy,1
+1997,Monroe,US,United States,Montgomery,US,United States,1
+1997,Monroe,US,United States,Shanghai,CN,China,1
+1997,Montgomery,US,United States,Santa Clara,US,United States,1
+1997,Montgomery,US,United States,Shanghai,CN,China,1
+1997,Mumbai,IN,India,Nanded,IN,India,2
+1997,Mumbai,IN,India,New York,US,United States,1
+1997,Mumbai,IN,India,Port Phillip,AU,Australia,2
+1997,Mumbai,IN,India,Raipur,IN,India,2
+1997,Mumbai,IN,India,Santa Clara,US,United States,3
+1997,Mumbai,IN,India,Union,US,United States,5
+1997,Nanded,IN,India,Raipur,IN,India,2
+1997,Nanded,IN,India,Santa Clara,US,United States,2
+1997,New York,US,United States,Union,US,United States,1
+1997,Nkonkobe,ZA,South Africa,Wuhan,CN,China,1
+1997,Panaji,IN,India,Santa Clara,US,United States,1
+1997,Port Phillip,AU,Australia,Union,US,United States,2
+1997,Raipur,IN,India,Santa Clara,US,United States,2
+1997,Rajpura,IN,India,Uppsala,SE,Sweden,1
+1997,Tirthalli,IN,India,Viadana,IT,Italy,1

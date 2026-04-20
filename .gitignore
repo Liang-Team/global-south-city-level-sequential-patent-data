@@ -1,0 +1,69 @@
+# Raw data files are too large, do not commit to repository
+data/00_data_sources/
+
+# Large files exceeding GitHub's 100MB limit, do not commit
+# Note: Pre-commit hook will automatically detect and ignore files > 100MB
+data/01_intermediate/01_filtering_and_cleaning/general/geoc_inv_person_global_south.csv
+data/01_intermediate/01_filtering_and_cleaning/general/geoc_inv_person_global_south_with_cpc.csv
+data/01_intermediate/01_filtering_and_cleaning/general/geoc_inv_person_global_south_with_domain_tags.csv
+data/01_intermediate/01_filtering_and_cleaning/domain/*/cleaned_domain_data_*_global_south.csv
+data/01_intermediate/02_construction/network/general/*geoc_inv_person_global_south_patents_all_inventors*.csv
+
+# macOS
+.DS_Store
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+.eggs/
+.env
+.venv/
+venv/
+# LaTeX intermediate files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.lof
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.thm
+*.toc
+*.synctex(busy)
+*.nav
+*.snm
+*.vrb
+*.figlist
+*.makefile
+*.figlist
+*.fls
+*.fdb_latexmk
+
+# LaTeX style files (if generated)
+*.sty
+*.cls
+*.bbx
+*.cbx
+
+# LaTeX PDF output (compiled PDFs, but keep reference PDFs in related_literature/)
+writing/*.pdf
+!writing/related_literature/*.pdf
+# Auto-added: File larger than 100MB
+data/00_data_sources/cpc_all.txt
+# Auto-added: File larger than 100MB
+data/00_data_sources/geoc_inv_person.txt
+# Auto-added: File larger than 100MB
+data/00_data_sources/tech_all.txt
+# Auto-added: File larger than 100MB
+data/01_intermediate/01_filtering_and_cleaning/general/geoc_inv_person_global_south.csv
+# Auto-added: File larger than 100MB
+data/01_intermediate/02_construction/network/general/degree_01_global_south_cities_and_collaborators__geoc_inv_person_global_south_patents_all_inventors.csv
+# Auto-added: File larger than 100MB
+data/01_intermediate/01_filtering_and_cleaning/general/geoc_inv_person_global_south_with_domain_tags_cpc_plus_ipc.csv

@@ -1,0 +1,38 @@
+city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight,period
+Alameda,US,United States,Distrito Federal,MX,Mexico,8,1989-1991
+Alameda,US,United States,Jalpan de Serra,MX,Mexico,2,1989-1991
+Alameda,US,United States,Marin,US,United States,2,1989-1991
+Alameda,US,United States,Santa Clara,US,United States,5,1989-1991
+Alipur,IN,India,Bernalillo,US,United States,1,1989-1991
+Alipur,IN,India,Middlesex,US,United States,2,1989-1991
+Anyang,CN,China,Jinhae,KR,South Korea,3,1989-1991
+Artur Nogueira,BR,Brazil,Tuttlingen,DE,Germany,1,1989-1991
+Artur Nogueira,BR,Brazil,Wurmlingen,DE,Germany,1,1989-1991
+Bangalore,IN,India,Collin,US,United States,1,1989-1991
+Bangalore,IN,India,Cumberland,US,United States,1,1989-1991
+Bangalore,IN,India,Dauphin,US,United States,5,1989-1991
+Bangalore,IN,India,Placer,US,United States,1,1989-1991
+Barra da Tijuca,BR,Brazil,Copacabana,BR,Brazil,2,1989-1991
+Barra da Tijuca,BR,Brazil,Lagoa,BR,Brazil,2,1989-1991
+Barra da Tijuca,BR,Brazil,Vila Isabel,BR,Brazil,1,1989-1991
+Bernalillo,US,United States,Middlesex,US,United States,2,1989-1991
+Collin,US,United States,Placer,US,United States,1,1989-1991
+Copacabana,BR,Brazil,Lagoa,BR,Brazil,2,1989-1991
+Copacabana,BR,Brazil,Vila Isabel,BR,Brazil,1,1989-1991
+Cumberland,US,United States,Dauphin,US,United States,2,1989-1991
+Delhi,IN,India,King,US,United States,3,1989-1991
+Distrito Federal,MX,Mexico,Jalpan de Serra,MX,Mexico,1,1989-1991
+Distrito Federal,MX,Mexico,Marin,US,United States,1,1989-1991
+Distrito Federal,MX,Mexico,Santa Clara,US,United States,3,1989-1991
+Huai'an,CN,China,Jiangyin,CN,China,1,1989-1991
+Incheon,KR,South Korea,San Mateo,US,United States,1,1989-1991
+Incheon,KR,South Korea,Shanghai,CN,China,1,1989-1991
+Jaipur,IN,India,Yokohama,JP,Japan,5,1989-1991
+Jalpan de Serra,MX,Mexico,Marin,US,United States,1,1989-1991
+Jalpan de Serra,MX,Mexico,Santa Clara,US,United States,1,1989-1991
+Lagoa,BR,Brazil,Vila Isabel,BR,Brazil,1,1989-1991
+Los Angeles,US,United States,São Carlos,BR,Brazil,1,1989-1991
+Marin,US,United States,Santa Clara,US,United States,1,1989-1991
+Puducherry,IN,India,Travis,US,United States,1,1989-1991
+San Mateo,US,United States,Shanghai,CN,China,1,1989-1991
+Tuttlingen,DE,Germany,Wurmlingen,DE,Germany,1,1989-1991

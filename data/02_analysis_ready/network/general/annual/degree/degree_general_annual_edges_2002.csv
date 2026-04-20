@@ -1,0 +1,2216 @@
+year,city_1,country_1,city_2,country_2,weight
+2002,Abaqulusi,South Africa,Ethekwini,South Africa,1
+2002,Aberdeen,United Kingdom,Harris,United States,4
+2002,Aberdeen,United Kingdom,Mossel Bay,South Africa,1
+2002,Ada,United States,Benton,United States,1
+2002,Ada,United States,Guadalajara,Mexico,2
+2002,Ada,United States,Mobile,United States,1
+2002,Ada,United States,San Diego,United States,4
+2002,Ahmadabad,India,Delhi,India,1
+2002,Ahmadabad,India,Gurgaon,India,1
+2002,Aimargues,France,Castelnau-le-Lez,France,2
+2002,Aimargues,France,Deyme,France,1
+2002,Aimargues,France,Montferrier-sur-Lez,France,1
+2002,Aimargues,France,Montpellier,France,2
+2002,Aimargues,France,Saint-Andiol,France,1
+2002,Aimargues,France,Saint-Gély-du-Fesc,France,1
+2002,Aimargues,France,Tepic,Mexico,1
+2002,Aimargues,France,Vinassan,France,1
+2002,Akola,India,Kolhapur,India,1
+2002,Alachua,United States,Bangalore,India,5
+2002,Alachua,United States,Escambia,United States,5
+2002,Alameda,United States,Alipur,India,5
+2002,Alameda,United States,Almelo,Netherlands,1
+2002,Alameda,United States,Arendonk,Belgium,1
+2002,Alameda,United States,Bad Bentheim,Germany,1
+2002,Alameda,United States,Bangalore,India,7
+2002,Alameda,United States,Beijing,China,5
+2002,Alameda,United States,Boortmeerbeek,Belgium,1
+2002,Alameda,United States,Boulder,United States,1
+2002,Alameda,United States,Centro-Sul,Brazil,3
+2002,Alameda,United States,Changchun,China,2
+2002,Alameda,United States,Contra Costa,United States,3
+2002,Alameda,United States,Dadri,India,5
+2002,Alameda,United States,Delhi,India,16
+2002,Alameda,United States,Essex,United States,3
+2002,Alameda,United States,Gurgaon,India,3
+2002,Alameda,United States,Jaipur,India,1
+2002,Alameda,United States,Jinhua,China,1
+2002,Alameda,United States,Middlesex,United States,2
+2002,Alameda,United States,Montgomery,United States,5
+2002,Alameda,United States,Morlanwelz,Belgium,1
+2002,Alameda,United States,Nagpur,India,1
+2002,Alameda,United States,Nantong,China,1
+2002,Alameda,United States,Orange,United States,1
+2002,Alameda,United States,Pune,India,3
+2002,Alameda,United States,San Diego,United States,5
+2002,Alameda,United States,San Mateo,United States,4
+2002,Alameda,United States,Santa Clara,United States,43
+2002,Alameda,United States,Se,Brazil,1
+2002,Alameda,United States,Shanghai,China,2
+2002,Alameda,United States,Wien,Austria,2
+2002,Alameda,United States,Wintrich,Germany,1
+2002,Albany,United States,Bangalore,India,13
+2002,Albany,United States,Goes,Netherlands,1
+2002,Albany,United States,Monmouth,United States,1
+2002,Albany,United States,Montgomery,United States,1
+2002,Albany,United States,Saratoga,United States,2
+2002,Albany,United States,Schenectady,United States,2
+2002,Alingsås,Sweden,Andaman and Nicobar Islands,India,1
+2002,Alipur,India,Contra Costa,United States,1
+2002,Alipur,India,Santa Clara,United States,2
+2002,Alipur,India,Woollahra,Australia,1
+2002,Allegan,United States,Bergen,United States,1
+2002,Allegan,United States,Butler,United States,1
+2002,Allegan,United States,Kent,United States,1
+2002,Allegan,United States,Natrona,United States,1
+2002,Allegan,United States,Ninghe,China,1
+2002,Allegan,United States,Ottawa,United States,2
+2002,Allegheny,United States,Beijing,China,2
+2002,Almelo,Netherlands,Nagpur,India,1
+2002,Almelo,Netherlands,Santa Clara,United States,2
+2002,Altamira,Mexico,Saltillo,Mexico,6
+2002,Altötting,Germany,Burgkirchen a.d. Alz,Germany,1
+2002,Altötting,Germany,City of Tshwane,South Africa,1
+2002,Altötting,Germany,Columbia,United States,1
+2002,Altötting,Germany,Kastl,Germany,1
+2002,Altötting,Germany,Washington,United States,1
+2002,Alwar,India,Mumbai,India,1
+2002,Amaralina,Brazil,Joinville,Brazil,1
+2002,Amaralina,Brazil,Tres Aliancas,Brazil,1
+2002,Ambad,India,Dane,United States,3
+2002,Ambad,India,Pune,India,1
+2002,Amherstburg,Canada,Contra Costa,United States,2
+2002,Amherstburg,Canada,Fraser-Fort George F,Canada,1
+2002,Amherstburg,Canada,Kerzers,Switzerland,1
+2002,Amherstburg,Canada,LaSalle,Canada,1
+2002,Amherstburg,Canada,Lakeshore,Canada,1
+2002,Amherstburg,Canada,Nkonkobe,South Africa,3
+2002,Amherstburg,Canada,Oakland,United States,1
+2002,Amherstburg,Canada,Ward,United States,1
+2002,Amsterdam,Netherlands,Delhi,India,3
+2002,Amsterdam,Netherlands,Gurgaon,India,2
+2002,Anand,India,Pune,India,1
+2002,Anderson,United States,Bergen,United States,1
+2002,Anderson,United States,Morris,United States,1
+2002,Anderson,United States,Mumbai,India,2
+2002,Ankang,China,Dauphin,United States,6
+2002,Ankara,Turkey,Aşkale,Turkey,4
+2002,Ankara,Turkey,Baltimore,United States,7
+2002,Ankara,Turkey,Charlottesville,United States,1
+2002,Ankara,Turkey,Dewitt,United States,1
+2002,Ankara,Turkey,Indian River,United States,2
+2002,Ankara,Turkey,Jefferson,United States,1
+2002,Ankara,Turkey,Middlesex,United States,1
+2002,Ankara,Turkey,San Mateo,United States,1
+2002,Ankara,Turkey,Santa Barbara,United States,8
+2002,Ankara,Turkey,Santa Clara,United States,3
+2002,Ankara,Turkey,Summit,United States,1
+2002,Ankara,Turkey,Warszawa,Poland,1
+2002,Ankleshwar,India,Bharuch,India,1
+2002,Ankleshwar,India,Harford,United States,1
+2002,Ankleshwar,India,Mumbai,India,1
+2002,Anne Arundel,United States,Ensenada,Mexico,2
+2002,Anoka,United States,Juárez,Mexico,5
+2002,Anqing,China,Indian River,United States,1
+2002,Anqing,China,Santa Barbara,United States,1
+2002,Anshan,China,Tieling,China,1
+2002,Anshan,China,Toyota,Japan,3
+2002,Antofagasta,Chile,Pampulha,Brazil,2
+2002,Antony,France,Brussel,Belgium,1
+2002,Antony,France,Lessines,Belgium,1
+2002,Antony,France,Zapopan,Mexico,1
+2002,Antwerpen,Belgium,Centro-Sul,Brazil,1
+2002,Antwerpen,Belgium,Herenthout,Belgium,1
+2002,Antwerpen,Belgium,Montgomery,United States,2
+2002,Antwerpen,Belgium,San Diego,United States,1
+2002,Arapahoe,United States,Bucks,United States,1
+2002,Arapahoe,United States,Centro,Brazil,1
+2002,Arapahoe,United States,Clay,United States,1
+2002,Arapahoe,United States,Lafayette,United States,1
+2002,Arapahoe,United States,Larimer,United States,1
+2002,Arapahoe,United States,Montgomery,United States,2
+2002,Arapahoe,United States,Mumbai,India,1
+2002,Arapahoe,United States,Niterói,Brazil,1
+2002,Arapahoe,United States,Palm Beach,United States,1
+2002,Arapahoe,United States,Petrópolis,Brazil,1
+2002,Arapahoe,United States,Philadelphia,United States,1
+2002,Araraquara,Brazil,Pampulha,Brazil,1
+2002,Archuleta,United States,Dallas,United States,1
+2002,Archuleta,United States,Hyderabad,India,19
+2002,Arendonk,Belgium,Bad Bentheim,Germany,1
+2002,Arendonk,Belgium,Boortmeerbeek,Belgium,1
+2002,Arendonk,Belgium,Morlanwelz,Belgium,1
+2002,Arendonk,Belgium,Se,Brazil,1
+2002,Arendonk,Belgium,Wintrich,Germany,1
+2002,Arlesheim,Switzerland,Bad Krozingen,Germany,4
+2002,Arlesheim,Switzerland,Beijing,China,4
+2002,Arlesheim,Switzerland,Ivrea,Italy,3
+2002,Arlesheim,Switzerland,Velbert,Germany,7
+2002,Arlesheim,Switzerland,Wuppertal,Germany,9
+2002,Arlington,United States,Istanbul,Turkey,1
+2002,Arlington,United States,Kocaeli Merkezi,Turkey,1
+2002,Arlington,United States,Oakland,United States,2
+2002,Arlington,United States,Rensselaer,United States,1
+2002,Arlington,United States,Saratoga,United States,2
+2002,Arlington,United States,Schoharie,United States,1
+2002,Aruja,Brazil,Jardim Paulista,Brazil,2
+2002,Aruja,Brazil,Rapperswil-Jona,Switzerland,1
+2002,Aruja,Brazil,Wohlen,Switzerland,1
+2002,Aruja,Brazil,Zürich,Switzerland,1
+2002,Ashland,United States,Bangalore,India,2
+2002,Atibaia,Brazil,Lapa,Brazil,1
+2002,Atlixco,Mexico,Hampden,United States,2
+2002,Auckland,New Zealand,Centro-Sul,Brazil,1
+2002,Auckland,New Zealand,Kalka,India,2
+2002,Auckland,New Zealand,Montgomery,United States,3
+2002,Auckland,New Zealand,Mylapore Tiruvallikk,India,2
+2002,Auckland,New Zealand,Prince George's,United States,1
+2002,Auckland,New Zealand,Thane,India,2
+2002,Aurangabad,India,Chengalpattu,India,4
+2002,Aurangabad,India,Mumbai,India,57
+2002,Baba Bakala,India,Delhi,India,7
+2002,Baba Bakala,India,Glasgow,United Kingdom,1
+2002,Baba Bakala,India,Gurgaon,India,2
+2002,Baba Bakala,India,Kalyan,India,1
+2002,Bad Bentheim,Germany,Boortmeerbeek,Belgium,1
+2002,Bad Bentheim,Germany,Morlanwelz,Belgium,1
+2002,Bad Bentheim,Germany,Se,Brazil,1
+2002,Bad Bentheim,Germany,Wintrich,Germany,1
+2002,Bad Camberg,Germany,Delhi,India,1
+2002,Bad Camberg,Germany,Steuben,United States,1
+2002,Bad Krozingen,Germany,Beijing,China,4
+2002,Bad Krozingen,Germany,Ivrea,Italy,3
+2002,Bad Krozingen,Germany,Velbert,Germany,7
+2002,Bad Krozingen,Germany,Wuppertal,Germany,9
+2002,Baheri,India,Delhi,India,1
+2002,Baheri,India,Gurgaon,India,1
+2002,Baheri,India,Karimnagar,India,1
+2002,Baheri,India,Pathanamthitta,India,1
+2002,Balikesir Merkezi Merkez,Turkey,Kocaeli Merkezi,Turkey,1
+2002,Baltimore,United States,Chatham-Kent,Canada,3
+2002,Baltimore,United States,Nkonkobe,South Africa,1
+2002,Bangalore,India,Bergen op Zoom,Netherlands,8
+2002,Bangalore,India,Betul,India,2
+2002,Bangalore,India,Bombay,India,1
+2002,Bangalore,India,Breda,Netherlands,6
+2002,Bangalore,India,Chandigarh,India,2
+2002,Bangalore,India,Cheonan,South Korea,6
+2002,Bangalore,India,Collin,United States,5
+2002,Bangalore,India,Cook,United States,4
+2002,Bangalore,India,Cumberland,United States,1
+2002,Bangalore,India,Dallas,United States,3
+2002,Bangalore,India,Dehra Dun,India,4
+2002,Bangalore,India,Delhi,India,4
+2002,Bangalore,India,Dutchess,United States,2
+2002,Bangalore,India,Erie,United States,4
+2002,Bangalore,India,Escambia,United States,1
+2002,Bangalore,India,Eschentzwiller,France,1
+2002,Bangalore,India,Fairfield,United States,2
+2002,Bangalore,India,Fayette,United States,1
+2002,Bangalore,India,Fischingen,Germany,1
+2002,Bangalore,India,Fort Tondiarpet,India,5
+2002,Bangalore,India,Franklin,United States,1
+2002,Bangalore,India,Goes,Netherlands,3
+2002,Bangalore,India,Greene,United States,3
+2002,Bangalore,India,Grenzach-Wyhlen,Germany,1
+2002,Bangalore,India,Hays,United States,8
+2002,Bangalore,India,Heidelberg,Germany,1
+2002,Bangalore,India,Hennepin,United States,1
+2002,Bangalore,India,Hyderabad,India,3
+2002,Bangalore,India,Jefferson,United States,4
+2002,Bangalore,India,King,United States,1
+2002,Bangalore,India,Kleinostheim,Germany,1
+2002,Bangalore,India,Kolkata,India,1
+2002,Bangalore,India,Kronau,Germany,2
+2002,Bangalore,India,Lafayette,United States,1
+2002,Bangalore,India,Lake,United States,4
+2002,Bangalore,India,Larimer,United States,1
+2002,Bangalore,India,Lawrence,United States,1
+2002,Bangalore,India,Lee,United States,1
+2002,Bangalore,India,Los Angeles,United States,29
+2002,Bangalore,India,Ludwigshafen am Rhein,Germany,6
+2002,Bangalore,India,Madrid,Spain,8
+2002,Bangalore,India,Mangalore,India,3
+2002,Bangalore,India,Middlesex,United States,4
+2002,Bangalore,India,Milwaukee,United States,1
+2002,Bangalore,India,Monmouth,United States,1
+2002,Bangalore,India,Monroe,United States,2
+2002,Bangalore,India,Montgomery,United States,18
+2002,Bangalore,India,Montréal,Canada,1
+2002,Bangalore,India,Mumbai,India,6
+2002,Bangalore,India,Muttenz,Switzerland,1
+2002,Bangalore,India,Mylapore Tiruvallikk,India,1
+2002,Bangalore,India,Mysore,India,4
+2002,Bangalore,India,München,Germany,1
+2002,Bangalore,India,Nagpur,India,2
+2002,Bangalore,India,Nalgonda,India,2
+2002,Bangalore,India,Nanjangud,India,1
+2002,Bangalore,India,Nelamangala,India,5
+2002,Bangalore,India,New Haven,United States,1
+2002,Bangalore,India,Nußloch,Germany,2
+2002,Bangalore,India,Oakland,United States,1
+2002,Bangalore,India,Offenbach am Main,Germany,1
+2002,Bangalore,India,Orange,United States,55
+2002,Bangalore,India,Ottobrunn,Germany,1
+2002,Bangalore,India,Palghat,India,1
+2002,Bangalore,India,Passaic,United States,2
+2002,Bangalore,India,Paud,India,2
+2002,Bangalore,India,Pune,India,6
+2002,Bangalore,India,Raipur,India,1
+2002,Bangalore,India,Roosendaal,Netherlands,1
+2002,Bangalore,India,Rosenheim,Germany,1
+2002,Bangalore,India,Rostock,Germany,1
+2002,Bangalore,India,Sacramento,United States,3
+2002,Bangalore,India,San Diego,United States,28
+2002,Bangalore,India,San Luis Obispo,United States,1
+2002,Bangalore,India,San Mateo,United States,1
+2002,Bangalore,India,Sangli,India,1
+2002,Bangalore,India,Santa Clara,United States,35
+2002,Bangalore,India,Saratoga,United States,20
+2002,Bangalore,India,Schenectady,United States,17
+2002,Bangalore,India,Schoharie,United States,3
+2002,Bangalore,India,Schopfheim,Germany,1
+2002,Bangalore,India,Schriesheim,Germany,4
+2002,Bangalore,India,Seminole,United States,1
+2002,Bangalore,India,Seoul,South Korea,1
+2002,Bangalore,India,Siddapur,India,6
+2002,Bangalore,India,Somerset,United States,1
+2002,Bangalore,India,Stuttgart,Germany,1
+2002,Bangalore,India,Suffolk,United States,3
+2002,Bangalore,India,Summit,United States,1
+2002,Bangalore,India,Suwon,South Korea,1
+2002,Bangalore,India,Tippecanoe,United States,2
+2002,Bangalore,India,Turaiyur,India,1
+2002,Bangalore,India,Vanderburgh,United States,17
+2002,Bangalore,India,Ventura,United States,9
+2002,Bangalore,India,Vinukonda,India,2
+2002,Bangalore,India,Wake,United States,2
+2002,Bangalore,India,Washtenaw,United States,1
+2002,Bangalore,India,Waukesha,United States,14
+2002,Bangalore,India,Wiesloch,Germany,2
+2002,Bangalore,India,Woensdrecht,Netherlands,1
+2002,Bangalore,India,Yokohama,Japan,5
+2002,Bangalore,India,York,United States,1
+2002,Barakpur,India,Fayette,United States,1
+2002,Barao de Geraldo,Brazil,Campinas,Brazil,4
+2002,Barao de Geraldo,Brazil,Emmerting,Germany,1
+2002,Barao de Geraldo,Brazil,Erlangen,Germany,1
+2002,Barao de Geraldo,Brazil,Indaiatuba,Brazil,1
+2002,Barao de Geraldo,Brazil,Matriz,Brazil,2
+2002,Barasat,India,Gurgaon,India,2
+2002,Barasat,India,Hyderabad,India,3
+2002,Barasat,India,Sasvad,India,1
+2002,Barnstable,United States,Essex,United States,1
+2002,Barnstable,United States,Macomb,United States,1
+2002,Barnstable,United States,Mercer,United States,1
+2002,Barnstable,United States,Middlesex,United States,4
+2002,Barnstable,United States,Monmouth,United States,1
+2002,Barnstable,United States,Montgomery,United States,1
+2002,Barnstable,United States,Morris,United States,3
+2002,Barnstable,United States,Pinellas,United States,1
+2002,Barnstable,United States,Shanghai,China,1
+2002,Barnstable,United States,Somerset,United States,1
+2002,Barnstable,United States,Union,United States,3
+2002,Barra Funda,Brazil,Vargem,Brazil,2
+2002,Barra da Tijuca,Brazil,Copacabana,Brazil,1
+2002,Barra da Tijuca,Brazil,Lagoa,Brazil,6
+2002,Barra da Tijuca,Brazil,Niterói,Brazil,1
+2002,Barra da Tijuca,Brazil,São José dos Campos,Brazil,1
+2002,Barra da Tijuca,Brazil,Tijuca,Brazil,1
+2002,Barroso,Brazil,Mucuripe,Brazil,1
+2002,Bartholomew,United States,Pune,India,1
+2002,Basildon,United Kingdom,Niğde,Turkey,1
+2002,Basingstoke and Deane,United Kingdom,Middlesex,United States,3
+2002,Basingstoke and Deane,United Kingdom,Nanjangud,India,3
+2002,Basingstoke and Deane,United Kingdom,Toulouse,France,4
+2002,Bath and North East Somerset,United Kingdom,Charnwood,United Kingdom,1
+2002,Bath and North East Somerset,United Kingdom,Colón,Mexico,1
+2002,Bazpur,India,Oktibbeha,United States,2
+2002,Bazpur,India,Orange,United States,1
+2002,Beijing,China,Bento Gonçalves,Brazil,1
+2002,Beijing,China,Bibb,United States,2
+2002,Beijing,China,Boissise-le-Roi,France,1
+2002,Beijing,China,Brisbane,Australia,1
+2002,Beijing,China,Bucks,United States,1
+2002,Beijing,China,Central Bedfordshire,United Kingdom,1
+2002,Beijing,China,Changzhou,China,1
+2002,Beijing,China,Chengdu,China,6
+2002,Beijing,China,Ciampino,Italy,1
+2002,Beijing,China,City of St. Petersburg,Russia,2
+2002,Beijing,China,Cixi,China,11
+2002,Beijing,China,Collin,United States,3
+2002,Beijing,China,Cuyahoga,United States,3
+2002,Beijing,China,Dalian,China,27
+2002,Beijing,China,Dallas,United States,3
+2002,Beijing,China,Delhi,India,4
+2002,Beijing,China,Denton,United States,1
+2002,Beijing,China,Eindhoven,Netherlands,1
+2002,Beijing,China,Espoo,Finland,3
+2002,Beijing,China,Fairfield,United States,7
+2002,Beijing,China,Fayette,United States,1
+2002,Beijing,China,Goheung,South Korea,3
+2002,Beijing,China,Guangzhou,China,3
+2002,Beijing,China,Gunpo,South Korea,1
+2002,Beijing,China,Hamilton,United States,3
+2002,Beijing,China,Hampshire,United States,3
+2002,Beijing,China,Hannover,Germany,1
+2002,Beijing,China,Harbin,China,1
+2002,Beijing,China,Hawaii,United States,3
+2002,Beijing,China,Helsinki,Finland,3
+2002,Beijing,China,Howard,United States,1
+2002,Beijing,China,Hunchun,China,2
+2002,Beijing,China,Huntingdonshire,United Kingdom,1
+2002,Beijing,China,Istanbul,Turkey,2
+2002,Beijing,China,Ivrea,Italy,3
+2002,Beijing,China,Jackson,United States,1
+2002,Beijing,China,Jefferson,United States,1
+2002,Beijing,China,Jeonju,South Korea,1
+2002,Beijing,China,Ji An,China,4
+2002,Beijing,China,Jindo,South Korea,3
+2002,Beijing,China,Jingmen,China,1
+2002,Beijing,China,Johnson,United States,1
+2002,Beijing,China,King,United States,65
+2002,Beijing,China,Kunshan,China,1
+2002,Beijing,China,Laibin,China,2
+2002,Beijing,China,Larimer,United States,1
+2002,Beijing,China,Lee,United States,1
+2002,Beijing,China,Lianyuan,China,1
+2002,Beijing,China,Los Angeles,United States,1
+2002,Beijing,China,Mannheim,Germany,1
+2002,Beijing,China,Massy,France,2
+2002,Beijing,China,Mercer,United States,6
+2002,Beijing,China,Middlesex,United States,2
+2002,Beijing,China,Monmouth,United States,1
+2002,Beijing,China,Monterey,United States,1
+2002,Beijing,China,Morris,United States,1
+2002,Beijing,China,München,Germany,1
+2002,Beijing,China,Namyangju,South Korea,26
+2002,Beijing,China,Nanjing,China,10
+2002,Beijing,China,New Castle,United States,3
+2002,Beijing,China,Nucleo Bandeirante,Brazil,1
+2002,Beijing,China,Olten,Switzerland,1
+2002,Beijing,China,Orange,United States,11
+2002,Beijing,China,Ottawa,Canada,3
+2002,Beijing,China,Palmerston North,New Zealand,3
+2002,Beijing,China,Paris,France,2
+2002,Beijing,China,Portage,United States,2
+2002,Beijing,China,Premià de Mar,Spain,1
+2002,Beijing,China,Qinhuangdao,China,1
+2002,Beijing,China,Remetschwil,Switzerland,1
+2002,Beijing,China,Sagamihara,Japan,5
+2002,Beijing,China,San Diego,United States,31
+2002,Beijing,China,Sanming,China,2
+2002,Beijing,China,Santa Clara,United States,17
+2002,Beijing,China,Saratoga,United States,3
+2002,Beijing,China,Seongnam,South Korea,4
+2002,Beijing,China,Seoul,South Korea,4
+2002,Beijing,China,Shanghai,China,37
+2002,Beijing,China,Shenyang,China,1
+2002,Beijing,China,Shenyang Shì,China,2
+2002,Beijing,China,Shenzhen,China,16
+2002,Beijing,China,Somerset,United States,4
+2002,Beijing,China,South Cambridgeshire,United Kingdom,1
+2002,Beijing,China,Stuttgart,Germany,1
+2002,Beijing,China,Suwon,South Korea,53
+2002,Beijing,China,Suzhou,China,1
+2002,Beijing,China,Tampere,Finland,1
+2002,Beijing,China,Tippecanoe,United States,1
+2002,Beijing,China,Travis,United States,2
+2002,Beijing,China,Velbert,Germany,7
+2002,Beijing,China,Wake,United States,4
+2002,Beijing,China,Warren,United States,2
+2002,Beijing,China,Welwyn Hatfield,United Kingdom,1
+2002,Beijing,China,Westchester,United States,1
+2002,Beijing,China,Wien,Austria,1
+2002,Beijing,China,Wiernsheim,Germany,1
+2002,Beijing,China,Wuhan,China,7
+2002,Beijing,China,Wuppertal,Germany,15
+2002,Beijing,China,Xinghua,China,1
+2002,Beijing,China,Yancheng,China,1
+2002,Beijing,China,Yokohama,Japan,6
+2002,Beijing,China,Yolo,United States,2
+2002,Beijing,China,Zhangjiakou,China,3
+2002,Bela Vista São-Carlense,Brazil,Boqueirão,Brazil,1
+2002,Bela Vista São-Carlense,Brazil,Gwynedd,United Kingdom,1
+2002,Bela Vista São-Carlense,Brazil,Pinheiros,Brazil,1
+2002,Bela Vista São-Carlense,Brazil,São Carlos,Brazil,3
+2002,Bento Gonçalves,Brazil,Delhi,India,1
+2002,Bento Gonçalves,Brazil,Hawaii,United States,3
+2002,Bento Gonçalves,Brazil,Nucleo Bandeirante,Brazil,1
+2002,Benton,United States,Guadalajara,Mexico,1
+2002,Benton,United States,Mobile,United States,1
+2002,Benton,United States,San Diego,United States,4
+2002,Bergen,United States,Butler,United States,2
+2002,Bergen,United States,Chester,United States,1
+2002,Bergen,United States,Delhi,India,1
+2002,Bergen,United States,Fairfield,United States,1
+2002,Bergen,United States,Kent,United States,1
+2002,Bergen,United States,Montgomery,United States,1
+2002,Bergen,United States,Morris,United States,1
+2002,Bergen,United States,Mumbai,India,2
+2002,Bergen,United States,Natrona,United States,1
+2002,Bergen,United States,Ninghe,China,1
+2002,Bergen,United States,Ottawa,United States,2
+2002,Bergen op Zoom,Netherlands,Breda,Netherlands,3
+2002,Bergen op Zoom,Netherlands,Nkonkobe,South Africa,1
+2002,Bergen op Zoom,Netherlands,Oakland,United States,2
+2002,Bergen op Zoom,Netherlands,Pune,India,3
+2002,Bergen op Zoom,Netherlands,Washtenaw,United States,1
+2002,Bergisch Gladbach,Germany,Distrito Federal,Mexico,1
+2002,Bergisch Gladbach,Germany,Düsseldorf,Germany,1
+2002,Bergisch Gladbach,Germany,Johnson,United States,4
+2002,Bergisch Gladbach,Germany,Köln,Germany,3
+2002,Bergisch Gladbach,Germany,Kürten,Germany,1
+2002,Bergisch Gladbach,Germany,Langenfeld (Rhld.),Germany,2
+2002,Bergisch Gladbach,Germany,Leichlingen (Rhld.),Germany,2
+2002,Bergisch Gladbach,Germany,Leverkusen,Germany,4
+2002,Bergisch Gladbach,Germany,Lohmar,Germany,2
+2002,Bergisch Gladbach,Germany,Scenic Rim,Australia,1
+2002,Bergisch Gladbach,Germany,Vinhedo,Brazil,2
+2002,Bergisch Gladbach,Germany,Wuppertal,Germany,1
+2002,Berks,United States,Drakenstein,South Africa,1
+2002,Berks,United States,Hradec Králové,Czech Republic,1
+2002,Berkshire,United States,Macomb,United States,1
+2002,Berkshire,United States,Rosales,Mexico,1
+2002,Berlin,Germany,Dinggyê,China,2
+2002,Berlin,Germany,Shanghai,China,1
+2002,Bharuch,India,Harford,United States,1
+2002,Bharuch,India,Mumbai,India,3
+2002,Bharuch,India,Thane,India,1
+2002,Bibb,United States,Dallas,United States,1
+2002,Bibb,United States,Orange,United States,1
+2002,Bibb,United States,Wake,United States,2
+2002,Bijie,China,"Menglian Dai, Lahu and Va",China,1
+2002,Blumenau,Brazil,Campinas,Brazil,1
+2002,Blumenau,Brazil,Orange,United States,1
+2002,Bobenheim am Berg,Germany,Gar,China,5
+2002,Bobenheim am Berg,Germany,Mannheim,Germany,10
+2002,Boissise-le-Roi,France,Fairfield,United States,2
+2002,Boissise-le-Roi,France,Massy,France,2
+2002,Bombay,India,Lake,United States,36
+2002,Bombay,India,Mumbai,India,1
+2002,Bonn,Germany,Shanghai,China,1
+2002,Boone,United States,Distrito Federal,Mexico,1
+2002,Boone,United States,Hartford,United States,2
+2002,Boone,United States,Los Angeles,United States,1
+2002,Boone,United States,Montgomery,United States,1
+2002,Boone,United States,New Castle,United States,1
+2002,Boortmeerbeek,Belgium,Morlanwelz,Belgium,1
+2002,Boortmeerbeek,Belgium,Se,Brazil,1
+2002,Boortmeerbeek,Belgium,Wintrich,Germany,1
+2002,Boqueirão,Brazil,Gwynedd,United Kingdom,1
+2002,Boqueirão,Brazil,Pinheiros,Brazil,1
+2002,Boqueirão,Brazil,São Carlos,Brazil,3
+2002,Bor,Turkey,Izmir,Turkey,1
+2002,Botafogo,Brazil,Copacabana,Brazil,3
+2002,Botafogo,Brazil,Lagoa,Brazil,2
+2002,Botafogo,Brazil,Oliveira dos Brejinhos,Brazil,1
+2002,Botafogo,Brazil,Ramos,Brazil,1
+2002,Botafogo,Brazil,Tijuca,Brazil,1
+2002,Boulder,United States,Gurgaon,India,1
+2002,Boulder,United States,Jefferson,United States,3
+2002,Boulder,United States,Payne,United States,3
+2002,Boulder,United States,San Diego,United States,1
+2002,Boulder,United States,Santa Clara,United States,5
+2002,Boulder,United States,Shanghai,China,3
+2002,Bragança Paulista,Brazil,Langenau,Germany,1
+2002,Bragança Paulista,Brazil,München,Germany,1
+2002,Braunschweig,Germany,Shenzhen,China,2
+2002,Brazilia,Brazil,Centro,Brazil,1
+2002,Brazoria,United States,Fort Bend,United States,2
+2002,Brazoria,United States,Tapauá,Brazil,1
+2002,Brentwood,United Kingdom,Central Bedfordshire,United Kingdom,3
+2002,Brentwood,United Kingdom,Fort Tondiarpet,India,1
+2002,Brentwood,United Kingdom,Milton Keynes,United Kingdom,1
+2002,Broward,United States,Carver,United States,1
+2002,Broward,United States,Cook,United States,1
+2002,Broward,United States,Delhi,India,1
+2002,Broward,United States,London,United Kingdom,1
+2002,Broward,United States,Maricopa,United States,1
+2002,Broward,United States,Miami-Dade,United States,1
+2002,Broward,United States,New York,United States,3
+2002,Broward,United States,Peoria,United States,1
+2002,Broward,United States,Richmond,United States,1
+2002,Broward,United States,Se,Brazil,1
+2002,Broward,United States,Usingen,Germany,1
+2002,Broward,United States,Wuxi,China,1
+2002,Brussel,Belgium,Lessines,Belgium,1
+2002,Brussel,Belgium,Zapopan,Mexico,1
+2002,Bucks,United States,Changsha,China,1
+2002,Bucks,United States,Clay,United States,1
+2002,Bucks,United States,Essex,United States,2
+2002,Bucks,United States,Juárez,Mexico,2
+2002,Bucks,United States,Lafayette,United States,1
+2002,Bucks,United States,Mercer,United States,2
+2002,Bucks,United States,Middlesex,United States,3
+2002,Bucks,United States,Montgomery,United States,3
+2002,Bucks,United States,Morris,United States,1
+2002,Bucks,United States,Mumbai,India,1
+2002,Bucks,United States,Orange,United States,1
+2002,Bucks,United States,Palm Beach,United States,1
+2002,Bucks,United States,Philadelphia,United States,1
+2002,Bucks,United States,San Diego,United States,1
+2002,Bucks,United States,Shanghai,China,1
+2002,Bucks,United States,Union,United States,8
+2002,Bucks,United States,Worcester,United States,1
+2002,Burgkirchen a.d. Alz,Germany,City of Tshwane,South Africa,1
+2002,Burgkirchen a.d. Alz,Germany,Columbia,United States,1
+2002,Burgkirchen a.d. Alz,Germany,Kastl,Germany,1
+2002,Burgkirchen a.d. Alz,Germany,Washington,United States,1
+2002,Burgstetten,Germany,Ludwigsburg,Germany,1
+2002,Burgstetten,Germany,Murr,Germany,1
+2002,Burgstetten,Germany,Shanghai,China,1
+2002,Burgstetten,Germany,Stuttgart,Germany,1
+2002,Burgstetten,Germany,Wenden,Germany,1
+2002,Burlington,United States,Chengdu,China,2
+2002,Butler,United States,Chester,United States,1
+2002,Butler,United States,Delhi,India,1
+2002,Butler,United States,Fairfield,United States,1
+2002,Butler,United States,Kent,United States,1
+2002,Butler,United States,Montgomery,United States,1
+2002,Butler,United States,Natrona,United States,1
+2002,Butler,United States,Ninghe,China,1
+2002,Butler,United States,Ottawa,United States,2
+2002,Cambé,Brazil,Londrina,Brazil,4
+2002,Campina Grande,Brazil,Valinhos,Brazil,1
+2002,Campinas,Brazil,Elmenhorst/Lichtenhagen,Germany,1
+2002,Campinas,Brazil,Jaçanã,Brazil,1
+2002,Campinas,Brazil,Middlesex,United States,1
+2002,Campinas,Brazil,Midland,United States,3
+2002,Campinas,Brazil,Nova Almeida,Brazil,1
+2002,Campinas,Brazil,Orange,United States,1
+2002,Campinas,Brazil,Perdizes,Brazil,1
+2002,Campinas,Brazil,Pinheiros,Brazil,1
+2002,Campinas,Brazil,Rostock,Germany,1
+2002,Campinas,Brazil,Santo Amaro,Brazil,1
+2002,Campinas,Brazil,Se,Brazil,1
+2002,Campinas,Brazil,Shanghai,China,2
+2002,Campinas,Brazil,Sumaré,Brazil,1
+2002,Campo Belo,Brazil,Ebikon,Switzerland,1
+2002,Campo Belo,Brazil,Iguatemi,Brazil,1
+2002,Campo Belo,Brazil,Santo Amaro,Brazil,1
+2002,Campo Limpo,Brazil,Se,Brazil,1
+2002,Canoas,Brazil,Porto Alegre,Brazil,3
+2002,Canyon,United States,Guadalajara,Mexico,1
+2002,Canyon,United States,Mobile,United States,1
+2002,Cape May,United States,Cook,United States,1
+2002,Cape May,United States,Dholka,India,1
+2002,Cape May,United States,Kenosha,United States,3
+2002,Cape May,United States,Lake,United States,7
+2002,Cape May,United States,Medina,United States,1
+2002,Cape May,United States,Waller,United States,1
+2002,Carver,United States,Cook,United States,1
+2002,Carver,United States,Delhi,India,1
+2002,Carver,United States,London,United Kingdom,1
+2002,Carver,United States,Maricopa,United States,1
+2002,Carver,United States,New York,United States,3
+2002,Carver,United States,Peoria,United States,1
+2002,Carver,United States,Richmond,United States,1
+2002,Carver,United States,Se,Brazil,1
+2002,Carver,United States,Usingen,Germany,1
+2002,Castelnau-le-Lez,France,Deyme,France,2
+2002,Castelnau-le-Lez,France,Montferrier-sur-Lez,France,2
+2002,Castelnau-le-Lez,France,Montpellier,France,4
+2002,Castelnau-le-Lez,France,Saint-Andiol,France,2
+2002,Castelnau-le-Lez,France,Saint-Gély-du-Fesc,France,2
+2002,Castelnau-le-Lez,France,Tepic,Mexico,2
+2002,Castelnau-le-Lez,France,Vinassan,France,2
+2002,Centallo,Italy,São Bernardo do Campo,Brazil,1
+2002,Central Bedfordshire,United Kingdom,Fort Tondiarpet,India,3
+2002,Central Bedfordshire,United Kingdom,Huntingdonshire,United Kingdom,1
+2002,Central Bedfordshire,United Kingdom,Milton Keynes,United Kingdom,3
+2002,Central Bedfordshire,United Kingdom,Shanghai,China,2
+2002,Central Bedfordshire,United Kingdom,South Cambridgeshire,United Kingdom,1
+2002,Centro,Brazil,Florianopolis,Brazil,2
+2002,Centro,Brazil,Fort Bend,United States,2
+2002,Centro,Brazil,Harris,United States,2
+2002,Centro,Brazil,Jardim Paulista,Brazil,2
+2002,Centro,Brazil,La Plata,United States,1
+2002,Centro,Brazil,Larimer,United States,1
+2002,Centro,Brazil,Nijkerk,Netherlands,5
+2002,Centro,Brazil,Niterói,Brazil,14
+2002,Centro,Brazil,Norfolk,United States,1
+2002,Centro,Brazil,Orange,United States,6
+2002,Centro,Brazil,Paris,France,1
+2002,Centro,Brazil,Petrópolis,Brazil,5
+2002,Centro,Brazil,Santana de Parnaíba,Brazil,1
+2002,Centro,Brazil,Se,Brazil,3
+2002,Centro,Brazil,Stafford,United States,1
+2002,Centro,Brazil,Stavanger,Norway,1
+2002,Centro,Brazil,São Carlos,Brazil,2
+2002,Centro,Brazil,São Mateus do Sul,Brazil,5
+2002,Centro,Mexico,Guadalupe,Mexico,1
+2002,Centro,Mexico,Miami-Dade,United States,1
+2002,Centro-Sul,Brazil,Dane,United States,1
+2002,Centro-Sul,Brazil,Herenthout,Belgium,1
+2002,Centro-Sul,Brazil,Marseille,France,2
+2002,Centro-Sul,Brazil,Montgomery,United States,12
+2002,Centro-Sul,Brazil,Oeste,Brazil,2
+2002,Centro-Sul,Brazil,Pampulha,Brazil,2
+2002,Centro-Sul,Brazil,Prince George's,United States,1
+2002,Centro-Sul,Brazil,Saint Croix,United States,1
+2002,Centro-Sul,Brazil,San Diego,United States,1
+2002,Centro-Sul,Brazil,Vespasiano,Brazil,3
+2002,Chandigarh,India,Dhanbad,India,4
+2002,Chandigarh,India,Douglas,United States,2
+2002,Chandigarh,India,Leipzig,Germany,1
+2002,Chandigarh,India,Rostock,Germany,1
+2002,Chandigarh,India,Vanderburgh,United States,1
+2002,Chandigarh,India,Weinheim,Germany,1
+2002,Changchun,China,Wien,Austria,1
+2002,Changsha,China,Essex,United States,1
+2002,Changsha,China,Hartford,United States,1
+2002,Changsha,China,Indian River,United States,1
+2002,Changsha,China,Mercer,United States,1
+2002,Changsha,China,Middlesex,United States,1
+2002,Changsha,China,Morris,United States,1
+2002,Changsha,China,Placer,United States,1
+2002,Changsha,China,Santa Barbara,United States,3
+2002,Changsha,China,Shanghai,China,1
+2002,Changsha,China,Tolland,United States,3
+2002,Changsha,China,Union,United States,4
+2002,Changwon,South Korea,Gimpo,South Korea,2
+2002,Changwon,South Korea,Xi'an,China,6
+2002,Changzhou,China,Nanjing,China,1
+2002,Changzhou,China,Orange,United States,1
+2002,Changzhou,China,Shanghai,China,1
+2002,Charlottesville,United States,Essex,United States,4
+2002,Charlottesville,United States,Juárez,Mexico,2
+2002,Charlottesville,United States,Santa Clara,United States,2
+2002,Charnwood,United Kingdom,Colón,Mexico,1
+2002,Chatham-Kent,Canada,Nkonkobe,South Africa,7
+2002,Chelan,United States,Essex,United States,1
+2002,Chelan,United States,Fort Tondiarpet,India,1
+2002,Chelan,United States,HaMerkaz,Israel,1
+2002,Chelan,United States,Harris,United States,1
+2002,Chelan,United States,Hennepin,United States,1
+2002,Chelan,United States,Hudson,United States,1
+2002,Chelan,United States,Hyderabad,India,2
+2002,Chelan,United States,Istanbul,Turkey,1
+2002,Chelan,United States,Montgomery,United States,3
+2002,Chelan,United States,Pune,India,1
+2002,Chelan,United States,Washington,United States,1
+2002,Chengalpattu,India,Fort Tondiarpet,India,4
+2002,Chengalpattu,India,Gopichettipalaiyam,India,1
+2002,Chengalpattu,India,Kalka,India,1
+2002,Chengalpattu,India,Mumbai,India,5
+2002,Chengalpattu,India,Mylapore Tiruvallikk,India,7
+2002,Chengalpattu,India,Nijmegen,Netherlands,3
+2002,Chengalpattu,India,Vadodara,India,1
+2002,Chengalpattu,India,Venlo,Netherlands,1
+2002,Chengdu,China,Lanzhou,China,1
+2002,Chengdu,China,San Diego,United States,2
+2002,Chengdu,China,Shanghai,China,1
+2002,Chengdu Shì,China,Hemmingen,Germany,1
+2002,Cheonan,South Korea,Seoul,South Korea,3
+2002,Cheonan,South Korea,Suwon,South Korea,1
+2002,Cherwell,United Kingdom,Columbia,United States,2
+2002,Cherwell,United Kingdom,Lexington,United States,2
+2002,Cherwell,United Kingdom,Multnomah,United States,2
+2002,Cherwell,United Kingdom,Shahjahanpur,India,2
+2002,Cherwell,United Kingdom,Washington,United States,6
+2002,Chesapeake,United States,Guanajuato,Mexico,1
+2002,Chesapeake,United States,Monmouth,United States,1
+2002,Chesapeake,United States,Virginia Beach,United States,1
+2002,Chester,United States,Delaware,United States,1
+2002,Chester,United States,Delhi,India,1
+2002,Chester,United States,Fairfield,United States,1
+2002,Chester,United States,Istanbul,Turkey,2
+2002,Chester,United States,Montgomery,United States,1
+2002,Chester,United States,New Castle,United States,2
+2002,Chester,United States,Oakland,United States,2
+2002,Chester,United States,Schenectady,United States,4
+2002,Chester,United States,Shanghai,China,4
+2002,Chiba,Japan,Qingdao,China,2
+2002,Chiba,Japan,Sakura,Japan,1
+2002,Chiba,Japan,Shanghai,China,1
+2002,Chiba,Japan,Zhuhai,China,1
+2002,Chittenden,United States,Kenosha,United States,1
+2002,Chittenden,United States,Palm Beach,United States,1
+2002,Chittenden,United States,Racine,United States,2
+2002,Chittenden,United States,Santa Barbara,United States,2
+2002,Chittenden,United States,Santa Fe,United States,1
+2002,Chittenden,United States,Shanghai,China,2
+2002,Chittenden,United States,Valencia,Spain,1
+2002,Chizhou,China,Hamilton,Canada,1
+2002,Chizhou,China,Worcester,United States,1
+2002,Chongqing,China,Shanghai,China,1
+2002,Chorasi,India,Mumbai,India,1
+2002,Ciampino,Italy,Mannheim,Germany,1
+2002,Ciampino,Italy,Premià de Mar,Spain,1
+2002,Ciampino,Italy,Wuppertal,Germany,6
+2002,Cidade Ademar,Brazil,Cursino,Brazil,2
+2002,Cidade Ademar,Brazil,Itaim Bibi,Brazil,1
+2002,Cidade Ademar,Brazil,Jabaquara,Brazil,1
+2002,Cidade Ademar,Brazil,Lajeado,Brazil,1
+2002,Cidade Ademar,Brazil,Santo André,Brazil,1
+2002,Cidade Ademar,Brazil,Se,Brazil,1
+2002,City of Cape Town,South Africa,City of Johannesburg,South Africa,1
+2002,City of Cape Town,South Africa,City of Tshwane,South Africa,6
+2002,City of Cape Town,South Africa,Edinburgh,United Kingdom,1
+2002,City of Cape Town,South Africa,Emfuleni,South Africa,2
+2002,City of Cape Town,South Africa,Govan Mbeki,South Africa,2
+2002,City of Cape Town,South Africa,Hyderabad,India,1
+2002,City of Cape Town,South Africa,King,United States,1
+2002,City of Cape Town,South Africa,Metsimaholo,South Africa,1
+2002,City of Cape Town,South Africa,Middlesex,United States,1
+2002,City of Cape Town,South Africa,San Diego,United States,2
+2002,City of Cape Town,South Africa,South Cambridgeshire,United Kingdom,3
+2002,City of Cape Town,South Africa,Stellenbosch,South Africa,4
+2002,City of Cape Town,South Africa,Tarrant,United States,1
+2002,City of Cape Town,South Africa,Wake,United States,1
+2002,City of Johannesburg,South Africa,City of Tshwane,South Africa,17
+2002,City of Johannesburg,South Africa,Ekurhuleni,South Africa,1
+2002,City of Johannesburg,South Africa,Ethekwini,South Africa,1
+2002,City of Johannesburg,South Africa,Gila,United States,1
+2002,City of Johannesburg,South Africa,Palm Beach,United States,1
+2002,City of Tshwane,South Africa,Columbia,United States,1
+2002,City of Tshwane,South Africa,Ekurhuleni,South Africa,1
+2002,City of Tshwane,South Africa,Gila,United States,1
+2002,City of Tshwane,South Africa,Kastl,Germany,1
+2002,City of Tshwane,South Africa,Los Angeles,United States,2
+2002,City of Tshwane,South Africa,New London,United States,2
+2002,City of Tshwane,South Africa,Palm Beach,United States,1
+2002,City of Tshwane,South Africa,Sagno,Switzerland,1
+2002,City of Tshwane,South Africa,Washington,United States,1
+2002,Cixi,China,Shanghai,China,1
+2002,Cixi,China,Zhangjiakou,China,1
+2002,Clackamas,United States,Hyderabad,India,1
+2002,Clark,United States,Multnomah,United States,1
+2002,Clark,United States,Tenali,India,1
+2002,Clark,United States,Washington,United States,1
+2002,Clay,United States,Lafayette,United States,1
+2002,Clay,United States,Montgomery,United States,2
+2002,Clay,United States,Mumbai,India,1
+2002,Clay,United States,Palm Beach,United States,1
+2002,Clay,United States,Philadelphia,United States,1
+2002,Cobb,United States,Vinukonda,India,1
+2002,Collin,United States,Dallas,United States,9
+2002,Collin,United States,Espoo,Finland,2
+2002,Collin,United States,Helsinki,Finland,3
+2002,Collin,United States,Nagpur,India,1
+2002,Collin,United States,Shanghai,China,4
+2002,Collin,United States,Tippecanoe,United States,1
+2002,Collin,United States,Wenzhou,China,1
+2002,Columbia,United States,Kastl,Germany,1
+2002,Columbia,United States,Lexington,United States,1
+2002,Columbia,United States,Multnomah,United States,1
+2002,Columbia,United States,Shahjahanpur,India,1
+2002,Columbia,United States,Washington,United States,4
+2002,Conecuh,United States,Nkonkobe,South Africa,1
+2002,Contra Costa,United States,Kerzers,Switzerland,2
+2002,Contra Costa,United States,Nkonkobe,South Africa,2
+2002,Contra Costa,United States,Pune,India,1
+2002,Contra Costa,United States,Santa Clara,United States,4
+2002,Contra Costa,United States,Santa Cruz,United States,1
+2002,Contra Costa,United States,Ward,United States,2
+2002,Cook,United States,Delhi,India,1
+2002,Cook,United States,Dholka,India,1
+2002,Cook,United States,Franklin,United States,1
+2002,Cook,United States,Hyderabad,India,4
+2002,Cook,United States,Kenosha,United States,3
+2002,Cook,United States,Lake,United States,23
+2002,Cook,United States,Livingston,United States,1
+2002,Cook,United States,London,United Kingdom,1
+2002,Cook,United States,Los Angeles,United States,1
+2002,Cook,United States,Maanshan,China,1
+2002,Cook,United States,Macomb,United States,1
+2002,Cook,United States,Maricopa,United States,1
+2002,Cook,United States,Medina,United States,1
+2002,Cook,United States,Middlesex,United States,1
+2002,Cook,United States,Monmouth,United States,1
+2002,Cook,United States,Morris,United States,1
+2002,Cook,United States,New York,United States,3
+2002,Cook,United States,Nkonkobe,South Africa,2
+2002,Cook,United States,Norfolk,United States,1
+2002,Cook,United States,Oakland,United States,7
+2002,Cook,United States,Peoria,United States,1
+2002,Cook,United States,Pune,India,2
+2002,Cook,United States,Richmond,United States,1
+2002,Cook,United States,San Carlos,Mexico,3
+2002,Cook,United States,Santa Clara,United States,2
+2002,Cook,United States,Se,Brazil,1
+2002,Cook,United States,Shanghai,China,1
+2002,Cook,United States,Stone,United States,1
+2002,Cook,United States,Tarrant,United States,1
+2002,Cook,United States,Usingen,Germany,1
+2002,Cook,United States,Waller,United States,1
+2002,Cook,United States,Washington,United States,1
+2002,Copacabana,Brazil,Lagoa,Brazil,3
+2002,Copacabana,Brazil,Niterói,Brazil,1
+2002,Copacabana,Brazil,Oliveira dos Brejinhos,Brazil,1
+2002,Copacabana,Brazil,Ramos,Brazil,1
+2002,Copacabana,Brazil,Tijuca,Brazil,1
+2002,Cork,Ireland,Eindhoven,Netherlands,2
+2002,Cork,Ireland,Shenzhen,China,2
+2002,Craighead,United States,Uberlândia,Brazil,2
+2002,Cumberland,Canada,Nkonkobe,South Africa,1
+2002,Cumberland,Canada,Ottawa,Canada,1
+2002,Cumberland,United States,Larimer,United States,1
+2002,Cumberland,United States,Lee,United States,1
+2002,Cumberland,United States,Sacramento,United States,1
+2002,Cursino,Brazil,Itaim Bibi,Brazil,2
+2002,Cursino,Brazil,Jabaquara,Brazil,2
+2002,Cursino,Brazil,Lajeado,Brazil,2
+2002,Cursino,Brazil,Santo André,Brazil,2
+2002,Cursino,Brazil,Se,Brazil,2
+2002,Cuttack,India,Faridabad,India,2
+2002,Cuyahoga,United States,Dalian,China,2
+2002,Cuyahoga,United States,Denton,United States,1
+2002,Cuyahoga,United States,Hamilton,United States,2
+2002,Cuyahoga,United States,Larimer,United States,1
+2002,Cuyahoga,United States,Lee,United States,1
+2002,Cuyahoga,United States,Portage,United States,2
+2002,Dadri,India,Delhi,India,10
+2002,Dadri,India,Franklin,United States,1
+2002,Dadri,India,Hyderabad,India,30
+2002,Dadri,India,Paud,India,3
+2002,Dadri,India,Pune,India,15
+2002,Dadri,India,Saint-Zacharie,France,1
+2002,Dadri,India,Santa Clara,United States,3
+2002,Dadri,India,Westchester,United States,1
+2002,Dakota,United States,Juárez,Mexico,1
+2002,Dalian,China,Eindhoven,Netherlands,1
+2002,Dalian,China,Hefei,China,1
+2002,Dalian,China,Saskatoon,Canada,1
+2002,Dalian,China,Shenzhen,China,3
+2002,Dalian,China,Wuhan,China,1
+2002,Dallas,United States,Fort Tondiarpet,India,1
+2002,Dallas,United States,Harris,United States,1
+2002,Dallas,United States,Hennepin,United States,1
+2002,Dallas,United States,Hyderabad,India,19
+2002,Dallas,United States,Kocaeli Merkezi,Turkey,1
+2002,Dallas,United States,Nagpur,India,1
+2002,Dallas,United States,Orange,United States,3
+2002,Dallas,United States,Santa Clara,United States,1
+2002,Dallas,United States,Shanghai,China,6
+2002,Dallas,United States,Wake,United States,4
+2002,Dane,United States,Forest,United States,1
+2002,Dane,United States,Ghaziabad,India,1
+2002,Dane,United States,Kanpur,India,2
+2002,Dane,United States,Monterey,United States,2
+2002,Dane,United States,Nanjing,China,4
+2002,Dane,United States,New Haven,United States,10
+2002,Dane,United States,Prince George's,United States,2
+2002,Dane,United States,Santiago,Chile,1
+2002,DeKalb,United States,Nkonkobe,South Africa,1
+2002,DeKalb,United States,Washtenaw,United States,1
+2002,Dehra Dun,India,Saratoga,United States,1
+2002,Dehra Dun,India,Schenectady,United States,1
+2002,Dehra Dun,India,Vanderburgh,United States,1
+2002,Delaware,United States,New Castle,United States,4
+2002,Delaware,United States,Saint Louis,United States,1
+2002,Delaware,United States,Shanghai,China,8
+2002,Delhi,India,Essex,United States,1
+2002,Delhi,India,Fairfield,United States,1
+2002,Delhi,India,Faridabad,India,8
+2002,Delhi,India,Frederick,United States,4
+2002,Delhi,India,Ghaziabad,India,8
+2002,Delhi,India,Glasgow,United Kingdom,2
+2002,Delhi,India,Griesheim,Germany,1
+2002,Delhi,India,Gurgaon,India,41
+2002,Delhi,India,Haidargarh,India,1
+2002,Delhi,India,Hawaii,United States,3
+2002,Delhi,India,Howard,United States,2
+2002,Delhi,India,Hyderabad,India,6
+2002,Delhi,India,Jagadhri,India,1
+2002,Delhi,India,Kalyan,India,1
+2002,Delhi,India,Karimnagar,India,1
+2002,Delhi,India,Kharar,India,1
+2002,Delhi,India,King,United States,70
+2002,Delhi,India,Lake,United States,1
+2002,Delhi,India,London,United Kingdom,1
+2002,Delhi,India,Loudoun,United States,8
+2002,Delhi,India,Lucknow,India,5
+2002,Delhi,India,Maricopa,United States,1
+2002,Delhi,India,Medina,United States,1
+2002,Delhi,India,Middlesex,United States,3
+2002,Delhi,India,Montgomery,United States,20
+2002,Delhi,India,Mumbai,India,2
+2002,Delhi,India,New York,United States,3
+2002,Delhi,India,Nucleo Bandeirante,Brazil,1
+2002,Delhi,India,Old Heritage City,India,3
+2002,Delhi,India,Palampur,India,1
+2002,Delhi,India,Pathanamthitta,India,1
+2002,Delhi,India,Peoria,United States,1
+2002,Delhi,India,Portage,United States,1
+2002,Delhi,India,Prince George's,United States,3
+2002,Delhi,India,Richmond,United States,1
+2002,Delhi,India,San Diego,United States,1
+2002,Delhi,India,San Francisco,United States,1
+2002,Delhi,India,San Mateo,United States,1
+2002,Delhi,India,Santa Clara,United States,18
+2002,Delhi,India,Se,Brazil,1
+2002,Delhi,India,Snohomish,United States,2
+2002,Delhi,India,Solano,United States,2
+2002,Delhi,India,Somerset,United States,1
+2002,Delhi,India,Steuben,United States,1
+2002,Delhi,India,Tampere,Finland,1
+2002,Delhi,India,Travis,United States,1
+2002,Delhi,India,Unnao,India,1
+2002,Delhi,India,Usingen,Germany,1
+2002,Delhi,India,Vimercate,Italy,1
+2002,Delhi,India,Vinukonda,India,3
+2002,Delhi,India,Westchester,United States,8
+2002,Delhi,India,Wien,Austria,5
+2002,Delta,Canada,Foshan,China,2
+2002,Denton,United States,Larimer,United States,1
+2002,Denton,United States,Lee,United States,1
+2002,Denver,United States,Guangzhou,China,1
+2002,Detmold,Germany,Düsseldorf,Germany,2
+2002,Detmold,Germany,Ekurhuleni,South Africa,2
+2002,Detmold,Germany,Köln,Germany,4
+2002,Dewitt,United States,Jefferson,United States,1
+2002,Deyme,France,Montferrier-sur-Lez,France,1
+2002,Deyme,France,Montpellier,France,2
+2002,Deyme,France,Saint-Andiol,France,1
+2002,Deyme,France,Saint-Gély-du-Fesc,France,1
+2002,Deyme,France,Tepic,Mexico,1
+2002,Deyme,France,Vinassan,France,1
+2002,Dhanbad,India,Old Heritage City,India,9
+2002,Dholka,India,Kenosha,United States,3
+2002,Dholka,India,Lake,United States,7
+2002,Dholka,India,Lucknow,India,2
+2002,Dholka,India,Medina,United States,1
+2002,Dholka,India,Waller,United States,1
+2002,Distrito Federal,Mexico,Düsseldorf,Germany,1
+2002,Distrito Federal,Mexico,Hartford,United States,2
+2002,Distrito Federal,Mexico,Ixtaczoquitlán,Mexico,1
+2002,Distrito Federal,Mexico,Köln,Germany,1
+2002,Distrito Federal,Mexico,Kürten,Germany,1
+2002,Distrito Federal,Mexico,Los Angeles,United States,1
+2002,Distrito Federal,Mexico,Marktoberdorf,Germany,1
+2002,Distrito Federal,Mexico,Montgomery,United States,1
+2002,Distrito Federal,Mexico,New Castle,United States,1
+2002,Distrito Federal,Mexico,Nezahualcóyotl,Mexico,4
+2002,Distrito Federal,Mexico,Scenic Rim,Australia,1
+2002,Distrito Federal,Mexico,Wuppertal,Germany,1
+2002,Dongguan,China,Nagoya,Japan,1
+2002,Dongguan,China,Worcester,United States,1
+2002,Dongguan,China,Yachiyo,Japan,1
+2002,Dortmund,Germany,Frankfurt am Main,Germany,2
+2002,Dortmund,Germany,Hattersheim am Main,Germany,2
+2002,Dortmund,Germany,Santiago,Chile,6
+2002,Douglas,United States,Leipzig,Germany,2
+2002,Douglas,United States,Rostock,Germany,2
+2002,Douglas,United States,Weinheim,Germany,2
+2002,Drakenstein,South Africa,Hradec Králové,Czech Republic,1
+2002,Dupage,United States,Mumbai,India,1
+2002,Dupage,United States,Qingdao,China,2
+2002,Dupage,United States,Shanghai,China,1
+2002,Dupage,United States,Tai'an,China,1
+2002,Durham,United States,Essex,United States,1
+2002,Durham,United States,Hartford,United States,1
+2002,Durham,United States,Mumbai,India,1
+2002,Durham,United States,New Haven,United States,22
+2002,Durham,United States,New York,United States,1
+2002,Durham,United States,San Diego,United States,1
+2002,Durham,United States,Shanghai,China,2
+2002,Durham,United States,Tolland,United States,1
+2002,Düsseldorf,Germany,Ekurhuleni,South Africa,2
+2002,Düsseldorf,Germany,Köln,Germany,5
+2002,Düsseldorf,Germany,Kürten,Germany,1
+2002,Düsseldorf,Germany,Scenic Rim,Australia,1
+2002,Düsseldorf,Germany,Wuppertal,Germany,1
+2002,East Riding of Yorkshire,United Kingdom,London,United Kingdom,1
+2002,East Riding of Yorkshire,United Kingdom,North West Leicestershire,United Kingdom,1
+2002,East Riding of Yorkshire,United Kingdom,Powys,United Kingdom,1
+2002,East Riding of Yorkshire,United Kingdom,Shanghai,China,2
+2002,East Riding of Yorkshire,United Kingdom,Uttlesford,United Kingdom,1
+2002,Egmore Nungabakkam,India,King,United States,1
+2002,Egmore Nungabakkam,India,Mylapore Tiruvallikk,India,1
+2002,Eindhoven,Netherlands,Hefei,China,2
+2002,Eindhoven,Netherlands,Shanghai,China,6
+2002,Eindhoven,Netherlands,Shenzhen,China,2
+2002,Ekurhuleni,South Africa,Greater Sudbury,Canada,2
+2002,Ekurhuleni,South Africa,Köln,Germany,4
+2002,Ekurhuleni,South Africa,Los Angeles,United States,1
+2002,Ekurhuleni,South Africa,Mandurah,Australia,1
+2002,Ekurhuleni,South Africa,Mundargi,India,1
+2002,Ekurhuleni,South Africa,New Westminster,Canada,1
+2002,Ekurhuleni,South Africa,Nkandla,South Africa,1
+2002,Ekurhuleni,South Africa,Saldanha Bay,South Africa,2
+2002,Ekurhuleni,South Africa,Timmins,Canada,1
+2002,Ekurhuleni,South Africa,Vancouver,Canada,2
+2002,Ekurhuleni,South Africa,Warszawa,Poland,1
+2002,El Paso,United States,Juárez,Mexico,6
+2002,El Paso,United States,Rosales,Mexico,4
+2002,El Paso,United States,Tuscola,United States,1
+2002,Elmenhorst/Lichtenhagen,Germany,Jaçanã,Brazil,1
+2002,Elmenhorst/Lichtenhagen,Germany,Rostock,Germany,1
+2002,Emfuleni,South Africa,Metsimaholo,South Africa,2
+2002,Emfuleni,South Africa,Sonoma,United States,1
+2002,Emfuleni,South Africa,South Bucks,United Kingdom,1
+2002,Emmerting,Germany,Erlangen,Germany,1
+2002,Emsdetten,Germany,Istanbul,Turkey,1
+2002,Emsdetten,Germany,Izmir,Turkey,1
+2002,Ensenada,Mexico,León,Mexico,4
+2002,Erie,United States,Franklin,United States,4
+2002,Erie,United States,Lawrence,United States,4
+2002,Eschentzwiller,France,Fischingen,Germany,1
+2002,Eschentzwiller,France,Grenzach-Wyhlen,Germany,1
+2002,Eschentzwiller,France,Mumbai,India,3
+2002,Eschentzwiller,France,Muttenz,Switzerland,1
+2002,Eschentzwiller,France,Schopfheim,Germany,1
+2002,Espoo,Finland,Helsinki,Finland,2
+2002,Espoo,Finland,Nanjing,China,1
+2002,Espoo,Finland,Shanghai,China,1
+2002,Espoo,Finland,Sipoo,Finland,1
+2002,Essen,Germany,Senden,Germany,3
+2002,Essen,Germany,Shanghai,China,3
+2002,Essex,United States,Fort Tondiarpet,India,2
+2002,Essex,United States,HaMerkaz,Israel,1
+2002,Essex,United States,Harris,United States,1
+2002,Essex,United States,Hartford,United States,1
+2002,Essex,United States,Hennepin,United States,1
+2002,Essex,United States,Hudson,United States,1
+2002,Essex,United States,Istanbul,Turkey,3
+2002,Essex,United States,Jackson,United States,4
+2002,Essex,United States,Juárez,Mexico,2
+2002,Essex,United States,Livingston,United States,1
+2002,Essex,United States,Los Angeles,United States,8
+2002,Essex,United States,Macomb,United States,2
+2002,Essex,United States,Marin,United States,2
+2002,Essex,United States,Mercer,United States,3
+2002,Essex,United States,Middlesex,United States,29
+2002,Essex,United States,Monmouth,United States,1
+2002,Essex,United States,Monroe,United States,1
+2002,Essex,United States,Montgomery,United States,7
+2002,Essex,United States,Morris,United States,6
+2002,Essex,United States,Mumbai,India,1
+2002,Essex,United States,New Haven,United States,22
+2002,Essex,United States,New York,United States,1
+2002,Essex,United States,Nkonkobe,South Africa,1
+2002,Essex,United States,Norfolk,United States,2
+2002,Essex,United States,Oakland,United States,2
+2002,Essex,United States,Orange,United States,1
+2002,Essex,United States,Pinellas,United States,1
+2002,Essex,United States,San Diego,United States,3
+2002,Essex,United States,San Mateo,United States,1
+2002,Essex,United States,Santa Clara,United States,5
+2002,Essex,United States,Shanghai,China,4
+2002,Essex,United States,Somerset,United States,1
+2002,Essex,United States,Suffolk,United States,4
+2002,Essex,United States,Tolland,United States,1
+2002,Essex,United States,Union,United States,15
+2002,Essex,United States,Ventura,United States,16
+2002,Essex,United States,Viçosa,Brazil,1
+2002,Essex,United States,Worcester,United States,1
+2002,Essex,United States,Xiamen,China,1
+2002,Fairfield,United States,Fayette,United States,3
+2002,Fairfield,United States,Hartford,United States,3
+2002,Fairfield,United States,Massy,France,4
+2002,Fairfield,United States,Montgomery,United States,3
+2002,Fairfield,United States,Mumbai,India,2
+2002,Fairfield,United States,New Haven,United States,49
+2002,Fairfield,United States,Ocean,United States,1
+2002,Fairfield,United States,Paris,France,6
+2002,Fairfield,United States,Se,Brazil,1
+2002,Fairfield,United States,Suzhou,China,1
+2002,Fairfield,United States,Westchester,United States,1
+2002,Fayette,United States,Paris,France,2
+2002,Fischingen,Germany,Grenzach-Wyhlen,Germany,1
+2002,Fischingen,Germany,Mumbai,India,3
+2002,Fischingen,Germany,Muttenz,Switzerland,1
+2002,Fischingen,Germany,Schopfheim,Germany,1
+2002,Florianopolis,Brazil,Jardim Paulista,Brazil,1
+2002,Florianopolis,Brazil,San Francisco,United States,1
+2002,Florianopolis,Brazil,Sherbrooke,Canada,4
+2002,Florianopolis,Brazil,São Carlos,Brazil,1
+2002,Florida,Chile,Utah,United States,2
+2002,Forest,United States,Santiago,Chile,1
+2002,Forrest,United States,Shanghai,China,3
+2002,Forsyth,United States,Se,Brazil,1
+2002,Fort Bend,United States,Harris,United States,2
+2002,Fort Bend,United States,Paris,France,2
+2002,Fort Bend,United States,Stavanger,Norway,2
+2002,Fort Bend,United States,Tapauá,Brazil,2
+2002,Fort Tondiarpet,India,Harris,United States,2
+2002,Fort Tondiarpet,India,Hartford,United States,1
+2002,Fort Tondiarpet,India,Hennepin,United States,1
+2002,Fort Tondiarpet,India,Hyderabad,India,2
+2002,Fort Tondiarpet,India,Jefferson,United States,1
+2002,Fort Tondiarpet,India,Kakinada,India,1
+2002,Fort Tondiarpet,India,Kanchipuram,India,3
+2002,Fort Tondiarpet,India,Mercer,United States,2
+2002,Fort Tondiarpet,India,Middlesex,United States,4
+2002,Fort Tondiarpet,India,Milton Keynes,United Kingdom,1
+2002,Fort Tondiarpet,India,Monmouth,United States,4
+2002,Fort Tondiarpet,India,Norfolk,United States,1
+2002,Fort Tondiarpet,India,Oakland,United States,1
+2002,Fort Tondiarpet,India,Pauri,India,1
+2002,Fort Tondiarpet,India,Rensselaer,United States,1
+2002,Fort Tondiarpet,India,Schenectady,United States,1
+2002,Fort Tondiarpet,India,Suffolk,United States,1
+2002,Fort Tondiarpet,India,Tiruchchirappalli,India,1
+2002,Fort Tondiarpet,India,Turaiyur,India,5
+2002,Fort Tondiarpet,India,Vinukonda,India,1
+2002,Fort Tondiarpet,India,Westchester,United States,3
+2002,Fort Tondiarpet,India,Wiltshire,United Kingdom,1
+2002,Foshan,China,Quanzhou,China,1
+2002,Foshan,China,Santa Clara,United States,5
+2002,Foshan,China,Shenzhen,China,1
+2002,Foshan,China,Tianjin,China,1
+2002,Franca,Brazil,São Carlos,Brazil,2
+2002,Frankfurt am Main,Germany,Hattersheim am Main,Germany,2
+2002,Frankfurt am Main,Germany,Santiago,Chile,6
+2002,Franklin,United States,Lawrence,United States,1
+2002,Franklin,United States,Livingston,United States,1
+2002,Franklin,United States,Macomb,United States,1
+2002,Franklin,United States,Monmouth,United States,1
+2002,Franklin,United States,Mumbai,India,1
+2002,Franklin,United States,Nkonkobe,South Africa,1
+2002,Franklin,United States,Oakland,United States,6
+2002,Franklin,United States,Pune,India,3
+2002,Franklin,United States,Santa Clara,United States,2
+2002,Franklin,United States,Shanghai,China,3
+2002,Frascati,Italy,Grottaferrata,Italy,2
+2002,Frascati,Italy,Nagpur,India,2
+2002,Fraser-Fort George F,Canada,Nkonkobe,South Africa,1
+2002,Frederick,United States,Loudoun,United States,2
+2002,Frederick,United States,Montgomery,United States,2
+2002,Frederick,United States,Prince George's,United States,1
+2002,Fuzhou,China,Kingston,Australia,1
+2002,Gar,China,Gönnheim,Germany,1
+2002,Gar,China,Heßheim,Germany,3
+2002,Gar,China,Kastellaun,Germany,3
+2002,Gar,China,Lambsheim,Germany,1
+2002,Gar,China,Landau in der Pfalz,Germany,1
+2002,Gar,China,Laudenbach,Germany,3
+2002,Gar,China,Ludwigshafen am Rhein,Germany,4
+2002,Gar,China,Mannheim,Germany,19
+2002,Ghaziabad,India,Gurgaon,India,7
+2002,Ghaziabad,India,Hyderabad,India,30
+2002,Ghaziabad,India,Lucknow,India,2
+2002,Ghaziabad,India,Mumbai,India,1
+2002,Ghaziabad,India,Pune,India,15
+2002,Gifu,Japan,Guangzhou,China,1
+2002,Gimpo,South Korea,Xi'an,China,3
+2002,Goes,Netherlands,Schenectady,United States,1
+2002,Goheung,South Korea,Seoul,South Korea,1
+2002,Goheung,South Korea,Shenzhen,China,1
+2002,Goheung,South Korea,Suwon,South Korea,1
+2002,Gopichettipalaiyam,India,Mylapore Tiruvallikk,India,1
+2002,Govan Mbeki,South Africa,Stellenbosch,South Africa,2
+2002,Greater Sudbury,Canada,New Westminster,Canada,2
+2002,Greater Sudbury,Canada,Timmins,Canada,2
+2002,Greater Sudbury,Canada,Vancouver,Canada,4
+2002,Greene,United States,Lafayette,United States,3
+2002,Grenzach-Wyhlen,Germany,Mumbai,India,3
+2002,Grenzach-Wyhlen,Germany,Muttenz,Switzerland,1
+2002,Grenzach-Wyhlen,Germany,Schopfheim,Germany,1
+2002,Griesheim,Germany,Montgomery,United States,1
+2002,Griesheim,Germany,Tampere,Finland,1
+2002,Grottaferrata,Italy,Nagpur,India,1
+2002,Gräfelfing,Germany,Monterey,United States,1
+2002,Gräfelfing,Germany,München,Germany,2
+2002,Gräfelfing,Germany,Planegg,Germany,1
+2002,Gräfelfing,Germany,Shanghai,China,1
+2002,Guadalajara,Mexico,Mobile,United States,2
+2002,Guadalajara,Mexico,San Diego,United States,4
+2002,Guadalajara,Mexico,Tlajomulco de Zúñiga,Mexico,1
+2002,Guadalajara,Mexico,Travis,United States,1
+2002,Guadalajara,Mexico,Zapopan,Mexico,1
+2002,Guadalupe,Mexico,Hidalgo,United States,1
+2002,Guadalupe,Mexico,Miami-Dade,United States,4
+2002,Guadalupe,Mexico,Monterrey,Mexico,3
+2002,Guanajuato,Mexico,León,Mexico,4
+2002,Guanajuato,Mexico,Monmouth,United States,1
+2002,Guanajuato,Mexico,Virginia Beach,United States,1
+2002,Guangzhou,China,Guelph,Canada,1
+2002,Guangzhou,China,Lake,United States,2
+2002,Guangzhou,China,Ruian,China,1
+2002,Guangzhou,China,Somerset,United States,1
+2002,Guarulhos,Brazil,Marseille,France,1
+2002,Guarulhos,Brazil,Pinheiros,Brazil,1
+2002,Guarulhos,Brazil,Rpa 3,Brazil,2
+2002,Guarulhos,Brazil,Santana de Parnaíba,Brazil,1
+2002,Gurgaon,India,Hyderabad,India,13
+2002,Gurgaon,India,Jagadhri,India,2
+2002,Gurgaon,India,Karimnagar,India,1
+2002,Gurgaon,India,Kharar,India,2
+2002,Gurgaon,India,Lake,United States,1
+2002,Gurgaon,India,Los Angeles,United States,1
+2002,Gurgaon,India,Lucknow,India,5
+2002,Gurgaon,India,Montgomery,United States,1
+2002,Gurgaon,India,Mumbai,India,2
+2002,Gurgaon,India,Orange,United States,1
+2002,Gurgaon,India,Pathanamthitta,India,1
+2002,Gurgaon,India,San Diego,United States,2
+2002,Gurgaon,India,Santa Clara,United States,9
+2002,Gurgaon,India,Sasvad,India,2
+2002,Gurgaon,India,Wien,Austria,1
+2002,Gwinnett,United States,Mercer,United States,2
+2002,Gwinnett,United States,Pindamonhangaba,Brazil,1
+2002,Gwinnett,United States,São Caetano do Sul,Brazil,1
+2002,Gwinnett,United States,São José dos Campos,Brazil,1
+2002,Gwinnett,United States,Taubaté,Brazil,1
+2002,Gwynedd,United Kingdom,Pinheiros,Brazil,1
+2002,Gwynedd,United Kingdom,São Carlos,Brazil,3
+2002,Gönnheim,Germany,Landau in der Pfalz,Germany,1
+2002,Gönnheim,Germany,Ludwigshafen am Rhein,Germany,1
+2002,HaMerkaz,Israel,Haifa,Israel,1
+2002,HaMerkaz,Israel,Harris,United States,1
+2002,HaMerkaz,Israel,Hennepin,United States,1
+2002,HaMerkaz,Israel,Hudson,United States,1
+2002,HaMerkaz,Israel,Istanbul,Turkey,1
+2002,HaMerkaz,Israel,Montgomery,United States,3
+2002,HaMerkaz,Israel,Shanghai,China,3
+2002,Haifa,Israel,Shanghai,China,6
+2002,Hamada,Japan,Izumo,Japan,2
+2002,Hamada,Japan,Lishui,China,1
+2002,Hamburg,Germany,Kullu,India,1
+2002,Hamilton,Canada,Worcester,United States,1
+2002,Hamilton,United States,Pima,United States,1
+2002,Hamilton,United States,Portage,United States,2
+2002,Hamilton,United States,Santiago,Chile,1
+2002,Hamilton,United States,Union,United States,3
+2002,Hamilton,United States,Vinukonda,India,3
+2002,Hamilton,United States,Xinghua,China,1
+2002,Handan shì,China,Shanghai,China,4
+2002,Hangzhou,China,Middlesex,United States,1
+2002,Hangzhou,China,San Diego,United States,5
+2002,Hangzhou,China,Shanghai,China,10
+2002,Hangzhou,China,Tianjin,China,2
+2002,Hannover,Germany,München,Germany,1
+2002,Haora,India,Hyderabad,India,2
+2002,Harbin,China,Monroe,United States,1
+2002,Harbin,China,Strasbourg,France,1
+2002,Harford,United States,Mumbai,India,2
+2002,Harris,United States,Hennepin,United States,1
+2002,Harris,United States,Hudson,United States,1
+2002,Harris,United States,Istanbul,Turkey,1
+2002,Harris,United States,La Plata,United States,1
+2002,Harris,United States,Montgomery,United States,3
+2002,Harris,United States,Mossel Bay,South Africa,4
+2002,Harris,United States,Paris,France,1
+2002,Harris,United States,Shanghai,China,4
+2002,Harris,United States,Stafford,United States,1
+2002,Harris,United States,Stavanger,Norway,1
+2002,Harrison,United States,Hyderabad,India,2
+2002,Harrison,United States,Sagar,India,1
+2002,Harrogate,United Kingdom,Leeds,United Kingdom,1
+2002,Harrogate,United Kingdom,Liverpool,United Kingdom,1
+2002,Harrogate,United Kingdom,Tongchuan,China,1
+2002,Hartford,United States,Hyderabad,India,5
+2002,Hartford,United States,Litchfield,United States,2
+2002,Hartford,United States,Los Angeles,United States,2
+2002,Hartford,United States,Middlesex,United States,1
+2002,Hartford,United States,Montgomery,United States,2
+2002,Hartford,United States,Morumbi,Brazil,1
+2002,Hartford,United States,Mumbai,India,4
+2002,Hartford,United States,New Castle,United States,2
+2002,Hartford,United States,New Haven,United States,97
+2002,Hartford,United States,New York,United States,1
+2002,Hartford,United States,Oakland,United States,1
+2002,Hartford,United States,Ocean,United States,2
+2002,Hartford,United States,Rensselaer,United States,1
+2002,Hartford,United States,San Diego,United States,1
+2002,Hartford,United States,Schenectady,United States,3
+2002,Hartford,United States,Sullivan,United States,2
+2002,Hartford,United States,Talcher,India,3
+2002,Hartford,United States,Tarrant,United States,1
+2002,Hartford,United States,Tolland,United States,4
+2002,Hartford,United States,Vinukonda,India,2
+2002,Hattersheim am Main,Germany,Santiago,Chile,6
+2002,Hawaii,United States,Nucleo Bandeirante,Brazil,3
+2002,Hays,United States,Orange,United States,4
+2002,Helsinki,Finland,Oulu,Finland,4
+2002,Helsinki,Finland,Pernaja,Finland,4
+2002,Helsinki,Finland,Shanghai,China,4
+2002,Helsinki,Finland,Sipoo,Finland,4
+2002,Hennepin,United States,Hudson,United States,1
+2002,Hennepin,United States,Istanbul,Turkey,1
+2002,Hennepin,United States,Jefferson,United States,1
+2002,Hennepin,United States,Montgomery,United States,3
+2002,Hennepin,United States,Orange,United States,2
+2002,Hennepin,United States,Santa Clara,United States,1
+2002,Hennepin,United States,Turaiyur,India,1
+2002,Hennepin,United States,Vinukonda,India,1
+2002,Hennepin,United States,Wake,United States,2
+2002,Herenthout,Belgium,Montgomery,United States,2
+2002,Herenthout,Belgium,San Diego,United States,1
+2002,Heßheim,Germany,Kastellaun,Germany,3
+2002,Heßheim,Germany,Lambsheim,Germany,1
+2002,Heßheim,Germany,Laudenbach,Germany,3
+2002,Heßheim,Germany,Ludwigshafen am Rhein,Germany,3
+2002,Heßheim,Germany,Mannheim,Germany,9
+2002,Hidalgo,United States,Miami-Dade,United States,1
+2002,Homnabad,India,Mumbai,India,2
+2002,Homnabad,India,Thane,India,1
+2002,Homnabad,India,Vasai,India,1
+2002,Horizontina,Brazil,Rock Island,United States,1
+2002,Howard,United States,Loudoun,United States,1
+2002,Howard,United States,Montgomery,United States,2
+2002,Huangshan,China,Lhasa,China,3
+2002,Huangshan,China,Panzhihua,China,3
+2002,Huangshi,China,Washoe,United States,1
+2002,Hudson,United States,Istanbul,Turkey,1
+2002,Hudson,United States,Montgomery,United States,3
+2002,Huixquilucan,Mexico,Lochristi,Belgium,1
+2002,Huixquilucan,Mexico,Spartanburg,United States,1
+2002,Hunchun,China,Seoul,South Korea,2
+2002,Hunters Hill,Australia,Madurai,India,1
+2002,Huntingdonshire,United Kingdom,Shanghai,China,2
+2002,Huntingdonshire,United Kingdom,South Cambridgeshire,United Kingdom,1
+2002,Hyderabad,India,King,United States,6
+2002,Hyderabad,India,Kopargaon,India,1
+2002,Hyderabad,India,Lake,United States,6
+2002,Hyderabad,India,Litchfield,United States,1
+2002,Hyderabad,India,Lucknow,India,25
+2002,Hyderabad,India,Malappuram,India,5
+2002,Hyderabad,India,Medchal,India,1
+2002,Hyderabad,India,Oakland,United States,3
+2002,Hyderabad,India,Old Heritage City,India,8
+2002,Hyderabad,India,Pauri,India,1
+2002,Hyderabad,India,Pune,India,36
+2002,Hyderabad,India,Sagar,India,2
+2002,Hyderabad,India,San Diego,United States,2
+2002,Hyderabad,India,San Mateo,United States,5
+2002,Hyderabad,India,Santa Clara,United States,9
+2002,Hyderabad,India,Sasvad,India,3
+2002,Hyderabad,India,South Cambridgeshire,United Kingdom,3
+2002,Hyderabad,India,Sullivan,United States,1
+2002,Hyderabad,India,Talcher,India,2
+2002,Hyderabad,India,Tarrant,United States,1
+2002,Hyderabad,India,Tirur,India,10
+2002,Hyderabad,India,Trikuta Nagar,India,1
+2002,Hyderabad,India,Trivandrum,India,25
+2002,Hyderabad,India,Vinukonda,India,9
+2002,Höganäs,Sweden,Linköping,Sweden,2
+2002,Höganäs,Sweden,Malmö,Sweden,2
+2002,Höganäs,Sweden,Santo Amaro,Brazil,2
+2002,Iguatemi,Brazil,Jardim Paulista,Brazil,1
+2002,Iguatemi,Brazil,Mogi das Cruzes,Brazil,1
+2002,Iguatemi,Brazil,Santo Amaro,Brazil,1
+2002,Indian River,United States,Placer,United States,1
+2002,Indian River,United States,Santa Barbara,United States,8
+2002,Irapuato,Mexico,Salamanca,Mexico,1
+2002,Irapuato,Mexico,Temuco,Chile,1
+2002,Iredell,United States,Porto Alegre,Brazil,2
+2002,Iredell,United States,Salt Lake,United States,2
+2002,Istanbul,Turkey,Izmir,Turkey,2
+2002,Istanbul,Turkey,Jackson,United States,2
+2002,Istanbul,Turkey,Los Angeles,United States,4
+2002,Istanbul,Turkey,Marin,United States,1
+2002,Istanbul,Turkey,Middlesex,United States,3
+2002,Istanbul,Turkey,Montgomery,United States,3
+2002,Istanbul,Turkey,Mönchengladbach,Germany,1
+2002,Istanbul,Turkey,Oakland,United States,3
+2002,Istanbul,Turkey,Rensselaer,United States,1
+2002,Istanbul,Turkey,Saratoga,United States,2
+2002,Istanbul,Turkey,Schenectady,United States,4
+2002,Istanbul,Turkey,Schoharie,United States,1
+2002,Istanbul,Turkey,Ventura,United States,8
+2002,Istanbul,Turkey,Yüreğir,Turkey,2
+2002,Istanbul,Turkey,İnönü,Turkey,1
+2002,Itaim Bibi,Brazil,Jabaquara,Brazil,1
+2002,Itaim Bibi,Brazil,Lajeado,Brazil,1
+2002,Itaim Bibi,Brazil,Santo André,Brazil,1
+2002,Itaim Bibi,Brazil,Se,Brazil,1
+2002,Ivrea,Italy,Velbert,Germany,5
+2002,Ivrea,Italy,Wuppertal,Germany,7
+2002,Ixtlahuacán del Río,Mexico,Zapopan,Mexico,1
+2002,Izmir,Turkey,Mönchengladbach,Germany,1
+2002,Izmir,Turkey,İnönü,Turkey,1
+2002,Izumo,Japan,Lishui,China,2
+2002,Jabaquara,Brazil,Kangasala,Finland,2
+2002,Jabaquara,Brazil,Lajeado,Brazil,1
+2002,Jabaquara,Brazil,Pirkkala,Finland,2
+2002,Jabaquara,Brazil,Santa Felicidade,Brazil,1
+2002,Jabaquara,Brazil,Santo André,Brazil,1
+2002,Jabaquara,Brazil,Se,Brazil,1
+2002,Jabaquara,Brazil,Sorocaba,Brazil,4
+2002,Jabaquara,Brazil,Tampere,Finland,2
+2002,Jacareí,Brazil,Middlesex,United States,1
+2002,Jacareí,Brazil,São José dos Campos,Brazil,7
+2002,Jackson,United States,Johnson,United States,1
+2002,Jackson,United States,Los Angeles,United States,8
+2002,Jackson,United States,Marin,United States,2
+2002,Jackson,United States,Middlesex,United States,6
+2002,Jackson,United States,Ventura,United States,16
+2002,Jagadhri,India,Kharar,India,1
+2002,Jamshedpur,India,Palampur,India,2
+2002,Jardim Paulista,Brazil,Mogi das Cruzes,Brazil,1
+2002,Jardim Paulista,Brazil,Rapperswil-Jona,Switzerland,2
+2002,Jardim Paulista,Brazil,Ribeirao Preto,Brazil,1
+2002,Jardim Paulista,Brazil,São Carlos,Brazil,1
+2002,Jardim Paulista,Brazil,Vila Mariana,Brazil,4
+2002,Jardim Paulista,Brazil,Wohlen,Switzerland,2
+2002,Jardim Paulista,Brazil,Zürich,Switzerland,2
+2002,Jaçanã,Brazil,Rostock,Germany,1
+2002,Jefferson,United States,Monterey,United States,1
+2002,Jefferson,United States,Montgomery,United States,2
+2002,Jefferson,United States,Payne,United States,1
+2002,Jefferson,United States,Qingdao,China,1
+2002,Jefferson,United States,Shanghai,China,1
+2002,Jefferson,United States,Turaiyur,India,1
+2002,Jefferson,United States,Vinukonda,India,3
+2002,Jeonju,South Korea,Shenzhen,China,1
+2002,Ji An,China,Orange,United States,2
+2002,Jinan,China,Maricopa,United States,2
+2002,Jinan,China,Marion,United States,6
+2002,Jindo,South Korea,Suwon,South Korea,1
+2002,Jingmen,China,Somerset,United States,2
+2002,Johnson,United States,Köln,Germany,4
+2002,Johnson,United States,Langenfeld (Rhld.),Germany,4
+2002,Johnson,United States,Leichlingen (Rhld.),Germany,4
+2002,Johnson,United States,Leverkusen,Germany,8
+2002,Johnson,United States,Lohmar,Germany,4
+2002,Johnson,United States,Se,Brazil,1
+2002,Johnson,United States,Vinhedo,Brazil,4
+2002,Joinville,Brazil,Pirabeiraba,Brazil,3
+2002,Joinville,Brazil,Sacoma,Brazil,5
+2002,Joinville,Brazil,São Bernardo do Campo,Brazil,8
+2002,Joinville,Brazil,Tres Aliancas,Brazil,1
+2002,Joinville,Brazil,Vargem,Brazil,1
+2002,Juárez,Mexico,Oakland,United States,2
+2002,Juárez,Mexico,Tuscola,United States,1
+2002,Järfälla,Sweden,Kolkata,India,1
+2002,Järfälla,Sweden,Kävlinge,Sweden,1
+2002,Järfälla,Sweden,Siedlce,Poland,1
+2002,Kakinada,India,Pauri,India,1
+2002,Kalka,India,Mambalam Gundy,India,1
+2002,Kalka,India,Mylapore Tiruvallikk,India,1
+2002,Kalka,India,Thane,India,2
+2002,Kalyan,India,Mumbai,India,2
+2002,Kalyan,India,Pune,India,1
+2002,Kalyan,India,Santa Clara,United States,4
+2002,Kalyan,India,Thane,India,1
+2002,Kamp-Lintfort,Germany,Krefeld,Germany,1
+2002,Kamp-Lintfort,Germany,Langenfeld (Rhld.),Germany,1
+2002,Kamp-Lintfort,Germany,Wuxi,China,1
+2002,Kangasala,Finland,Pirkkala,Finland,2
+2002,Kangasala,Finland,Sorocaba,Brazil,4
+2002,Kangasala,Finland,Tampere,Finland,2
+2002,Kanpur,India,Monterey,United States,1
+2002,Kanpur,India,New Haven,United States,5
+2002,Kanpur,India,Orange,United States,1
+2002,Kanpur,India,Prince George's,United States,1
+2002,Kanpur,India,Westchester,United States,1
+2002,Karimnagar,India,Pathanamthitta,India,1
+2002,Kashipur,India,Mysore,India,15
+2002,Kastellaun,Germany,Lambsheim,Germany,1
+2002,Kastellaun,Germany,Laudenbach,Germany,3
+2002,Kastellaun,Germany,Ludwigshafen am Rhein,Germany,3
+2002,Kastellaun,Germany,Mannheim,Germany,9
+2002,Kastl,Germany,Washington,United States,1
+2002,Kenosha,United States,Lake,United States,21
+2002,Kenosha,United States,Medina,United States,3
+2002,Kenosha,United States,Racine,United States,3
+2002,Kenosha,United States,Shanghai,China,1
+2002,Kenosha,United States,Waller,United States,3
+2002,Kenosha,United States,Waukesha,United States,1
+2002,Kenosha,United States,Zengcheng,China,1
+2002,Kent,United States,Monmouth,United States,1
+2002,Kent,United States,Natrona,United States,1
+2002,Kent,United States,Ninghe,China,1
+2002,Kent,United States,Nkonkobe,South Africa,1
+2002,Kent,United States,Ottawa,United States,2
+2002,Kent,United States,San Bernardino,United States,1
+2002,Kerzers,Switzerland,Nkonkobe,South Africa,1
+2002,Kerzers,Switzerland,Ward,United States,1
+2002,King,United States,Medina,United States,70
+2002,King,United States,Middlesex,United States,1
+2002,King,United States,Montgomery,United States,70
+2002,King,United States,Mumbai,India,2
+2002,King,United States,Portage,United States,70
+2002,King,United States,San Diego,United States,2
+2002,King,United States,Shanghai,China,10
+2002,King,United States,Snohomish,United States,140
+2002,King,United States,Tarrant,United States,1
+2002,King,United States,Wake,United States,1
+2002,Kleinostheim,Germany,Offenbach am Main,Germany,1
+2002,Kleinostheim,Germany,Rosenheim,Germany,1
+2002,Kleinostheim,Germany,Rostock,Germany,1
+2002,Kocaeli Merkezi,Turkey,Oakland,United States,1
+2002,Kolding,Denmark,San Pedro Garza García,Mexico,1
+2002,Kolding,Denmark,Sønderborg,Denmark,1
+2002,Kolkata,India,Kävlinge,Sweden,1
+2002,Kolkata,India,Siedlce,Poland,1
+2002,Krefeld,Germany,Langenfeld (Rhld.),Germany,2
+2002,Krefeld,Germany,Münster,Germany,1
+2002,Krefeld,Germany,Wuxi,China,3
+2002,Kronau,Germany,Ludwigshafen am Rhein,Germany,2
+2002,Kronau,Germany,Nußloch,Germany,2
+2002,Kronau,Germany,Wiesloch,Germany,2
+2002,Kullu,India,Mysore,India,2
+2002,Kullu,India,Vijayawada,India,4
+2002,Kävlinge,Sweden,Siedlce,Poland,1
+2002,Köln,Germany,Kürten,Germany,1
+2002,Köln,Germany,Langenfeld (Rhld.),Germany,2
+2002,Köln,Germany,Leichlingen (Rhld.),Germany,2
+2002,Köln,Germany,Leverkusen,Germany,4
+2002,Köln,Germany,Lohmar,Germany,2
+2002,Köln,Germany,Scenic Rim,Australia,1
+2002,Köln,Germany,Vinhedo,Brazil,2
+2002,Köln,Germany,Wuppertal,Germany,1
+2002,Kürten,Germany,Scenic Rim,Australia,1
+2002,Kürten,Germany,Wuppertal,Germany,1
+2002,La Celle-Saint-Cloud,France,Le Chesnay,France,2
+2002,La Celle-Saint-Cloud,France,Shanghai,China,5
+2002,La Plata,United States,Stafford,United States,1
+2002,LaSalle,Canada,Lakeshore,Canada,1
+2002,LaSalle,Canada,Nkonkobe,South Africa,1
+2002,LaSalle,Canada,Oakland,United States,1
+2002,Lafayette,United States,Montgomery,United States,2
+2002,Lafayette,United States,Mumbai,India,1
+2002,Lafayette,United States,Nkonkobe,South Africa,2
+2002,Lafayette,United States,Oakland,United States,1
+2002,Lafayette,United States,Palm Beach,United States,1
+2002,Lafayette,United States,Philadelphia,United States,1
+2002,Lagoa,Brazil,Niterói,Brazil,2
+2002,Lagoa,Brazil,Oliveira dos Brejinhos,Brazil,1
+2002,Lagoa,Brazil,Ramos,Brazil,1
+2002,Lagoa,Brazil,Santa Teresa,Brazil,1
+2002,Lagoa,Brazil,Tijuca,Brazil,3
+2002,Laibin,China,Orange,United States,1
+2002,Lajeado,Brazil,Santo André,Brazil,1
+2002,Lajeado,Brazil,Se,Brazil,1
+2002,Lake,United States,Medina,United States,7
+2002,Lake,United States,Middlesex,United States,1
+2002,Lake,United States,Somerset,United States,1
+2002,Lake,United States,Waller,United States,7
+2002,Lakeshore,Canada,Nkonkobe,South Africa,1
+2002,Lakeshore,Canada,Oakland,United States,1
+2002,Lambsheim,Germany,Laudenbach,Germany,1
+2002,Lambsheim,Germany,Ludwigshafen am Rhein,Germany,1
+2002,Lambsheim,Germany,Mannheim,Germany,2
+2002,Landau in der Pfalz,Germany,Ludwigshafen am Rhein,Germany,1
+2002,Langenau,Germany,München,Germany,1
+2002,Langenfeld (Rhld.),Germany,Leichlingen (Rhld.),Germany,2
+2002,Langenfeld (Rhld.),Germany,Leverkusen,Germany,4
+2002,Langenfeld (Rhld.),Germany,Lohmar,Germany,2
+2002,Langenfeld (Rhld.),Germany,Vinhedo,Brazil,2
+2002,Langenfeld (Rhld.),Germany,Wuxi,China,2
+2002,Lanzhou,China,Shanghai,China,1
+2002,Larimer,United States,Lee,United States,2
+2002,Larimer,United States,Niterói,Brazil,1
+2002,Larimer,United States,Petrópolis,Brazil,1
+2002,Larimer,United States,Sacramento,United States,1
+2002,Laudenbach,Germany,Ludwigshafen am Rhein,Germany,3
+2002,Laudenbach,Germany,Mannheim,Germany,9
+2002,Lauf a.d. Pegnitz,Germany,Nkonkobe,South Africa,1
+2002,Lauf a.d. Pegnitz,Germany,Oakland,United States,1
+2002,Lausanne,Switzerland,Noizay,France,1
+2002,Lausanne,Switzerland,Shanghai,China,1
+2002,Le Chesnay,France,Shanghai,China,5
+2002,Lee,United States,Sacramento,United States,1
+2002,Lee,United States,Shanghai,China,1
+2002,Leeds,United Kingdom,Liverpool,United Kingdom,1
+2002,Leeds,United Kingdom,Tongchuan,China,1
+2002,Leichlingen (Rhld.),Germany,Leverkusen,Germany,4
+2002,Leichlingen (Rhld.),Germany,Lohmar,Germany,2
+2002,Leichlingen (Rhld.),Germany,Vinhedo,Brazil,2
+2002,Leipzig,Germany,Rostock,Germany,1
+2002,Leipzig,Germany,Weinheim,Germany,1
+2002,Lessines,Belgium,Zapopan,Mexico,1
+2002,Leverkusen,Germany,Lohmar,Germany,4
+2002,Leverkusen,Germany,Vinhedo,Brazil,4
+2002,Lexington,United States,Multnomah,United States,1
+2002,Lexington,United States,Shahjahanpur,India,1
+2002,Lexington,United States,Washington,United States,3
+2002,Lhasa,China,Panzhihua,China,3
+2002,Lianyuan,China,Santa Clara,United States,1
+2002,Limeira,Brazil,Macomb,United States,1
+2002,Limeira,Brazil,Piracicaba,Brazil,2
+2002,Limeira,Brazil,Rio Claro,Brazil,1
+2002,Linfen,China,Sacramento,United States,1
+2002,Linköping,Sweden,Malmö,Sweden,1
+2002,Linköping,Sweden,Santo Amaro,Brazil,2
+2002,Litchfield,United States,Sullivan,United States,1
+2002,Liuzhou,China,Shenzhen,China,6
+2002,Liverpool,United Kingdom,Tongchuan,China,1
+2002,Livingston,United States,Macomb,United States,3
+2002,Livingston,United States,Monmouth,United States,1
+2002,Livingston,United States,Monroe,United States,1
+2002,Livingston,United States,Nkonkobe,South Africa,7
+2002,Livingston,United States,Oakland,United States,12
+2002,Lochristi,Belgium,Spartanburg,United States,1
+2002,Lohmar,Germany,Vinhedo,Brazil,2
+2002,London,United Kingdom,Maricopa,United States,1
+2002,London,United Kingdom,Mumbai,India,2
+2002,London,United Kingdom,New York,United States,3
+2002,London,United Kingdom,North West Leicestershire,United Kingdom,1
+2002,London,United Kingdom,Peoria,United States,1
+2002,London,United Kingdom,Powys,United Kingdom,1
+2002,London,United Kingdom,Richmond,United States,1
+2002,London,United Kingdom,Se,Brazil,1
+2002,London,United Kingdom,Shanghai,China,2
+2002,London,United Kingdom,South Cambridgeshire,United Kingdom,4
+2002,London,United Kingdom,Usingen,Germany,1
+2002,London,United Kingdom,Uttlesford,United Kingdom,1
+2002,Los Angeles,United States,Marin,United States,4
+2002,Los Angeles,United States,Middlesex,United States,12
+2002,Los Angeles,United States,Montgomery,United States,6
+2002,Los Angeles,United States,Morris,United States,1
+2002,Los Angeles,United States,Mundargi,India,1
+2002,Los Angeles,United States,New Castle,United States,1
+2002,Los Angeles,United States,Nkonkobe,South Africa,1
+2002,Los Angeles,United States,Oakland,United States,1
+2002,Los Angeles,United States,Orange,United States,11
+2002,Los Angeles,United States,Pune,India,1
+2002,Los Angeles,United States,San Diego,United States,7
+2002,Los Angeles,United States,Shanghai,China,3
+2002,Los Angeles,United States,Siddapur,India,4
+2002,Los Angeles,United States,Sonoma,United States,1
+2002,Los Angeles,United States,Stone,United States,1
+2002,Los Angeles,United States,Tultitlán,Mexico,1
+2002,Los Angeles,United States,Vanderburgh,United States,1
+2002,Los Angeles,United States,Ventura,United States,32
+2002,Los Angeles,United States,Vinukonda,India,1
+2002,Loudoun,United States,Montgomery,United States,6
+2002,Loudoun,United States,Prince George's,United States,1
+2002,Lucknow,India,Malappuram,India,3
+2002,Lucknow,India,Mumbai,India,1
+2002,Lucknow,India,Panaji,India,19
+2002,Lucknow,India,Pierzchnica,Poland,8
+2002,Lucknow,India,Sandila,India,9
+2002,Lucknow,India,Thane,India,4
+2002,Lucknow,India,Tirur,India,6
+2002,Lucknow,India,Unnao,India,1
+2002,Ludwigsburg,Germany,Murr,Germany,1
+2002,Ludwigsburg,Germany,Shanghai,China,1
+2002,Ludwigsburg,Germany,Stuttgart,Germany,1
+2002,Ludwigsburg,Germany,Wenden,Germany,1
+2002,Ludwigshafen am Rhein,Germany,Mannheim,Germany,9
+2002,Ludwigshafen am Rhein,Germany,Nußloch,Germany,2
+2002,Ludwigshafen am Rhein,Germany,Schriesheim,Germany,4
+2002,Ludwigshafen am Rhein,Germany,Wiesloch,Germany,2
+2002,Macomb,United States,Mercer,United States,1
+2002,Macomb,United States,Middlesex,United States,4
+2002,Macomb,United States,Monmouth,United States,2
+2002,Macomb,United States,Monroe,United States,1
+2002,Macomb,United States,Montgomery,United States,1
+2002,Macomb,United States,Morris,United States,3
+2002,Macomb,United States,Nanjing,China,2
+2002,Macomb,United States,Nkonkobe,South Africa,7
+2002,Macomb,United States,Oakland,United States,14
+2002,Macomb,United States,Pinellas,United States,1
+2002,Macomb,United States,Rio Claro,Brazil,1
+2002,Macomb,United States,Rosales,Mexico,1
+2002,Macomb,United States,Shanghai,China,6
+2002,Macomb,United States,Somerset,United States,1
+2002,Macomb,United States,Toronto,Canada,1
+2002,Macomb,United States,Union,United States,3
+2002,Macomb,United States,Washtenaw,United States,1
+2002,Macomb,United States,Wayne,United States,2
+2002,Madurai,India,Trivandrum,India,2
+2002,Maharashtra,India,Thane,India,1
+2002,Mainz,Germany,Taubaté,Brazil,1
+2002,Malappuram,India,Mangalore,India,1
+2002,Malappuram,India,Pune,India,3
+2002,Malappuram,India,Tirur,India,2
+2002,Malmö,Sweden,Santo Amaro,Brazil,1
+2002,Mangalore,India,Pune,India,2
+2002,Mannheim,Germany,Premià de Mar,Spain,1
+2002,Mannheim,Germany,Wuppertal,Germany,6
+2002,Maricopa,United States,Medinipur,India,1
+2002,Maricopa,United States,New York,United States,3
+2002,Maricopa,United States,Peoria,United States,3
+2002,Maricopa,United States,Pune,India,2
+2002,Maricopa,United States,Richmond,United States,1
+2002,Maricopa,United States,Se,Brazil,1
+2002,Maricopa,United States,Usingen,Germany,1
+2002,Marin,United States,Middlesex,United States,3
+2002,Marin,United States,Ventura,United States,8
+2002,Marion,Australia,Shanghai,China,1
+2002,Marktoberdorf,Germany,Naucalpan de Juárez,Mexico,2
+2002,Marseille,France,Oeste,Brazil,2
+2002,Marseille,France,Pampulha,Brazil,4
+2002,Marseille,France,Rpa 3,Brazil,2
+2002,Matriz,Brazil,Portao,Brazil,1
+2002,Matriz,Brazil,Santa Felicidade,Brazil,2
+2002,McDonough,United States,Nkonkobe,South Africa,1
+2002,McDonough,United States,Oakland,United States,1
+2002,McDonough,United States,San Diego,United States,3
+2002,Medchal,India,Mylapore Tiruvallikk,India,2
+2002,Medchal,India,Vadodara,India,1
+2002,Medina,United States,Montgomery,United States,1
+2002,Medina,United States,Portage,United States,1
+2002,Medina,United States,Snohomish,United States,2
+2002,Medina,United States,Waller,United States,1
+2002,Mercer,United States,Middlesex,United States,8
+2002,Mercer,United States,Monmouth,United States,5
+2002,Mercer,United States,Montgomery,United States,2
+2002,Mercer,United States,Morris,United States,4
+2002,Mercer,United States,Orange,United States,2
+2002,Mercer,United States,Pindamonhangaba,Brazil,5
+2002,Mercer,United States,Pinellas,United States,1
+2002,Mercer,United States,San Diego,United States,1
+2002,Mercer,United States,Shanghai,China,2
+2002,Mercer,United States,Shenyang Shì,China,4
+2002,Mercer,United States,Somerset,United States,1
+2002,Mercer,United States,São José dos Campos,Brazil,5
+2002,Mercer,United States,Taubaté,Brazil,5
+2002,Mercer,United States,Tippecanoe,United States,1
+2002,Mercer,United States,Union,United States,11
+2002,Mercer,United States,Worcester,United States,1
+2002,Mercer,United States,Yancheng,China,2
+2002,Mexicali,Mexico,Orange,United States,5
+2002,Miami-Dade,United States,Santiago,Chile,1
+2002,Miami-Dade,United States,Wuxi,China,1
+2002,Middlesex,United States,Monmouth,United States,6
+2002,Middlesex,United States,Montgomery,United States,11
+2002,Middlesex,United States,Morris,United States,18
+2002,Middlesex,United States,Morumbi,Brazil,1
+2002,Middlesex,United States,Nanjangud,India,2
+2002,Middlesex,United States,Naucalpan de Juárez,Mexico,1
+2002,Middlesex,United States,Norfolk,United States,4
+2002,Middlesex,United States,Orange,United States,2
+2002,Middlesex,United States,Pinellas,United States,4
+2002,Middlesex,United States,San Diego,United States,4
+2002,Middlesex,United States,San Mateo,United States,1
+2002,Middlesex,United States,Santa Clara,United States,4
+2002,Middlesex,United States,Shanghai,China,14
+2002,Middlesex,United States,Somerset,United States,6
+2002,Middlesex,United States,Suffolk,United States,3
+2002,Middlesex,United States,São José dos Campos,Brazil,2
+2002,Middlesex,United States,Tarrant,United States,1
+2002,Middlesex,United States,Toulouse,France,2
+2002,Middlesex,United States,Union,United States,35
+2002,Middlesex,United States,Ventura,United States,24
+2002,Middlesex,United States,Wake,United States,1
+2002,Middlesex,United States,Warren,United States,1
+2002,Middlesex,United States,Warszawa,Poland,1
+2002,Middlesex,United States,Washington,United States,1
+2002,Middlesex,United States,Worcester,United States,2
+2002,Middlesex,United States,Ya'an,China,1
+2002,Middlesex,United States,Zengcheng,China,1
+2002,Midland,United States,Shanghai,China,6
+2002,Milton Keynes,United Kingdom,Wuhan,China,1
+2002,Milwaukee,United States,Montréal,Canada,1
+2002,Milwaukee,United States,Saratoga,United States,1
+2002,Milwaukee,United States,Schenectady,United States,1
+2002,Milwaukee,United States,Summit,United States,1
+2002,Mississauga,Canada,Suzhou,China,1
+2002,Mobile,United States,San Diego,United States,4
+2002,Monmouth,United States,Montgomery,United States,2
+2002,Monmouth,United States,Morris,United States,3
+2002,Monmouth,United States,Nkonkobe,South Africa,2
+2002,Monmouth,United States,Oakland,United States,6
+2002,Monmouth,United States,Pinellas,United States,1
+2002,Monmouth,United States,San Bernardino,United States,1
+2002,Monmouth,United States,Saratoga,United States,2
+2002,Monmouth,United States,Schenectady,United States,1
+2002,Monmouth,United States,Shanghai,China,3
+2002,Monmouth,United States,Somerset,United States,1
+2002,Monmouth,United States,Union,United States,3
+2002,Monmouth,United States,Virginia Beach,United States,1
+2002,Monmouth,United States,Warren,United States,1
+2002,Monmouth,United States,Westchester,United States,2
+2002,Monroe,United States,Nkonkobe,South Africa,1
+2002,Monroe,United States,Oakland,United States,2
+2002,Monroe,United States,Shanghai,China,2
+2002,Monroe,United States,Strasbourg,France,1
+2002,Monroe,United States,Waukesha,United States,5
+2002,Montenegro,Brazil,Triunfo,Brazil,1
+2002,Monterey,United States,München,Germany,2
+2002,Monterey,United States,New Haven,United States,5
+2002,Monterey,United States,Planegg,Germany,1
+2002,Monterey,United States,Prince George's,United States,1
+2002,Monterey,United States,Shanghai,China,1
+2002,Monterrey,Mexico,Montgomery,United States,1
+2002,Monterrey,Mexico,Saratoga,United States,1
+2002,Monterrey,Mexico,Schenectady,United States,2
+2002,Montferrier-sur-Lez,France,Montpellier,France,2
+2002,Montferrier-sur-Lez,France,Saint-Andiol,France,1
+2002,Montferrier-sur-Lez,France,Saint-Gély-du-Fesc,France,1
+2002,Montferrier-sur-Lez,France,Tepic,Mexico,1
+2002,Montferrier-sur-Lez,France,Vinassan,France,1
+2002,Montgomery,United States,Morris,United States,4
+2002,Montgomery,United States,Mumbai,India,2
+2002,Montgomery,United States,New Castle,United States,1
+2002,Montgomery,United States,New Haven,United States,1
+2002,Montgomery,United States,Orange,United States,4
+2002,Montgomery,United States,Outagamie,United States,1
+2002,Montgomery,United States,Palm Beach,United States,2
+2002,Montgomery,United States,Philadelphia,United States,2
+2002,Montgomery,United States,Pinellas,United States,1
+2002,Montgomery,United States,Portage,United States,1
+2002,Montgomery,United States,Prince George's,United States,4
+2002,Montgomery,United States,San Diego,United States,3
+2002,Montgomery,United States,San Luis Obispo,United States,1
+2002,Montgomery,United States,Saratoga,United States,4
+2002,Montgomery,United States,Schenectady,United States,3
+2002,Montgomery,United States,Se,Brazil,2
+2002,Montgomery,United States,Shanghai,China,6
+2002,Montgomery,United States,Siddapur,India,1
+2002,Montgomery,United States,Snohomish,United States,2
+2002,Montgomery,United States,Solano,United States,1
+2002,Montgomery,United States,Somerset,United States,1
+2002,Montgomery,United States,Tampere,Finland,1
+2002,Montgomery,United States,Union,United States,9
+2002,Montgomery,United States,Vinukonda,India,1
+2002,Montgomery,United States,Worcester,United States,1
+2002,Montpellier,France,Saint-Andiol,France,2
+2002,Montpellier,France,Saint-Gély-du-Fesc,France,2
+2002,Montpellier,France,Tepic,Mexico,2
+2002,Montpellier,France,Vinassan,France,2
+2002,Montréal,Canada,Pune,India,1
+2002,Montréal,Canada,Saratoga,United States,1
+2002,Montréal,Canada,Schenectady,United States,1
+2002,Montréal,Canada,Shanghai,China,1
+2002,Montréal,Canada,Summit,United States,1
+2002,Morlanwelz,Belgium,Se,Brazil,1
+2002,Morlanwelz,Belgium,Wintrich,Germany,1
+2002,Morris,United States,Mumbai,India,2
+2002,Morris,United States,Nanjing,China,1
+2002,Morris,United States,Nkonkobe,South Africa,1
+2002,Morris,United States,Oakland,United States,1
+2002,Morris,United States,Pinellas,United States,3
+2002,Morris,United States,Shanghai,China,4
+2002,Morris,United States,Somerset,United States,3
+2002,Morris,United States,Stone,United States,1
+2002,Morris,United States,Union,United States,15
+2002,Mossel Bay,South Africa,Stjørdal,Norway,1
+2002,Mossel Bay,South Africa,Trondheim,Norway,1
+2002,Multnomah,United States,Shahjahanpur,India,1
+2002,Multnomah,United States,Tenali,India,1
+2002,Multnomah,United States,Washington,United States,4
+2002,Mumbai,India,Muttenz,Switzerland,3
+2002,Mumbai,India,New Haven,United States,69
+2002,Mumbai,India,New York,United States,1
+2002,Mumbai,India,Ocean,United States,1
+2002,Mumbai,India,Palm Beach,United States,1
+2002,Mumbai,India,Philadelphia,United States,1
+2002,Mumbai,India,Pune,India,14
+2002,Mumbai,India,San Diego,United States,1
+2002,Mumbai,India,Santa Clara,United States,2
+2002,Mumbai,India,Schopfheim,Germany,3
+2002,Mumbai,India,South Cambridgeshire,United Kingdom,2
+2002,Mumbai,India,Thane,India,8
+2002,Mumbai,India,Tolland,United States,1
+2002,Mumbai,India,Vasai,India,2
+2002,Mundargi,India,Santa Clara,United States,3
+2002,Murr,Germany,Shanghai,China,1
+2002,Murr,Germany,Stuttgart,Germany,1
+2002,Murr,Germany,Wenden,Germany,1
+2002,Muttenz,Switzerland,Schopfheim,Germany,1
+2002,Mylapore Tiruvallikk,India,Old Heritage City,India,3
+2002,Mylapore Tiruvallikk,India,Talab Tillo,India,1
+2002,Mylapore Tiruvallikk,India,Vadodara,India,4
+2002,Mysore,India,Nanjangud,India,4
+2002,Mönchengladbach,Germany,İnönü,Turkey,1
+2002,München,Germany,Ottobrunn,Germany,1
+2002,München,Germany,Pampulha,Brazil,1
+2002,München,Germany,Planegg,Germany,2
+2002,München,Germany,Shanghai,China,2
+2002,Münster,Germany,Wuxi,China,1
+2002,Nadadores,Mexico,North West Leicestershire,United Kingdom,1
+2002,Nadadores,Mexico,Val Verde,United States,4
+2002,Nagoya,Japan,Yachiyo,Japan,1
+2002,Nagpur,India,Pohang,South Korea,2
+2002,Nagpur,India,Santa Clara,United States,2
+2002,Nagpur,India,Seoul,South Korea,2
+2002,Nagpur,India,Suwon,South Korea,1
+2002,Namwon,South Korea,Xi'an,China,6
+2002,Namyangju,South Korea,Suwon,South Korea,12
+2002,Nanjangud,India,Toulouse,France,2
+2002,Nanjing,China,Oakland,United States,2
+2002,Nanjing,China,Qinhuangdao,China,1
+2002,Nanjing,China,San Bernardino,United States,8
+2002,Nanjing,China,Shanghai,China,2
+2002,Nanjing,China,Somerset,United States,2
+2002,Nanjing,China,Washington,United States,1
+2002,Nanjing,China,Washtenaw,United States,1
+2002,Nanjing,China,Wuhan,China,2
+2002,Natrona,United States,Ninghe,China,1
+2002,Natrona,United States,Ottawa,United States,2
+2002,Naucalpan de Juárez,Mexico,Somerset,United States,1
+2002,Naucalpan de Juárez,Mexico,Union,United States,1
+2002,Naucalpan de Juárez,Mexico,Warren,United States,1
+2002,New Castle,United States,Saint Louis,United States,2
+2002,New Castle,United States,Saratoga,United States,1
+2002,New Castle,United States,Shanghai,China,16
+2002,New Haven,United States,New York,United States,22
+2002,New Haven,United States,Ocean,United States,28
+2002,New Haven,United States,Prince George's,United States,5
+2002,New Haven,United States,San Diego,United States,22
+2002,New Haven,United States,Tolland,United States,22
+2002,New Westminster,Canada,Timmins,Canada,1
+2002,New Westminster,Canada,Vancouver,Canada,2
+2002,New York,United States,Peoria,United States,3
+2002,New York,United States,Richmond,United States,3
+2002,New York,United States,San Diego,United States,1
+2002,New York,United States,Se,Brazil,3
+2002,New York,United States,Tolland,United States,1
+2002,New York,United States,Usingen,Germany,3
+2002,Neyyattinkara,India,Trivandrum,India,1
+2002,Nijkerk,Netherlands,Niterói,Brazil,1
+2002,Nijkerk,Netherlands,Orange,United States,1
+2002,Nijmegen,Netherlands,Venlo,Netherlands,3
+2002,Ninghe,China,Ottawa,United States,2
+2002,Niterói,Brazil,Orange,United States,1
+2002,Niterói,Brazil,Petrópolis,Brazil,3
+2002,Nkonkobe,South Africa,Oakland,United States,31
+2002,Nkonkobe,South Africa,Ottawa,Canada,1
+2002,Nkonkobe,South Africa,Saint Clair,United States,1
+2002,Nkonkobe,South Africa,San Bernardino,United States,1
+2002,Nkonkobe,South Africa,San Diego,United States,3
+2002,Nkonkobe,South Africa,Stone,United States,1
+2002,Nkonkobe,South Africa,Tecumseh,Canada,4
+2002,Nkonkobe,South Africa,Ward,United States,1
+2002,Nkonkobe,South Africa,Washtenaw,United States,6
+2002,Nkonkobe,South Africa,Wayne,United States,4
+2002,Noizay,France,Shanghai,China,1
+2002,Norfolk,United States,Santa Clara,United States,2
+2002,Norfolk,United States,Shanghai,China,1
+2002,Norfolk,United States,Suffolk,United States,1
+2002,Norfolk,United States,Vila Isabel,Brazil,1
+2002,Norfolk,United States,Washington,United States,1
+2002,North West Leicestershire,United Kingdom,Powys,United Kingdom,1
+2002,North West Leicestershire,United Kingdom,Shanghai,China,2
+2002,North West Leicestershire,United Kingdom,Uttlesford,United Kingdom,1
+2002,Nußloch,Germany,Wiesloch,Germany,2
+2002,Oakland,United States,Oneida,United States,1
+2002,Oakland,United States,Pune,India,4
+2002,Oakland,United States,Rensselaer,United States,2
+2002,Oakland,United States,San Diego,United States,3
+2002,Oakland,United States,Saratoga,United States,2
+2002,Oakland,United States,Schenectady,United States,5
+2002,Oakland,United States,Schoharie,United States,1
+2002,Oakland,United States,Shanghai,China,5
+2002,Oakland,United States,Stone,United States,1
+2002,Oakland,United States,Toronto,Canada,1
+2002,Oakland,United States,Washtenaw,United States,6
+2002,Oakland,United States,Wayne,United States,2
+2002,Oeste,Brazil,Pampulha,Brazil,2
+2002,Offenbach am Main,Germany,Rosenheim,Germany,1
+2002,Offenbach am Main,Germany,Rostock,Germany,1
+2002,Oktibbeha,United States,Orange,United States,2
+2002,Old Heritage City,India,Pauri,India,8
+2002,Old Heritage City,India,Talab Tillo,India,3
+2002,Old Heritage City,India,Trikuta Nagar,India,14
+2002,Oliveira dos Brejinhos,Brazil,Ramos,Brazil,1
+2002,Oneida,United States,Pune,India,1
+2002,Orange,United States,Pamlico,United States,2
+2002,Orange,United States,Pune,India,1
+2002,Orange,United States,San Diego,United States,12
+2002,Orange,United States,San Mateo,United States,1
+2002,Orange,United States,Santa Clara,United States,7
+2002,Orange,United States,Shanghai,China,6
+2002,Orange,United States,Siddapur,India,2
+2002,Orange,United States,Sonoma,United States,1
+2002,Orange,United States,Union,United States,4
+2002,Orange,United States,Wake,United States,6
+2002,Orange,United States,Westchester,United States,1
+2002,Orange,United States,Worcester,United States,1
+2002,Ottawa,Canada,Santa Clara,United States,1
+2002,Oulu,Finland,Pernaja,Finland,1
+2002,Oulu,Finland,Shanghai,China,1
+2002,Oulu,Finland,Sipoo,Finland,1
+2002,Outagamie,United States,Se,Brazil,1
+2002,Palm Beach,United States,Philadelphia,United States,1
+2002,Palm Beach,United States,Santa Barbara,United States,2
+2002,Palm Beach,United States,Santa Fe,United States,1
+2002,Palm Beach,United States,Shanghai,China,1
+2002,Palm Beach,United States,Valencia,Spain,1
+2002,Pamlico,United States,San Diego,United States,1
+2002,Pamlico,United States,Shanghai,China,1
+2002,Panaji,India,Pune,India,1
+2002,Panjin,China,Shijiazhuang,China,1
+2002,Paris,France,Stavanger,Norway,1
+2002,Passo Fundo,Brazil,Tompkins,United States,1
+2002,Pauri,India,Trikuta Nagar,India,1
+2002,Payne,United States,Shanghai,China,1
+2002,Peoria,United States,Pune,India,1
+2002,Peoria,United States,Richmond,United States,1
+2002,Peoria,United States,Se,Brazil,1
+2002,Peoria,United States,Usingen,Germany,1
+2002,Perdizes,Brazil,Tremembé,Brazil,1
+2002,Pernaja,Finland,Shanghai,China,1
+2002,Pernaja,Finland,Sipoo,Finland,1
+2002,Pierzchnica,Poland,Sandila,India,3
+2002,Pima,United States,Rpa 3,Brazil,2
+2002,Pima,United States,Santiago,Chile,1
+2002,Pindamonhangaba,Brazil,São José dos Campos,Brazil,2
+2002,Pindamonhangaba,Brazil,Taubaté,Brazil,2
+2002,Pinellas,United States,Shanghai,China,1
+2002,Pinellas,United States,Somerset,United States,1
+2002,Pinellas,United States,Union,United States,3
+2002,Pinheiros,Brazil,Santana de Parnaíba,Brazil,1
+2002,Pinheiros,Brazil,Se,Brazil,1
+2002,Pinheiros,Brazil,Sumaré,Brazil,1
+2002,Pinheiros,Brazil,São Carlos,Brazil,3
+2002,Pirkkala,Finland,Sorocaba,Brazil,4
+2002,Pirkkala,Finland,Tampere,Finland,2
+2002,Placer,United States,Santa Barbara,United States,3
+2002,Planegg,Germany,Shanghai,China,1
+2002,Pohang,South Korea,Seoul,South Korea,4
+2002,Pohang,South Korea,Suwon,South Korea,2
+2002,Pompéia,Brazil,Ribeirao Preto,Brazil,2
+2002,Portage,United States,Snohomish,United States,2
+2002,Portao,Brazil,Santa Felicidade,Brazil,2
+2002,Porto Alegre,Brazil,Ra 01,Brazil,2
+2002,Porto Alegre,Brazil,Salt Lake,United States,2
+2002,Powys,United Kingdom,Shanghai,China,2
+2002,Powys,United Kingdom,Uttlesford,United Kingdom,1
+2002,Premià de Mar,Spain,Wuppertal,Germany,6
+2002,Pune,India,Santa Clara,United States,46
+2002,Pune,India,Santa Cruz,United States,1
+2002,Pune,India,Sinnar,India,1
+2002,Pune,India,Sonoma,United States,1
+2002,Pune,India,Travis,United States,12
+2002,Pune,India,Washington,United States,1
+2002,Pune,India,Washtenaw,United States,3
+2002,Qingdao,China,Sakura,Japan,2
+2002,Qingdao,China,Shanghai,China,2
+2002,Qingdao,China,Sonneberg,Germany,2
+2002,Qingdao,China,Tai'an,China,2
+2002,Qingdao,China,Zhuhai,China,2
+2002,Quanzhou,China,Shenzhen,China,1
+2002,Quanzhou,China,Tianjin,China,1
+2002,Racine,United States,Shanghai,China,2
+2002,Racine,United States,Waukesha,United States,1
+2002,Racine,United States,Zengcheng,China,1
+2002,Rai,India,Santa Clara,United States,2
+2002,Raichur,India,Santa Clara,United States,1
+2002,Raipur,India,Saratoga,United States,1
+2002,Raipur,India,Schenectady,United States,1
+2002,Ramsey,United States,Shanghai,China,4
+2002,Rapperswil-Jona,Switzerland,Wohlen,Switzerland,1
+2002,Rapperswil-Jona,Switzerland,Zürich,Switzerland,1
+2002,Rensselaer,United States,Saratoga,United States,2
+2002,Rensselaer,United States,Schenectady,United States,1
+2002,Rensselaer,United States,Schoharie,United States,1
+2002,Ribeirao Preto,Brazil,Serrana,Brazil,1
+2002,Ribeirao Preto,Brazil,Sertaozinho,Brazil,5
+2002,Richmond,United States,Se,Brazil,1
+2002,Richmond,United States,Usingen,Germany,1
+2002,Roosendaal,Netherlands,Woensdrecht,Netherlands,1
+2002,Rosenheim,Germany,Rostock,Germany,1
+2002,Rostock,Germany,Weinheim,Germany,1
+2002,Rpa 3,Brazil,Rpa 4,Brazil,4
+2002,Saint Clair,United States,Washtenaw,United States,2
+2002,Saint Louis,United States,Shanghai,China,4
+2002,Saint-Andiol,France,Saint-Gély-du-Fesc,France,1
+2002,Saint-Andiol,France,Tepic,Mexico,1
+2002,Saint-Andiol,France,Vinassan,France,1
+2002,Saint-Gély-du-Fesc,France,Tepic,Mexico,1
+2002,Saint-Gély-du-Fesc,France,Vinassan,France,1
+2002,Sakura,Japan,Shanghai,China,1
+2002,Sakura,Japan,Zhuhai,China,1
+2002,Salamanca,Mexico,Temuco,Chile,1
+2002,San Bernardino,United States,Zengcheng,China,1
+2002,San Carlos,Mexico,Tarrant,United States,4
+2002,San Carlos,Mexico,Upshur,United States,1
+2002,San Diego,United States,San Mateo,United States,1
+2002,San Diego,United States,Santa Clara,United States,11
+2002,San Diego,United States,Se,Brazil,8
+2002,San Diego,United States,Shanghai,China,2
+2002,San Diego,United States,Tarrant,United States,2
+2002,San Diego,United States,Tolland,United States,1
+2002,San Diego,United States,Union,United States,4
+2002,San Diego,United States,Varanasi,India,1
+2002,San Diego,United States,Wake,United States,2
+2002,San Diego,United States,Worcester,United States,1
+2002,San Diego,United States,Zhengzhou,China,1
+2002,San Francisco,United States,Travis,United States,1
+2002,San Mateo,United States,Santa Clara,United States,19
+2002,San Mateo,United States,Shanghai,China,1
+2002,San Mateo,United States,Warszawa,Poland,1
+2002,San Pedro Garza García,Mexico,Sønderborg,Denmark,1
+2002,Santa Barbara,United States,Santa Fe,United States,2
+2002,Santa Barbara,United States,Shanghai,China,2
+2002,Santa Barbara,United States,Valencia,Spain,2
+2002,Santa Clara,United States,Santa Cruz,United States,3
+2002,Santa Clara,United States,Seminole,United States,2
+2002,Santa Clara,United States,Shanghai,China,11
+2002,Santa Clara,United States,Shenzhen,China,10
+2002,Santa Clara,United States,Summit,United States,1
+2002,Santa Clara,United States,Wake,United States,2
+2002,Santa Clara,United States,Washington,United States,2
+2002,Santa Clara,United States,Westchester,United States,1
+2002,Santa Clara,United States,Xiamen,China,2
+2002,Santa Fe,United States,Shanghai,China,1
+2002,Santa Fe,United States,Valencia,Spain,1
+2002,Santana de Parnaíba,Brazil,Se,Brazil,3
+2002,Santo André,Brazil,Se,Brazil,1
+2002,Santos,Brazil,Se,Brazil,1
+2002,Saratoga,United States,Schenectady,United States,13
+2002,Saratoga,United States,Schoharie,United States,2
+2002,Saratoga,United States,Shanghai,China,2
+2002,Saratoga,United States,Summit,United States,1
+2002,Saratoga,United States,Vanderburgh,United States,3
+2002,Scenic Rim,Australia,Wuppertal,Germany,1
+2002,Schenectady,United States,Shanghai,China,2
+2002,Schenectady,United States,Summit,United States,1
+2002,Schenectady,United States,Vanderburgh,United States,1
+2002,Schenectady,United States,Vinukonda,India,1
+2002,Se,Brazil,Sumaré,Brazil,1
+2002,Se,Brazil,Usingen,Germany,1
+2002,Se,Brazil,Westchester,United States,1
+2002,Se,Brazil,Wintrich,Germany,1
+2002,Senden,Germany,Shanghai,China,1
+2002,Seoul,South Korea,Shenzhen,China,1
+2002,Seoul,South Korea,Suwon,South Korea,2
+2002,Serrana,Brazil,Sertaozinho,Brazil,2
+2002,Sertaozinho,Brazil,Suffolk,United States,2
+2002,Shahjahanpur,India,Washington,United States,3
+2002,Shanghai,China,Shenzhen,China,9
+2002,Shanghai,China,Sipoo,Finland,2
+2002,Shanghai,China,Somerset,United States,2
+2002,Shanghai,China,South Cambridgeshire,United Kingdom,2
+2002,Shanghai,China,Stuttgart,Germany,1
+2002,Shanghai,China,Summit,United States,1
+2002,Shanghai,China,Toronto,Canada,5
+2002,Shanghai,China,Travis,United States,5
+2002,Shanghai,China,Union,United States,9
+2002,Shanghai,China,Uttlesford,United Kingdom,2
+2002,Shanghai,China,Valencia,Spain,1
+2002,Shanghai,China,Wake,United States,2
+2002,Shanghai,China,Washington,United States,2
+2002,Shanghai,China,Wenden,Germany,1
+2002,Shanghai,China,Westchester,United States,1
+2002,Shanghai,China,Worcester,United States,1
+2002,Shanghai,China,Xiamen,China,2
+2002,Shanghai,China,Zhuhai,China,1
+2002,Shenyang Shì,China,Yancheng,China,2
+2002,Shenzhen,China,Tianjin,China,9
+2002,Shenzhen,China,Xi'an,China,1
+2002,Shenzhen,China,Yichang,China,3
+2002,Shenzhen,China,Zengcheng,China,1
+2002,Shenzhen,China,Ziyang,China,3
+2002,Somerset,United States,Union,United States,4
+2002,Somerset,United States,Warren,United States,1
+2002,Somerset,United States,Wuhan,China,4
+2002,Sonoma,United States,South Bucks,United Kingdom,1
+2002,Sorocaba,Brazil,Tampere,Finland,4
+2002,Stjørdal,Norway,Trondheim,Norway,1
+2002,Stockholm,Sweden,São Bernardo do Campo,Brazil,1
+2002,Stuttgart,Germany,Wenden,Germany,1
+2002,Stuttgart,Germany,Wiernsheim,Germany,1
+2002,Suffolk,United States,Viçosa,Brazil,2
+2002,Summit,United States,Wake,United States,1
+2002,São José dos Campos,Brazil,Taubaté,Brazil,4
+2002,São José dos Campos,Brazil,Vigo,United States,4
+2002,Talcher,India,Tarrant,United States,1
+2002,Tarrant,United States,Upshur,United States,1
+2002,Tarrant,United States,Wake,United States,1
+2002,Tenali,India,Washington,United States,1
+2002,Tepic,Mexico,Vinassan,France,1
+2002,Thane,India,Vasai,India,1
+2002,Timmins,Canada,Vancouver,Canada,2
+2002,Tlajomulco de Zúñiga,Mexico,Travis,United States,1
+2002,Tlajomulco de Zúñiga,Mexico,Zapopan,Mexico,1
+2002,Travis,United States,Xinghua,China,2
+2002,Travis,United States,Zapopan,Mexico,1
+2002,Tumkur,India,Vinukonda,India,1
+2002,Turaiyur,India,Vinukonda,India,1
+2002,Union,United States,Vinukonda,India,1
+2002,Union,United States,Warren,United States,1
+2002,Union,United States,Worcester,United States,4
+2002,Velbert,Germany,Wuppertal,Germany,16
+2002,Washtenaw,United States,Wayne,United States,1
+2002,Waukesha,United States,Zengcheng,China,1
+2002,Welwyn Hatfield,United Kingdom,Yolo,United States,2
+2002,Westchester,United States,Zengcheng,China,11
+2002,Wise,United States,Zengcheng,China,3
+2002,Wohlen,Switzerland,Zürich,Switzerland,1
+2002,Wuhan,China,Zengcheng,China,2
+2002,Wujiang,China,Ōgaki,Japan,1
+2002,Xi'an,China,Yongzhou,China,1
+2002,Ya'an,China,Zengcheng,China,1
+2002,Yichang,China,Ziyang,China,1

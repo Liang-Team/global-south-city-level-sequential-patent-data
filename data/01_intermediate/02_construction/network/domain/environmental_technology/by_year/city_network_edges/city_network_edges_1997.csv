@@ -1,0 +1,65 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1997,Antwerpen,BE,Belgium,Bracknell Forest,GB,United Kingdom,1
+1997,Antwerpen,BE,Belgium,Ekurhuleni,ZA,South Africa,1
+1997,Antwerpen,BE,Belgium,Frederick,US,United States,1
+1997,Antwerpen,BE,Belgium,Oostende,BE,Belgium,1
+1997,Antwerpen,BE,Belgium,Würzburg,DE,Germany,2
+1997,Boone,US,United States,Chandragiri,IN,India,1
+1997,Boone,US,United States,Hamilton,US,United States,3
+1997,Boone,US,United States,Honolulu,US,United States,1
+1997,Boone,US,United States,Marion,US,United States,7
+1997,Bracknell Forest,GB,United Kingdom,Ekurhuleni,ZA,South Africa,1
+1997,Bracknell Forest,GB,United Kingdom,Frederick,US,United States,1
+1997,Bracknell Forest,GB,United Kingdom,Oostende,BE,Belgium,1
+1997,Bracknell Forest,GB,United Kingdom,Würzburg,DE,Germany,2
+1997,Chandannagar,IN,India,Chandigarh,IN,India,12
+1997,Chandannagar,IN,India,Haora,IN,India,3
+1997,Chandigarh,IN,India,Haora,IN,India,4
+1997,Chandragiri,IN,India,Hamilton,US,United States,3
+1997,Chandragiri,IN,India,Honolulu,US,United States,1
+1997,Chandragiri,IN,India,Marion,US,United States,7
+1997,Chaohu,CN,China,Yinjiang Tujia and Miao,CN,China,1
+1997,Chirawa,IN,India,Ilmenau,DE,Germany,4
+1997,Chirawa,IN,India,München,DE,Germany,4
+1997,City of Johannesburg,ZA,South Africa,City of Tshwane,ZA,South Africa,1
+1997,City of Johannesburg,ZA,South Africa,Lander,US,United States,1
+1997,Delhi,IN,India,Montgomery,US,United States,6
+1997,Delhi,IN,India,Saint Louis,US,United States,1
+1997,Delhi,IN,India,San Diego,US,United States,1
+1997,Ekurhuleni,ZA,South Africa,Frederick,US,United States,1
+1997,Ekurhuleni,ZA,South Africa,Oostende,BE,Belgium,1
+1997,Ekurhuleni,ZA,South Africa,Würzburg,DE,Germany,2
+1997,Espoo,FI,Finland,Pori,FI,Finland,4
+1997,Espoo,FI,Finland,Santiago,CL,Chile,2
+1997,Espoo,FI,Finland,Ulvila,FI,Finland,2
+1997,Espoo,FI,Finland,Vantaa,FI,Finland,2
+1997,Frederick,US,United States,Oostende,BE,Belgium,1
+1997,Frederick,US,United States,Würzburg,DE,Germany,2
+1997,Geesthacht,DE,Germany,Hamburg,DE,Germany,1
+1997,Geesthacht,DE,Germany,Vila Isabel,BR,Brazil,1
+1997,Guadalupe,MX,Mexico,Huichapan,MX,Mexico,1
+1997,Guadalupe,MX,Mexico,Monterrey,MX,Mexico,2
+1997,Guadalupe,MX,Mexico,San Pedro Garza García,MX,Mexico,2
+1997,Hamburg,DE,Germany,Vila Isabel,BR,Brazil,1
+1997,Hamilton,US,United States,Honolulu,US,United States,3
+1997,Hamilton,US,United States,Marion,US,United States,21
+1997,Honolulu,US,United States,Marion,US,United States,7
+1997,Huichapan,MX,Mexico,Monterrey,MX,Mexico,2
+1997,Huichapan,MX,Mexico,San Pedro Garza García,MX,Mexico,2
+1997,Ilmenau,DE,Germany,München,DE,Germany,2
+1997,Milwaukee,US,United States,Santa Cecília,BR,Brazil,2
+1997,Milwaukee,US,United States,Waukesha,US,United States,2
+1997,Monterrey,MX,Mexico,San Pedro Garza García,MX,Mexico,7
+1997,Montgomery,US,United States,Saint Louis,US,United States,3
+1997,Montgomery,US,United States,San Diego,US,United States,3
+1997,Oostende,BE,Belgium,Würzburg,DE,Germany,2
+1997,Pori,FI,Finland,Santiago,CL,Chile,2
+1997,Pori,FI,Finland,Ulvila,FI,Finland,2
+1997,Pori,FI,Finland,Vantaa,FI,Finland,2
+1997,Pune,IN,India,Schenectady,US,United States,6
+1997,Pune,IN,India,Vanderburgh,US,United States,1
+1997,Santa Cecília,BR,Brazil,Waukesha,US,United States,1
+1997,Santiago,CL,Chile,Ulvila,FI,Finland,1
+1997,Santiago,CL,Chile,Vantaa,FI,Finland,1
+1997,Shanghai,CN,China,Westchester,US,United States,1
+1997,Ulvila,FI,Finland,Vantaa,FI,Finland,1

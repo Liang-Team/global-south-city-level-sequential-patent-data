@@ -1,0 +1,3081 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+2013,Aachen,DE,Germany,Maule,CL,Chile,4
+2013,Aachen,DE,Germany,Puente Alto,CL,Chile,1
+2013,Aalen,DE,Germany,Alameda,US,United States,1
+2013,Aalen,DE,Germany,Shanghai,CN,China,1
+2013,Acará,BR,Brazil,Paulínia,BR,Brazil,1
+2013,Acará,BR,Brazil,Sorocaba,BR,Brazil,1
+2013,Acará,BR,Brazil,Tietê,BR,Brazil,1
+2013,Acará,BR,Brazil,Vila Leopoldina,BR,Brazil,1
+2013,Aesch,CH,Switzerland,Alipur,IN,India,1
+2013,Aesch,CH,Switzerland,Bangalore,IN,India,1
+2013,Aesch,CH,Switzerland,Suffolk,US,United States,1
+2013,Aguas Claras,BR,Brazil,Porto Alegre,BR,Brazil,2
+2013,Aguas Claras,BR,Brazil,São João d'Aliança,BR,Brazil,1
+2013,Ahmadabad,IN,India,Amalner,IN,India,3
+2013,Ahmadabad,IN,India,Anand,IN,India,4
+2013,Ahmadabad,IN,India,Bhavnagar,IN,India,3
+2013,Ahmadabad,IN,India,Dediapada,IN,India,1
+2013,Ahmadabad,IN,India,Dholka,IN,India,49
+2013,Ahmadabad,IN,India,Dhule,IN,India,6
+2013,Ahmadabad,IN,India,Gandhinagar,IN,India,2
+2013,Ahmadabad,IN,India,Gondal,IN,India,3
+2013,Ahmadabad,IN,India,Jagdalpur,IN,India,2
+2013,Ahmadabad,IN,India,Kalavad,IN,India,3
+2013,Ahmadabad,IN,India,Kapadvanj,IN,India,9
+2013,Ahmadabad,IN,India,Mendarda,IN,India,3
+2013,Ahmadabad,IN,India,Sanand,IN,India,1
+2013,Ahmadabad,IN,India,Thane,IN,India,1
+2013,Ahmadabad,IN,India,Windsor,CA,Canada,2
+2013,Ahmadnagar,IN,India,Bhiwandi,IN,India,1
+2013,Ahmadnagar,IN,India,Delhi,IN,India,4
+2013,Ahmadnagar,IN,India,Gurgaon,IN,India,1
+2013,Ahmadnagar,IN,India,Hyderabad,IN,India,11
+2013,Ahmadnagar,IN,India,Maharashtra,IN,India,1
+2013,Ahmadnagar,IN,India,Medchal,IN,India,1
+2013,Ahmadnagar,IN,India,Mumbai,IN,India,7
+2013,Ahmadnagar,IN,India,Shikohabad,IN,India,2
+2013,Ahmadnagar,IN,India,Vadodara,IN,India,2
+2013,Ahmadnagar,IN,India,Vijayawada,IN,India,1
+2013,Ajmer,IN,India,Dholka,IN,India,1
+2013,Akashi,JP,Japan,Beijing,CN,China,1
+2013,Akashi,JP,Japan,Hamilton,US,United States,1
+2013,Akola,IN,India,Amravati,IN,India,3
+2013,Alameda,US,United States,Albany,US,United States,4
+2013,Alameda,US,United States,Bangalore,IN,India,1
+2013,Alameda,US,United States,Beijing,CN,China,22
+2013,Alameda,US,United States,Brotas,BR,Brazil,8
+2013,Alameda,US,United States,Champaign,US,United States,28
+2013,Alameda,US,United States,Chengdu,CN,China,1
+2013,Alameda,US,United States,Chotila,IN,India,1
+2013,Alameda,US,United States,Collin,US,United States,1
+2013,Alameda,US,United States,Durham,US,United States,1
+2013,Alameda,US,United States,Franklin,US,United States,1
+2013,Alameda,US,United States,Gentofte,DK,Denmark,1
+2013,Alameda,US,United States,Guangzhou,CN,China,2
+2013,Alameda,US,United States,Guelph,CA,Canada,3
+2013,Alameda,US,United States,Hangzhou,CN,China,1
+2013,Alameda,US,United States,Hosur,IN,India,1
+2013,Alameda,US,United States,Howard,US,United States,1
+2013,Alameda,US,United States,Hvidovre,DK,Denmark,1
+2013,Alameda,US,United States,Jefferson,US,United States,2
+2013,Alameda,US,United States,Johnson,US,United States,6
+2013,Alameda,US,United States,Karur,IN,India,1
+2013,Alameda,US,United States,Leiden,NL,Netherlands,2
+2013,Alameda,US,United States,Los Angeles,US,United States,6
+2013,Alameda,US,United States,Loudoun,US,United States,2
+2013,Alameda,US,United States,Middlesex,US,United States,2
+2013,Alameda,US,United States,Mylapore Tiruvallikk,IN,India,1
+2013,Alameda,US,United States,Ozaukee,US,United States,2
+2013,Alameda,US,United States,Pune,IN,India,1
+2013,Alameda,US,United States,Rock,US,United States,2
+2013,Alameda,US,United States,Rockingham,US,United States,2
+2013,Alameda,US,United States,Rockland,US,United States,2
+2013,Alameda,US,United States,San Diego,US,United States,1
+2013,Alameda,US,United States,San Francisco,US,United States,3
+2013,Alameda,US,United States,San Mateo,US,United States,6
+2013,Alameda,US,United States,Santa Clara,US,United States,13
+2013,Alameda,US,United States,Shanghai,CN,China,18
+2013,Alameda,US,United States,Shenzhen,CN,China,3
+2013,Alameda,US,United States,Uttiramerur,IN,India,1
+2013,Alameda,US,United States,Welwyn Hatfield,GB,United Kingdom,1
+2013,Alameda,US,United States,Worcester,US,United States,2
+2013,Alameda,US,United States,Wuhan,CN,China,1
+2013,Alameda,US,United States,Wuxi,CN,China,4
+2013,Alameda,US,United States,Xi'an,CN,China,4
+2013,Alameda,US,United States,Yan An,CN,China,1
+2013,Albany,US,United States,Bangalore,IN,India,5
+2013,Albany,US,United States,Beijing,CN,China,1
+2013,Albany,US,United States,Centro,BR,Brazil,2
+2013,Albany,US,United States,Champaign,US,United States,7
+2013,Albany,US,United States,Delhi,IN,India,1
+2013,Albany,US,United States,Saratoga,US,United States,1
+2013,Albany,US,United States,Schenectady,US,United States,5
+2013,Albany,US,United States,Wuxi,CN,China,1
+2013,Alfajayucan,MX,Mexico,Brazos,US,United States,1
+2013,Alfajayucan,MX,Mexico,Monterrey,MX,Mexico,5
+2013,Alibag,IN,India,Bombay,IN,India,1
+2013,Alibag,IN,India,Mumbai,IN,India,1
+2013,Alipur,IN,India,Bangalore,IN,India,11
+2013,Alipur,IN,India,Chester,US,United States,2
+2013,Alipur,IN,India,Frederick,US,United States,2
+2013,Alipur,IN,India,Gurgaon,IN,India,2
+2013,Alipur,IN,India,Hamilton,US,United States,1
+2013,Alipur,IN,India,Kanpur,IN,India,1
+2013,Alipur,IN,India,Kolkata,IN,India,3
+2013,Alipur,IN,India,Merrimack,US,United States,1
+2013,Alipur,IN,India,Middlesex,US,United States,4
+2013,Alipur,IN,India,North Somerset,GB,United Kingdom,1
+2013,Alipur,IN,India,Shelby,US,United States,1
+2013,Alipur,IN,India,Suffolk,US,United States,1
+2013,Alipur,IN,India,Warren,US,United States,3
+2013,Alipur,IN,India,Weld,US,United States,1
+2013,Allende,MX,Mexico,Boulder,US,United States,3
+2013,Allende,MX,Mexico,Erie,US,United States,1
+2013,Allende,MX,Mexico,Jefferson,US,United States,1
+2013,Allende,MX,Mexico,Larimer,US,United States,1
+2013,Allende,MX,Mexico,Montgomery,US,United States,1
+2013,Allende,MX,Mexico,Warren,US,United States,1
+2013,Alleppey,IN,India,Kottayam,IN,India,2
+2013,Allschwil,CH,Switzerland,Casalecchio Di Reno,IT,Italy,1
+2013,Allschwil,CH,Switzerland,Cook,US,United States,1
+2013,Allschwil,CH,Switzerland,Middlesex,US,United States,1
+2013,Allschwil,CH,Switzerland,New Haven,US,United States,1
+2013,Allschwil,CH,Switzerland,Shanghai,CN,China,3
+2013,Allschwil,CH,Switzerland,Suffolk,US,United States,1
+2013,Allschwil,CH,Switzerland,Wahlen,CH,Switzerland,1
+2013,Alto de Pinheiros,BR,Brazil,Morumbi,BR,Brazil,1
+2013,Alwaye,IN,India,Ernakulam,IN,India,1
+2013,Amalner,IN,India,Bhavnagar,IN,India,1
+2013,Amalner,IN,India,Dholka,IN,India,1
+2013,Amalner,IN,India,Dhule,IN,India,2
+2013,Amalner,IN,India,Gondal,IN,India,1
+2013,Amalner,IN,India,Kalavad,IN,India,1
+2013,Amalner,IN,India,Mendarda,IN,India,1
+2013,Amaralina,BR,Brazil,Brumado,BR,Brazil,2
+2013,Amaralina,BR,Brazil,Cordeiro,BR,Brazil,2
+2013,Amaralina,BR,Brazil,Guimarães,BR,Brazil,2
+2013,Amaralina,BR,Brazil,João Pessoa,BR,Brazil,2
+2013,Amaralina,BR,Brazil,Leste,BR,Brazil,6
+2013,Amaralina,BR,Brazil,Sudeste,BR,Brazil,2
+2013,Amaralina,BR,Brazil,Timon,BR,Brazil,2
+2013,Ambad,IN,India,Kalyan,IN,India,2
+2013,Ambad,IN,India,Maharashtra,IN,India,2
+2013,Ambad,IN,India,Shahganj,IN,India,1
+2013,Ambad,IN,India,Thane,IN,India,1
+2013,Ambala,IN,India,Delhi,IN,India,1
+2013,Ambala,IN,India,Gurgaon,IN,India,1
+2013,Ambala,IN,India,Mandsaur,IN,India,2
+2013,Ambala,IN,India,Nagpur,IN,India,4
+2013,Ambala,IN,India,Sirsa,IN,India,2
+2013,Ambala,IN,India,Vizianagaram,IN,India,1
+2013,Amersfoort,NL,Netherlands,Mumbai,IN,India,2
+2013,Anand,IN,India,Dholka,IN,India,4
+2013,Anand,IN,India,Jagdalpur,IN,India,1
+2013,Anand,IN,India,Medinipur,IN,India,1
+2013,Anand,IN,India,Windsor,CA,Canada,1
+2013,Anantapur,IN,India,Mettur,IN,India,1
+2013,Anekal,IN,India,Bangalore,IN,India,2
+2013,Anekal,IN,India,Middlesex,US,United States,1
+2013,Anekal,IN,India,New Haven,US,United States,21
+2013,Ankara,TR,Turkey,Bursa,TR,Turkey,3
+2013,Ankara,TR,Turkey,Gebze,TR,Turkey,2
+2013,Ankara,TR,Turkey,Kazan,TR,Turkey,2
+2013,Anoka,US,United States,Middlesex,US,United States,1
+2013,Anoka,US,United States,Morris,US,United States,1
+2013,Anoka,US,United States,Shanghai,CN,China,1
+2013,Anoka,US,United States,Union,US,United States,2
+2013,Anoka,US,United States,Warren,US,United States,1
+2013,Antalya,TR,Turkey,Pima,US,United States,7
+2013,Anyang,KR,South Korea,Beijing,CN,China,1
+2013,Anyang,KR,South Korea,Busan,KR,South Korea,1
+2013,Anyang,KR,South Korea,Changwon,KR,South Korea,1
+2013,Anyang,KR,South Korea,Hangzhou,CN,China,1
+2013,Anyang,KR,South Korea,Jindo,KR,South Korea,1
+2013,Anyang,KR,South Korea,Shanghai,CN,China,5
+2013,Anyang,KR,South Korea,Ulsan,CN,China,1
+2013,Anápolis,BR,Brazil,Belém,BR,Brazil,6
+2013,Anápolis,BR,Brazil,Botuporã,BR,Brazil,3
+2013,Anápolis,BR,Brazil,Itaim Bibi,BR,Brazil,3
+2013,Anápolis,BR,Brazil,Tres Aliancas,BR,Brazil,6
+2013,Anápolis,BR,Brazil,Vila Leopoldina,BR,Brazil,3
+2013,Apucarana,BR,Brazil,Doutor Camargo,BR,Brazil,1
+2013,Apucarana,BR,Brazil,Novo Horizonte,BR,Brazil,1
+2013,Apucarana,BR,Brazil,Umuarama,BR,Brazil,2
+2013,Apucarana,BR,Brazil,Zona 1,BR,Brazil,3
+2013,Apucarana,BR,Brazil,Zona 20,BR,Brazil,1
+2013,Apucarana,BR,Brazil,Zona 29,BR,Brazil,1
+2013,Apucarana,BR,Brazil,Zona 38,BR,Brazil,1
+2013,Apucarana,BR,Brazil,Zona 40,BR,Brazil,1
+2013,Apucarana,BR,Brazil,Zona 7,BR,Brazil,7
+2013,Apucarana,BR,Brazil,Zona 8,BR,Brazil,1
+2013,Aracaju,BR,Brazil,Centro,BR,Brazil,2
+2013,Aracaju,BR,Brazil,Guarulhos,BR,Brazil,4
+2013,Aracaju,BR,Brazil,Leste,BR,Brazil,1
+2013,Aracaju,BR,Brazil,Niterói,BR,Brazil,1
+2013,Aracaju,BR,Brazil,Parnaíba,BR,Brazil,2
+2013,Aracaju,BR,Brazil,Sudeste,BR,Brazil,1
+2013,Aracaju,BR,Brazil,Sul,BR,Brazil,2
+2013,Aracaju,BR,Brazil,Timon,BR,Brazil,3
+2013,Aranguren,ES,Spain,Paris,FR,France,3
+2013,Aranguren,ES,Spain,Xico,MX,Mexico,3
+2013,Arapahoe,US,United States,Sanming,CN,China,1
+2013,Araraquara,BR,Brazil,Barao de Geraldo,BR,Brazil,2
+2013,Araraquara,BR,Brazil,Brotas,BR,Brazil,1
+2013,Araraquara,BR,Brazil,Genève,CH,Switzerland,9
+2013,Araraquara,BR,Brazil,São Vicente,BR,Brazil,3
+2013,Araraquara,BR,Brazil,Vila Xavier,BR,Brazil,3
+2013,Arlington,US,United States,Changshu,CN,China,5
+2013,Arlington,US,United States,Charlottesville,US,United States,1
+2013,Arlington,US,United States,Chesterfield,US,United States,1
+2013,Arlington,US,United States,Essex,US,United States,2
+2013,Arlington,US,United States,Fayette,US,United States,3
+2013,Arlington,US,United States,Hamilton,US,United States,1
+2013,Arlington,US,United States,Hanover,US,United States,1
+2013,Arlington,US,United States,Huntingdonshire,GB,United Kingdom,1
+2013,Arlington,US,United States,Lancaster,US,United States,1
+2013,Arlington,US,United States,Middlesex,US,United States,10
+2013,Arlington,US,United States,Montgomery,US,United States,1
+2013,Arlington,US,United States,Norfolk,US,United States,1
+2013,Arlington,US,United States,Orange,US,United States,1
+2013,Arlington,US,United States,Shanghai,CN,China,4
+2013,Arlington,US,United States,Worcester,US,United States,1
+2013,Arlington,US,United States,Zhenjiang,CN,China,1
+2013,Arlington,US,United States,uMngeni,ZA,South Africa,1
+2013,Arroio Canoas,BR,Brazil,Barao de Geraldo,BR,Brazil,1
+2013,Arroio Canoas,BR,Brazil,Butanta,BR,Brazil,1
+2013,Ashti,IN,India,Pune,IN,India,1
+2013,Athens,GR,Greece,Beijing,CN,China,2
+2013,Atpadi,IN,India,Hadgaon,IN,India,4
+2013,Atpadi,IN,India,Nagpur,IN,India,6
+2013,Atpadi,IN,India,Wardha,IN,India,4
+2013,Aturiai,BR,Brazil,Barao de Geraldo,BR,Brazil,1
+2013,Aturiai,BR,Brazil,Bengui,BR,Brazil,1
+2013,Aturiai,BR,Brazil,Entroncamento,BR,Brazil,1
+2013,Aturiai,BR,Brazil,Sacramenta,BR,Brazil,1
+2013,Aurangabad,IN,India,Banki,IN,India,4
+2013,Aurangabad,IN,India,Bhatapara,IN,India,2
+2013,Aurangabad,IN,India,Dehra Dun,IN,India,1
+2013,Aurangabad,IN,India,Delhi,IN,India,36
+2013,Aurangabad,IN,India,Dhule,IN,India,2
+2013,Aurangabad,IN,India,Gadag,IN,India,1
+2013,Aurangabad,IN,India,Hatta,IN,India,4
+2013,Aurangabad,IN,India,Hyderabad,IN,India,6
+2013,Aurangabad,IN,India,Jalna,IN,India,14
+2013,Aurangabad,IN,India,Jammalamadugu,IN,India,2
+2013,Aurangabad,IN,India,Jogipet,IN,India,2
+2013,Aurangabad,IN,India,Karjat,IN,India,1
+2013,Aurangabad,IN,India,Khammam,IN,India,6
+2013,Aurangabad,IN,India,Malegaon,IN,India,1
+2013,Aurangabad,IN,India,Malihabad,IN,India,1
+2013,Aurangabad,IN,India,Mumbai,IN,India,1
+2013,Aurangabad,IN,India,Nagpur,IN,India,30
+2013,Aurangabad,IN,India,Satara,IN,India,1
+2013,Aurangabad,IN,India,Satyamangalam,IN,India,2
+2013,Aurangabad,IN,India,Sillod,IN,India,2
+2013,Aurangabad,IN,India,Ulhasnagar,IN,India,1
+2013,Aurangabad,IN,India,Vadodara,IN,India,1
+2013,Ba,CN,China,Contra Costa,US,United States,10
+2013,Ba,CN,China,Shanghai,CN,China,33
+2013,Ba,CN,China,Ya'an,CN,China,2
+2013,Ba,CN,China,Yolo,US,United States,1
+2013,Badiraguato,MX,Mexico,Guadalajara,MX,Mexico,2
+2013,Bagalkot,IN,India,Mumbai,IN,India,3
+2013,Bagalkot,IN,India,Thane,IN,India,1
+2013,Baheri,IN,India,Bhabua,IN,India,2
+2013,Baheri,IN,India,Gadag,IN,India,3
+2013,Baheri,IN,India,Rajkot,IN,India,3
+2013,Baheri,IN,India,Vadodara,IN,India,3
+2013,Bala,TR,Turkey,Istanbul,TR,Turkey,1
+2013,Ballerup,DK,Denmark,København,DK,Denmark,2
+2013,Ballerup,DK,Denmark,Shanghai,CN,China,4
+2013,Ballia,IN,India,Bhiwandi,IN,India,3
+2013,Ballia,IN,India,Palghat,IN,India,3
+2013,Ballia,IN,India,Thane,IN,India,2
+2013,Ballia,IN,India,Vijayawada,IN,India,3
+2013,Balrampur,IN,India,Delhi,IN,India,2
+2013,Balrampur,IN,India,Faridabad,IN,India,1
+2013,Baltimore,US,United States,Paud,IN,India,1
+2013,Baltimore,US,United States,Thane,IN,India,1
+2013,Bangalore,IN,India,Bangaon,IN,India,1
+2013,Bangalore,IN,India,Bauda,IN,India,2
+2013,Bangalore,IN,India,Bedford,GB,United Kingdom,6
+2013,Bangalore,IN,India,Beijing,CN,China,5
+2013,Bangalore,IN,India,Benton,US,United States,1
+2013,Bangalore,IN,India,Bhusawal,IN,India,1
+2013,Bangalore,IN,India,Bombay,IN,India,1
+2013,Bangalore,IN,India,Boulder,US,United States,3
+2013,Bangalore,IN,India,Breda,NL,Netherlands,2
+2013,Bangalore,IN,India,Brevard,US,United States,1
+2013,Bangalore,IN,India,Broward,US,United States,4
+2013,Bangalore,IN,India,Burscheid,DE,Germany,3
+2013,Bangalore,IN,India,Butler,US,United States,8
+2013,Bangalore,IN,India,Cape May,US,United States,32
+2013,Bangalore,IN,India,Centro,BR,Brazil,2
+2013,Bangalore,IN,India,Champaign,US,United States,16
+2013,Bangalore,IN,India,Chengalpattu,IN,India,1
+2013,Bangalore,IN,India,Chengdu,CN,China,1
+2013,Bangalore,IN,India,Chester,US,United States,4
+2013,Bangalore,IN,India,Chittoor,IN,India,2
+2013,Bangalore,IN,India,Cleveland,US,United States,8
+2013,Bangalore,IN,India,Cochin,IN,India,1
+2013,Bangalore,IN,India,Coimbatore,IN,India,3
+2013,Bangalore,IN,India,Cuttack,IN,India,2
+2013,Bangalore,IN,India,Cuyahoga,US,United States,3
+2013,Bangalore,IN,India,Dallas,US,United States,8
+2013,Bangalore,IN,India,Dane,US,United States,6
+2013,Bangalore,IN,India,Delhi,IN,India,20
+2013,Bangalore,IN,India,Dupage,US,United States,1
+2013,Bangalore,IN,India,Durg,IN,India,2
+2013,Bangalore,IN,India,Durham,US,United States,15
+2013,Bangalore,IN,India,Düsseldorf,DE,Germany,3
+2013,Bangalore,IN,India,Fort Tondiarpet,IN,India,3
+2013,Bangalore,IN,India,Freiburg im Breisgau,DE,Germany,1
+2013,Bangalore,IN,India,Gangakher,IN,India,1
+2013,Bangalore,IN,India,Gaston,US,United States,1
+2013,Bangalore,IN,India,Gif-sur-Yvette,FR,France,1
+2013,Bangalore,IN,India,Gurgaon,IN,India,2
+2013,Bangalore,IN,India,Gwinnett,US,United States,1
+2013,Bangalore,IN,India,Haora,IN,India,1
+2013,Bangalore,IN,India,Hartford,US,United States,6
+2013,Bangalore,IN,India,Hillsborough,US,United States,8
+2013,Bangalore,IN,India,Hofstetten-Flüh,CH,Switzerland,1
+2013,Bangalore,IN,India,Hosur,IN,India,3
+2013,Bangalore,IN,India,Hunterdon,US,United States,1
+2013,Bangalore,IN,India,Hyderabad,IN,India,9
+2013,Bangalore,IN,India,Hégenheim,FR,France,1
+2013,Bangalore,IN,India,Jalna,IN,India,2
+2013,Bangalore,IN,India,Jefferson,US,United States,1
+2013,Bangalore,IN,India,Kane,US,United States,9
+2013,Bangalore,IN,India,Karur,IN,India,1
+2013,Bangalore,IN,India,Kosciusko,US,United States,1
+2013,Bangalore,IN,India,Kullu,IN,India,2
+2013,Bangalore,IN,India,Larimer,US,United States,3
+2013,Bangalore,IN,India,Lorain,US,United States,3
+2013,Bangalore,IN,India,Los Angeles,US,United States,9
+2013,Bangalore,IN,India,Lörrach,DE,Germany,3
+2013,Bangalore,IN,India,Maldah,IN,India,6
+2013,Bangalore,IN,India,Mambalam Gundy,IN,India,1
+2013,Bangalore,IN,India,Mangalore,IN,India,6
+2013,Bangalore,IN,India,Masaurhi,IN,India,2
+2013,Bangalore,IN,India,Maulburg,DE,Germany,1
+2013,Bangalore,IN,India,Medchal,IN,India,1
+2013,Bangalore,IN,India,Mercer,US,United States,14
+2013,Bangalore,IN,India,Merrimack,US,United States,1
+2013,Bangalore,IN,India,Middlesex,US,United States,19
+2013,Bangalore,IN,India,Milwaukee,US,United States,3
+2013,Bangalore,IN,India,Montgomery,US,United States,6
+2013,Bangalore,IN,India,Mumbai,IN,India,11
+2013,Bangalore,IN,India,Muzaffarpur,IN,India,1
+2013,Bangalore,IN,India,Mysore,IN,India,3
+2013,Bangalore,IN,India,Namakkal,IN,India,1
+2013,Bangalore,IN,India,Nashik,IN,India,1
+2013,Bangalore,IN,India,Naugachhia,IN,India,3
+2013,Bangalore,IN,India,Nelamangala,IN,India,3
+2013,Bangalore,IN,India,New Castle,US,United States,10
+2013,Bangalore,IN,India,New Haven,US,United States,66
+2013,Bangalore,IN,India,New York,US,United States,4
+2013,Bangalore,IN,India,North Somerset,GB,United Kingdom,1
+2013,Bangalore,IN,India,Orange,US,United States,1
+2013,Bangalore,IN,India,Paris,FR,France,1
+2013,Bangalore,IN,India,Passaic,US,United States,8
+2013,Bangalore,IN,India,Paud,IN,India,1
+2013,Bangalore,IN,India,Polk,US,United States,8
+2013,Bangalore,IN,India,Prince William,US,United States,6
+2013,Bangalore,IN,India,Pune,IN,India,7
+2013,Bangalore,IN,India,Rampur,IN,India,1
+2013,Bangalore,IN,India,Rice,US,United States,8
+2013,Bangalore,IN,India,Riegelsberg,DE,Germany,2
+2013,Bangalore,IN,India,Rockland,US,United States,1
+2013,Bangalore,IN,India,Rutland,US,United States,3
+2013,Bangalore,IN,India,Sacramento,US,United States,24
+2013,Bangalore,IN,India,Saidapet,IN,India,1
+2013,Bangalore,IN,India,Saint Charles,US,United States,8
+2013,Bangalore,IN,India,Saint Louis,US,United States,128
+2013,Bangalore,IN,India,Salt Lake,US,United States,3
+2013,Bangalore,IN,India,San Francisco,US,United States,3
+2013,Bangalore,IN,India,Santa Clara,US,United States,6
+2013,Bangalore,IN,India,Saratoga,US,United States,7
+2013,Bangalore,IN,India,Schenectady,US,United States,24
+2013,Bangalore,IN,India,Shanghai,CN,China,6
+2013,Bangalore,IN,India,Shenzhen,CN,China,1
+2013,Bangalore,IN,India,Suffolk,US,United States,9
+2013,Bangalore,IN,India,Surrey,CA,Canada,2
+2013,Bangalore,IN,India,Tellicherry,IN,India,1
+2013,Bangalore,IN,India,Thane,IN,India,7
+2013,Bangalore,IN,India,Therwil,CH,Switzerland,1
+2013,Bangalore,IN,India,Udaiyarpalaiyam,IN,India,2
+2013,Bangalore,IN,India,Vinukonda,IN,India,1
+2013,Bangalore,IN,India,Vlaardingen,NL,Netherlands,2
+2013,Bangalore,IN,India,Washington,US,United States,16
+2013,Bangalore,IN,India,Weld,US,United States,1
+2013,Bangalore,IN,India,Westchester,US,United States,8
+2013,Bangalore,IN,India,Worcester,US,United States,1
+2013,Bangalore,IN,India,Yolo,US,United States,64
+2013,Bangaon,IN,India,Medchal,IN,India,1
+2013,Banki,IN,India,Jammalamadugu,IN,India,2
+2013,Banki,IN,India,Khammam,IN,India,4
+2013,Baoding,CN,China,Beijing,CN,China,10
+2013,Baoding,CN,China,Hartford,US,United States,2
+2013,Baoding,CN,China,Polk,US,United States,3
+2013,Baoding,CN,China,Tianjin,CN,China,1
+2013,Baoding,CN,China,Worcester,US,United States,2
+2013,Barao de Geraldo,BR,Brazil,Barretos,BR,Brazil,3
+2013,Barao de Geraldo,BR,Brazil,Bengui,BR,Brazil,1
+2013,Barao de Geraldo,BR,Brazil,Bragança Paulista,BR,Brazil,1
+2013,Barao de Geraldo,BR,Brazil,Butanta,BR,Brazil,1
+2013,Barao de Geraldo,BR,Brazil,Camargo,BR,Brazil,1
+2013,Barao de Geraldo,BR,Brazil,Campinas,BR,Brazil,18
+2013,Barao de Geraldo,BR,Brazil,Carapicuíba,BR,Brazil,1
+2013,Barao de Geraldo,BR,Brazil,Cláudio,BR,Brazil,1
+2013,Barao de Geraldo,BR,Brazil,Entroncamento,BR,Brazil,1
+2013,Barao de Geraldo,BR,Brazil,Genève,CH,Switzerland,6
+2013,Barao de Geraldo,BR,Brazil,Itaim Bibi,BR,Brazil,2
+2013,Barao de Geraldo,BR,Brazil,Nova Venécia,BR,Brazil,2
+2013,Barao de Geraldo,BR,Brazil,Pinheiros,BR,Brazil,1
+2013,Barao de Geraldo,BR,Brazil,Piracicaba,BR,Brazil,3
+2013,Barao de Geraldo,BR,Brazil,Rio Claro,BR,Brazil,1
+2013,Barao de Geraldo,BR,Brazil,Sacramenta,BR,Brazil,1
+2013,Barao de Geraldo,BR,Brazil,Salto,BR,Brazil,1
+2013,Barao de Geraldo,BR,Brazil,Santa Bárbara d'Oeste,BR,Brazil,5
+2013,Barao de Geraldo,BR,Brazil,São João d'Aliança,BR,Brazil,1
+2013,Barao de Geraldo,BR,Brazil,São Vicente,BR,Brazil,2
+2013,Barao de Geraldo,BR,Brazil,Taboão da Serra,BR,Brazil,1
+2013,Barao de Geraldo,BR,Brazil,Vila Mariana,BR,Brazil,2
+2013,Barao de Geraldo,BR,Brazil,Viçosa,BR,Brazil,2
+2013,Barasat,IN,India,Fujisawa,JP,Japan,5
+2013,Barasat,IN,India,Ikaruga,JP,Japan,1
+2013,Barasat,IN,India,Medinipur,IN,India,1
+2013,Barasat,IN,India,Osaka,JP,Japan,1
+2013,Barra da Tijuca,BR,Brazil,Botafogo,BR,Brazil,1
+2013,Barra da Tijuca,BR,Brazil,Cruz,BR,Brazil,1
+2013,Barra da Tijuca,BR,Brazil,Iraja,BR,Brazil,1
+2013,Barra da Tijuca,BR,Brazil,Meier,BR,Brazil,1
+2013,Barra da Tijuca,BR,Brazil,Niterói,BR,Brazil,1
+2013,Barra da Tijuca,BR,Brazil,Tijuca,BR,Brazil,1
+2013,Barreiro,BR,Brazil,Centro-Sul,BR,Brazil,1
+2013,Barreiro,BR,Brazil,Lagoa Santa,BR,Brazil,1
+2013,Barreiro,BR,Brazil,Leste,BR,Brazil,1
+2013,Barreiro,BR,Brazil,Nordeste,BR,Brazil,1
+2013,Barreiro,BR,Brazil,Oeste,BR,Brazil,2
+2013,Barreiro,BR,Brazil,Pampulha,BR,Brazil,4
+2013,Barreiro,BR,Brazil,Vespasiano,BR,Brazil,1
+2013,Barretos,BR,Brazil,Piracicaba,BR,Brazil,1
+2013,Barretos,BR,Brazil,Santa Bárbara d'Oeste,BR,Brazil,1
+2013,Barroso,BR,Brazil,Coimbra,BR,Brazil,1
+2013,Barroso,BR,Brazil,Viçosa,BR,Brazil,1
+2013,Barsi,IN,India,Jintur,IN,India,1
+2013,Basel,CH,Switzerland,Germering,DE,Germany,1
+2013,Basel,CH,Switzerland,Jinan,CN,China,1
+2013,Basel,CH,Switzerland,Lörrach,DE,Germany,4
+2013,Basel,CH,Switzerland,Middlesex,US,United States,1
+2013,Basel,CH,Switzerland,Muttenz,CH,Switzerland,4
+2013,Basel,CH,Switzerland,München,DE,Germany,2
+2013,Basel,CH,Switzerland,Riehen,CH,Switzerland,4
+2013,Basel,CH,Switzerland,Shanghai,CN,China,9
+2013,Basel,CH,Switzerland,Sissach,CH,Switzerland,4
+2013,Basel,CH,Switzerland,Thann,FR,France,4
+2013,Bauda,IN,India,Chester,US,United States,4
+2013,Bauda,IN,India,Hyderabad,IN,India,2
+2013,Bauda,IN,India,Masaurhi,IN,India,2
+2013,Bauda,IN,India,Udaiyarpalaiyam,IN,India,2
+2013,Bauru,BR,Brazil,Bragança Paulista,BR,Brazil,2
+2013,Bauru,BR,Brazil,Cameron,US,United States,1
+2013,Bauru,BR,Brazil,Centro-Sul,BR,Brazil,1
+2013,Bauru,BR,Brazil,Fairfield,US,United States,1
+2013,Bauru,BR,Brazil,Montgomery,US,United States,1
+2013,Bauru,BR,Brazil,New York,US,United States,2
+2013,Bedford,GB,United Kingdom,Beijing,CN,China,6
+2013,Bedford,GB,United Kingdom,Vlaardingen,NL,Netherlands,6
+2013,Beijing,CN,China,Bombay,IN,India,1
+2013,Beijing,CN,China,Boulder,US,United States,3
+2013,Beijing,CN,China,Buffalo City,ZA,South Africa,1
+2013,Beijing,CN,China,Busan,KR,South Korea,1
+2013,Beijing,CN,China,Butler,US,United States,1
+2013,Beijing,CN,China,Calumet,US,United States,1
+2013,Beijing,CN,China,Cayuga,US,United States,1
+2013,Beijing,CN,China,Champaign,US,United States,7
+2013,Beijing,CN,China,Changsha,CN,China,1
+2013,Beijing,CN,China,Changwon,KR,South Korea,1
+2013,Beijing,CN,China,Charleston,US,United States,1
+2013,Beijing,CN,China,Charlottetown,CA,Canada,1
+2013,Beijing,CN,China,Chengdu,CN,China,15
+2013,Beijing,CN,China,Chengdu Shì,CN,China,1
+2013,Beijing,CN,China,Cheongwon,KR,South Korea,1
+2013,Beijing,CN,China,Chester,US,United States,1
+2013,Beijing,CN,China,Conecuh,US,United States,3
+2013,Beijing,CN,China,Dallas,US,United States,4
+2013,Beijing,CN,China,Dane,US,United States,2
+2013,Beijing,CN,China,Dongguan,CN,China,1
+2013,Beijing,CN,China,Düsseldorf,DE,Germany,5
+2013,Beijing,CN,China,Eindhoven,NL,Netherlands,9
+2013,Beijing,CN,China,Eura,FI,Finland,1
+2013,Beijing,CN,China,Fairfield,US,United States,7
+2013,Beijing,CN,China,Geumsan,KR,South Korea,1
+2013,Beijing,CN,China,Gladsaxe,DK,Denmark,8
+2013,Beijing,CN,China,Goheung,KR,South Korea,1
+2013,Beijing,CN,China,Guangzhou,CN,China,9
+2013,Beijing,CN,China,Gwangju,KR,South Korea,1
+2013,Beijing,CN,China,Hamilton,US,United States,25
+2013,Beijing,CN,China,Hangzhou,CN,China,2
+2013,Beijing,CN,China,Harris,US,United States,2
+2013,Beijing,CN,China,Hefei,CN,China,6
+2013,Beijing,CN,China,Henrico,US,United States,3
+2013,Beijing,CN,China,Hiratsuka,JP,Japan,2
+2013,Beijing,CN,China,Hunchun,CN,China,1
+2013,Beijing,CN,China,Ingham,US,United States,3
+2013,Beijing,CN,China,Istanbul,TR,Turkey,1
+2013,Beijing,CN,China,Jiaxing,CN,China,3
+2013,Beijing,CN,China,King,US,United States,7
+2013,Beijing,CN,China,Kobe,JP,Japan,3
+2013,Beijing,CN,China,Kocaeli Merkezi,TR,Turkey,1
+2013,Beijing,CN,China,Kurume,JP,Japan,1
+2013,Beijing,CN,China,Lancaster,US,United States,12
+2013,Beijing,CN,China,London,GB,United Kingdom,6
+2013,Beijing,CN,China,Madison,US,United States,3
+2013,Beijing,CN,China,Mercer,US,United States,2
+2013,Beijing,CN,China,Middlesex,US,United States,33
+2013,Beijing,CN,China,Minamiashigara,JP,Japan,1
+2013,Beijing,CN,China,Mol,BE,Belgium,1
+2013,Beijing,CN,China,Montgomery,US,United States,6
+2013,Beijing,CN,China,Morris,US,United States,2
+2013,Beijing,CN,China,Namyangju,KR,South Korea,1
+2013,Beijing,CN,China,Nanjing,CN,China,11
+2013,Beijing,CN,China,Nasushiobara,JP,Japan,7
+2013,Beijing,CN,China,Natrona,US,United States,1
+2013,Beijing,CN,China,New Castle,US,United States,2
+2013,Beijing,CN,China,Orange,US,United States,2
+2013,Beijing,CN,China,Ottawa,CA,Canada,1
+2013,Beijing,CN,China,Paris,FR,France,5
+2013,Beijing,CN,China,Polk,US,United States,17
+2013,Beijing,CN,China,Qinhuangdao,CN,China,2
+2013,Beijing,CN,China,Ra 03,BR,Brazil,1
+2013,Beijing,CN,China,Raisio,FI,Finland,1
+2013,Beijing,CN,China,Rath,IN,India,1
+2013,Beijing,CN,China,Rockingham,US,United States,1
+2013,Beijing,CN,China,San Diego,US,United States,12
+2013,Beijing,CN,China,San Francisco,US,United States,1
+2013,Beijing,CN,China,San Mateo,US,United States,13
+2013,Beijing,CN,China,Santa Barbara,US,United States,1
+2013,Beijing,CN,China,Santa Clara,US,United States,2
+2013,Beijing,CN,China,Santa Cruz,US,United States,1
+2013,Beijing,CN,China,Seosan,KR,South Korea,1
+2013,Beijing,CN,China,Seoul,KR,South Korea,4
+2013,Beijing,CN,China,Shanghai,CN,China,64
+2013,Beijing,CN,China,Shenyang,CN,China,4
+2013,Beijing,CN,China,Shenyang Shì,CN,China,1
+2013,Beijing,CN,China,Shenzhen,CN,China,28
+2013,Beijing,CN,China,Somerset,US,United States,1
+2013,Beijing,CN,China,Suffolk,US,United States,34
+2013,Beijing,CN,China,Suzhou,CN,China,9
+2013,Beijing,CN,China,Taiyuan,CN,China,2
+2013,Beijing,CN,China,Takaishi,JP,Japan,1
+2013,Beijing,CN,China,Tangshan,CN,China,1
+2013,Beijing,CN,China,Tianjin,CN,China,19
+2013,Beijing,CN,China,Tokyo,JP,Japan,3
+2013,Beijing,CN,China,Ulsan,CN,China,1
+2013,Beijing,CN,China,Union,US,United States,15
+2013,Beijing,CN,China,Vancouver,CA,Canada,4
+2013,Beijing,CN,China,Vlaardingen,NL,Netherlands,2
+2013,Beijing,CN,China,Voorhout,NL,Netherlands,1
+2013,Beijing,CN,China,Wake,US,United States,3
+2013,Beijing,CN,China,Warren,US,United States,5
+2013,Beijing,CN,China,Washtenaw,US,United States,1
+2013,Beijing,CN,China,Waukesha,US,United States,3
+2013,Beijing,CN,China,Westchester,US,United States,2
+2013,Beijing,CN,China,Whitman,US,United States,2
+2013,Beijing,CN,China,Will,US,United States,1
+2013,Beijing,CN,China,Wuhan,CN,China,11
+2013,Beijing,CN,China,Wuxi,CN,China,13
+2013,Beijing,CN,China,Xi'an,CN,China,4
+2013,Beijing,CN,China,Xuchang Shì,CN,China,7
+2013,Beijing,CN,China,Ya'an,CN,China,6
+2013,Beijing,CN,China,Yaita,JP,Japan,2
+2013,Beijing,CN,China,Yanqing,CN,China,1
+2013,Beijing,CN,China,Yantai,CN,China,3
+2013,Beijing,CN,China,Yongin,KR,South Korea,2
+2013,Beijing,CN,China,Zhangjiakou,CN,China,6
+2013,Beijing,CN,China,Zhengzhou,CN,China,7
+2013,Beijing,CN,China,Zhuhai,CN,China,5
+2013,Belgaum,IN,India,Hyderabad,IN,India,3
+2013,Belgaum,IN,India,Mumbai,IN,India,7
+2013,Belgaum,IN,India,Thane,IN,India,4
+2013,Belgaum,IN,India,Tirthalli,IN,India,3
+2013,Belgaum,IN,India,Trivandrum,IN,India,3
+2013,Belém,BR,Brazil,Tres Aliancas,BR,Brazil,2
+2013,Bengui,BR,Brazil,Entroncamento,BR,Brazil,1
+2013,Bengui,BR,Brazil,Sacramenta,BR,Brazil,1
+2013,Benito Juárez,MX,Mexico,Distrito Federal,MX,Mexico,5
+2013,Benito Juárez,MX,Mexico,Tepotzotlán,MX,Mexico,1
+2013,Benton,US,United States,Orange,US,United States,1
+2013,Bergen,US,United States,Delhi,IN,India,1
+2013,Bergen,US,United States,Hyderabad,IN,India,2
+2013,Bergen,US,United States,Mercer,US,United States,1
+2013,Bergen,US,United States,Middlesex,US,United States,3
+2013,Bergen,US,United States,Montgomery,US,United States,1
+2013,Bergen,US,United States,Nalgonda,IN,India,1
+2013,Bergen,US,United States,Ramsey,US,United States,1
+2013,Bergen,US,United States,Richmond,US,United States,1
+2013,Bergen,US,United States,Salt Lake,US,United States,1
+2013,Bergen,US,United States,Shanghai,CN,China,1
+2013,Bergen,US,United States,Suzhou,CN,China,3
+2013,Bergen,US,United States,Union,US,United States,2
+2013,Berlin,DE,Germany,Biesenthal,DE,Germany,1
+2013,Berlin,DE,Germany,Bonn,DE,Germany,1
+2013,Berlin,DE,Germany,Glattfelden,CH,Switzerland,1
+2013,Berlin,DE,Germany,Istanbul,TR,Turkey,3
+2013,Berlin,DE,Germany,Köln,DE,Germany,1
+2013,Berlin,DE,Germany,Municipiul Bucuresti,RO,Romania,3
+2013,Bernalillo,US,United States,Santiago,CL,Chile,1
+2013,Bernalillo,US,United States,South Lanarkshire,GB,United Kingdom,1
+2013,Berne,CH,Switzerland,Gurgaon,IN,India,1
+2013,Berne,CH,Switzerland,Ramsey,US,United States,1
+2013,Bhabua,IN,India,Gadag,IN,India,2
+2013,Bhabua,IN,India,Rajkot,IN,India,2
+2013,Bhabua,IN,India,Vadodara,IN,India,2
+2013,Bhagalpur,IN,India,Delhi,IN,India,4
+2013,Bhagalpur,IN,India,Eluru,IN,India,4
+2013,Bhagalpur,IN,India,Nagpur,IN,India,4
+2013,Bhatapara,IN,India,Khammam,IN,India,2
+2013,Bhavnagar,IN,India,Dholka,IN,India,1
+2013,Bhavnagar,IN,India,Dhule,IN,India,2
+2013,Bhavnagar,IN,India,Gondal,IN,India,1
+2013,Bhavnagar,IN,India,Kalavad,IN,India,1
+2013,Bhavnagar,IN,India,Mendarda,IN,India,1
+2013,Bhiwandi,IN,India,Gurgaon,IN,India,1
+2013,Bhiwandi,IN,India,Kalyan,IN,India,6
+2013,Bhiwandi,IN,India,Maharashtra,IN,India,3
+2013,Bhiwandi,IN,India,Medchal,IN,India,1
+2013,Bhiwandi,IN,India,Mumbai,IN,India,7
+2013,Bhiwandi,IN,India,Narsapur,IN,India,2
+2013,Bhiwandi,IN,India,Palghat,IN,India,3
+2013,Bhiwandi,IN,India,Shahganj,IN,India,2
+2013,Bhiwandi,IN,India,Thane,IN,India,6
+2013,Bhiwandi,IN,India,Vijayawada,IN,India,3
+2013,Bhopal,IN,India,Delhi,IN,India,5
+2013,Bhopal,IN,India,Giridih,IN,India,1
+2013,Bhopal,IN,India,Karnal,IN,India,1
+2013,Bhopal,IN,India,Pune,IN,India,1
+2013,Bhusawal,IN,India,Muzaffarpur,IN,India,1
+2013,Bhusawal,IN,India,Namakkal,IN,India,1
+2013,Biesenthal,DE,Germany,Bonn,DE,Germany,1
+2013,Biesenthal,DE,Germany,Glattfelden,CH,Switzerland,1
+2013,Biesenthal,DE,Germany,Istanbul,TR,Turkey,3
+2013,Biesenthal,DE,Germany,Köln,DE,Germany,1
+2013,Biesenthal,DE,Germany,Municipiul Bucuresti,RO,Romania,3
+2013,Birigui,BR,Brazil,Montgomery,US,United States,2
+2013,Birigui,BR,Brazil,Nova Odessa,BR,Brazil,1
+2013,Birigui,BR,Brazil,Ribeirao Preto,BR,Brazil,5
+2013,Birigui,BR,Brazil,São Carlos,BR,Brazil,1
+2013,Blagnac,FR,France,Lavras,BR,Brazil,3
+2013,Blagnac,FR,France,Milwaukee,US,United States,1
+2013,Bombay,IN,India,Cayuga,US,United States,1
+2013,Bombay,IN,India,Charleston,US,United States,1
+2013,Bombay,IN,India,Clermont,US,United States,2
+2013,Bombay,IN,India,Dupage,US,United States,5
+2013,Bombay,IN,India,Eura,FI,Finland,1
+2013,Bombay,IN,India,Ghod,IN,India,1
+2013,Bombay,IN,India,Hamilton,US,United States,12
+2013,Bombay,IN,India,Highland,US,United States,2
+2013,Bombay,IN,India,Hosur,IN,India,1
+2013,Bombay,IN,India,Hunterdon,US,United States,2
+2013,Bombay,IN,India,Kalyan,IN,India,1
+2013,Bombay,IN,India,Karjat,IN,India,1
+2013,Bombay,IN,India,Kenton,US,United States,2
+2013,Bombay,IN,India,King,US,United States,2
+2013,Bombay,IN,India,Mambalam Gundy,IN,India,1
+2013,Bombay,IN,India,Mercer,US,United States,1
+2013,Bombay,IN,India,Mumbai,IN,India,34
+2013,Bombay,IN,India,Ottawa,CA,Canada,1
+2013,Bombay,IN,India,Pune,IN,India,1
+2013,Bombay,IN,India,Raisio,FI,Finland,1
+2013,Bombay,IN,India,Seoni,IN,India,1
+2013,Bombay,IN,India,Snohomish,US,United States,1
+2013,Bombay,IN,India,Somerset,US,United States,4
+2013,Bombay,IN,India,Tellicherry,IN,India,1
+2013,Bombay,IN,India,Thane,IN,India,13
+2013,Bombay,IN,India,Vadodara,IN,India,1
+2013,Bombay,IN,India,Warren,US,United States,6
+2013,Bonn,DE,Germany,Glattfelden,CH,Switzerland,1
+2013,Bonn,DE,Germany,Istanbul,TR,Turkey,3
+2013,Bonn,DE,Germany,Köln,DE,Germany,1
+2013,Bonn,DE,Germany,Municipiul Bucuresti,RO,Romania,3
+2013,Boone,US,United States,Hamilton,US,United States,6
+2013,Boone,US,United States,Hyderabad,IN,India,12
+2013,Boone,US,United States,Marion,US,United States,6
+2013,Boone,US,United States,Middlesex,US,United States,6
+2013,Boqueirão,BR,Brazil,Capitão,BR,Brazil,1
+2013,Boqueirão,BR,Brazil,Matriz,BR,Brazil,5
+2013,Boqueirão,BR,Brazil,Portao,BR,Brazil,4
+2013,Boqueirão,BR,Brazil,Santa Felicidade,BR,Brazil,5
+2013,Boqueirão,BR,Brazil,São José dos Pinhais,BR,Brazil,2
+2013,Botafogo,BR,Brazil,Brazilia,BR,Brazil,4
+2013,Botafogo,BR,Brazil,Cavaleiro,BR,Brazil,1
+2013,Botafogo,BR,Brazil,Copacabana,BR,Brazil,2
+2013,Botafogo,BR,Brazil,Cruz,BR,Brazil,1
+2013,Botafogo,BR,Brazil,Ilha do Governador,BR,Brazil,2
+2013,Botafogo,BR,Brazil,Inhaúma,BR,Brazil,1
+2013,Botafogo,BR,Brazil,Iraja,BR,Brazil,1
+2013,Botafogo,BR,Brazil,Meier,BR,Brazil,2
+2013,Botafogo,BR,Brazil,Niterói,BR,Brazil,1
+2013,Botafogo,BR,Brazil,Pavuna,BR,Brazil,1
+2013,Botafogo,BR,Brazil,Porto Alegre,BR,Brazil,2
+2013,Botafogo,BR,Brazil,Rpa 3,BR,Brazil,1
+2013,Botafogo,BR,Brazil,Tijuca,BR,Brazil,2
+2013,Botuporã,BR,Brazil,Itaim Bibi,BR,Brazil,1
+2013,Botuporã,BR,Brazil,Vila Leopoldina,BR,Brazil,1
+2013,Boulder,US,United States,Bristol,US,United States,9
+2013,Boulder,US,United States,Erie,US,United States,3
+2013,Boulder,US,United States,Essex,US,United States,9
+2013,Boulder,US,United States,Hillsborough,US,United States,9
+2013,Boulder,US,United States,Jefferson,US,United States,6
+2013,Boulder,US,United States,Larimer,US,United States,12
+2013,Boulder,US,United States,London,GB,United Kingdom,1
+2013,Boulder,US,United States,Middlesex,US,United States,19
+2013,Boulder,US,United States,Montgomery,US,United States,3
+2013,Boulder,US,United States,Plymouth,US,United States,9
+2013,Boulder,US,United States,Saint Louis,US,United States,18
+2013,Boulder,US,United States,San Mateo,US,United States,3
+2013,Boulder,US,United States,Shanghai,CN,China,21
+2013,Boulder,US,United States,Warren,US,United States,3
+2013,Boulder,US,United States,Weld,US,United States,3
+2013,Boulder,US,United States,Worcester,US,United States,9
+2013,Boulogne,FR,France,Gao'an,CN,China,2
+2013,Boulogne,FR,France,Saint-Jean-de-la-Ruelle,FR,France,2
+2013,Boulogne,FR,France,Shanghai,CN,China,4
+2013,Bragança Paulista,BR,Brazil,Cameron,US,United States,2
+2013,Bragança Paulista,BR,Brazil,Carapicuíba,BR,Brazil,1
+2013,Bragança Paulista,BR,Brazil,Centro-Sul,BR,Brazil,2
+2013,Bragança Paulista,BR,Brazil,Fairfield,US,United States,2
+2013,Bragança Paulista,BR,Brazil,Lagoa,BR,Brazil,1
+2013,Bragança Paulista,BR,Brazil,Montgomery,US,United States,2
+2013,Bragança Paulista,BR,Brazil,New London,US,United States,1
+2013,Bragança Paulista,BR,Brazil,New York,US,United States,4
+2013,Bragança Paulista,BR,Brazil,Santa Bárbara d'Oeste,BR,Brazil,1
+2013,Bragança Paulista,BR,Brazil,São Lucas,BR,Brazil,2
+2013,Bragança Paulista,BR,Brazil,Taboão da Serra,BR,Brazil,1
+2013,Bragança Paulista,BR,Brazil,Tres Aliancas,BR,Brazil,2
+2013,Bras Pires,BR,Brazil,Centro-Sul,BR,Brazil,1
+2013,Bras Pires,BR,Brazil,Lago Norte,BR,Brazil,1
+2013,Bras Pires,BR,Brazil,Pampulha,BR,Brazil,1
+2013,Bras Pires,BR,Brazil,Suffolk,US,United States,1
+2013,Brazilandia,BR,Brazil,Campinas,BR,Brazil,1
+2013,Brazilandia,BR,Brazil,Osasco,BR,Brazil,1
+2013,Brazilandia,BR,Brazil,Vila Leopoldina,BR,Brazil,1
+2013,Brazilia,BR,Brazil,Campinas,BR,Brazil,1
+2013,Brazilia,BR,Brazil,Cruzeiro,BR,Brazil,3
+2013,Brazilia,BR,Brazil,Guarulhos,BR,Brazil,8
+2013,Brazilia,BR,Brazil,Lago Norte,BR,Brazil,2
+2013,Brazilia,BR,Brazil,Novo Hamburgo,BR,Brazil,2
+2013,Brazilia,BR,Brazil,Sorriso,BR,Brazil,1
+2013,Brazilia,BR,Brazil,Taguatinga,BR,Brazil,3
+2013,Brazilia,BR,Brazil,Tuiuti,BR,Brazil,2
+2013,Brazilia,BR,Brazil,Zona 27,BR,Brazil,3
+2013,Brazos,US,United States,Monterrey,MX,Mexico,2
+2013,Breda,NL,Netherlands,Dane,US,United States,1
+2013,Breda,NL,Netherlands,Istanbul,TR,Turkey,1
+2013,Breda,NL,Netherlands,Montgomery,US,United States,1
+2013,Brevard,US,United States,Suffolk,US,United States,1
+2013,Brevard,US,United States,Worcester,US,United States,1
+2013,Briare,FR,France,Jardim Paulista,BR,Brazil,2
+2013,Briare,FR,France,Mandaqui,BR,Brazil,1
+2013,Briare,FR,France,Pinheiros,BR,Brazil,1
+2013,Brisbane,AU,Australia,Loanda,BR,Brazil,2
+2013,Bristol,US,United States,Bucks,US,United States,1
+2013,Bristol,US,United States,Burnet,US,United States,1
+2013,Bristol,US,United States,Essex,US,United States,4
+2013,Bristol,US,United States,Genève,CH,Switzerland,1
+2013,Bristol,US,United States,Hartford,US,United States,2
+2013,Bristol,US,United States,Hefei,CN,China,1
+2013,Bristol,US,United States,Henry,US,United States,1
+2013,Bristol,US,United States,Hillsborough,US,United States,3
+2013,Bristol,US,United States,Hunterdon,US,United States,1
+2013,Bristol,US,United States,Mercer,US,United States,5
+2013,Bristol,US,United States,Middlesex,US,United States,9
+2013,Bristol,US,United States,Montgomery,US,United States,6
+2013,Bristol,US,United States,Pima,US,United States,1
+2013,Bristol,US,United States,Plymouth,US,United States,3
+2013,Bristol,US,United States,Richmond,US,United States,1
+2013,Bristol,US,United States,Saint Louis,US,United States,6
+2013,Bristol,US,United States,Shanghai,CN,China,17
+2013,Bristol,US,United States,Shenzhen,CN,China,1
+2013,Bristol,US,United States,Suffolk,US,United States,1
+2013,Bristol,US,United States,Ulster,US,United States,1
+2013,Bristol,US,United States,Union,US,United States,21
+2013,Bristol,US,United States,Worcester,US,United States,3
+2013,Bristol,US,United States,Xi'an,CN,China,3
+2013,Bristol,US,United States,Xuchang Shì,CN,China,4
+2013,Bristol,US,United States,Yantai,CN,China,1
+2013,Brotas,BR,Brazil,Genève,CH,Switzerland,3
+2013,Brotas,BR,Brazil,Los Angeles,US,United States,12
+2013,Brotas,BR,Brazil,São Vicente,BR,Brazil,1
+2013,Broward,US,United States,Mercer,US,United States,1
+2013,Broward,US,United States,Middlesex,US,United States,1
+2013,Brumado,BR,Brazil,Cordeiro,BR,Brazil,1
+2013,Brumado,BR,Brazil,Guimarães,BR,Brazil,1
+2013,Brumado,BR,Brazil,João Pessoa,BR,Brazil,1
+2013,Brumado,BR,Brazil,Leste,BR,Brazil,3
+2013,Brumado,BR,Brazil,Sudeste,BR,Brazil,1
+2013,Brumado,BR,Brazil,Timon,BR,Brazil,1
+2013,Bucks,US,United States,Hartford,US,United States,1
+2013,Bucks,US,United States,Hefei,CN,China,1
+2013,Bucks,US,United States,Mercer,US,United States,1
+2013,Bucks,US,United States,Middlesex,US,United States,2
+2013,Bucks,US,United States,Montgomery,US,United States,4
+2013,Bucks,US,United States,Shanghai,CN,China,9
+2013,Bucks,US,United States,Union,US,United States,4
+2013,Bucks,US,United States,Xi'an,CN,China,1
+2013,Bucks,US,United States,Xuchang Shì,CN,China,1
+2013,Budhni,IN,India,Dadri,IN,India,2
+2013,Budhni,IN,India,Darwha,IN,India,1
+2013,Budhni,IN,India,Delhi,IN,India,4
+2013,Budhni,IN,India,Gurgaon,IN,India,1
+2013,Budhni,IN,India,Mumbai,IN,India,1
+2013,Budhni,IN,India,Rehli,IN,India,1
+2013,Buffalo City,ZA,South Africa,London,GB,United Kingdom,2
+2013,Burnet,US,United States,Genève,CH,Switzerland,1
+2013,Burnet,US,United States,Henry,US,United States,1
+2013,Burnet,US,United States,Hunterdon,US,United States,1
+2013,Burnet,US,United States,Mercer,US,United States,4
+2013,Burnet,US,United States,Middlesex,US,United States,1
+2013,Burnet,US,United States,Pima,US,United States,1
+2013,Burnet,US,United States,Richmond,US,United States,1
+2013,Burnet,US,United States,Shanghai,CN,China,1
+2013,Burnet,US,United States,Ulster,US,United States,1
+2013,Burscheid,DE,Germany,Cuyahoga,US,United States,1
+2013,Burscheid,DE,Germany,Düsseldorf,DE,Germany,1
+2013,Burscheid,DE,Germany,Lorain,US,United States,1
+2013,Burscheid,DE,Germany,Rutland,US,United States,1
+2013,Busan,KR,South Korea,Changwon,KR,South Korea,1
+2013,Busan,KR,South Korea,Ulsan,CN,China,1
+2013,Butanta,BR,Brazil,Campinas,BR,Brazil,1
+2013,Butanta,BR,Brazil,Campo Grande,BR,Brazil,3
+2013,Butanta,BR,Brazil,Ribeirão Pires,BR,Brazil,3
+2013,Butanta,BR,Brazil,Rio Pequeno,BR,Brazil,1
+2013,Butanta,BR,Brazil,Souzas,BR,Brazil,1
+2013,Butanta,BR,Brazil,São Bernardo do Campo,BR,Brazil,3
+2013,Butanta,BR,Brazil,São Lucas,BR,Brazil,1
+2013,Butanta,BR,Brazil,Tres Aliancas,BR,Brazil,5
+2013,Butanta,BR,Brazil,Vale do Paquequer,BR,Brazil,2
+2013,Butler,US,United States,Cape May,US,United States,4
+2013,Butler,US,United States,Champaign,US,United States,2
+2013,Butler,US,United States,Chester,US,United States,1
+2013,Butler,US,United States,Cleveland,US,United States,1
+2013,Butler,US,United States,Dallas,US,United States,1
+2013,Butler,US,United States,Durham,US,United States,1
+2013,Butler,US,United States,Hamilton,US,United States,2
+2013,Butler,US,United States,Hillsborough,US,United States,1
+2013,Butler,US,United States,Kane,US,United States,1
+2013,Butler,US,United States,Kobe,JP,Japan,2
+2013,Butler,US,United States,Los Angeles,US,United States,1
+2013,Butler,US,United States,Natrona,US,United States,1
+2013,Butler,US,United States,Passaic,US,United States,1
+2013,Butler,US,United States,Polk,US,United States,1
+2013,Butler,US,United States,Rice,US,United States,1
+2013,Butler,US,United States,Sacramento,US,United States,3
+2013,Butler,US,United States,Saint Charles,US,United States,1
+2013,Butler,US,United States,Saint Louis,US,United States,16
+2013,Butler,US,United States,Takaishi,JP,Japan,1
+2013,Butler,US,United States,Warren,US,United States,1
+2013,Butler,US,United States,Washington,US,United States,2
+2013,Butler,US,United States,Yolo,US,United States,8
+2013,Cabedelo,BR,Brazil,Campo Grande,BR,Brazil,1
+2013,Cabedelo,BR,Brazil,Cavaleiro,BR,Brazil,1
+2013,Cabedelo,BR,Brazil,João Pessoa,BR,Brazil,5
+2013,Cabedelo,BR,Brazil,Rpa 3,BR,Brazil,3
+2013,Cabedelo,BR,Brazil,Rpa 5,BR,Brazil,1
+2013,Cachoeira do Bom Jesus,BR,Brazil,Porto Alegre,BR,Brazil,1
+2013,Cajuru,BR,Brazil,Ribeirao Preto,BR,Brazil,1
+2013,Cajuru,BR,Brazil,Sertaozinho,BR,Brazil,1
+2013,Calumet,US,United States,Orange,US,United States,1
+2013,Calumet,US,United States,Whitman,US,United States,2
+2013,Camaragibe,BR,Brazil,Carpina,BR,Brazil,1
+2013,Camaragibe,BR,Brazil,Rpa 3,BR,Brazil,2
+2013,Camaragibe,BR,Brazil,São Lourenço da Mata,BR,Brazil,1
+2013,Camargo,BR,Brazil,Cláudio,BR,Brazil,1
+2013,Camargo,BR,Brazil,Itaim Bibi,BR,Brazil,1
+2013,Camargo,BR,Brazil,Santa Bárbara d'Oeste,BR,Brazil,1
+2013,Camargo,BR,Brazil,São João d'Aliança,BR,Brazil,1
+2013,Camargo,BR,Brazil,Vila Mariana,BR,Brazil,1
+2013,Cameron,US,United States,Centro-Sul,BR,Brazil,1
+2013,Cameron,US,United States,Fairfield,US,United States,1
+2013,Cameron,US,United States,Montgomery,US,United States,1
+2013,Cameron,US,United States,New York,US,United States,2
+2013,Campeche,BR,Brazil,Canelinha,BR,Brazil,1
+2013,Campeche,BR,Brazil,Florianopolis,BR,Brazil,1
+2013,Campeche,BR,Brazil,Itajaí,BR,Brazil,1
+2013,Campinas,BR,Brazil,Florianopolis,BR,Brazil,3
+2013,Campinas,BR,Brazil,Nova Venécia,BR,Brazil,1
+2013,Campinas,BR,Brazil,Osasco,BR,Brazil,1
+2013,Campinas,BR,Brazil,Penha,BR,Brazil,1
+2013,Campinas,BR,Brazil,Piracicaba,BR,Brazil,1
+2013,Campinas,BR,Brazil,Rio Claro,BR,Brazil,1
+2013,Campinas,BR,Brazil,Salto,BR,Brazil,1
+2013,Campinas,BR,Brazil,Souzas,BR,Brazil,1
+2013,Campinas,BR,Brazil,São Lucas,BR,Brazil,1
+2013,Campinas,BR,Brazil,Tres Aliancas,BR,Brazil,5
+2013,Campinas,BR,Brazil,Vila Leopoldina,BR,Brazil,1
+2013,Campo Grande,BR,Brazil,Copacabana,BR,Brazil,1
+2013,Campo Grande,BR,Brazil,Itapira,BR,Brazil,1
+2013,Campo Grande,BR,Brazil,Jardim Paulista,BR,Brazil,1
+2013,Campo Grande,BR,Brazil,João Pessoa,BR,Brazil,1
+2013,Campo Grande,BR,Brazil,Lagoa,BR,Brazil,1
+2013,Campo Grande,BR,Brazil,Ribeirão Pires,BR,Brazil,1
+2013,Campo Grande,BR,Brazil,São Bernardo do Campo,BR,Brazil,1
+2013,Campo Grande,BR,Brazil,Tres Aliancas,BR,Brazil,1
+2013,Campo Grande,BR,Brazil,Vargem,BR,Brazil,1
+2013,Campos Elyseos,BR,Brazil,Centro,BR,Brazil,1
+2013,Campos Elyseos,BR,Brazil,Copacabana,BR,Brazil,1
+2013,Campos Elyseos,BR,Brazil,Ilha do Governador,BR,Brazil,1
+2013,Campos Elyseos,BR,Brazil,Penha,BR,Brazil,1
+2013,Campos Elyseos,BR,Brazil,Tübingen,DE,Germany,1
+2013,Canasvieiras,BR,Brazil,Santo Antônio de Lisboa,BR,Brazil,1
+2013,Canelinha,BR,Brazil,Florianopolis,BR,Brazil,2
+2013,Canelinha,BR,Brazil,Itajaí,BR,Brazil,2
+2013,Canelinha,BR,Brazil,Lagoa da Conceiço,BR,Brazil,1
+2013,Cannanore,IN,India,Chengalpattu,IN,India,1
+2013,Cannanore,IN,India,Coimbatore,IN,India,1
+2013,Cannanore,IN,India,Fort Tondiarpet,IN,India,1
+2013,Cannanore,IN,India,Satyamangalam,IN,India,1
+2013,Cannanore,IN,India,Tiruvallur,IN,India,1
+2013,Cape May,US,United States,Champaign,US,United States,8
+2013,Cape May,US,United States,Cleveland,US,United States,4
+2013,Cape May,US,United States,Dallas,US,United States,4
+2013,Cape May,US,United States,Durham,US,United States,4
+2013,Cape May,US,United States,Hillsborough,US,United States,4
+2013,Cape May,US,United States,Kane,US,United States,4
+2013,Cape May,US,United States,Los Angeles,US,United States,4
+2013,Cape May,US,United States,Passaic,US,United States,4
+2013,Cape May,US,United States,Polk,US,United States,4
+2013,Cape May,US,United States,Rice,US,United States,4
+2013,Cape May,US,United States,Sacramento,US,United States,12
+2013,Cape May,US,United States,Saint Charles,US,United States,4
+2013,Cape May,US,United States,Saint Louis,US,United States,64
+2013,Cape May,US,United States,Washington,US,United States,8
+2013,Cape May,US,United States,Yolo,US,United States,32
+2013,Capitão,BR,Brazil,São José dos Pinhais,BR,Brazil,1
+2013,Carapicuíba,BR,Brazil,Santa Bárbara d'Oeste,BR,Brazil,1
+2013,Carapicuíba,BR,Brazil,Taboão da Serra,BR,Brazil,1
+2013,Carpina,BR,Brazil,Rpa 3,BR,Brazil,2
+2013,Carpina,BR,Brazil,São Lourenço da Mata,BR,Brazil,1
+2013,Casalecchio Di Reno,IT,Italy,Cook,US,United States,1
+2013,Casalecchio Di Reno,IT,Italy,Middlesex,US,United States,1
+2013,Casalecchio Di Reno,IT,Italy,New Haven,US,United States,1
+2013,Casalecchio Di Reno,IT,Italy,Shanghai,CN,China,3
+2013,Casalecchio Di Reno,IT,Italy,Suffolk,US,United States,1
+2013,Casalecchio Di Reno,IT,Italy,Wahlen,CH,Switzerland,1
+2013,Castro,BR,Brazil,Palmeiras,BR,Brazil,1
+2013,Castro,BR,Brazil,R.A. Sul,BR,Brazil,2
+2013,Catarina,BR,Brazil,Caxias,BR,Brazil,1
+2013,Catarina,BR,Brazil,Ipiranga,BR,Brazil,1
+2013,Catarina,BR,Brazil,Porto Alegre,BR,Brazil,1
+2013,Catarina,BR,Brazil,Ra 01,BR,Brazil,1
+2013,Catarina,BR,Brazil,Ra 05,BR,Brazil,1
+2013,Cavaleiro,BR,Brazil,Ilha do Governador,BR,Brazil,1
+2013,Cavaleiro,BR,Brazil,Inhaúma,BR,Brazil,1
+2013,Cavaleiro,BR,Brazil,João Pessoa,BR,Brazil,1
+2013,Cavaleiro,BR,Brazil,Porto Alegre,BR,Brazil,2
+2013,Cavaleiro,BR,Brazil,Rpa 3,BR,Brazil,4
+2013,Cavaleiro,BR,Brazil,Rpa 5,BR,Brazil,1
+2013,Caxias,BR,Brazil,Ipiranga,BR,Brazil,1
+2013,Caxias,BR,Brazil,Porto Alegre,BR,Brazil,1
+2013,Caxias,BR,Brazil,Ra 01,BR,Brazil,1
+2013,Caxias,BR,Brazil,Ra 05,BR,Brazil,1
+2013,Cayuga,US,United States,Charleston,US,United States,1
+2013,Cayuga,US,United States,Eura,FI,Finland,1
+2013,Cayuga,US,United States,King,US,United States,2
+2013,Cayuga,US,United States,Ottawa,CA,Canada,1
+2013,Cayuga,US,United States,Raisio,FI,Finland,1
+2013,Centro,BR,Brazil,Copacabana,BR,Brazil,1
+2013,Centro,BR,Brazil,Guarulhos,BR,Brazil,4
+2013,Centro,BR,Brazil,Ilha do Governador,BR,Brazil,2
+2013,Centro,BR,Brazil,Leste,BR,Brazil,1
+2013,Centro,BR,Brazil,Parnaíba,BR,Brazil,2
+2013,Centro,BR,Brazil,Passaic,US,United States,1
+2013,Centro,BR,Brazil,Penha,BR,Brazil,1
+2013,Centro,BR,Brazil,Ribeirao Preto,BR,Brazil,8
+2013,Centro,BR,Brazil,Schenectady,US,United States,4
+2013,Centro,BR,Brazil,Sobral,BR,Brazil,112
+2013,Centro,BR,Brazil,Sudeste,BR,Brazil,1
+2013,Centro,BR,Brazil,Sul,BR,Brazil,2
+2013,Centro,BR,Brazil,Tianguá,BR,Brazil,8
+2013,Centro,BR,Brazil,Timon,BR,Brazil,3
+2013,Centro,BR,Brazil,Tübingen,DE,Germany,1
+2013,Centro-Sul,BR,Brazil,Fairfield,US,United States,1
+2013,Centro-Sul,BR,Brazil,Istanbul,TR,Turkey,2
+2013,Centro-Sul,BR,Brazil,Lago Norte,BR,Brazil,1
+2013,Centro-Sul,BR,Brazil,Leste,BR,Brazil,2
+2013,Centro-Sul,BR,Brazil,Montgomery,US,United States,1
+2013,Centro-Sul,BR,Brazil,New York,US,United States,2
+2013,Centro-Sul,BR,Brazil,Nordeste,BR,Brazil,6
+2013,Centro-Sul,BR,Brazil,Noroeste,BR,Brazil,8
+2013,Centro-Sul,BR,Brazil,Nova Lima,BR,Brazil,7
+2013,Centro-Sul,BR,Brazil,Oeste,BR,Brazil,5
+2013,Centro-Sul,BR,Brazil,Pampulha,BR,Brazil,33
+2013,Centro-Sul,BR,Brazil,Ra 03,BR,Brazil,2
+2013,Centro-Sul,BR,Brazil,Suffolk,US,United States,1
+2013,Centro-Sul,BR,Brazil,São Benedito,BR,Brazil,3
+2013,Centro-Sul,BR,Brazil,Uberlândia,BR,Brazil,14
+2013,Centro-Sul,BR,Brazil,Vespasiano,BR,Brazil,2
+2013,Champaign,US,United States,Cleveland,US,United States,2
+2013,Champaign,US,United States,Dallas,US,United States,2
+2013,Champaign,US,United States,Durham,US,United States,2
+2013,Champaign,US,United States,Hillsborough,US,United States,2
+2013,Champaign,US,United States,Kane,US,United States,2
+2013,Champaign,US,United States,Los Angeles,US,United States,2
+2013,Champaign,US,United States,Montgomery,US,United States,4
+2013,Champaign,US,United States,Passaic,US,United States,2
+2013,Champaign,US,United States,Polk,US,United States,2
+2013,Champaign,US,United States,Prince George's,US,United States,1
+2013,Champaign,US,United States,Rice,US,United States,2
+2013,Champaign,US,United States,Sacramento,US,United States,6
+2013,Champaign,US,United States,Saint Charles,US,United States,2
+2013,Champaign,US,United States,Saint Louis,US,United States,32
+2013,Champaign,US,United States,San Bernardino,US,United States,1
+2013,Champaign,US,United States,Shanghai,CN,China,1
+2013,Champaign,US,United States,Union,US,United States,5
+2013,Champaign,US,United States,Washington,US,United States,4
+2013,Champaign,US,United States,Xiamen,CN,China,1
+2013,Champaign,US,United States,Yolo,US,United States,16
+2013,Chandgad,IN,India,Jalna,IN,India,1
+2013,Chandigarh,IN,India,Delhi,IN,India,1
+2013,Chandigarh,IN,India,Lalgudi,IN,India,1
+2013,Chandigarh,IN,India,Lucknow,IN,India,1
+2013,Chandigarh,IN,India,Nagpur,IN,India,1
+2013,Chandigarh,IN,India,Sonipat,IN,India,1
+2013,Chandigarh,IN,India,Varanasi,IN,India,1
+2013,Chandvad,IN,India,Nandgaon,IN,India,2
+2013,Chandvad,IN,India,Nashik,IN,India,2
+2013,Chandvad,IN,India,Satana,IN,India,1
+2013,Changchun,CN,China,Shanghai,CN,China,8
+2013,Changchun,CN,China,Shenzhen,CN,China,1
+2013,Changsha,CN,China,Chengdu,CN,China,2
+2013,Changsha,CN,China,Los Angeles,US,United States,7
+2013,Changsha,CN,China,Shenzhen,CN,China,2
+2013,Changshu,CN,China,Fayette,US,United States,10
+2013,Changshu,CN,China,Middlesex,US,United States,25
+2013,Changshu,CN,China,Norfolk,US,United States,5
+2013,Changwon,KR,South Korea,Ulsan,CN,China,1
+2013,Changzhou,CN,China,Huizhou,CN,China,1
+2013,Changzhou,CN,China,San Diego,US,United States,2
+2013,Changzhou,CN,China,Shanghai,CN,China,2
+2013,Charleston,US,United States,Eura,FI,Finland,1
+2013,Charleston,US,United States,King,US,United States,2
+2013,Charleston,US,United States,Nkonkobe,ZA,South Africa,1
+2013,Charleston,US,United States,Ottawa,CA,Canada,1
+2013,Charleston,US,United States,Raisio,FI,Finland,1
+2013,Charlottesville,US,United States,Chesterfield,US,United States,1
+2013,Charlottesville,US,United States,Hamilton,US,United States,1
+2013,Charlottesville,US,United States,Hanover,US,United States,1
+2013,Charlottesville,US,United States,Huntingdonshire,GB,United Kingdom,1
+2013,Charlottesville,US,United States,uMngeni,ZA,South Africa,1
+2013,Chatham,US,United States,Kunshan,CN,China,1
+2013,Chatham,US,United States,Orange,US,United States,1
+2013,Chatham,US,United States,Shenzhen,CN,China,1
+2013,Chatham,US,United States,Zhangjiakou,CN,China,1
+2013,Chatham-Kent,CA,Canada,Nkonkobe,ZA,South Africa,1
+2013,Chatham-Kent,CA,Canada,Oakland,US,United States,1
+2013,Chelan,US,United States,Santiago,CL,Chile,2
+2013,Chengalpattu,IN,India,Coimbatore,IN,India,1
+2013,Chengalpattu,IN,India,Cuddalore,IN,India,2
+2013,Chengalpattu,IN,India,Fort Tondiarpet,IN,India,1
+2013,Chengalpattu,IN,India,Mambalam Gundy,IN,India,5
+2013,Chengalpattu,IN,India,Mumbai,IN,India,7
+2013,Chengalpattu,IN,India,Mylapore Tiruvallikk,IN,India,1
+2013,Chengalpattu,IN,India,Münster,DE,Germany,3
+2013,Chengalpattu,IN,India,Perambur Purasavakam,IN,India,1
+2013,Chengalpattu,IN,India,Satyamangalam,IN,India,1
+2013,Chengalpattu,IN,India,Thane,IN,India,1
+2013,Chengalpattu,IN,India,Tiruvallur,IN,India,1
+2013,Chengdu,CN,China,Dalian,CN,China,2
+2013,Chengdu,CN,China,Franklin,US,United States,1
+2013,Chengdu,CN,China,Guiyang,CN,China,6
+2013,Chengdu,CN,China,Hefei,CN,China,25
+2013,Chengdu,CN,China,Kunming,CN,China,4
+2013,Chengdu,CN,China,Ningbo,CN,China,5
+2013,Chengdu,CN,China,San Francisco,US,United States,1
+2013,Chengdu,CN,China,San Mateo,US,United States,2
+2013,Chengdu,CN,China,Santa Clara,US,United States,2
+2013,Chengdu,CN,China,Shanghai,CN,China,3
+2013,Chengdu,CN,China,Shenyang,CN,China,6
+2013,Chengdu,CN,China,Shenzhen,CN,China,7
+2013,Chengdu,CN,China,Suzhou,CN,China,8
+2013,Chengdu,CN,China,Tokyo,JP,Japan,2
+2013,Chengdu,CN,China,Welwyn Hatfield,GB,United Kingdom,1
+2013,Chengdu,CN,China,Yan An,CN,China,1
+2013,Chengdu Shì,CN,China,Dafang,CN,China,2
+2013,Chengdu Shì,CN,China,Guangzhou,CN,China,1
+2013,Chengdu Shì,CN,China,Lanxi,CN,China,3
+2013,Chengdu Shì,CN,China,Nanjing,CN,China,8
+2013,Chengdu Shì,CN,China,Salt Lake,US,United States,1
+2013,Chengdu Shì,CN,China,San Diego,US,United States,2
+2013,Cheongwon,KR,South Korea,Geumsan,KR,South Korea,1
+2013,Cheongwon,KR,South Korea,Goheung,KR,South Korea,1
+2013,Cheongwon,KR,South Korea,Gwangju,KR,South Korea,1
+2013,Cheongwon,KR,South Korea,Hunchun,CN,China,1
+2013,Cheongwon,KR,South Korea,Seoul,KR,South Korea,2
+2013,Cheongwon,KR,South Korea,Yongin,KR,South Korea,1
+2013,Chester,US,United States,Distrito Federal,MX,Mexico,7
+2013,Chester,US,United States,Essex,US,United States,2
+2013,Chester,US,United States,Hamilton,US,United States,4
+2013,Chester,US,United States,Hangzhou,CN,China,2
+2013,Chester,US,United States,Hyderabad,IN,India,4
+2013,Chester,US,United States,Kobe,JP,Japan,2
+2013,Chester,US,United States,Masaurhi,IN,India,4
+2013,Chester,US,United States,Natrona,US,United States,1
+2013,Chester,US,United States,Shanghai,CN,China,5
+2013,Chester,US,United States,Takaishi,JP,Japan,1
+2013,Chester,US,United States,Udaiyarpalaiyam,IN,India,4
+2013,Chester,US,United States,Union,US,United States,6
+2013,Chester,US,United States,Warren,US,United States,7
+2013,Chesterfield,US,United States,Hamilton,US,United States,1
+2013,Chesterfield,US,United States,Hanover,US,United States,1
+2013,Chesterfield,US,United States,Huntingdonshire,GB,United Kingdom,1
+2013,Chesterfield,US,United States,uMngeni,ZA,South Africa,1
+2013,Chiba,JP,Japan,Khammam,IN,India,1
+2013,Chittoor,IN,India,Cuttack,IN,India,1
+2013,Chittoor,IN,India,Surrey,CA,Canada,1
+2013,Chongqing,CN,China,Dalian,CN,China,6
+2013,Chongqing,CN,China,Montgomery,US,United States,1
+2013,Chongqing,CN,China,Xiamen,CN,China,1
+2013,Chongqing,CN,China,Yantai,CN,China,3
+2013,Chorasi,IN,India,Mangrol,IN,India,1
+2013,Chorasi,IN,India,Mumbai,IN,India,1
+2013,Chorasi,IN,India,Surat,IN,India,2
+2013,Châtillon,FR,France,Distrito Federal,MX,Mexico,1
+2013,Châtillon,FR,France,Ozoir-la-Ferrière,FR,France,1
+2013,Châtillon,FR,France,Paris,FR,France,1
+2013,Chōfu,JP,Japan,Sendai,JP,Japan,4
+2013,Chōfu,JP,Japan,Udupi,IN,India,2
+2013,City of Cape Town,ZA,South Africa,Essex,US,United States,10
+2013,City of Cape Town,ZA,South Africa,Hennepin,US,United States,10
+2013,City of Cape Town,ZA,South Africa,Middlesex,US,United States,10
+2013,City of Cape Town,ZA,South Africa,Rockingham,US,United States,2
+2013,City of Cape Town,ZA,South Africa,Stellenbosch,ZA,South Africa,3
+2013,City of Cape Town,ZA,South Africa,Wealden,GB,United Kingdom,10
+2013,City of Cape Town,ZA,South Africa,Westchester,US,United States,2
+2013,City of Tshwane,ZA,South Africa,San Francisco,US,United States,1
+2013,City of Tshwane,ZA,South Africa,Santa Clara,US,United States,1
+2013,Cixi,CN,China,San Mateo,US,United States,1
+2013,Clackamas,US,United States,Contra Costa,US,United States,1
+2013,Clackamas,US,United States,San Francisco,US,United States,1
+2013,Clackamas,US,United States,Santa Clara,US,United States,5
+2013,Clackamas,US,United States,Santa Cruz,US,United States,1
+2013,Clackamas,US,United States,Shanghai,CN,China,1
+2013,Clark,US,United States,Wuxi,CN,China,1
+2013,Clarke,US,United States,Corinto,BR,Brazil,2
+2013,Clay,US,United States,Duval,US,United States,21
+2013,Clay,US,United States,Fort Tondiarpet,IN,India,8
+2013,Clay,US,United States,Saint Johns,US,United States,11
+2013,Clay,US,United States,Udagamandalam,IN,India,5
+2013,Clermont,US,United States,Hamilton,US,United States,6
+2013,Clermont,US,United States,Highland,US,United States,2
+2013,Clermont,US,United States,Kenton,US,United States,1
+2013,Clermont,US,United States,Somerset,US,United States,2
+2013,Clermont,US,United States,Warren,US,United States,3
+2013,Cleveland,US,United States,Dallas,US,United States,1
+2013,Cleveland,US,United States,Durham,US,United States,1
+2013,Cleveland,US,United States,Hillsborough,US,United States,1
+2013,Cleveland,US,United States,Kane,US,United States,1
+2013,Cleveland,US,United States,Los Angeles,US,United States,1
+2013,Cleveland,US,United States,Passaic,US,United States,1
+2013,Cleveland,US,United States,Polk,US,United States,1
+2013,Cleveland,US,United States,Rice,US,United States,1
+2013,Cleveland,US,United States,Sacramento,US,United States,3
+2013,Cleveland,US,United States,Saint Charles,US,United States,1
+2013,Cleveland,US,United States,Saint Louis,US,United States,16
+2013,Cleveland,US,United States,Washington,US,United States,2
+2013,Cleveland,US,United States,Yolo,US,United States,8
+2013,Cláudio,BR,Brazil,Itaim Bibi,BR,Brazil,1
+2013,Cláudio,BR,Brazil,Santa Bárbara d'Oeste,BR,Brazil,1
+2013,Cláudio,BR,Brazil,São João d'Aliança,BR,Brazil,1
+2013,Cláudio,BR,Brazil,Vila Mariana,BR,Brazil,1
+2013,Coacalco de Berriozábal,MX,Mexico,Distrito Federal,MX,Mexico,1
+2013,Cobb,US,United States,Gurgaon,IN,India,1
+2013,Cochin,IN,India,Hosur,IN,India,1
+2013,Cochin,IN,India,Saidapet,IN,India,1
+2013,Coimbatore,IN,India,Fort Tondiarpet,IN,India,1
+2013,Coimbatore,IN,India,Mysore,IN,India,1
+2013,Coimbatore,IN,India,Quilon,IN,India,1
+2013,Coimbatore,IN,India,Satyamangalam,IN,India,1
+2013,Coimbatore,IN,India,Tiruvallur,IN,India,1
+2013,Coimbatore,IN,India,Udagamandalam,IN,India,1
+2013,Coimbra,BR,Brazil,Viçosa,BR,Brazil,1
+2013,Collin,US,United States,San Diego,US,United States,1
+2013,Collin,US,United States,Wuhan,CN,China,1
+2013,Columbia,US,United States,Hangzhou,CN,China,2
+2013,Columbia,US,United States,Shenzhen,CN,China,1
+2013,Como,IT,Italy,Fregona,IT,Italy,1
+2013,Como,IT,Italy,Guangzhou,CN,China,1
+2013,Como,IT,Italy,Senna Comasco,IT,Italy,1
+2013,Conecuh,US,United States,Henrico,US,United States,1
+2013,Conecuh,US,United States,Nkonkobe,ZA,South Africa,1
+2013,Consolação,BR,Brazil,Cotia,BR,Brazil,2
+2013,Consolação,BR,Brazil,Londrina,BR,Brazil,2
+2013,Consolação,BR,Brazil,Moema,BR,Brazil,1
+2013,Consolação,BR,Brazil,Santa Rita do Sapucaí,BR,Brazil,1
+2013,Contagem,BR,Brazil,Oeste,BR,Brazil,1
+2013,Contra Costa,US,United States,Hangzhou,CN,China,2
+2013,Contra Costa,US,United States,New London,US,United States,1
+2013,Contra Costa,US,United States,Oakland,US,United States,1
+2013,Contra Costa,US,United States,Polk,US,United States,3
+2013,Contra Costa,US,United States,San Francisco,US,United States,1
+2013,Contra Costa,US,United States,Santa Clara,US,United States,5
+2013,Contra Costa,US,United States,Santa Cruz,US,United States,1
+2013,Contra Costa,US,United States,Shanghai,CN,China,9
+2013,Contra Costa,US,United States,Uberlândia,BR,Brazil,1
+2013,Contra Costa,US,United States,Wake,US,United States,1
+2013,Cook,US,United States,Mercer,US,United States,1
+2013,Cook,US,United States,Middlesex,US,United States,2
+2013,Cook,US,United States,New Haven,US,United States,1
+2013,Cook,US,United States,Shanghai,CN,China,5
+2013,Cook,US,United States,Suffolk,US,United States,1
+2013,Cook,US,United States,Wahlen,CH,Switzerland,1
+2013,Coos,US,United States,Hyderabad,IN,India,1
+2013,Coos,US,United States,Missoula,US,United States,2
+2013,Copacabana,BR,Brazil,Ilha do Governador,BR,Brazil,2
+2013,Copacabana,BR,Brazil,Pavuna,BR,Brazil,1
+2013,Copacabana,BR,Brazil,Penha,BR,Brazil,1
+2013,Copacabana,BR,Brazil,Tübingen,DE,Germany,1
+2013,Corbas,FR,France,Lyon,FR,France,1
+2013,Corbas,FR,France,Potsdam,DE,Germany,1
+2013,Corbas,FR,France,Shanghai,CN,China,1
+2013,Cordeiro,BR,Brazil,Guimarães,BR,Brazil,1
+2013,Cordeiro,BR,Brazil,João Pessoa,BR,Brazil,1
+2013,Cordeiro,BR,Brazil,Leste,BR,Brazil,3
+2013,Cordeiro,BR,Brazil,Sudeste,BR,Brazil,1
+2013,Cordeiro,BR,Brazil,Timon,BR,Brazil,1
+2013,Cotia,BR,Brazil,Londrina,BR,Brazil,4
+2013,Cotia,BR,Brazil,Moema,BR,Brazil,2
+2013,Cotia,BR,Brazil,Santa Rita do Sapucaí,BR,Brazil,2
+2013,Coxipo da Ponte,BR,Brazil,Londrina,BR,Brazil,2
+2013,Coxipo da Ponte,BR,Brazil,Pampulha,BR,Brazil,1
+2013,Crawford,US,United States,Honolulu,US,United States,1
+2013,Crawford,US,United States,Shanghai,CN,China,1
+2013,Cruz,BR,Brazil,Iraja,BR,Brazil,1
+2013,Cruz,BR,Brazil,Meier,BR,Brazil,1
+2013,Cruz,BR,Brazil,Niterói,BR,Brazil,1
+2013,Cruz,BR,Brazil,Tijuca,BR,Brazil,1
+2013,Cruzeiro,BR,Brazil,Taguatinga,BR,Brazil,3
+2013,Cruzeiro,BR,Brazil,Zona 27,BR,Brazil,3
+2013,Cuddalore,IN,India,Gurgaon,IN,India,1
+2013,Cuddalore,IN,India,Kota,IN,India,1
+2013,Cuddalore,IN,India,Madurai,IN,India,2
+2013,Cuddalore,IN,India,Mambalam Gundy,IN,India,1
+2013,Cuddalore,IN,India,Nattam,IN,India,1
+2013,Cuddalore,IN,India,Udaipur,IN,India,1
+2013,Cuddalore,IN,India,Virudunagar,IN,India,1
+2013,Cuernavaca,MX,Mexico,Distrito Federal,MX,Mexico,2
+2013,Cuernavaca,MX,Mexico,Durango,MX,Mexico,2
+2013,Cuernavaca,MX,Mexico,Huitzilac,MX,Mexico,4
+2013,Cuernavaca,MX,Mexico,Huixtla,MX,Mexico,1
+2013,Cuernavaca,MX,Mexico,Irapuato,MX,Mexico,1
+2013,Cuernavaca,MX,Mexico,Querétaro,MX,Mexico,1
+2013,Cuttack,IN,India,Surrey,CA,Canada,1
+2013,Cuyahoga,US,United States,Delhi,IN,India,1
+2013,Cuyahoga,US,United States,Düsseldorf,DE,Germany,1
+2013,Cuyahoga,US,United States,Lorain,US,United States,1
+2013,Cuyahoga,US,United States,Nassau,US,United States,2
+2013,Cuyahoga,US,United States,Rutland,US,United States,1
+2013,Cuyahoga,US,United States,Talcher,IN,India,1
+2013,Cuyahoga,US,United States,Wuhan,CN,China,2
+2013,Cuyahoga,US,United States,Zhenjiang,CN,China,2
+2013,Dadri,IN,India,Darwha,IN,India,1
+2013,Dadri,IN,India,Delhi,IN,India,7
+2013,Dadri,IN,India,Gurgaon,IN,India,1
+2013,Dadri,IN,India,Lucknow,IN,India,1
+2013,Dadri,IN,India,Maldah,IN,India,1
+2013,Dadri,IN,India,Mumbai,IN,India,1
+2013,Dadri,IN,India,Rehli,IN,India,1
+2013,Dafang,CN,China,Ingham,US,United States,8
+2013,Dafang,CN,China,Shenzhen,CN,China,3
+2013,Dafang,CN,China,Yantai,CN,China,1
+2013,Dakota,US,United States,Hennepin,US,United States,1
+2013,Dakota,US,United States,Marshall,US,United States,1
+2013,Dakota,US,United States,Ramsey,US,United States,1
+2013,Dakota,US,United States,Shanghai,CN,China,1
+2013,Dakota,US,United States,Washington,US,United States,1
+2013,Dalian,CN,China,King,US,United States,5
+2013,Dalian,CN,China,Lianyungang,CN,China,5
+2013,Dallas,US,United States,Durham,US,United States,1
+2013,Dallas,US,United States,Hillsborough,US,United States,1
+2013,Dallas,US,United States,Kane,US,United States,1
+2013,Dallas,US,United States,Los Angeles,US,United States,1
+2013,Dallas,US,United States,Passaic,US,United States,1
+2013,Dallas,US,United States,Polk,US,United States,1
+2013,Dallas,US,United States,Rice,US,United States,1
+2013,Dallas,US,United States,Sacramento,US,United States,3
+2013,Dallas,US,United States,Saint Charles,US,United States,1
+2013,Dallas,US,United States,Saint Louis,US,United States,16
+2013,Dallas,US,United States,Washington,US,United States,2
+2013,Dallas,US,United States,Yolo,US,United States,8
+2013,Dane,US,United States,Durham,US,United States,1
+2013,Dane,US,United States,Hartford,US,United States,1
+2013,Dane,US,United States,Madison,US,United States,2
+2013,Dane,US,United States,Middlesex,US,United States,1
+2013,Dane,US,United States,Montgomery,US,United States,1
+2013,Dane,US,United States,Nanjing,CN,China,5
+2013,Dane,US,United States,New Castle,US,United States,1
+2013,Dane,US,United States,New Haven,US,United States,9
+2013,Dane,US,United States,Suffolk,US,United States,1
+2013,Darwha,IN,India,Delhi,IN,India,2
+2013,Darwha,IN,India,Mumbai,IN,India,1
+2013,Darwha,IN,India,Rehli,IN,India,1
+2013,Davidson,US,United States,Jacareí,BR,Brazil,3
+2013,Davidson,US,United States,Mercer,US,United States,3
+2013,Davidson,US,United States,Somerset,US,United States,3
+2013,Davidson,US,United States,São José dos Campos,BR,Brazil,3
+2013,Davidson,US,United States,Worcester,US,United States,3
+2013,Dehra Dun,IN,India,Gadag,IN,India,1
+2013,Dehra Dun,IN,India,Jalna,IN,India,1
+2013,Dehra Dun,IN,India,Malegaon,IN,India,1
+2013,Dehra Dun,IN,India,Malihabad,IN,India,1
+2013,Dehra Dun,IN,India,Mapuca,IN,India,2
+2013,Dehra Dun,IN,India,Vadodara,IN,India,1
+2013,Delaware,US,United States,Hyderabad,IN,India,1
+2013,Delaware,US,United States,New Castle,US,United States,1
+2013,Delhi,IN,India,Dhule,IN,India,1
+2013,Delhi,IN,India,Durg,IN,India,3
+2013,Delhi,IN,India,Eluru,IN,India,4
+2013,Delhi,IN,India,Erandol,IN,India,1
+2013,Delhi,IN,India,Faridabad,IN,India,3
+2013,Delhi,IN,India,Giridih,IN,India,5
+2013,Delhi,IN,India,Gurgaon,IN,India,27
+2013,Delhi,IN,India,Hatta,IN,India,7
+2013,Delhi,IN,India,Hingana,IN,India,2
+2013,Delhi,IN,India,Hisar,IN,India,2
+2013,Delhi,IN,India,Hyderabad,IN,India,22
+2013,Delhi,IN,India,Jalna,IN,India,4
+2013,Delhi,IN,India,Jogipet,IN,India,2
+2013,Delhi,IN,India,Kallam,IN,India,1
+2013,Delhi,IN,India,Karnal,IN,India,7
+2013,Delhi,IN,India,Khammam,IN,India,1
+2013,Delhi,IN,India,Kullu,IN,India,4
+2013,Delhi,IN,India,Lucknow,IN,India,3
+2013,Delhi,IN,India,Maharashtra,IN,India,1
+2013,Delhi,IN,India,Mumbai,IN,India,7
+2013,Delhi,IN,India,Nagpur,IN,India,30
+2013,Delhi,IN,India,Pathanamthitta,IN,India,2
+2013,Delhi,IN,India,Pune,IN,India,37
+2013,Delhi,IN,India,Ramsey,US,United States,1
+2013,Delhi,IN,India,Rehli,IN,India,2
+2013,Delhi,IN,India,Sagar,IN,India,2
+2013,Delhi,IN,India,Saint Louis,US,United States,2
+2013,Delhi,IN,India,Sambaji,IN,India,8
+2013,Delhi,IN,India,Saratoga,US,United States,1
+2013,Delhi,IN,India,Schenectady,US,United States,1
+2013,Delhi,IN,India,Sirsa,IN,India,4
+2013,Delhi,IN,India,Talcher,IN,India,1
+2013,Delhi,IN,India,Tenali,IN,India,1
+2013,Delhi,IN,India,Thane,IN,India,2
+2013,Delhi,IN,India,Vizianagaram,IN,India,1
+2013,Dezhou,CN,China,Kane,US,United States,1
+2013,Dezhou,CN,China,La Bassée,FR,France,1
+2013,Dezhou,CN,China,Wuxi,CN,China,3
+2013,Dezhou,CN,China,Zaozhuang,CN,China,1
+2013,Dholka,IN,India,Dhule,IN,India,2
+2013,Dholka,IN,India,Gandhinagar,IN,India,3
+2013,Dholka,IN,India,Gondal,IN,India,1
+2013,Dholka,IN,India,Jagdalpur,IN,India,2
+2013,Dholka,IN,India,Kalavad,IN,India,1
+2013,Dholka,IN,India,Limkheda,IN,India,1
+2013,Dholka,IN,India,Mendarda,IN,India,1
+2013,Dholka,IN,India,Pallini,GR,Greece,4
+2013,Dholka,IN,India,Windsor,CA,Canada,2
+2013,Dhule,IN,India,Gondal,IN,India,2
+2013,Dhule,IN,India,Kalavad,IN,India,2
+2013,Dhule,IN,India,Mendarda,IN,India,2
+2013,Digras,IN,India,Goregaon,IN,India,1
+2013,Digras,IN,India,Hyderabad,IN,India,2
+2013,Digras,IN,India,Jaggayyapeta,IN,India,1
+2013,Digras,IN,India,Medinipur,IN,India,1
+2013,Disa,IN,India,Petlad,IN,India,1
+2013,District of Columbia,US,United States,Forsyth,US,United States,1
+2013,District of Columbia,US,United States,Franklin,US,United States,1
+2013,District of Columbia,US,United States,Middlesex,US,United States,2
+2013,District of Columbia,US,United States,San Mateo,US,United States,2
+2013,District of Columbia,US,United States,Shanghai,CN,China,5
+2013,Distrito Federal,MX,Mexico,Ensenada,MX,Mexico,12
+2013,Distrito Federal,MX,Mexico,Hamilton,US,United States,1
+2013,Distrito Federal,MX,Mexico,Huixquilucan,MX,Mexico,5
+2013,Distrito Federal,MX,Mexico,Huixtla,MX,Mexico,2
+2013,Distrito Federal,MX,Mexico,Irapuato,MX,Mexico,2
+2013,Distrito Federal,MX,Mexico,Los Angeles,US,United States,1
+2013,Distrito Federal,MX,Mexico,Melchor Ocampo,MX,Mexico,2
+2013,Distrito Federal,MX,Mexico,Middlesex,US,United States,1
+2013,Distrito Federal,MX,Mexico,Orange,US,United States,1
+2013,Distrito Federal,MX,Mexico,Ozoir-la-Ferrière,FR,France,1
+2013,Distrito Federal,MX,Mexico,Paris,FR,France,1
+2013,Distrito Federal,MX,Mexico,Peoria,US,United States,1
+2013,Distrito Federal,MX,Mexico,Querétaro,MX,Mexico,2
+2013,Distrito Federal,MX,Mexico,Tepotzotlán,MX,Mexico,6
+2013,Distrito Federal,MX,Mexico,Tultitlán,MX,Mexico,20
+2013,Distrito Federal,MX,Mexico,Zapopan,MX,Mexico,3
+2013,Divinópolis,BR,Brazil,Rodrigo Silva,BR,Brazil,1
+2013,Dongguan,CN,China,Hangzhou,CN,China,1
+2013,Dongguan,CN,China,Ingham,US,United States,2
+2013,Dongguan,CN,China,Santa Barbara,US,United States,1
+2013,Dongguan,CN,China,Ventura,US,United States,4
+2013,Dongtai,CN,China,Lincang,CN,China,1
+2013,Dorsten,DE,Germany,Münster,DE,Germany,1
+2013,Dorsten,DE,Germany,Shanghai,CN,China,1
+2013,Dourados,BR,Brazil,Franca,BR,Brazil,1
+2013,Dourados,BR,Brazil,Zona 48,BR,Brazil,1
+2013,Doutor Camargo,BR,Brazil,Novo Horizonte,BR,Brazil,1
+2013,Doutor Camargo,BR,Brazil,Umuarama,BR,Brazil,2
+2013,Doutor Camargo,BR,Brazil,Zona 1,BR,Brazil,3
+2013,Doutor Camargo,BR,Brazil,Zona 20,BR,Brazil,1
+2013,Doutor Camargo,BR,Brazil,Zona 29,BR,Brazil,1
+2013,Doutor Camargo,BR,Brazil,Zona 38,BR,Brazil,1
+2013,Doutor Camargo,BR,Brazil,Zona 40,BR,Brazil,1
+2013,Doutor Camargo,BR,Brazil,Zona 7,BR,Brazil,7
+2013,Doutor Camargo,BR,Brazil,Zona 8,BR,Brazil,1
+2013,Duderstadt,DE,Germany,Kirchehrenbach,DE,Germany,3
+2013,Duderstadt,DE,Germany,Rath,IN,India,3
+2013,Dupage,US,United States,Kane,US,United States,1
+2013,Dupage,US,United States,Parola,IN,India,1
+2013,Dupage,US,United States,Shenzhen,CN,China,4
+2013,Durango,MX,Mexico,Huitzilac,MX,Mexico,2
+2013,Durg,IN,India,Pune,IN,India,2
+2013,Durg,IN,India,Udupi,IN,India,3
+2013,Durham,US,United States,Fort Tondiarpet,IN,India,2
+2013,Durham,US,United States,Guelph,CA,Canada,3
+2013,Durham,US,United States,Hartford,US,United States,1
+2013,Durham,US,United States,Hillsborough,US,United States,1
+2013,Durham,US,United States,Kane,US,United States,1
+2013,Durham,US,United States,Los Angeles,US,United States,1
+2013,Durham,US,United States,Middlesex,US,United States,3
+2013,Durham,US,United States,New Castle,US,United States,3
+2013,Durham,US,United States,New Haven,US,United States,12
+2013,Durham,US,United States,Passaic,US,United States,1
+2013,Durham,US,United States,Polk,US,United States,1
+2013,Durham,US,United States,Prince William,US,United States,4
+2013,Durham,US,United States,Rice,US,United States,1
+2013,Durham,US,United States,Sacramento,US,United States,3
+2013,Durham,US,United States,Saint Charles,US,United States,1
+2013,Durham,US,United States,Saint Louis,US,United States,16
+2013,Durham,US,United States,Shenyang,CN,China,1
+2013,Durham,US,United States,Shenzhen,CN,China,1
+2013,Durham,US,United States,Suffolk,US,United States,1
+2013,Durham,US,United States,Washington,US,United States,2
+2013,Durham,US,United States,Yolo,US,United States,8
+2013,Dutchess,US,United States,Luzhou,CN,China,1
+2013,Duval,US,United States,Fort Tondiarpet,IN,India,19
+2013,Duval,US,United States,Saint Johns,US,United States,27
+2013,Duval,US,United States,Udagamandalam,IN,India,12
+2013,Düsseldorf,DE,Germany,Lorain,US,United States,1
+2013,Düsseldorf,DE,Germany,Rutland,US,United States,1
+2013,Düsseldorf,DE,Germany,Shenzhen,CN,China,1
+2013,Düsseldorf,DE,Germany,Zhuhai,CN,China,1
+2013,Egmore Nungabakkam,IN,India,Sriperumbudur,IN,India,1
+2013,Eindhoven,NL,Netherlands,Shenyang Shì,CN,China,1
+2013,Ekurhuleni,ZA,South Africa,Seminole,US,United States,2
+2013,Eluru,IN,India,Nagpur,IN,India,4
+2013,Entroncamento,BR,Brazil,Sacramenta,BR,Brazil,1
+2013,Erandol,IN,India,Nagpur,IN,India,1
+2013,Erandol,IN,India,Sagar,IN,India,1
+2013,Erie,US,United States,Jefferson,US,United States,1
+2013,Erie,US,United States,Larimer,US,United States,1
+2013,Erie,US,United States,Montgomery,US,United States,1
+2013,Erie,US,United States,Warren,US,United States,1
+2013,Erode,IN,India,Sinnar,IN,India,1
+2013,Erode,IN,India,Thane,IN,India,3
+2013,Espoo,FI,Finland,Sexta R.A,BR,Brazil,1
+2013,Essex,US,United States,Fayette,US,United States,2
+2013,Essex,US,United States,Hangzhou,CN,China,5
+2013,Essex,US,United States,Hennepin,US,United States,3
+2013,Essex,US,United States,Hillsborough,US,United States,3
+2013,Essex,US,United States,Middlesex,US,United States,14
+2013,Essex,US,United States,Milam,US,United States,1
+2013,Essex,US,United States,Montgomery,US,United States,6
+2013,Essex,US,United States,Morris,US,United States,1
+2013,Essex,US,United States,New Castle,US,United States,3
+2013,Essex,US,United States,Plymouth,US,United States,3
+2013,Essex,US,United States,Polk,US,United States,1
+2013,Essex,US,United States,Saint Louis,US,United States,6
+2013,Essex,US,United States,Shanghai,CN,China,26
+2013,Essex,US,United States,Shenzhen,CN,China,1
+2013,Essex,US,United States,Somerset,US,United States,2
+2013,Essex,US,United States,Suffolk,US,United States,1
+2013,Essex,US,United States,Union,US,United States,35
+2013,Essex,US,United States,Vishakhapatnam,IN,India,2
+2013,Essex,US,United States,Wealden,GB,United Kingdom,2
+2013,Essex,US,United States,Worcester,US,United States,3
+2013,Essex,US,United States,Xi'an,CN,China,1
+2013,Essex,US,United States,Xuchang Shì,CN,China,1
+2013,Essex,US,United States,Yolo,US,United States,1
+2013,Essex,US,United States,Zhenjiang,CN,China,2
+2013,Eura,FI,Finland,King,US,United States,2
+2013,Eura,FI,Finland,Ottawa,CA,Canada,1
+2013,Eura,FI,Finland,Raisio,FI,Finland,1
+2013,Fairfield,US,United States,Middlesex,US,United States,1
+2013,Fairfield,US,United States,Montgomery,US,United States,1
+2013,Fairfield,US,United States,New York,US,United States,2
+2013,Fairfield,US,United States,Rockingham,US,United States,1
+2013,Fairfield,US,United States,Shanghai,CN,China,4
+2013,Fairfield,US,United States,Somerset,US,United States,2
+2013,Fairfield,US,United States,Suzhou,CN,China,3
+2013,Fairfield,US,United States,Worcester,US,United States,2
+2013,Faridabad,IN,India,Gurgaon,IN,India,5
+2013,Fayette,US,United States,Howard,US,United States,2
+2013,Fayette,US,United States,Middlesex,US,United States,12
+2013,Fayette,US,United States,Norfolk,US,United States,2
+2013,Fayette,US,United States,Porto Alegre,BR,Brazil,2
+2013,Fayette,US,United States,Se,BR,Brazil,1
+2013,Fayette,US,United States,Shanghai,CN,China,3
+2013,Fayette,US,United States,Whitman,US,United States,8
+2013,Fayette,US,United States,Wuhan,CN,China,4
+2013,Fayette,US,United States,Zhenjiang,CN,China,1
+2013,Florianopolis,BR,Brazil,Itajaí,BR,Brazil,2
+2013,Florianopolis,BR,Brazil,Lagoa da Conceiço,BR,Brazil,1
+2013,Forsyth,US,United States,Mecklenburg,US,United States,1
+2013,Forsyth,US,United States,Middlesex,US,United States,2
+2013,Forsyth,US,United States,San Mateo,US,United States,1
+2013,Forsyth,US,United States,Santiago,CL,Chile,1
+2013,Forsyth,US,United States,Shanghai,CN,China,2
+2013,Forsyth,US,United States,Tippecanoe,US,United States,1
+2013,Fort Tondiarpet,IN,India,Franklin,US,United States,1
+2013,Fort Tondiarpet,IN,India,Hanmakonda,IN,India,2
+2013,Fort Tondiarpet,IN,India,Hyderabad,IN,India,2
+2013,Fort Tondiarpet,IN,India,Kanchipuram,IN,India,1
+2013,Fort Tondiarpet,IN,India,Marion,US,United States,2
+2013,Fort Tondiarpet,IN,India,Middlesex,US,United States,2
+2013,Fort Tondiarpet,IN,India,New Castle,US,United States,2
+2013,Fort Tondiarpet,IN,India,New Haven,US,United States,3
+2013,Fort Tondiarpet,IN,India,Prince William,US,United States,4
+2013,Fort Tondiarpet,IN,India,Raichur,IN,India,1
+2013,Fort Tondiarpet,IN,India,Saint Johns,US,United States,8
+2013,Fort Tondiarpet,IN,India,Satyamangalam,IN,India,1
+2013,Fort Tondiarpet,IN,India,Seminole,US,United States,2
+2013,Fort Tondiarpet,IN,India,Tiruvallur,IN,India,1
+2013,Fort Tondiarpet,IN,India,Udagamandalam,IN,India,5
+2013,Fort Tondiarpet,IN,India,Walajapet,IN,India,1
+2013,Fort Tondiarpet,IN,India,Walker,US,United States,2
+2013,Foshan,CN,China,Middlesex,US,United States,1
+2013,Foshan,CN,China,Orange,US,United States,1
+2013,Foshan,CN,China,Shenzhen,CN,China,1
+2013,Foshan,CN,China,Suzhou,CN,China,2
+2013,Foshan,CN,China,Tianjin,CN,China,1
+2013,Franca,BR,Brazil,Zona 48,BR,Brazil,1
+2013,Franklin,US,United States,San Francisco,US,United States,1
+2013,Franklin,US,United States,San Mateo,US,United States,3
+2013,Franklin,US,United States,Santa Clara,US,United States,2
+2013,Franklin,US,United States,Shanghai,CN,China,6
+2013,Franklin,US,United States,Walajapet,IN,India,1
+2013,Franklin,US,United States,Welwyn Hatfield,GB,United Kingdom,1
+2013,Franklin,US,United States,Yan An,CN,China,1
+2013,Fregona,IT,Italy,Guangzhou,CN,China,1
+2013,Fregona,IT,Italy,Senna Comasco,IT,Italy,1
+2013,Freiburg im Breisgau,DE,Germany,Hofstetten-Flüh,CH,Switzerland,1
+2013,Freiburg im Breisgau,DE,Germany,Hégenheim,FR,France,1
+2013,Freiburg im Breisgau,DE,Germany,Lörrach,DE,Germany,3
+2013,Freiburg im Breisgau,DE,Germany,Maulburg,DE,Germany,1
+2013,Freiburg im Breisgau,DE,Germany,Therwil,CH,Switzerland,1
+2013,Freiburg im Breisgau,DE,Germany,Vinukonda,IN,India,1
+2013,Fujisawa,JP,Japan,Ikaruga,JP,Japan,5
+2013,Fujisawa,JP,Japan,Medinipur,IN,India,5
+2013,Fujisawa,JP,Japan,Osaka,JP,Japan,5
+2013,Gadag,IN,India,Jalna,IN,India,1
+2013,Gadag,IN,India,Malegaon,IN,India,1
+2013,Gadag,IN,India,Malihabad,IN,India,1
+2013,Gadag,IN,India,Mirzapur,IN,India,1
+2013,Gadag,IN,India,Parbhani,IN,India,1
+2013,Gadag,IN,India,Rajkot,IN,India,3
+2013,Gadag,IN,India,Vadodara,IN,India,5
+2013,Gangakher,IN,India,Gurgaon,IN,India,1
+2013,Gangakher,IN,India,Kullu,IN,India,1
+2013,Gangakher,IN,India,Mumbai,IN,India,1
+2013,Gao'an,CN,China,Saint-Jean-de-la-Ruelle,FR,France,2
+2013,Gao'an,CN,China,Shanghai,CN,China,4
+2013,Gaston,US,United States,Gwinnett,US,United States,1
+2013,Gaston,US,United States,Hunterdon,US,United States,1
+2013,Gaston,US,United States,Mercer,US,United States,3
+2013,Gaston,US,United States,Merrimack,US,United States,1
+2013,Gaston,US,United States,Middlesex,US,United States,4
+2013,Gaston,US,United States,Montgomery,US,United States,1
+2013,Gebze,TR,Turkey,Istanbul,TR,Turkey,2
+2013,Gebze,TR,Turkey,King,US,United States,2
+2013,Gebze,TR,Turkey,Körfez,TR,Turkey,1
+2013,Gentofte,DK,Denmark,Hvidovre,DK,Denmark,1
+2013,Gentofte,DK,Denmark,Mylapore Tiruvallikk,IN,India,1
+2013,Gentofte,DK,Denmark,Uttiramerur,IN,India,1
+2013,Genève,CH,Switzerland,Henry,US,United States,1
+2013,Genève,CH,Switzerland,Hunterdon,US,United States,1
+2013,Genève,CH,Switzerland,Mercer,US,United States,4
+2013,Genève,CH,Switzerland,Middlesex,US,United States,1
+2013,Genève,CH,Switzerland,Pima,US,United States,1
+2013,Genève,CH,Switzerland,Richmond,US,United States,1
+2013,Genève,CH,Switzerland,Shanghai,CN,China,1
+2013,Genève,CH,Switzerland,São Vicente,BR,Brazil,9
+2013,Genève,CH,Switzerland,Ulster,US,United States,1
+2013,Germering,DE,Germany,Middlesex,US,United States,1
+2013,Germering,DE,Germany,München,DE,Germany,2
+2013,Germering,DE,Germany,Shanghai,CN,China,1
+2013,Geumsan,KR,South Korea,Goheung,KR,South Korea,1
+2013,Geumsan,KR,South Korea,Gwangju,KR,South Korea,1
+2013,Geumsan,KR,South Korea,Hunchun,CN,China,1
+2013,Geumsan,KR,South Korea,Seoul,KR,South Korea,2
+2013,Geumsan,KR,South Korea,Yongin,KR,South Korea,1
+2013,Ghaziabad,IN,India,Gurgaon,IN,India,2
+2013,Ghaziabad,IN,India,Hingana,IN,India,1
+2013,Ghaziabad,IN,India,Hyderabad,IN,India,1
+2013,Ghaziabad,IN,India,Lucknow,IN,India,1
+2013,Ghaziabad,IN,India,Varanasi,IN,India,1
+2013,Ghod,IN,India,Kalyan,IN,India,1
+2013,Ghod,IN,India,Karjat,IN,India,1
+2013,Ghod,IN,India,Thane,IN,India,2
+2013,Gif-sur-Yvette,FR,France,Paris,FR,France,1
+2013,Gif-sur-Yvette,FR,France,Shanghai,CN,China,2
+2013,Giridih,IN,India,Karnal,IN,India,1
+2013,Giridih,IN,India,Pune,IN,India,1
+2013,Gladsaxe,DK,Denmark,Lancaster,US,United States,2
+2013,Glattfelden,CH,Switzerland,Istanbul,TR,Turkey,3
+2013,Glattfelden,CH,Switzerland,Köln,DE,Germany,1
+2013,Glattfelden,CH,Switzerland,Municipiul Bucuresti,RO,Romania,3
+2013,Goheung,KR,South Korea,Gwangju,KR,South Korea,1
+2013,Goheung,KR,South Korea,Hunchun,CN,China,1
+2013,Goheung,KR,South Korea,Seoul,KR,South Korea,2
+2013,Goheung,KR,South Korea,Yongin,KR,South Korea,1
+2013,Gondal,IN,India,Kalavad,IN,India,1
+2013,Gondal,IN,India,Mendarda,IN,India,1
+2013,Goregaon,IN,India,Hyderabad,IN,India,2
+2013,Goregaon,IN,India,Jaggayyapeta,IN,India,1
+2013,Goregaon,IN,India,Medinipur,IN,India,1
+2013,Gotha,DE,Germany,Hechingen,DE,Germany,1
+2013,Gotha,DE,Germany,São José do Rio Preto,BR,Brazil,1
+2013,Gotha,DE,Germany,Tübingen,DE,Germany,1
+2013,Grayson,US,United States,Mumbai,IN,India,1
+2013,Grayson,US,United States,San Diego,US,United States,1
+2013,Grayson,US,United States,Tippecanoe,US,United States,4
+2013,Guadalajara,MX,Mexico,Ixtlahuacán del Río,MX,Mexico,2
+2013,Guadalajara,MX,Mexico,München,DE,Germany,1
+2013,Guadalajara,MX,Mexico,Tultitlán,MX,Mexico,2
+2013,Guadalajara,MX,Mexico,Wayne,US,United States,1
+2013,Guadalajara,MX,Mexico,Zapopan,MX,Mexico,4
+2013,Guadalajara,MX,Mexico,Zapotlanejo,MX,Mexico,2
+2013,Guangzhou,CN,China,Hangzhou,CN,China,10
+2013,Guangzhou,CN,China,Hefei,CN,China,1
+2013,Guangzhou,CN,China,Ingham,US,United States,1
+2013,Guangzhou,CN,China,Jinhua,CN,China,1
+2013,Guangzhou,CN,China,Manassas,US,United States,2
+2013,Guangzhou,CN,China,Mercer,US,United States,2
+2013,Guangzhou,CN,China,Nanjing,CN,China,7
+2013,Guangzhou,CN,China,Salt Lake,US,United States,1
+2013,Guangzhou,CN,China,San Diego,US,United States,1
+2013,Guangzhou,CN,China,San Francisco,US,United States,1
+2013,Guangzhou,CN,China,San Mateo,US,United States,25
+2013,Guangzhou,CN,China,Santa Clara,US,United States,5
+2013,Guangzhou,CN,China,Senna Comasco,IT,Italy,1
+2013,Guangzhou,CN,China,Shanghai,CN,China,26
+2013,Guangzhou,CN,China,Shenyang,CN,China,2
+2013,Guangzhou,CN,China,Shenzhen,CN,China,27
+2013,Guangzhou,CN,China,Shijiazhuang,CN,China,1
+2013,Guangzhou,CN,China,Somerset,US,United States,3
+2013,Guangzhou,CN,China,Taiyuan,CN,China,1
+2013,Guangzhou,CN,China,Wuhu,CN,China,1
+2013,Guangzhou,CN,China,Xi'an,CN,China,1
+2013,Guangzhou,CN,China,Yangchun,CN,China,1
+2013,Guangzhou,CN,China,Zengcheng,CN,China,3
+2013,Guarapuava,BR,Brazil,Matriz,BR,Brazil,10
+2013,Guarulhos,BR,Brazil,João Pessoa,BR,Brazil,1
+2013,Guarulhos,BR,Brazil,Leste,BR,Brazil,4
+2013,Guarulhos,BR,Brazil,Parnaíba,BR,Brazil,4
+2013,Guarulhos,BR,Brazil,Rpa 3,BR,Brazil,1
+2013,Guarulhos,BR,Brazil,Saúde,BR,Brazil,1
+2013,Guarulhos,BR,Brazil,Sudeste,BR,Brazil,2
+2013,Guarulhos,BR,Brazil,Sul,BR,Brazil,4
+2013,Guarulhos,BR,Brazil,Timon,BR,Brazil,7
+2013,Gudiyattam,IN,India,Samastipur,IN,India,1
+2013,Guelph,CA,Canada,Shenzhen,CN,China,3
+2013,Guimarães,BR,Brazil,João Pessoa,BR,Brazil,1
+2013,Guimarães,BR,Brazil,Leste,BR,Brazil,3
+2013,Guimarães,BR,Brazil,Sudeste,BR,Brazil,1
+2013,Guimarães,BR,Brazil,Timon,BR,Brazil,1
+2013,Guiyang,CN,China,Kunming,CN,China,12
+2013,Gulbarga,IN,India,Kalyan,IN,India,1
+2013,Gulbarga,IN,India,Mumbai,IN,India,1
+2013,Gulbarga,IN,India,Rajgurunagar,IN,India,1
+2013,Gulbarga,IN,India,Thane,IN,India,1
+2013,Gurgaon,IN,India,Hingana,IN,India,4
+2013,Gurgaon,IN,India,Hingoli,IN,India,1
+2013,Gurgaon,IN,India,Hisar,IN,India,2
+2013,Gurgaon,IN,India,Hyderabad,IN,India,2
+2013,Gurgaon,IN,India,Kanthi,IN,India,1
+2013,Gurgaon,IN,India,Karimnagar,IN,India,1
+2013,Gurgaon,IN,India,Karnal,IN,India,4
+2013,Gurgaon,IN,India,Kota,IN,India,1
+2013,Gurgaon,IN,India,Kullu,IN,India,1
+2013,Gurgaon,IN,India,Lucknow,IN,India,1
+2013,Gurgaon,IN,India,Maharashtra,IN,India,2
+2013,Gurgaon,IN,India,Medchal,IN,India,1
+2013,Gurgaon,IN,India,Mumbai,IN,India,6
+2013,Gurgaon,IN,India,Nashik,IN,India,1
+2013,Gurgaon,IN,India,Nilagiri,IN,India,1
+2013,Gurgaon,IN,India,Nurpur,IN,India,1
+2013,Gurgaon,IN,India,Pathanamthitta,IN,India,2
+2013,Gurgaon,IN,India,Pune,IN,India,2
+2013,Gurgaon,IN,India,Ramsey,US,United States,1
+2013,Gurgaon,IN,India,Sonipat,IN,India,1
+2013,Gurgaon,IN,India,Suluru,IN,India,1
+2013,Gurgaon,IN,India,Thane,IN,India,5
+2013,Gurgaon,IN,India,Tiruchchirappalli,IN,India,1
+2013,Gurgaon,IN,India,Udaipur,IN,India,1
+2013,Gurgaon,IN,India,Varanasi,IN,India,1
+2013,Gurgaon,IN,India,Vizianagaram,IN,India,1
+2013,Guwahati,IN,India,Los Angeles,US,United States,2
+2013,Gwangju,KR,South Korea,Hunchun,CN,China,1
+2013,Gwangju,KR,South Korea,Seoul,KR,South Korea,2
+2013,Gwangju,KR,South Korea,Yongin,KR,South Korea,1
+2013,Gwinnett,US,United States,Hunterdon,US,United States,1
+2013,Gwinnett,US,United States,Mercer,US,United States,3
+2013,Gwinnett,US,United States,Merrimack,US,United States,1
+2013,Gwinnett,US,United States,Middlesex,US,United States,4
+2013,Gwinnett,US,United States,Montgomery,US,United States,1
+2013,Hadgaon,IN,India,Nagpur,IN,India,3
+2013,Hadgaon,IN,India,Wardha,IN,India,2
+2013,Hamilton,US,United States,Hanover,US,United States,1
+2013,Hamilton,US,United States,Highland,US,United States,6
+2013,Hamilton,US,United States,Hunterdon,US,United States,12
+2013,Hamilton,US,United States,Huntingdonshire,GB,United Kingdom,1
+2013,Hamilton,US,United States,Hyderabad,IN,India,12
+2013,Hamilton,US,United States,Kenton,US,United States,9
+2013,Hamilton,US,United States,Kobe,JP,Japan,4
+2013,Hamilton,US,United States,Larimer,US,United States,2
+2013,Hamilton,US,United States,Marion,US,United States,6
+2013,Hamilton,US,United States,Middlesex,US,United States,7
+2013,Hamilton,US,United States,Natrona,US,United States,2
+2013,Hamilton,US,United States,Ouachita,US,United States,1
+2013,Hamilton,US,United States,Somerset,US,United States,12
+2013,Hamilton,US,United States,Suzhou,CN,China,1
+2013,Hamilton,US,United States,Takaishi,JP,Japan,2
+2013,Hamilton,US,United States,Warren,US,United States,37
+2013,Hamilton,US,United States,Zengcheng,CN,China,1
+2013,Hamilton,US,United States,uMngeni,ZA,South Africa,1
+2013,Hangzhou,CN,China,Harris,US,United States,1
+2013,Hangzhou,CN,China,Howard,US,United States,1
+2013,Hangzhou,CN,China,Ingham,US,United States,1
+2013,Hangzhou,CN,China,Jindo,KR,South Korea,1
+2013,Hangzhou,CN,China,Jinhua,CN,China,5
+2013,Hangzhou,CN,China,Salt Lake,US,United States,3
+2013,Hangzhou,CN,China,San Diego,US,United States,10
+2013,Hangzhou,CN,China,Santa Clara,US,United States,2
+2013,Hangzhou,CN,China,Shanghai,CN,China,27
+2013,Hangzhou,CN,China,Shenzhen,CN,China,8
+2013,Hangzhou,CN,China,Union,US,United States,20
+2013,Hangzhou,CN,China,Utah,US,United States,1
+2013,Hangzhou,CN,China,Xi'an,CN,China,1
+2013,Hangzhou,CN,China,Zhuhai,CN,China,3
+2013,Hanmakonda,IN,India,Hyderabad,IN,India,7
+2013,Hanmakonda,IN,India,Jogipet,IN,India,1
+2013,Hanmakonda,IN,India,Kanchipuram,IN,India,2
+2013,Hanmakonda,IN,India,Raichur,IN,India,2
+2013,Hanmakonda,IN,India,Sangareddi,IN,India,1
+2013,Hanmakonda,IN,India,Vijayawada,IN,India,1
+2013,Hanmakonda,IN,India,Viluppuram,IN,India,1
+2013,Hanover,US,United States,Huntingdonshire,GB,United Kingdom,1
+2013,Hanover,US,United States,uMngeni,ZA,South Africa,1
+2013,Haora,IN,India,Paud,IN,India,1
+2013,Haora,IN,India,Pune,IN,India,1
+2013,Harris,US,United States,Montgomery,US,United States,4
+2013,Harris,US,United States,Shanghai,CN,China,10
+2013,Harris,US,United States,Westchester,US,United States,1
+2013,Hartford,US,United States,Hefei,CN,China,1
+2013,Hartford,US,United States,Hosur,IN,India,2
+2013,Hartford,US,United States,Hyderabad,IN,India,2
+2013,Hartford,US,United States,Mercer,US,United States,1
+2013,Hartford,US,United States,Middlesex,US,United States,4
+2013,Hartford,US,United States,New Castle,US,United States,1
+2013,Hartford,US,United States,New Haven,US,United States,13
+2013,Hartford,US,United States,Shanghai,CN,China,7
+2013,Hartford,US,United States,Suffolk,US,United States,1
+2013,Hartford,US,United States,Union,US,United States,9
+2013,Hartford,US,United States,Worcester,US,United States,2
+2013,Hartford,US,United States,Xi'an,CN,China,1
+2013,Hartford,US,United States,Xuchang Shì,CN,China,2
+2013,Hartford,US,United States,Yantai,CN,China,1
+2013,Hatta,IN,India,Hyderabad,IN,India,12
+2013,Hatta,IN,India,Jogipet,IN,India,2
+2013,Hazaribag,IN,India,Kagoshima,JP,Japan,2
+2013,Hazaribag,IN,India,Pattikonda,IN,India,2
+2013,Hechingen,DE,Germany,São José do Rio Preto,BR,Brazil,2
+2013,Hechingen,DE,Germany,Tübingen,DE,Germany,1
+2013,Hefei,CN,China,Mercer,US,United States,1
+2013,Hefei,CN,China,Middlesex,US,United States,2
+2013,Hefei,CN,China,Oulu,FI,Finland,1
+2013,Hefei,CN,China,Shanghai,CN,China,21
+2013,Hefei,CN,China,Shenzhen,CN,China,3
+2013,Hefei,CN,China,Shizuishan,CN,China,2
+2013,Hefei,CN,China,Suzhou,CN,China,1
+2013,Hefei,CN,China,Union,US,United States,4
+2013,Hefei,CN,China,Wuhan,CN,China,2
+2013,Hefei,CN,China,Xi'an,CN,China,3
+2013,Hefei,CN,China,Xuchang Shì,CN,China,1
+2013,Hennepin,US,United States,Marshall,US,United States,1
+2013,Hennepin,US,United States,Middlesex,US,United States,2
+2013,Hennepin,US,United States,Milam,US,United States,1
+2013,Hennepin,US,United States,New Castle,US,United States,3
+2013,Hennepin,US,United States,Polk,US,United States,1
+2013,Hennepin,US,United States,Ramsey,US,United States,6
+2013,Hennepin,US,United States,San Bernardino,US,United States,2
+2013,Hennepin,US,United States,Se,BR,Brazil,2
+2013,Hennepin,US,United States,Shanghai,CN,China,2
+2013,Hennepin,US,United States,Vishakhapatnam,IN,India,2
+2013,Hennepin,US,United States,Washington,US,United States,1
+2013,Hennepin,US,United States,Wealden,GB,United Kingdom,2
+2013,Hennepin,US,United States,Yolo,US,United States,1
+2013,Henry,US,United States,Hunterdon,US,United States,1
+2013,Henry,US,United States,Mercer,US,United States,4
+2013,Henry,US,United States,Middlesex,US,United States,1
+2013,Henry,US,United States,Pima,US,United States,1
+2013,Henry,US,United States,Richmond,US,United States,1
+2013,Henry,US,United States,Shanghai,CN,China,1
+2013,Henry,US,United States,Ulster,US,United States,1
+2013,Higashiōsaka,JP,Japan,Shanghai,CN,China,1
+2013,Highland,US,United States,Kenton,US,United States,1
+2013,Highland,US,United States,Somerset,US,United States,2
+2013,Highland,US,United States,Warren,US,United States,3
+2013,Hillsborough,US,United States,Kane,US,United States,1
+2013,Hillsborough,US,United States,Los Angeles,US,United States,1
+2013,Hillsborough,US,United States,Middlesex,US,United States,4
+2013,Hillsborough,US,United States,Passaic,US,United States,1
+2013,Hillsborough,US,United States,Plymouth,US,United States,3
+2013,Hillsborough,US,United States,Polk,US,United States,1
+2013,Hillsborough,US,United States,Rice,US,United States,1
+2013,Hillsborough,US,United States,Sacramento,US,United States,3
+2013,Hillsborough,US,United States,Saint Charles,US,United States,1
+2013,Hillsborough,US,United States,Saint Louis,US,United States,22
+2013,Hillsborough,US,United States,Shanghai,CN,China,7
+2013,Hillsborough,US,United States,Washington,US,United States,2
+2013,Hillsborough,US,United States,Worcester,US,United States,3
+2013,Hillsborough,US,United States,Yolo,US,United States,8
+2013,Hingana,IN,India,Hyderabad,IN,India,1
+2013,Hingana,IN,India,Nagpur,IN,India,2
+2013,Hingana,IN,India,Pathanamthitta,IN,India,1
+2013,Hinganghat,IN,India,Nagpur,IN,India,1
+2013,Hingoli,IN,India,Karimnagar,IN,India,1
+2013,Hingoli,IN,India,Nurpur,IN,India,1
+2013,Hingoli,IN,India,Suluru,IN,India,1
+2013,Hiratsuka,JP,Japan,Mol,BE,Belgium,2
+2013,Hiratsuka,JP,Japan,Tokyo,JP,Japan,2
+2013,Hiratsuka,JP,Japan,Union,US,United States,8
+2013,Hofstetten-Flüh,CH,Switzerland,Hégenheim,FR,France,1
+2013,Hofstetten-Flüh,CH,Switzerland,Lörrach,DE,Germany,3
+2013,Hofstetten-Flüh,CH,Switzerland,Maulburg,DE,Germany,1
+2013,Hofstetten-Flüh,CH,Switzerland,Therwil,CH,Switzerland,1
+2013,Hofstetten-Flüh,CH,Switzerland,Vinukonda,IN,India,1
+2013,Honolulu,US,United States,Shanghai,CN,China,1
+2013,Horry,US,United States,Madgaon,IN,India,1
+2013,Horry,US,United States,Orange,US,United States,1
+2013,Horry,US,United States,Umatilla,US,United States,1
+2013,Hosur,IN,India,Hyderabad,IN,India,1
+2013,Hosur,IN,India,Karur,IN,India,1
+2013,Hosur,IN,India,New Haven,US,United States,2
+2013,Hosur,IN,India,Saidapet,IN,India,1
+2013,Howard,US,United States,Porto Alegre,BR,Brazil,1
+2013,Howard,US,United States,Whitman,US,United States,4
+2013,Huixtla,MX,Mexico,Irapuato,MX,Mexico,1
+2013,Huixtla,MX,Mexico,Querétaro,MX,Mexico,1
+2013,Huizhou,CN,China,San Diego,US,United States,2
+2013,Huizhou,CN,China,Shanghai,CN,China,2
+2013,Hunchun,CN,China,Seoul,KR,South Korea,2
+2013,Hunchun,CN,China,Yongin,KR,South Korea,1
+2013,Hunterdon,US,United States,Jiangyan,CN,China,1
+2013,Hunterdon,US,United States,Kenton,US,United States,2
+2013,Hunterdon,US,United States,Mercer,US,United States,7
+2013,Hunterdon,US,United States,Merrimack,US,United States,1
+2013,Hunterdon,US,United States,Middlesex,US,United States,6
+2013,Hunterdon,US,United States,Montgomery,US,United States,1
+2013,Hunterdon,US,United States,Morris,US,United States,1
+2013,Hunterdon,US,United States,Passaic,US,United States,1
+2013,Hunterdon,US,United States,Pima,US,United States,1
+2013,Hunterdon,US,United States,Richmond,US,United States,1
+2013,Hunterdon,US,United States,Shanghai,CN,China,1
+2013,Hunterdon,US,United States,Somerset,US,United States,2
+2013,Hunterdon,US,United States,Thane,IN,India,1
+2013,Hunterdon,US,United States,Ulster,US,United States,1
+2013,Hunterdon,US,United States,Warren,US,United States,6
+2013,Huntingdonshire,GB,United Kingdom,uMngeni,ZA,South Africa,1
+2013,Hvidovre,DK,Denmark,Mylapore Tiruvallikk,IN,India,1
+2013,Hvidovre,DK,Denmark,Uttiramerur,IN,India,1
+2013,Hyderabad,IN,India,Jaggayyapeta,IN,India,2
+2013,Hyderabad,IN,India,Jogipet,IN,India,5
+2013,Hyderabad,IN,India,Kallam,IN,India,1
+2013,Hyderabad,IN,India,Kanchipuram,IN,India,2
+2013,Hyderabad,IN,India,Karimnagar,IN,India,4
+2013,Hyderabad,IN,India,Khammam,IN,India,1
+2013,Hyderabad,IN,India,King,US,United States,1
+2013,Hyderabad,IN,India,La Chaux-de-Fonds,CH,Switzerland,8
+2013,Hyderabad,IN,India,Madanapalle,IN,India,1
+2013,Hyderabad,IN,India,Maharashtra,IN,India,1
+2013,Hyderabad,IN,India,Marion,US,United States,12
+2013,Hyderabad,IN,India,Masaurhi,IN,India,2
+2013,Hyderabad,IN,India,Medchal,IN,India,13
+2013,Hyderabad,IN,India,Medinipur,IN,India,2
+2013,Hyderabad,IN,India,Middlesex,US,United States,12
+2013,Hyderabad,IN,India,Missoula,US,United States,2
+2013,Hyderabad,IN,India,Montgomery,US,United States,2
+2013,Hyderabad,IN,India,Mumbai,IN,India,9
+2013,Hyderabad,IN,India,Nagar Karnul,IN,India,8
+2013,Hyderabad,IN,India,Nalgonda,IN,India,2
+2013,Hyderabad,IN,India,Narsapur,IN,India,5
+2013,Hyderabad,IN,India,New Castle,US,United States,2
+2013,Hyderabad,IN,India,New Haven,US,United States,2
+2013,Hyderabad,IN,India,Raichur,IN,India,2
+2013,Hyderabad,IN,India,Salt Lake,US,United States,2
+2013,Hyderabad,IN,India,Sambaji,IN,India,8
+2013,Hyderabad,IN,India,Sangareddi,IN,India,5
+2013,Hyderabad,IN,India,Santa Clara,US,United States,1
+2013,Hyderabad,IN,India,Shikohabad,IN,India,1
+2013,Hyderabad,IN,India,Sitamarhi,IN,India,6
+2013,Hyderabad,IN,India,Snohomish,US,United States,1
+2013,Hyderabad,IN,India,Suffolk,US,United States,1
+2013,Hyderabad,IN,India,Sultanpur,IN,India,10
+2013,Hyderabad,IN,India,Tenali,IN,India,1
+2013,Hyderabad,IN,India,Thane,IN,India,6
+2013,Hyderabad,IN,India,Tirthalli,IN,India,3
+2013,Hyderabad,IN,India,Trivandrum,IN,India,3
+2013,Hyderabad,IN,India,Udaipur,IN,India,1
+2013,Hyderabad,IN,India,Udaiyarpalaiyam,IN,India,2
+2013,Hyderabad,IN,India,Vadodara,IN,India,1
+2013,Hyderabad,IN,India,Vijayawada,IN,India,19
+2013,Hyderabad,IN,India,Viluppuram,IN,India,3
+2013,Hyderabad,IN,India,Vinukonda,IN,India,12
+2013,Hyderabad,IN,India,Vishakhapatnam,IN,India,4
+2013,Hégenheim,FR,France,Lörrach,DE,Germany,3
+2013,Hégenheim,FR,France,Maulburg,DE,Germany,1
+2013,Hégenheim,FR,France,Therwil,CH,Switzerland,1
+2013,Hégenheim,FR,France,Vinukonda,IN,India,1
+2013,Ibirité,BR,Brazil,Joinville,BR,Brazil,1
+2013,Ibirité,BR,Brazil,Pampulha,BR,Brazil,2
+2013,Ibirité,BR,Brazil,Parque Durval de Barros,BR,Brazil,1
+2013,Ibirité,BR,Brazil,Tietê,BR,Brazil,1
+2013,Ikaruga,JP,Japan,Medinipur,IN,India,1
+2013,Ikaruga,JP,Japan,Osaka,JP,Japan,1
+2013,Ilha do Governador,BR,Brazil,Inhaúma,BR,Brazil,1
+2013,Ilha do Governador,BR,Brazil,Meier,BR,Brazil,1
+2013,Ilha do Governador,BR,Brazil,Penha,BR,Brazil,1
+2013,Ilha do Governador,BR,Brazil,Porto Alegre,BR,Brazil,2
+2013,Ilha do Governador,BR,Brazil,Rpa 3,BR,Brazil,1
+2013,Ilha do Governador,BR,Brazil,Tijuca,BR,Brazil,1
+2013,Ilha do Governador,BR,Brazil,Tübingen,DE,Germany,1
+2013,Indiaroba,BR,Brazil,Martins,BR,Brazil,1
+2013,Ingham,US,United States,Shenzhen,CN,China,1
+2013,Ingham,US,United States,Taiyuan,CN,China,1
+2013,Ingham,US,United States,Yantai,CN,China,1
+2013,Inhaúma,BR,Brazil,Meier,BR,Brazil,2
+2013,Inhaúma,BR,Brazil,Porto Alegre,BR,Brazil,2
+2013,Inhaúma,BR,Brazil,Rpa 3,BR,Brazil,1
+2013,Inhaúma,BR,Brazil,Vila Isabel,BR,Brazil,2
+2013,Ipiranga,BR,Brazil,Porto Alegre,BR,Brazil,1
+2013,Ipiranga,BR,Brazil,Ra 01,BR,Brazil,1
+2013,Ipiranga,BR,Brazil,Ra 05,BR,Brazil,1
+2013,Iraja,BR,Brazil,Meier,BR,Brazil,1
+2013,Iraja,BR,Brazil,Niterói,BR,Brazil,1
+2013,Iraja,BR,Brazil,Tijuca,BR,Brazil,1
+2013,Irapuato,MX,Mexico,Querétaro,MX,Mexico,1
+2013,Istanbul,TR,Turkey,Jindřichův Hradec,CZ,Czech Republic,1
+2013,Istanbul,TR,Turkey,Karamürsel,TR,Turkey,2
+2013,Istanbul,TR,Turkey,Kazan,TR,Turkey,1
+2013,Istanbul,TR,Turkey,King,US,United States,2
+2013,Istanbul,TR,Turkey,Kocaeli Merkezi,TR,Turkey,2
+2013,Istanbul,TR,Turkey,Köln,DE,Germany,3
+2013,Istanbul,TR,Turkey,Körfez,TR,Turkey,1
+2013,Istanbul,TR,Turkey,Los Angeles,US,United States,1
+2013,Istanbul,TR,Turkey,Miami-Dade,US,United States,1
+2013,Istanbul,TR,Turkey,Municipiul Bucuresti,RO,Romania,9
+2013,Istanbul,TR,Turkey,Prague,CZ,Czech Republic,1
+2013,Istanbul,TR,Turkey,Rockland,US,United States,1
+2013,Istanbul,TR,Turkey,Rokycany,CZ,Czech Republic,1
+2013,Istanbul,TR,Turkey,Çarşamba,TR,Turkey,2
+2013,Istanbul,TR,Turkey,Çorlu,TR,Turkey,1
+2013,Itaim Bibi,BR,Brazil,Santa Bárbara d'Oeste,BR,Brazil,1
+2013,Itaim Bibi,BR,Brazil,São José,BR,Brazil,4
+2013,Itaim Bibi,BR,Brazil,São João d'Aliança,BR,Brazil,1
+2013,Itaim Bibi,BR,Brazil,Vila Leopoldina,BR,Brazil,1
+2013,Itaim Bibi,BR,Brazil,Vila Mariana,BR,Brazil,2
+2013,Itajaí,BR,Brazil,Lagoa da Conceiço,BR,Brazil,1
+2013,Itapira,BR,Brazil,Jardim Paulista,BR,Brazil,1
+2013,Itapira,BR,Brazil,Tres Aliancas,BR,Brazil,1
+2013,Itapira,BR,Brazil,Vargem,BR,Brazil,1
+2013,Itaúna,BR,Brazil,Noroeste,BR,Brazil,1
+2013,Itaúna,BR,Brazil,Pampulha,BR,Brazil,4
+2013,Ixtlahuacán del Río,MX,Mexico,Tultitlán,MX,Mexico,1
+2013,Ixtlahuacán del Río,MX,Mexico,Zapopan,MX,Mexico,2
+2013,Ixtlahuacán del Río,MX,Mexico,Zapotlanejo,MX,Mexico,1
+2013,Jacareí,BR,Brazil,Mercer,US,United States,3
+2013,Jacareí,BR,Brazil,Somerset,US,United States,3
+2013,Jacareí,BR,Brazil,São José dos Campos,BR,Brazil,3
+2013,Jacareí,BR,Brazil,Worcester,US,United States,3
+2013,Jackson,US,United States,Kalamazoo,US,United States,5
+2013,Jackson,US,United States,Middlesex,US,United States,1
+2013,Jackson,US,United States,New Haven,US,United States,1
+2013,Jackson,US,United States,Ottawa,CA,Canada,1
+2013,Jackson,US,United States,San Diego,US,United States,3
+2013,Jackson,US,United States,Se,BR,Brazil,1
+2013,Jackson,US,United States,Shanghai,CN,China,1
+2013,Jackson,US,United States,Vila Mariana,BR,Brazil,2
+2013,Jagarepagua,BR,Brazil,Lagoa,BR,Brazil,1
+2013,Jagarepagua,BR,Brazil,Seropédica,BR,Brazil,1
+2013,Jagarepagua,BR,Brazil,Tijuca,BR,Brazil,1
+2013,Jagdalpur,IN,India,Windsor,CA,Canada,1
+2013,Jaggayyapeta,IN,India,Medinipur,IN,India,1
+2013,Jalna,IN,India,Malegaon,IN,India,1
+2013,Jalna,IN,India,Malihabad,IN,India,1
+2013,Jalna,IN,India,Nagpur,IN,India,4
+2013,Jalna,IN,India,Satyamangalam,IN,India,2
+2013,Jalna,IN,India,Sillod,IN,India,2
+2013,Jalna,IN,India,Vadodara,IN,India,1
+2013,Jammalamadugu,IN,India,Khammam,IN,India,2
+2013,Jardim Alterosa,BR,Brazil,Norte,BR,Brazil,1
+2013,Jardim Alterosa,BR,Brazil,Oeste,BR,Brazil,2
+2013,Jardim Alterosa,BR,Brazil,Pampulha,BR,Brazil,2
+2013,Jardim Paulista,BR,Brazil,Mandaqui,BR,Brazil,2
+2013,Jardim Paulista,BR,Brazil,Nova Almeida,BR,Brazil,2
+2013,Jardim Paulista,BR,Brazil,Pinheiros,BR,Brazil,2
+2013,Jardim Paulista,BR,Brazil,Se,BR,Brazil,2
+2013,Jardim Paulista,BR,Brazil,Tres Aliancas,BR,Brazil,1
+2013,Jardim Paulista,BR,Brazil,Vargem,BR,Brazil,1
+2013,Jefferson,US,United States,Larimer,US,United States,4
+2013,Jefferson,US,United States,Loudoun,US,United States,1
+2013,Jefferson,US,United States,Middlesex,US,United States,2
+2013,Jefferson,US,United States,Montgomery,US,United States,1
+2013,Jefferson,US,United States,Ozaukee,US,United States,1
+2013,Jefferson,US,United States,Rockingham,US,United States,1
+2013,Jefferson,US,United States,Santa Clara,US,United States,1
+2013,Jefferson,US,United States,Shanghai,CN,China,2
+2013,Jefferson,US,United States,Warren,US,United States,1
+2013,Jefferson,US,United States,Weld,US,United States,1
+2013,Jefferson,US,United States,Worcester,US,United States,2
+2013,Jiangyan,CN,China,Morris,US,United States,1
+2013,Jiangyan,CN,China,Wenzhou,CN,China,1
+2013,Jiangyin,CN,China,Middlesex,US,United States,1
+2013,Jiangyin,CN,China,Wuxi,CN,China,3
+2013,Jinan,CN,China,Shanghai,CN,China,3
+2013,Jinan,CN,China,Suzhou,CN,China,4
+2013,Jindo,KR,South Korea,Shanghai,CN,China,5
+2013,Jindřichův Hradec,CZ,Czech Republic,Prague,CZ,Czech Republic,1
+2013,Jindřichův Hradec,CZ,Czech Republic,Rokycany,CZ,Czech Republic,1
+2013,Jindřichův Hradec,CZ,Czech Republic,Çorlu,TR,Turkey,1
+2013,Jinhua,CN,China,Shenzhen,CN,China,4
+2013,Jining,CN,China,Shanghai,CN,China,2
+2013,Joana Peres,BR,Brazil,Londrina,BR,Brazil,1
+2013,Joana Peres,BR,Brazil,São Miguel do Iguaçu,BR,Brazil,1
+2013,Jodhpur,IN,India,Thane,IN,India,2
+2013,Jogipet,IN,India,Sangareddi,IN,India,1
+2013,Jogipet,IN,India,Vijayawada,IN,India,1
+2013,Jogipet,IN,India,Viluppuram,IN,India,1
+2013,Johnson,US,United States,Leiden,NL,Netherlands,3
+2013,Johnson,US,United States,Norfolk,US,United States,1
+2013,Johnson,US,United States,Rock,US,United States,3
+2013,Johnson,US,United States,San Francisco,US,United States,1
+2013,Johnson,US,United States,San Mateo,US,United States,2
+2013,Johnson,US,United States,Santa Clara,US,United States,12
+2013,Johnson,US,United States,Shanghai,CN,China,3
+2013,Johnson,US,United States,Thane,IN,India,1
+2013,Johnson,US,United States,Tiruchchirappalli,IN,India,1
+2013,Johnson,US,United States,Wuxi,CN,China,6
+2013,Joinville,BR,Brazil,Tietê,BR,Brazil,1
+2013,João Monlevade,BR,Brazil,Ouro Preto,BR,Brazil,3
+2013,João Monlevade,BR,Brazil,Rodrigo Silva,BR,Brazil,1
+2013,João Pessoa,BR,Brazil,Leste,BR,Brazil,5
+2013,João Pessoa,BR,Brazil,Rpa 3,BR,Brazil,4
+2013,João Pessoa,BR,Brazil,Rpa 5,BR,Brazil,1
+2013,João Pessoa,BR,Brazil,Santa Rita,BR,Brazil,6
+2013,João Pessoa,BR,Brazil,Saúde,BR,Brazil,1
+2013,João Pessoa,BR,Brazil,Sudeste,BR,Brazil,1
+2013,João Pessoa,BR,Brazil,Timon,BR,Brazil,2
+2013,Junnar,IN,India,Thane,IN,India,2
+2013,Kagoshima,JP,Japan,Pattikonda,IN,India,1
+2013,Kalamazoo,US,United States,Middlesex,US,United States,5
+2013,Kalamazoo,US,United States,New Haven,US,United States,5
+2013,Kalamazoo,US,United States,Ottawa,CA,Canada,5
+2013,Kalamazoo,US,United States,Shanghai,CN,China,5
+2013,Kalavad,IN,India,Mendarda,IN,India,1
+2013,Kallam,IN,India,Khammam,IN,India,1
+2013,Kalmeshwar,IN,India,Nagpur,IN,India,2
+2013,Kalyan,IN,India,Karad,IN,India,1
+2013,Kalyan,IN,India,Karjat,IN,India,1
+2013,Kalyan,IN,India,Maharashtra,IN,India,6
+2013,Kalyan,IN,India,Mumbai,IN,India,6
+2013,Kalyan,IN,India,Narsapur,IN,India,1
+2013,Kalyan,IN,India,Nevasa,IN,India,1
+2013,Kalyan,IN,India,Rajgurunagar,IN,India,1
+2013,Kalyan,IN,India,Shahganj,IN,India,4
+2013,Kalyan,IN,India,Thane,IN,India,11
+2013,Kalyan,IN,India,Vale of White Horse,GB,United Kingdom,2
+2013,Kan'onji,JP,Japan,Shanghai,CN,China,6
+2013,Kanchipuram,IN,India,Raichur,IN,India,1
+2013,Kane,US,United States,La Bassée,FR,France,1
+2013,Kane,US,United States,Los Angeles,US,United States,1
+2013,Kane,US,United States,Passaic,US,United States,1
+2013,Kane,US,United States,Polk,US,United States,1
+2013,Kane,US,United States,Rice,US,United States,1
+2013,Kane,US,United States,Sacramento,US,United States,3
+2013,Kane,US,United States,Saint Charles,US,United States,1
+2013,Kane,US,United States,Saint Louis,US,United States,16
+2013,Kane,US,United States,Washington,US,United States,2
+2013,Kane,US,United States,Wuxi,CN,China,3
+2013,Kane,US,United States,Yolo,US,United States,8
+2013,Kane,US,United States,Zaozhuang,CN,China,1
+2013,Kanthi,IN,India,Sonipat,IN,India,1
+2013,Kanthi,IN,India,Tiruchchirappalli,IN,India,1
+2013,Kanthi,IN,India,Varanasi,IN,India,1
+2013,Karad,IN,India,Mumbai,IN,India,1
+2013,Karad,IN,India,Nevasa,IN,India,1
+2013,Karimnagar,IN,India,Nagar Karnul,IN,India,2
+2013,Karimnagar,IN,India,Nurpur,IN,India,1
+2013,Karimnagar,IN,India,Sultanpur,IN,India,1
+2013,Karimnagar,IN,India,Suluru,IN,India,1
+2013,Karimnagar,IN,India,Vishakhapatnam,IN,India,1
+2013,Karjat,IN,India,Mumbai,IN,India,1
+2013,Karjat,IN,India,Satara,IN,India,1
+2013,Karjat,IN,India,Thane,IN,India,2
+2013,Karjat,IN,India,Ulhasnagar,IN,India,1
+2013,Karnal,IN,India,Pune,IN,India,1
+2013,Karnal,IN,India,Thane,IN,India,2
+2013,Kenton,US,United States,Somerset,US,United States,2
+2013,Kenton,US,United States,Warren,US,United States,6
+2013,King,US,United States,Körfez,TR,Turkey,1
+2013,King,US,United States,Mumbai,IN,India,3
+2013,King,US,United States,Ottawa,CA,Canada,2
+2013,King,US,United States,Raisio,FI,Finland,2
+2013,King,US,United States,Snohomish,US,United States,1
+2013,Kings,US,United States,Union,US,United States,7
+2013,Kings,US,United States,Xuchang Shì,CN,China,1
+2013,Kiraz,TR,Turkey,Yüreğir,TR,Turkey,2
+2013,Kirchehrenbach,DE,Germany,Rath,IN,India,3
+2013,Knox,US,United States,Xi'an,CN,China,1
+2013,Kobe,JP,Japan,Kurume,JP,Japan,1
+2013,Kobe,JP,Japan,Natrona,US,United States,2
+2013,Kobe,JP,Japan,Takaishi,JP,Japan,2
+2013,Kobe,JP,Japan,Warren,US,United States,2
+2013,Kosciusko,US,United States,Los Angeles,US,United States,1
+2013,Kota,IN,India,Udaipur,IN,India,1
+2013,Kulattur,IN,India,Lalgudi,IN,India,1
+2013,Kulattur,IN,India,Rasipuram,IN,India,1
+2013,Kullu,IN,India,Mumbai,IN,India,1
+2013,Kullu,IN,India,Nagpur,IN,India,4
+2013,Kullu,IN,India,Sirsa,IN,India,4
+2013,Kunming,CN,China,Nanjing,CN,China,6
+2013,Kunming,CN,China,New York,US,United States,9
+2013,Kunming,CN,China,Shenzhen,CN,China,1
+2013,Kunming,CN,China,Wuhan,CN,China,15
+2013,Kunming,CN,China,Zhenjiang,CN,China,1
+2013,Kunshan,CN,China,Mercer,US,United States,1
+2013,Kunshan,CN,China,Middlesex,US,United States,1
+2013,Kunshan,CN,China,Shanghai,CN,China,1
+2013,Kunshan,CN,China,Suzhou,CN,China,3
+2013,Kunshan,CN,China,Zhangjiakou,CN,China,1
+2013,Köln,DE,Germany,Municipiul Bucuresti,RO,Romania,3
+2013,København,DK,Denmark,Shanghai,CN,China,2
+2013,La Bassée,FR,France,Wuxi,CN,China,3
+2013,La Bassée,FR,France,Zaozhuang,CN,China,1
+2013,Lago Norte,BR,Brazil,Novo Hamburgo,BR,Brazil,1
+2013,Lago Norte,BR,Brazil,Pampulha,BR,Brazil,1
+2013,Lago Norte,BR,Brazil,Suffolk,US,United States,1
+2013,Lago Norte,BR,Brazil,Tuiuti,BR,Brazil,1
+2013,Lagoa,BR,Brazil,New London,US,United States,1
+2013,Lagoa,BR,Brazil,Porto Alegre,BR,Brazil,1
+2013,Lagoa,BR,Brazil,Seropédica,BR,Brazil,1
+2013,Lagoa,BR,Brazil,Tijuca,BR,Brazil,1
+2013,Lagoa,BR,Brazil,Toronto,CA,Canada,1
+2013,Lagoa Santa,BR,Brazil,Leste,BR,Brazil,1
+2013,Lagoa Santa,BR,Brazil,Nordeste,BR,Brazil,1
+2013,Lagoa Santa,BR,Brazil,Oeste,BR,Brazil,1
+2013,Lagoa Santa,BR,Brazil,Pampulha,BR,Brazil,1
+2013,Lake,US,United States,Ludwigshafen am Rhein,DE,Germany,4
+2013,Lake,US,United States,Mannheim,DE,Germany,1
+2013,Lake,US,United States,Schwetzingen,DE,Germany,1
+2013,Lake,US,United States,Shenzhen,CN,China,1
+2013,Lake,US,United States,Tianjin,CN,China,1
+2013,Lake,US,United States,Traunstein,DE,Germany,1
+2013,Lake,US,United States,Wiesbaden,DE,Germany,1
+2013,Lalgudi,IN,India,Rasipuram,IN,India,1
+2013,Lalgudi,IN,India,Sonipat,IN,India,1
+2013,Lalgudi,IN,India,Varanasi,IN,India,1
+2013,Lancaster,US,United States,Middlesex,US,United States,3
+2013,Lancaster,US,United States,Montgomery,US,United States,1
+2013,Lancaster,US,United States,Orange,US,United States,1
+2013,Lancaster,US,United States,Shanghai,CN,China,1
+2013,Lancaster,US,United States,Worcester,US,United States,1
+2013,Lanzhou,CN,China,Wuhan,CN,China,22
+2013,Lanzhou,CN,China,Wuhu,CN,China,22
+2013,Lanzhou,CN,China,Zhengzhou,CN,China,2
+2013,Larimer,US,United States,Montgomery,US,United States,1
+2013,Larimer,US,United States,Ouachita,US,United States,2
+2013,Larimer,US,United States,Shanghai,CN,China,4
+2013,Larimer,US,United States,Suzhou,CN,China,2
+2013,Larimer,US,United States,Warren,US,United States,3
+2013,Larimer,US,United States,Weld,US,United States,3
+2013,Lavras,BR,Brazil,Milwaukee,US,United States,3
+2013,Leiden,NL,Netherlands,Oegstgeest,NL,Netherlands,1
+2013,Leiden,NL,Netherlands,Rock,US,United States,1
+2013,Leiden,NL,Netherlands,San Francisco,US,United States,1
+2013,Leiden,NL,Netherlands,San Mateo,US,United States,1
+2013,Leiden,NL,Netherlands,Santa Clara,US,United States,5
+2013,Leiden,NL,Netherlands,Shanghai,CN,China,5
+2013,Leiden,NL,Netherlands,Wuxi,CN,China,2
+2013,Leiden,NL,Netherlands,Zoetermeer,NL,Netherlands,1
+2013,Leste,BR,Brazil,Nordeste,BR,Brazil,1
+2013,Leste,BR,Brazil,Oeste,BR,Brazil,1
+2013,Leste,BR,Brazil,Pampulha,BR,Brazil,1
+2013,Leste,BR,Brazil,Parnaíba,BR,Brazil,8
+2013,Leste,BR,Brazil,Ra 03,BR,Brazil,1
+2013,Leste,BR,Brazil,Rpa 3,BR,Brazil,2
+2013,Leste,BR,Brazil,Saúde,BR,Brazil,2
+2013,Leste,BR,Brazil,Sudeste,BR,Brazil,3
+2013,Leste,BR,Brazil,Sul,BR,Brazil,2
+2013,Leste,BR,Brazil,São João d'Aliança,BR,Brazil,1
+2013,Leste,BR,Brazil,Timon,BR,Brazil,6
+2013,Lianyungang,CN,China,San Diego,US,United States,10
+2013,Liaocheng,CN,China,Nürnberg,DE,Germany,1
+2013,London,GB,United Kingdom,Middlesex,US,United States,14
+2013,London,GB,United Kingdom,San Mateo,US,United States,5
+2013,London,GB,United Kingdom,Shenyang Shì,CN,China,1
+2013,London,GB,United Kingdom,Shenzhen,CN,China,2
+2013,London,GB,United Kingdom,Union,US,United States,1
+2013,Londrina,BR,Brazil,Moema,BR,Brazil,2
+2013,Londrina,BR,Brazil,Pampulha,BR,Brazil,2
+2013,Londrina,BR,Brazil,Ribeirao Preto,BR,Brazil,7
+2013,Londrina,BR,Brazil,Santa Rita do Sapucaí,BR,Brazil,2
+2013,Londrina,BR,Brazil,São Miguel do Iguaçu,BR,Brazil,1
+2013,Longfang,CN,China,Ninghe,CN,China,1
+2013,Longfang,CN,China,Shanghai,CN,China,1
+2013,Lorain,US,United States,Rutland,US,United States,1
+2013,Los Angeles,US,United States,Miami-Dade,US,United States,1
+2013,Los Angeles,US,United States,Mumbai,IN,India,1
+2013,Los Angeles,US,United States,Passaic,US,United States,1
+2013,Los Angeles,US,United States,Peoria,US,United States,1
+2013,Los Angeles,US,United States,Polk,US,United States,1
+2013,Los Angeles,US,United States,Rice,US,United States,1
+2013,Los Angeles,US,United States,Sacramento,US,United States,3
+2013,Los Angeles,US,United States,Saint Charles,US,United States,1
+2013,Los Angeles,US,United States,Saint Louis,US,United States,16
+2013,Los Angeles,US,United States,San Bernardino,US,United States,1
+2013,Los Angeles,US,United States,San Diego,US,United States,1
+2013,Los Angeles,US,United States,San Francisco,US,United States,1
+2013,Los Angeles,US,United States,San Mateo,US,United States,2
+2013,Los Angeles,US,United States,Santa Cecília,BR,Brazil,1
+2013,Los Angeles,US,United States,Santa Clara,US,United States,2
+2013,Los Angeles,US,United States,Shenzhen,CN,China,3
+2013,Los Angeles,US,United States,Washington,US,United States,2
+2013,Los Angeles,US,United States,Xinghua,CN,China,3
+2013,Los Angeles,US,United States,Yolo,US,United States,8
+2013,Loudoun,US,United States,Middlesex,US,United States,1
+2013,Loudoun,US,United States,Ozaukee,US,United States,1
+2013,Loudoun,US,United States,Rockingham,US,United States,1
+2013,Loudoun,US,United States,Santa Clara,US,United States,1
+2013,Loudoun,US,United States,Shanghai,CN,China,1
+2013,Loudoun,US,United States,Worcester,US,United States,1
+2013,Lucknow,IN,India,Maldah,IN,India,1
+2013,Lucknow,IN,India,Nagpur,IN,India,1
+2013,Lucknow,IN,India,Nilagiri,IN,India,1
+2013,Lucknow,IN,India,Thane,IN,India,3
+2013,Lucknow,IN,India,Varanasi,IN,India,1
+2013,Ludwigshafen am Rhein,DE,Germany,Mannheim,DE,Germany,4
+2013,Ludwigshafen am Rhein,DE,Germany,Schwetzingen,DE,Germany,4
+2013,Ludwigshafen am Rhein,DE,Germany,Shenzhen,CN,China,4
+2013,Ludwigshafen am Rhein,DE,Germany,Tianjin,CN,China,4
+2013,Ludwigshafen am Rhein,DE,Germany,Traunstein,DE,Germany,4
+2013,Ludwigshafen am Rhein,DE,Germany,Wiesbaden,DE,Germany,4
+2013,Lyon,FR,France,Potsdam,DE,Germany,1
+2013,Lyon,FR,France,Shanghai,CN,China,1
+2013,Lörrach,DE,Germany,Maulburg,DE,Germany,3
+2013,Lörrach,DE,Germany,Muttenz,CH,Switzerland,1
+2013,Lörrach,DE,Germany,Riehen,CH,Switzerland,1
+2013,Lörrach,DE,Germany,Shanghai,CN,China,2
+2013,Lörrach,DE,Germany,Sissach,CH,Switzerland,1
+2013,Lörrach,DE,Germany,Thann,FR,France,1
+2013,Lörrach,DE,Germany,Therwil,CH,Switzerland,3
+2013,Lörrach,DE,Germany,Vinukonda,IN,India,3
+2013,Madalena,BR,Brazil,Parangaba,BR,Brazil,8
+2013,Madanapalle,IN,India,Narsapur,IN,India,3
+2013,Madgaon,IN,India,Orange,US,United States,1
+2013,Madgaon,IN,India,Umatilla,US,United States,1
+2013,Madhira,IN,India,Medchal,IN,India,3
+2013,Madison,US,United States,San Mateo,US,United States,2
+2013,Madrid,ES,Spain,Pucon,CL,Chile,1
+2013,Madrid,ES,Spain,Santiago,CL,Chile,3
+2013,Madurai,IN,India,Nattam,IN,India,2
+2013,Madurai,IN,India,Virudunagar,IN,India,2
+2013,Maharashtra,IN,India,Mavelikara,IN,India,1
+2013,Maharashtra,IN,India,Medchal,IN,India,1
+2013,Maharashtra,IN,India,Mumbai,IN,India,6
+2013,Maharashtra,IN,India,Nanded,IN,India,2
+2013,Maharashtra,IN,India,Pune,IN,India,2
+2013,Maharashtra,IN,India,Sangamner,IN,India,1
+2013,Maharashtra,IN,India,Shahganj,IN,India,3
+2013,Maharashtra,IN,India,Shrirampur,IN,India,1
+2013,Maharashtra,IN,India,Tenali,IN,India,1
+2013,Maharashtra,IN,India,Thane,IN,India,9
+2013,Maldah,IN,India,Westchester,US,United States,4
+2013,Malegaon,IN,India,Malihabad,IN,India,1
+2013,Malegaon,IN,India,Vadodara,IN,India,1
+2013,Malihabad,IN,India,Vadodara,IN,India,1
+2013,Mambalam Gundy,IN,India,Mumbai,IN,India,2
+2013,Mambalam Gundy,IN,India,Mylapore Tiruvallikk,IN,India,8
+2013,Mambalam Gundy,IN,India,Tellicherry,IN,India,1
+2013,Mambalam Gundy,IN,India,Thane,IN,India,2
+2013,Mandaqui,BR,Brazil,Pinheiros,BR,Brazil,1
+2013,Mandsaur,IN,India,Nagpur,IN,India,2
+2013,Mandsaur,IN,India,Sirsa,IN,India,1
+2013,Mannheim,DE,Germany,Schwetzingen,DE,Germany,1
+2013,Mannheim,DE,Germany,Shenzhen,CN,China,1
+2013,Mannheim,DE,Germany,Tianjin,CN,China,1
+2013,Mannheim,DE,Germany,Traunstein,DE,Germany,1
+2013,Mannheim,DE,Germany,Wiesbaden,DE,Germany,1
+2013,Mapuca,IN,India,Mumbai,IN,India,2
+2013,Marentino,IT,Italy,Portao,BR,Brazil,1
+2013,Maricopa,US,United States,Pune,IN,India,8
+2013,Marion,US,United States,Middlesex,US,United States,6
+2013,Marion,US,United States,Seminole,US,United States,1
+2013,Marion,US,United States,Walker,US,United States,1
+2013,Mariquina,CL,Chile,Santiago,CL,Chile,2
+2013,Markham,CA,Canada,Saint Louis,US,United States,2
+2013,Markham,CA,Canada,Shenyang,CN,China,4
+2013,Marshall,US,United States,Ramsey,US,United States,1
+2013,Marshall,US,United States,Shanghai,CN,China,1
+2013,Marshall,US,United States,Washington,US,United States,1
+2013,Masaurhi,IN,India,Udaiyarpalaiyam,IN,India,2
+2013,Mata,BR,Brazil,Monção,BR,Brazil,1
+2013,Mata,BR,Brazil,São Luis,BR,Brazil,1
+2013,Matriz,BR,Brazil,Portao,BR,Brazil,4
+2013,Matriz,BR,Brazil,Santa Felicidade,BR,Brazil,8
+2013,Matriz,BR,Brazil,São José dos Pinhais,BR,Brazil,2
+2013,Maulburg,DE,Germany,Therwil,CH,Switzerland,1
+2013,Maulburg,DE,Germany,Vinukonda,IN,India,1
+2013,Maule,CL,Chile,Puente Alto,CL,Chile,1
+2013,Mavelikara,IN,India,Thane,IN,India,2
+2013,Mecklenburg,US,United States,Santiago,CL,Chile,1
+2013,Mecklenburg,US,United States,Tippecanoe,US,United States,1
+2013,Medchal,IN,India,Mumbai,IN,India,3
+2013,Medchal,IN,India,Narsapur,IN,India,5
+2013,Medinipur,IN,India,Osaka,JP,Japan,1
+2013,Meier,BR,Brazil,Niterói,BR,Brazil,1
+2013,Meier,BR,Brazil,Tijuca,BR,Brazil,2
+2013,Meier,BR,Brazil,Vila Isabel,BR,Brazil,2
+2013,Mendonça,BR,Brazil,São José do Rio Preto,BR,Brazil,1
+2013,Mercer,US,United States,Merrimack,US,United States,3
+2013,Mercer,US,United States,Middlesex,US,United States,27
+2013,Mercer,US,United States,Montgomery,US,United States,4
+2013,Mercer,US,United States,Mumbai,IN,India,4
+2013,Mercer,US,United States,Pima,US,United States,4
+2013,Mercer,US,United States,Richmond,US,United States,5
+2013,Mercer,US,United States,Rockingham,US,United States,1
+2013,Mercer,US,United States,Shanghai,CN,China,23
+2013,Mercer,US,United States,Shenzhen,CN,China,2
+2013,Mercer,US,United States,Snohomish,US,United States,1
+2013,Mercer,US,United States,Somerset,US,United States,5
+2013,Mercer,US,United States,São José dos Campos,BR,Brazil,3
+2013,Mercer,US,United States,Thane,IN,India,1
+2013,Mercer,US,United States,Ulster,US,United States,4
+2013,Mercer,US,United States,Union,US,United States,16
+2013,Mercer,US,United States,Worcester,US,United States,3
+2013,Mercer,US,United States,Xi'an,CN,China,1
+2013,Mercer,US,United States,Xuchang Shì,CN,China,2
+2013,Merrimack,US,United States,Middlesex,US,United States,4
+2013,Merrimack,US,United States,Montgomery,US,United States,1
+2013,Miami-Dade,US,United States,Shenzhen,CN,China,8
+2013,Middlesex,US,United States,Montfort-l'Amaury,FR,France,2
+2013,Middlesex,US,United States,Montgomery,US,United States,13
+2013,Middlesex,US,United States,Morris,US,United States,10
+2013,Middlesex,US,United States,München,DE,Germany,2
+2013,Middlesex,US,United States,Nanjing,CN,China,2
+2013,Middlesex,US,United States,New Castle,US,United States,3
+2013,Middlesex,US,United States,New Haven,US,United States,19
+2013,Middlesex,US,United States,Norfolk,US,United States,7
+2013,Middlesex,US,United States,Orange,US,United States,4
+2013,Middlesex,US,United States,Ottawa,CA,Canada,1
+2013,Middlesex,US,United States,Ozaukee,US,United States,1
+2013,Middlesex,US,United States,Passaic,US,United States,1
+2013,Middlesex,US,United States,Pima,US,United States,1
+2013,Middlesex,US,United States,Plymouth,US,United States,4
+2013,Middlesex,US,United States,Prince William,US,United States,4
+2013,Middlesex,US,United States,Richmond,US,United States,4
+2013,Middlesex,US,United States,Rockingham,US,United States,1
+2013,Middlesex,US,United States,Saint Louis,US,United States,8
+2013,Middlesex,US,United States,Saint-Denis-de-Vaux,FR,France,2
+2013,Middlesex,US,United States,San Mateo,US,United States,37
+2013,Middlesex,US,United States,Santa Clara,US,United States,1
+2013,Middlesex,US,United States,Shanghai,CN,China,77
+2013,Middlesex,US,United States,Shenzhen,CN,China,3
+2013,Middlesex,US,United States,Sollentuna,SE,Sweden,2
+2013,Middlesex,US,United States,Somerset,US,United States,12
+2013,Middlesex,US,United States,Suffolk,US,United States,4
+2013,Middlesex,US,United States,Suzhou,CN,China,3
+2013,Middlesex,US,United States,Thane,IN,India,1
+2013,Middlesex,US,United States,Tianjin,CN,China,1
+2013,Middlesex,US,United States,Ulster,US,United States,1
+2013,Middlesex,US,United States,Union,US,United States,95
+2013,Middlesex,US,United States,Wahlen,CH,Switzerland,1
+2013,Middlesex,US,United States,Warren,US,United States,3
+2013,Middlesex,US,United States,Wealden,GB,United Kingdom,2
+2013,Middlesex,US,United States,Worcester,US,United States,18
+2013,Middlesex,US,United States,Wuxi,CN,China,3
+2013,Middlesex,US,United States,Xi'an,CN,China,5
+2013,Middlesex,US,United States,Xiamen,CN,China,2
+2013,Middlesex,US,United States,Xuchang Shì,CN,China,4
+2013,Middlesex,US,United States,Yantai,CN,China,1
+2013,Middlesex,US,United States,Zhenjiang,CN,China,2
+2013,Middlesex,US,United States,Épône,FR,France,2
+2013,Milam,US,United States,New Castle,US,United States,3
+2013,Milam,US,United States,Polk,US,United States,1
+2013,Milam,US,United States,Vishakhapatnam,IN,India,2
+2013,Milam,US,United States,Yolo,US,United States,1
+2013,Milwaukee,US,United States,Wuxi,CN,China,6
+2013,Mirzapur,IN,India,Parbhani,IN,India,1
+2013,Mirzapur,IN,India,Vadodara,IN,India,1
+2013,Moema,BR,Brazil,Santa Rita do Sapucaí,BR,Brazil,1
+2013,Moema,BR,Brazil,Vila Leopoldina,BR,Brazil,1
+2013,Mogi das Cruzes,BR,Brazil,Rio Grande da Serra,BR,Brazil,3
+2013,Mol,BE,Belgium,Shanghai,CN,China,2
+2013,Mol,BE,Belgium,Tokyo,JP,Japan,1
+2013,Mol,BE,Belgium,Union,US,United States,4
+2013,Monroe,US,United States,Santa Clara,US,United States,1
+2013,Monroe,US,United States,Shanghai,CN,China,3
+2013,Monterrey,MX,Mexico,San Pedro Garza García,MX,Mexico,2
+2013,Montfort-l'Amaury,FR,France,Nanjing,CN,China,1
+2013,Montfort-l'Amaury,FR,France,Norfolk,US,United States,1
+2013,Montfort-l'Amaury,FR,France,Saint-Denis-de-Vaux,FR,France,1
+2013,Montfort-l'Amaury,FR,France,Shanghai,CN,China,1
+2013,Montfort-l'Amaury,FR,France,Sollentuna,SE,Sweden,1
+2013,Montfort-l'Amaury,FR,France,Suffolk,US,United States,1
+2013,Montfort-l'Amaury,FR,France,Worcester,US,United States,3
+2013,Montfort-l'Amaury,FR,France,Xiamen,CN,China,1
+2013,Montfort-l'Amaury,FR,France,Épône,FR,France,1
+2013,Montgomery,US,United States,Morris,US,United States,1
+2013,Montgomery,US,United States,New York,US,United States,2
+2013,Montgomery,US,United States,Nova Odessa,BR,Brazil,2
+2013,Montgomery,US,United States,Orange,US,United States,1
+2013,Montgomery,US,United States,Prince George's,US,United States,4
+2013,Montgomery,US,United States,Ribeirao Preto,BR,Brazil,10
+2013,Montgomery,US,United States,Richmond,US,United States,1
+2013,Montgomery,US,United States,San Bernardino,US,United States,4
+2013,Montgomery,US,United States,Schenectady,US,United States,3
+2013,Montgomery,US,United States,Shanghai,CN,China,50
+2013,Montgomery,US,United States,Somerset,US,United States,1
+2013,Montgomery,US,United States,Suffolk,US,United States,6
+2013,Montgomery,US,United States,São Carlos,BR,Brazil,2
+2013,Montgomery,US,United States,Thane,IN,India,2
+2013,Montgomery,US,United States,Union,US,United States,86
+2013,Montgomery,US,United States,Warren,US,United States,1
+2013,Montgomery,US,United States,Westchester,US,United States,3
+2013,Montgomery,US,United States,Worcester,US,United States,1
+2013,Montgomery,US,United States,Xi'an,CN,China,6
+2013,Montgomery,US,United States,Xiamen,CN,China,5
+2013,Montgomery,US,United States,Xuchang Shì,CN,China,6
+2013,Monção,BR,Brazil,São Luis,BR,Brazil,1
+2013,Morris,US,United States,Shanghai,CN,China,5
+2013,Morris,US,United States,Somerset,US,United States,3
+2013,Morris,US,United States,Union,US,United States,20
+2013,Morris,US,United States,Warren,US,United States,3
+2013,Morris,US,United States,Zhengzhou,CN,China,1
+2013,Mumbai,IN,India,Münster,DE,Germany,2
+2013,Mumbai,IN,India,Narsapur,IN,India,1
+2013,Mumbai,IN,India,Nashik,IN,India,4
+2013,Mumbai,IN,India,Nevasa,IN,India,1
+2013,Mumbai,IN,India,Pachora,IN,India,1
+2013,Mumbai,IN,India,Pune,IN,India,2
+2013,Mumbai,IN,India,Rajgurunagar,IN,India,1
+2013,Mumbai,IN,India,Rehli,IN,India,1
+2013,Mumbai,IN,India,San Diego,US,United States,2
+2013,Mumbai,IN,India,San Francisco,US,United States,3
+2013,Mumbai,IN,India,San Mateo,US,United States,2
+2013,Mumbai,IN,India,Santa Clara,US,United States,7
+2013,Mumbai,IN,India,Satara,IN,India,1
+2013,Mumbai,IN,India,Shahganj,IN,India,1
+2013,Mumbai,IN,India,Tellicherry,IN,India,2
+2013,Mumbai,IN,India,Thane,IN,India,42
+2013,Mumbai,IN,India,Tippecanoe,US,United States,4
+2013,Mumbai,IN,India,Tirthalli,IN,India,7
+2013,Mumbai,IN,India,Trivandrum,IN,India,7
+2013,Mumbai,IN,India,Ulhasnagar,IN,India,3
+2013,Mumbai,IN,India,Vadodara,IN,India,3
+2013,Mumbai,IN,India,Wardha,IN,India,2
+2013,Muttenz,CH,Switzerland,Riehen,CH,Switzerland,1
+2013,Muttenz,CH,Switzerland,Shanghai,CN,China,2
+2013,Muttenz,CH,Switzerland,Sissach,CH,Switzerland,1
+2013,Muttenz,CH,Switzerland,Thann,FR,France,1
+2013,Muzaffarpur,IN,India,Namakkal,IN,India,1
+2013,Mylapore Tiruvallikk,IN,India,Perambur Purasavakam,IN,India,1
+2013,Mylapore Tiruvallikk,IN,India,Tiruppur,IN,India,2
+2013,Mylapore Tiruvallikk,IN,India,Uttiramerur,IN,India,1
+2013,München,DE,Germany,Shanghai,CN,China,2
+2013,München,DE,Germany,Wayne,US,United States,1
+2013,Münchwilen,CH,Switzerland,Panaji,IN,India,6
+2013,Münster,DE,Germany,Shanghai,CN,China,1
+2013,N. 11,BR,Brazil,N. 12,BR,Brazil,1
+2013,N. 11,BR,Brazil,N. 6,BR,Brazil,1
+2013,N. 11,BR,Brazil,N. 8,BR,Brazil,2
+2013,N. 12,BR,Brazil,N. 6,BR,Brazil,1
+2013,N. 12,BR,Brazil,N. 8,BR,Brazil,2
+2013,N. 6,BR,Brazil,N. 8,BR,Brazil,2
+2013,N. 8,BR,Brazil,Santa Maria,BR,Brazil,4
+2013,Nagar Karnul,IN,India,Sultanpur,IN,India,2
+2013,Nagar Karnul,IN,India,Vishakhapatnam,IN,India,2
+2013,Nagpur,IN,India,Sagar,IN,India,2
+2013,Nagpur,IN,India,Sirsa,IN,India,6
+2013,Nagpur,IN,India,Wardha,IN,India,3
+2013,Nalgonda,IN,India,Salt Lake,US,United States,1
+2013,Namyangju,KR,South Korea,Yongin,KR,South Korea,1
+2013,Nanchang,CN,China,Palghat,IN,India,1
+2013,Nanchang,CN,China,Richmond,US,United States,4
+2013,Nandgaon,IN,India,Nashik,IN,India,4
+2013,Nandgaon,IN,India,Satana,IN,India,2
+2013,Nanjing,CN,China,Norfolk,US,United States,1
+2013,Nanjing,CN,China,Saint-Denis-de-Vaux,FR,France,1
+2013,Nanjing,CN,China,Shanghai,CN,China,4
+2013,Nanjing,CN,China,Shaoxing,CN,China,2
+2013,Nanjing,CN,China,Shenzhen,CN,China,6
+2013,Nanjing,CN,China,Sollentuna,SE,Sweden,1
+2013,Nanjing,CN,China,South Norfolk,GB,United Kingdom,2
+2013,Nanjing,CN,China,Suffolk,US,United States,1
+2013,Nanjing,CN,China,Taizhou,CN,China,4
+2013,Nanjing,CN,China,Worcester,US,United States,3
+2013,Nanjing,CN,China,Wuhan,CN,China,1
+2013,Nanjing,CN,China,Wuhu,CN,China,7
+2013,Nanjing,CN,China,Wuxi,CN,China,2
+2013,Nanjing,CN,China,Xiamen,CN,China,1
+2013,Nanjing,CN,China,Zhenjiang,CN,China,6
+2013,Nanjing,CN,China,Épône,FR,France,1
+2013,Nanning,CN,China,Qingdao,CN,China,2
+2013,Nanning,CN,China,Tianjin,CN,China,1
+2013,Nantong,CN,China,Ningbo,CN,China,1
+2013,Nantong,CN,China,Shanghai,CN,China,2
+2013,Narsapur,IN,India,Thane,IN,India,1
+2013,Nashik,IN,India,Satana,IN,India,2
+2013,Nassau,US,United States,Wuhan,CN,China,1
+2013,Natrona,US,United States,Takaishi,JP,Japan,1
+2013,Natrona,US,United States,Warren,US,United States,1
+2013,Nattam,IN,India,Virudunagar,IN,India,1
+2013,Naugachhia,IN,India,San Francisco,US,United States,1
+2013,Naugachhia,IN,India,Santa Clara,US,United States,1
+2013,Nelamangala,IN,India,Schenectady,US,United States,1
+2013,New Castle,US,United States,New Haven,US,United States,18
+2013,New Castle,US,United States,Polk,US,United States,9
+2013,New Castle,US,United States,Prince William,US,United States,4
+2013,New Castle,US,United States,Santa Clara,US,United States,1
+2013,New Castle,US,United States,Santa Cruz,US,United States,2
+2013,New Castle,US,United States,Suffolk,US,United States,2
+2013,New Castle,US,United States,Vishakhapatnam,IN,India,6
+2013,New Castle,US,United States,Yolo,US,United States,3
+2013,New Haven,US,United States,Ottawa,CA,Canada,1
+2013,New Haven,US,United States,Philadelphia,US,United States,2
+2013,New Haven,US,United States,Prince William,US,United States,6
+2013,New Haven,US,United States,San Mateo,US,United States,4
+2013,New Haven,US,United States,Shanghai,CN,China,8
+2013,New Haven,US,United States,Suffolk,US,United States,16
+2013,New Haven,US,United States,Wahlen,CH,Switzerland,1
+2013,New Haven,US,United States,Xinghua,CN,China,2
+2013,New London,US,United States,Oakland,US,United States,1
+2013,New London,US,United States,Polk,US,United States,3
+2013,New London,US,United States,Uberlândia,BR,Brazil,1
+2013,New London,US,United States,Wake,US,United States,1
+2013,New York,US,United States,Saratoga,US,United States,1
+2013,New York,US,United States,Schenectady,US,United States,1
+2013,New York,US,United States,Shenzhen,CN,China,2
+2013,Newcastle upon Tyne,GB,United Kingdom,South Oxfordshire,GB,United Kingdom,4
+2013,Newcastle upon Tyne,GB,United Kingdom,Suzhou,CN,China,2
+2013,Newcastle upon Tyne,GB,United Kingdom,West Berkshire,GB,United Kingdom,2
+2013,Ningbo,CN,China,Shanghai,CN,China,2
+2013,Ninghe,CN,China,San Diego,US,United States,5
+2013,Ninghe,CN,China,Shanghai,CN,China,1
+2013,Niterói,BR,Brazil,Tijuca,BR,Brazil,1
+2013,Nkonkobe,ZA,South Africa,Oakland,US,United States,1
+2013,Nkonkobe,ZA,South Africa,San Bernardino,US,United States,1
+2013,Nordeste,BR,Brazil,Noroeste,BR,Brazil,2
+2013,Nordeste,BR,Brazil,Nova Lima,BR,Brazil,1
+2013,Nordeste,BR,Brazil,Oeste,BR,Brazil,2
+2013,Nordeste,BR,Brazil,Pampulha,BR,Brazil,6
+2013,Nordeste,BR,Brazil,Vespasiano,BR,Brazil,1
+2013,Norfolk,US,United States,Saint-Denis-de-Vaux,FR,France,1
+2013,Norfolk,US,United States,Shanghai,CN,China,1
+2013,Norfolk,US,United States,Shijiazhuang,CN,China,1
+2013,Norfolk,US,United States,Sollentuna,SE,Sweden,1
+2013,Norfolk,US,United States,Suffolk,US,United States,1
+2013,Norfolk,US,United States,Tiruchchirappalli,IN,India,1
+2013,Norfolk,US,United States,Worcester,US,United States,3
+2013,Norfolk,US,United States,Xiamen,CN,China,1
+2013,Norfolk,US,United States,Épône,FR,France,1
+2013,Noroeste,BR,Brazil,Nova Lima,BR,Brazil,1
+2013,Noroeste,BR,Brazil,Oeste,BR,Brazil,1
+2013,Noroeste,BR,Brazil,Pampulha,BR,Brazil,11
+2013,Noroeste,BR,Brazil,São Benedito,BR,Brazil,1
+2013,Norte,BR,Brazil,Oeste,BR,Brazil,2
+2013,Norte,BR,Brazil,Pampulha,BR,Brazil,2
+2013,Nova Almeida,BR,Brazil,Se,BR,Brazil,1
+2013,Nova Lima,BR,Brazil,Oeste,BR,Brazil,1
+2013,Nova Lima,BR,Brazil,Pampulha,BR,Brazil,10
+2013,Nova Lima,BR,Brazil,Patos de Minas,BR,Brazil,2
+2013,Nova Odessa,BR,Brazil,Ribeirao Preto,BR,Brazil,5
+2013,Nova Odessa,BR,Brazil,São Carlos,BR,Brazil,1
+2013,Novo Hamburgo,BR,Brazil,Tuiuti,BR,Brazil,1
+2013,Novo Horizonte,BR,Brazil,Umuarama,BR,Brazil,2
+2013,Novo Horizonte,BR,Brazil,Zona 1,BR,Brazil,3
+2013,Novo Horizonte,BR,Brazil,Zona 20,BR,Brazil,1
+2013,Novo Horizonte,BR,Brazil,Zona 29,BR,Brazil,1
+2013,Novo Horizonte,BR,Brazil,Zona 38,BR,Brazil,1
+2013,Novo Horizonte,BR,Brazil,Zona 40,BR,Brazil,1
+2013,Novo Horizonte,BR,Brazil,Zona 7,BR,Brazil,7
+2013,Novo Horizonte,BR,Brazil,Zona 8,BR,Brazil,1
+2013,Nurpur,IN,India,Suluru,IN,India,1
+2013,Oakland,US,United States,Polk,US,United States,3
+2013,Oakland,US,United States,Uberlândia,BR,Brazil,1
+2013,Oakland,US,United States,Wake,US,United States,1
+2013,Odawara,JP,Japan,Shanghai,CN,China,8
+2013,Oegstgeest,NL,Netherlands,San Francisco,US,United States,1
+2013,Oegstgeest,NL,Netherlands,San Mateo,US,United States,1
+2013,Oegstgeest,NL,Netherlands,Santa Clara,US,United States,1
+2013,Oegstgeest,NL,Netherlands,Shanghai,CN,China,4
+2013,Oegstgeest,NL,Netherlands,Zoetermeer,NL,Netherlands,1
+2013,Oeste,BR,Brazil,Pampulha,BR,Brazil,11
+2013,Oeste,BR,Brazil,Vespasiano,BR,Brazil,1
+2013,Olho d'Agua de dentro,BR,Brazil,São Luis,BR,Brazil,5
+2013,Orange,US,United States,Shanghai,CN,China,6
+2013,Orange,US,United States,Shenzhen,CN,China,3
+2013,Orange,US,United States,Suzhou,CN,China,2
+2013,Orange,US,United States,Tianjin,CN,China,1
+2013,Orange,US,United States,Umatilla,US,United States,1
+2013,Orange,US,United States,Whitman,US,United States,2
+2013,Orange,US,United States,Worcester,US,United States,1
+2013,Osasco,BR,Brazil,Sorocaba,BR,Brazil,1
+2013,Osasco,BR,Brazil,Vila Leopoldina,BR,Brazil,1
+2013,Ottawa,CA,Canada,Raisio,FI,Finland,1
+2013,Ottawa,CA,Canada,Shanghai,CN,China,1
+2013,Ouachita,US,United States,Suzhou,CN,China,1
+2013,Ouachita,US,United States,Warren,US,United States,1
+2013,Oulu,FI,Finland,Shanghai,CN,China,1
+2013,Oulu,FI,Finland,Shenzhen,CN,China,1
+2013,Oulu,FI,Finland,Shizuishan,CN,China,2
+2013,Oulu,FI,Finland,Suzhou,CN,China,1
+2013,Ouro Preto,BR,Brazil,Pampulha,BR,Brazil,2
+2013,Ouro Preto,BR,Brazil,Rodrigo Silva,BR,Brazil,3
+2013,Ozaukee,US,United States,Rockingham,US,United States,1
+2013,Ozaukee,US,United States,Santa Clara,US,United States,1
+2013,Ozaukee,US,United States,Shanghai,CN,China,1
+2013,Ozaukee,US,United States,Worcester,US,United States,1
+2013,Ozoir-la-Ferrière,FR,France,Paris,FR,France,1
+2013,Pachuca de Soto,MX,Mexico,San Agustín Tlaxiaca,MX,Mexico,2
+2013,Palghat,IN,India,Richmond,US,United States,4
+2013,Palghat,IN,India,Thane,IN,India,2
+2013,Palghat,IN,India,Vijayawada,IN,India,3
+2013,Palmeiras,BR,Brazil,R.A. Sul,BR,Brazil,2
+2013,Pampulha,BR,Brazil,Parque Durval de Barros,BR,Brazil,2
+2013,Pampulha,BR,Brazil,Patos de Minas,BR,Brazil,8
+2013,Pampulha,BR,Brazil,Suffolk,US,United States,1
+2013,Pampulha,BR,Brazil,São Benedito,BR,Brazil,4
+2013,Pampulha,BR,Brazil,Uberlândia,BR,Brazil,9
+2013,Pampulha,BR,Brazil,Vespasiano,BR,Brazil,5
+2013,Parbhani,IN,India,Vadodara,IN,India,1
+2013,Parenda,IN,India,Paud,IN,India,3
+2013,Parenda,IN,India,Pune,IN,India,3
+2013,Paris,FR,France,Shanghai,CN,China,2
+2013,Paris,FR,France,Xico,MX,Mexico,1
+2013,Parnaíba,BR,Brazil,Sudeste,BR,Brazil,1
+2013,Parnaíba,BR,Brazil,Sul,BR,Brazil,2
+2013,Parnaíba,BR,Brazil,São João d'Aliança,BR,Brazil,7
+2013,Parnaíba,BR,Brazil,Timon,BR,Brazil,3
+2013,Passaic,US,United States,Polk,US,United States,1
+2013,Passaic,US,United States,Rice,US,United States,1
+2013,Passaic,US,United States,Sacramento,US,United States,3
+2013,Passaic,US,United States,Saint Charles,US,United States,1
+2013,Passaic,US,United States,Saint Louis,US,United States,16
+2013,Passaic,US,United States,Thane,IN,India,1
+2013,Passaic,US,United States,Washington,US,United States,2
+2013,Passaic,US,United States,Yolo,US,United States,8
+2013,Paud,IN,India,Pune,IN,India,4
+2013,Paud,IN,India,San Francisco,US,United States,1
+2013,Paud,IN,India,Santa Clara,US,United States,2
+2013,Paud,IN,India,Thane,IN,India,1
+2013,Paulínia,BR,Brazil,Sorocaba,BR,Brazil,1
+2013,Paulínia,BR,Brazil,Tietê,BR,Brazil,1
+2013,Paulínia,BR,Brazil,Vila Leopoldina,BR,Brazil,1
+2013,Payne,US,United States,Shanghai,CN,China,2
+2013,Payne,US,United States,Washington,US,United States,4
+2013,Penha,BR,Brazil,Piracicaba,BR,Brazil,1
+2013,Penha,BR,Brazil,Tübingen,DE,Germany,1
+2013,Perdizes,BR,Brazil,Piracaia,BR,Brazil,1
+2013,Philadelphia,US,United States,Xinghua,CN,China,1
+2013,Pima,US,United States,Richmond,US,United States,1
+2013,Pima,US,United States,Shanghai,CN,China,1
+2013,Pima,US,United States,Ulster,US,United States,1
+2013,Piracicaba,BR,Brazil,Santa Bárbara d'Oeste,BR,Brazil,1
+2013,Plymouth,US,United States,Saint Louis,US,United States,6
+2013,Plymouth,US,United States,Shanghai,CN,China,7
+2013,Plymouth,US,United States,Worcester,US,United States,3
+2013,Polk,US,United States,Rice,US,United States,1
+2013,Polk,US,United States,Sacramento,US,United States,3
+2013,Polk,US,United States,Saint Charles,US,United States,1
+2013,Polk,US,United States,Saint Louis,US,United States,16
+2013,Polk,US,United States,Santa Cruz,US,United States,3
+2013,Polk,US,United States,Tianjin,CN,China,2
+2013,Polk,US,United States,Uberlândia,BR,Brazil,3
+2013,Polk,US,United States,Vishakhapatnam,IN,India,2
+2013,Polk,US,United States,Wake,US,United States,3
+2013,Polk,US,United States,Washington,US,United States,2
+2013,Polk,US,United States,Yolo,US,United States,9
+2013,Ponta Grossa,BR,Brazil,Quadra,BR,Brazil,1
+2013,Ponta Grossa,BR,Brazil,Setima R.A,BR,Brazil,2
+2013,Ponta Grossa,BR,Brazil,Sexta R.A,BR,Brazil,1
+2013,Ponta Grossa,BR,Brazil,São José,BR,Brazil,1
+2013,Ponte Rasa,BR,Brazil,São José dos Campos,BR,Brazil,3
+2013,Portao,BR,Brazil,Santa Felicidade,BR,Brazil,6
+2013,Porto,BR,Brazil,Porto Alegre,BR,Brazil,1
+2013,Porto Alegre,BR,Brazil,Ra 01,BR,Brazil,1
+2013,Porto Alegre,BR,Brazil,Ra 05,BR,Brazil,1
+2013,Porto Alegre,BR,Brazil,Rio Grande,BR,Brazil,3
+2013,Porto Alegre,BR,Brazil,Rpa 3,BR,Brazil,2
+2013,Porto Alegre,BR,Brazil,São Carlos,BR,Brazil,3
+2013,Porto Alegre,BR,Brazil,São João d'Aliança,BR,Brazil,2
+2013,Porto Alegre,BR,Brazil,Whitman,US,United States,4
+2013,Potsdam,DE,Germany,Shanghai,CN,China,1
+2013,Prague,CZ,Czech Republic,Rokycany,CZ,Czech Republic,1
+2013,Prague,CZ,Czech Republic,Çorlu,TR,Turkey,1
+2013,Pratteln,CH,Switzerland,Shanghai,CN,China,1
+2013,Pratteln,CH,Switzerland,Shenzhen,CN,China,1
+2013,Prince George's,US,United States,San Bernardino,US,United States,1
+2013,Prince George's,US,United States,Shanghai,CN,China,1
+2013,Prince George's,US,United States,Union,US,United States,5
+2013,Prince George's,US,United States,Xiamen,CN,China,1
+2013,Pucon,CL,Chile,Santiago,CL,Chile,3
+2013,Puente Alto,CL,Chile,Santiago,CL,Chile,2
+2013,Pune,IN,India,San Francisco,US,United States,1
+2013,Pune,IN,India,San Mateo,US,United States,2
+2013,Pune,IN,India,Santa Clara,US,United States,3
+2013,Pune,IN,India,Thane,IN,India,3
+2013,Puspatirega,IN,India,Raichur,IN,India,8
+2013,Qingdao,CN,China,Tianjin,CN,China,2
+2013,Quadra,BR,Brazil,Setima R.A,BR,Brazil,2
+2013,Quadra,BR,Brazil,Sexta R.A,BR,Brazil,1
+2013,Quadra,BR,Brazil,São José,BR,Brazil,1
+2013,Quarta R.A,BR,Brazil,Quinta R.A,BR,Brazil,2
+2013,Quilon,IN,India,Udagamandalam,IN,India,1
+2013,R.A. Leste,BR,Brazil,R.A. Sul,BR,Brazil,1
+2013,Ra 01,BR,Brazil,Ra 05,BR,Brazil,1
+2013,Ra 03,BR,Brazil,Voorhout,NL,Netherlands,1
+2013,Raichur,IN,India,Srungavarapukota,IN,India,8
+2013,Rajgurunagar,IN,India,Thane,IN,India,1
+2013,Rajkot,IN,India,Vadodara,IN,India,3
+2013,Rampur,IN,India,Rockland,US,United States,1
+2013,Rampur Hat,IN,India,Sambaji,IN,India,1
+2013,Ramsey,US,United States,San Bernardino,US,United States,2
+2013,Ramsey,US,United States,Se,BR,Brazil,2
+2013,Ramsey,US,United States,Shanghai,CN,China,3
+2013,Ramsey,US,United States,Washington,US,United States,1
+2013,Red Deer,CA,Canada,Riverside,US,United States,1
+2013,Red Deer,CA,Canada,Sarnia,CA,Canada,1
+2013,Red Deer,CA,Canada,Torreón,MX,Mexico,2
+2013,Ribeirao Preto,BR,Brazil,Sertaozinho,BR,Brazil,1
+2013,Ribeirao Preto,BR,Brazil,Sobral,BR,Brazil,14
+2013,Ribeirao Preto,BR,Brazil,São Carlos,BR,Brazil,8
+2013,Ribeirao Preto,BR,Brazil,Tianguá,BR,Brazil,1
+2013,Ribeirão Pires,BR,Brazil,São Bernardo do Campo,BR,Brazil,1
+2013,Rice,US,United States,Sacramento,US,United States,3
+2013,Rice,US,United States,Saint Charles,US,United States,1
+2013,Rice,US,United States,Saint Louis,US,United States,16
+2013,Rice,US,United States,Washington,US,United States,2
+2013,Rice,US,United States,Yolo,US,United States,8
+2013,Richmond,CA,Canada,San Diego,US,United States,1
+2013,Richmond,CA,Canada,Suzhou,CN,China,1
+2013,Richmond,US,United States,Shanghai,CN,China,2
+2013,Richmond,US,United States,Ulster,US,United States,1
+2013,Richmond,US,United States,Union,US,United States,2
+2013,Riehen,CH,Switzerland,Shanghai,CN,China,2
+2013,Riehen,CH,Switzerland,Sissach,CH,Switzerland,1
+2013,Riehen,CH,Switzerland,Thann,FR,France,1
+2013,Rio Claro,BR,Brazil,Salto,BR,Brazil,1
+2013,Rio Pequeno,BR,Brazil,Vale do Paquequer,BR,Brazil,2
+2013,Riverside,US,United States,Sarnia,CA,Canada,1
+2013,Riverside,US,United States,Torreón,MX,Mexico,2
+2013,Rock,US,United States,Santa Clara,US,United States,4
+2013,Rock,US,United States,Shanghai,CN,China,1
+2013,Rock,US,United States,Wuxi,CN,China,2
+2013,Rockingham,US,United States,Santa Clara,US,United States,1
+2013,Rockingham,US,United States,Shanghai,CN,China,4
+2013,Rockingham,US,United States,Somerset,US,United States,2
+2013,Rockingham,US,United States,Westchester,US,United States,1
+2013,Rockingham,US,United States,Worcester,US,United States,2
+2013,Rockland,US,United States,Shenzhen,CN,China,2
+2013,Rokycany,CZ,Czech Republic,Çorlu,TR,Turkey,1
+2013,Rpa 3,BR,Brazil,Rpa 5,BR,Brazil,3
+2013,Rpa 3,BR,Brazil,Saúde,BR,Brazil,1
+2013,Rpa 3,BR,Brazil,São Lourenço da Mata,BR,Brazil,2
+2013,Rpa 3,BR,Brazil,Timon,BR,Brazil,1
+2013,Sacramento,US,United States,Saint Charles,US,United States,3
+2013,Sacramento,US,United States,Saint Louis,US,United States,48
+2013,Sacramento,US,United States,Washington,US,United States,6
+2013,Sacramento,US,United States,Yolo,US,United States,24
+2013,Saidapet,IN,India,Shertallai,IN,India,1
+2013,Saint Charles,US,United States,Saint Louis,US,United States,16
+2013,Saint Charles,US,United States,Washington,US,United States,2
+2013,Saint Charles,US,United States,Yolo,US,United States,8
+2013,Saint Johns,US,United States,Udagamandalam,IN,India,6
+2013,Saint Louis,US,United States,Shanghai,CN,China,14
+2013,Saint Louis,US,United States,Shenyang,CN,China,4
+2013,Saint Louis,US,United States,Washington,US,United States,32
+2013,Saint Louis,US,United States,Worcester,US,United States,6
+2013,Saint Louis,US,United States,Yolo,US,United States,128
+2013,Saint-Cyr-l'École,FR,France,Shanghai,CN,China,1
+2013,Saint-Denis-de-Vaux,FR,France,Shanghai,CN,China,1
+2013,Saint-Denis-de-Vaux,FR,France,Sollentuna,SE,Sweden,1
+2013,Saint-Denis-de-Vaux,FR,France,Suffolk,US,United States,1
+2013,Saint-Denis-de-Vaux,FR,France,Worcester,US,United States,3
+2013,Saint-Denis-de-Vaux,FR,France,Xiamen,CN,China,1
+2013,Saint-Denis-de-Vaux,FR,France,Épône,FR,France,1
+2013,Saint-Jean-de-la-Ruelle,FR,France,Shanghai,CN,China,4
+2013,Salt Lake,US,United States,San Diego,US,United States,1
+2013,Salt Lake,US,United States,Utah,US,United States,3
+2013,San Bernardino,US,United States,Se,BR,Brazil,1
+2013,San Bernardino,US,United States,Shanghai,CN,China,1
+2013,San Bernardino,US,United States,Union,US,United States,5
+2013,San Bernardino,US,United States,Xiamen,CN,China,1
+2013,San Bernardino,US,United States,Xinghua,CN,China,3
+2013,San Diego,US,United States,San Francisco,US,United States,1
+2013,San Diego,US,United States,Santa Barbara,US,United States,1
+2013,San Diego,US,United States,Santa Clara,US,United States,2
+2013,San Diego,US,United States,Se,BR,Brazil,1
+2013,San Diego,US,United States,Shanghai,CN,China,4
+2013,San Diego,US,United States,Suzhou,CN,China,7
+2013,San Diego,US,United States,Tianjin,CN,China,1
+2013,San Diego,US,United States,Tippecanoe,US,United States,4
+2013,San Diego,US,United States,Union,US,United States,2
+2013,San Diego,US,United States,Vila Mariana,BR,Brazil,2
+2013,San Diego,US,United States,Wuhan,CN,China,1
+2013,San Francisco,US,United States,San Mateo,US,United States,11
+2013,San Francisco,US,United States,Santa Clara,US,United States,17
+2013,San Francisco,US,United States,Santa Cruz,US,United States,1
+2013,San Francisco,US,United States,Shanghai,CN,China,11
+2013,San Francisco,US,United States,Thane,IN,India,1
+2013,San Francisco,US,United States,Welwyn Hatfield,GB,United Kingdom,1
+2013,San Francisco,US,United States,Yan An,CN,China,1
+2013,San Francisco,US,United States,Zengcheng,CN,China,2
+2013,San Francisco,US,United States,Zoetermeer,NL,Netherlands,1
+2013,San Mateo,US,United States,Santa Cecília,BR,Brazil,2
+2013,San Mateo,US,United States,Santa Clara,US,United States,13
+2013,San Mateo,US,United States,Shanghai,CN,China,16
+2013,San Mateo,US,United States,Thane,IN,India,2
+2013,San Mateo,US,United States,Union,US,United States,2
+2013,San Mateo,US,United States,Welwyn Hatfield,GB,United Kingdom,2
+2013,San Mateo,US,United States,Yan An,CN,China,2
+2013,San Mateo,US,United States,Zoetermeer,NL,Netherlands,1
+2013,Sanand,IN,India,Vinukonda,IN,India,1
+2013,Sangamner,IN,India,Shrirampur,IN,India,1
+2013,Sangamner,IN,India,Thane,IN,India,3
+2013,Sangareddi,IN,India,Vijayawada,IN,India,1
+2013,Sangareddi,IN,India,Viluppuram,IN,India,1
+2013,Sangareddi,IN,India,Vinukonda,IN,India,2
+2013,Santa Barbara,US,United States,Ventura,US,United States,1
+2013,Santa Bárbara d'Oeste,BR,Brazil,Sertaozinho,BR,Brazil,1
+2013,Santa Bárbara d'Oeste,BR,Brazil,Sumaré,BR,Brazil,1
+2013,Santa Bárbara d'Oeste,BR,Brazil,São João d'Aliança,BR,Brazil,1
+2013,Santa Bárbara d'Oeste,BR,Brazil,Taboão da Serra,BR,Brazil,1
+2013,Santa Bárbara d'Oeste,BR,Brazil,Vila Mariana,BR,Brazil,1
+2013,Santa Clara,US,United States,Santa Cruz,US,United States,5
+2013,Santa Clara,US,United States,Saratoga,US,United States,1
+2013,Santa Clara,US,United States,Schenectady,US,United States,1
+2013,Santa Clara,US,United States,Shanghai,CN,China,26
+2013,Santa Clara,US,United States,Welwyn Hatfield,GB,United Kingdom,2
+2013,Santa Clara,US,United States,Worcester,US,United States,1
+2013,Santa Clara,US,United States,Wuxi,CN,China,8
+2013,Santa Clara,US,United States,Yan An,CN,China,2
+2013,Santa Clara,US,United States,Zoetermeer,NL,Netherlands,1
+2013,Santa Cruz,US,United States,Shanghai,CN,China,1
+2013,Santiago,CL,Chile,South Lanarkshire,GB,United Kingdom,1
+2013,Santiago,CL,Chile,Tippecanoe,US,United States,1
+2013,Santo André,BR,Brazil,Se,BR,Brazil,5
+2013,Saratoga,US,United States,Schenectady,US,United States,3
+2013,Sarnia,CA,Canada,Torreón,MX,Mexico,2
+2013,Satara,IN,India,Ulhasnagar,IN,India,1
+2013,Satyamangalam,IN,India,Sillod,IN,India,1
+2013,Satyamangalam,IN,India,Tiruvallur,IN,India,1
+2013,Saúde,BR,Brazil,Timon,BR,Brazil,1
+2013,Schenectady,US,United States,Wuxi,CN,China,2
+2013,Schwetzingen,DE,Germany,Shenzhen,CN,China,1
+2013,Schwetzingen,DE,Germany,Tianjin,CN,China,1
+2013,Schwetzingen,DE,Germany,Traunstein,DE,Germany,1
+2013,Schwetzingen,DE,Germany,Wiesbaden,DE,Germany,1
+2013,Se,BR,Brazil,Sertaozinho,BR,Brazil,2
+2013,Seminole,US,United States,Walker,US,United States,1
+2013,Sendai,JP,Japan,Udupi,IN,India,4
+2013,Seoni,IN,India,Shanghai,CN,China,1
+2013,Seoni,IN,India,Shenzhen,CN,China,1
+2013,Seoul,KR,South Korea,Yongin,KR,South Korea,2
+2013,Seropédica,BR,Brazil,Tijuca,BR,Brazil,1
+2013,Sertaozinho,BR,Brazil,Sumaré,BR,Brazil,1
+2013,Setima R.A,BR,Brazil,Sexta R.A,BR,Brazil,2
+2013,Setima R.A,BR,Brazil,São José,BR,Brazil,2
+2013,Sexta R.A,BR,Brazil,São José,BR,Brazil,1
+2013,Shahganj,IN,India,Thane,IN,India,2
+2013,Shanghai,CN,China,Shenzhen,CN,China,39
+2013,Shanghai,CN,China,Shizuishan,CN,China,2
+2013,Shanghai,CN,China,Sissach,CH,Switzerland,2
+2013,Shanghai,CN,China,Sollentuna,SE,Sweden,1
+2013,Shanghai,CN,China,Somerset,US,United States,15
+2013,Shanghai,CN,China,Suffolk,US,United States,40
+2013,Shanghai,CN,China,Suzhou,CN,China,11
+2013,Shanghai,CN,China,Thann,FR,France,2
+2013,Shanghai,CN,China,Tippecanoe,US,United States,2
+2013,Shanghai,CN,China,Toulouse,FR,France,1
+2013,Shanghai,CN,China,Travis,US,United States,1
+2013,Shanghai,CN,China,Ulster,US,United States,1
+2013,Shanghai,CN,China,Union,US,United States,225
+2013,Shanghai,CN,China,Wahlen,CH,Switzerland,3
+2013,Shanghai,CN,China,Warren,US,United States,3
+2013,Shanghai,CN,China,Washington,US,United States,4
+2013,Shanghai,CN,China,Washtenaw,US,United States,2
+2013,Shanghai,CN,China,Weifang,CN,China,1
+2013,Shanghai,CN,China,Welwyn Hatfield,GB,United Kingdom,3
+2013,Shanghai,CN,China,Worcester,US,United States,18
+2013,Shanghai,CN,China,Wuhan,CN,China,10
+2013,Shanghai,CN,China,Wuxi,CN,China,2
+2013,Shanghai,CN,China,Xi'an,CN,China,20
+2013,Shanghai,CN,China,Xiamen,CN,China,2
+2013,Shanghai,CN,China,Xinzhou,CN,China,7
+2013,Shanghai,CN,China,Xuchang Shì,CN,China,16
+2013,Shanghai,CN,China,Ya'an,CN,China,6
+2013,Shanghai,CN,China,Yan An,CN,China,3
+2013,Shanghai,CN,China,Yangzhou,CN,China,2
+2013,Shanghai,CN,China,Yantai,CN,China,5
+2013,Shanghai,CN,China,Yolo,US,United States,1
+2013,Shanghai,CN,China,Yongzhou,CN,China,7
+2013,Shanghai,CN,China,Zhangjiakou,CN,China,1
+2013,Shanghai,CN,China,Zhenjiang,CN,China,3
+2013,Shanghai,CN,China,Zoetermeer,NL,Netherlands,4
+2013,Shanghai,CN,China,Épône,FR,France,1
+2013,Shantou,CN,China,Shenzhen,CN,China,1
+2013,Shaoxing,CN,China,South Norfolk,GB,United Kingdom,1
+2013,Shelby,US,United States,Weld,US,United States,1
+2013,Shenyang,CN,China,Tianjin,CN,China,4
+2013,Shenyang Shì,CN,China,Shenzhen,CN,China,1
+2013,Shenzhen,CN,China,Shizuishan,CN,China,2
+2013,Shenzhen,CN,China,Suzhou,CN,China,8
+2013,Shenzhen,CN,China,Tianjin,CN,China,4
+2013,Shenzhen,CN,China,Traunstein,DE,Germany,1
+2013,Shenzhen,CN,China,Union,US,United States,11
+2013,Shenzhen,CN,China,Wiesbaden,DE,Germany,1
+2013,Shenzhen,CN,China,Worcester,US,United States,1
+2013,Shenzhen,CN,China,Wuhan,CN,China,1
+2013,Shenzhen,CN,China,Xi'an,CN,China,4
+2013,Shenzhen,CN,China,Xuchang Shì,CN,China,1
+2013,Shenzhen,CN,China,Zhangjiakou,CN,China,1
+2013,Shenzhen,CN,China,Zhenjiang,CN,China,1
+2013,Shenzhen,CN,China,Zhuhai,CN,China,1
+2013,Shijiazhuang,CN,China,Zhenjiang,CN,China,3
+2013,Shikohabad,IN,India,Vadodara,IN,India,2
+2013,Shizuishan,CN,China,Suzhou,CN,China,2
+2013,Shrirampur,IN,India,Thane,IN,India,3
+2013,Shuangbai,CN,China,Washtenaw,US,United States,7
+2013,Silvestre,BR,Brazil,Viçosa,BR,Brazil,15
+2013,Sinnar,IN,India,Thane,IN,India,3
+2013,Sissach,CH,Switzerland,Thann,FR,France,1
+2013,Sitamarhi,IN,India,Sultanpur,IN,India,1
+2013,Sitamarhi,IN,India,Vijayawada,IN,India,1
+2013,Sitamarhi,IN,India,Vinukonda,IN,India,1
+2013,Snohomish,US,United States,Somerset,US,United States,1
+2013,Snohomish,US,United States,Thane,IN,India,1
+2013,Sobral,BR,Brazil,Tianguá,BR,Brazil,14
+2013,Sollentuna,SE,Sweden,Suffolk,US,United States,1
+2013,Sollentuna,SE,Sweden,Worcester,US,United States,3
+2013,Sollentuna,SE,Sweden,Xiamen,CN,China,1
+2013,Sollentuna,SE,Sweden,Épône,FR,France,1
+2013,Somerset,US,United States,São José dos Campos,BR,Brazil,3
+2013,Somerset,US,United States,Thane,IN,India,1
+2013,Somerset,US,United States,Union,US,United States,31
+2013,Somerset,US,United States,Warren,US,United States,6
+2013,Somerset,US,United States,Worcester,US,United States,5
+2013,Somerset,US,United States,Xuchang Shì,CN,China,1
+2013,Somerset,US,United States,Zengcheng,CN,China,1
+2013,Sonipat,IN,India,Tiruchchirappalli,IN,India,1
+2013,Sonipat,IN,India,Varanasi,IN,India,2
+2013,Sorocaba,BR,Brazil,Tietê,BR,Brazil,1
+2013,Sorocaba,BR,Brazil,Vila Leopoldina,BR,Brazil,1
+2013,South Oxfordshire,GB,United Kingdom,Suzhou,CN,China,2
+2013,South Oxfordshire,GB,United Kingdom,West Berkshire,GB,United Kingdom,2
+2013,Souzas,BR,Brazil,São Lucas,BR,Brazil,1
+2013,Souzas,BR,Brazil,Tres Aliancas,BR,Brazil,5
+2013,Sriperumbudur,IN,India,Varanasi,IN,India,4
+2013,Sudeste,BR,Brazil,Timon,BR,Brazil,3
+2013,Suffolk,US,United States,Union,US,United States,9
+2013,Suffolk,US,United States,Wahlen,CH,Switzerland,1
+2013,Suffolk,US,United States,Worcester,US,United States,4
+2013,Suffolk,US,United States,Xi'an,CN,China,1
+2013,Suffolk,US,United States,Xiamen,CN,China,1
+2013,Suffolk,US,United States,Xuchang Shì,CN,China,1
+2013,Suffolk,US,United States,Épône,FR,France,1
+2013,Sul,BR,Brazil,Timon,BR,Brazil,2
+2013,Sultanpur,IN,India,Vijayawada,IN,India,1
+2013,Sultanpur,IN,India,Vinukonda,IN,India,1
+2013,Sultanpur,IN,India,Vishakhapatnam,IN,India,1
+2013,Suzhou,CN,China,Tangshan,CN,China,3
+2013,Suzhou,CN,China,Tianjin,CN,China,2
+2013,Suzhou,CN,China,Tongzhou,CN,China,2
+2013,Suzhou,CN,China,Union,US,United States,6
+2013,Suzhou,CN,China,Warren,US,United States,1
+2013,Suzhou,CN,China,West Berkshire,GB,United Kingdom,1
+2013,São Carlos,BR,Brazil,São José do Rio Preto,BR,Brazil,1
+2013,São Carlos,BR,Brazil,São João d'Aliança,BR,Brazil,1
+2013,São Carlos,BR,Brazil,Tibagi,BR,Brazil,2
+2013,São Carlos,BR,Brazil,Vila Leopoldina,BR,Brazil,1
+2013,São Carlos,BR,Brazil,Vila Nery,BR,Brazil,9
+2013,São José do Rio Preto,BR,Brazil,São João d'Aliança,BR,Brazil,1
+2013,São José do Rio Preto,BR,Brazil,Tübingen,DE,Germany,1
+2013,São José dos Campos,BR,Brazil,Worcester,US,United States,3
+2013,São João d'Aliança,BR,Brazil,Vila Mariana,BR,Brazil,1
+2013,São Lucas,BR,Brazil,Tres Aliancas,BR,Brazil,6
+2013,Taguatinga,BR,Brazil,Zona 27,BR,Brazil,3
+2013,Takaishi,JP,Japan,Warren,US,United States,1
+2013,Tellicherry,IN,India,Thane,IN,India,2
+2013,Thane,IN,India,Tirthalli,IN,India,4
+2013,Thane,IN,India,Trivandrum,IN,India,4
+2013,Thane,IN,India,Vale of White Horse,GB,United Kingdom,2
+2013,Thane,IN,India,Vijayawada,IN,India,2
+2013,Therwil,CH,Switzerland,Vinukonda,IN,India,1
+2013,Tianjin,CN,China,Traunstein,DE,Germany,1
+2013,Tianjin,CN,China,Union,US,United States,1
+2013,Tianjin,CN,China,Wiesbaden,DE,Germany,1
+2013,Tibagi,BR,Brazil,Vila Nery,BR,Brazil,12
+2013,Tietê,BR,Brazil,Vila Leopoldina,BR,Brazil,1
+2013,Tirthalli,IN,India,Trivandrum,IN,India,3
+2013,Tiruchchirappalli,IN,India,Varanasi,IN,India,1
+2013,Tiruppur,IN,India,Udagamandalam,IN,India,3
+2013,Tokyo,JP,Japan,Union,US,United States,4
+2013,Toulouse,FR,France,Washtenaw,US,United States,1
+2013,Traunstein,DE,Germany,Wiesbaden,DE,Germany,1
+2013,Tres Aliancas,BR,Brazil,Vargem,BR,Brazil,1
+2013,Tultitlán,MX,Mexico,Zapopan,MX,Mexico,2
+2013,Tultitlán,MX,Mexico,Zapotlanejo,MX,Mexico,1
+2013,Uberlândia,BR,Brazil,Wake,US,United States,1
+2013,Udaipur,IN,India,Vinukonda,IN,India,1
+2013,Umuarama,BR,Brazil,Zona 1,BR,Brazil,6
+2013,Umuarama,BR,Brazil,Zona 20,BR,Brazil,2
+2013,Umuarama,BR,Brazil,Zona 29,BR,Brazil,2
+2013,Umuarama,BR,Brazil,Zona 38,BR,Brazil,2
+2013,Umuarama,BR,Brazil,Zona 40,BR,Brazil,2
+2013,Umuarama,BR,Brazil,Zona 7,BR,Brazil,14
+2013,Umuarama,BR,Brazil,Zona 8,BR,Brazil,2
+2013,Union,US,United States,Warren,US,United States,7
+2013,Union,US,United States,Xi'an,CN,China,21
+2013,Union,US,United States,Xiamen,CN,China,5
+2013,Union,US,United States,Xuchang Shì,CN,China,38
+2013,Union,US,United States,Yantai,CN,China,5
+2013,Venustiano Carranza,MX,Mexico,Zapopan,MX,Mexico,4
+2013,Vijayawada,IN,India,Viluppuram,IN,India,1
+2013,Vijayawada,IN,India,Vinukonda,IN,India,1
+2013,Vila Sonia,BR,Brazil,Éden,BR,Brazil,1
+2013,Vishakhapatnam,IN,India,Yolo,US,United States,2
+2013,Washington,US,United States,Yolo,US,United States,16
+2013,Waukesha,US,United States,Wuhan,CN,China,2
+2013,Welwyn Hatfield,GB,United Kingdom,Yan An,CN,China,1
+2013,Wenzhou,CN,China,Xide,CN,China,1
+2013,Worcester,US,United States,Xiamen,CN,China,3
+2013,Worcester,US,United States,Épône,FR,France,3
+2013,Wuhan,CN,China,Wuhu,CN,China,1
+2013,Wuhan,CN,China,Xi'an,CN,China,1
+2013,Wuxi,CN,China,Xiangtan,CN,China,3
+2013,Wuxi,CN,China,Zaozhuang,CN,China,3
+2013,Xi'an,CN,China,Xuchang Shì,CN,China,3
+2013,Xiamen,CN,China,Épône,FR,France,1
+2013,Xuchang Shì,CN,China,Yantai,CN,China,1
+2013,Yantai,CN,China,Zhangjiakou,CN,China,1
+2013,Zapopan,MX,Mexico,Zapotlanejo,MX,Mexico,5
+2013,Zona 1,BR,Brazil,Zona 20,BR,Brazil,3
+2013,Zona 1,BR,Brazil,Zona 29,BR,Brazil,7
+2013,Zona 1,BR,Brazil,Zona 38,BR,Brazil,3
+2013,Zona 1,BR,Brazil,Zona 40,BR,Brazil,3
+2013,Zona 1,BR,Brazil,Zona 7,BR,Brazil,29
+2013,Zona 1,BR,Brazil,Zona 8,BR,Brazil,3
+2013,Zona 20,BR,Brazil,Zona 29,BR,Brazil,1
+2013,Zona 20,BR,Brazil,Zona 38,BR,Brazil,1
+2013,Zona 20,BR,Brazil,Zona 40,BR,Brazil,1
+2013,Zona 20,BR,Brazil,Zona 7,BR,Brazil,7
+2013,Zona 20,BR,Brazil,Zona 8,BR,Brazil,1
+2013,Zona 29,BR,Brazil,Zona 38,BR,Brazil,1
+2013,Zona 29,BR,Brazil,Zona 40,BR,Brazil,1
+2013,Zona 29,BR,Brazil,Zona 7,BR,Brazil,9
+2013,Zona 29,BR,Brazil,Zona 8,BR,Brazil,1
+2013,Zona 38,BR,Brazil,Zona 40,BR,Brazil,1
+2013,Zona 38,BR,Brazil,Zona 7,BR,Brazil,7
+2013,Zona 38,BR,Brazil,Zona 8,BR,Brazil,1
+2013,Zona 40,BR,Brazil,Zona 7,BR,Brazil,7
+2013,Zona 40,BR,Brazil,Zona 8,BR,Brazil,1
+2013,Zona 7,BR,Brazil,Zona 8,BR,Brazil,7

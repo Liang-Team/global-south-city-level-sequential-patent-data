@@ -1,0 +1,874 @@
+year,person_id,city,country
+1992,0,Beijing,China
+1992,373583,São José dos Campos,Brazil
+1992,373584,Eugenio de Melo,Brazil
+1992,468995,Santos,Brazil
+1992,1225983,City of Johannesburg,South Africa
+1992,2913486,Kelkheim (Taunus),Germany
+1992,2955010,Palaiseau,France
+1992,3041745,Delhi,India
+1992,3050581,Pune,India
+1992,3074576,Rio Comprido,Brazil
+1992,3074577,Bærum,Norway
+1992,3094991,Dalian,China
+1992,3094992,Dalian,China
+1992,3107300,Idstein,Germany
+1992,3107301,Mumbai,India
+1992,3107302,Kalyan,India
+1992,3107304,Mumbai,India
+1992,3107305,Niedernhausen,Germany
+1992,3107664,Cuernavaca,Mexico
+1992,3113188,Mumbai,India
+1992,3113189,Mumbai,India
+1992,3113190,Mumbai,India
+1992,3113195,Mainz,Germany
+1992,3122754,City of Tshwane,South Africa
+1992,3126422,City of Cape Town,South Africa
+1992,3132230,Beijing,China
+1992,3132231,Beijing,China
+1992,3132232,Beijing,China
+1992,3132233,Beijing,China
+1992,3132234,Beijing,China
+1992,3132235,Beijing,China
+1992,3138095,Santiago,Chile
+1992,3138285,City of Johannesburg,South Africa
+1992,3138542,Pune,India
+1992,3138543,Pune,India
+1992,3140864,Ditsobotla,South Africa
+1992,3140865,City of Johannesburg,South Africa
+1992,3140866,City of Tshwane,South Africa
+1992,3140867,City of Johannesburg,South Africa
+1992,3140868,Mogale City,South Africa
+1992,3141205,Monterrey,Mexico
+1992,3141594,Xinyang,China
+1992,3142471,Lucknow,India
+1992,3142472,Lucknow,India
+1992,3142473,Lucknow,India
+1992,3142474,Lucknow,India
+1992,3142475,Lucknow,India
+1992,3142675,City of Johannesburg,South Africa
+1992,3143911,Guangzhou,China
+1992,3143912,Guangzhou,China
+1992,3143913,Guangzhou,China
+1992,3143915,Guangzhou,China
+1992,3143916,Guangzhou,China
+1992,3143917,Guangzhou,China
+1992,3143972,Pune,India
+1992,3143973,Pune,India
+1992,3143974,Pune,India
+1992,3143975,Pune,India
+1992,3143976,Pune,India
+1992,3144030,Pune,India
+1992,3144031,Pune,India
+1992,3144032,Pune,India
+1992,3144033,Vadodara,India
+1992,3144034,Vadodara,India
+1992,3145936,Pune,India
+1992,3145937,Pune,India
+1992,3145938,Pune,India
+1992,3145939,Pune,India
+1992,3146648,Ashti,India
+1992,3146843,City of Johannesburg,South Africa
+1992,3146844,Ekurhuleni,South Africa
+1992,3150252,Bombay,India
+1992,3150254,Mumbai,India
+1992,3151064,Pune,India
+1992,3151065,Pune,India
+1992,3151066,Pune,India
+1992,3151371,Ethekwini,South Africa
+1992,3151372,Basingstoke and Deane,United Kingdom
+1992,3151373,Ethekwini,South Africa
+1992,3151374,Ethekwini,South Africa
+1992,3151803,Tijuca,Brazil
+1992,3151804,Jagarepagua,Brazil
+1992,3151805,Tijuca,Brazil
+1992,3152163,Guadalupe,Mexico
+1992,3152164,San Pedro Garza García,Mexico
+1992,3152505,City of Johannesburg,South Africa
+1992,3153751,Nagpur,India
+1992,3153752,Nagpur,India
+1992,3156694,Querétaro,Mexico
+1992,3156695,Querétaro,Mexico
+1992,3156696,Querétaro,Mexico
+1992,3156936,Thane,India
+1992,3157275,Tianjin,China
+1992,3157276,Tianjin,China
+1992,3157279,Tianjin,China
+1992,3157281,Tianjin,China
+1992,3157282,Tianjin,China
+1992,3157283,Tianjin,China
+1992,3157284,Tianjin,China
+1992,3157703,Ponda,India
+1992,3157704,Mumbai,India
+1992,3168574,Porto Alegre,Brazil
+1992,3168575,Porto Alegre,Brazil
+1992,3170702,Agrate Brianza,Italy
+1992,3170703,Viadana,Italy
+1992,3170704,Porto Alegre,Brazil
+1992,3170705,Milano,Italy
+1992,3170706,Agrate Brianza,Italy
+1992,3170707,Agrate Brianza,Italy
+1992,3186175,Jacareí,Brazil
+1992,3186176,Conceicao da Brejauba,Brazil
+1992,3207995,Bad Vilbel,Germany
+1992,3207996,Chihuahua,Mexico
+1992,3211056,Nanjing,China
+1992,3213030,Pinheiros,Brazil
+1992,3216784,Heidelberg,Germany
+1992,3216785,Reinbek,Germany
+1992,3216786,Reinbek,Germany
+1992,3216787,Buchholz in der Nordheide,Germany
+1992,3216788,Shanghai,China
+1992,3220949,São Caetano do Sul,Brazil
+1992,3225082,Centro-Sul,Brazil
+1992,3225894,City of Johannesburg,South Africa
+1992,3225895,City of Johannesburg,South Africa
+1992,3225896,City of Johannesburg,South Africa
+1992,3226239,Wuppertal,Germany
+1992,3226240,Beijing,China
+1992,3226241,Hilden,Germany
+1992,3226242,Wuppertal,Germany
+1992,3226243,Juvisy-sur-Orge,France
+1992,3226244,Les Ulis,France
+1992,3226245,Gometz-la-Ville,France
+1992,3226246,Les Ulis,France
+1992,3226247,Cataguases,Brazil
+1992,3226248,Gif-sur-Yvette,France
+1992,3226249,Wuppertal,Germany
+1992,3226250,Beijing,China
+1992,3226251,Hilden,Germany
+1992,3226252,Wuppertal,Germany
+1992,3226253,Palaiseau,France
+1992,3226254,Morsang-sur-Orge,France
+1992,3226255,Gometz-la-Ville,France
+1992,3226256,Gif-sur-Yvette,France
+1992,3231227,Wuppertal,Germany
+1992,3234134,Wuppertal,Germany
+1992,3234135,Wuppertal,Germany
+1992,3234136,Wuppertal,Germany
+1992,3234138,Lindlar,Germany
+1992,3234139,Overath,Germany
+1992,3234140,Lohmar,Germany
+1992,3241086,Distrito Federal,Mexico
+1992,3244810,Lagoa,Brazil
+1992,3245155,Shenyang Shì,China
+1992,3245639,Tangshan,China
+1992,3250047,City of Cape Town,South Africa
+1992,3260323,City of Cape Town,South Africa
+1992,3261050,São Bernardo do Campo,Brazil
+1992,3261051,São Bernardo do Campo,Brazil
+1992,3262152,City of Johannesburg,South Africa
+1992,3262153,City of Johannesburg,South Africa
+1992,3271017,Tepotzotlán,Mexico
+1992,3274809,Tianjin,China
+1992,3274810,Tianjin,China
+1992,3274811,Tianjin,China
+1992,3274812,Tianjin,China
+1992,3274813,Tianjin,China
+1992,3274814,Tianjin,China
+1992,3274815,Tianjin,China
+1992,3274816,Tianjin,China
+1992,3280730,Beijing,China
+1992,3293257,Perdizes,Brazil
+1992,3301596,Niterói,Brazil
+1992,3356275,Tsantsabane,South Africa
+1992,3380358,Jyväskylä,Finland
+1992,3380359,Jyväskylä,Finland
+1992,3380362,São José dos Campos,Brazil
+1992,3380773,Montgomery,United States
+1992,3380774,Worcester,United States
+1992,3380775,Bangalore,India
+1992,3380776,Bangalore,India
+1992,3382636,Coronel Fabriciano,Brazil
+1992,3442769,City of Johannesburg,South Africa
+1992,5229870,Chongqing,China
+1992,5232964,Zigong,China
+1992,5244058,Somerset,United States
+1992,5248619,Amherstburg,Canada
+1992,5249421,Victoria,Mexico
+1992,5251219,Sullivan,United States
+1992,5272329,Shenzhen,China
+1992,5274445,Guangzhou,China
+1992,5275531,Nkonkobe,South Africa
+1992,5289678,Mumbai,India
+1992,5299862,King,United States
+1992,5299863,City of Johannesburg,South Africa
+1992,5325582,Larimer,United States
+1992,5340292,Mumbai,India
+1992,5340535,Orange,United States
+1992,5344716,Nkonkobe,South Africa
+1992,5344717,Tecumseh,Canada
+1992,5390706,Nanning,China
+1992,5415453,Tome,Chile
+1992,5439180,Delhi,India
+1992,5439181,Delhi,India
+1992,5439182,Delhi,India
+1992,5439183,Delhi,India
+1992,5439184,Delhi,India
+1992,5445149,City of Tshwane,South Africa
+1992,5467789,Montgomery,United States
+1992,5470286,Dalian,China
+1992,5470287,Dalian,China
+1992,5497572,Hampshire,United States
+1992,5497629,Centro,Brazil
+1992,5497630,Centro,Brazil
+1992,5498006,Lehigh,United States
+1992,5550080,Beijing,China
+1992,5550081,Beijing,China
+1992,5550082,Beijing,China
+1992,5550083,Beijing,China
+1992,5550098,Beijing,China
+1992,5550099,Beijing,China
+1992,5550100,Beijing,China
+1992,5550101,Beijing,China
+1992,5550102,Beijing,China
+1992,5557479,City of Johannesburg,South Africa
+1992,5560776,San Bernardo,Chile
+1992,5562803,Hingoli,India
+1992,5571096,Se,Brazil
+1992,5580012,Beijing,China
+1992,5580013,Beijing,China
+1992,5580014,Beijing,China
+1992,5580015,Beijing,China
+1992,5603092,Hefei,China
+1992,5624207,Distrito Federal,Mexico
+1992,5624208,Naucalpan de Juárez,Mexico
+1992,5624699,New Haven,United States
+1992,5626302,Cuernavaca,Mexico
+1992,5628671,Ninghe,China
+1992,5643691,Centro,Brazil
+1992,5656430,Nkonkobe,South Africa
+1992,5663206,Pierce,United States
+1992,5669508,Nkonkobe,South Africa
+1992,5683993,Shenyang Shì,China
+1992,5683994,Shenyang Shì,China
+1992,5683995,Allegheny,United States
+1992,5701815,Middlesex,United States
+1992,5726746,Yangzhou,China
+1992,5726747,Yangzhou,China
+1992,5735094,Berlin,Germany
+1992,5735360,Mercer,United States
+1992,5755757,Mitaka,Japan
+1992,5766655,San Mateo,United States
+1992,5770770,Se,Brazil
+1992,5773725,Westchester,United States
+1992,5791557,Porto Alegre,Brazil
+1992,5795330,Santa Bárbara d'Oeste,Brazil
+1992,5795334,Santa Bárbara d'Oeste,Brazil
+1992,5801357,San Diego,United States
+1992,5813140,Dalian,China
+1992,5833242,Naucalpan de Juárez,Mexico
+1992,5836344,Nkonkobe,South Africa
+1992,5836371,Nkonkobe,South Africa
+1992,5838090,Yueyang,China
+1992,5862640,Matriz,Brazil
+1992,5885127,Se,Brazil
+1992,5885128,Se,Brazil
+1992,5887303,Partille,Sweden
+1992,5887304,Göteborg,Sweden
+1992,5887305,Mölndal,Sweden
+1992,5887306,Hingoli,India
+1992,5887307,Göteborg,Sweden
+1992,5887308,Göteborg,Sweden
+1992,5887309,Göteborg,Sweden
+1992,5889579,City of Tshwane,South Africa
+1992,5900795,Beijing,China
+1992,5900796,Beijing,China
+1992,5900797,Beijing,China
+1992,5900798,Beijing,China
+1992,5900799,Beijing,China
+1992,5900800,Beijing,China
+1992,5900801,Beijing,China
+1992,5908301,Marburg,Germany
+1992,5909213,Montgomery,United States
+1992,5940343,Wuhan,China
+1992,5940344,Somerset,United States
+1992,5940345,Orange,United States
+1992,5963595,Idstein,Germany
+1992,5963602,Mumbai,India
+1992,5976052,King,United States
+1992,5980168,Marburg,Germany
+1992,5993163,Saltillo,Mexico
+1992,6000420,Monterrey,Mexico
+1992,6002000,Changchun,China
+1992,6014588,Atizapán de Zaragoza,Mexico
+1992,6015908,Larimer,United States
+1992,6023759,Dongying,China
+1992,6023760,Dongying,China
+1992,6023761,Dongying,China
+1992,6023762,Dongying,China
+1992,6023763,Dongying,China
+1992,6023764,Dongying,China
+1992,6032188,City of Johannesburg,South Africa
+1992,6032189,City of Johannesburg,South Africa
+1992,6035982,Shanghai,China
+1992,6035983,Shanghai,China
+1992,6035984,Shanghai,China
+1992,6040933,Ipiranga,Brazil
+1992,6040934,Jaguaré,Brazil
+1992,6041678,Wuhan,China
+1992,6048583,Idstein,Germany
+1992,6048584,Kelkheim (Taunus),Germany
+1992,6048585,Mumbai,India
+1992,6048586,Mumbai,India
+1992,6060403,San Andrés Cholula,Mexico
+1992,6062627,Barao de Geraldo,Brazil
+1992,6062628,Campinas,Brazil
+1992,6066679,Tianjin,China
+1992,6085517,Edmonton,Canada
+1992,6099840,Chandigarh,India
+1992,6099841,San Mateo,United States
+1992,6099842,Santa Clara,United States
+1992,6119244,Beijing,China
+1992,6121133,Monroe,United States
+1992,6125224,Centro,Brazil
+1992,6134018,Socorro,United States
+1992,6140000,Se,Brazil
+1992,6153498,Milano,Italy
+1992,6158066,Jefferson,United States
+1992,6159610,Berlin,Germany
+1992,6183544,Tongeren,Belgium
+1992,6183545,Visé,Belgium
+1992,6183546,Dison,Belgium
+1992,6183547,Liège,Belgium
+1992,6183551,Olne,Belgium
+1992,6186854,Naucalpan de Juárez,Mexico
+1992,6186855,Carmen,Mexico
+1992,6186856,Distrito Federal,Mexico
+1992,6191805,Göteborg,Sweden
+1992,6213378,City of Johannesburg,South Africa
+1992,6213419,Allegheny,United States
+1992,6215807,Centro,Brazil
+1992,6215808,Centro,Brazil
+1992,6240890,Cortland,United States
+1992,6250211,Monterrey,Mexico
+1992,6259519,Beijing,China
+1992,6277049,Centro-Sul,Brazil
+1992,6278702,Centro,Brazil
+1992,6284562,Se,Brazil
+1992,6289584,Fuquan,China
+1992,6311260,Lanzhou,China
+1992,6317510,Mumbai,India
+1992,6353755,City of Johannesburg,South Africa
+1992,6364018,Ekurhuleni,South Africa
+1992,6364669,Beijing,China
+1992,6369064,Distrito Federal,Mexico
+1992,6372802,Mumbai,India
+1992,6373317,Mumbai,India
+1992,6374819,Xuzhou,China
+1992,6374978,Alachua,United States
+1992,6374980,Alachua,United States
+1992,6386390,Hangzhou,China
+1992,6386391,Edmonton,Canada
+1992,6408061,City of Tshwane,South Africa
+1992,6408726,San Pedro Garza García,Mexico
+1992,6409145,Larimer,United States
+1992,6417327,Santos,Brazil
+1992,6434110,Shanghai,China
+1992,6434111,Shanghai,China
+1992,6434112,Howard,United States
+1992,6434113,Howard,United States
+1992,6469410,Beijing,China
+1992,6469412,Montgomery,United States
+1992,6497658,Rustenburg,South Africa
+1992,6500914,Bangalore,India
+1992,6500915,Bernalillo,United States
+1992,6500916,Bernalillo,United States
+1992,6509396,Itami,Japan
+1992,6509468,City of Johannesburg,South Africa
+1992,6511267,Beijing,China
+1992,6511268,Beijing,China
+1992,6511416,Santo André,Brazil
+1992,6516675,Beijing,China
+1992,6516676,Beijing,China
+1992,6516677,Beijing,China
+1992,6516678,Beijing,China
+1992,6516679,Beijing,China
+1992,6516680,Beijing,China
+1992,6516681,Beijing,China
+1992,6516682,Beijing,China
+1992,6519731,Ekurhuleni,South Africa
+1992,6522054,São José dos Campos,Brazil
+1992,6522055,Se,Brazil
+1992,6522056,São José dos Campos,Brazil
+1992,6551810,Se,Brazil
+1992,6559921,San Agustín Tlaxiaca,Mexico
+1992,6564724,Shanghai,China
+1992,6564725,Shanghai,China
+1992,6564726,Shanghai,China
+1992,6564727,Shanghai,China
+1992,6564728,Montgomery,United States
+1992,6581353,Pinellas,United States
+1992,6593167,Middlesex,United States
+1992,6593171,Middlesex,United States
+1992,6614747,Lanzhou,China
+1992,6614748,Lanzhou,China
+1992,6614749,Lanzhou,China
+1992,6634291,Shanghai,China
+1992,6634292,Saroma,Japan
+1992,6661768,Se,Brazil
+1992,6740381,Se,Brazil
+1992,6740382,Se,Brazil
+1992,6743298,Montgomery,United States
+1992,6770638,Shanghai,China
+1992,6770639,Shanghai,China
+1992,6770640,Shanghai,China
+1992,6823550,Montgomery,United States
+1992,6852103,Nkonkobe,South Africa
+1992,6854857,Oakland,United States
+1992,6938729,Tianjin,China
+1992,6938730,Tianjin,China
+1992,6938731,Tianjin,China
+1992,6938732,Tianjin,China
+1992,6938733,Tianjin,China
+1992,6938734,Tianjin,China
+1992,6938735,Tianjin,China
+1992,6938736,Tianjin,China
+1992,6938737,Tianjin,China
+1992,6963933,Madibeng,South Africa
+1992,6968995,City of Johannesburg,South Africa
+1992,6992145,Worcester,United States
+1992,7038580,Arapahoe,United States
+1992,7144323,New York,United States
+1992,7192271,Pune,India
+1992,7192976,City of Tshwane,South Africa
+1992,7196766,Milano,Italy
+1992,7196768,Dane,United States
+1992,7215764,City of Johannesburg,South Africa
+1992,7227807,Porto Alegre,Brazil
+1992,7250961,Se,Brazil
+1992,7260500,Montgomery,United States
+1992,7281298,Montgomery,United States
+1992,7297282,Ethekwini,South Africa
+1992,7297283,Ethekwini,South Africa
+1992,7297284,Ethekwini,South Africa
+1992,7318927,San Diego,United States
+1992,7352600,Somerset,United States
+1992,7407276,New York,United States
+1992,7418604,Saltillo,Mexico
+1992,7443519,Mumbai,India
+1992,7471630,Se,Brazil
+1992,7480596,City of Tshwane,South Africa
+1992,7511297,New London,United States
+1992,7529166,Fulton,United States
+1992,7557370,New York,United States
+1992,7568995,Clackamas,United States
+1992,7697308,Königstein im Taunus,Germany
+1992,7697310,Mumbai,India
+1992,7728768,Berlin,Germany
+1992,7814353,Maribyrnong,Australia
+1992,7814354,Nkonkobe,South Africa
+1992,7814355,Hillsborough,United States
+1992,7864173,Itami,Japan
+1992,7879530,Thane,India
+1992,7916620,Se,Brazil
+1992,7963758,Mariquina,Chile
+1992,8097635,City of Johannesburg,South Africa
+1992,8101662,Distrito Federal,Mexico
+1992,8117193,São José dos Campos,Brazil
+1992,8118595,Beijing,China
+1992,8175266,Niedernhausen,Germany
+1992,8194056,Berlin,Germany
+1992,8194057,Cuernavaca,Mexico
+1992,8201186,Kelkheim (Taunus),Germany
+1992,8201188,Mumbai,India
+1992,8201189,Mumbai,India
+1992,8450914,La Salle,United States
+1992,8450915,New London,United States
+1992,8468244,Itami,Japan
+1992,8561139,Hampden,United States
+1992,8639802,Distrito Federal,Mexico
+1992,8778358,City of Tshwane,South Africa
+1992,9010893,Nkonkobe,South Africa
+1992,9126021,Mumbai,India
+1992,9195317,Porto Alegre,Brazil
+1992,9212038,City of Tshwane,South Africa
+1992,9233430,Bangalore,India
+1992,9233433,Dauphin,United States
+1992,9286267,Nkonkobe,South Africa
+1992,9431329,Mumbai,India
+1992,9433636,Mumbai,India
+1992,9444972,Naucalpan de Juárez,Mexico
+1992,9476114,Scurry,United States
+1992,9506873,Cadereyta Jiménez,Mexico
+1992,9515054,Cumberland,United States
+1992,9523067,Se,Brazil
+1992,9672593,Ottignies-Louvain-la-Neuve,Belgium
+1992,9718010,Erie,United States
+1992,9730206,Saltillo,Mexico
+1992,9838298,Se,Brazil
+1992,9903447,Mumbai,India
+1992,9920045,Santiago,Chile
+1992,9966505,Se,Brazil
+1992,10015888,Huadian,China
+1992,10030444,Hyderabad,India
+1992,10076306,Shanghai,China
+1992,10087329,Rustenburg,South Africa
+1992,10094127,Distrito Federal,Mexico
+1992,10095814,Beijing,China
+1992,10095815,Beijing,China
+1992,10095816,Beijing,China
+1992,10112215,Ocampo,Mexico
+1992,10114832,Se,Brazil
+1992,10124251,Huadian,China
+1992,10124252,Huadian,China
+1992,10128620,Ya'an,China
+1992,10138360,Guadalajara,Mexico
+1992,10139741,Champaign,United States
+1992,10143864,Juárez,Mexico
+1992,10150801,Celaya,Mexico
+1992,10164617,Naucalpan de Juárez,Mexico
+1992,10168234,Centro,Brazil
+1992,10168821,Tultitlán,Mexico
+1992,10173729,Distrito Federal,Mexico
+1992,10176668,Mbombela,South Africa
+1992,10178474,Hartford,United States
+1992,10178762,Queens,United States
+1992,10187544,Requinao,Chile
+1992,10187545,Requinao,Chile
+1992,10187546,Lake Macquarie,Australia
+1992,10187547,Lake Macquarie,Australia
+1992,10195746,Jinghai,China
+1992,10195747,Jinghai,China
+1992,10201113,Xianyang,China
+1992,10202130,Viçosa,Brazil
+1992,10202131,Miyazaki,Japan
+1992,10202132,Alachua,United States
+1992,10202133,Alachua,United States
+1992,10202134,Alachua,United States
+1992,10204508,Shanghai,China
+1992,10216927,Mogale City,South Africa
+1992,10217284,City of Tshwane,South Africa
+1992,10217285,City of Tshwane,South Africa
+1992,10217286,City of Tshwane,South Africa
+1992,10217586,Ninghe,China
+1992,10217587,Worcester,United States
+1992,10221944,Distrito Federal,Mexico
+1992,10222636,Rustenburg,South Africa
+1992,10225905,Cadereyta Jiménez,Mexico
+1992,10225906,Cadereyta Jiménez,Mexico
+1992,10225907,León,Mexico
+1992,10225908,Zapopan,Mexico
+1992,10231390,Naucalpan de Juárez,Mexico
+1992,10231391,Carmen,Mexico
+1992,10231392,Distrito Federal,Mexico
+1992,10233432,Zhengzhou,China
+1992,10233433,Zhengzhou,China
+1992,10233434,Zhengzhou,China
+1992,10242197,Hingoli,India
+1992,10261095,City of Tshwane,South Africa
+1992,10278725,Delhi,India
+1992,10278726,Harris,United States
+1992,10280774,Mumbai,India
+1992,10282444,Distrito Federal,Mexico
+1992,10295280,Ngwathe,South Africa
+1992,10297768,Se,Brazil
+1992,10316239,Bangalore,India
+1992,10316240,Los Angeles,United States
+1992,10316241,Multnomah,United States
+1992,10316242,Washington,United States
+1992,10322959,Ninghe,China
+1992,10329376,Xiushan,China
+1992,10334872,Mumbai,India
+1992,10336037,Mumbai,India
+1992,10336226,Querétaro,Mexico
+1992,10336227,Querétaro,Mexico
+1992,10336228,Querétaro,Mexico
+1992,10336873,Mumbai,India
+1992,10336874,Mumbai,India
+1992,10338025,Zapopan,Mexico
+1992,10339948,São José dos Campos,Brazil
+1992,10339949,Trumbull,United States
+1992,10347269,City of Johannesburg,South Africa
+1992,10347510,Beijing,China
+1992,10350367,Naucalpan de Juárez,Mexico
+1992,10352490,Rustenburg,South Africa
+1992,10356794,Fernlemont,Belgium
+1992,10356795,Awans,Belgium
+1992,10356796,Talcahuano,Chile
+1992,10358379,City of Tshwane,South Africa
+1992,10379698,City of Cape Town,South Africa
+1992,10384934,Shanghai,China
+1992,10389704,Istanbul,Turkey
+1992,10407967,Nkonkobe,South Africa
+1992,10414219,Se,Brazil
+1992,10414237,Se,Brazil
+1992,10416005,Mumbai,India
+1992,10416006,Mumbai,India
+1992,10416007,London,Canada
+1992,10432150,Santiago,Chile
+1992,10437096,Nicolás Romero,Mexico
+1992,10437097,Hamilton,United States
+1992,10441963,Ajmer,India
+1992,10441964,Cook,United States
+1992,10445023,Ga-Segonyana,South Africa
+1992,10445192,Padova,Italy
+1992,10445193,Shanghai,China
+1992,10459239,City of Johannesburg,South Africa
+1992,10465001,City of Cape Town,South Africa
+1992,10466625,Pune,India
+1992,10466626,Pune,India
+1992,10466627,Pune,India
+1992,10466939,Cuernavaca,Mexico
+1992,10467275,Beijing,China
+1992,10467663,Campo Grande,Brazil
+1992,10469135,Cuernavaca,Mexico
+1992,10471820,Lanzhou,China
+1992,10472067,Tai'an,China
+1992,10472068,Tai'an,China
+1992,10472069,Tai'an,China
+1992,10472806,Itami,Japan
+1992,10472807,Anekal,India
+1992,10479031,Porto Alegre,Brazil
+1992,10488603,Lagos de Moreno,Mexico
+1992,10491437,Ensenada,Mexico
+1992,10491438,Ensenada,Mexico
+1992,10493651,Brotas,Brazil
+1992,10497047,Cambridge,India
+1992,10501403,Bangalore,India
+1992,10507580,Distrito Federal,Mexico
+1992,10507581,San Diego,United States
+1992,10509099,Alachua,United States
+1992,10509100,Alachua,United States
+1992,10516594,Monterrey,Mexico
+1992,10516595,Monterrey,Mexico
+1992,10521621,Monterrey,Mexico
+1992,10521622,Monterrey,Mexico
+1992,10524417,City of Johannesburg,South Africa
+1992,10524418,City of Johannesburg,South Africa
+1992,10547064,Distrito Federal,Mexico
+1992,10552060,Ninghe,China
+1992,10552061,Ninghe,China
+1992,10552062,Ninghe,China
+1992,10552063,Ninghe,China
+1992,10552064,Ninghe,China
+1992,10552065,Ninghe,China
+1992,10567012,Se,Brazil
+1992,10569011,Irapuato,Mexico
+1992,10572079,Guadalajara,Mexico
+1992,10573882,City of Tshwane,South Africa
+1992,10573883,City of Tshwane,South Africa
+1992,10574947,Nelson Mandela Bay,South Africa
+1992,10575850,Tijuana,Mexico
+1992,10578729,Nkonkobe,South Africa
+1992,10579715,City of Cape Town,South Africa
+1992,10583206,Se,Brazil
+1992,10583207,São José dos Campos,Brazil
+1992,10585926,Jinhua,China
+1992,10596430,Hofheim am Taunus,Germany
+1992,10610995,Ethekwini,South Africa
+1992,10612155,Shanghai,China
+1992,10612680,Bangalore,India
+1992,10612681,Middlesex,United States
+1992,10612682,Middlesex,United States
+1992,10617168,Bombay,India
+1992,10617169,Bombay,India
+1992,10619241,Jaipur,India
+1992,10632462,Bangalore,India
+1992,10632463,Bangalore,India
+1992,10632464,Morris,United States
+1992,10634118,City of Johannesburg,South Africa
+1992,10634119,City of Johannesburg,South Africa
+1992,10634120,City of Johannesburg,South Africa
+1992,10634939,Zibo,China
+1992,10639296,Kalvan,India
+1992,10639297,Hampshire,United States
+1992,10640559,Monterrey,Mexico
+1992,10641325,Bela Vista,Brazil
+1992,10644862,Vinukonda,India
+1992,10649038,Beijing,China
+1992,10649039,Beijing,China
+1992,10649040,Beijing,China
+1992,10653428,Chizhou,China
+1992,10655802,Nanjing,China
+1992,10660384,Beijing,China
+1992,10660385,Dallas,United States
+1992,10660386,Ellis,United States
+1992,10663173,Lucknow,India
+1992,10663174,Mumbai,India
+1992,10663176,Lucknow,India
+1992,10663275,Hengyang Shì,China
+1992,10663276,Westchester,United States
+1992,10664429,Monterrey,Mexico
+1992,10676322,Ankara,Turkey
+1992,10688445,Fushun,China
+1992,10688446,Fushun,China
+1992,10688447,Fushun,China
+1992,10688448,Fushun,China
+1992,10688449,Fushun,China
+1992,10690380,City of Cape Town,South Africa
+1992,10697131,Talcahuano,Chile
+1992,10697132,Talcahuano,Chile
+1992,10697133,City of Johannesburg,South Africa
+1992,10708802,Cadereyta Jiménez,Mexico
+1992,10708803,Monterrey,Mexico
+1992,10708804,Mexicali,Mexico
+1992,10711970,Primeira R.A,Brazil
+1992,10715028,Se,Brazil
+1992,10716542,Cuernavaca,Mexico
+1992,10719395,Ngwathe,South Africa
+1992,10724147,City of Tshwane,South Africa
+1992,10727575,Tai'an,China
+1992,10729053,San Luis Potosí,Mexico
+1992,10733683,Beijing,China
+1992,10733684,Mitaka,Japan
+1992,10733685,Machida,Japan
+1992,10733686,Mitaka,Japan
+1992,10734631,Campo Grande,Brazil
+1992,10734632,Campo Grande,Brazil
+1992,10734646,Monterrey,Mexico
+1992,10736015,Dongying,China
+1992,10736016,Dongying,China
+1992,10736017,Dongying,China
+1992,10736018,Dongying,China
+1992,10736019,Dongying,China
+1992,10736020,Dongying,China
+1992,10736021,Dongying,China
+1992,10738237,Mumbai,India
+1992,10738704,Guangzhou,China
+1992,10748732,Bernalillo,United States
+1992,10751614,City of Johannesburg,South Africa
+1992,10751892,Mumbai,India
+1992,10752975,Guaymas,Mexico
+1992,10753123,Distrito Federal,Mexico
+1992,10754138,Metepec,Mexico
+1992,10755765,City of Tshwane,South Africa
+1992,10755766,City of Tshwane,South Africa
+1992,10755767,Rustenburg,South Africa
+1992,10756065,Distrito Federal,Mexico
+1992,10756885,Beijing,China
+1992,10756886,Beijing,China
+1992,10756887,Beijing,China
+1992,10756888,Beijing,China
+1992,10758821,Turaiyur,India
+1992,10758822,Allegheny,United States
+1992,10758823,Allegheny,United States
+1992,12509406,Tianjin,China
+1992,12545670,Beijing,China
+1992,12559428,Römerberg,Germany
+1992,12595367,Wuppertal,Germany
+1992,12598162,Berlin,Germany
+1992,12615444,Heidelberg,Germany
+1992,13000597,Saúde,Brazil
+1992,13357474,Cuernavaca,Mexico
+1992,13405127,Berlin,Germany
+1992,13405129,Cuernavaca,Mexico
+1992,13430511,Weihai,China
+1992,13432120,Lugano,Switzerland
+1992,13432121,Se,Brazil
+1992,13432822,Campinas,Brazil
+1992,13436008,Tijuca,Brazil
+1992,13436009,Tijuca,Brazil
+1992,13450914,Cachoeirinha,Brazil
+1992,13450955,Cuernavaca,Mexico
+1992,13450956,Berlin,Germany
+1992,13452600,Alambari,Brazil
+1992,13452602,Nova Almeida,Brazil
+1992,13469310,Valentigney,France
+1992,14627925,Brisbane,Australia
+1992,14627926,Foshan,China
+1992,14627927,Foshan,China
+1992,14627928,Redland,Australia
+1992,15332608,Prince Albert,South Africa
+1992,15333012,Chongqing,China
+1992,15333013,Lindlar,Germany
+1992,15405465,Matriz,Brazil
+1992,15672686,Matriz,Brazil
+1992,15672691,Barao de Geraldo,Brazil
+1992,15672731,Joinville,Brazil
+1992,15672732,Joinville,Brazil
+1992,15678705,Penha,Brazil
+1992,15678706,Penha,Brazil
+1992,15678707,Penha,Brazil
+1992,15678708,Penha,Brazil
+1992,15678709,Vila Prudente,Brazil
+1992,15678711,Alto de Pinheiros,Brazil
+1992,15678712,Santana,Brazil
+1992,15678716,Centro-Sul,Brazil
+1992,15678717,Centro-Sul,Brazil
+1992,15678718,Barreiro,Brazil
+1992,15678719,Muldestausee,Germany
+1992,15678726,Itaúna,Brazil
+1992,15678730,Campo Belo,Brazil
+1992,15678732,Lagoa,Brazil
+1992,15678735,Lagoa,Brazil
+1992,15678739,Morumbi,Brazil
+1992,15678740,Itaim Bibi,Brazil
+1992,15678747,Joinville,Brazil
+1992,15678749,Florianopolis,Brazil
+1992,15678750,Florianopolis,Brazil
+1992,15678753,Joinville,Brazil
+1992,15678754,Joinville,Brazil
+1992,15678771,Planaltina,Brazil
+1992,15678777,Jaborandi,Brazil
+1992,15678779,Alto de Pinheiros,Brazil
+1992,15678781,Joinville,Brazil
+1992,15678782,Pirabeiraba,Brazil
+1992,15678783,Joinville,Brazil
+1992,15678784,Porto Alegre,Brazil
+1992,15678789,Joinville,Brazil
+1992,15678790,Joinville,Brazil
+1992,15678793,Jagarepagua,Brazil
+1992,15678801,Lagoa,Brazil
+1992,15678803,Washtenaw,United States
+1992,15678804,Liberdade,Brazil
+1992,15678805,Washtenaw,United States
+1992,15678807,Alto de Pinheiros,Brazil
+1992,15678813,Turmalina,Brazil
+1992,15678821,Barra do Turvo,Brazil
+1992,16159445,Kamen,Germany
+1992,16203389,Gurgaon,India
+1992,16398794,Beijing,China
+1992,16403136,Tianjin,China
+1992,16403139,Tianjin,China
+1992,16403157,Shenzhen,China
+1992,16413168,Beijing,China
+1992,16418751,Guangzhou,China
+1992,16418753,Guangzhou,China
+1992,16418754,Guangzhou,China
+1992,16425667,Tianjin,China
+1992,16433691,Hangzhou,China
+1992,16440523,Beijing,China
+1992,17954648,Dalian,China
+1992,17985982,Beijing,China
+1992,17992867,Shanghai,China
+1992,18018625,Shenyang,China
+1992,18025061,Beijing,China
+1992,18877309,Nanjing,China
+1992,23203854,Nova Almeida,Brazil
+1992,23443981,Döbeln,Germany
+1992,23451017,Puebla,Mexico
+1992,23451018,Lübeck,Germany
+1992,24365088,Masevaux,France
+1992,25617517,Mumbai,India
+1992,26391439,Herbrechtingen,Germany
+1992,26394802,Heidenheim an der Brenz,Germany
+1992,26437575,Liberdade,Brazil
+1992,26437867,Realengo,Brazil
+1992,26437868,Tijuca,Brazil
+1992,26437869,Botafogo,Brazil
+1992,26437878,Realengo,Brazil
+1992,26437879,Ilha do Governador,Brazil
+1992,26437880,Botafogo,Brazil
+1992,26437881,Lagoa,Brazil
+1992,27574209,Beijing,China
+1992,27574210,Châtenois-les-Forges,France
+1992,32844709,Ulsan,China
+1992,37642614,Distrito Federal,Mexico
+1992,37644639,Dane,United States
+1992,37644640,Rajahmundry,India
+1992,37644641,Milano,Italy
+1992,37644642,Milano,Italy
+1992,46948964,Tianjin,China
+1992,46954642,Beijing,China
+1992,46956906,Tianjin,China
+1992,46959421,Guangzhou,China
+1992,47003060,Mumbai,India
+1992,47122529,Aurangabad,India
+1992,49104284,São José dos Campos,Brazil
+1992,49115509,São José dos Campos,Brazil
+1992,49130798,Idstein,Germany
+1992,49152042,Kelkheim (Taunus),Germany
+1992,49469360,Tianjin,China
+1992,49543545,Kelkheim (Taunus),Germany
+1992,49802970,São José dos Campos,Brazil

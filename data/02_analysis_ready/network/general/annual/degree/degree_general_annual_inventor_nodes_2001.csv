@@ -1,0 +1,5065 @@
+year,person_id,city,country
+2001,0,Beijing,China
+2001,54,Köln,Germany
+2001,2793,Istanbul,Turkey
+2001,2794,Istanbul,Turkey
+2001,2795,Istanbul,Turkey
+2001,4459,Warren,United States
+2001,30134,Bangalore,India
+2001,30135,San Diego,United States
+2001,30136,San Diego,United States
+2001,34260,Newcastle upon Tyne,United Kingdom
+2001,34261,Newcastle upon Tyne,United Kingdom
+2001,34262,North Tyneside,United Kingdom
+2001,34263,Northumberland,United Kingdom
+2001,34264,Newcastle upon Tyne,United Kingdom
+2001,34265,South Tyneside,United Kingdom
+2001,34266,Antwerpen,Belgium
+2001,34267,Brussel,Belgium
+2001,34268,New York,United States
+2001,34269,Surrey Heath,United Kingdom
+2001,34270,Hamilton,United States
+2001,34271,Beijing,China
+2001,34272,Hamilton,United States
+2001,34273,Hamilton,United States
+2001,34274,Hamilton,United States
+2001,34275,Hamilton,United States
+2001,34276,Butler,United States
+2001,34277,Butler,United States
+2001,34278,Warren,United States
+2001,34279,Hamilton,United States
+2001,34280,Gateshead,United Kingdom
+2001,34281,Hamilton,United States
+2001,53931,Roma,Italy
+2001,53932,Bilaspur,India
+2001,53933,Genazzano,Italy
+2001,53934,Ciampino,Italy
+2001,53935,Roma,Italy
+2001,53936,Monterotondo,Italy
+2001,53937,Roma,Italy
+2001,53938,Santa Marinella,Italy
+2001,53939,Napoli,Italy
+2001,53940,Roma,Italy
+2001,86672,Beijing,China
+2001,86673,Beijing,China
+2001,86674,Beijing,China
+2001,86675,Beijing,China
+2001,116617,Brazoria,United States
+2001,116618,Hangzhou,China
+2001,123319,Jülich,Germany
+2001,125790,Salzkotten,Germany
+2001,126152,Jülich,Germany
+2001,136440,Wuhan,China
+2001,136441,Wuhan,China
+2001,136443,Wuhan,China
+2001,136444,Wuhan,China
+2001,136800,Milano,Italy
+2001,136801,Salto,Brazil
+2001,151342,Hartford,United States
+2001,156574,Vadodara,India
+2001,156575,Vadodara,India
+2001,156576,Vadodara,India
+2001,156577,Vadodara,India
+2001,156578,Vadodara,India
+2001,158572,San Luis Potosí,Mexico
+2001,158573,San Luis Potosí,Mexico
+2001,159395,Hyderabad,India
+2001,159396,Hyderabad,India
+2001,159397,Hyderabad,India
+2001,159398,Hyderabad,India
+2001,159399,Hyderabad,India
+2001,159400,Hyderabad,India
+2001,159401,Hyderabad,India
+2001,159410,Istanbul,Turkey
+2001,159411,Istanbul,Turkey
+2001,159649,Shanghai,China
+2001,159650,Shanghai,China
+2001,159651,Shanghai,China
+2001,159652,Shanghai,China
+2001,159653,Shanghai,China
+2001,159654,Shanghai,China
+2001,159655,Shanghai,China
+2001,159656,Shanghai,China
+2001,159657,Shanghai,China
+2001,159658,Shanghai,China
+2001,159659,Shanghai,China
+2001,159660,Shanghai,China
+2001,159661,Shanghai,China
+2001,159662,Shanghai,China
+2001,159663,Shanghai,China
+2001,159664,Shanghai,China
+2001,162127,Shenzhen,China
+2001,162128,Shenzhen,China
+2001,162543,Nanjing,China
+2001,162741,Itaim Bibi,Brazil
+2001,163145,Shenzhen,China
+2001,163373,Shanghai,China
+2001,163374,Shanghai,China
+2001,163375,Shanghai,China
+2001,163376,Chester,United States
+2001,163377,New Castle,United States
+2001,163378,Delaware,United States
+2001,163379,New Castle,United States
+2001,163380,Shanghai,China
+2001,163748,Beijing,China
+2001,163749,Beijing,China
+2001,163750,Beijing,China
+2001,163751,Beijing,China
+2001,163752,Beijing,China
+2001,164162,Helsingborg,Sweden
+2001,164163,Höganäs,Sweden
+2001,164164,Lejre,Denmark
+2001,164165,Campinas,Brazil
+2001,164348,Bangalore,India
+2001,164412,Shenzhen,China
+2001,165271,Petrópolis,Brazil
+2001,165476,Pazarcık,Turkey
+2001,198873,Santeny,France
+2001,219676,Santeny,France
+2001,219677,Consolação,Brazil
+2001,219678,Paris,France
+2001,221779,Itapira,Brazil
+2001,221780,Itapira,Brazil
+2001,221781,Itapira,Brazil
+2001,247912,Guangzhou,China
+2001,247913,Guangzhou,China
+2001,247914,Guangzhou,China
+2001,248067,Delhi,India
+2001,248068,Delhi,India
+2001,248069,Delhi,India
+2001,248070,Delhi,India
+2001,254565,Tampere,Finland
+2001,300808,Nicolás Romero,Mexico
+2001,300809,Nicolás Romero,Mexico
+2001,307625,Shenzhen,China
+2001,307626,Shenzhen,China
+2001,307627,Shenzhen,China
+2001,307628,Shenzhen,China
+2001,331261,Pleidelsheim,Germany
+2001,331264,Leonberg,Germany
+2001,331888,Hyderabad,India
+2001,331889,Hyderabad,India
+2001,331890,Hyderabad,India
+2001,335076,Shenzhen,China
+2001,335077,Shenzhen,China
+2001,335078,Shenzhen,China
+2001,335079,Shenzhen,China
+2001,335080,Shenzhen,China
+2001,335588,Beijing,China
+2001,336097,Beijing,China
+2001,361968,Naucalpan de Juárez,Mexico
+2001,361969,Marktoberdorf,Germany
+2001,382697,Zanè,Italy
+2001,399641,Petrópolis,Brazil
+2001,399642,Campo Grande,Brazil
+2001,399643,Petrópolis,Brazil
+2001,401140,Shenzhen,China
+2001,401380,Changsha,China
+2001,423913,Morumbi,Brazil
+2001,423914,Morumbi,Brazil
+2001,424228,Changsha,China
+2001,424346,Shenyang,China
+2001,424347,Shenyang,China
+2001,424348,Shenyang,China
+2001,424349,Shenyang,China
+2001,424350,Shenyang,China
+2001,483918,Beijing,China
+2001,483919,Beijing,China
+2001,485753,Palampur,India
+2001,485754,Palampur,India
+2001,485755,Palampur,India
+2001,488251,Qapqal Xibe,China
+2001,488323,Hamilton,United States
+2001,488324,Tecate,Mexico
+2001,488325,Beaufort,United States
+2001,491971,Chongqing,China
+2001,491972,Chongqing,China
+2001,491973,Chongqing,China
+2001,491998,Distrito Federal,Mexico
+2001,491999,Distrito Federal,Mexico
+2001,492000,Distrito Federal,Mexico
+2001,492889,Xi'an,China
+2001,492890,Xi'an,China
+2001,492891,Xi'an,China
+2001,492892,Xi'an,China
+2001,492893,Xi'an,China
+2001,492894,Xi'an,China
+2001,493197,Brazilia,Brazil
+2001,493198,Taguatinga,Brazil
+2001,494132,Shenzhen,China
+2001,595478,New Haven,United States
+2001,596640,Istanbul,Turkey
+2001,596641,Istanbul,Turkey
+2001,596964,Neyyattinkara,India
+2001,596965,Neyyattinkara,India
+2001,599355,Gurgaon,India
+2001,599356,Gurgaon,India
+2001,599357,Lucknow,India
+2001,599358,Kunda,India
+2001,599863,Shenyang,China
+2001,599864,Shenyang,China
+2001,599865,Shenyang,China
+2001,599866,Shenyang,China
+2001,599867,Shenyang,China
+2001,599868,Shenyang,China
+2001,599869,Shenyang,China
+2001,600353,Stellenbosch,South Africa
+2001,613941,Tippecanoe,United States
+2001,613943,Johnson,United States
+2001,615165,Mainz,Germany
+2001,615166,Mainz,Germany
+2001,615167,Saint-Maur-des-Fossés,France
+2001,615168,Pune,India
+2001,635240,Xi'an,China
+2001,635241,Xi'an,China
+2001,660783,Guigang,China
+2001,661047,Joinville,Brazil
+2001,663907,Xinhuang Dong Dongzu,China
+2001,687101,San Diego,United States
+2001,689755,Mysore,India
+2001,689756,Mysore,India
+2001,689757,Mysore,India
+2001,689758,Mysore,India
+2001,689759,Mysore,India
+2001,689760,Mysore,India
+2001,689761,Mysore,India
+2001,689762,Palampur,India
+2001,689763,Palampur,India
+2001,689941,Hyderabad,India
+2001,689942,Hyderabad,India
+2001,689943,Hyderabad,India
+2001,689944,Hyderabad,India
+2001,689945,Hyderabad,India
+2001,689946,Hyderabad,India
+2001,689947,Hyderabad,India
+2001,689948,Hyderabad,India
+2001,692233,Shenzhen,China
+2001,692234,Shenzhen,China
+2001,692235,Shenzhen,China
+2001,692236,Shenzhen,China
+2001,692692,Joinville,Brazil
+2001,692693,Pirabeiraba,Brazil
+2001,692694,Joinville,Brazil
+2001,692695,Joinville,Brazil
+2001,692761,Fort Bend,United States
+2001,692762,Harris,United States
+2001,692763,Shanghai,China
+2001,712903,Shenzhen,China
+2001,712904,Shenzhen,China
+2001,712905,Shenzhen,China
+2001,724164,Perdizes,Brazil
+2001,724907,Dingxi,China
+2001,737373,Shanghai,China
+2001,737374,Shanghai,China
+2001,737375,Shanghai,China
+2001,737376,Shanghai,China
+2001,737377,Shanghai,China
+2001,737378,Shanghai,China
+2001,791372,Jülich,Germany
+2001,825400,Filderstadt,Germany
+2001,841431,City of Johannesburg,South Africa
+2001,854284,Pune,India
+2001,854285,Pune,India
+2001,854287,Pune,India
+2001,867516,Hausen,Switzerland
+2001,867913,Birmenstorf,Switzerland
+2001,870635,Floreffe,Belgium
+2001,957087,Shanghai,China
+2001,974141,San Diego,United States
+2001,974844,Hartford,United States
+2001,976554,Stockholm,Sweden
+2001,976556,Uppsala,Sweden
+2001,998435,Shanghai,China
+2001,998436,Udligenswil,Switzerland
+2001,1000392,Pune,India
+2001,1000393,Pune,India
+2001,1000394,Pune,India
+2001,1000395,Pune,India
+2001,1000396,Pune,India
+2001,1003863,Fuyang,China
+2001,1003864,Fuyang,China
+2001,1003945,Istanbul,Turkey
+2001,1007482,Münster,Germany
+2001,1007483,Piracicaba,Brazil
+2001,1009642,Campinas,Brazil
+2001,1009643,Jundiaí,Brazil
+2001,1009644,Jundiaí,Brazil
+2001,1012168,Dongtai,China
+2001,1012416,Chaohu,China
+2001,1012417,Chaohu,China
+2001,1015736,Monterrey,Mexico
+2001,1015737,Monterrey,Mexico
+2001,1015738,San Pedro Garza García,Mexico
+2001,1015739,Anáhuac,Mexico
+2001,1015740,Monterrey,Mexico
+2001,1016758,Tampere,Finland
+2001,1017661,Shanghai,China
+2001,1018690,Nanjing,China
+2001,1019902,Beijing,China
+2001,1019903,Tampere,Finland
+2001,1022039,Distrito Federal,Mexico
+2001,1023741,Jardim Paulista,Brazil
+2001,1023742,Santos,Brazil
+2001,1027253,Yangbi Yi,China
+2001,1028640,Jülich,Germany
+2001,1028641,Cotia,Brazil
+2001,1028642,Wageningen,Netherlands
+2001,1028643,Wageningen,Netherlands
+2001,1028644,Nijmegen,Netherlands
+2001,1028645,Nijmegen,Netherlands
+2001,1028914,Pune,India
+2001,1034994,Bangalore,India
+2001,1034995,München,Germany
+2001,1034996,Bangalore,India
+2001,1035024,Affalterbach,Germany
+2001,1035025,Coimbatore,India
+2001,1035026,Eberdingen,Germany
+2001,1039770,Huai'an,China
+2001,1043858,La Hulpe,Belgium
+2001,1043859,Mumbai,India
+2001,1043860,Merchtem,Belgium
+2001,1043861,Kontich,Belgium
+2001,1044223,Hyderabad,India
+2001,1044224,Hyderabad,India
+2001,1044225,Hyderabad,India
+2001,1044226,Hyderabad,India
+2001,1044227,Hyderabad,India
+2001,1045790,Dholka,India
+2001,1051038,Istanbul,Turkey
+2001,1055728,Torbalı,Turkey
+2001,1055729,Torbalı,Turkey
+2001,1055730,Torbalı,Turkey
+2001,1055837,Puerto Montt,Chile
+2001,1055838,Santiago,Chile
+2001,1055839,Paris,France
+2001,1056678,Hyderabad,India
+2001,1056680,Hyderabad,India
+2001,1057137,Shanghai,China
+2001,1057138,Shanghai,China
+2001,1057139,Shanghai,China
+2001,1057140,Shanghai,China
+2001,1057141,Harbin,China
+2001,1057248,Beijing,China
+2001,1057249,Beijing,China
+2001,1057250,Beijing,China
+2001,1057251,Beijing,China
+2001,1058020,Lucknow,India
+2001,1058021,Lucknow,India
+2001,1058022,Lucknow,India
+2001,1058023,Lucknow,India
+2001,1058024,Lucknow,India
+2001,1058025,Lucknow,India
+2001,1058026,Lucknow,India
+2001,1058027,Lucknow,India
+2001,1058028,Lucknow,India
+2001,1058029,Lucknow,India
+2001,1058030,Lucknow,India
+2001,1058031,Lucknow,India
+2001,1058032,Lucknow,India
+2001,1058033,Lucknow,India
+2001,1058600,Jiujiang,China
+2001,1058734,Nanjing,China
+2001,1059147,Metsimaholo,South Africa
+2001,1059148,Emfuleni,South Africa
+2001,1059149,Metsimaholo,South Africa
+2001,1059212,Pune,India
+2001,1059213,Pune,India
+2001,1059214,Pune,India
+2001,1059215,Pune,India
+2001,1059216,Pune,India
+2001,1059217,Pune,India
+2001,1059228,Pune,India
+2001,1059229,Pune,India
+2001,1060574,Bombay,India
+2001,1061176,Pune,India
+2001,1061177,Pune,India
+2001,1061178,Pune,India
+2001,1061179,Pune,India
+2001,1061180,Pune,India
+2001,1061181,Pune,India
+2001,1061182,Pune,India
+2001,1061183,Pune,India
+2001,1063314,Chandigarh,India
+2001,1063315,Chandigarh,India
+2001,1063316,Chandigarh,India
+2001,1063494,Lucknow,India
+2001,1063495,Lucknow,India
+2001,1063496,Lucknow,India
+2001,1063505,Delhi,India
+2001,1063506,Delhi,India
+2001,1063507,Delhi,India
+2001,1063508,Delhi,India
+2001,1065521,Lhasa,China
+2001,1065682,Cona,China
+2001,1067397,Ekurhuleni,South Africa
+2001,1067680,City of Johannesburg,South Africa
+2001,1067681,City of Johannesburg,South Africa
+2001,1067682,City of Johannesburg,South Africa
+2001,1067998,Mumbai,India
+2001,1067999,Mumbai,India
+2001,1068000,Kalyan,India
+2001,1068001,Bombay,India
+2001,1068002,Kalyan,India
+2001,1068487,Pune,India
+2001,1068488,Pune,India
+2001,1068489,Pune,India
+2001,1068490,Pune,India
+2001,1068491,Pune,India
+2001,1068492,Pune,India
+2001,1069217,Huai'an,China
+2001,1070312,Tokyo,Japan
+2001,1070313,Beijing,China
+2001,1070314,Tokyo,Japan
+2001,1070348,Qiannan Buyei and Miao,China
+2001,1072397,Beijing,China
+2001,1072398,Beijing,China
+2001,1073151,Mohanlalganj,India
+2001,1073152,Mohanlalganj,India
+2001,1073153,Mohanlalganj,India
+2001,1074703,Hyderabad,India
+2001,1074704,Hyderabad,India
+2001,1074705,Hyderabad,India
+2001,1074706,Hyderabad,India
+2001,1074707,Hyderabad,India
+2001,1074708,Hyderabad,India
+2001,1074709,Hyderabad,India
+2001,1075501,Huai'an,China
+2001,1075502,Dongtai,China
+2001,1075880,Hyderabad,India
+2001,1075881,Hyderabad,India
+2001,1075882,Hyderabad,India
+2001,1075883,Hyderabad,India
+2001,1075884,Hyderabad,India
+2001,1076400,City of Johannesburg,South Africa
+2001,1076401,Ekurhuleni,South Africa
+2001,1077373,Shigatse,China
+2001,1078014,Tianjin,China
+2001,1078015,Tianjin,China
+2001,1078016,Tianjin,China
+2001,1078017,Tianjin,China
+2001,1078018,Tianjin,China
+2001,1078019,Tianjin,China
+2001,1078020,Tianjin,China
+2001,1078021,Tianjin,China
+2001,1078726,Guangzhou,China
+2001,1078727,Guangzhou,China
+2001,1080304,Guangzhou,China
+2001,1081587,Lhasa,China
+2001,1084176,Ōme,Japan
+2001,1084177,Ōme,Japan
+2001,1084178,Piracicaba,Brazil
+2001,1084179,Yolo,United States
+2001,1084180,Viçosa,Brazil
+2001,1084181,Piracicaba,Brazil
+2001,1084182,Araraquara,Brazil
+2001,1085825,Ekurhuleni,South Africa
+2001,1085826,Ekurhuleni,South Africa
+2001,1086083,Tampere,Finland
+2001,1086084,Samsun Merkezi Merkezi,Turkey
+2001,1086085,Tampere,Finland
+2001,1086647,Baden,Switzerland
+2001,1086648,Tianjin,China
+2001,1086649,Würenlingen,Switzerland
+2001,1087030,Baden,Switzerland
+2001,1087031,Mumbai,India
+2001,1089715,Keerbergen,Belgium
+2001,1089728,Harbin,China
+2001,1089729,Harbin,China
+2001,1089824,Namur,Belgium
+2001,1089825,Bangalore,India
+2001,1089826,Ottignies-Louvain-la-Neuve,Belgium
+2001,1089853,Monsenhor Horta,Brazil
+2001,1090973,Mile,China
+2001,1102534,Bhavnagar,India
+2001,1102535,Bhavnagar,India
+2001,1102536,Bhavnagar,India
+2001,1103065,Montgomery,United States
+2001,1106317,Beijing,China
+2001,1108853,Neyyattinkara,India
+2001,1108854,Neyyattinkara,India
+2001,1108855,Neyyattinkara,India
+2001,1108856,Neyyattinkara,India
+2001,1108857,Trivandrum,India
+2001,1108858,Trivandrum,India
+2001,1108859,Trivandrum,India
+2001,1108860,Kozhikode,India
+2001,1108866,Hyderabad,India
+2001,1108867,Hyderabad,India
+2001,1108868,Hyderabad,India
+2001,1108869,Ku-ring-gai,Australia
+2001,1108870,Sagar,India
+2001,1108871,Hyderabad,India
+2001,1110072,São Carlos,Brazil
+2001,1110073,São Carlos,Brazil
+2001,1110074,São Carlos,Brazil
+2001,1110097,Matriz,Brazil
+2001,1112418,Saint-Quentin,France
+2001,1112424,Bangalore,India
+2001,1112425,Bangalore,India
+2001,1112426,Bangalore,India
+2001,1112427,Bangalore,India
+2001,1114269,Fairfield,United States
+2001,1125257,Chandigarh,India
+2001,1125258,Chandigarh,India
+2001,1125259,Chandigarh,India
+2001,1125260,Chandigarh,India
+2001,1125264,Panaji,India
+2001,1125265,Panaji,India
+2001,1127710,Hyderabad,India
+2001,1127711,Hyderabad,India
+2001,1130306,Dhanbad,India
+2001,1130307,Dhanbad,India
+2001,1130308,Dhanbad,India
+2001,1130309,Dhanbad,India
+2001,1130310,Dhanbad,India
+2001,1130311,Dhanbad,India
+2001,1130312,Dhanbad,India
+2001,1130313,Hyderabad,India
+2001,1130314,Hyderabad,India
+2001,1130315,Hyderabad,India
+2001,1130316,Hyderabad,India
+2001,1130320,Mysore,India
+2001,1130321,Mysore,India
+2001,1130322,Mysore,India
+2001,1130327,Neyyattinkara,India
+2001,1130328,Neyyattinkara,India
+2001,1135603,Kolkata,India
+2001,1135604,Ramanagaram,India
+2001,1137831,Mysore,India
+2001,1137832,Mysore,India
+2001,1137833,Mysore,India
+2001,1137834,Mysore,India
+2001,1137835,Mysore,India
+2001,1137837,Delhi,India
+2001,1147922,Beijing,China
+2001,1155861,Goharganj,India
+2001,1155862,Goharganj,India
+2001,1155863,Raisen,India
+2001,1155864,Goharganj,India
+2001,1155865,Mumbai,India
+2001,1162081,Kottarakara,India
+2001,1164253,Beijing,China
+2001,1165052,Espoo,Finland
+2001,1168276,Xi'an,China
+2001,1177567,Vadodara,India
+2001,1177568,Vadodara,India
+2001,1177569,Vadodara,India
+2001,1177570,Vadodara,India
+2001,1177610,Mysore,India
+2001,1177611,Mysore,India
+2001,1177612,Mysore,India
+2001,1177614,Haora,India
+2001,1177615,Haora,India
+2001,1177617,Haora,India
+2001,1177619,Haora,India
+2001,1177620,Haora,India
+2001,1177621,Haora,India
+2001,1177623,Tel Aviv,Israel
+2001,1180991,Beijing,China
+2001,1181695,Trivandrum,India
+2001,1181697,Bhavnagar,India
+2001,1181698,Bhavnagar,India
+2001,1181699,Bhavnagar,India
+2001,1181700,Bhavnagar,India
+2001,1181701,Bhavnagar,India
+2001,1181702,Bhavnagar,India
+2001,1181703,Bhavnagar,India
+2001,1181704,Bharuch,India
+2001,1181705,Bharuch,India
+2001,1182934,Ludhiana,India
+2001,1182935,Ludhiana,India
+2001,1185550,Beijing,China
+2001,1185551,Beijing,China
+2001,1185552,Beijing,China
+2001,1193013,Distrito Federal,Mexico
+2001,1201564,Vadodara,India
+2001,1214245,Maresias,Brazil
+2001,1218994,Santana de Parnaíba,Brazil
+2001,1218995,Barueri,Brazil
+2001,1226851,Yingtan,China
+2001,1228143,Jandira,Brazil
+2001,1228144,Barra da Tijuca,Brazil
+2001,1228145,Botafogo,Brazil
+2001,1241675,Acapulco de Juárez,Mexico
+2001,1241676,El Paso,United States
+2001,1241677,El Paso,United States
+2001,1243613,Istanbul,Turkey
+2001,1243621,Istanbul,Turkey
+2001,1243645,Santa Catarina,Mexico
+2001,1243646,Santa Catarina,Mexico
+2001,1245619,Juárez,Mexico
+2001,1245620,El Paso,United States
+2001,1248254,Bangalore,India
+2001,1248255,Bangalore,India
+2001,1250766,Ra 08,Brazil
+2001,1250767,Porto,Brazil
+2001,1250991,Golmud,China
+2001,1251489,Shanghai,China
+2001,1256246,São José dos Campos,Brazil
+2001,1256247,São João d'Aliança,Brazil
+2001,1256248,São José dos Campos,Brazil
+2001,1256619,Lagoa,Brazil
+2001,1258301,São José dos Campos,Brazil
+2001,1258302,São José dos Campos,Brazil
+2001,1258303,Guararema,Brazil
+2001,1258304,Jacareí,Brazil
+2001,1259580,Bangalore,India
+2001,1259582,Bangalore,India
+2001,1261633,Beijing,China
+2001,1261634,Beijing,China
+2001,1261635,Beijing,China
+2001,1261636,Beijing,China
+2001,1273432,Monterrey,Mexico
+2001,1273433,San Pedro Garza García,Mexico
+2001,1273435,Monterrey,Mexico
+2001,1286752,Şehitkamil,Turkey
+2001,1286753,Şehitkamil,Turkey
+2001,1286754,Şehitkamil,Turkey
+2001,1291637,Copacabana,Brazil
+2001,1291638,Imbarie,Brazil
+2001,1292327,Jagarepagua,Brazil
+2001,1292328,Petrópolis,Brazil
+2001,1298471,Delhi,India
+2001,1304288,Saltillo,Mexico
+2001,1304289,Saltillo,Mexico
+2001,1309416,Bombay,India
+2001,1309417,Mumbai,India
+2001,1309418,Bombay,India
+2001,1311449,San Diego,United States
+2001,1311450,Tampere,Finland
+2001,1311451,Espoo,Finland
+2001,1311452,Beijing,China
+2001,1311453,Helsinki,Finland
+2001,1315342,Gurgaon,India
+2001,1315343,Chandigarh,India
+2001,1315344,Delhi,India
+2001,1315345,Gurgaon,India
+2001,1315374,Şehitkamil,Turkey
+2001,1316563,Ribeirao Preto,Brazil
+2001,1317740,Stockholm,Sweden
+2001,1317741,Stockholm,Sweden
+2001,1317744,Huddinge,Sweden
+2001,1317745,Stockholm,Sweden
+2001,1317746,Stockholm,Sweden
+2001,1323494,Beijing,China
+2001,1323495,Beijing,China
+2001,1323496,Beijing,China
+2001,1323497,Beijing,China
+2001,1323498,Beijing,China
+2001,1323499,Beijing,China
+2001,1323500,Beijing,China
+2001,1324762,Gurgaon,India
+2001,1324763,Gurgaon,India
+2001,1324764,Delhi,India
+2001,1328396,Beihai,China
+2001,1329519,Beijing,China
+2001,1329520,Beijing,China
+2001,1329521,Beijing,China
+2001,1329522,Beijing,China
+2001,1329523,Beijing,China
+2001,1329524,Beijing,China
+2001,1329525,Beijing,China
+2001,1329526,Beijing,China
+2001,1329527,Beijing,China
+2001,1337097,Travis,United States
+2001,1337098,Chengdu Shì,China
+2001,1338975,Beijing,China
+2001,1338976,Beijing,China
+2001,1338977,Beijing,China
+2001,1338978,Beijing,China
+2001,1342059,Barra da Tijuca,Brazil
+2001,1348009,Distrito Federal,Mexico
+2001,1352759,Ankara,Turkey
+2001,1352760,Ankara,Turkey
+2001,1352761,Ankara,Turkey
+2001,1352762,Ankara,Turkey
+2001,1352763,Ankara,Turkey
+2001,1352764,Ankara,Turkey
+2001,1353751,Ankara,Turkey
+2001,1353752,Ankara,Turkey
+2001,1360110,Beijing,China
+2001,1360111,Beijing,China
+2001,1459633,Wien,Austria
+2001,1485263,Grottaferrata,Italy
+2001,1749030,New Haven,United States
+2001,1749031,New Haven,United States
+2001,1749032,Mumbai,India
+2001,1749033,New Haven,United States
+2001,1749034,Tolland,United States
+2001,1749035,New Haven,United States
+2001,1967795,East Riding of Yorkshire,United Kingdom
+2001,1967796,Powys,United Kingdom
+2001,2161218,Montgomery,United States
+2001,2161220,Fairfax,United States
+2001,2161222,Montgomery,United States
+2001,2161223,Fairfax,United States
+2001,2167715,Bangalore,India
+2001,2167716,San Diego,United States
+2001,2167717,San Diego,United States
+2001,2203230,Kazan,Turkey
+2001,2203231,Samsun Merkezi Merkezi,Turkey
+2001,4610291,Fairfax,United States
+2001,4754893,Montgomery,United States
+2001,4754894,Shanghai,China
+2001,4754895,Shanghai,China
+2001,5209901,Xiamen,China
+2001,5217719,Bangalore,India
+2001,5218203,Beijing,China
+2001,5219536,Delhi,India
+2001,5225644,Beijing,China
+2001,5225647,Beijing,China
+2001,5225654,Beijing,China
+2001,5226276,Beijing,China
+2001,5226299,Beijing,China
+2001,5226302,Beijing,China
+2001,5227419,Travis,United States
+2001,5228643,King,United States
+2001,5228644,King,United States
+2001,5230649,Dallas,United States
+2001,5231481,Suita,Japan
+2001,5231510,Beijing,China
+2001,5232171,Dallas,United States
+2001,5232228,Dupage,United States
+2001,5236088,Westchester,United States
+2001,5237891,King,United States
+2001,5237894,Beijing,China
+2001,5238388,Tervuren,Belgium
+2001,5239691,Ankang,China
+2001,5239692,Ankang,China
+2001,5242525,Tampere,Finland
+2001,5244801,Middlesex,United States
+2001,5244802,Jackson,United States
+2001,5244815,Waukesha,United States
+2001,5245256,Beijing,China
+2001,5245257,Brussel,Belgium
+2001,5245258,Brussel,Belgium
+2001,5245259,Grimbergen,Belgium
+2001,5245260,Butler,United States
+2001,5245261,Warren,United States
+2001,5245262,Hamilton,United States
+2001,5245263,Brussel,Belgium
+2001,5245264,Izegem,Belgium
+2001,5245265,Gent,Belgium
+2001,5245266,Aalst,Belgium
+2001,5245267,Wortegem-Petegem,Belgium
+2001,5245268,Hamilton,United States
+2001,5245269,Hamilton,United States
+2001,5251716,Delhi,India
+2001,5251717,Delhi,India
+2001,5251718,Delhi,India
+2001,5251721,Delhi,India
+2001,5251722,Delhi,India
+2001,5252652,Ankang,China
+2001,5252809,Ankang,China
+2001,5254401,Collin,United States
+2001,5257852,Santa Clara,United States
+2001,5263886,Ankang,China
+2001,5263898,Ankang,China
+2001,5263899,Ankang,China
+2001,5265174,Litchfield,United States
+2001,5266945,Gwinnett,United States
+2001,5267491,Ventura,United States
+2001,5267492,Monterey,United States
+2001,5267493,New Haven,United States
+2001,5267697,Bhavnagar,India
+2001,5267698,Bhavnagar,India
+2001,5267699,Bhavnagar,India
+2001,5267700,Bhavnagar,India
+2001,5267701,Bhavnagar,India
+2001,5267702,Bhavnagar,India
+2001,5267703,Bhavnagar,India
+2001,5267704,Bhavnagar,India
+2001,5267705,Bhavnagar,India
+2001,5267706,Bhavnagar,India
+2001,5267707,Bhavnagar,India
+2001,5267883,Beijing,China
+2001,5270093,Richmond,United States
+2001,5270094,Forest,United States
+2001,5270095,Delhi,India
+2001,5270096,Henrico,United States
+2001,5270097,Richmond,United States
+2001,5270098,Richmond,United States
+2001,5270099,Chesterfield,United States
+2001,5271385,Dongguan,China
+2001,5271548,Sarasota,United States
+2001,5271549,Beijing,China
+2001,5273972,San Mateo,United States
+2001,5274746,Beijing,China
+2001,5275157,Santa Clara,United States
+2001,5276415,Los Angeles,United States
+2001,5279662,Changchun,China
+2001,5284753,Fayette,United States
+2001,5285817,Hangzhou,China
+2001,5285858,Passo Fundo,Brazil
+2001,5286211,Seoul,South Korea
+2001,5287071,Wood,United States
+2001,5287455,Tampico,Mexico
+2001,5287456,Toluca,Mexico
+2001,5287457,Atizapán de Zaragoza,Mexico
+2001,5289350,Bangalore,India
+2001,5289351,Bangalore,India
+2001,5290413,Leon,United States
+2001,5295112,Nkonkobe,South Africa
+2001,5295852,Wilhering,Austria
+2001,5295969,Ankang,China
+2001,5297216,King,United States
+2001,5298915,Fort Bend,United States
+2001,5300787,Bangalore,India
+2001,5302241,Hangzhou,China
+2001,5302333,San Carlos,Mexico
+2001,5302334,Distrito Federal,Mexico
+2001,5302573,Turaiyur,India
+2001,5302574,Turaiyur,India
+2001,5302575,Turaiyur,India
+2001,5302576,Turaiyur,India
+2001,5305081,Ramsey,United States
+2001,5307114,Hartford,United States
+2001,5308117,Ankang,China
+2001,5309758,Craighead,United States
+2001,5309759,Craighead,United States
+2001,5309760,Uberlândia,Brazil
+2001,5310125,Beijing,China
+2001,5310126,Orange,United States
+2001,5310127,Mercer,United States
+2001,5310128,Beijing,China
+2001,5310129,Beijing,China
+2001,5313401,Aguascalientes,Mexico
+2001,5313402,Aguascalientes,Mexico
+2001,5313403,Aguascalientes,Mexico
+2001,5313404,Aguascalientes,Mexico
+2001,5313405,Rincón de Romos,Mexico
+2001,5313406,Aguascalientes,Mexico
+2001,5313407,Aguascalientes,Mexico
+2001,5313408,Aguascalientes,Mexico
+2001,5315003,Shenzhen,China
+2001,5315004,Shenzhen,China
+2001,5316476,Outagamie,United States
+2001,5316478,Winnebago,United States
+2001,5319546,Macomb,United States
+2001,5320557,Lake,United States
+2001,5320558,Cook,United States
+2001,5320559,Cook,United States
+2001,5320560,Shanghai,China
+2001,5324409,Outagamie,United States
+2001,5324410,Outagamie,United States
+2001,5325171,Beijing,China
+2001,5325172,Beijing,China
+2001,5325173,Montgomery,United States
+2001,5325368,Wuzhong,China
+2001,5326112,Ghaziabad,India
+2001,5326380,Chengalpattu,India
+2001,5326381,Perambur Purasavakam,India
+2001,5328389,Bangalore,India
+2001,5328390,Bangalore,India
+2001,5328391,Bangalore,India
+2001,5329475,Wetzel,United States
+2001,5329476,Peoria,United States
+2001,5329477,Pune,India
+2001,5329479,Maricopa,United States
+2001,5329480,Broward,United States
+2001,5329481,Palm Beach,United States
+2001,5329482,Broward,United States
+2001,5329483,Maricopa,United States
+2001,5329484,King,United States
+2001,5329486,King,United States
+2001,5329552,King,United States
+2001,5329553,King,United States
+2001,5329865,Middlesex,United States
+2001,5330254,Bangalore,India
+2001,5339127,Lucknow,India
+2001,5339128,Lucknow,India
+2001,5342000,Saint Louis,United States
+2001,5345532,Orange,United States
+2001,5345726,Seoul,South Korea
+2001,5345986,Guarulhos,Brazil
+2001,5347031,Rosales,Mexico
+2001,5347032,El Paso,United States
+2001,5347033,Waukesha,United States
+2001,5350355,Rio Bananal,Brazil
+2001,5350356,Rio Bananal,Brazil
+2001,5352613,Beijing,China
+2001,5352614,Beijing,China
+2001,5352615,Outagamie,United States
+2001,5352616,Outagamie,United States
+2001,5352617,Outagamie,United States
+2001,5352972,Pima,United States
+2001,5353050,Alameda,United States
+2001,5353051,Alameda,United States
+2001,5353052,Ba,China
+2001,5353053,Hangzhou,China
+2001,5353647,Ankang,China
+2001,5355077,King,United States
+2001,5356022,Essex,United States
+2001,5356023,Maricopa,United States
+2001,5356024,Shanghai,China
+2001,5357015,Cook,United States
+2001,5357017,Lake,United States
+2001,5357080,Ankang,China
+2001,5358861,Hangzhou,China
+2001,5358988,Beijing,China
+2001,5360550,Shanghai,China
+2001,5360551,Beijing,China
+2001,5360552,Beijing,China
+2001,5365080,Shenzhen,China
+2001,5370296,Hyderabad,India
+2001,5370297,Hyderabad,India
+2001,5370298,Hyderabad,India
+2001,5370299,Hyderabad,India
+2001,5370300,Hyderabad,India
+2001,5370301,Hyderabad,India
+2001,5372602,Juárez,Mexico
+2001,5372603,El Paso,United States
+2001,5372606,Cuyahoga,United States
+2001,5372960,Rosales,Mexico
+2001,5372961,Rosales,Mexico
+2001,5372962,El Paso,United States
+2001,5372963,El Paso,United States
+2001,5374654,Middlesex,United States
+2001,5375102,Alameda,United States
+2001,5375159,Morris,United States
+2001,5375828,Hyderabad,India
+2001,5375829,Hyderabad,India
+2001,5375832,Hyderabad,India
+2001,5375833,Hyderabad,India
+2001,5376052,Hinds,United States
+2001,5376060,Fairfield,United States
+2001,5376061,Fairfield,United States
+2001,5376062,Fairfield,United States
+2001,5376063,Beijing,China
+2001,5376064,South Cambridgeshire,United Kingdom
+2001,5376065,Upson,United States
+2001,5376455,Nye,United States
+2001,5376456,Harris,United States
+2001,5376457,Galveston,United States
+2001,5376458,Centro,Brazil
+2001,5376459,Harris,United States
+2001,5376460,Fort Bend,United States
+2001,5376461,Harris,United States
+2001,5376462,Harris,United States
+2001,5378523,Ankang,China
+2001,5378616,Ankang,China
+2001,5381521,Santiago,Chile
+2001,5382329,Montgomery,United States
+2001,5383812,Vancouver,Canada
+2001,5386000,King,United States
+2001,5386001,Centro,Brazil
+2001,5386002,King,United States
+2001,5386003,King,United States
+2001,5386004,King,United States
+2001,5386071,King,United States
+2001,5386072,King,United States
+2001,5386073,King,United States
+2001,5386074,King,United States
+2001,5386075,Middlesex,United States
+2001,5386076,King,United States
+2001,5386077,King,United States
+2001,5386078,King,United States
+2001,5386079,Vilniaus,Lithuania
+2001,5386689,Delhi,India
+2001,5386690,Kharar,India
+2001,5387053,City of Cape Town,South Africa
+2001,5387404,Mysore,India
+2001,5387405,Mysore,India
+2001,5387406,Mysore,India
+2001,5390146,Dutchess,United States
+2001,5390717,Forest,United States
+2001,5390718,Richmond,United States
+2001,5390719,Richmond,United States
+2001,5390720,Richmond,United States
+2001,5390721,Chesterfield,United States
+2001,5390722,Henrico,United States
+2001,5391999,Bangalore,India
+2001,5393615,Orange,United States
+2001,5396820,Delhi,India
+2001,5396822,Delhi,India
+2001,5397102,Bangalore,India
+2001,5397587,Travis,United States
+2001,5397588,Bangalore,India
+2001,5398211,Los Angeles,United States
+2001,5398212,Los Angeles,United States
+2001,5401281,Bangalore,India
+2001,5402853,Coimbatore,India
+2001,5404121,Beijing,China
+2001,5404149,Rosales,Mexico
+2001,5406283,Macomb,United States
+2001,5407876,Delhi,India
+2001,5407877,Delhi,India
+2001,5407878,Alachua,United States
+2001,5410668,Suzhou,China
+2001,5411159,Mumbai,India
+2001,5411162,Harford,United States
+2001,5412281,Santa Clara,United States
+2001,5412282,Brazilia,Brazil
+2001,5412283,Santa Clara,United States
+2001,5412635,San Mateo,United States
+2001,5415875,Washington,United States
+2001,5416912,Ankang,China
+2001,5419040,Nkonkobe,South Africa
+2001,5419041,Essex,Canada
+2001,5419393,Delhi,India
+2001,5419770,Los Angeles,United States
+2001,5419789,Burnaby,Canada
+2001,5419790,Beijing,China
+2001,5419791,Beijing,China
+2001,5420376,King,United States
+2001,5420377,King,United States
+2001,5420378,King,United States
+2001,5420379,Bangalore,India
+2001,5420380,Delhi,India
+2001,5421455,Alachua,United States
+2001,5421504,Anyang,China
+2001,5422077,Durg,India
+2001,5422078,Mumbai,India
+2001,5423031,Beijing,China
+2001,5423032,Beijing,China
+2001,5423033,Beijing,China
+2001,5428554,Monroe,United States
+2001,5430190,Chatham-Kent,Canada
+2001,5437664,Tsuchiura,Japan
+2001,5439580,Saratoga,United States
+2001,5447559,Larimer,United States
+2001,5447823,Chengalpattu,India
+2001,5447824,Bangalore,India
+2001,5447915,Se,Brazil
+2001,5449698,Oakland,United States
+2001,5450360,Medina,United States
+2001,5450361,King,United States
+2001,5450843,Beijing,China
+2001,5450844,Beijing,China
+2001,5450845,Beijing,China
+2001,5450846,Beijing,China
+2001,5455934,Mumbai,India
+2001,5455935,Mumbai,India
+2001,5455936,Mumbai,India
+2001,5461607,El Paso,United States
+2001,5467621,Beijing,China
+2001,5470740,Vinukonda,India
+2001,5472335,Pune,India
+2001,5476699,Querétaro,Mexico
+2001,5477040,Nkonkobe,South Africa
+2001,5478534,Diyarbakir Merkezi,Turkey
+2001,5478535,Dallas,United States
+2001,5478950,Milwaukee,United States
+2001,5479770,Bucks,United States
+2001,5482359,Salto,Brazil
+2001,5485707,Beijing,China
+2001,5486335,Delhi,India
+2001,5486341,Pune,India
+2001,5486426,Wayne,United States
+2001,5492538,Guadalajara,Mexico
+2001,5492539,Orange,United States
+2001,5492540,Orange,United States
+2001,5492541,Orange,United States
+2001,5493451,Steuben,United States
+2001,5493452,Shanghai,China
+2001,5498287,Beijing,China
+2001,5498288,Beijing,China
+2001,5498323,Shanghai,China
+2001,5498324,Alameda,United States
+2001,5498805,Delhi,India
+2001,5500688,Dane,United States
+2001,5501052,Nkonkobe,South Africa
+2001,5501053,Washtenaw,United States
+2001,5502342,Travis,United States
+2001,5504704,Collin,United States
+2001,5506887,Winnebago,United States
+2001,5507806,Delhi,India
+2001,5508467,South Cambridgeshire,United Kingdom
+2001,5508468,Tlokwe City Council,South Africa
+2001,5508469,Tlokwe City Council,South Africa
+2001,5508470,Kane,United States
+2001,5508471,Rice,United States
+2001,5508472,Saint Louis,United States
+2001,5508473,Winnipeg,Canada
+2001,5508474,Saint Louis,United States
+2001,5517717,Dupage,United States
+2001,5519460,Mumbai,India
+2001,5519461,Gwinnett,United States
+2001,5520915,Los Angeles,United States
+2001,5520916,Delhi,India
+2001,5520917,Santa Clara,United States
+2001,5521093,Ankang,China
+2001,5522573,Ankang,China
+2001,5522574,Ankang,China
+2001,5523793,San Diego,United States
+2001,5525596,Snohomish,United States
+2001,5525599,King,United States
+2001,5525803,Ankang,China
+2001,5532518,Santa Clara,United States
+2001,5533630,Istanbul,Turkey
+2001,5533631,Chester,United States
+2001,5533632,Schenectady,United States
+2001,5533633,Oakland,United States
+2001,5533634,Schenectady,United States
+2001,5533660,Greenville,United States
+2001,5533661,Greenville,United States
+2001,5533683,Greenville,United States
+2001,5533684,Alameda,United States
+2001,5533685,Greenville,United States
+2001,5533686,Greenville,United States
+2001,5533700,Greenville,United States
+2001,5534353,Istanbul,Turkey
+2001,5535617,Shanghai,China
+2001,5535618,Essex,United States
+2001,5535619,San Mateo,United States
+2001,5535620,San Francisco,United States
+2001,5539749,Howard,United States
+2001,5539750,Dadri,India
+2001,5540431,Santiago,Chile
+2001,5541798,Santa Clara,United States
+2001,5541799,Santa Clara,United States
+2001,5541800,Dadri,India
+2001,5541801,Santa Clara,United States
+2001,5543451,Tampere,Finland
+2001,5544126,Anyang Shì,China
+2001,5544218,Beijing,China
+2001,5544219,Beijing,China
+2001,5544220,Helsinki,Finland
+2001,5544221,Beijing,China
+2001,5544222,Dallas,United States
+2001,5546506,Beijing,China
+2001,5548243,Nezahualcóyotl,Mexico
+2001,5548244,Distrito Federal,Mexico
+2001,5552291,City of Tshwane,South Africa
+2001,5552292,City of Tshwane,South Africa
+2001,5562255,Delhi,India
+2001,5563746,Changde,China
+2001,5566913,Ghaziabad,India
+2001,5566914,Suffolk,United States
+2001,5566915,New York,United States
+2001,5566916,Kings,United States
+2001,5567332,Vinukonda,India
+2001,5567333,Vinukonda,India
+2001,5567334,Vinukonda,India
+2001,5567335,Vinukonda,India
+2001,5567336,Vinukonda,India
+2001,5567346,Pune,India
+2001,5567347,Pune,India
+2001,5567348,Pune,India
+2001,5567437,Vinukonda,India
+2001,5567438,Vinukonda,India
+2001,5567439,Vinukonda,India
+2001,5567440,Vinukonda,India
+2001,5567441,Vinukonda,India
+2001,5567442,Vinukonda,India
+2001,5567443,Vinukonda,India
+2001,5567444,Vinukonda,India
+2001,5568522,Fort Tondiarpet,India
+2001,5568523,Mylapore Tiruvallikk,India
+2001,5570617,Guadalajara,Mexico
+2001,5570618,Guadalajara,Mexico
+2001,5571576,Hyderabad,India
+2001,5571577,Hyderabad,India
+2001,5571578,Hyderabad,India
+2001,5572011,Hyderabad,India
+2001,5572012,Hyderabad,India
+2001,5573133,Chongqing,China
+2001,5574869,Shenzhen,China
+2001,5574991,Panaji,India
+2001,5574992,Panaji,India
+2001,5574993,Panaji,India
+2001,5574994,Panaji,India
+2001,5574995,Panaji,India
+2001,5574996,Panaji,India
+2001,5574997,Panaji,India
+2001,5574998,Panaji,India
+2001,5575706,Beijing,China
+2001,5575707,Baldwin,United States
+2001,5576637,Alipur,India
+2001,5576638,Rockingham,United States
+2001,5579198,Beijing,China
+2001,5579199,Beijing,China
+2001,5579351,Ankang,China
+2001,5579352,Ankang,China
+2001,5579353,Ankang,China
+2001,5579354,Ankang,China
+2001,5579985,Bangalore,India
+2001,5580013,Beijing,China
+2001,5580720,Zhongshan,China
+2001,5583229,Suffolk,United States
+2001,5583230,Ribeirao Preto,Brazil
+2001,5583231,Suffolk,United States
+2001,5583232,Westchester,United States
+2001,5585126,Beijing,China
+2001,5585127,Beijing,China
+2001,5585189,Nkonkobe,South Africa
+2001,5585190,Tecumseh,Canada
+2001,5586231,Shenzhen,China
+2001,5586232,Shenzhen,China
+2001,5586307,Collin,United States
+2001,5586945,Zhengzhou,China
+2001,5587522,Se,Brazil
+2001,5587523,Santa Clara,United States
+2001,5587524,Santa Clara,United States
+2001,5587525,Santa Clara,United States
+2001,5589400,Middlesex,United States
+2001,5589401,Norfolk,United States
+2001,5589402,Thane,India
+2001,5594782,Somerset,United States
+2001,5596568,Distrito Federal,Mexico
+2001,5596569,Union,United States
+2001,5597631,Distrito Federal,Mexico
+2001,5598588,Harrogate,United Kingdom
+2001,5598589,Huntingdonshire,United Kingdom
+2001,5598590,Bangalore,India
+2001,5599385,Kocaeli Merkezi,Turkey
+2001,5599880,Ankang,China
+2001,5600957,Fairfield,United States
+2001,5600958,Hyderabad,India
+2001,5600959,Seoul,South Korea
+2001,5606882,Polk,United States
+2001,5608000,Jefferson,United States
+2001,5613102,Shenzhen,China
+2001,5613159,Vadodara,India
+2001,5613160,Hyderabad,India
+2001,5613161,Vadodara,India
+2001,5616685,Delhi,India
+2001,5619433,Se,Brazil
+2001,5620238,New Haven,United States
+2001,5620239,Dane,United States
+2001,5620240,New Haven,United States
+2001,5620241,New Haven,United States
+2001,5620242,New Haven,United States
+2001,5620243,Kanpur,India
+2001,5620244,Prince George's,United States
+2001,5620245,New Haven,United States
+2001,5620246,New Haven,United States
+2001,5620247,New Haven,United States
+2001,5624533,Nanjing,China
+2001,5624534,Nanjing,China
+2001,5624535,Nanjing,China
+2001,5624536,Nanjing,China
+2001,5624537,Nanjing,China
+2001,5624538,Nanjing,China
+2001,5624539,Nanjing,China
+2001,5624540,Nanjing,China
+2001,5626302,Cuernavaca,Mexico
+2001,5627607,Shenzhen,China
+2001,5628905,Wake,United States
+2001,5628906,Wake,United States
+2001,5628908,Dallas,United States
+2001,5628910,Bangalore,India
+2001,5628911,Orange,United States
+2001,5629793,Nicolás Romero,Mexico
+2001,5630849,Beijing,China
+2001,5630850,Beijing,China
+2001,5630851,Beijing,China
+2001,5631685,San Diego,United States
+2001,5631687,Vinukonda,India
+2001,5633056,Maricopa,United States
+2001,5634045,San Mateo,United States
+2001,5634850,King,United States
+2001,5641140,Ankang,China
+2001,5641141,Ankang,China
+2001,5643445,Taubaté,Brazil
+2001,5643446,São José dos Campos,Brazil
+2001,5643447,Pindamonhangaba,Brazil
+2001,5645142,Bangalore,India
+2001,5647757,Ankang,China
+2001,5653154,Centro,Brazil
+2001,5656434,Distrito Federal,Mexico
+2001,5658196,Changchun,China
+2001,5659982,LaSalle,Canada
+2001,5660369,Santa Clara,United States
+2001,5660636,Shanghai,China
+2001,5661233,Middlesex,United States
+2001,5661546,Shenzhen,China
+2001,5661547,Shenzhen,China
+2001,5661548,Shenzhen,China
+2001,5661549,Shenzhen,China
+2001,5661550,Shenzhen,China
+2001,5663723,Xinghua,China
+2001,5667666,Delhi,India
+2001,5667668,Delhi,India
+2001,5669508,Nkonkobe,South Africa
+2001,5670469,Marktoberdorf,Germany
+2001,5671491,Tampere,Finland
+2001,5679742,Ada,United States
+2001,5682114,Stark,United States
+2001,5685341,Ankang,China
+2001,5685430,Beijing,China
+2001,5685491,Nezahualcóyotl,Mexico
+2001,5685492,Distrito Federal,Mexico
+2001,5685909,Orange,United States
+2001,5685910,Orange,United States
+2001,5685911,Bangalore,India
+2001,5688208,Delhi,India
+2001,5688209,Delhi,India
+2001,5688210,Delhi,India
+2001,5688211,Delhi,India
+2001,5689775,Alameda,United States
+2001,5689776,Shanghai,China
+2001,5691140,Alipur,India
+2001,5692535,Barnstable,United States
+2001,5692539,Morris,United States
+2001,5695268,Shenzhen,China
+2001,5697447,Guadalajara,Mexico
+2001,5697448,Guadalajara,Mexico
+2001,5697725,Bangalore,India
+2001,5697726,Bangalore,India
+2001,5700772,Beijing,China
+2001,5700773,Beijing,China
+2001,5700774,Beijing,China
+2001,5700775,Beijing,China
+2001,5700776,Beijing,China
+2001,5700777,Beijing,China
+2001,5700778,Beijing,China
+2001,5703623,Hamilton,United States
+2001,5709888,Oakland,United States
+2001,5713320,Lianyungang,China
+2001,5721628,Beijing,China
+2001,5721629,Beijing,China
+2001,5721630,Beijing,China
+2001,5721631,Beijing,China
+2001,5721634,Beijing,China
+2001,5726067,Brussel,Belgium
+2001,5730146,King,United States
+2001,5730147,King,United States
+2001,5730149,King,United States
+2001,5733935,Bexar,United States
+2001,5734008,Hernando,United States
+2001,5738766,Kern,United States
+2001,5742200,King,United States
+2001,5742721,Westchester,United States
+2001,5744743,Szczecin,Poland
+2001,5745241,Chandigarh,India
+2001,5745242,Chandigarh,India
+2001,5745479,Beijing,China
+2001,5747560,Beijing,China
+2001,5747561,Beijing,China
+2001,5749156,Delhi,India
+2001,5749667,Morris,United States
+2001,5749668,Somerset,United States
+2001,5751153,Delhi,India
+2001,5753216,Beijing,China
+2001,5754012,Qingdao,China
+2001,5754013,Qingdao,China
+2001,5754014,Qingdao,China
+2001,5754015,Qingdao,China
+2001,5758232,Beijing,China
+2001,5758566,Chengdu,China
+2001,5758567,Dane,United States
+2001,5758568,Lake,United States
+2001,5761081,Delhi,India
+2001,5761544,Se,Brazil
+2001,5761545,Se,Brazil
+2001,5765177,Fort Bend,United States
+2001,5769685,Beijing,China
+2001,5769686,Beijing,China
+2001,5777926,San Diego,United States
+2001,5781280,Beijing,China
+2001,5786223,Nkonkobe,South Africa
+2001,5791531,Qingdao,China
+2001,5791532,Qingdao,China
+2001,5795331,Shanghai,China
+2001,5797067,Delhi,India
+2001,5798592,Vinukonda,India
+2001,5798594,Vinukonda,India
+2001,5798595,Vinukonda,India
+2001,5799786,Lucknow,India
+2001,5799788,Lucknow,India
+2001,5799789,Lucknow,India
+2001,5799790,Lucknow,India
+2001,5805652,Nkonkobe,South Africa
+2001,5808606,Nkonkobe,South Africa
+2001,5809029,Miami-Dade,United States
+2001,5809240,Bangalore,India
+2001,5815414,Bergen,United States
+2001,5815439,Beijing,China
+2001,5816412,San Mateo,United States
+2001,5816898,City of Tshwane,South Africa
+2001,5816903,Maribyrnong,Australia
+2001,5822512,Medina,United States
+2001,5822830,Beijing,China
+2001,5828099,Delhi,India
+2001,5831064,Delhi,India
+2001,5834227,Beijing,China
+2001,5835322,Collin,United States
+2001,5838500,Nanjing,China
+2001,5838502,Oakland,United States
+2001,5840449,Bangalore,India
+2001,5840641,Beijing,China
+2001,5840642,Beijing,China
+2001,5841575,Talcher,India
+2001,5842183,Bangalore,India
+2001,5849709,King,United States
+2001,5849852,Beijing,China
+2001,5857005,Shanghai,China
+2001,5859205,Macomb,United States
+2001,5859559,Vinukonda,India
+2001,5859561,Vinukonda,India
+2001,5859962,Union,United States
+2001,5861472,Oakland,United States
+2001,5865245,Dresden,Germany
+2001,5866076,Changchun,China
+2001,5866077,Changchun,China
+2001,5866078,Changchun,China
+2001,5869272,Lucknow,India
+2001,5869274,Lucknow,India
+2001,5869275,Lucknow,India
+2001,5869276,Lucknow,India
+2001,5869277,Lucknow,India
+2001,5873700,Schenectady,United States
+2001,5880078,Tampere,Finland
+2001,5880444,Shanghai,China
+2001,5884797,Santa Clara,United States
+2001,5892145,Münster,Germany
+2001,5900365,Collin,United States
+2001,5900440,Epalinges,Switzerland
+2001,5905020,Shenzhen,China
+2001,5909603,Chatham-Kent,Canada
+2001,5909604,Nkonkobe,South Africa
+2001,5915943,Changchun,China
+2001,5915944,Changchun,China
+2001,5919868,King,United States
+2001,5923940,Beijing,China
+2001,5923941,Beijing,China
+2001,5925580,Beijing,China
+2001,5925730,Delta,Canada
+2001,5925731,Zhongshan,China
+2001,5925732,Zhongshan,China
+2001,5936465,Delhi,India
+2001,5937218,Summit,United States
+2001,5942350,Shenzhen,China
+2001,5942351,Shenzhen,China
+2001,5942352,Shenzhen,China
+2001,5943638,Bangalore,India
+2001,5944633,Dongguan,China
+2001,5944634,Dongguan,China
+2001,5945225,Pinellas,United States
+2001,5945227,Shanghai,China
+2001,5949800,Oakland,United States
+2001,5961584,Santo André,Brazil
+2001,5961585,Pirituba,Brazil
+2001,5964144,Delhi,India
+2001,5964145,Delhi,India
+2001,5964146,Delhi,India
+2001,5964147,Delhi,India
+2001,5966110,Centro,Brazil
+2001,5968577,Beijing,China
+2001,5971263,Pune,India
+2001,5972095,Campinas,Brazil
+2001,5972096,Blumenau,Brazil
+2001,5972097,Orange,United States
+2001,5974625,El Paso,United States
+2001,5979059,Se,Brazil
+2001,5981285,Delhi,India
+2001,5983820,Bangalore,India
+2001,5988045,Orange,United States
+2001,5993005,Santa Clara,United States
+2001,5998463,Shenzhen,China
+2001,5998858,Ninghe,China
+2001,6000654,Distrito Federal,Mexico
+2001,6011462,Beijing,China
+2001,6011463,Beijing,China
+2001,6022391,Bucks,United States
+2001,6022392,Juárez,Mexico
+2001,6022393,Anoka,United States
+2001,6026677,Bangalore,India
+2001,6029838,Story,United States
+2001,6031503,King,United States
+2001,6031504,King,United States
+2001,6031505,King,United States
+2001,6031506,King,United States
+2001,6031508,King,United States
+2001,6031509,King,United States
+2001,6031510,King,United States
+2001,6031511,King,United States
+2001,6031512,King,United States
+2001,6031513,King,United States
+2001,6031514,Snohomish,United States
+2001,6031515,King,United States
+2001,6031516,King,United States
+2001,6031517,King,United States
+2001,6031518,King,United States
+2001,6031519,King,United States
+2001,6031520,King,United States
+2001,6031521,King,United States
+2001,6031522,King,United States
+2001,6031523,King,United States
+2001,6031524,King,United States
+2001,6031525,King,United States
+2001,6031531,King,United States
+2001,6031536,King,United States
+2001,6031537,King,United States
+2001,6031539,King,United States
+2001,6031540,King,United States
+2001,6031542,King,United States
+2001,6031545,King,United States
+2001,6031546,Delhi,India
+2001,6031547,King,United States
+2001,6031550,King,United States
+2001,6031552,King,United States
+2001,6031553,Montgomery,United States
+2001,6032917,Bangalore,India
+2001,6033964,Beijing,China
+2001,6035927,Hillsborough,United States
+2001,6038864,Los Angeles,United States
+2001,6038882,Pune,India
+2001,6057052,Pune,India
+2001,6057054,Travis,United States
+2001,6077361,Beijing,China
+2001,6081905,Livingston,United States
+2001,6084840,Essex,United States
+2001,6085517,Edmonton,Canada
+2001,6091921,Pune,India
+2001,6092026,Beijing,China
+2001,6092027,Beijing,China
+2001,6092028,Beijing,China
+2001,6092029,Beijing,China
+2001,6092030,Beijing,China
+2001,6092031,Beijing,China
+2001,6092032,Beijing,China
+2001,6092033,Beijing,China
+2001,6092034,Beijing,China
+2001,6093181,Shanghai,China
+2001,6095399,Vinukonda,India
+2001,6105957,Hyderabad,India
+2001,6106310,King,United States
+2001,6106311,King,United States
+2001,6106312,King,United States
+2001,6106961,Shanghai,China
+2001,6106962,Shanghai,China
+2001,6106963,Shanghai,China
+2001,6106964,Shanghai,China
+2001,6106965,Shanghai,China
+2001,6106966,Shanghai,China
+2001,6111483,Dongguan,China
+2001,6111484,Dongguan,China
+2001,6111485,Dongguan,China
+2001,6114228,Dongguan,China
+2001,6115866,São Bernardo do Campo,Brazil
+2001,6115867,São Bernardo do Campo,Brazil
+2001,6117718,Vinukonda,India
+2001,6117719,Vinukonda,India
+2001,6130068,Hitachinaka,Japan
+2001,6131621,San Francisco,United States
+2001,6131681,Juárez,Mexico
+2001,6133142,Bangalore,India
+2001,6138195,Se,Brazil
+2001,6146285,Bangalore,India
+2001,6147241,Collin,United States
+2001,6152317,York,United States
+2001,6152873,Richmond,United States
+2001,6155381,Beijing,China
+2001,6155418,Shenzhen,China
+2001,6158851,Lucknow,India
+2001,6158852,Lucknow,India
+2001,6158853,Lucknow,India
+2001,6160668,San Diego,United States
+2001,6160671,San Diego,United States
+2001,6162552,San Diego,United States
+2001,6162554,San Diego,United States
+2001,6164657,Delhi,India
+2001,6168513,Delhi,India
+2001,6168514,Delhi,India
+2001,6171603,Lucknow,India
+2001,6172205,Mysore,India
+2001,6172809,Hyderabad,India
+2001,6174269,Shanghai,China
+2001,6174270,Shanghai,China
+2001,6174271,Shanghai,China
+2001,6175838,Wenzhou,China
+2001,6176832,Palampur,India
+2001,6176833,Palampur,India
+2001,6176836,Palampur,India
+2001,6179200,City of Tshwane,South Africa
+2001,6179964,Shanghai,China
+2001,6188298,Lucknow,India
+2001,6190545,Milwaukee,United States
+2001,6194099,Pune,India
+2001,6194100,Pune,India
+2001,6194101,Pune,India
+2001,6194102,Pune,India
+2001,6194103,Pune,India
+2001,6195521,San Luis Obispo,United States
+2001,6196265,Tampere,Finland
+2001,6197832,Santa Clara,United States
+2001,6201593,Vancouver,Canada
+2001,6201800,San Mateo,United States
+2001,6202749,Delhi,India
+2001,6217607,City of Johannesburg,South Africa
+2001,6217608,City of Johannesburg,South Africa
+2001,6217609,City of Johannesburg,South Africa
+2001,6217821,Beijing,China
+2001,6224664,Beijing,China
+2001,6224674,Vinukonda,India
+2001,6224677,Vinukonda,India
+2001,6225218,Delhi,India
+2001,6226931,Delhi,India
+2001,6230694,Hyderabad,India
+2001,6230696,Hyderabad,India
+2001,6230697,Hyderabad,India
+2001,6230698,Hyderabad,India
+2001,6230699,Hyderabad,India
+2001,6230701,Hyderabad,India
+2001,6230702,Hyderabad,India
+2001,6230703,Hyderabad,India
+2001,6230704,Hyderabad,India
+2001,6230707,Hyderabad,India
+2001,6230708,Hyderabad,India
+2001,6230709,Hyderabad,India
+2001,6230710,Hyderabad,India
+2001,6230711,Hyderabad,India
+2001,6230712,Hyderabad,India
+2001,6230713,Archuleta,United States
+2001,6233804,Beijing,China
+2001,6244025,Ninghe,China
+2001,6244026,Ninghe,China
+2001,6249558,London,United Kingdom
+2001,6249933,Shanghai,China
+2001,6254316,Centro,Brazil
+2001,6256246,Dhanbad,India
+2001,6256247,Dhanbad,India
+2001,6256248,Dhanbad,India
+2001,6256249,Dhanbad,India
+2001,6256250,Dhanbad,India
+2001,6256251,Dhanbad,India
+2001,6258006,El Paso,United States
+2001,6259851,Distrito Federal,Mexico
+2001,6263591,San Diego,United States
+2001,6274493,Zhuhai,China
+2001,6274494,Zhuhai,China
+2001,6278299,Chesterfield,United States
+2001,6282423,Erie,United States
+2001,6282715,Santa Clara,United States
+2001,6284854,Santa Clara,United States
+2001,6302519,Santa Clara,United States
+2001,6304679,Alipur,India
+2001,6304680,Alipur,India
+2001,6304681,Alipur,India
+2001,6304682,Alipur,India
+2001,6304683,Alipur,India
+2001,6308633,Beijing,China
+2001,6308634,Beijing,China
+2001,6308635,Beijing,China
+2001,6308636,Beijing,China
+2001,6309916,City of Tshwane,South Africa
+2001,6309934,Dongguan,China
+2001,6310607,Jingmen,China
+2001,6311158,Nala,South Africa
+2001,6312736,Centro,Brazil
+2001,6312737,Centro,Brazil
+2001,6312738,Centro,Brazil
+2001,6319293,Beijing,China
+2001,6319621,Bangalore,India
+2001,6320087,Syddjurs,Denmark
+2001,6320088,Delhi,India
+2001,6326266,Mercer,United States
+2001,6337080,Changchun,China
+2001,6337081,Changchun,China
+2001,6337392,Mumbai,India
+2001,6337393,Aurangabad,India
+2001,6337395,Aurangabad,India
+2001,6337402,Aurangabad,India
+2001,6339546,King,United States
+2001,6341794,Santa Clara,United States
+2001,6351465,Montgomery,United States
+2001,6353976,Hall,United States
+2001,6364667,Beijing,China
+2001,6370187,Bangalore,India
+2001,6371903,Nkonkobe,South Africa
+2001,6386202,Bangalore,India
+2001,6399952,Wayne,United States
+2001,6403384,Alipur,India
+2001,6403385,Lehigh,United States
+2001,6403802,Ekurhuleni,South Africa
+2001,6414761,Éden,Brazil
+2001,6439318,Beijing,China
+2001,6441050,Ankang,China
+2001,6442384,Juárez,Mexico
+2001,6442973,Chandigarh,India
+2001,6442974,Chandigarh,India
+2001,6443762,Kanpur,India
+2001,6444920,San Mateo,United States
+2001,6451557,Beijing,China
+2001,6462250,Lakeshore,Canada
+2001,6462570,Norfolk,United States
+2001,6476863,Bangalore,India
+2001,6478813,Sonoma,United States
+2001,6479652,Pune,India
+2001,6483901,Fort Bend,United States
+2001,6484217,Beijing,China
+2001,6489535,Story,United States
+2001,6491306,Tampere,Finland
+2001,6500688,Bangalore,India
+2001,6505252,Fort Tondiarpet,India
+2001,6505559,Changchun,China
+2001,6505560,Changchun,China
+2001,6505561,Changchun,China
+2001,6505562,Changchun,China
+2001,6505563,Changchun,China
+2001,6508986,Nkonkobe,South Africa
+2001,6511270,Beijing,China
+2001,6516678,Nanjing,China
+2001,6525159,Aurangabad,India
+2001,6542042,Naucalpan de Juárez,Mexico
+2001,6543043,Washtenaw,United States
+2001,6545811,King,United States
+2001,6547805,Bangalore,India
+2001,6547806,Allegheny,United States
+2001,6553419,Bangalore,India
+2001,6556083,Bangalore,India
+2001,6569094,City of Tshwane,South Africa
+2001,6572094,Bangalore,India
+2001,6572095,Bangalore,India
+2001,6572096,Bangalore,India
+2001,6573139,Shenzhen,China
+2001,6573939,Cuyahoga,United States
+2001,6573940,Cuyahoga,United States
+2001,6578314,Cuyahoga,United States
+2001,6579826,San Mateo,United States
+2001,6581646,Tuscarawas,United States
+2001,6586544,Xiamen,China
+2001,6586545,Xiamen,China
+2001,6586546,Winterthur,Switzerland
+2001,6589848,Oakland,United States
+2001,6593880,Beijing,China
+2001,6597650,Bangalore,India
+2001,6599383,Beijing,China
+2001,6599384,Beijing,China
+2001,6599385,Beijing,China
+2001,6599386,Beijing,China
+2001,6599387,Beijing,China
+2001,6599388,Beijing,China
+2001,6603402,Guadalajara,Mexico
+2001,6616784,Hitachi,Japan
+2001,6621641,Mumbai,India
+2001,6625393,Tampere,Finland
+2001,6630073,Winnebago,United States
+2001,6637593,Chengdu,China
+2001,6637594,Chengdu,China
+2001,6639358,Hitachinaka,Japan
+2001,6642367,Changchun,China
+2001,6642368,Changchun,China
+2001,6642369,Changchun,China
+2001,6642370,Changchun,China
+2001,6646377,Alipur,India
+2001,6646383,Alipur,India
+2001,6649471,Chani Mansar,India
+2001,6649472,Andong,South Korea
+2001,6650809,Shenzhen,China
+2001,6661217,Delhi,India
+2001,6663318,Shanghai,China
+2001,6663320,Alamance,United States
+2001,6665832,Fuzhou,China
+2001,6665833,Fuzhou,China
+2001,6671639,Faridabad,India
+2001,6671640,Faridabad,India
+2001,6685690,Shanghai,China
+2001,6685691,Shanghai,China
+2001,6685692,Travis,United States
+2001,6688396,Beijing,China
+2001,6689530,Delhi,India
+2001,6691364,Livingston,United States
+2001,6691745,Yecheng,China
+2001,6695917,Perambur Purasavakam,India
+2001,6697812,Beijing,China
+2001,6700853,Delhi,India
+2001,6703240,Waukesha,United States
+2001,6703241,Essex,United States
+2001,6703243,Milwaukee,United States
+2001,6703244,Washington,United States
+2001,6703245,Milwaukee,United States
+2001,6703246,Waukesha,United States
+2001,6706967,São Bernardo do Campo,Brazil
+2001,6712145,San Mateo,United States
+2001,6712146,Broward,United States
+2001,6712147,Norfolk,United States
+2001,6712148,Bristol,United States
+2001,6714544,Hyderabad,India
+2001,6714545,Hyderabad,India
+2001,6714546,Hyderabad,India
+2001,6714547,Hyderabad,India
+2001,6714548,Turaiyur,India
+2001,6714549,Hyderabad,India
+2001,6714551,Hyderabad,India
+2001,6714552,Nellore,India
+2001,6714553,Hyderabad,India
+2001,6714555,Gulbarga,India
+2001,6714556,Hyderabad,India
+2001,6714557,Nalgonda,India
+2001,6714558,Middlesex,United States
+2001,6714559,Santa Clara,United States
+2001,6714560,Middlesex,United States
+2001,6717012,Wake,United States
+2001,6717532,South Oxfordshire,United Kingdom
+2001,6721164,Ghaziabad,India
+2001,6721165,Ghaziabad,India
+2001,6722173,Fuzhou,China
+2001,6722174,Fuzhou,China
+2001,6728835,Ghaziabad,India
+2001,6729858,Beijing,China
+2001,6733786,San Pedro Garza García,Mexico
+2001,6735304,Terneuzen,Netherlands
+2001,6735305,Varzea do Caldas,Brazil
+2001,6735306,Leipzig,Germany
+2001,6736583,Halle (Saale),Germany
+2001,6736584,Brazoria,United States
+2001,6736585,Brazoria,United States
+2001,6743789,Santos,Brazil
+2001,6746889,Orange,United States
+2001,6748263,San Francisco,United States
+2001,6748503,São Caetano do Sul,Brazil
+2001,6766380,Guangzhou,China
+2001,6774787,Harris,United States
+2001,6779044,Dadri,India
+2001,6784276,Santa Clara,United States
+2001,6809695,Rosales,Mexico
+2001,6817901,Delhi,India
+2001,6817902,Delhi,India
+2001,6817903,Delhi,India
+2001,6817904,Delhi,India
+2001,6821727,Ankang,China
+2001,6821857,Bangalore,India
+2001,6822371,Pune,India
+2001,6822372,Pune,India
+2001,6822747,Bangalore,India
+2001,6824475,Shenyang,China
+2001,6824476,Shenyang,China
+2001,6824477,Shenyang,China
+2001,6824478,Shenyang,China
+2001,6824479,Shenyang,China
+2001,6824480,Shenyang,China
+2001,6824481,Shenyang,China
+2001,6825960,U.T.P. Oeste,Brazil
+2001,6836314,Beijing,China
+2001,6852103,Nkonkobe,South Africa
+2001,6855256,Stafford,United States
+2001,6855321,Medinipur,India
+2001,6856142,Alipur,India
+2001,6856143,Alipur,India
+2001,6856144,Alipur,India
+2001,6857657,Orange,United States
+2001,6857658,Allegheny,United States
+2001,6857659,Allegheny,United States
+2001,6870353,Delhi,India
+2001,6873691,Beijing,China
+2001,6877573,Geauga,United States
+2001,6878064,Rosales,Mexico
+2001,6878849,Tianjin,China
+2001,6878850,Tianjin,China
+2001,6878851,Tianjin,China
+2001,6878852,Tianjin,China
+2001,6878853,Tianjin,China
+2001,6882640,Santa Clara,United States
+2001,6882641,Santa Clara,United States
+2001,6882642,San Mateo,United States
+2001,6882643,Alameda,United States
+2001,6882644,San Mateo,United States
+2001,6882645,San Mateo,United States
+2001,6882646,San Mateo,United States
+2001,6882647,Fort Tondiarpet,India
+2001,6882648,Bangalore,India
+2001,6887232,Beijing,China
+2001,6892249,Maricopa,United States
+2001,6892250,Maricopa,United States
+2001,6892251,Jinan,China
+2001,6894481,Nanjing,China
+2001,6894482,Beijing,China
+2001,6898609,Dupage,United States
+2001,6911417,Bangalore,India
+2001,6914820,Beijing,China
+2001,6921332,Vinukonda,India
+2001,6934815,Beijing,China
+2001,6940404,Santa Clara,United States
+2001,6957456,Beijing,China
+2001,6957457,Beijing,China
+2001,6959560,Bangalore,India
+2001,6961890,King,United States
+2001,6964582,Centro,Brazil
+2001,6967264,Somerset,United States
+2001,6969324,Travis,United States
+2001,6983294,Lewes,United Kingdom
+2001,6994894,Beijing,China
+2001,6996882,Mathura,India
+2001,6996883,Middlesex,United States
+2001,7000353,El Paso,United States
+2001,7004544,Bradford,United Kingdom
+2001,7011173,Delhi,India
+2001,7027102,Alipur,India
+2001,7033163,Beijing,China
+2001,7033164,Beijing,China
+2001,7038095,Beijing,China
+2001,7040330,Nanjing,China
+2001,7040331,Nanjing,China
+2001,7052422,Delhi,India
+2001,7060452,Mercer,United States
+2001,7072347,Istanbul,Turkey
+2001,7072797,Suffolk,United States
+2001,7076782,Travis,United States
+2001,7079496,Chengdu,China
+2001,7085739,Travis,United States
+2001,7091905,Hefei,China
+2001,7091906,Washtenaw,United States
+2001,7091907,Hefei,China
+2001,7091908,Hefei,China
+2001,7091909,Hefei,China
+2001,7091910,Harris,United States
+2001,7091911,Hefei,China
+2001,7091912,Hefei,China
+2001,7091913,Hefei,China
+2001,7091914,Hefei,China
+2001,7091915,Hefei,China
+2001,7091916,Hefei,China
+2001,7091917,Hefei,China
+2001,7101709,Denton,United States
+2001,7104270,Pune,India
+2001,7104272,Pune,India
+2001,7104275,Pune,India
+2001,7104276,Pune,India
+2001,7110859,San Diego,United States
+2001,7114763,Beijing,China
+2001,7118411,Qingdao,China
+2001,7126862,Nadadores,Mexico
+2001,7130756,Bangalore,India
+2001,7136139,South Cambridgeshire,United Kingdom
+2001,7141410,Juárez,Mexico
+2001,7141411,Tuscola,United States
+2001,7150580,Delhi,India
+2001,7151854,Hyderabad,India
+2001,7151858,Hyderabad,India
+2001,7158599,Beijing,China
+2001,7158774,Weifang,China
+2001,7168251,Pune,India
+2001,7169315,Beijing,China
+2001,7169316,Beijing,China
+2001,7169317,Beijing,China
+2001,7169318,Beijing,China
+2001,7169319,Beijing,China
+2001,7169320,Beijing,China
+2001,7169321,Beijing,China
+2001,7169322,Beijing,China
+2001,7174940,Alameda,United States
+2001,7175638,Hyderabad,India
+2001,7178809,São José dos Campos,Brazil
+2001,7178811,Saginaw,United States
+2001,7183025,City of Tshwane,South Africa
+2001,7183026,Ekurhuleni,South Africa
+2001,7186469,Wake,United States
+2001,7193686,Essex,United States
+2001,7193698,Union,United States
+2001,7193699,Pinellas,United States
+2001,7193700,Middlesex,United States
+2001,7196212,Nkonkobe,South Africa
+2001,7218075,Natrona,United States
+2001,7224498,San Diego,United States
+2001,7233445,Palampur,India
+2001,7237498,Wealden,United Kingdom
+2001,7240840,La Buisse,France
+2001,7240842,Distrito Federal,Mexico
+2001,7240844,Franklin,United States
+2001,7240845,Bergen,United States
+2001,7247665,Shanghai,China
+2001,7249452,Hyderabad,India
+2001,7257681,Delhi,India
+2001,7264767,Wuxi,China
+2001,7272535,New Haven,United States
+2001,7279598,Polk,United States
+2001,7283157,Ahmadabad,India
+2001,7283158,Ahmadabad,India
+2001,7283159,Santa Clara,United States
+2001,7294083,Xianyang,China
+2001,7297073,Beijing,China
+2001,7299590,Waukesha,United States
+2001,7315739,Maricopa,United States
+2001,7319276,Santa Clara,United States
+2001,7325251,Beijing,China
+2001,7325252,Beijing,China
+2001,7325253,Beijing,China
+2001,7325297,Montgomery,United States
+2001,7325775,Naucalpan de Juárez,Mexico
+2001,7326239,Saúde,Brazil
+2001,7345106,Saldanha Bay,South Africa
+2001,7345107,Saldanha Bay,South Africa
+2001,7345108,Ekurhuleni,South Africa
+2001,7347988,Rockland,United States
+2001,7359765,Se,Brazil
+2001,7359766,Se,Brazil
+2001,7374407,Metsimaholo,South Africa
+2001,7374409,Emfuleni,South Africa
+2001,7376236,Tampico,Mexico
+2001,7378038,Mumbai,India
+2001,7379989,Shanghai,China
+2001,7399187,Bangalore,India
+2001,7401086,Delhi,India
+2001,7403796,Dongguan,China
+2001,7403797,Dongguan,China
+2001,7413861,Hyderabad,India
+2001,7417555,Beijing,China
+2001,7417556,Beijing,China
+2001,7423948,Nkonkobe,South Africa
+2001,7424755,Guadalajara,Mexico
+2001,7424792,Fort Tondiarpet,India
+2001,7424793,Chengalpattu,India
+2001,7434423,City of Johannesburg,South Africa
+2001,7434424,City of Johannesburg,South Africa
+2001,7434845,Norfolk,United States
+2001,7435449,Ekurhuleni,South Africa
+2001,7437098,Shenzhen,China
+2001,7439192,Se,Brazil
+2001,7439284,Monmouth,United States
+2001,7452346,Aurangabad,India
+2001,7452347,Aurangabad,India
+2001,7452348,Aurangabad,India
+2001,7452349,Aurangabad,India
+2001,7452350,Aurangabad,India
+2001,7452351,Aurangabad,India
+2001,7452352,Aurangabad,India
+2001,7457805,Beijing,China
+2001,7457806,Beijing,China
+2001,7457807,Beijing,China
+2001,7457808,Beijing,China
+2001,7457809,Beijing,China
+2001,7466768,Albany,United States
+2001,7485821,Delhi,India
+2001,7488304,Hartford,United States
+2001,7489599,Campinas,Brazil
+2001,7489600,Matão,Brazil
+2001,7489601,Campinas,Brazil
+2001,7492106,San Mateo,United States
+2001,7499688,Alameda,United States
+2001,7507725,Wenzhou,China
+2001,7525264,Centro,Brazil
+2001,7527574,Guadalajara,Mexico
+2001,7528408,Jefferson,United States
+2001,7536181,Guangzhou,China
+2001,7536182,Guangzhou,China
+2001,7536183,Guangzhou,China
+2001,7536184,Guangzhou,China
+2001,7536185,Guangzhou,China
+2001,7538917,Delhi,India
+2001,7539075,Morris,United States
+2001,7539374,Guadalajara,Mexico
+2001,7539765,Guadalajara,Mexico
+2001,7539766,Guadalajara,Mexico
+2001,7539767,Guadalajara,Mexico
+2001,7541026,Riverside,United States
+2001,7552372,Wuhan,China
+2001,7552373,Wuhan,China
+2001,7552374,Wuhan,China
+2001,7552966,Lucknow,India
+2001,7565635,Fort Bend,United States
+2001,7569291,Middlesex,United States
+2001,7569292,Union,United States
+2001,7569293,Middlesex,United States
+2001,7569294,Middlesex,United States
+2001,7570364,Beijing,China
+2001,7570365,Beijing,China
+2001,7571741,Beijing,China
+2001,7575676,Beijing,China
+2001,7575677,Beijing,China
+2001,7575678,Beijing,China
+2001,7575679,Beijing,China
+2001,7576757,Middlesex,United States
+2001,7576760,Norfolk,United States
+2001,7585420,Delhi,India
+2001,7589544,Centro,Brazil
+2001,7595659,Oakland,United States
+2001,7595660,Franklin,United States
+2001,7596040,Lucknow,India
+2001,7596041,Lucknow,India
+2001,7601350,Lucknow,India
+2001,7601351,Lucknow,India
+2001,7604987,Washington,United States
+2001,7612139,Vijayawada,India
+2001,7612892,Vinukonda,India
+2001,7612893,Vinukonda,India
+2001,7614056,Lucknow,India
+2001,7630516,Alameda,United States
+2001,7631561,Delhi,India
+2001,7635821,Mumbai,India
+2001,7636987,Westchester,United States
+2001,7641616,Alamance,United States
+2001,7645130,Oakland,United States
+2001,7648661,El Paso,United States
+2001,7656523,Suzhou,China
+2001,7658587,Summit,United States
+2001,7660569,Harris,United States
+2001,7673523,Shenzhen,China
+2001,7680811,Orange,United States
+2001,7689282,Guadalajara,Mexico
+2001,7730733,Shanghai,China
+2001,7734529,Salt Lake,United States
+2001,7741024,Vinukonda,India
+2001,7741025,Vinukonda,India
+2001,7747035,Nkonkobe,South Africa
+2001,7749078,Guadalajara,Mexico
+2001,7749190,Bangalore,India
+2001,7751682,Nkonkobe,South Africa
+2001,7754798,Worcester,United States
+2001,7755825,Saratoga,United States
+2001,7756414,Bangalore,India
+2001,7756415,Bangalore,India
+2001,7774202,Delhi,India
+2001,7781326,Vinukonda,India
+2001,7781327,Vinukonda,India
+2001,7785798,Nkonkobe,South Africa
+2001,7794177,Mysore,India
+2001,7794178,Mysore,India
+2001,7794179,Mysore,India
+2001,7794180,Mysore,India
+2001,7794181,Mysore,India
+2001,7798335,Dongguan,China
+2001,7798336,Dongguan,China
+2001,7799861,Suzhou,China
+2001,7799862,San Diego,United States
+2001,7823437,Contra Costa,United States
+2001,7839732,Bangalore,India
+2001,7840269,Saitama,Japan
+2001,7850477,Xinghua,China
+2001,7855008,Vinukonda,India
+2001,7863249,Delhi,India
+2001,7869682,Nanjing,China
+2001,7875178,Delhi,India
+2001,7882650,Nicolás Romero,Mexico
+2001,7882651,Temixco,Mexico
+2001,7882652,Naucalpan de Juárez,Mexico
+2001,7888358,Mumbai,India
+2001,7888359,Mumbai,India
+2001,7888361,Ambad,India
+2001,7896330,Outagamie,United States
+2001,7920845,Shanghai,China
+2001,7929962,Vinukonda,India
+2001,7932519,Bangalore,India
+2001,7933334,Alipur,India
+2001,7941656,Delhi,India
+2001,7947578,Beijing,China
+2001,7952746,Mysore,India
+2001,7954471,City of Tshwane,South Africa
+2001,7957822,Dodge,United States
+2001,7959586,Lucknow,India
+2001,7959917,Lucknow,India
+2001,7989043,Westchester,United States
+2001,7999531,Hyderabad,India
+2001,7999532,Hyderabad,India
+2001,8003327,Mysore,India
+2001,8003328,Mysore,India
+2001,8003329,Mysore,India
+2001,8003330,Mysore,India
+2001,8003331,Mysore,India
+2001,8003332,Mysore,India
+2001,8010435,Benton,United States
+2001,8020574,Delhi,India
+2001,8028265,Mecklenburg,United States
+2001,8039252,Warren,United States
+2001,8043097,Mumbai,India
+2001,8043098,Mumbai,India
+2001,8044179,Suzhou,China
+2001,8044180,Suzhou,China
+2001,8044181,Suzhou,China
+2001,8048639,Fort Bend,United States
+2001,8049185,Qingdao,China
+2001,8060702,Beijing,China
+2001,8060705,Beijing,China
+2001,8073546,Changchun,China
+2001,8073547,Changchun,China
+2001,8089620,Broward,United States
+2001,8092479,Shenzhen,China
+2001,8107967,San Francisco,United States
+2001,8114296,Beijing,China
+2001,8114353,Ankara,Turkey
+2001,8118839,Bucks,United States
+2001,8130600,Yichun,China
+2001,8130601,Yichun,China
+2001,8139830,Forel,Switzerland
+2001,8139831,Epalinges,Switzerland
+2001,8139832,Blonay,Switzerland
+2001,8149870,Milwaukee,United States
+2001,8150248,Bangalore,India
+2001,8169501,Bangalore,India
+2001,8176644,Richmond,United States
+2001,8185643,Beijing,China
+2001,8191527,Pune,India
+2001,8195542,Alipur,India
+2001,8198266,Cook,United States
+2001,8201926,Hyderabad,India
+2001,8201931,Hyderabad,India
+2001,8223847,Norfolk,United States
+2001,8223848,Broward,United States
+2001,8223849,Middlesex,United States
+2001,8223850,Bristol,United States
+2001,8225726,Mercer,United States
+2001,8233752,Hyderabad,India
+2001,8246677,Saint-Martin-d'Hères,France
+2001,8246678,Beijing,China
+2001,8256468,Cook,United States
+2001,8257148,Alipur,India
+2001,8257149,Alipur,India
+2001,8277799,Beijing,China
+2001,8280490,Dane,United States
+2001,8291490,Delhi,India
+2001,8310036,Centro,Brazil
+2001,8317205,Distrito Federal,Mexico
+2001,8325295,Broward,United States
+2001,8329107,Alamance,United States
+2001,8339316,Beijing,China
+2001,8339317,Beijing,China
+2001,8339318,Beijing,China
+2001,8340510,Pune,India
+2001,8360415,Bangalore,India
+2001,8366109,Se,Brazil
+2001,8380177,Distrito Federal,Mexico
+2001,8380178,Distrito Federal,Mexico
+2001,8380179,Distrito Federal,Mexico
+2001,8388360,Valinhos,Brazil
+2001,8388361,Se,Brazil
+2001,8394223,Lucknow,India
+2001,8394225,Lucknow,India
+2001,8394348,Pune,India
+2001,8395083,Tampere,Finland
+2001,8404066,Beijing,China
+2001,8404067,Beijing,China
+2001,8404068,Beijing,China
+2001,8404069,Beijing,China
+2001,8404070,Beijing,China
+2001,8410372,Hyderabad,India
+2001,8410374,Hyderabad,India
+2001,8415869,Vinukonda,India
+2001,8415870,Vinukonda,India
+2001,8436404,San Juan del Río,Mexico
+2001,8436572,Essex,United States
+2001,8436901,Brazilia,Brazil
+2001,8438772,Westchester,United States
+2001,8464964,Shenyang Shì,China
+2001,8470313,Beijing,China
+2001,8482641,Varanasi,India
+2001,8489926,Beijing,China
+2001,8508300,Cook,United States
+2001,8525202,Shanghai,China
+2001,8526392,Tai'an,China
+2001,8546057,Saitama,Japan
+2001,8557715,Palampur,India
+2001,8565033,Surrey,Canada
+2001,8574181,Chandigarh,India
+2001,8599872,Delhi,India
+2001,8608201,Guangzhou,China
+2001,8627951,Santa Clara,United States
+2001,8630004,Anoka,United States
+2001,8671851,Beijing,China
+2001,8680256,Hyderabad,India
+2001,8681167,Lucknow,India
+2001,8692243,Pardubice,Czech Republic
+2001,8692453,Shanghai,China
+2001,8771212,Westchester,United States
+2001,8784519,Bucks,United States
+2001,8794561,Le Flore,United States
+2001,8802671,Wake,United States
+2001,8822074,Solano,United States
+2001,8824256,Bangalore,India
+2001,8843413,Bangalore,India
+2001,8843414,Bangalore,India
+2001,8843415,Bangalore,India
+2001,8845909,Wayne,United States
+2001,8847002,Tultitlán,Mexico
+2001,8847003,Tultitlán,Mexico
+2001,8847226,Bangalore,India
+2001,8878963,Stark,United States
+2001,8885972,Mumbai,India
+2001,8886408,Zengcheng,China
+2001,8926923,Mumbai,India
+2001,8926924,Mumbai,India
+2001,8949531,Oakland,United States
+2001,8977020,Mumbai,India
+2001,8977021,Mumbai,India
+2001,8977022,Mumbai,India
+2001,8977023,Mumbai,India
+2001,8992728,Alamance,United States
+2001,9037152,Montgomery,United States
+2001,9043805,Morris,United States
+2001,9059878,Hosur,India
+2001,9072652,Alipur,India
+2001,9073202,Beijing,China
+2001,9078921,Chizhou,China
+2001,9080467,Centro,Brazil
+2001,9090875,Fuzhou,China
+2001,9094619,Westchester,United States
+2001,9099650,Beijing,China
+2001,9099651,Alameda,United States
+2001,9099652,San Mateo,United States
+2001,9102945,Monterrey,Mexico
+2001,9121713,Sacramento,United States
+2001,9155965,Jorhat,India
+2001,9155966,Jorhat,India
+2001,9155967,Jorhat,India
+2001,9155968,Jorhat,India
+2001,9160404,Delhi,India
+2001,9167675,Hyderabad,India
+2001,9169232,Milwaukee,United States
+2001,9169233,Ozaukee,United States
+2001,9178964,Beijing,China
+2001,9198747,Jinhua,China
+2001,9223607,Guadalajara,Mexico
+2001,9231785,Santo Amaro,Brazil
+2001,9246584,Distrito Federal,Mexico
+2001,9252547,Dongguan,China
+2001,9252548,Dongguan,China
+2001,9255927,Waukesha,United States
+2001,9259955,Delhi,India
+2001,9260562,Guadalajara,Mexico
+2001,9276861,Contra Costa,United States
+2001,9276862,Davidson,United States
+2001,9276863,Distrito Federal,Mexico
+2001,9286267,Nkonkobe,South Africa
+2001,9310418,Waukesha,United States
+2001,9313711,Ankara,Turkey
+2001,9320336,Bangalore,India
+2001,9331651,Pune,India
+2001,9341108,Vinukonda,India
+2001,9341109,Vinukonda,India
+2001,9341110,Vinukonda,India
+2001,9341111,Vinukonda,India
+2001,9358500,Rosales,Mexico
+2001,9404431,Dutchess,United States
+2001,9423455,Prague,Czech Republic
+2001,9429699,Collin,United States
+2001,9430958,Dongguan,China
+2001,9430959,Fuzhou,China
+2001,9455131,Pompéia,Brazil
+2001,9464795,Alipur,India
+2001,9468004,Bangalore,India
+2001,9485702,Nkonkobe,South Africa
+2001,9487770,Fort Tondiarpet,India
+2001,9487771,Bangalore,India
+2001,9487772,Bangalore,India
+2001,9487773,Bangalore,India
+2001,9487774,Vinukonda,India
+2001,9487775,Hyderabad,India
+2001,9487779,Hyderabad,India
+2001,9487780,Hyderabad,India
+2001,9488533,Monterrey,Mexico
+2001,9488534,Wyoming,United States
+2001,9488535,Durham,United States
+2001,9488536,Orange,United States
+2001,9488537,Alamance,United States
+2001,9488549,Alamance,United States
+2001,9489312,Bangalore,India
+2001,9489313,Dallas,United States
+2001,9489314,Orange,United States
+2001,9490268,Bangalore,India
+2001,9490270,Bangalore,India
+2001,9490271,Bangalore,India
+2001,9490272,Bangalore,India
+2001,9490273,Sullivan,United States
+2001,9490274,Suffolk,United States
+2001,9490275,Montgomery,United States
+2001,9490301,Litchfield,United States
+2001,9491237,Middlesex,United States
+2001,9491238,Sullivan,United States
+2001,9491239,Sullivan,United States
+2001,9491240,Bangalore,India
+2001,9491241,Bangalore,India
+2001,9491739,Johnson,United States
+2001,9491740,City of Johannesburg,South Africa
+2001,9492203,Hyderabad,India
+2001,9492205,Addison,United States
+2001,9492206,Fannin,United States
+2001,9492207,Union,United States
+2001,9492667,Bangalore,India
+2001,9494789,Chittenden,United States
+2001,9496007,Guadalupe,Mexico
+2001,9496927,Sitamarhi,India
+2001,9496928,Jefferson,United States
+2001,9497160,Fairfield,United States
+2001,9497161,Morris,United States
+2001,9497250,Delhi,India
+2001,9497477,Bangalore,India
+2001,9497478,Bangalore,India
+2001,9497664,Saratoga,United States
+2001,9498642,King,United States
+2001,9500766,Toluca,Mexico
+2001,9501230,Hyderabad,India
+2001,9502831,Centro,Brazil
+2001,9502832,Centro,Brazil
+2001,9502833,Centro,Brazil
+2001,9502834,Centro,Brazil
+2001,9503173,Archuleta,United States
+2001,9511460,Santa Clara,United States
+2001,9511553,Torreón,Mexico
+2001,9513855,Santiago,Chile
+2001,9513856,Santiago,Chile
+2001,9513857,Santiago,Chile
+2001,9520344,Nadadores,Mexico
+2001,9529683,Bangalore,India
+2001,9534449,Shanghai,China
+2001,9534450,North West Leicestershire,United Kingdom
+2001,9534451,Uttlesford,United Kingdom
+2001,9534452,London,United Kingdom
+2001,9548275,City of Cape Town,South Africa
+2001,9575470,Heraklion,Greece
+2001,9580936,Toronto,Canada
+2001,9592308,Bangalore,India
+2001,9597808,Bangalore,India
+2001,9606262,San Luis Potosí,Mexico
+2001,9606265,Cadereyta Jiménez,Mexico
+2001,9607545,Ninghe,China
+2001,9622300,Vinukonda,India
+2001,9622577,Delhi,India
+2001,9624256,Dadri,India
+2001,9624258,Dadri,India
+2001,9634356,Alameda,United States
+2001,9634357,Bangalore,India
+2001,9644763,Vinukonda,India
+2001,9664547,Delhi,India
+2001,9670751,Neyagawa,Japan
+2001,9683074,Alipur,India
+2001,9683075,Alipur,India
+2001,9683076,Alipur,India
+2001,9688147,City of Cape Town,South Africa
+2001,9688148,City of Cape Town,South Africa
+2001,9695582,Pune,India
+2001,9702566,Alipur,India
+2001,9778187,Bangalore,India
+2001,9786365,Bangalore,India
+2001,9790357,Pune,India
+2001,9790358,Pune,India
+2001,9790359,Pune,India
+2001,9806902,Lucknow,India
+2001,9806903,Lucknow,India
+2001,9806904,Lucknow,India
+2001,9809017,Nasrullahganj,India
+2001,9812844,Lucknow,India
+2001,9814135,Shanghai,China
+2001,9816779,Shenzhen,China
+2001,9816780,Shenzhen,China
+2001,9817007,Shenzhen,China
+2001,9817008,Shenzhen,China
+2001,9817009,Shenzhen,China
+2001,9820896,Bangalore,India
+2001,9820897,Bangalore,India
+2001,9820898,Bangalore,India
+2001,9820899,Bangalore,India
+2001,9820900,Bangalore,India
+2001,9820901,Bangalore,India
+2001,9826197,Lucknow,India
+2001,9827629,Ingham,United States
+2001,9828852,Juárez,Mexico
+2001,9829593,Shenzhen,China
+2001,9830586,Udupi,India
+2001,9835062,Nanjing,China
+2001,9838591,Nanjing,China
+2001,9838763,Mumbai,India
+2001,9838764,San Mateo,United States
+2001,9839632,Centro-Sul,Brazil
+2001,9839633,Centro-Sul,Brazil
+2001,9839634,Centro-Sul,Brazil
+2001,9839635,Centro-Sul,Brazil
+2001,9839636,Centro-Sul,Brazil
+2001,9839726,Hartford,United States
+2001,9846763,Kemalpaşa,Turkey
+2001,9846764,Tampere,Finland
+2001,9847084,Nkonkobe,South Africa
+2001,9860417,Guadalupe,Mexico
+2001,9860424,Hidalgo,United States
+2001,9860431,Guadalupe,Mexico
+2001,9866437,Tel Aviv,Israel
+2001,9866438,Saitama,Japan
+2001,9866439,Sendai,Japan
+2001,9867189,Bangalore,India
+2001,9869862,Bangalore,India
+2001,9869863,Kottayam,India
+2001,9869986,Pune,India
+2001,9869987,New York,United States
+2001,9869988,New York,United States
+2001,9871075,Lucknow,India
+2001,9872328,Hyderabad,India
+2001,9872329,Hyderabad,India
+2001,9872330,Chittenden,United States
+2001,9873343,Beijing,China
+2001,9873931,San Mateo,United States
+2001,9875062,Santa Clara,United States
+2001,9875063,Santa Clara,United States
+2001,9875064,Santa Clara,United States
+2001,9875144,Johnson,United States
+2001,9875145,Johnson,United States
+2001,9875146,Changsha,China
+2001,9877735,Delhi,India
+2001,9877736,Delhi,India
+2001,9877737,Dadri,India
+2001,9877940,Utah,United States
+2001,9877941,Pune,India
+2001,9877942,Gwalior,India
+2001,9877943,Pune,India
+2001,9877944,Nagpur,India
+2001,9877945,Pune,India
+2001,9886233,Anshan,China
+2001,9888599,San Mateo,United States
+2001,9889677,Vinukonda,India
+2001,9893049,Delhi,India
+2001,9893053,Delhi,India
+2001,9893054,Delhi,India
+2001,9893055,Delhi,India
+2001,9893056,Delhi,India
+2001,9895025,Xinghua,China
+2001,9895026,Newcastle upon Tyne,United Kingdom
+2001,9895027,Hamilton,United States
+2001,9895659,Nanjing,China
+2001,9896427,Rosales,Mexico
+2001,9896483,Medellín,Mexico
+2001,9897499,Alipur,India
+2001,9897500,Alipur,India
+2001,9900433,Wuhan,China
+2001,9903384,Lucknow,India
+2001,9903385,Lucknow,India
+2001,9903386,Lucknow,India
+2001,9903387,Lucknow,India
+2001,9905082,Bangalore,India
+2001,9905083,Bangalore,India
+2001,9905644,Bangalore,India
+2001,9905645,Collin,United States
+2001,9906511,Hyderabad,India
+2001,9906512,Hyderabad,India
+2001,9907657,Oakland,United States
+2001,9918404,Lagos de Moreno,Mexico
+2001,9921049,Beijing,China
+2001,9925779,Shanghai,China
+2001,9925780,Shanghai,China
+2001,9925781,Shanghai,China
+2001,9926651,Nanjing,China
+2001,9929516,Delhi,India
+2001,9929964,Alipur,India
+2001,9929965,Alipur,India
+2001,9929966,Alipur,India
+2001,9929967,Alipur,India
+2001,9931445,Tianjin,China
+2001,9931446,Lucas,United States
+2001,9931447,Ouachita,United States
+2001,9932366,Mecklenburg,United States
+2001,9932367,Midland,United States
+2001,9935532,Distrito Federal,Mexico
+2001,9936501,Sandoval,United States
+2001,9936578,Se,Brazil
+2001,9936846,Bangalore,India
+2001,9937714,Alipur,India
+2001,9937715,Alipur,India
+2001,9937716,Alipur,India
+2001,9937717,Alipur,India
+2001,9938153,Bangalore,India
+2001,9938154,Bangalore,India
+2001,9938178,Bangalore,India
+2001,9939296,Beijing,China
+2001,9940796,Orange,United States
+2001,9940797,Los Angeles,United States
+2001,9944751,Nkonkobe,South Africa
+2001,9945123,Santa Clara,United States
+2001,9948646,Bangalore,India
+2001,9948647,Collin,United States
+2001,9948648,Union,United States
+2001,9949716,Beijing,China
+2001,9949717,Beijing,China
+2001,9949718,Beijing,China
+2001,9949719,Beijing,China
+2001,9958408,Shanghai,China
+2001,9958409,Shanghai,China
+2001,9958983,Minatitlán,Mexico
+2001,9959773,Washtenaw,United States
+2001,9960687,Vinukonda,India
+2001,9960688,Vinukonda,India
+2001,9960689,Vinukonda,India
+2001,9960690,Vinukonda,India
+2001,9961713,Fairfield,United States
+2001,9961714,Fairfield,United States
+2001,9961715,Johnson,United States
+2001,9961716,Istanbul,Turkey
+2001,9961717,Balikesir Merkezi Merkez,Turkey
+2001,9963070,Salamanca,Mexico
+2001,9965231,Beijing,China
+2001,9965232,Beijing,China
+2001,9965233,Beijing,China
+2001,9966687,Nkonkobe,South Africa
+2001,9968292,Guwahati,India
+2001,9970287,Hartford,United States
+2001,9970288,Hyderabad,India
+2001,9970289,Litchfield,United States
+2001,9970290,Litchfield,United States
+2001,9970392,Alipur,India
+2001,9975552,Nkonkobe,South Africa
+2001,9976159,Ensenada,Mexico
+2001,9976160,Ensenada,Mexico
+2001,9976161,Ensenada,Mexico
+2001,9976162,Ensenada,Mexico
+2001,9977274,Santa Clara,United States
+2001,9977275,Santa Clara,United States
+2001,9977276,Santa Clara,United States
+2001,9977277,Santa Clara,United States
+2001,9978210,Rosales,Mexico
+2001,9978474,Delhi,India
+2001,9980030,Hyderabad,India
+2001,9980031,Litchfield,United States
+2001,9982296,Bangalore,India
+2001,9982432,Cadereyta Jiménez,Mexico
+2001,9984287,Shenzhen,China
+2001,9984288,Shenzhen,China
+2001,9984289,Queens,United States
+2001,9984896,Santo André,Brazil
+2001,9989941,San Diego,United States
+2001,9990365,Nagpur,India
+2001,9990366,Pauri,India
+2001,9990367,Chandigarh,India
+2001,9990368,Alamance,United States
+2001,9993451,Kunshan,China
+2001,9993452,Kunshan,China
+2001,9993453,Kunshan,China
+2001,9993470,Mumbai,India
+2001,9993471,Mumbai,India
+2001,9993523,Kunshan,China
+2001,9994354,Vinukonda,India
+2001,9994355,Vinukonda,India
+2001,9994356,Vinukonda,India
+2001,9994363,Vinukonda,India
+2001,10003689,Shanghai,China
+2001,10003690,Shanghai,China
+2001,10008455,Beijing,China
+2001,10008456,Gwinnett,United States
+2001,10008457,Fulton,United States
+2001,10012014,Alipur,India
+2001,10012015,Alipur,India
+2001,10012016,Alipur,India
+2001,10012017,Alipur,India
+2001,10012018,Alipur,India
+2001,10012743,Alipur,India
+2001,10012744,Alipur,India
+2001,10013603,Jacareí,Brazil
+2001,10013604,Se,Brazil
+2001,10013688,Palampur,India
+2001,10013689,Palampur,India
+2001,10013690,Palampur,India
+2001,10013777,Saint Clair,United States
+2001,10013778,Nkonkobe,South Africa
+2001,10013779,Wayne,United States
+2001,10013780,Macomb,United States
+2001,10013781,Macomb,United States
+2001,10018983,Beijing,China
+2001,10020353,Ghaziabad,India
+2001,10022007,Talcahuano,Chile
+2001,10022008,Santa Clara,United States
+2001,10027562,Chani Mansar,India
+2001,10027563,Chani Mansar,India
+2001,10027565,Daegu,South Korea
+2001,10029382,Atizapán de Zaragoza,Mexico
+2001,10031347,Bangalore,India
+2001,10031515,Dehra Dun,India
+2001,10031516,Dehra Dun,India
+2001,10031518,Dehra Dun,India
+2001,10031519,Dehra Dun,India
+2001,10031521,Dehra Dun,India
+2001,10031522,Mumbai,India
+2001,10031523,Dehra Dun,India
+2001,10031524,Dehra Dun,India
+2001,10031540,Pune,India
+2001,10031541,Pune,India
+2001,10031542,Pune,India
+2001,10031548,Hyderabad,India
+2001,10031549,Hyderabad,India
+2001,10031550,Hyderabad,India
+2001,10031557,Lyon,France
+2001,10031558,Lyon,France
+2001,10031559,Pune,India
+2001,10031560,Pune,India
+2001,10031572,Dehra Dun,India
+2001,10031573,Dehra Dun,India
+2001,10033003,Wrexham,United Kingdom
+2001,10033004,Cardiff,United Kingdom
+2001,10033005,Flintshire,United Kingdom
+2001,10033934,Beijing,China
+2001,10046574,Istanbul,Turkey
+2001,10046575,Cook,United States
+2001,10047958,Dupage,United States
+2001,10047959,Cowley,United States
+2001,10047960,Dupage,United States
+2001,10048102,Hyderabad,India
+2001,10048103,Hyderabad,India
+2001,10049001,Coonoor,India
+2001,10049591,Egmore Nungabakkam,India
+2001,10049592,Dutchess,United States
+2001,10049593,Saratoga,United States
+2001,10055746,Orange,United States
+2001,10055747,Dongguan,China
+2001,10055748,Dongguan,China
+2001,10055749,Dongguan,China
+2001,10058209,Centro,Brazil
+2001,10058210,Mirim doce,Brazil
+2001,10058269,Mirim doce,Brazil
+2001,10058410,Zhuhai,China
+2001,10059275,Guadalajara,Mexico
+2001,10059276,Guadalajara,Mexico
+2001,10059671,Mysore,India
+2001,10059676,Mysore,India
+2001,10059677,Mysore,India
+2001,10059678,Mysore,India
+2001,10059679,Mysore,India
+2001,10059734,Palampur,India
+2001,10059748,Mysore,India
+2001,10059749,Mysore,India
+2001,10060004,Coimbatore,India
+2001,10061770,Dubuque,United States
+2001,10061771,New York,United States
+2001,10061772,City of Johannesburg,South Africa
+2001,10062438,Bangalore,India
+2001,10062439,Bangalore,India
+2001,10062907,City of Johannesburg,South Africa
+2001,10064325,Vinukonda,India
+2001,10064326,Vinukonda,India
+2001,10065361,Pune,India
+2001,10065362,Pune,India
+2001,10065423,Hyderabad,India
+2001,10065468,Hyderabad,India
+2001,10065469,Hyderabad,India
+2001,10065470,Hyderabad,India
+2001,10067793,Merrimack,United States
+2001,10068187,Nicolás Romero,Mexico
+2001,10068188,Toluca,Mexico
+2001,10069020,Erongarícuaro,Mexico
+2001,10069599,Saltillo,Mexico
+2001,10071044,Guadalajara,Mexico
+2001,10075439,Tinsukia,India
+2001,10075440,Bangalore,India
+2001,10075441,Tinsukia,India
+2001,10075442,Bangalore,India
+2001,10075443,Bangalore,India
+2001,10075444,Karlsruhe,Germany
+2001,10075640,Fairfax,United States
+2001,10076293,Chandigarh,India
+2001,10077773,Palampur,India
+2001,10077774,Palampur,India
+2001,10077775,Palampur,India
+2001,10079035,Bangalore,India
+2001,10081176,Guadalajara,Mexico
+2001,10084153,Nkonkobe,South Africa
+2001,10084154,Tuscola,United States
+2001,10084908,Pune,India
+2001,10084919,Hyderabad,India
+2001,10084920,Hyderabad,India
+2001,10084921,Hyderabad,India
+2001,10084922,Hyderabad,India
+2001,10085001,Delhi,India
+2001,10085002,Delhi,India
+2001,10085003,Delhi,India
+2001,10086002,Shijiazhuang,China
+2001,10086098,Shanghai,China
+2001,10086317,Hangzhou,China
+2001,10086318,Hangzhou,China
+2001,10087052,Karaikkudi,India
+2001,10087053,Karaikkudi,India
+2001,10087054,Karaikkudi,India
+2001,10087068,Chandigarh,India
+2001,10087186,Vinukonda,India
+2001,10087220,Hyderabad,India
+2001,10087221,Hyderabad,India
+2001,10087222,Hyderabad,India
+2001,10087223,Hyderabad,India
+2001,10087224,Hyderabad,India
+2001,10089274,San Luis Potosí,Mexico
+2001,10090899,Ekurhuleni,South Africa
+2001,10092186,Rosales,Mexico
+2001,10094992,Hyderabad,India
+2001,10094993,Hyderabad,India
+2001,10095032,Hyderabad,India
+2001,10095033,Hyderabad,India
+2001,10095034,Hyderabad,India
+2001,10095060,Dhanbad,India
+2001,10095077,Hyderabad,India
+2001,10095082,Hyderabad,India
+2001,10095083,Hyderabad,India
+2001,10095091,Medinipur,India
+2001,10095092,Medinipur,India
+2001,10095099,Mysore,India
+2001,10095100,Mysore,India
+2001,10095101,Mysore,India
+2001,10095311,Delhi,India
+2001,10095312,Delhi,India
+2001,10095327,South Cambridgeshire,United Kingdom
+2001,10096009,Snohomish,United States
+2001,10097214,Vinukonda,India
+2001,10097215,Vinukonda,India
+2001,10097661,Delhi,India
+2001,10097662,Delhi,India
+2001,10098093,Tōgō,Japan
+2001,10099551,Jingmen,China
+2001,10100419,Shanghai,China
+2001,10100420,Rotterdam,Netherlands
+2001,10100421,Litchfield,United States
+2001,10101100,Xiamen,China
+2001,10101101,Xiamen,China
+2001,10101586,Hyderabad,India
+2001,10101587,Hyderabad,India
+2001,10101589,Vinukonda,India
+2001,10101590,Vinukonda,India
+2001,10105653,Alipur,India
+2001,10105654,Alipur,India
+2001,10105761,Vinukonda,India
+2001,10105762,Vinukonda,India
+2001,10109886,Bangalore,India
+2001,10109887,Bangalore,India
+2001,10112856,Henry,United States
+2001,10112857,Worcester,United States
+2001,10112858,Oakland,United States
+2001,10112859,Monmouth,United States
+2001,10114291,Ji An,China
+2001,10114292,Ji An,China
+2001,10114293,Queens,United States
+2001,10116902,Delhi,India
+2001,10119387,Punalur,India
+2001,10119388,Stafford,United States
+2001,10119389,South Cambridgeshire,United Kingdom
+2001,10119609,Beijing,China
+2001,10119610,Beijing,China
+2001,10119611,Beijing,China
+2001,10119612,Beijing,China
+2001,10121989,City of Cape Town,South Africa
+2001,10121990,City of Cape Town,South Africa
+2001,10121991,City of Cape Town,South Africa
+2001,10129905,Shenzhen,China
+2001,10129906,Changzhou,China
+2001,10129907,San Bernardino,United States
+2001,10130003,Egmore Nungabakkam,India
+2001,10131607,Saltillo,Mexico
+2001,10131608,Saltillo,Mexico
+2001,10131629,Saltillo,Mexico
+2001,10131630,Saltillo,Mexico
+2001,10132506,Zengcheng,China
+2001,10148483,Coquitlam,Canada
+2001,10148484,Vancouver,Canada
+2001,10148485,Centro,Brazil
+2001,10151677,Mumbai,India
+2001,10158989,Bangalore,India
+2001,10158990,Chaves,United States
+2001,10158991,Anderson,United States
+2001,10158992,Vanderburgh,United States
+2001,10160253,Delhi,India
+2001,10160280,Allahabad,India
+2001,10160281,Allahabad,India
+2001,10162235,Hyderabad,India
+2001,10162236,Hyderabad,India
+2001,10162237,Hyderabad,India
+2001,10162238,Hyderabad,India
+2001,10162239,Hyderabad,India
+2001,10162240,Hyderabad,India
+2001,10164471,Jiujiang,China
+2001,10166247,Beijing,China
+2001,10166474,Chandigarh,India
+2001,10168249,Nanjing,China
+2001,10168250,Nanjing,China
+2001,10168251,Nanjing,China
+2001,10168252,Nanjing,China
+2001,10168253,Nanjing,China
+2001,10171573,Santa Clara,United States
+2001,10172505,Bangalore,India
+2001,10172793,Bangalore,India
+2001,10172835,Cook,United States
+2001,10172836,Jinhua,China
+2001,10172907,Mumbai,India
+2001,10175258,Kovvur,India
+2001,10175330,Somerset,United States
+2001,10175929,Virudunagar,India
+2001,10184078,San Diego,United States
+2001,10184900,Fort Tondiarpet,India
+2001,10185713,Araraquara,Brazil
+2001,10185789,Guadalajara,Mexico
+2001,10187624,Xinmin,China
+2001,10187625,Xinmin,China
+2001,10187626,Xinmin,China
+2001,10187627,Xinmin,China
+2001,10187628,Xinmin,China
+2001,10187629,Xinmin,China
+2001,10187630,Xinmin,China
+2001,10187631,Beijing,China
+2001,10189893,Beijing,China
+2001,10189894,Beijing,China
+2001,10192468,Ninghe,China
+2001,10192469,Douglas,United States
+2001,10192470,Douglas,United States
+2001,10192500,Guadalajara,Mexico
+2001,10194538,City of Johannesburg,South Africa
+2001,10195656,Delhi,India
+2001,10195657,Delhi,India
+2001,10195658,Delhi,India
+2001,10195659,Delhi,India
+2001,10199939,Delhi,India
+2001,10199940,Gurgaon,India
+2001,10199941,Delhi,India
+2001,10199942,Delhi,India
+2001,10203812,Nkonkobe,South Africa
+2001,10203813,Nkonkobe,South Africa
+2001,10209319,Niterói,Brazil
+2001,10209320,Centro,Brazil
+2001,10209429,Calolziocorte,Italy
+2001,10212069,Santa Clara,United States
+2001,10212224,Loudon,United States
+2001,10212404,San Diego,United States
+2001,10212821,Pune,India
+2001,10212979,Wake,United States
+2001,10212980,Fort Tondiarpet,India
+2001,10212981,Wake,United States
+2001,10215638,Vinukonda,India
+2001,10215639,Vinukonda,India
+2001,10217060,Kankauli,India
+2001,10217061,King,United States
+2001,10217062,Bangalore,India
+2001,10219535,Shanghai,China
+2001,10220101,Beijing,China
+2001,10220135,Aurangabad,India
+2001,10220136,Aurangabad,India
+2001,10220138,Mumbai,India
+2001,10221644,Middlesex,United States
+2001,10221645,Se,Brazil
+2001,10222358,Horsens,Denmark
+2001,10222359,Istanbul,Turkey
+2001,10222416,Delhi,India
+2001,10222417,Delhi,India
+2001,10222418,Westchester,United States
+2001,10222419,King,United States
+2001,10222420,Westchester,United States
+2001,10223055,Hyderabad,India
+2001,10223056,Hyderabad,India
+2001,10223057,Hyderabad,India
+2001,10223058,Hyderabad,India
+2001,10223059,Hyderabad,India
+2001,10224375,Mumbai,India
+2001,10225310,Denver,United States
+2001,10227987,Bangalore,India
+2001,10242764,Naucalpan de Juárez,Mexico
+2001,10242765,Naucalpan de Juárez,Mexico
+2001,10242766,Naucalpan de Juárez,Mexico
+2001,10259106,Bangalore,India
+2001,10259566,Beijing,China
+2001,10269437,Chengalpattu,India
+2001,10269438,New York,United States
+2001,10269973,Dutchess,United States
+2001,10272057,Alipur,India
+2001,10274411,Beijing,China
+2001,10274412,Beijing,China
+2001,10274810,Jaitaran,India
+2001,10276253,Mumbai,India
+2001,10278382,Beijing,China
+2001,10278383,Beijing,China
+2001,10278384,Beijing,China
+2001,10285168,Distrito Federal,Mexico
+2001,10289427,Medinipur,India
+2001,10289688,Nkonkobe,South Africa
+2001,10289689,Oakland,United States
+2001,10289737,Guadalajara,Mexico
+2001,10289738,Guadalajara,Mexico
+2001,10300517,Se,Brazil
+2001,10300518,Se,Brazil
+2001,10300519,Se,Brazil
+2001,10300520,Se,Brazil
+2001,10306860,Beijing,China
+2001,10306861,Beijing,China
+2001,10306999,Ethekwini,South Africa
+2001,10307475,Guadalajara,Mexico
+2001,10308276,Delhi,India
+2001,10310107,Nadadores,Mexico
+2001,10310909,Beijing,China
+2001,10317127,Bangalore,India
+2001,10317128,San Diego,United States
+2001,10318588,Turaiyur,India
+2001,10318589,Turaiyur,India
+2001,10320134,Ankara,Turkey
+2001,10322923,Tampere,Finland
+2001,10322924,Guadalajara,Mexico
+2001,10325049,Juárez,Mexico
+2001,10325050,Montgomery,United States
+2001,10325051,Montgomery,United States
+2001,10325182,Bangalore,India
+2001,10326011,Delhi,India
+2001,10329393,Nkonkobe,South Africa
+2001,10329394,Macomb,United States
+2001,10337150,Distrito Federal,Mexico
+2001,10339578,Nadadores,Mexico
+2001,10339579,Nadadores,Mexico
+2001,10345989,Bangalore,India
+2001,10348419,Hyderabad,India
+2001,10348420,Hyderabad,India
+2001,10348421,Hyderabad,India
+2001,10348422,Hyderabad,India
+2001,10348679,Shanghai,China
+2001,10348680,Shanghai,China
+2001,10350140,Shenzhen,China
+2001,10354334,Dongguan,China
+2001,10354335,Dongguan,China
+2001,10354336,Dongguan,China
+2001,10354337,Dongguan,China
+2001,10357190,Palampur,India
+2001,10357191,Palampur,India
+2001,10357192,Palampur,India
+2001,10358130,La Paz,Mexico
+2001,10361663,Newcastle upon Tyne,United Kingdom
+2001,10361664,Newcastle upon Tyne,United Kingdom
+2001,10364029,Bangalore,India
+2001,10366159,Se,Brazil
+2001,10367860,Nanjing,China
+2001,10367861,Nanjing,China
+2001,10370106,Lagoa,Brazil
+2001,10370959,Durgapur,India
+2001,10370960,Alipur,India
+2001,10371434,Guangzhou,China
+2001,10371435,Guangzhou,China
+2001,10371468,Mumbai,India
+2001,10371469,Delhi,India
+2001,10371470,Middlesex,United States
+2001,10371471,Somerset,United States
+2001,10373198,Beijing,China
+2001,10388851,Centro,Brazil
+2001,10388852,Joinville,Brazil
+2001,10389903,Chengdu,China
+2001,10397587,Beijing,China
+2001,10398100,Shenzhen,China
+2001,10399404,Bangalore,India
+2001,10399964,Beijing,China
+2001,10400480,Pune,India
+2001,10400481,Santa Clara,United States
+2001,10401646,Beijing,China
+2001,10404857,Yangjiang,China
+2001,10404858,Utah,United States
+2001,10405899,Vinukonda,India
+2001,10407425,Tultitlán,Mexico
+2001,10411197,Xinghua,China
+2001,10411198,San Diego,United States
+2001,10412272,Salt Lake,United States
+2001,10415877,Chizhou,China
+2001,10420078,Faridabad,India
+2001,10420079,Faridabad,India
+2001,10420080,Faridabad,India
+2001,10420081,Faridabad,India
+2001,10420082,Faridabad,India
+2001,10420083,Faridabad,India
+2001,10420085,Faridabad,India
+2001,10420185,Rosales,Mexico
+2001,10420186,Mexicali,Mexico
+2001,10422278,Istanbul,Turkey
+2001,10422279,Istanbul,Turkey
+2001,10422280,Istanbul,Turkey
+2001,10422314,Kandıra,Turkey
+2001,10423222,Dresden,Germany
+2001,10423223,Ninghe,China
+2001,10424239,Bangalore,India
+2001,10424240,Bangalore,India
+2001,10427737,Hyderabad,India
+2001,10427739,Hyderabad,India
+2001,10428946,Grafton,United States
+2001,10434698,Cadereyta Jiménez,Mexico
+2001,10438005,Santa Clara,United States
+2001,10438006,Fort Tondiarpet,India
+2001,10439220,Shanghai,China
+2001,10439221,Shanghai,China
+2001,10441070,Xiamen,China
+2001,10441071,Chelan,United States
+2001,10443801,Delhi,India
+2001,10445141,Pune,India
+2001,10445142,San Francisco,United States
+2001,10445143,Alameda,United States
+2001,10451268,Distrito Federal,Mexico
+2001,10451576,Dallas,United States
+2001,10451577,Wake,United States
+2001,10451578,Tompkins,United States
+2001,10452813,Bangalore,India
+2001,10454730,Ambad,India
+2001,10454731,Santa Clara,United States
+2001,10459931,Ankang,China
+2001,10460390,Xinmin,China
+2001,10460391,Beijing,China
+2001,10460613,Shenzhen,China
+2001,10463667,Santiago,Chile
+2001,10464553,Shenyang Shì,China
+2001,10466271,Juárez,Mexico
+2001,10466272,Hennepin,United States
+2001,10469197,Orange,United States
+2001,10470064,Nanjing,China
+2001,10481729,Gwinnett,United States
+2001,10481730,Saint Louis,United States
+2001,10484076,Aricanduva,Brazil
+2001,10484077,Wayne,United States
+2001,10485235,Maribyrnong,Australia
+2001,10485236,Nkonkobe,South Africa
+2001,10490331,Vinukonda,India
+2001,10491190,Shijiazhuang,China
+2001,10492184,Old Heritage City,India
+2001,10492185,Old Heritage City,India
+2001,10492186,Old Heritage City,India
+2001,10492187,Old Heritage City,India
+2001,10492188,Old Heritage City,India
+2001,10492189,Old Heritage City,India
+2001,10492190,Old Heritage City,India
+2001,10493082,Bangalore,India
+2001,10493083,Dutchess,United States
+2001,10494022,Changde,China
+2001,10494819,Centro,Brazil
+2001,10494820,Centro,Brazil
+2001,10494821,Centro,Brazil
+2001,10496948,Aurangabad,India
+2001,10496949,Aurangabad,India
+2001,10498167,Delhi,India
+2001,10505305,Delhi,India
+2001,10505306,Delhi,India
+2001,10505307,Delhi,India
+2001,10505308,Delhi,India
+2001,10505309,Delhi,India
+2001,10505902,Distrito Federal,Mexico
+2001,10507533,Blumenau,Brazil
+2001,10507534,Campo do Coelho,Brazil
+2001,10507535,Broward,United States
+2001,10509969,Hermosillo,Mexico
+2001,10510966,Warren,United States
+2001,10511299,Lucknow,India
+2001,10512812,San Diego,United States
+2001,10515381,Sanming,China
+2001,10515382,Sanming,China
+2001,10516704,Delaware,United States
+2001,10517281,Santiago,Chile
+2001,10518100,Alipur,India
+2001,10518101,Alipur,India
+2001,10518102,Alipur,India
+2001,10518103,Alipur,India
+2001,10518565,Cadereyta Jiménez,Mexico
+2001,10519699,Rosales,Mexico
+2001,10519700,Saginaw,United States
+2001,10524532,Hyderabad,India
+2001,10525255,King,United States
+2001,10525256,Cochin,India
+2001,10527676,Beroun,Czech Republic
+2001,10528777,Bangalore,India
+2001,10528888,Beijing,China
+2001,10529638,Se,Brazil
+2001,10529639,Se,Brazil
+2001,10529640,Se,Brazil
+2001,10531633,Shijiazhuang,China
+2001,10532173,Nkonkobe,South Africa
+2001,10533109,Se,Brazil
+2001,10533110,Se,Brazil
+2001,10533111,Se,Brazil
+2001,10534576,Chihuahua,Mexico
+2001,10534718,Ekurhuleni,South Africa
+2001,10534719,Ekurhuleni,South Africa
+2001,10535180,Bombay,India
+2001,10540954,Delhi,India
+2001,10540955,King,United States
+2001,10540956,Bangalore,India
+2001,10541919,Alipur,India
+2001,10541920,Hyderabad,India
+2001,10542508,Santa Clara,United States
+2001,10542509,Bangalore,India
+2001,10543351,Changchun,China
+2001,10544262,Centro,Brazil
+2001,10544263,Cass,United States
+2001,10548820,Delhi,India
+2001,10549406,Guangzhou,China
+2001,10549659,Ottawa,Canada
+2001,10549660,Bombay,India
+2001,10549661,Ottawa,Canada
+2001,10549662,Ottawa,Canada
+2001,10551869,Shenzhen,China
+2001,10554393,Delhi,India
+2001,10554394,Delhi,India
+2001,10554633,Chandigarh,India
+2001,10556433,Stellenbosch,South Africa
+2001,10557022,Hengyang Shì,China
+2001,10557180,Chengdu,China
+2001,10557181,Chengdu,China
+2001,10560874,Mysore,India
+2001,10560875,Bangalore,India
+2001,10560876,Bangalore,India
+2001,10560877,Bangalore,India
+2001,10567449,Shanghai,China
+2001,10567451,Shanghai,China
+2001,10567452,Shanghai,China
+2001,10567585,Leamington,Canada
+2001,10567586,Nkonkobe,South Africa
+2001,10567971,Rosales,Mexico
+2001,10569523,Shenzhen,China
+2001,10569524,Shenzhen,China
+2001,10569525,Shenzhen,China
+2001,10569842,San Mateo,United States
+2001,10571314,Waynesboro,United States
+2001,10571602,Chunchura,India
+2001,10571603,Alipur,India
+2001,10571604,Lafayette,United States
+2001,10574638,Chandigarh,India
+2001,10574639,Chandigarh,India
+2001,10574640,Chandigarh,India
+2001,10574641,Chandigarh,India
+2001,10574642,Chandigarh,India
+2001,10574643,Chandigarh,India
+2001,10574644,Chandigarh,India
+2001,10577604,Dallas,United States
+2001,10577605,Brazos,United States
+2001,10577606,Bangalore,India
+2001,10578741,Nkonkobe,South Africa
+2001,10578742,Washtenaw,United States
+2001,10578743,Oakland,United States
+2001,10578744,Livingston,United States
+2001,10578745,Macomb,United States
+2001,10581030,Ekurhuleni,South Africa
+2001,10582417,Pune,India
+2001,10582418,Pune,India
+2001,10588711,Westchester,United States
+2001,10588712,Westchester,United States
+2001,10590978,Pune,India
+2001,10590979,Pune,India
+2001,10591617,Ankara,Turkey
+2001,10591858,Travis,United States
+2001,10593192,Williamson,United States
+2001,10593193,Kanpur,India
+2001,10593194,Santa Clara,United States
+2001,10593195,Santa Clara,United States
+2001,10601334,Livingston,United States
+2001,10601335,Oakland,United States
+2001,10602100,Mumbai,India
+2001,10602101,Mumbai,India
+2001,10602102,Mumbai,India
+2001,10602103,Mumbai,India
+2001,10602104,Mumbai,India
+2001,10602830,Dongguan,China
+2001,10608243,Santiago,Chile
+2001,10608586,Ankang,China
+2001,10608587,Ankang,China
+2001,10615630,City of Johannesburg,South Africa
+2001,10615718,Fuzhou,China
+2001,10616352,Guangzhou,China
+2001,10618569,Durgapur,India
+2001,10618832,Nanjing,China
+2001,10621348,Dallas,United States
+2001,10621360,Guadalajara,Mexico
+2001,10621477,Ankang,China
+2001,10621478,Ankang,China
+2001,10624679,Querétaro,Mexico
+2001,10630457,Guangzhou,China
+2001,10630755,Niterói,Brazil
+2001,10630756,Douglas,United States
+2001,10632605,Santa Clara,United States
+2001,10632606,Delhi,India
+2001,10632607,Alameda,United States
+2001,10634062,Nanjing,China
+2001,10636953,Guangzhou,China
+2001,10636954,Summit,United States
+2001,10636955,Summit,United States
+2001,10646924,Ankang,China
+2001,10647576,Beijing,China
+2001,10648726,Aguascalientes,Mexico
+2001,10650811,Ankara,Turkey
+2001,10650812,Ankara,Turkey
+2001,10650813,Story,United States
+2001,10652216,Lianyuan,China
+2001,10653449,Vinukonda,India
+2001,10653450,Vinukonda,India
+2001,10653451,Vinukonda,India
+2001,10653452,Vinukonda,India
+2001,10653453,Vinukonda,India
+2001,10653454,Vishakhapatnam,India
+2001,10653943,Bangalore,India
+2001,10653944,Bangalore,India
+2001,10654863,Beijing,China
+2001,10654864,Beijing,China
+2001,10657714,Shanghai,China
+2001,10657715,Shanghai,China
+2001,10657716,Shanghai,China
+2001,10660276,Beijing,China
+2001,10660943,Cuyahoga,United States
+2001,10660944,Glynn,United States
+2001,10662198,Bangalore,India
+2001,10662848,Tijuana,Mexico
+2001,10662849,San Diego,United States
+2001,10662945,Prague,Czech Republic
+2001,10662946,Prague,Czech Republic
+2001,10662947,Hyderabad,India
+2001,10662950,Malatya Merkezi,Turkey
+2001,10663009,Santa Clara,United States
+2001,10663010,Santa Clara,United States
+2001,10663011,Fort Tondiarpet,India
+2001,10663827,İskenderun,Turkey
+2001,10664601,Collin,United States
+2001,10665772,Ruichang,China
+2001,10667623,Changchun,China
+2001,10668253,Santa Clara,United States
+2001,10668254,Bangalore,India
+2001,10671085,Shanghai,China
+2001,10671086,Ozaukee,United States
+2001,10671882,Nantong,China
+2001,10673495,Fort Tondiarpet,India
+2001,10674132,Shenzhen,China
+2001,10676108,Hanmakonda,India
+2001,10676109,Nagar Karnul,India
+2001,10676629,Chengdu,China
+2001,10676630,Chengdu,China
+2001,10676631,Chengdu,China
+2001,10676632,Chengdu,China
+2001,10677065,Xiamen,China
+2001,10677066,Xiamen,China
+2001,10677092,Naucalpan de Juárez,Mexico
+2001,10677093,Saint Charles,United States
+2001,10677094,Sacramento,United States
+2001,10677095,Miami-Dade,United States
+2001,10679194,Distrito Federal,Mexico
+2001,10680594,Hennepin,United States
+2001,10680614,Wuhan,China
+2001,10681779,Chaves,United States
+2001,10681780,Se,Brazil
+2001,10682192,Shenzhen,China
+2001,10682980,Sanilac,United States
+2001,10684511,Se,Brazil
+2001,10693448,Nkonkobe,South Africa
+2001,10693709,Nanjing,China
+2001,10693710,Nanjing,China
+2001,10693711,Nanjing,China
+2001,10693712,Tokushima,Japan
+2001,10693713,San Diego,United States
+2001,10696713,Guadalajara,Mexico
+2001,10697313,Ekurhuleni,South Africa
+2001,10697514,Oakland,United States
+2001,10697515,Wayne,United States
+2001,10697546,Fort Tondiarpet,India
+2001,10697547,Trivandrum,India
+2001,10697548,Brevard,United States
+2001,10697549,Collin,United States
+2001,10697972,San Diego,United States
+2001,10698798,King,United States
+2001,10699106,Ekurhuleni,South Africa
+2001,10699107,City of Johannesburg,South Africa
+2001,10699108,Ekurhuleni,South Africa
+2001,10699111,Vinukonda,India
+2001,10699471,Beijing,China
+2001,10703410,Guadalajara,Mexico
+2001,10704140,Santana de Parnaíba,Brazil
+2001,10710541,Shanghai,China
+2001,10710542,Shanghai,China
+2001,10710543,Handan shì,China
+2001,10710544,Handan shì,China
+2001,10710933,Porto Alegre,Brazil
+2001,10710934,Alachua,United States
+2001,10710935,Lancaster,United States
+2001,10710936,Alachua,United States
+2001,10715876,Alipur,India
+2001,10715877,Alipur,India
+2001,10715878,Alipur,India
+2001,10715879,Alipur,India
+2001,10715880,Tel Aviv,Israel
+2001,10717252,Mysore,India
+2001,10717717,Palampur,India
+2001,10717718,Palampur,India
+2001,10720856,Nanjing,China
+2001,10728890,Bangalore,India
+2001,10728891,Travis,United States
+2001,10737190,Zengcheng,China
+2001,10737191,Chesterfield,United States
+2001,10737192,Delaware,United States
+2001,10737197,Santiago,Chile
+2001,10737277,Porto Alegre,Brazil
+2001,10737310,Shanghai,China
+2001,10737604,Hangzhou,China
+2001,10739204,Beijing,China
+2001,10739205,Harris,United States
+2001,10740111,Bangalore,India
+2001,10741161,Bangalore,India
+2001,10741348,Shirol,India
+2001,10742072,Hermosillo,Mexico
+2001,10742073,El Paso,United States
+2001,10742074,El Paso,United States
+2001,10747858,Bangalore,India
+2001,10748250,Atoyatempan,Mexico
+2001,10748304,Bangalore,India
+2001,10748305,Bangalore,India
+2001,10750142,Beijing,China
+2001,10751142,Distrito Federal,Mexico
+2001,10751143,Cuernavaca,Mexico
+2001,10751144,Distrito Federal,Mexico
+2001,10751145,Distrito Federal,Mexico
+2001,10751146,Distrito Federal,Mexico
+2001,10751147,Distrito Federal,Mexico
+2001,10752636,Pune,India
+2001,10752637,Pune,India
+2001,10753310,Zhengzhou,China
+2001,10753311,Zhengzhou,China
+2001,10753312,Zhengzhou,China
+2001,10753313,Zhengzhou,China
+2001,10753418,Puerto Vallarta,Mexico
+2001,10754178,Bangalore,India
+2001,10755823,Hathras,India
+2001,10757324,Khandwa,India
+2001,10757327,Khandwa,India
+2001,10757720,Broward,United States
+2001,10757721,Machilipatnam,India
+2001,10757722,Broward,United States
+2001,10872690,Bangalore,India
+2001,10872691,Bangalore,India
+2001,10872692,Delhi,India
+2001,10875919,Collin,United States
+2001,10875920,Beijing,China
+2001,10981144,Bangalore,India
+2001,11005512,Cuyahoga,United States
+2001,11005513,Hyderabad,India
+2001,11005514,Summit,United States
+2001,11119350,Bangalore,India
+2001,12469994,Amöneburg,Germany
+2001,12470552,Ludwigshafen am Rhein,Germany
+2001,12470695,Campo Limpo Paulista,Brazil
+2001,12471054,Beijing,China
+2001,12471295,Beijing,China
+2001,12472344,Delhi,India
+2001,12472351,Delhi,India
+2001,12475868,Santa Clara,United States
+2001,12477028,Langweid a. Lech,Germany
+2001,12477198,Santo André,Brazil
+2001,12478297,Shanghai,China
+2001,12478298,Beijing,China
+2001,12485498,Mutterstadt,Germany
+2001,12486714,Beijing,China
+2001,12486716,Hefei,China
+2001,12486734,Guangzhou,China
+2001,12487537,Beijing,China
+2001,12487997,Ahmadabad,India
+2001,12488015,Mumbai,India
+2001,12490484,Beijing,China
+2001,12495101,Ahmadabad,India
+2001,12501179,Lianyungang,China
+2001,12501181,Lianyungang,China
+2001,12505626,Shenzhen,China
+2001,12506869,São José dos Pinhais,Brazil
+2001,12507412,Shenzhen,China
+2001,12522427,Shanghai,China
+2001,12522781,Stuttgart,Germany
+2001,12522962,Velbert,Germany
+2001,12523674,Wuppertal,Germany
+2001,12524341,Vadodara,India
+2001,12524595,Schoonhoven,Netherlands
+2001,12526385,Gurgaon,India
+2001,12526562,City of Johannesburg,South Africa
+2001,12529410,Joinville,Brazil
+2001,12529428,Dalian,China
+2001,12530684,Jiangyin,China
+2001,12532265,Joinville,Brazil
+2001,12532427,Berlin,Germany
+2001,12532429,Berlin,Germany
+2001,12533422,Belfast,United Kingdom
+2001,12533915,Lanzhou,China
+2001,12536591,Delhi,India
+2001,12539287,Shanghai,China
+2001,12539303,Gurgaon,India
+2001,12539414,Delhi,India
+2001,12542356,Shijiazhuang,China
+2001,12542463,Gurgaon,India
+2001,12545670,Shenzhen,China
+2001,12546131,Bad Krozingen,Germany
+2001,12547810,Paris,France
+2001,12548674,Camarsac,France
+2001,12562945,Dadri,India
+2001,12563813,Pune,India
+2001,12565070,Beijing,China
+2001,12565980,Yanqing,China
+2001,12566981,Joinville,Brazil
+2001,12568186,Baba Bakala,India
+2001,12568204,Anda,China
+2001,12570322,Shanghai,China
+2001,12574953,Joinville,Brazil
+2001,12575299,Shanghai,China
+2001,12575770,Beijing,China
+2001,12578379,Dholka,India
+2001,12578593,Mylapore Tiruvallikk,India
+2001,12578803,Seoul,South Korea
+2001,12583130,Greven,Germany
+2001,12584140,Delhi,India
+2001,12585606,Beijing,China
+2001,12586975,Beijing,China
+2001,12588784,West Oxfordshire,United Kingdom
+2001,12589293,Mannheim,Germany
+2001,12590585,Gurgaon,India
+2001,12598517,Beijing,China
+2001,12598587,Beijing,China
+2001,12600881,Shanghai,China
+2001,12601971,Beijing,China
+2001,12605177,Chengdu,China
+2001,12605266,Ahmadabad,India
+2001,12608805,Altleiningen,Germany
+2001,12609654,Gurgaon,India
+2001,12612275,Wuppertal,Germany
+2001,12612649,Hégenheim,France
+2001,12613583,Shenzhen,China
+2001,12615631,Shenzhen,China
+2001,12616033,Eitorf,Germany
+2001,12616234,Viernheim,Germany
+2001,12618152,Beijing,China
+2001,12619716,Bela Vista,Brazil
+2001,12626784,Dongguan,China
+2001,12633544,Suwon,South Korea
+2001,12633821,Seoul,South Korea
+2001,12636697,Hwaseong,South Korea
+2001,12637749,Andong,South Korea
+2001,12689232,San Pedro Cholula,Mexico
+2001,12690794,Barra da Tijuca,Brazil
+2001,12692360,Joinville,Brazil
+2001,12692361,Joinville,Brazil
+2001,12692725,Joinville,Brazil
+2001,12692914,Piracicaba,Brazil
+2001,12692916,Rio Claro,Brazil
+2001,12692918,Rio Claro,Brazil
+2001,12692919,Rio Claro,Brazil
+2001,12692921,Rio Claro,Brazil
+2001,12693018,Itaim Bibi,Brazil
+2001,12693020,Santo André,Brazil
+2001,12693331,Rio Comprido,Brazil
+2001,12694657,Tianjin,China
+2001,12694658,Tianjin,China
+2001,12694660,Tianjin,China
+2001,12694661,Fuzhou,China
+2001,12694663,Tianjin,China
+2001,12694691,Campo Grande,Brazil
+2001,12696000,Mumbai,India
+2001,12696033,Karimnagar,India
+2001,12697097,Guadalajara,Mexico
+2001,12697591,Gar,China
+2001,12698936,Valinhos,Brazil
+2001,12701102,Mumbai,India
+2001,12704106,Taiyuan,China
+2001,12972173,Vaterstetten,Germany
+2001,12974785,Jardim Belval,Brazil
+2001,12977739,Köngen,Germany
+2001,12984819,Duisburg,Germany
+2001,12985790,Krefeld,Germany
+2001,12986383,Köln,Germany
+2001,12987142,Helsinki,Finland
+2001,12990402,Bangalore,India
+2001,12991733,Bangalore,India
+2001,12993739,Nurmijärvi,Finland
+2001,12994772,Beijing,China
+2001,13002915,Düsseldorf,Germany
+2001,13003948,Delhi,India
+2001,13005375,Campinas,Brazil
+2001,13005530,Erkrath,Germany
+2001,13006134,Gelsenkirchen,Germany
+2001,13012613,Beijing,China
+2001,13012614,Beijing,China
+2001,13012615,Beijing,China
+2001,13012616,Beijing,China
+2001,13012617,Beijing,China
+2001,13012618,Shenzhen,China
+2001,13012619,Beijing,China
+2001,13012620,Beijing,China
+2001,13012622,Beijing,China
+2001,13012623,Beijing,China
+2001,13013434,Joinville,Brazil
+2001,13015525,Ceyhan,Turkey
+2001,13017080,Mambalam Gundy,India
+2001,13021741,Pune,India
+2001,13023899,Thane,India
+2001,13023900,Thane,India
+2001,13033806,Shenzhen,China
+2001,13033825,Gönnheim,Germany
+2001,13034791,Dholka,India
+2001,13037264,Istanbul,Turkey
+2001,13037265,Istanbul,Turkey
+2001,13037266,Istanbul,Turkey
+2001,13037324,Shenzhen,China
+2001,13037325,Zhuhai,China
+2001,13037418,Gebze,Turkey
+2001,13037419,Gebze,Turkey
+2001,13037445,Vitoria,Brazil
+2001,13037447,Bilbao,Spain
+2001,13045079,Ludwigsburg,Germany
+2001,13046836,Lot 29,Canada
+2001,13046837,Charlottetown,Canada
+2001,13046839,Fredericton,Canada
+2001,13046840,Santiago,Chile
+2001,13046841,Santiago,Chile
+2001,13047242,Joinville,Brazil
+2001,13047905,Shanghai,China
+2001,13048450,Joinville,Brazil
+2001,13048451,Joinville,Brazil
+2001,13048452,Joinville,Brazil
+2001,13048454,Se,Brazil
+2001,13049215,Helsinki,Finland
+2001,13049216,Helsinki,Finland
+2001,13049467,City of Johannesburg,South Africa
+2001,13049476,Pune,India
+2001,13050853,Fort Tondiarpet,India
+2001,13054183,Neyyattinkara,India
+2001,13054995,Ethekwini,South Africa
+2001,13054996,Ethekwini,South Africa
+2001,13056325,Wien,Austria
+2001,13056386,Tulancingo de Bravo,Mexico
+2001,13056572,Shanghai,China
+2001,13059005,Shenzhen,China
+2001,13059006,Beijing,China
+2001,13059800,Bor,Turkey
+2001,13060038,Ekurhuleni,South Africa
+2001,13060534,Xiamen,China
+2001,13060535,Franklin,United States
+2001,13062140,Heidelberg,Germany
+2001,13063469,Santeny,France
+2001,13063470,Santeny,France
+2001,13064065,Shenzhen,China
+2001,13064066,Shenzhen,China
+2001,13064067,Shenzhen,China
+2001,13065585,Mumbai,India
+2001,13065587,Mumbai,India
+2001,13065588,Fribourg,Switzerland
+2001,13067025,City of Johannesburg,South Africa
+2001,13067030,Porto Alegre,Brazil
+2001,13067031,Porto Alegre,Brazil
+2001,13067032,Porto Alegre,Brazil
+2001,13067033,Vila Leopoldina,Brazil
+2001,13067042,Bangalore,India
+2001,13067043,Bangalore,India
+2001,13067046,Bangalore,India
+2001,13067047,Anekal,India
+2001,13067048,Bangalore,India
+2001,13067606,Trivandrum,India
+2001,13067610,Fort Bend,United States
+2001,13068215,Delhi,India
+2001,13068446,Beijing,China
+2001,13068447,Beijing,China
+2001,13068448,Harbin,China
+2001,13068449,Shenyang Shì,China
+2001,13068687,Bhavnagar,India
+2001,13069941,Gelterkinden,Switzerland
+2001,13070463,Beijing,China
+2001,13070464,Shenzhen,China
+2001,13072008,Shanghai,China
+2001,13072010,Sévrier,France
+2001,13072186,Shanghai,China
+2001,13072461,Burgstetten,Germany
+2001,13072462,Murr,Germany
+2001,13081793,Shenzhen,China
+2001,13083175,Ningbo,China
+2001,13087427,Helsingborg,Sweden
+2001,13087428,Höganäs,Sweden
+2001,13087429,Roskilde,Denmark
+2001,13087430,Campinas,Brazil
+2001,13087843,Beijing,China
+2001,13087844,Vancouver,Canada
+2001,13087845,North Vancouver,Canada
+2001,13087846,Utrecht,Netherlands
+2001,13088173,Chongqing,China
+2001,13088174,Chongqing,China
+2001,13088175,Chongqing,China
+2001,13088828,Shenzhen,China
+2001,13089218,Geilenkirchen,Germany
+2001,13089320,San Mateo,United States
+2001,13089321,Beijing,China
+2001,13089322,Beijing,China
+2001,13089677,Ahmadabad,India
+2001,13090538,Delhi,India
+2001,13090541,Bhavnagar,India
+2001,13091715,Centro,Brazil
+2001,13091860,Kolkata,India
+2001,13091865,Kolkata,India
+2001,13092084,Shenzhen,China
+2001,13092999,Santiago,Mexico
+2001,13093859,Shenzhen,China
+2001,13093860,Shenzhen,China
+2001,13095102,Xi'an,China
+2001,13095761,Wuhan,China
+2001,13095762,Wuhan,China
+2001,13095763,Wuhan,China
+2001,13095775,Shenzhen,China
+2001,13096236,Istanbul,Turkey
+2001,13096238,Istanbul,Turkey
+2001,13096239,Istanbul,Turkey
+2001,13097723,Botafogo,Brazil
+2001,13097724,Botafogo,Brazil
+2001,13097725,Centro,Brazil
+2001,13097726,Botafogo,Brazil
+2001,13097727,Nova Almeida,Brazil
+2001,13097748,Tianjin,China
+2001,13097749,Tianjin,China
+2001,13098260,Joinville,Brazil
+2001,13098676,Jindo,South Korea
+2001,13098835,Beijing,China
+2001,13098836,Beijing,China
+2001,13098837,Beijing,China
+2001,13098838,Beijing,China
+2001,13098840,Beijing,China
+2001,13098841,Beijing,China
+2001,13098842,Beijing,China
+2001,13098843,Beijing,China
+2001,13098844,Beijing,China
+2001,13098845,Beijing,China
+2001,13098846,Beijing,China
+2001,13098847,Beijing,China
+2001,13098848,Beijing,China
+2001,13098849,Beijing,China
+2001,13098850,Beijing,China
+2001,13098851,Beijing,China
+2001,13098852,Beijing,China
+2001,13099467,Chandigarh,India
+2001,13100030,Gurgaon,India
+2001,13100438,Portuaria,Brazil
+2001,13101434,Montgomery,United States
+2001,13102793,Joinville,Brazil
+2001,13104222,Beijing,China
+2001,13104313,München,Germany
+2001,13104314,München,Germany
+2001,13104689,Zhuhai,China
+2001,13104690,Zhuhai,China
+2001,13104908,Vinukonda,India
+2001,13104909,Gurgaon,India
+2001,13105176,Joinville,Brazil
+2001,13105286,Dossenheim,Germany
+2001,13105311,Stolberg (Rhld.),Germany
+2001,13106067,Ekurhuleni,South Africa
+2001,13106279,Joinville,Brazil
+2001,13106280,Joinville,Brazil
+2001,13107218,Beijing,China
+2001,13107220,Beijing,China
+2001,13107221,Beijing,China
+2001,13108448,Limburgerhof,Germany
+2001,13110271,München,Germany
+2001,13110272,Shenzhen,China
+2001,13110273,Hefei,China
+2001,13110393,San Diego,United States
+2001,13110441,Shenzhen,China
+2001,13111228,Zapopan,Mexico
+2001,13111650,München,Germany
+2001,13111792,Köln,Germany
+2001,13111873,Stuttgart,Germany
+2001,13112234,Guangzhou,China
+2001,13112236,Guangzhou,China
+2001,13112356,Sinnar,India
+2001,13126172,Shenzhen,China
+2001,13130726,Taiyuan,China
+2001,13131873,Velbert,Germany
+2001,13132882,Beijing,China
+2001,13134634,Shenzhen,China
+2001,13137893,Joinville,Brazil
+2001,13139066,Beijing,China
+2001,13140898,Beijing,China
+2001,13158196,Shenzhen,China
+2001,13161884,Santo Amaro,Brazil
+2001,13162740,Shenzhen,China
+2001,13163479,Shanghai,China
+2001,13163658,Beijing,China
+2001,13167590,Beijing,China
+2001,13172247,Shanghai,China
+2001,13173132,Guangzhou,China
+2001,13174677,Bangalore,India
+2001,13177771,Shenzhen,China
+2001,13180431,Shenzhen,China
+2001,13286696,Aichtal,Germany
+2001,13490066,Anqing,China
+2001,13495649,Lapa,Brazil
+2001,13500317,Chittenden,United States
+2001,13503535,Shenzhen,China
+2001,13506811,Gurgaon,India
+2001,13523000,Montgomery,United States
+2001,13527219,Istanbul,Turkey
+2001,13572239,Shenzhen,China
+2001,13572244,Zhuhai,China
+2001,13572246,Beijing,China
+2001,13575330,Leverkusen,Germany
+2001,13576960,Dadri,India
+2001,13576963,Maldah,India
+2001,13579958,Beijing,China
+2001,13579959,Beijing,China
+2001,13579962,Huizhou,China
+2001,13579965,San Diego,United States
+2001,13584816,Changsha,China
+2001,13585643,Egmore Nungabakkam,India
+2001,13586604,Beijing,China
+2001,15032891,Araraquara,Brazil
+2001,15344889,Middlesex,United States
+2001,15344890,Delhi,India
+2001,15389575,Joinville,Brazil
+2001,15389648,Barra Funda,Brazil
+2001,15389815,São José dos Campos,Brazil
+2001,15405431,Paranaguá,Brazil
+2001,15405432,Paranaguá,Brazil
+2001,15405433,Paranaguá,Brazil
+2001,15405465,Matriz,Brazil
+2001,15405550,Jardim Paulista,Brazil
+2001,15405551,Nova Almeida,Brazil
+2001,15405572,Joinville,Brazil
+2001,15405573,Joinville,Brazil
+2001,15405574,Florianopolis,Brazil
+2001,15405575,Matriz,Brazil
+2001,15405576,Florianopolis,Brazil
+2001,15405577,Florianopolis,Brazil
+2001,15405578,Florianopolis,Brazil
+2001,15405579,Florianopolis,Brazil
+2001,15405582,Florianopolis,Brazil
+2001,15405583,Florianopolis,Brazil
+2001,15405585,Matriz,Brazil
+2001,15405597,Itapira,Brazil
+2001,15405598,Itapira,Brazil
+2001,15405618,Limeira,Brazil
+2001,15405620,Passo Fundo,Brazil
+2001,15405671,Se,Brazil
+2001,15405674,Amparo,Brazil
+2001,15405711,São José dos Campos,Brazil
+2001,15405714,São José dos Campos,Brazil
+2001,15405722,São José dos Campos,Brazil
+2001,15405732,Itaim Bibi,Brazil
+2001,15405733,Itaim Bibi,Brazil
+2001,15405734,Itaim Bibi,Brazil
+2001,15405735,Itaim Bibi,Brazil
+2001,15405745,São José dos Campos,Brazil
+2001,15405754,Joinville,Brazil
+2001,15405771,Centro-Sul,Brazil
+2001,15405775,Joinville,Brazil
+2001,15405777,Joinville,Brazil
+2001,15405778,Joinville,Brazil
+2001,15419906,Piracicaba,Brazil
+2001,15419908,Piracicaba,Brazil
+2001,15419915,Limeira,Brazil
+2001,15419916,Limeira,Brazil
+2001,15419918,Limeira,Brazil
+2001,15419919,Limeira,Brazil
+2001,15419925,Moema,Brazil
+2001,15419926,Porto Alegre,Brazil
+2001,15419928,Centro,Brazil
+2001,15419935,Viçosa,Brazil
+2001,15419953,Limeira,Brazil
+2001,15419954,Limeira,Brazil
+2001,15419955,Limeira,Brazil
+2001,15419956,Limeira,Brazil
+2001,15419963,São Carlos,Brazil
+2001,15419964,Santos,Brazil
+2001,15419965,Rio Claro,Brazil
+2001,15419991,Viamão,Brazil
+2001,15419993,Campinas,Brazil
+2001,15419995,Campo Grande,Brazil
+2001,15419997,Jacareí,Brazil
+2001,15419998,Haan,Germany
+2001,15420004,Niterói,Brazil
+2001,15420005,Ramos,Brazil
+2001,15420006,São Carlos,Brazil
+2001,15420015,Carrao,Brazil
+2001,15420030,Campinas,Brazil
+2001,15420031,Dorsten,Germany
+2001,15420052,Centro-Sul,Brazil
+2001,15420054,Saúde,Brazil
+2001,15420057,Se,Brazil
+2001,15420060,Noroeste,Brazil
+2001,15420062,Se,Brazil
+2001,15420063,Tres Aliancas,Brazil
+2001,15420064,Se,Brazil
+2001,15420065,Se,Brazil
+2001,15420069,Santana,Brazil
+2001,15420113,São Carlos,Brazil
+2001,15420114,Sacoma,Brazil
+2001,15420115,Jaguaré,Brazil
+2001,15420116,Rio Pequeno,Brazil
+2001,15420117,Santos,Brazil
+2001,15420138,Vila Mariana,Brazil
+2001,15420139,Campinas,Brazil
+2001,15420149,São José dos Campos,Brazil
+2001,15420180,Florianopolis,Brazil
+2001,15420183,Campeche,Brazil
+2001,15420191,Viçosa,Brazil
+2001,15420197,São Carlos,Brazil
+2001,15420229,Joinville,Brazil
+2001,15420235,Campinas,Brazil
+2001,15420236,Morumbi,Brazil
+2001,15420237,Mongaguá,Brazil
+2001,15420242,Barao de Geraldo,Brazil
+2001,15420243,Campinas,Brazil
+2001,15420248,N. 12,Brazil
+2001,15420249,Ibirité,Brazil
+2001,15420255,Mooca,Brazil
+2001,15420267,Vila Mariana,Brazil
+2001,15420269,Campo Belo,Brazil
+2001,15420277,São Carlos,Brazil
+2001,15420297,Pirabeiraba,Brazil
+2001,15420304,Porto Alegre,Brazil
+2001,15420311,Joinville,Brazil
+2001,15420314,Joinville,Brazil
+2001,15420340,Três Marias,Brazil
+2001,15420347,Joinville,Brazil
+2001,15420368,Matriz,Brazil
+2001,15420369,Matriz,Brazil
+2001,15420372,Joinville,Brazil
+2001,15420374,Joinville,Brazil
+2001,15420386,Joinville,Brazil
+2001,15420388,Joinville,Brazil
+2001,15420389,Joinville,Brazil
+2001,15420402,São José dos Campos,Brazil
+2001,15420431,Guarapari,Brazil
+2001,15420432,Anchieta,Brazil
+2001,15420433,São João d'Aliança,Brazil
+2001,15420436,Joinville,Brazil
+2001,15420439,Florianopolis,Brazil
+2001,15420440,Campeche,Brazil
+2001,15420448,Centro-Sul,Brazil
+2001,15420450,Amaralina,Brazil
+2001,15420451,Botafogo,Brazil
+2001,15435695,Jardim Paulista,Brazil
+2001,15607603,Portao,Brazil
+2001,15815090,Liberdade,Brazil
+2001,15815354,Lagoa,Brazil
+2001,16203389,Gurgaon,India
+2001,16245873,Dongguan,China
+2001,16424542,Beijing,China
+2001,16452461,Erlangen,Germany
+2001,16513339,Suzhou,China
+2001,16534475,Delhi,India
+2001,16539021,Dülmen,Germany
+2001,16569641,Shanghai,China
+2001,16591701,Thorold,Canada
+2001,16627085,Köln,Germany
+2001,16627214,Monterrey,Mexico
+2001,16627215,Monterrey,Mexico
+2001,16630498,Tianjin,China
+2001,16639736,Beijing,China
+2001,16644046,Chengdu,China
+2001,16652309,Chongqing,China
+2001,16652310,Chongqing,China
+2001,16657091,Naucalpan de Juárez,Mexico
+2001,16666390,Wuhan,China
+2001,16667342,Shanghai,China
+2001,16667876,Alameda,United States
+2001,16668589,Shanghai,China
+2001,16668592,Shanghai,China
+2001,16679557,Steve Tshwete,South Africa
+2001,16681078,Turaiyur,India
+2001,16681218,Belfast,United Kingdom
+2001,16681219,Ards,United Kingdom
+2001,16684313,Beijing,China
+2001,16684314,Beijing,China
+2001,16689502,Tianjin,China
+2001,16690784,Montgomery,United States
+2001,16690786,Shanghai,China
+2001,16690787,San Diego,United States
+2001,16690974,Beijing,China
+2001,16690976,Beijing,China
+2001,16692284,Nanjing,China
+2001,16695106,Beijing,China
+2001,16697210,Taiyuan,China
+2001,16702053,Chandigarh,India
+2001,16702054,Bangalore,India
+2001,16708620,Acuña,Mexico
+2001,16708621,Acuña,Mexico
+2001,16708623,Val Verde,United States
+2001,16714299,Xi'an,China
+2001,16715219,Dongtai,China
+2001,16717999,Baise,China
+2001,16723212,Guiding,China
+2001,16723213,Shenzhen,China
+2001,16723214,Guiding,China
+2001,16726778,Delhi,India
+2001,16734505,Gurgaon,India
+2001,16734570,Dalian,China
+2001,16738967,San Diego,United States
+2001,16740907,Changchun,China
+2001,16745489,Shenzhen,China
+2001,16748232,Shanghai,China
+2001,16749323,Tianjin,China
+2001,16749814,Mettmann,Germany
+2001,16750317,Xiamen,China
+2001,16750318,Xiamen,China
+2001,16750319,Xiamen,China
+2001,16756384,Shanghai,China
+2001,16756385,Shanghai,China
+2001,16756386,Shanghai,China
+2001,16756387,Shanghai,China
+2001,16756426,Panaji,India
+2001,16757658,Jiaozuo,China
+2001,16759050,Gurgaon,India
+2001,16759051,Kharar,India
+2001,16759052,Gurgaon,India
+2001,16759293,Tijuca,Brazil
+2001,16759946,Dalian,China
+2001,16761997,Bangalore,India
+2001,16762491,Kolkata,India
+2001,16764355,Shanghai,China
+2001,16765515,Anshan,China
+2001,16765516,Anshan,China
+2001,16765517,Anshan,China
+2001,16765518,Anshan,China
+2001,16765519,Anshan,China
+2001,16765520,Anshan,China
+2001,16765521,Anshan,China
+2001,16765540,Chengdu,China
+2001,16765541,Chengdu,China
+2001,16765542,Chengdu,China
+2001,16765915,Dadri,India
+2001,16766450,Hamilton,United States
+2001,16768679,Panaji,India
+2001,16768680,Panaji,India
+2001,16769940,Beijing,China
+2001,16769941,Beijing,China
+2001,16769942,Beijing,China
+2001,16769943,Beijing,China
+2001,16769944,Beijing,China
+2001,16769945,Beijing,China
+2001,16769946,Beijing,China
+2001,16771729,Beijing,China
+2001,16772074,Beijing,China
+2001,16772075,Beijing,China
+2001,16772076,Beijing,China
+2001,16772138,Shanghai,China
+2001,16772946,Shanghai,China
+2001,16772947,Shanghai,China
+2001,16772949,Shanghai,China
+2001,16772950,Shanghai,China
+2001,16772951,Shanghai,China
+2001,16772952,Shanghai,China
+2001,16776325,Shanghai,China
+2001,16776922,Beijing,China
+2001,16778506,Beijing,China
+2001,16778552,Fujisawa,Japan
+2001,16778553,Yokohama,Japan
+2001,16779028,Wuhan,China
+2001,16779106,Santiago,Chile
+2001,16779263,Izmir,Turkey
+2001,16779722,Beijing,China
+2001,16779723,Beijing,China
+2001,16781480,Shanghai,China
+2001,16781556,Dadri,India
+2001,16781560,Gurgaon,India
+2001,16781626,Beijing,China
+2001,16783735,Hyderabad,India
+2001,16783861,Bangalore,India
+2001,16785079,Shenzhen,China
+2001,16788188,Hangzhou,China
+2001,16788189,Hangzhou,China
+2001,16788631,Shanghai,China
+2001,16793930,Delhi,India
+2001,16796038,Arlesheim,Switzerland
+2001,16799435,Chongqing,China
+2001,16799436,Chongqing,China
+2001,16800567,Beijing,China
+2001,16800568,Beijing,China
+2001,16800569,Beijing,China
+2001,16800570,Beijing,China
+2001,16804589,Beijing,China
+2001,16806366,Shenzhen,China
+2001,16806610,Ivrea,Italy
+2001,16807716,Distrito Federal,Mexico
+2001,16810026,Panaji,India
+2001,16811435,Beijing,China
+2001,16811436,Beijing,China
+2001,16811437,Beijing,China
+2001,16811438,Beijing,China
+2001,16811440,Beijing,China
+2001,16814942,Beijing,China
+2001,16814997,Beijing,China
+2001,16820723,Beijing,China
+2001,16823151,Xi'an,China
+2001,16840547,Beijing,China
+2001,16842804,Shenzhen,China
+2001,16844349,Zhuhai,China
+2001,16845239,Shenzhen,China
+2001,16854271,Shanghai,China
+2001,16857741,Shenzhen,China
+2001,16857743,Shenzhen,China
+2001,16857745,Shenzhen,China
+2001,16858338,Shenzhen,China
+2001,16858340,Shenzhen,China
+2001,16860555,Ankleshwar,India
+2001,16897043,Harbin,China
+2001,16897044,Shanghai,China
+2001,16899899,Beijing,China
+2001,16902262,Shenzhen,China
+2001,16903275,Shenzhen,China
+2001,16907482,Shenzhen,China
+2001,16909769,Lianyungang,China
+2001,16921227,Suzhou,China
+2001,16926993,Dalian,China
+2001,16941756,Chengdu,China
+2001,16943393,Shanghai,China
+2001,16947380,Beijing,China
+2001,16947382,Beijing,China
+2001,16947383,Beijing,China
+2001,16947384,Shanghai,China
+2001,16956482,Beijing,China
+2001,16958064,Shanghai,China
+2001,16959604,Qingdao,China
+2001,16963416,Shenzhen,China
+2001,16963714,Shenzhen,China
+2001,16965890,Tianjin,China
+2001,16971458,Xi'an,China
+2001,16974080,Shenzhen,China
+2001,17938997,Shanghai,China
+2001,17938998,Shanghai,China
+2001,17939090,Nanjing,China
+2001,17939099,Beijing,China
+2001,17939105,Beijing,China
+2001,17939111,Shenzhen,China
+2001,17939160,Shenzhen,China
+2001,17939179,Shenzhen,China
+2001,17939180,Shenzhen,China
+2001,17939273,Beijing,China
+2001,17939274,Beijing,China
+2001,17939300,Beijing,China
+2001,17939326,Beijing,China
+2001,17939459,Guangzhou,China
+2001,17939583,Echeng,China
+2001,17939595,Beijing,China
+2001,17939598,Beijing,China
+2001,17939614,Shanghai,China
+2001,17939620,Beijing,China
+2001,17939621,Shanghai,China
+2001,17939622,Beijing,China
+2001,17939623,Beijing,China
+2001,17939654,Beijing,China
+2001,17939663,Shanghai,China
+2001,17939688,Bijie,China
+2001,17939701,Shanghai,China
+2001,17939705,Beijing,China
+2001,17939706,Beijing,China
+2001,17939707,Beijing,China
+2001,17939708,Beijing,China
+2001,17939709,Changchun,China
+2001,17939710,Changchun,China
+2001,17939728,Beijing,China
+2001,17939729,Beijing,China
+2001,17939730,Beijing,China
+2001,17939731,Shanghai,China
+2001,17939732,Beijing,China
+2001,17939733,Beijing,China
+2001,17939738,Guangzhou,China
+2001,17939750,Beijing,China
+2001,17939752,Zengcheng,China
+2001,17939753,Deyang,China
+2001,17939770,Qingdao,China
+2001,17939771,Shenzhen,China
+2001,17939772,Qingdao,China
+2001,17939777,Beijing,China
+2001,17939778,Shenyang Shì,China
+2001,17939779,Shenzhen,China
+2001,17939797,Huai'an,China
+2001,17939817,Shanghai,China
+2001,17939836,Shenzhen,China
+2001,17939837,Shenzhen,China
+2001,17939838,Shenzhen,China
+2001,17939841,Shanghai,China
+2001,17939842,Shanghai,China
+2001,17939843,Shanghai,China
+2001,17939844,Shanghai,China
+2001,17939845,Malmö,Sweden
+2001,17939846,Shanghai,China
+2001,17939870,Changsha,China
+2001,17939884,Cixi,China
+2001,17939887,Beijing,China
+2001,17939895,Shenzhen,China
+2001,17939927,Shenzhen,China
+2001,17939929,Beijing,China
+2001,17939938,Changsha,China
+2001,17939939,Changsha,China
+2001,17939965,Lanzhou,China
+2001,17939973,Shijiazhuang,China
+2001,17939974,Shijiazhuang,China
+2001,17939976,Beijing,China
+2001,17939982,Chongqing,China
+2001,17940010,Beijing,China
+2001,17940034,Shanghai,China
+2001,17940035,Shanghai,China
+2001,17940037,Shanghai,China
+2001,17940038,Shanghai,China
+2001,17940039,Shanghai,China
+2001,17940040,Shanghai,China
+2001,17940041,Shanghai,China
+2001,17940043,Qingdao,China
+2001,17940044,Qingdao,China
+2001,17940046,Shenzhen,China
+2001,17940060,Shanghai,China
+2001,17940095,Changsha,China
+2001,17940112,Shenzhen,China
+2001,17940117,Guangzhou,China
+2001,17940118,Guangzhou,China
+2001,17940119,Guangzhou,China
+2001,17940129,Beijing,China
+2001,17940133,Beijing,China
+2001,17940140,Wuhan,China
+2001,17940141,Wuhan,China
+2001,17940142,Beijing,China
+2001,17940143,Nanjing,China
+2001,17940155,Shenzhen,China
+2001,17940170,Wenzhou,China
+2001,17940171,Wenzhou,China
+2001,17940212,Beijing,China
+2001,17940240,Beijing,China
+2001,17940256,Fuzhou,China
+2001,17940264,Qinhuangdao,China
+2001,17940268,Xi'an,China
+2001,17940269,Shanghai,China
+2001,17940281,Luoyang,China
+2001,17940292,Huizhou,China
+2001,17940293,Huizhou,China
+2001,17940294,Huizhou,China
+2001,17940306,Lanzhou,China
+2001,17940324,Beijing,China
+2001,17940326,Beijing,China
+2001,17940365,Dezhou,China
+2001,17940367,Beijing,China
+2001,17940376,Shenzhen,China
+2001,17940388,Chengdu,China
+2001,17940414,Shanghai,China
+2001,17940418,Chifeng,China
+2001,17940420,Dalian,China
+2001,17940421,Dalian,China
+2001,17940422,Dalian,China
+2001,17940423,Dalian,China
+2001,17940429,Tianjin,China
+2001,17940436,Beijing,China
+2001,17940437,Changde,China
+2001,17940438,Changde,China
+2001,17940445,Zhuzhou,China
+2001,17940446,Zhuzhou,China
+2001,17940447,Zhuzhou,China
+2001,17940449,Zhuzhou,China
+2001,17940453,Shijiazhuang,China
+2001,17940463,Beijing,China
+2001,17940465,Beijing,China
+2001,17940467,Beijing,China
+2001,17940476,Shanghai,China
+2001,17940477,Shanghai,China
+2001,17940478,Shanghai,China
+2001,17940482,Shenzhen,China
+2001,17940483,Guangzhou,China
+2001,17940484,Guangzhou,China
+2001,17940491,Tianjin,China
+2001,17940492,Shenzhen,China
+2001,17940493,Beijing,China
+2001,17940494,Tianjin,China
+2001,17940495,Shenzhen,China
+2001,17940496,Shenzhen,China
+2001,17940498,Shanghai,China
+2001,17940499,Luoyang,China
+2001,17940520,Guangzhou,China
+2001,17940530,Karamay,China
+2001,17940531,Karamay,China
+2001,17940532,Karamay,China
+2001,17940533,Karamay,China
+2001,17940540,Chengdu,China
+2001,17940545,Beijing,China
+2001,17940559,Nanjing,China
+2001,17940561,Changchun,China
+2001,17940562,Changchun,China
+2001,17940563,Changchun,China
+2001,17940564,Changchun,China
+2001,17940565,Changchun,China
+2001,17940566,Changchun,China
+2001,17940573,Zhongshan,China
+2001,17940577,Beijing,China
+2001,17940578,Beijing,China
+2001,17940579,Beijing,China
+2001,17940580,Beijing,China
+2001,17940581,Beijing,China
+2001,17940582,Beijing,China
+2001,17940583,Beijing,China
+2001,17940584,Beijing,China
+2001,17940585,Beijing,China
+2001,17940586,Beijing,China
+2001,17940587,Beijing,China
+2001,17940588,Beijing,China
+2001,17940589,Beijing,China
+2001,17940590,Beijing,China
+2001,17940591,Beijing,China
+2001,17940592,Zhuhai,China
+2001,17940593,Shanghai,China
+2001,17940595,Shanghai,China
+2001,17940598,Shanghai,China
+2001,17940599,Shanghai,China
+2001,17940603,Shenzhen,China
+2001,17940611,Shenzhen,China
+2001,17940616,Beijing,China
+2001,17940617,Beijing,China
+2001,17940618,Beijing,China
+2001,17940619,Beijing,China
+2001,17940620,Beijing,China
+2001,17940621,Beijing,China
+2001,17940622,Beijing,China
+2001,17940626,Chengdu,China
+2001,17940628,Chengdu,China
+2001,17940629,Shenyang,China
+2001,17940631,Shanghai,China
+2001,17940633,Guangzhou,China
+2001,17940641,Jiangmen,China
+2001,17940642,Jiangmen,China
+2001,17940643,Jiangmen,China
+2001,17940644,Jiangmen,China
+2001,17940645,Jiangmen,China
+2001,17940656,Taiyuan,China
+2001,17940657,Yuncheng,China
+2001,17940658,Shenzhen,China
+2001,17940664,Beijing,China
+2001,17940665,Beijing,China
+2001,17940666,Beijing,China
+2001,17940675,Ürümqi,China
+2001,17940680,Jingzhou,China
+2001,17940681,Tianjin,China
+2001,17940683,Shenzhen,China
+2001,17940695,Shenzhen,China
+2001,17940699,Shenzhen,China
+2001,17940700,Shenzhen,China
+2001,17940714,Foshan,China
+2001,17940718,Shanghai,China
+2001,17940719,Shanghai,China
+2001,17940721,Shenzhen,China
+2001,17940727,Beijing,China
+2001,17940728,Beijing,China
+2001,17940729,Beijing,China
+2001,17940730,Beijing,China
+2001,17940731,Beijing,China
+2001,17940732,Beijing,China
+2001,17940735,Beijing,China
+2001,17940737,Tianjin,China
+2001,17940742,Beijing,China
+2001,17940743,Beijing,China
+2001,17940744,Beijing,China
+2001,17940749,Wenzhou,China
+2001,17940751,Taizhou,China
+2001,17940753,Shenyang,China
+2001,17940754,Shanghai,China
+2001,17940755,Shanghai,China
+2001,17940756,Shanghai,China
+2001,17940759,Qingdao,China
+2001,17940760,Qingdao,China
+2001,17940761,Qingdao,China
+2001,17940762,Qingdao,China
+2001,17940765,Shenzhen,China
+2001,17940767,Shenzhen,China
+2001,17940768,Shenzhen,China
+2001,17940769,Shenzhen,China
+2001,17940770,Shenzhen,China
+2001,17940771,Shenzhen,China
+2001,17940774,Shenzhen,China
+2001,17940783,Jinhua,China
+2001,17940784,Jinhua,China
+2001,17940785,Jinhua,China
+2001,17940786,Chongqing,China
+2001,17940788,Beijing,China
+2001,17940789,Beijing,China
+2001,17940790,Beijing,China
+2001,17940791,Beijing,China
+2001,17940793,Beijing,China
+2001,17940794,Beijing,China
+2001,17940795,Beijing,China
+2001,17940797,Beijing,China
+2001,17940801,Shanghai,China
+2001,17940806,Beijing,China
+2001,17940807,Beijing,China
+2001,17940817,Shanghai,China
+2001,17940818,Xi'an,China
+2001,17940819,Xi'an,China
+2001,17940820,Beijing,China
+2001,17940821,Beijing,China
+2001,17940823,Shenzhen,China
+2001,17940824,Shenzhen,China
+2001,17940828,Daqina,China
+2001,17940833,Changsha,China
+2001,17940841,Nanning,China
+2001,17940842,Shenzhen,China
+2001,17940849,Shanghai,China
+2001,17940850,Shanghai,China
+2001,17940851,Shanghai,China
+2001,17940852,Shanghai,China
+2001,17940853,Shanghai,China
+2001,17940854,Shanghai,China
+2001,17940855,Shanghai,China
+2001,17940856,Beijing,China
+2001,17940866,Shenzhen,China
+2001,17940867,Shenzhen,China
+2001,17940879,Xiamen,China
+2001,17940880,Suzhou,China
+2001,17940881,Changsha,China
+2001,17940882,Changsha,China
+2001,17940884,Shenzhen,China
+2001,17940885,Shenzhen,China
+2001,17940887,Shenzhen,China
+2001,17940888,Shenzhen,China
+2001,17940890,Beijing,China
+2001,17940891,Beijing,China
+2001,17940893,Changde,China
+2001,17940896,Anshan,China
+2001,17940897,Anshan,China
+2001,17940898,Anshan,China
+2001,17940901,Beijing,China
+2001,17940902,Beijing,China
+2001,17940905,Beijing,China
+2001,17940906,Beijing,China
+2001,17940907,Beijing,China
+2001,17940908,Beijing,China
+2001,17940921,Harbin,China
+2001,17940922,Ezhou,China
+2001,17940923,Ezhou,China
+2001,17940937,Beijing,China
+2001,17940938,Beijing,China
+2001,17940939,Beijing,China
+2001,17940942,Deyang,China
+2001,17940943,Deyang,China
+2001,17940944,Deyang,China
+2001,17940945,Beijing,China
+2001,17940976,Shenzhen,China
+2001,17940977,Shenzhen,China
+2001,17940978,Shenzhen,China
+2001,17940979,Shenzhen,China
+2001,17940980,Shanghai,China
+2001,17940986,Beijing,China
+2001,17940987,Beijing,China
+2001,17940990,Jinan,China
+2001,17940991,Jinan,China
+2001,17940997,Shanghai,China
+2001,17940998,Shanghai,China
+2001,17940999,Shanghai,China
+2001,17941000,Shanghai,China
+2001,17941001,Shanghai,China
+2001,17941006,Jinan,China
+2001,17941007,Chengdu,China
+2001,17941009,Beijing,China
+2001,17941011,Wuxi,China
+2001,17941012,Shanghai,China
+2001,17941013,Shanghai,China
+2001,17941015,Wuhan,China
+2001,17941016,Shenzhen,China
+2001,17941017,Shenzhen,China
+2001,17941018,Shenzhen,China
+2001,17941027,Beijing,China
+2001,17941028,Beijing,China
+2001,17941029,Beijing,China
+2001,17941030,Beijing,China
+2001,17941032,Beijing,China
+2001,17941033,Beijing,China
+2001,17941034,Beijing,China
+2001,17941039,Shanghai,China
+2001,17941040,Shanghai,China
+2001,17941041,Shanghai,China
+2001,17941042,Shanghai,China
+2001,17941043,Shanghai,China
+2001,17941050,Shenzhen,China
+2001,17941055,Guangzhou,China
+2001,17941056,Guangzhou,China
+2001,17941057,Nanning,China
+2001,17941060,Shenzhen,China
+2001,17941062,Shenzhen,China
+2001,17941064,Weihai,China
+2001,17941065,Weihai,China
+2001,17941066,Shanghai,China
+2001,17941067,Xi'an,China
+2001,17941074,Shenzhen,China
+2001,17941075,Shenzhen,China
+2001,17941078,Beijing,China
+2001,17941079,Beijing,China
+2001,17941080,Beijing,China
+2001,17941081,Beijing,China
+2001,17941089,Heyuan,China
+2001,17941092,Shenzhen,China
+2001,17941094,Shenzhen,China
+2001,17941097,Shenzhen,China
+2001,17941099,Chengdu,China
+2001,17941100,Guangzhou,China
+2001,17941105,Shenzhen,China
+2001,17941106,Shenzhen,China
+2001,17941107,Shenzhen,China
+2001,17941112,Qingdao,China
+2001,17941114,Qingdao,China
+2001,17941115,Qingdao,China
+2001,17941116,Qingdao,China
+2001,17941117,Ürümqi,China
+2001,17941120,Shenzhen,China
+2001,17941122,Tonghua,China
+2001,17941123,Shenzhen,China
+2001,17941124,Shenzhen,China
+2001,17941125,Shenzhen,China
+2001,17941126,Shenzhen,China
+2001,17941127,Xi'an,China
+2001,17941133,Wenzhou,China
+2001,17941134,Donggang,China
+2001,17941135,Xinzhou,China
+2001,17941143,Shenzhen,China
+2001,17941160,Nanjing,China
+2001,17941170,Shanghai,China
+2001,17941171,Shanghai,China
+2001,17941172,Shanghai,China
+2001,17941173,Shanghai,China
+2001,17941174,Shanghai,China
+2001,17941175,Shanghai,China
+2001,17941178,Yantai,China
+2001,17941179,Yantai,China
+2001,17941180,Yantai,China
+2001,17941181,Yantai,China
+2001,17941186,Beijing,China
+2001,17941195,Beijing,China
+2001,17941220,Beijing,China
+2001,17941226,Longfang,China
+2001,17941227,Longfang,China
+2001,17941228,Shenzhen,China
+2001,17941230,Shenzhen,China
+2001,17941238,Beijing,China
+2001,17941239,Beijing,China
+2001,17941240,Beijing,China
+2001,17941241,Nanjing,China
+2001,17941251,Shanghai,China
+2001,17941255,Xianyang,China
+2001,17941265,Beijing,China
+2001,17941266,Beijing,China
+2001,17941267,Beijing,China
+2001,17941288,Shanghai,China
+2001,17941289,Shanghai,China
+2001,17941290,Shanghai,China
+2001,17941291,Shanghai,China
+2001,17941292,Shanghai,China
+2001,17941293,Shanghai,China
+2001,17941294,Beijing,China
+2001,17941300,Shanghai,China
+2001,17941301,Shanghai,China
+2001,17941320,Shenzhen,China
+2001,17941321,Shenzhen,China
+2001,17941329,Shanghai,China
+2001,17941332,Taiyuan,China
+2001,17941334,Taiyuan,China
+2001,17941344,Shanghai,China
+2001,17941345,Zhaoqing,China
+2001,17941349,Wenzhou,China
+2001,17941354,Beijing,China
+2001,17941358,Heyuan,China
+2001,17941363,Xinxiang,China
+2001,17941365,Lianyungang,China
+2001,17941366,Lianyungang,China
+2001,17941367,Lianyungang,China
+2001,17941368,Lianyungang,China
+2001,17941369,Lianyungang,China
+2001,17941370,Lanzhou,China
+2001,17941377,Foshan,China
+2001,17941386,Chengdu,China
+2001,17941394,Fushun,China
+2001,17941397,Nanjing,China
+2001,17941403,Beijing,China
+2001,17941409,Huzhou,China
+2001,17941414,Shanghai,China
+2001,17941415,Shanghai,China
+2001,17941416,Beijing,China
+2001,17941418,Shanghai,China
+2001,17941419,Shanghai,China
+2001,17941420,Harbin,China
+2001,17941423,Beijing,China
+2001,17941430,Shanghai,China
+2001,17941435,Shanghai,China
+2001,17941436,Shanghai,China
+2001,17941437,Shanghai,China
+2001,17941438,Shanghai,China
+2001,17941439,Shanghai,China
+2001,17941440,Shanghai,China
+2001,17941441,Shanghai,China
+2001,17941442,Shanghai,China
+2001,17941443,Shanghai,China
+2001,17941447,Changzhou,China
+2001,17941449,Changzhou,China
+2001,17941450,Beijing,China
+2001,17941451,Beijing,China
+2001,17941454,Wuhan,China
+2001,17941460,Beijing,China
+2001,17941461,Beijing,China
+2001,17941462,Changsha,China
+2001,17941473,Wuhan,China
+2001,17941482,Shenzhen,China
+2001,17941483,Shenzhen,China
+2001,17941484,Wuhan,China
+2001,17941485,Wuhan,China
+2001,17941493,Xi'an,China
+2001,17941494,Xi'an,China
+2001,17941495,Xi'an,China
+2001,17941520,Shanghai,China
+2001,17941533,Shantou,China
+2001,17941534,Shantou,China
+2001,17941536,Shenzhen,China
+2001,17941541,Lianyungang,China
+2001,17941556,Shenzhen,China
+2001,17941557,Shenzhen,China
+2001,17941570,Jingzhou,China
+2001,17941572,Beijing,China
+2001,17941573,Beijing,China
+2001,17941574,Beijing,China
+2001,17941580,Chongqing,China
+2001,17941582,Shanghai,China
+2001,17941583,Shanghai,China
+2001,17941584,Xi'an,China
+2001,17941593,Beijing,China
+2001,17941594,Beijing,China
+2001,17941595,Beijing,China
+2001,17941599,Dalian,China
+2001,17941600,Dalian,China
+2001,17941607,Tangshan,China
+2001,17941610,Zhengzhou,China
+2001,17941612,Shanghai,China
+2001,17941627,Beijing,China
+2001,17941632,Wuhan,China
+2001,17941641,Beijing,China
+2001,17941642,Guangzhou,China
+2001,17941653,Beijing,China
+2001,17941660,Shanghai,China
+2001,17941662,Changzhou,China
+2001,17941663,Changzhou,China
+2001,17941674,Shenzhen,China
+2001,17941676,Shenzhen,China
+2001,17941683,Uppsala,Sweden
+2001,17941684,Nanchang,China
+2001,17941685,Nanchang,China
+2001,17941698,Beijing,China
+2001,17941699,Beijing,China
+2001,17941700,Beijing,China
+2001,17941701,Beijing,China
+2001,17941703,Beijing,China
+2001,17941705,Beijing,China
+2001,17941707,Beijing,China
+2001,17941708,Beijing,China
+2001,17941726,Beijing,China
+2001,17941727,Beijing,China
+2001,17941728,Beijing,China
+2001,17941731,Deyang,China
+2001,17941733,Shanghai,China
+2001,17941736,Anshan,China
+2001,17941739,Xiamen,China
+2001,17941740,Xiamen,China
+2001,17941750,Wenzhou,China
+2001,17941751,Wenzhou,China
+2001,17941765,Beijing,China
+2001,17941766,Beijing,China
+2001,17941767,Beijing,China
+2001,17941770,Heze,China
+2001,17941771,Heze,China
+2001,17941772,Heze,China
+2001,17941773,Heze,China
+2001,17941791,Changsha,China
+2001,17941792,Changsha,China
+2001,17941793,Changsha,China
+2001,17941794,Changsha,China
+2001,17941795,Changsha,China
+2001,17941796,Changsha,China
+2001,17941797,Changsha,China
+2001,17941814,Hangzhou,China
+2001,17941829,Beijing,China
+2001,17941831,Beijing,China
+2001,17941832,Beijing,China
+2001,17941919,Chongqing,China
+2001,17941920,Chongqing,China
+2001,17942010,Beijing,China
+2001,17942753,Beijing,China
+2001,17943270,Guangzhou,China
+2001,17946690,Beijing,China
+2001,17954648,Beijing,China
+2001,17956501,Shenzhen,China
+2001,17985982,Beijing,China
+2001,18018625,Shenzhen,China
+2001,18328892,Beijing,China
+2001,19452296,Shenyang,China
+2001,19452817,Beijing,China
+2001,19452863,Tianjin,China
+2001,19452864,Tianjin,China
+2001,19453329,Qingdao,China
+2001,19453498,Suzhou,China
+2001,19456591,Beijing,China
+2001,19457475,Shizuishan,China
+2001,19457476,Shizuishan,China
+2001,19457506,Shenzhen,China
+2001,19457552,Dalian,China
+2001,19458653,Suzhou,China
+2001,19459106,Shanghai,China
+2001,19459383,Nanjing,China
+2001,19459488,Shanghai,China
+2001,19461420,Shanghai,China
+2001,19463251,Beijing,China
+2001,19463256,Beijing,China
+2001,19463396,Yantai,China
+2001,19465829,Shaoxing,China
+2001,21054368,Bursa,Turkey
+2001,21054925,Vaihingen an der Enz,Germany
+2001,21054962,Nürnberg,Germany
+2001,21055744,Korntal-Münchingen,Germany
+2001,21055745,Campinas,Brazil
+2001,21055746,Stuttgart,Germany
+2001,21058191,São Lucas,Brazil
+2001,21058358,Ankara,Turkey
+2001,21060596,Shanghai,China
+2001,23469585,Nürnberg,Germany
+2001,24050548,Krefeld,Germany
+2001,24054375,Marburg,Germany
+2001,24065132,Aalen,Germany
+2001,24069058,Kunming,China
+2001,24076597,Ekurhuleni,South Africa
+2001,24081132,Bangalore,India
+2001,24083099,Beijing,China
+2001,24083544,Adilabad,India
+2001,24083546,Chandigarh,India
+2001,24083807,Marburg,Germany
+2001,24084552,Santa Clara,United States
+2001,24089114,Tai An,China
+2001,24090421,Shanghai,China
+2001,24091078,Rath,India
+2001,24093039,Bangalore,India
+2001,24097825,Jundiá,Brazil
+2001,24101541,Changchun,China
+2001,24102133,Distrito Federal,Mexico
+2001,24103506,Cachoeira Paulista,Brazil
+2001,24103507,Karlsruhe,Germany
+2001,24103980,Shaoxing,China
+2001,24103981,Shaoxing,China
+2001,24103982,Shaoxing,China
+2001,24104202,Medinipur,India
+2001,24105989,Neyyattinkara,India
+2001,24105990,Neyyattinkara,India
+2001,24105992,Trabzon Merkez,Turkey
+2001,24106044,Amparo,Brazil
+2001,24123268,Beijing,China
+2001,24123272,Beijing,China
+2001,24132367,Shizuishan,China
+2001,24288652,Gwangju,South Korea
+2001,24361588,Bursa,Turkey
+2001,24563587,Santa Clara,United States
+2001,24584285,Panaji,India
+2001,24593524,Hyderabad,India
+2001,24595475,Mysore,India
+2001,24595479,Mysore,India
+2001,24597803,Chandigarh,India
+2001,24599085,Paris,France
+2001,24601314,Kashipur,India
+2001,24601316,Kashipur,India
+2001,25012644,Kawagoe,Japan
+2001,25036350,Guadalajara,Mexico
+2001,25262622,Qingdao,China
+2001,25521351,Sriperumbudur,India
+2001,25553962,Dholka,India
+2001,25555049,Hyderabad,India
+2001,25586086,Shanghai,China
+2001,25590859,Dornstetten,Germany
+2001,25591342,Mumbai,India
+2001,25592782,Shanghai,China
+2001,25594269,São José dos Campos,Brazil
+2001,25594270,Pistoia,Italy
+2001,25594271,Perugia,Italy
+2001,25594272,Pistoia,Italy
+2001,25642202,City of Tshwane,South Africa
+2001,25652395,Shanghai,China
+2001,25653440,Beijing,China
+2001,25654635,Delhi,India
+2001,25816864,Ekurhuleni,South Africa
+2001,26480003,Espoo,Finland
+2001,26484614,Kirkkonummi,Finland
+2001,26489380,Espoo,Finland
+2001,26504368,Kirkkonummi,Finland
+2001,26508420,Kirkkonummi,Finland
+2001,26508422,Concepcion,Chile
+2001,26508506,Morumbi,Brazil
+2001,26508507,Delft,Netherlands
+2001,26508508,Halle (Saale),Germany
+2001,26508509,Bremen,Germany
+2001,26508510,Halle (Saale),Germany
+2001,26509204,Tampere,Finland
+2001,26509205,Hangzhou,China
+2001,26509206,Tampere,Finland
+2001,26509207,Tampere,Finland
+2001,26509208,Tampere,Finland
+2001,26509209,Tampere,Finland
+2001,26710198,Saltillo,Mexico
+2001,27918476,City of Cape Town,South Africa
+2001,27918477,City of Cape Town,South Africa
+2001,27945249,Beijing,China
+2001,27945250,Santa Clara,United States
+2001,27954400,Warwick,United Kingdom
+2001,27954401,Warwick,United Kingdom
+2001,29561963,Gurgaon,India
+2001,29562239,City of Tshwane,South Africa
+2001,29562443,City of Johannesburg,South Africa
+2001,29564345,Maanshan,China
+2001,29564454,City of Tshwane,South Africa
+2001,29564709,Stellenbosch,South Africa
+2001,29565402,Nelson Mandela Bay,South Africa
+2001,29565759,Emfuleni,South Africa
+2001,29566200,Istanbul,Turkey
+2001,29566591,Govan Mbeki,South Africa
+2001,29566592,City of Johannesburg,South Africa
+2001,29567258,Palampur,India
+2001,29567745,City of Cape Town,South Africa
+2001,29567918,Bangalore,India
+2001,29569680,Hyderabad,India
+2001,29569761,Darbhanga,India
+2001,29570096,Nicolás Romero,Mexico
+2001,29570265,Palampur,India
+2001,29570266,Palampur,India
+2001,29574991,Pune,India
+2001,29583776,Ahmadabad,India
+2001,29583780,Ankleshwar,India
+2001,29589261,Chengalpattu,India
+2001,29594971,Ethekwini,South Africa
+2001,29599963,Aurangabad,India
+2001,29600120,Palampur,India
+2001,29600439,Aurangabad,India
+2001,29600441,Aurangabad,India
+2001,29600729,Bombay,India
+2001,29675052,Ruian,China
+2001,29675053,Foshan,China
+2001,29724277,Vadodara,India
+2001,29724329,Palampur,India
+2001,29724330,Palampur,India
+2001,29724432,Mumbai,India
+2001,29724433,Aurangabad,India
+2001,29724449,Dholka,India
+2001,29724459,Mumbai,India
+2001,29724460,Mumbai,India
+2001,29724461,Mumbai,India
+2001,29724462,Mumbai,India
+2001,29724463,Mumbai,India
+2001,29724480,Indore,India
+2001,29724533,Ernakulam,India
+2001,29724536,Ernakulam,India
+2001,29724557,Kashipur,India
+2001,29724558,Mysore,India
+2001,29724559,Kashipur,India
+2001,29724607,Delhi,India
+2001,29724897,Pune,India
+2001,29724898,Medchal,India
+2001,29791946,Raichur,India
+2001,30542219,Guadalajara,Mexico
+2001,30544062,Ninghe,China
+2001,30544063,Higashimatsuyama,Japan
+2001,30550010,Shenzhen,China
+2001,32595022,Yanji,China
+2001,32883621,Yeoju,South Korea
+2001,32886406,Yeoju,South Korea
+2001,32886643,Goheung,South Korea
+2001,32886690,Yeoju,South Korea
+2001,32992700,Seoul,South Korea
+2001,33025210,Goheung,South Korea
+2001,33047503,Ulsan,China
+2001,33068546,Changwon,South Korea
+2001,33073602,Haenam,South Korea
+2001,33483262,Distrito Federal,Mexico
+2001,33483329,Atizapán de Zaragoza,Mexico
+2001,33483348,Ahome,Mexico
+2001,33483364,Juárez,Mexico
+2001,33483390,Naucalpan de Juárez,Mexico
+2001,33483391,Atizapán de Zaragoza,Mexico
+2001,33483392,Naucalpan de Juárez,Mexico
+2001,33483399,Uruapan,Mexico
+2001,33483434,Distrito Federal,Mexico
+2001,33483444,Distrito Federal,Mexico
+2001,33483449,Guadalajara,Mexico
+2001,33483450,Guadalajara,Mexico
+2001,33483458,Zapopan,Mexico
+2001,33483474,Irapuato,Mexico
+2001,33483476,Naucalpan de Juárez,Mexico
+2001,33483478,Juanacatlán,Mexico
+2001,33483480,Guadalajara,Mexico
+2001,33483488,Tepotzotlán,Mexico
+2001,33483492,Naucalpan de Juárez,Mexico
+2001,33483497,Hermosillo,Mexico
+2001,33483514,Distrito Federal,Mexico
+2001,33483521,Altamira,Mexico
+2001,33483529,Tepotzotlán,Mexico
+2001,33483543,Guadalajara,Mexico
+2001,33483552,Puebla,Mexico
+2001,33483558,Distrito Federal,Mexico
+2001,36668054,Bursa,Turkey
+2001,36668055,Bursa,Turkey
+2001,36668056,Bursa,Turkey
+2001,36668057,Bursa,Turkey
+2001,36714867,Coimbatore,India
+2001,36727720,Ventura,United States
+2001,36732966,Shenzhen,China
+2001,36799867,Shenzhen,China
+2001,37018622,Santiago,Chile
+2001,37037420,Val Verde,United States
+2001,37057189,Shenzhen,China
+2001,37057190,Shenzhen,China
+2001,37057191,Shenzhen,China
+2001,37057192,Shenzhen,China
+2001,37069224,Hyderabad,India
+2001,37069225,Hyderabad,India
+2001,37069226,Hyderabad,India
+2001,37069227,Alipur,India
+2001,37082980,Barra da Tijuca,Brazil
+2001,37082981,Lagoa,Brazil
+2001,37082982,Lagoa,Brazil
+2001,37082983,Tijuca,Brazil
+2001,37085180,Beijing,China
+2001,37090823,Beijing,China
+2001,37091595,Hennepin,United States
+2001,37091596,Venda Nova,Brazil
+2001,37113924,Campinas,Brazil
+2001,38280642,Jardim Paulista,Brazil
+2001,39944726,City of Tshwane,South Africa
+2001,39944871,City of Cape Town,South Africa
+2001,41235480,Shanghai,China
+2001,41627062,Tres Cantos,Spain
+2001,44748877,Changzhou,China
+2001,44751081,Changsha,China
+2001,44752017,Shanghai,China
+2001,44752018,Shanghai,China
+2001,44755999,Beijing,China
+2001,44756439,Bangalore,India
+2001,44756504,Mumbai,India
+2001,44756505,Mumbai,India
+2001,44756506,Mumbai,India
+2001,44763851,Hyderabad,India
+2001,44763852,Hyderabad,India
+2001,44763853,Hyderabad,India
+2001,44763854,Hyderabad,India
+2001,44763855,Old Heritage City,India
+2001,44763856,Old Heritage City,India
+2001,44763857,Old Heritage City,India
+2001,44763914,Joinville,Brazil
+2001,44773061,Vadodara,India
+2001,44773062,Vadodara,India
+2001,44774121,Joinville,Brazil
+2001,44774379,Mylapore Tiruvallikk,India
+2001,44774380,Mylapore Tiruvallikk,India
+2001,44774597,Pune,India
+2001,44774598,Pune,India
+2001,44774599,Pune,India
+2001,44774600,Pune,India
+2001,44774601,Pune,India
+2001,44774766,Bala,Turkey
+2001,44774786,Ethekwini,South Africa
+2001,44774821,Lucknow,India
+2001,44774822,Lucknow,India
+2001,44775006,Istanbul,Turkey
+2001,44775007,Istanbul,Turkey
+2001,44775204,Bangalore,India
+2001,44775205,Bangalore,India
+2001,44775206,Bangalore,India
+2001,44775447,Pune,India
+2001,44775448,Pune,India
+2001,44780831,São Bernardo do Campo,Brazil
+2001,44781449,Bangalore,India
+2001,44788002,Mumbai,India
+2001,44788003,Vadodara,India
+2001,44788004,Vadodara,India
+2001,44789079,Nordeste,Brazil
+2001,44793043,Gurgaon,India
+2001,44793044,Delhi,India
+2001,44793045,Chandigarh,India
+2001,44793299,Shanghai,China
+2001,44793511,Frascati,Italy
+2001,44793512,Frascati,Italy
+2001,44793513,Frascati,Italy
+2001,44793514,Frascati,Italy
+2001,44793515,Nagpur,India
+2001,44803002,Lagoa,Brazil
+2001,44803003,Tijuca,Brazil
+2001,44803978,Orange,United States
+2001,44803979,Bangalore,India
+2001,44803980,Orange,United States
+2001,44803981,Bangalore,India
+2001,44803982,Bangalore,India
+2001,44803983,Shrirangapattana,India
+2001,44803984,San Diego,United States
+2001,44803985,Orange,United States
+2001,44804343,Gurgaon,India
+2001,44804344,Delhi,India
+2001,44804345,Delhi,India
+2001,44804346,Delhi,India
+2001,44804347,Gurgaon,India
+2001,44804563,Delhi,India
+2001,44804564,Delhi,India
+2001,44804565,Delhi,India
+2001,45142132,Fort Tondiarpet,India
+2001,45145157,Palampur,India
+2001,45145158,Palampur,India
+2001,45284675,Hyderabad,India
+2001,45284677,Morris,United States
+2001,45284687,Hyderabad,India
+2001,45284688,Hyderabad,India
+2001,46952629,Beijing,China
+2001,47014753,Acará,Brazil
+2001,47042035,Bangalore,India
+2001,47043051,Barasat,India
+2001,47107067,Montgomery,United States
+2001,47122681,Bangalore,India
+2001,47190226,Shenzhen,China
+2001,47902830,Bhavnagar,India
+2001,47903912,Bhavnagar,India
+2001,47916344,Bhavnagar,India
+2001,47964635,Bhavnagar,India
+2001,48027719,Guadalupe,Mexico
+2001,48119653,Suzhou,China
+2001,48281302,Hangzhou,China
+2001,48317896,Xiamen,China
+2001,48333684,Houten,Netherlands
+2001,48351828,Bangalore,India
+2001,49102344,Zona 5,Brazil
+2001,49115100,Beijing,China
+2001,49127031,Beijing,China
+2001,49130004,Shanghai,China
+2001,49130005,Shanghai,China
+2001,49130530,Shenzhen,China
+2001,49132962,Shenzhen,China
+2001,49133337,Lagoa,Brazil
+2001,49135069,Shanghai,China
+2001,49142879,Beijing,China
+2001,49155588,Suzhou,China
+2001,49163549,Tieling Shì,China
+2001,49191878,Saint-Ouen-du-Tilleul,France
+2001,49195415,Egmore Nungabakkam,India
+2001,49285272,Shanghai,China
+2001,49302256,Wuhan,China
+2001,49358558,San Pedro Cholula,Mexico
+2001,49384649,Shenzhen,China
+2001,49411827,Montgomery,United States
+2001,49621911,Mazatlán,Mexico
+2001,49661359,Tepotzotlán,Mexico
+2001,49665929,San Pedro Cholula,Mexico
+2001,49787107,San Pedro Cholula,Mexico
+2001,49849189,San Pedro Cholula,Mexico
+2001,49902909,Hyderabad,India
+2001,51187842,Joinville,Brazil
+2001,51201818,Joinville,Brazil
+2001,51202869,Pinheiros,Brazil
+2001,51362232,Se,Brazil
+2001,51381414,Hyderabad,India
+2001,51391830,Hyderabad,India
+2001,51398721,Hyderabad,India
+2001,51398741,Hyderabad,India
+2001,51400536,Hyderabad,India
+2001,51402245,Hyderabad,India
+2001,51406734,Hyderabad,India
+2001,51410339,Hyderabad,India
+2001,51441864,Hyderabad,India
+2001,51442577,Hyderabad,India
+2001,51443080,Alipur,India
+2001,51459027,Hyderabad,India
+2001,51462438,Hyderabad,India
+2001,51462442,Hyderabad,India
+2001,51473890,Hyderabad,India
+2001,51566039,Hyderabad,India
+2001,51698647,Pampulha,Brazil
+2001,51726669,Montes Claros,Brazil
+2001,51769593,Butanta,Brazil
+2001,51803409,Santos,Brazil
+2001,51806266,Pampulha,Brazil
+2001,51813127,Uberlândia,Brazil
+2001,51830240,Itaim Bibi,Brazil
+2001,51830502,N. 11,Brazil
+2001,51848303,Butanta,Brazil
+2001,51898835,Centro-Sul,Brazil
+2001,51901595,Pampulha,Brazil
+2001,51902609,São Carlos,Brazil
+2001,51913194,Viçosa,Brazil
+2001,51954535,Barry,United States
+2001,52046825,Vila Mariana,Brazil
+2001,52068137,Barao de Geraldo,Brazil
+2001,52206896,Uluberiya,India
+2001,52212027,Pinheiros,Brazil
+2001,52218310,Montes Claros,Brazil
+2001,52218371,São Carlos,Brazil
+2001,52248305,Miami-Dade,United States
+2001,52296387,Vila Leopoldina,Brazil
+2001,52302272,Uluberiya,India
+2001,52807568,Ilha do Governador,Brazil
+2001,52852587,Portomaggiore,Italy
+2001,52858261,Joinville,Brazil
+2001,52859150,Vila Sonia,Brazil
+2001,52864547,São José dos Campos,Brazil
+2001,52867399,São Carlos,Brazil
+2001,52875356,Barao de Geraldo,Brazil
+2001,52875586,Eugenio de Melo,Brazil
+2001,52895194,Shanghai,China
+2001,52903700,Americana,Brazil
+2001,52904232,Vila Mariana,Brazil
+2001,52904585,Ouro Preto,Brazil
+2001,52911077,Ferrara,Italy
+2001,52920642,Jagarepagua,Brazil
+2001,52933582,São Carlos,Brazil
+2001,52970248,Shenzhen,China
+2001,52991542,Shanghai,China
+2001,53025549,Franca,Brazil
+2001,53025779,Vila Nery,Brazil
+2001,53032848,Shanghai,China
+2001,53089406,Ouro Preto,Brazil
+2001,53090346,Santa Cecília,Brazil
+2001,53099238,Barretos,Brazil
+2001,53146637,Perdizes,Brazil
+2001,53152505,São José dos Campos,Brazil
+2001,53152550,São José dos Campos,Brazil
+2001,53155171,Joinville,Brazil
+2001,53161333,São José dos Campos,Brazil
+2001,53175876,Shenzhen,China
+2001,53179003,Shanghai,China
+2001,53217529,Joinville,Brazil

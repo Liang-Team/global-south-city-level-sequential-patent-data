@@ -1,0 +1,1254 @@
+year,city_1,country_1,city_2,country_2,weight
+1999,'s-Hertogenbosch,Netherlands,Shanghai,China,1
+1999,Aberdeen,United Kingdom,Conchez-de-Béarn,France,1
+1999,Aberdeen,United Kingdom,Harris,United States,4
+1999,Aberdeen,United Kingdom,Mossel Bay,South Africa,1
+1999,Ada,United States,Guadalajara,Mexico,5
+1999,Ahmadabad,India,Ashti,India,1
+1999,Ahmadabad,India,Bangalore,India,3
+1999,Ahmadabad,India,Cook,United States,2
+1999,Ahmadabad,India,Lake,United States,3
+1999,Ahmadabad,India,Pune,India,3
+1999,Ahmadabad,India,Santa Clara,United States,2
+1999,Akhisar,Turkey,Cobb,United States,1
+1999,Akhisar,Turkey,Leavenworth,United States,1
+1999,Alamance,United States,Durham,United States,2
+1999,Alamance,United States,Hyderabad,India,2
+1999,Alamance,United States,Riverside,United States,1
+1999,Alamance,United States,Shanghai,China,2
+1999,Alameda,United States,Bangalore,India,2
+1999,Alameda,United States,Beijing,China,4
+1999,Alameda,United States,Blacktown,Australia,1
+1999,Alameda,United States,Chandigarh,India,2
+1999,Alameda,United States,Delhi,India,3
+1999,Alameda,United States,Dukes,United States,1
+1999,Alameda,United States,Dutchess,United States,1
+1999,Alameda,United States,Eggenstein-Leopoldshafen,Germany,3
+1999,Alameda,United States,Frederick,United States,1
+1999,Alameda,United States,Holroyd,Australia,1
+1999,Alameda,United States,Ku-ring-gai,Australia,1
+1999,Alameda,United States,Marrickville,Australia,1
+1999,Alameda,United States,Middlesex,United States,2
+1999,Alameda,United States,Mumbai,India,1
+1999,Alameda,United States,New York,United States,1
+1999,Alameda,United States,Orange,United States,1
+1999,Alameda,United States,Palm Beach,United States,1
+1999,Alameda,United States,Pima,United States,1
+1999,Alameda,United States,Polk,United States,1
+1999,Alameda,United States,Pune,India,8
+1999,Alameda,United States,Rpa 3,Brazil,3
+1999,Alameda,United States,Santa Barbara,United States,4
+1999,Alameda,United States,Santa Clara,United States,8
+1999,Alameda,United States,Shanghai,China,1
+1999,Alameda,United States,Somerset,United States,1
+1999,Alameda,United States,Trivandrum,India,1
+1999,Alameda,United States,Union,United States,1
+1999,Alameda,United States,Westchester,United States,3
+1999,Albany,United States,Antwerpen,Belgium,1
+1999,Albany,United States,Bergen op Zoom,Netherlands,1
+1999,Albany,United States,Chesterfield,United States,2
+1999,Albany,United States,Contra Costa,United States,4
+1999,Albany,United States,Dallas,United States,2
+1999,Albany,United States,Delhi,India,6
+1999,Albany,United States,Pune,India,7
+1999,Albany,United States,Schenectady,United States,2
+1999,Alipur,India,Chester,United States,1
+1999,Alipur,India,Dallas,United States,1
+1999,Alipur,India,Fort Bend,United States,2
+1999,Alipur,India,Hamilton,United States,1
+1999,Alipur,India,Harris,United States,1
+1999,Alipur,India,Middlesex,United States,1
+1999,Alipur,India,Mumbai,India,1
+1999,Alipur,India,Rheinberg,Germany,1
+1999,Alipur,India,Tompkins,United States,1
+1999,Allegheny,United States,Tijuana,Mexico,1
+1999,Amherstburg,Canada,Nkonkobe,South Africa,2
+1999,Anantapur,India,Bangalore,India,1
+1999,Anantapur,India,Gulbarga,India,1
+1999,Anantapur,India,Santa Clara,United States,1
+1999,Ankara,Turkey,Geilenkirchen,Germany,1
+1999,Ankara,Turkey,Harris,United States,1
+1999,Anshan,China,Beijing,China,1
+1999,Antwerpen,Belgium,Bergen op Zoom,Netherlands,1
+1999,Antwerpen,Belgium,Chesterfield,United States,1
+1999,Antwerpen,Belgium,Dallas,United States,1
+1999,Antwerpen,Belgium,Delhi,India,1
+1999,Antwerpen,Belgium,Pune,India,5
+1999,Antwerpen,Belgium,Schenectady,United States,1
+1999,Ara,India,HaMerkaz,Israel,2
+1999,Ara,India,Tel Aviv,Israel,2
+1999,Arapahoe,United States,Jinhua,China,1
+1999,Araraquara,Brazil,Cotia,Brazil,2
+1999,Araraquara,Brazil,Itaim Bibi,Brazil,1
+1999,Araraquara,Brazil,Moema,Brazil,1
+1999,Araraquara,Brazil,Saúde,Brazil,3
+1999,Araraquara,Brazil,Se,Brazil,2
+1999,Archuleta,United States,Hyderabad,India,20
+1999,Arlington,United States,Mumbai,India,1
+1999,Arlington,United States,Worcester,United States,1
+1999,Arnsberg,Germany,City of Tshwane,South Africa,1
+1999,Arnsberg,Germany,Oberding,Germany,1
+1999,Arnsberg,Germany,Stuttgart,Germany,1
+1999,Ashti,India,Pune,India,3
+1999,Atizapán de Zaragoza,Mexico,Ventura,United States,1
+1999,Aurora,Canada,Caledon,Canada,1
+1999,Aurora,Canada,Nkonkobe,South Africa,1
+1999,Aurora,Canada,Ward,United States,1
+1999,Aylesbury Vale,United Kingdom,City of Johannesburg,South Africa,1
+1999,Ba,China,Orange,United States,1
+1999,Baba Bakala,India,Delhi,India,1
+1999,Baba Bakala,India,Gurgaon,India,1
+1999,Baltimore,United States,Delhi,India,1
+1999,Baltimore,United States,Westchester,United States,1
+1999,Bangalore,India,Blacktown,Australia,1
+1999,Bangalore,India,Bombay,India,1
+1999,Bangalore,India,Cochin,India,1
+1999,Bangalore,India,Collin,United States,4
+1999,Bangalore,India,Dallas,United States,2
+1999,Bangalore,India,Delhi,India,11
+1999,Bangalore,India,Denton,United States,2
+1999,Bangalore,India,District of Columbia,United States,3
+1999,Bangalore,India,Fayette,United States,4
+1999,Bangalore,India,Fort Bend,United States,8
+1999,Bangalore,India,Fort Tondiarpet,India,4
+1999,Bangalore,India,Frederick,United States,1
+1999,Bangalore,India,Gulbarga,India,1
+1999,Bangalore,India,Hennepin,United States,1
+1999,Bangalore,India,Holroyd,Australia,1
+1999,Bangalore,India,Ku-ring-gai,Australia,1
+1999,Bangalore,India,Lucknow,India,3
+1999,Bangalore,India,Marrickville,Australia,1
+1999,Bangalore,India,Maverick,United States,1
+1999,Bangalore,India,Monroe,United States,1
+1999,Bangalore,India,Multnomah,United States,9
+1999,Bangalore,India,Mumbai,India,4
+1999,Bangalore,India,Mundargi,India,1
+1999,Bangalore,India,Pune,India,1
+1999,Bangalore,India,Ramsey,United States,1
+1999,Bangalore,India,Rockwall,United States,1
+1999,Bangalore,India,Santa Clara,United States,30
+1999,Bangalore,India,Seram,India,2
+1999,Bangalore,India,Sydney,Australia,1
+1999,Bangalore,India,Travis,United States,2
+1999,Bangalore,India,Trivandrum,India,3
+1999,Bangalore,India,Ulm,Germany,1
+1999,Bangalore,India,Washington,United States,9
+1999,Bangalore,India,Washtenaw,United States,5
+1999,Bangalore,India,Westchester,United States,2
+1999,Bangalore,India,Williamson,United States,3
+1999,Barra Funda,Brazil,Rio Verde,Brazil,1
+1999,Barra Funda,Brazil,Vargem,Brazil,1
+1999,Barra da Tijuca,Brazil,Jagarepagua,Brazil,1
+1999,Barra da Tijuca,Brazil,São João d'Aliança,Brazil,1
+1999,Basel,Switzerland,Neustadt an der Weinstraße,Germany,1
+1999,Basel,Switzerland,Saúde,Brazil,2
+1999,Bath and North East Somerset,United Kingdom,Delhi,India,1
+1999,Bath and North East Somerset,United Kingdom,Wiltshire,United Kingdom,1
+1999,Beijing,China,Berlin,Germany,1
+1999,Beijing,China,Bristol,United Kingdom,1
+1999,Beijing,China,Brussel,Belgium,1
+1999,Beijing,China,Butler,United States,1
+1999,Beijing,China,Changchun,China,18
+1999,Beijing,China,Changsha,China,2
+1999,Beijing,China,Clark,United States,2
+1999,Beijing,China,Colchester,United Kingdom,1
+1999,Beijing,China,Dangyang,China,8
+1999,Beijing,China,DeKalb,United States,1
+1999,Beijing,China,Destelbergen,Belgium,1
+1999,Beijing,China,Dupage,United States,2
+1999,Beijing,China,Erkrath,Germany,1
+1999,Beijing,China,Franklin,United States,6
+1999,Beijing,China,Fujieda,Japan,2
+1999,Beijing,China,Fujisawa,Japan,1
+1999,Beijing,China,Fuqing,China,2
+1999,Beijing,China,Goheung,South Korea,1
+1999,Beijing,China,Guangzhou,China,1
+1999,Beijing,China,Guilin,China,2
+1999,Beijing,China,Hamilton,United States,4
+1999,Beijing,China,Harbin,China,8
+1999,Beijing,China,Harris,United States,5
+1999,Beijing,China,Johnson,United States,2
+1999,Beijing,China,King,United States,5
+1999,Beijing,China,Knox,United States,4
+1999,Beijing,China,Lee,United States,8
+1999,Beijing,China,Los Angeles,United States,2
+1999,Beijing,China,Luoyang,China,8
+1999,Beijing,China,Mercer,United States,5
+1999,Beijing,China,Montréal,Canada,2
+1999,Beijing,China,Muscatine,United States,1
+1999,Beijing,China,Nagano,Japan,2
+1999,Beijing,China,Nicolás Romero,Mexico,1
+1999,Beijing,China,Pima,United States,1
+1999,Beijing,China,Pointe-Claire,Canada,1
+1999,Beijing,China,Polk,United States,1
+1999,Beijing,China,Putian,China,8
+1999,Beijing,China,Ramsey,United States,1
+1999,Beijing,China,Saint-Jean-de-Matha,Canada,1
+1999,Beijing,China,San Diego,United States,14
+1999,Beijing,China,Seminole,United States,2
+1999,Beijing,China,Seongnam,South Korea,2
+1999,Beijing,China,Seoul,South Korea,4
+1999,Beijing,China,Shanghai,China,2
+1999,Beijing,China,Shenyang Shì,China,15
+1999,Beijing,China,Shenzhen,China,1
+1999,Beijing,China,Suwon,South Korea,1
+1999,Beijing,China,Tokyo,Japan,3
+1999,Beijing,China,Ulsan,China,2
+1999,Beijing,China,Wake,United States,2
+1999,Beijing,China,Westchester,United States,4
+1999,Beijing,China,Will,United States,1
+1999,Beijing,China,Xi'an,China,1
+1999,Beijing,China,Xiamen,China,8
+1999,Bela Vista,Brazil,Campinas,Brazil,1
+1999,Bela Vista,Brazil,Campo Grande,Brazil,1
+1999,Bela Vista,Brazil,Se,Brazil,1
+1999,Bela Vista,Brazil,Tatuape,Brazil,1
+1999,Bergama,Turkey,Kornwestheim,Germany,1
+1999,Bergama,Turkey,Sarasota,United States,1
+1999,Bergen,United States,Coublevie,France,2
+1999,Bergen,United States,Delhi,India,5
+1999,Bergen,United States,Distrito Federal,Mexico,4
+1999,Bergen,United States,Ekurhuleni,South Africa,1
+1999,Bergen,United States,Franklin,United States,4
+1999,Bergen,United States,Hunterdon,United States,1
+1999,Bergen,United States,La Buisse,France,2
+1999,Bergen,United States,Macomb,United States,1
+1999,Bergen,United States,New York,United States,1
+1999,Bergen,United States,Platte,United States,4
+1999,Bergen,United States,Tepotzotlán,Mexico,1
+1999,Bergen,United States,Toluca,Mexico,2
+1999,Bergen,United States,Tultitlán,Mexico,4
+1999,Bergen,United States,Union,United States,1
+1999,Bergen,United States,Westchester,United States,2
+1999,Bergen op Zoom,Netherlands,Chesterfield,United States,1
+1999,Bergen op Zoom,Netherlands,Dallas,United States,1
+1999,Bergen op Zoom,Netherlands,Delhi,India,1
+1999,Bergen op Zoom,Netherlands,Pune,India,5
+1999,Bergen op Zoom,Netherlands,Schenectady,United States,1
+1999,Bergisch Gladbach,Germany,Distrito Federal,Mexico,1
+1999,Bergisch Gladbach,Germany,Düsseldorf,Germany,1
+1999,Bergisch Gladbach,Germany,Karlsruhe,Germany,1
+1999,Bergisch Gladbach,Germany,Köln,Germany,2
+1999,Bergisch Gladbach,Germany,Kürten,Germany,1
+1999,Bergisch Gladbach,Germany,Nicolás Romero,Mexico,1
+1999,Bergisch Gladbach,Germany,Scenic Rim,Australia,1
+1999,Bergisch Gladbach,Germany,Schwetzingen,Germany,1
+1999,Bergisch Gladbach,Germany,Wuppertal,Germany,1
+1999,Bernalillo,United States,Guadalajara,Mexico,1
+1999,Bexar,United States,Dalian,China,1
+1999,Biel-Benken,Switzerland,Of,Turkey,1
+1999,Birmenstorf,Switzerland,Hausen,Switzerland,1
+1999,Birmenstorf,Switzerland,Tianjin,China,4
+1999,Birmenstorf,Switzerland,Wettingen,Switzerland,2
+1999,Blacktown,Australia,Frederick,United States,1
+1999,Blacktown,Australia,Holroyd,Australia,1
+1999,Blacktown,Australia,Ku-ring-gai,Australia,1
+1999,Blacktown,Australia,Marrickville,Australia,1
+1999,Blacktown,Australia,Santa Clara,United States,2
+1999,Blegny,Belgium,Distrito Federal,Mexico,1
+1999,Blegny,Belgium,Naucalpan de Juárez,Mexico,1
+1999,Bobenheim am Berg,Germany,Neustadt an der Weinstraße,Germany,1
+1999,Bobenheim am Berg,Germany,Saúde,Brazil,1
+1999,Bochum,Germany,Dortmund,Germany,2
+1999,Bochum,Germany,Portao,Brazil,2
+1999,Bombay,India,Mumbai,India,2
+1999,Botafogo,Brazil,Centro,Brazil,3
+1999,Botafogo,Brazil,Copacabana,Brazil,1
+1999,Botafogo,Brazil,Ilha do Governador,Brazil,1
+1999,Botafogo,Brazil,Niterói,Brazil,1
+1999,Botafogo,Brazil,Porto Alegre,Brazil,3
+1999,Botafogo,Brazil,Tijuca,Brazil,1
+1999,Boucherville,Canada,Cadereyta Jiménez,Mexico,1
+1999,Boucherville,Canada,Ottawa,United States,1
+1999,Boucherville,Canada,Whitman,United States,1
+1999,Braunschweig,Germany,Burscheid,Germany,1
+1999,Braunschweig,Germany,Langenfeld (Rhld.),Germany,1
+1999,Braunschweig,Germany,Odenthal,Germany,1
+1999,Braunschweig,Germany,Vinhedo,Brazil,1
+1999,Brazilia,Brazil,Coweta,United States,1
+1999,Brazilia,Brazil,Konz,Germany,1
+1999,Brazilia,Brazil,Landscheid,Germany,1
+1999,Brazilia,Brazil,Montes Claros,Brazil,6
+1999,Brazilia,Brazil,Saarbrücken,Germany,1
+1999,Brazilia,Brazil,Toronto,Canada,2
+1999,Brazos,United States,Cook,United States,1
+1999,Brazos,United States,Hangzhou,China,1
+1999,Brazos,United States,Moscow City,Russia,1
+1999,Brazos,United States,Nkonkobe,South Africa,1
+1999,Briec,France,Kitchener,Canada,4
+1999,Briec,France,Qingjiang,China,4
+1999,Bristol,United Kingdom,Colchester,United Kingdom,1
+1999,Broward,United States,City of Johannesburg,South Africa,2
+1999,Broward,United States,Nkonkobe,South Africa,1
+1999,Broward,United States,Oakland,United States,1
+1999,Broward,United States,Plymouth,United States,1
+1999,Brussel,Belgium,Destelbergen,Belgium,1
+1999,Brussel,Belgium,Hamilton,United States,2
+1999,Brussel,Belgium,Nicolás Romero,Mexico,1
+1999,Buchanan,United States,Se,Brazil,3
+1999,Bucks,United States,Centro,Brazil,2
+1999,Bucks,United States,Delhi,India,1
+1999,Bucks,United States,Gwinnett,United States,1
+1999,Bucks,United States,Middlesex,United States,1
+1999,Bucks,United States,Monmouth,United States,1
+1999,Bucks,United States,Oktibbeha,United States,1
+1999,Bucks,United States,Santiago,Chile,2
+1999,Bucks,United States,Shanghai,China,1
+1999,Bucks,United States,Somerset,United States,1
+1999,Bucks,United States,Wake,United States,1
+1999,Bursa,Turkey,Vaihingen an der Enz,Germany,1
+1999,Burscheid,Germany,Langenfeld (Rhld.),Germany,1
+1999,Burscheid,Germany,Odenthal,Germany,1
+1999,Burscheid,Germany,Vinhedo,Brazil,1
+1999,Butanta,Brazil,Saúde,Brazil,1
+1999,Butanta,Brazil,São Lucas,Brazil,1
+1999,Butler,United States,Hamilton,United States,2
+1999,Bühl,Germany,Ettlingen,Germany,1
+1999,Bühl,Germany,San Andrés Cholula,Mexico,1
+1999,Cadereyta Jiménez,Mexico,Nadadores,Mexico,2
+1999,Cadereyta Jiménez,Mexico,Ottawa,United States,1
+1999,Cadereyta Jiménez,Mexico,San Juan del Río,Mexico,2
+1999,Cadereyta Jiménez,Mexico,Whitman,United States,1
+1999,Caledon,Canada,Nkonkobe,South Africa,1
+1999,Caledon,Canada,Ward,United States,1
+1999,Campinas,Brazil,Campo Grande,Brazil,1
+1999,Campinas,Brazil,Dallas,United States,3
+1999,Campinas,Brazil,Heidelberg,Germany,1
+1999,Campinas,Brazil,Jundiaí,Brazil,1
+1999,Campinas,Brazil,Köngen,Germany,1
+1999,Campinas,Brazil,Niterói,Brazil,1
+1999,Campinas,Brazil,Se,Brazil,1
+1999,Campinas,Brazil,Stuttgart,Germany,1
+1999,Campinas,Brazil,Tatuape,Brazil,1
+1999,Campo Grande,Brazil,Se,Brazil,1
+1999,Campo Grande,Brazil,Tatuape,Brazil,1
+1999,Cannanore,India,Fort Bend,United States,2
+1999,Canoas,Brazil,Esteio,Brazil,1
+1999,Canoas,Brazil,Novo Hamburgo,Brazil,1
+1999,Canoas,Brazil,Parelheiros,Brazil,2
+1999,Canoas,Brazil,Pinheiros,Brazil,2
+1999,Canoas,Brazil,Porto Alegre,Brazil,7
+1999,Cass,United States,Hubbard,United States,1
+1999,Cass,United States,Ninghe,China,1
+1999,Cass,United States,Placer,United States,1
+1999,Cass,United States,Ramsey,United States,4
+1999,Celles,Belgium,Genappe,Belgium,1
+1999,Celles,Belgium,Leuven,Belgium,1
+1999,Celles,Belgium,Ohey,Belgium,1
+1999,Celles,Belgium,Seneffe,Belgium,1
+1999,Celles,Belgium,Shanghai,China,1
+1999,Celles,Belgium,Waterloo,Belgium,1
+1999,Celles,Belgium,Wezembeek-Oppem,Belgium,1
+1999,Centro,Brazil,Gwinnett,United States,2
+1999,Centro,Brazil,Harris,United States,2
+1999,Centro,Brazil,Jaboatão dos Guararapes,Brazil,3
+1999,Centro,Brazil,Niterói,Brazil,11
+1999,Centro,Brazil,Oktibbeha,United States,2
+1999,Centro,Brazil,Porto Alegre,Brazil,5
+1999,Centro,Brazil,São Mateus do Sul,Brazil,3
+1999,Centro,Brazil,Ulster,United States,4
+1999,Centro,Brazil,Varzea do Caldas,Brazil,36
+1999,Centro-Sul,Brazil,Lauro de Freitas,Brazil,1
+1999,Chandigarh,India,Santa Clara,United States,2
+1999,Changchun,China,Changsha,China,9
+1999,Changchun,China,Fuqing,China,9
+1999,Changsha,China,Fuqing,China,1
+1999,Changsha,China,Lee,United States,2
+1999,Charleston,United States,Ethekwini,South Africa,1
+1999,Charleston,United States,Pickens,United States,1
+1999,Chatham-Kent,Canada,Nkonkobe,South Africa,5
+1999,Chatham-Kent,Canada,Oakland,United States,1
+1999,Chelan,United States,Dechang,China,1
+1999,Chelan,United States,Montgomery,United States,4
+1999,Chelan,United States,Shanghai,China,1
+1999,Chelan,United States,Suffolk,United States,1
+1999,Chengdu,China,Selby,United Kingdom,1
+1999,Chengdu,China,Shenzhen,China,3
+1999,Chester,United States,Clayton,United States,1
+1999,Chester,United States,Elmadağ,Turkey,1
+1999,Chester,United States,Oakland,United States,1
+1999,Chester,United States,Saint Francois,United States,1
+1999,Chester,United States,Tompkins,United States,1
+1999,Chesterfield,United States,Dallas,United States,2
+1999,Chesterfield,United States,Delhi,India,2
+1999,Chesterfield,United States,Pune,India,7
+1999,Chesterfield,United States,Schenectady,United States,2
+1999,Chorasi,India,Dehra Dun,India,7
+1999,Chorasi,India,Pune,India,1
+1999,City of Cape Town,South Africa,City of Johannesburg,South Africa,1
+1999,City of Cape Town,South Africa,New York,United States,1
+1999,City of Cape Town,South Africa,Stellenbosch,South Africa,4
+1999,City of Johannesburg,South Africa,Cuyahoga,United States,1
+1999,City of Johannesburg,South Africa,Ekurhuleni,South Africa,2
+1999,City of Johannesburg,South Africa,Govan Mbeki,South Africa,2
+1999,City of Johannesburg,South Africa,Hamburg,Germany,1
+1999,City of Johannesburg,South Africa,Lander,United States,1
+1999,City of Johannesburg,South Africa,Metsimaholo,South Africa,4
+1999,City of Johannesburg,South Africa,Mossel Bay,South Africa,1
+1999,City of Tshwane,South Africa,Norfolk,United States,1
+1999,City of Tshwane,South Africa,Oberding,Germany,1
+1999,City of Tshwane,South Africa,Stuttgart,Germany,1
+1999,Clayton,United States,Elmadağ,Turkey,1
+1999,Clayton,United States,Oakland,United States,1
+1999,Clayton,United States,Saint Francois,United States,1
+1999,Coatzacoalcos,Mexico,Nueces,United States,1
+1999,Cobb,United States,Leavenworth,United States,1
+1999,Cochin,India,Ernakulam,India,2
+1999,Cochin,India,Hennepin,United States,1
+1999,Cochin,India,Monroe,United States,1
+1999,Cochin,India,Mylapore Tiruvallikk,India,1
+1999,Cochin,India,Ramsey,United States,1
+1999,Collin,United States,Dallas,United States,1
+1999,Collin,United States,Lucknow,India,1
+1999,Collin,United States,Ottappalam,India,1
+1999,Collin,United States,Rockwall,United States,1
+1999,Conchez-de-Béarn,France,Harris,United States,4
+1999,Conchez-de-Béarn,France,Mossel Bay,South Africa,1
+1999,Conecuh,United States,Nkonkobe,South Africa,1
+1999,Conecuh,United States,Regensburg,Germany,1
+1999,Contra Costa,United States,Delhi,India,2
+1999,Cook,United States,Ekurhuleni,South Africa,1
+1999,Cook,United States,Hangzhou,China,1
+1999,Cook,United States,Harris,United States,3
+1999,Cook,United States,Lake,United States,6
+1999,Cook,United States,Macomb,United States,1
+1999,Cook,United States,Middlesex,United States,2
+1999,Cook,United States,Mumbai,India,1
+1999,Cook,United States,Nkonkobe,South Africa,1
+1999,Cook,United States,Oakland,United States,4
+1999,Cook,United States,Orangeville,Canada,1
+1999,Cook,United States,Wayne,United States,1
+1999,Cook,United States,Yenişehir,Turkey,2
+1999,Cook,United States,Zhuhai,China,1
+1999,Coquitlam,Canada,Franklin,United States,1
+1999,Coquitlam,Canada,São Carlos,Brazil,1
+1999,Coquitlam,Canada,Vancouver,Canada,4
+1999,Corinto,Brazil,District of Columbia,United States,1
+1999,Corinto,Brazil,Travis,United States,2
+1999,Corinto,Brazil,West Oxfordshire,United Kingdom,1
+1999,Cotia,Brazil,Se,Brazil,2
+1999,Coublevie,France,Distrito Federal,Mexico,1
+1999,Coublevie,France,Platte,United States,2
+1999,Coublevie,France,Tultitlán,Mexico,1
+1999,Coweta,United States,Konz,Germany,1
+1999,Coweta,United States,Landscheid,Germany,1
+1999,Coweta,United States,Saarbrücken,Germany,1
+1999,Coweta,United States,Toronto,Canada,2
+1999,Crawford,United States,Ethekwini,South Africa,1
+1999,Cuernavaca,Mexico,Distrito Federal,Mexico,1
+1999,Cuernavaca,Mexico,Huitzilac,Mexico,2
+1999,Cuernavaca,Mexico,Moscow City,Russia,1
+1999,Cuernavaca,Mexico,Odintsovskiy rayon,Russia,1
+1999,Cumberland,United States,Delhi,India,2
+1999,Cumberland,United States,Ghaziabad,India,2
+1999,Cumberland,United States,Tultitlán,Mexico,1
+1999,Cuyahoga,United States,Ekurhuleni,South Africa,1
+1999,Cuyahoga,United States,Lewes,United Kingdom,1
+1999,Cuyahoga,United States,Narsapur,India,1
+1999,Dadri,India,Delhi,India,8
+1999,Dadri,India,Maldah,India,1
+1999,Dalian,China,Tokyo,Japan,1
+1999,Dalian,China,Yokohama,Japan,6
+1999,Dallas,United States,Delhi,India,2
+1999,Dallas,United States,Heidelberg,Germany,1
+1999,Dallas,United States,King,United States,1
+1999,Dallas,United States,Montgomery,United States,2
+1999,Dallas,United States,Mumbai,India,1
+1999,Dallas,United States,Mundargi,India,2
+1999,Dallas,United States,Nanjing,China,1
+1999,Dallas,United States,Pune,India,8
+1999,Dallas,United States,Rockwall,United States,1
+1999,Dallas,United States,San Diego,United States,3
+1999,Dallas,United States,Schenectady,United States,3
+1999,Dallas,United States,Taguatinga,Brazil,1
+1999,Dallas,United States,Zengcheng,China,2
+1999,Dane,United States,Lake,United States,1
+1999,Dane,United States,Ya'an,China,1
+1999,Dangyang,China,Harbin,China,1
+1999,Dangyang,China,Luoyang,China,1
+1999,Dangyang,China,Putian,China,1
+1999,Dangyang,China,Xiamen,China,1
+1999,Darmstadt,Germany,Frankfurt am Main,Germany,1
+1999,Darmstadt,Germany,Hofheim am Taunus,Germany,1
+1999,Darmstadt,Germany,Jaux,France,1
+1999,Darmstadt,Germany,Mumbai,India,4
+1999,Darmstadt,Germany,Pontault-Combault,France,1
+1999,Darmstadt,Germany,Rödermark,Germany,1
+1999,DeKalb,United States,Fujisawa,Japan,1
+1999,Dechang,China,Montgomery,United States,3
+1999,Dechang,China,Suffolk,United States,1
+1999,Dehra Dun,India,Pune,India,7
+1999,Delhi,India,Dukes,United States,3
+1999,Delhi,India,Dutchess,United States,6
+1999,Delhi,India,Faridabad,India,33
+1999,Delhi,India,Fort Tondiarpet,India,1
+1999,Delhi,India,Ghaziabad,India,43
+1999,Delhi,India,Gurgaon,India,34
+1999,Delhi,India,Harris,United States,2
+1999,Delhi,India,Jaipur,India,1
+1999,Delhi,India,King,United States,1
+1999,Delhi,India,Kullu,India,13
+1999,Delhi,India,Lalpur,India,1
+1999,Delhi,India,Lucknow,India,6
+1999,Delhi,India,Mercer,United States,1
+1999,Delhi,India,Middlesex,United States,5
+1999,Delhi,India,Monmouth,United States,3
+1999,Delhi,India,New York,United States,7
+1999,Delhi,India,Orange,United States,3
+1999,Delhi,India,Palm Beach,United States,3
+1999,Delhi,India,Pune,India,7
+1999,Delhi,India,Santa Barbara,United States,1
+1999,Delhi,India,Santa Clara,United States,8
+1999,Delhi,India,Saratoga,United States,1
+1999,Delhi,India,Schenectady,United States,4
+1999,Delhi,India,Sonipat,India,1
+1999,Delhi,India,Tel Aviv,Israel,1
+1999,Delhi,India,Thanesar,India,3
+1999,Delhi,India,Tokyo,Japan,1
+1999,Delhi,India,Travis,United States,2
+1999,Delhi,India,Tsukuba,Japan,1
+1999,Delhi,India,Varanasi,India,2
+1999,Delhi,India,Wake,United States,2
+1999,Delhi,India,Westchester,United States,31
+1999,Delhi,India,Wiltshire,United Kingdom,1
+1999,Delhi,India,Yokohama,Japan,3
+1999,Denton,United States,Santa Clara,United States,1
+1999,Denton,United States,Trivandrum,India,1
+1999,Destelbergen,Belgium,Hamilton,United States,2
+1999,Destelbergen,Belgium,Nicolás Romero,Mexico,1
+1999,Dholka,India,Faridabad,India,1
+1999,Dholka,India,Kalka,India,1
+1999,District of Columbia,United States,Travis,United States,2
+1999,District of Columbia,United States,West Oxfordshire,United Kingdom,1
+1999,District of Columbia,United States,Williamson,United States,1
+1999,Distrito Federal,Mexico,Düsseldorf,Germany,1
+1999,Distrito Federal,Mexico,Franklin,United States,2
+1999,Distrito Federal,Mexico,Jerez,Mexico,1
+1999,Distrito Federal,Mexico,Köln,Germany,1
+1999,Distrito Federal,Mexico,Kürten,Germany,1
+1999,Distrito Federal,Mexico,La Buisse,France,1
+1999,Distrito Federal,Mexico,Lyon,France,2
+1999,Distrito Federal,Mexico,Naucalpan de Juárez,Mexico,1
+1999,Distrito Federal,Mexico,Platte,United States,2
+1999,Distrito Federal,Mexico,Römerberg,Germany,1
+1999,Distrito Federal,Mexico,Scenic Rim,Australia,1
+1999,Distrito Federal,Mexico,Tepotzotlán,Mexico,2
+1999,Distrito Federal,Mexico,Tlalnepantla,Mexico,1
+1999,Distrito Federal,Mexico,Tultitlán,Mexico,2
+1999,Distrito Federal,Mexico,Wuppertal,Germany,1
+1999,Dona Ana,United States,El Paso,United States,2
+1999,Dona Ana,United States,Franklin,United States,1
+1999,Dona Ana,United States,Juárez,Mexico,1
+1999,Dormagen,Germany,Karlsruhe,Germany,2
+1999,Dormagen,Germany,Köln,Germany,4
+1999,Dormagen,Germany,Nicolás Romero,Mexico,2
+1999,Dormagen,Germany,Odenthal,Germany,2
+1999,Dortmund,Germany,Portao,Brazil,2
+1999,Dukes,United States,Dutchess,United States,1
+1999,Dukes,United States,New York,United States,1
+1999,Dukes,United States,Orange,United States,1
+1999,Dukes,United States,Palm Beach,United States,1
+1999,Dukes,United States,Westchester,United States,3
+1999,Dupage,United States,Fairfield,United States,1
+1999,Dupage,United States,Se,Brazil,1
+1999,Dupage,United States,Will,United States,2
+1999,Durg,India,Ranchi,India,16
+1999,Durham,United States,Hyderabad,India,1
+1999,Dutchess,United States,New York,United States,1
+1999,Dutchess,United States,Ninghe,China,2
+1999,Dutchess,United States,Orange,United States,1
+1999,Dutchess,United States,Palm Beach,United States,1
+1999,Dutchess,United States,Travis,United States,4
+1999,Dutchess,United States,Westchester,United States,5
+1999,Dülmen,Germany,Shanghai,China,1
+1999,Düsseldorf,Germany,Köln,Germany,1
+1999,Düsseldorf,Germany,Kürten,Germany,1
+1999,Düsseldorf,Germany,Mangrol,India,1
+1999,Düsseldorf,Germany,Montgomery,United States,1
+1999,Düsseldorf,Germany,Neu-Isenburg,Germany,1
+1999,Düsseldorf,Germany,Remscheid,Germany,1
+1999,Düsseldorf,Germany,Rosales,Mexico,1
+1999,Düsseldorf,Germany,Scenic Rim,Australia,1
+1999,Düsseldorf,Germany,Wuppertal,Germany,1
+1999,Düsseldorf,Germany,Würzburg,Germany,2
+1999,East Riding of Yorkshire,United Kingdom,Huntingdonshire,United Kingdom,1
+1999,East Riding of Yorkshire,United Kingdom,London,United Kingdom,1
+1999,East Riding of Yorkshire,United Kingdom,North West Leicestershire,United Kingdom,1
+1999,East Riding of Yorkshire,United Kingdom,Shanghai,China,2
+1999,East Riding of Yorkshire,United Kingdom,Uttlesford,United Kingdom,1
+1999,Eckental,Germany,Shanghai,China,1
+1999,Eggenstein-Leopoldshafen,Germany,Rpa 3,Brazil,1
+1999,Ekurhuleni,South Africa,Mogale City,South Africa,1
+1999,Ekurhuleni,South Africa,San Mateo,United States,1
+1999,El Paso,United States,Franklin,United States,2
+1999,El Paso,United States,Juárez,Mexico,6
+1999,El Paso,United States,Rosales,Mexico,2
+1999,Elkenroth,Germany,Taubaté,Brazil,1
+1999,Elkenroth,Germany,Wilnsdorf,Germany,1
+1999,Elmadağ,Turkey,Oakland,United States,2
+1999,Elmadağ,Turkey,Saint Francois,United States,2
+1999,Elmadağ,Turkey,Schenectady,United States,1
+1999,Emfuleni,South Africa,Metsimaholo,South Africa,6
+1999,Ensenada,Mexico,Los Angeles,United States,1
+1999,Ereğli,Turkey,Leavenworth,United States,1
+1999,Erkrath,Germany,Shanghai,China,2
+1999,Ernakulam,India,Mylapore Tiruvallikk,India,2
+1999,Esteio,Brazil,Novo Hamburgo,Brazil,3
+1999,Esteio,Brazil,Porto Alegre,Brazil,3
+1999,Ethekwini,South Africa,Pickens,United States,1
+1999,Ettlingen,Germany,San Andrés Cholula,Mexico,1
+1999,Fairfield,United States,Se,Brazil,1
+1999,Falaise,France,Lhozhag,China,1
+1999,Faridabad,India,Gurgaon,India,1
+1999,Faridabad,India,Kalka,India,1
+1999,Faridabad,India,Lalpur,India,4
+1999,Faridabad,India,Medchal,India,1
+1999,Faridabad,India,Sonipat,India,1
+1999,Fenyang,China,Gwinnett,United States,6
+1999,Fenyang,China,Mercer,United States,6
+1999,Floyd,United States,Guadalupe,Mexico,1
+1999,Floyd,United States,Hartford,United States,1
+1999,Floyd,United States,Monterrey,Mexico,1
+1999,Floyd,United States,Schenectady,United States,3
+1999,Floyd,United States,Union,United States,1
+1999,Fort Bend,United States,Galveston,United States,1
+1999,Fort Bend,United States,Harris,United States,4
+1999,Fort Bend,United States,Montgomery,United States,2
+1999,Fort Bend,United States,Pune,India,1
+1999,Fort Bend,United States,Sydney,Australia,2
+1999,Fort Tondiarpet,India,Los Angeles,United States,1
+1999,Fort Tondiarpet,India,Travis,United States,1
+1999,Fort Tondiarpet,India,Vancouver,Canada,1
+1999,Fort Tondiarpet,India,Washtenaw,United States,1
+1999,Frankfurt am Main,Germany,Hofheim am Taunus,Germany,1
+1999,Frankfurt am Main,Germany,Jaux,France,1
+1999,Frankfurt am Main,Germany,Mumbai,India,4
+1999,Frankfurt am Main,Germany,Pontault-Combault,France,1
+1999,Frankfurt am Main,Germany,Rödermark,Germany,1
+1999,Franklin,United States,Juárez,Mexico,1
+1999,Franklin,United States,Knox,United States,12
+1999,Franklin,United States,La Buisse,France,2
+1999,Franklin,United States,Seminole,United States,6
+1999,Franklin,United States,São Carlos,Brazil,1
+1999,Franklin,United States,Tultitlán,Mexico,2
+1999,Franklin,United States,Vancouver,Canada,4
+1999,Frederick,United States,Holroyd,Australia,1
+1999,Frederick,United States,Ku-ring-gai,Australia,1
+1999,Frederick,United States,Marrickville,Australia,1
+1999,Frederick,United States,Santa Clara,United States,2
+1999,Freguesia do Ó,Brazil,Tucuruvi,Brazil,1
+1999,Freising,Germany,Puducherry,India,1
+1999,Fujieda,Japan,Seoul,South Korea,2
+1999,Fuzhou,China,Los Angeles,United States,1
+1999,Galveston,United States,Harris,United States,2
+1999,Galveston,United States,Montgomery,United States,2
+1999,Galveston,United States,Pune,India,1
+1999,Genappe,Belgium,Leuven,Belgium,1
+1999,Genappe,Belgium,Ohey,Belgium,1
+1999,Genappe,Belgium,Seneffe,Belgium,1
+1999,Genappe,Belgium,Shanghai,China,1
+1999,Genappe,Belgium,Waterloo,Belgium,1
+1999,Genappe,Belgium,Wezembeek-Oppem,Belgium,1
+1999,Genesee,United States,Macomb,United States,1
+1999,Genesee,United States,McDonough,United States,2
+1999,Genesee,United States,Monmouth,United States,1
+1999,Genesee,United States,Nkonkobe,South Africa,3
+1999,Genesee,United States,Oneida,United States,1
+1999,Genesee,United States,Tecumseh,Canada,1
+1999,Gentofte,Denmark,Kanpur,India,1
+1999,Gentofte,Denmark,København,Denmark,1
+1999,Ghaziabad,India,Jaipur,India,1
+1999,Ghaziabad,India,Westchester,United States,1
+1999,Goheung,South Korea,Seongnam,South Korea,1
+1999,Goheung,South Korea,Ulsan,China,1
+1999,Guadalajara,Mexico,Holzgerlingen,Germany,2
+1999,Guadalajara,Mexico,Vigo,United States,7
+1999,Guadalajara,Mexico,Zapopan,Mexico,1
+1999,Guadalupe,Mexico,Hartford,United States,1
+1999,Guadalupe,Mexico,Monterrey,Mexico,13
+1999,Guadalupe,Mexico,San Pedro Garza García,Mexico,3
+1999,Guadalupe,Mexico,Schenectady,United States,3
+1999,Guadalupe,Mexico,Union,United States,1
+1999,Guangzhou,China,Lianyuan,China,4
+1999,Guararema,Brazil,São José dos Campos,Brazil,2
+1999,Guilford,United States,Shanghai,China,1
+1999,Guilin,China,New Haven,United States,2
+1999,Gujiao,China,Mercer,United States,1
+1999,Gulbarga,India,Hanmakonda,India,2
+1999,Gulbarga,India,Hyderabad,India,13
+1999,Gulbarga,India,Middlesex,United States,4
+1999,Gulbarga,India,Nagar Karnul,India,2
+1999,Gulbarga,India,Nalgonda,India,2
+1999,Gulbarga,India,Nellore,India,1
+1999,Gulbarga,India,Pune,India,2
+1999,Gulbarga,India,Santa Clara,United States,3
+1999,Gulbarga,India,Turaiyur,India,2
+1999,Gurgaon,India,Kirchheim b. München,Germany,2
+1999,Gurgaon,India,Lucknow,India,4
+1999,Gurgaon,India,Medchal,India,1
+1999,Gurgaon,India,München,Germany,1
+1999,Gurgaon,India,Pune,India,4
+1999,Gurgaon,India,Thanesar,India,6
+1999,Gurgaon,India,Untereisesheim,Germany,1
+1999,Gwinnett,United States,Mercer,United States,2
+1999,Gwinnett,United States,Miami-Dade,United States,1
+1999,Gwinnett,United States,Nelson Mandela Bay,South Africa,1
+1999,Gwinnett,United States,Oktibbeha,United States,1
+1999,Gwinnett,United States,Taiyuan,China,3
+1999,HaMerkaz,Israel,Tel Aviv,Israel,4
+1999,Hamburg,Germany,Metsimaholo,South Africa,4
+1999,Hamburg,Germany,Mossel Bay,South Africa,1
+1999,Hamilton,United States,Istanbul,Turkey,2
+1999,Hamilton,United States,Middlesex,United States,1
+1999,Hamilton,United States,Montgomery,United States,1
+1999,Hamilton,United States,Nicolás Romero,Mexico,2
+1999,Hamilton,United States,Santa Clara,United States,1
+1999,Hangzhou,China,Los Angeles,United States,3
+1999,Hangzhou,China,Montgomery,United States,2
+1999,Hangzhou,China,Santa Clara,United States,7
+1999,Hanmakonda,India,Hyderabad,India,13
+1999,Hanmakonda,India,Middlesex,United States,4
+1999,Hanmakonda,India,Nagar Karnul,India,2
+1999,Hanmakonda,India,Nalgonda,India,2
+1999,Hanmakonda,India,Nellore,India,1
+1999,Hanmakonda,India,Pune,India,2
+1999,Hanmakonda,India,Santa Clara,United States,2
+1999,Hanmakonda,India,Turaiyur,India,2
+1999,Harbin,China,Luoyang,China,1
+1999,Harbin,China,Putian,China,1
+1999,Harbin,China,Xiamen,China,1
+1999,Harmonia,Brazil,Jardim Belval,Brazil,1
+1999,Harris,United States,Middlesex,United States,3
+1999,Harris,United States,Montgomery,United States,4
+1999,Harris,United States,Mossel Bay,South Africa,4
+1999,Harris,United States,Pune,India,2
+1999,Harris,United States,Santa Barbara,United States,2
+1999,Harris,United States,Story,United States,6
+1999,Harris,United States,Tongchuan,China,6
+1999,Harris,United States,Yenişehir,Turkey,3
+1999,Harrogate,United Kingdom,Leeds,United Kingdom,1
+1999,Harrogate,United Kingdom,Liverpool,United Kingdom,1
+1999,Harrogate,United Kingdom,Tongchuan,China,1
+1999,Hartford,United States,Monterrey,Mexico,1
+1999,Hartford,United States,Montgomery,United States,1
+1999,Hartford,United States,Mumbai,India,1
+1999,Hartford,United States,Schenectady,United States,3
+1999,Hartford,United States,Sullivan,United States,1
+1999,Hartford,United States,Union,United States,1
+1999,Hartford,United States,Vinukonda,India,9
+1999,Hausen,Switzerland,Tianjin,China,1
+1999,Hennepin,United States,Monroe,United States,1
+1999,Hennepin,United States,Ramsey,United States,1
+1999,Hennepin,United States,Xi'an,China,1
+1999,Hidalgo,United States,Leeuwarden,Netherlands,1
+1999,Hidalgo,United States,Milwaukee,United States,2
+1999,Hidalgo,United States,Ozaukee,United States,1
+1999,Hidalgo,United States,Reynosa,Mexico,1
+1999,Hillsborough,United States,Maribyrnong,Australia,1
+1999,Hillsborough,United States,Nkonkobe,South Africa,2
+1999,Hillsborough,United States,Pinellas,United States,1
+1999,Hinds,United States,Ingham,United States,1
+1999,Hinds,United States,Saginaw,United States,1
+1999,Hinds,United States,São José dos Campos,Brazil,1
+1999,Hingoli,India,Stockholm,Sweden,1
+1999,Hiroshima,Japan,Ninghe,China,1
+1999,Hiroshima,Japan,Rostock,Germany,1
+1999,Hiroshima,Japan,Tokyo,Japan,1
+1999,Hofheim am Taunus,Germany,Jaux,France,1
+1999,Hofheim am Taunus,Germany,Mumbai,India,4
+1999,Hofheim am Taunus,Germany,Pontault-Combault,France,1
+1999,Hofheim am Taunus,Germany,Rödermark,Germany,1
+1999,Hohen Neuendorf,Germany,Shenzhen,China,2
+1999,Holroyd,Australia,Ku-ring-gai,Australia,1
+1999,Holroyd,Australia,Marrickville,Australia,1
+1999,Holroyd,Australia,Santa Clara,United States,2
+1999,Holzgerlingen,Germany,Vigo,United States,2
+1999,Holzgerlingen,Germany,Zapopan,Mexico,1
+1999,Huai'an,China,Los Angeles,United States,1
+1999,Huai'an,China,Nanjing,China,5
+1999,Hubbard,United States,Ninghe,China,1
+1999,Hubbard,United States,Placer,United States,1
+1999,Hubbard,United States,Ramsey,United States,4
+1999,Huitzilac,Mexico,Moscow City,Russia,2
+1999,Huitzilac,Mexico,Odintsovskiy rayon,Russia,2
+1999,Hunchun,China,Seoul,South Korea,3
+1999,Hunterdon,United States,Macomb,United States,1
+1999,Hunterdon,United States,Tepotzotlán,Mexico,1
+1999,Hunterdon,United States,Toluca,Mexico,2
+1999,Hunterdon,United States,Union,United States,1
+1999,Huntingdonshire,United Kingdom,London,United Kingdom,1
+1999,Huntingdonshire,United Kingdom,North West Leicestershire,United Kingdom,1
+1999,Huntingdonshire,United Kingdom,Shanghai,China,2
+1999,Huntingdonshire,United Kingdom,Uttlesford,United Kingdom,1
+1999,Hyderabad,India,Middlesex,United States,34
+1999,Hyderabad,India,Nagar Karnul,India,13
+1999,Hyderabad,India,Nalgonda,India,13
+1999,Hyderabad,India,Nellore,India,12
+1999,Hyderabad,India,Pune,India,17
+1999,Hyderabad,India,Salt Lake,United States,6
+1999,Hyderabad,India,Santa Clara,United States,17
+1999,Hyderabad,India,Turaiyur,India,13
+1999,Hyderabad,India,Vinukonda,India,12
+1999,Hyderabad,India,Westchester,United States,2
+1999,Ilha do Governador,Brazil,Niterói,Brazil,1
+1999,Ilha do Governador,Brazil,Porto Alegre,Brazil,3
+1999,Ilha do Governador,Brazil,Tijuca,Brazil,1
+1999,Ingham,United States,Lake,United States,1
+1999,Ingham,United States,Saginaw,United States,1
+1999,Ingham,United States,São José dos Campos,Brazil,1
+1999,Ingham,United States,Zhoukou,China,1
+1999,Istanbul,Turkey,Montgomery,United States,2
+1999,Istanbul,Turkey,Santa Clara,United States,8
+1999,Itaim Bibi,Brazil,Moema,Brazil,1
+1999,Itaim Bibi,Brazil,Saúde,Brazil,3
+1999,Jaboatão dos Guararapes,Brazil,Niterói,Brazil,1
+1999,Jagarepagua,Brazil,São João d'Aliança,Brazil,1
+1999,Jaipur,India,Westchester,United States,1
+1999,Jaux,France,Mumbai,India,4
+1999,Jaux,France,Pontault-Combault,France,1
+1999,Jaux,France,Rödermark,Germany,1
+1999,Jerez,Mexico,Tlalnepantla,Mexico,1
+1999,Jilin,China,Yangzhou,China,1
+1999,Jinhua,China,Qapqal Xibe,China,1
+1999,Jinhua,China,Rongshui Miao,China,1
+1999,Jinhua,China,Zhenjiang,China,1
+1999,Johnson,United States,Muscatine,United States,2
+1999,Johnson,United States,Prentiss,United States,2
+1999,Johnson,United States,Pune,India,2
+1999,Jundiaí,Brazil,Köngen,Germany,1
+1999,Jundiaí,Brazil,Petrópolis,Brazil,3
+1999,Jundiaí,Brazil,Stuttgart,Germany,1
+1999,Kanpur,India,København,Denmark,1
+1999,Karben,Germany,Kottayam,India,1
+1999,Karlsruhe,Germany,Köln,Germany,3
+1999,Karlsruhe,Germany,Nicolás Romero,Mexico,2
+1999,Karlsruhe,Germany,Odenthal,Germany,1
+1999,Karlsruhe,Germany,Schwetzingen,Germany,1
+1999,King,United States,Taguatinga,Brazil,2
+1999,Kingston,Canada,Se,Brazil,2
+1999,Kingston,Canada,Valencia,Spain,2
+1999,Kirchheim b. München,Germany,München,Germany,1
+1999,Kitchener,Canada,Qingjiang,China,2
+1999,Knox,United States,Seminole,United States,4
+1999,Konz,Germany,Landscheid,Germany,1
+1999,Konz,Germany,Saarbrücken,Germany,1
+1999,Konz,Germany,Toronto,Canada,2
+1999,Kornwestheim,Germany,Sarasota,United States,1
+1999,Kottayam,India,Santa Clara,United States,4
+1999,Ku-ring-gai,Australia,Marrickville,Australia,1
+1999,Ku-ring-gai,Australia,Santa Clara,United States,2
+1999,Kunming,China,Köln,Germany,1
+1999,Kunming,China,Langenfeld (Rhld.),Germany,2
+1999,Kunming,China,Leichlingen (Rhld.),Germany,1
+1999,Kunming,China,Wayne,United States,1
+1999,Köln,Germany,Kürten,Germany,1
+1999,Köln,Germany,Langenfeld (Rhld.),Germany,2
+1999,Köln,Germany,Leichlingen (Rhld.),Germany,2
+1999,Köln,Germany,Leverkusen,Germany,1
+1999,Köln,Germany,Meerbusch,Germany,1
+1999,Köln,Germany,Nicolás Romero,Mexico,4
+1999,Köln,Germany,Odenthal,Germany,2
+1999,Köln,Germany,Scenic Rim,Australia,1
+1999,Köln,Germany,Schwetzingen,Germany,1
+1999,Köln,Germany,Senden,Germany,6
+1999,Köln,Germany,Shanghai,China,2
+1999,Köln,Germany,Wuppertal,Germany,1
+1999,Köngen,Germany,Stuttgart,Germany,1
+1999,Kürten,Germany,Scenic Rim,Australia,1
+1999,Kürten,Germany,Wuppertal,Germany,1
+1999,La Buisse,France,Tultitlán,Mexico,1
+1999,Lafayette,United States,Los Angeles,United States,1
+1999,Lafayette,United States,Newmarket,Canada,1
+1999,Lafayette,United States,Nkonkobe,South Africa,1
+1999,Lafayette,United States,Oakland,United States,4
+1999,Lafayette,United States,Wayne,United States,1
+1999,Lake,United States,Ya'an,China,1
+1999,Lake,United States,Zhoukou,China,1
+1999,Landscheid,Germany,Saarbrücken,Germany,1
+1999,Landscheid,Germany,Toronto,Canada,2
+1999,Langenfeld (Rhld.),Germany,Leichlingen (Rhld.),Germany,4
+1999,Langenfeld (Rhld.),Germany,Leverkusen,Germany,1
+1999,Langenfeld (Rhld.),Germany,Monheim am Rhein,Germany,27
+1999,Langenfeld (Rhld.),Germany,Odenthal,Germany,1
+1999,Langenfeld (Rhld.),Germany,Selters (Westerwald),Germany,11
+1999,Langenfeld (Rhld.),Germany,Sulzbach (Taunus),Germany,2
+1999,Langenfeld (Rhld.),Germany,Vinhedo,Brazil,28
+1999,Langweid a. Lech,Germany,Nanjing,China,2
+1999,Langweid a. Lech,Germany,Shanghai,China,1
+1999,Leeds,United Kingdom,Liverpool,United Kingdom,1
+1999,Leeds,United Kingdom,Tongchuan,China,1
+1999,Leeuwarden,Netherlands,Milwaukee,United States,2
+1999,Leeuwarden,Netherlands,Ozaukee,United States,1
+1999,Leeuwarden,Netherlands,Reynosa,Mexico,1
+1999,Leichlingen (Rhld.),Germany,Leverkusen,Germany,1
+1999,Leichlingen (Rhld.),Germany,Meerbusch,Germany,1
+1999,Leichlingen (Rhld.),Germany,Monheim am Rhein,Germany,1
+1999,Leichlingen (Rhld.),Germany,Nicolás Romero,Mexico,1
+1999,Leichlingen (Rhld.),Germany,Selters (Westerwald),Germany,1
+1999,Leichlingen (Rhld.),Germany,Vinhedo,Brazil,2
+1999,Leuven,Belgium,Ohey,Belgium,1
+1999,Leuven,Belgium,Seneffe,Belgium,1
+1999,Leuven,Belgium,Shanghai,China,1
+1999,Leuven,Belgium,Waterloo,Belgium,1
+1999,Leuven,Belgium,Wezembeek-Oppem,Belgium,1
+1999,Leverkusen,Germany,Meerbusch,Germany,1
+1999,Leverkusen,Germany,Monheim am Rhein,Germany,2
+1999,Leverkusen,Germany,Nicolás Romero,Mexico,1
+1999,Leverkusen,Germany,Vinhedo,Brazil,2
+1999,Lewes,United Kingdom,Narsapur,India,1
+1999,Lewes,United Kingdom,Şehitkamil,Turkey,1
+1999,León,Mexico,Wetzlar,Germany,1
+1999,Liverpool,United Kingdom,Tongchuan,China,1
+1999,Livingston,United States,Macomb,United States,2
+1999,Livingston,United States,Monroe,United States,1
+1999,Livingston,United States,Nkonkobe,South Africa,4
+1999,Livingston,United States,Oakland,United States,7
+1999,London,United Kingdom,North West Leicestershire,United Kingdom,1
+1999,London,United Kingdom,Shanghai,China,2
+1999,London,United Kingdom,Uttlesford,United Kingdom,1
+1999,Lorena,Brazil,Moji-Mirim,Brazil,1
+1999,Los Angeles,United States,Nang,China,1
+1999,Los Angeles,United States,Newmarket,Canada,1
+1999,Los Angeles,United States,Nkonkobe,South Africa,2
+1999,Los Angeles,United States,Oakland,United States,5
+1999,Los Angeles,United States,Orange,United States,4
+1999,Los Angeles,United States,San Diego,United States,7
+1999,Los Angeles,United States,Shijiazhuang,China,1
+1999,Los Angeles,United States,Suwon,South Korea,1
+1999,Los Angeles,United States,Tijuana,Mexico,4
+1999,Los Angeles,United States,Washtenaw,United States,1
+1999,Los Angeles,United States,Wayne,United States,1
+1999,Los Angeles,United States,Yingde,China,5
+1999,Lucknow,India,Ottappalam,India,1
+1999,Lucknow,India,Pune,India,4
+1999,Lund,Sweden,Stellenbosch,South Africa,2
+1999,Luoyang,China,Putian,China,1
+1999,Luoyang,China,Xiamen,China,1
+1999,Lyon,France,Tepotzotlán,Mexico,1
+1999,Macomb,United States,McDonough,United States,1
+1999,Macomb,United States,Monmouth,United States,1
+1999,Macomb,United States,Mumbai,India,3
+1999,Macomb,United States,Nkonkobe,South Africa,6
+1999,Macomb,United States,Oakland,United States,8
+1999,Macomb,United States,Oneida,United States,1
+1999,Macomb,United States,Orangeville,Canada,1
+1999,Macomb,United States,Somerset,United States,1
+1999,Macomb,United States,Tecumseh,Canada,1
+1999,Macomb,United States,Tepotzotlán,Mexico,1
+1999,Macomb,United States,Toluca,Mexico,2
+1999,Macomb,United States,Union,United States,1
+1999,Macomb,United States,Wayne,United States,1
+1999,Madison,United States,Marshall,United States,1
+1999,Madison,United States,Nkonkobe,South Africa,1
+1999,Madison,United States,Oakland,United States,1
+1999,Mambalam Gundy,India,Vaterstetten,Germany,1
+1999,Mangrol,India,Neu-Isenburg,Germany,2
+1999,Mangrol,India,Würzburg,Germany,6
+1999,Maribyrnong,Australia,Nkonkobe,South Africa,2
+1999,Maribyrnong,Australia,Pinellas,United States,1
+1999,Maricopa,United States,Medinipur,India,1
+1999,Maricopa,United States,Vinukonda,India,1
+1999,Marrickville,Australia,Santa Clara,United States,2
+1999,Marshall,United States,Nkonkobe,South Africa,1
+1999,Marshall,United States,Oakland,United States,1
+1999,Matriz,Brazil,Montgomery,United States,1
+1999,McDonough,United States,Monmouth,United States,1
+1999,McDonough,United States,Nkonkobe,South Africa,4
+1999,McDonough,United States,Oneida,United States,1
+1999,McDonough,United States,Tecumseh,Canada,1
+1999,McHenry,United States,San Andrés Cholula,Mexico,2
+1999,Mecklenburg,United States,San Luis Potosí,Mexico,2
+1999,Meerbusch,Germany,Nicolás Romero,Mexico,1
+1999,Mercer,United States,Middlesex,United States,2
+1999,Mercer,United States,Taiyuan,China,3
+1999,Metsimaholo,South Africa,Mossel Bay,South Africa,4
+1999,Miami,United States,Rockland,United States,1
+1999,Miami,United States,San Luis Potosí,Mexico,5
+1999,Miami-Dade,United States,Nelson Mandela Bay,South Africa,1
+1999,Middlesex,United States,Monmouth,United States,3
+1999,Middlesex,United States,Mumbai,India,10
+1999,Middlesex,United States,Nagar Karnul,India,4
+1999,Middlesex,United States,Nalgonda,India,4
+1999,Middlesex,United States,Nellore,India,4
+1999,Middlesex,United States,New York,United States,1
+1999,Middlesex,United States,Peoria,United States,1
+1999,Middlesex,United States,Pune,India,6
+1999,Middlesex,United States,San Pedro Garza García,Mexico,1
+1999,Middlesex,United States,Santa Barbara,United States,8
+1999,Middlesex,United States,Santa Clara,United States,4
+1999,Middlesex,United States,Se,Brazil,1
+1999,Middlesex,United States,Shanghai,China,2
+1999,Middlesex,United States,Somerset,United States,1
+1999,Middlesex,United States,Suffolk,United States,3
+1999,Middlesex,United States,Thane,India,1
+1999,Middlesex,United States,Tuolumne,United States,1
+1999,Middlesex,United States,Turaiyur,India,4
+1999,Middlesex,United States,Vinukonda,India,6
+1999,Middlesex,United States,Yenişehir,Turkey,2
+1999,Milwaukee,United States,Ozaukee,United States,2
+1999,Milwaukee,United States,Reynosa,Mexico,2
+1999,Moema,Brazil,Saúde,Brazil,3
+1999,Mogale City,South Africa,Sonoma,United States,2
+1999,Monheim am Rhein,Germany,Selters (Westerwald),Germany,5
+1999,Monheim am Rhein,Germany,Sulzbach (Taunus),Germany,1
+1999,Monheim am Rhein,Germany,Vinhedo,Brazil,13
+1999,Monmouth,United States,Nkonkobe,South Africa,2
+1999,Monmouth,United States,Oneida,United States,1
+1999,Monmouth,United States,Tecumseh,Canada,1
+1999,Monroe,United States,Nkonkobe,South Africa,1
+1999,Monroe,United States,Oakland,United States,2
+1999,Monroe,United States,Ramsey,United States,1
+1999,Monroe,United States,Uarini,Brazil,1
+1999,Monroe,United States,Varzea do Caldas,Brazil,3
+1999,Montenegro,Brazil,Triunfo,Brazil,2
+1999,Monterrey,Mexico,San Pedro Garza García,Mexico,6
+1999,Monterrey,Mexico,Schenectady,United States,3
+1999,Monterrey,Mexico,Union,United States,1
+1999,Montgomery,United States,Mumbai,India,1
+1999,Montgomery,United States,Pima,United States,1
+1999,Montgomery,United States,Pune,India,2
+1999,Montgomery,United States,Remscheid,Germany,1
+1999,Montgomery,United States,Rosales,Mexico,1
+1999,Montgomery,United States,San Diego,United States,2
+1999,Montgomery,United States,San Francisco,United States,1
+1999,Montgomery,United States,Santa Clara,United States,3
+1999,Montgomery,United States,Santiago,Chile,1
+1999,Montgomery,United States,Saratoga,United States,2
+1999,Montgomery,United States,Shanghai,China,7
+1999,Montgomery,United States,Shenyang Shì,China,1
+1999,Montgomery,United States,Suffolk,United States,3
+1999,Montgomery,United States,Sullivan,United States,1
+1999,Montgomery,United States,Tlaltizapán,Mexico,1
+1999,Montgomery,United States,Waukesha,United States,1
+1999,Montgomery,United States,Xiamen,China,6
+1999,Montgomery,United States,Zengcheng,China,1
+1999,Montréal,Canada,Pointe-Claire,Canada,2
+1999,Montréal,Canada,Porto Alegre,Brazil,1
+1999,Montréal,Canada,Saint-Jean-de-Matha,Canada,2
+1999,Morris,United States,Ninghe,China,1
+1999,Morris,United States,Shanghai,China,1
+1999,Moscow City,Russia,Nkonkobe,South Africa,1
+1999,Moscow City,Russia,Odintsovskiy rayon,Russia,1
+1999,Mudanjiang,China,Pulaski,United States,1
+1999,Mudanjiang,China,Seoul,South Korea,2
+1999,Multnomah,United States,Washington,United States,6
+1999,Mumbai,India,New York,United States,8
+1999,Mumbai,India,Nkonkobe,South Africa,1
+1999,Mumbai,India,Oakland,United States,4
+1999,Mumbai,India,Orangeville,Canada,1
+1999,Mumbai,India,Pontault-Combault,France,4
+1999,Mumbai,India,Rödermark,Germany,4
+1999,Mumbai,India,Somerset,United States,3
+1999,Mumbai,India,Suffolk,United States,2
+1999,Mumbai,India,Sullivan,United States,1
+1999,Mumbai,India,Thane,India,4
+1999,Mumbai,India,Union,United States,1
+1999,Mumbai,India,Wake,United States,1
+1999,Mumbai,India,Wayne,United States,1
+1999,Mumbai,India,Worcester,United States,1
+1999,Mundargi,India,Suffolk,United States,1
+1999,Nadiad,India,Queens,United States,1
+1999,Nagar Karnul,India,Nalgonda,India,2
+1999,Nagar Karnul,India,Nellore,India,1
+1999,Nagar Karnul,India,Pune,India,2
+1999,Nagar Karnul,India,Santa Clara,United States,2
+1999,Nagar Karnul,India,Turaiyur,India,2
+1999,Nalgonda,India,Nellore,India,1
+1999,Nalgonda,India,Pune,India,2
+1999,Nalgonda,India,Santa Clara,United States,2
+1999,Nalgonda,India,Turaiyur,India,2
+1999,Nanao,Japan,Nanjing,China,2
+1999,Nanao,Japan,Toyama,Japan,1
+1999,Nanjing,China,San Diego,United States,1
+1999,Nanjing,China,Santa Clara,United States,1
+1999,Nanjing,China,Shanghai,China,2
+1999,Nanjing,China,Toyama,Japan,2
+1999,Nantong,China,Whitman,United States,2
+1999,Naucalpan de Juárez,Mexico,Tulancingo de Bravo,Mexico,1
+1999,Naucalpan de Juárez,Mexico,Vanderburgh,United States,3
+1999,Nellore,India,Pune,India,2
+1999,Nellore,India,Santa Clara,United States,1
+1999,Nellore,India,Turaiyur,India,1
+1999,Nellore,India,Vinukonda,India,3
+1999,Neu-Isenburg,Germany,Würzburg,Germany,4
+1999,Neustadt an der Weinstraße,Germany,Saúde,Brazil,3
+1999,New York,United States,Orange,United States,1
+1999,New York,United States,Palm Beach,United States,1
+1999,New York,United States,Westchester,United States,4
+1999,Newmarket,Canada,Nkonkobe,South Africa,1
+1999,Newmarket,Canada,Oakland,United States,4
+1999,Newmarket,Canada,Wayne,United States,1
+1999,Neyyattinkara,India,Trichur,India,1
+1999,Neyyattinkara,India,Trivandrum,India,1
+1999,Nicolás Romero,Mexico,Odenthal,Germany,1
+1999,Nicolás Romero,Mexico,Schwetzingen,Germany,1
+1999,Nicolás Romero,Mexico,Tultitlán,Mexico,2
+1999,Ninghe,China,Placer,United States,1
+1999,Ninghe,China,Ramsey,United States,4
+1999,Ninghe,China,Rostock,Germany,1
+1999,Ninghe,China,Tokyo,Japan,1
+1999,Ninghe,China,Travis,United States,2
+1999,Niterói,Brazil,Porto Alegre,Brazil,4
+1999,Niterói,Brazil,São Mateus do Sul,Brazil,1
+1999,Niterói,Brazil,Tijuca,Brazil,1
+1999,Nkonkobe,South Africa,Oakland,United States,27
+1999,Nkonkobe,South Africa,Oneida,United States,2
+1999,Nkonkobe,South Africa,Orangeville,Canada,1
+1999,Nkonkobe,South Africa,Pinellas,United States,2
+1999,Nkonkobe,South Africa,Plymouth,United States,1
+1999,Nkonkobe,South Africa,Regensburg,Germany,1
+1999,Nkonkobe,South Africa,Sanilac,United States,1
+1999,Nkonkobe,South Africa,Saskatoon,Canada,1
+1999,Nkonkobe,South Africa,Tecumseh,Canada,3
+1999,Nkonkobe,South Africa,Ward,United States,1
+1999,Nkonkobe,South Africa,Wayne,United States,7
+1999,Nkonkobe,South Africa,Williamsburg,United States,1
+1999,North West Leicestershire,United Kingdom,Shanghai,China,2
+1999,North West Leicestershire,United Kingdom,Uttlesford,United Kingdom,1
+1999,Novo Hamburgo,Brazil,Porto Alegre,Brazil,3
+1999,Oakland,United States,Orangeville,Canada,4
+1999,Oakland,United States,Plymouth,United States,1
+1999,Oakland,United States,Saint Francois,United States,2
+1999,Oakland,United States,Schenectady,United States,1
+1999,Oakland,United States,Wayne,United States,12
+1999,Oakland,United States,Williamsburg,United States,1
+1999,Ober-Olm,Germany,Shanghai,China,1
+1999,Ober-Olm,Germany,Speyer,Germany,1
+1999,Oberding,Germany,Stuttgart,Germany,1
+1999,Odenthal,Germany,Vinhedo,Brazil,1
+1999,Ohey,Belgium,Seneffe,Belgium,1
+1999,Ohey,Belgium,Shanghai,China,1
+1999,Ohey,Belgium,Waterloo,Belgium,1
+1999,Ohey,Belgium,Wezembeek-Oppem,Belgium,1
+1999,Oneida,United States,Tecumseh,Canada,1
+1999,Orange,United States,Palm Beach,United States,1
+1999,Orange,United States,Tijuana,Mexico,4
+1999,Orange,United States,Westchester,United States,3
+1999,Orangeville,Canada,Wayne,United States,1
+1999,Ottawa,United States,Whitman,United States,1
+1999,Oyabe,Japan,Rostock,Germany,1
+1999,Oyabe,Japan,Tianjin,China,1
+1999,Oyabe,Japan,Tokyo,Japan,1
+1999,Ozaukee,United States,Reynosa,Mexico,1
+1999,Palm Beach,United States,Westchester,United States,3
+1999,Parelheiros,Brazil,Pinheiros,Brazil,2
+1999,Parelheiros,Brazil,Porto Alegre,Brazil,4
+1999,Parelheiros,Brazil,Santo André,Brazil,1
+1999,Peoria,United States,San Pedro Garza García,Mexico,1
+1999,Peoria,United States,Tuolumne,United States,1
+1999,Pima,United States,Polk,United States,1
+1999,Pima,United States,Santiago,Chile,1
+1999,Pinheiros,Brazil,Porto Alegre,Brazil,4
+1999,Placer,United States,Ramsey,United States,4
+1999,Platte,United States,Tultitlán,Mexico,2
+1999,Pointe-Claire,Canada,Saint-Jean-de-Matha,Canada,1
+1999,Pontault-Combault,France,Rödermark,Germany,1
+1999,Portao,Brazil,Santa Felicidade,Brazil,2
+1999,Porto,Brazil,Porto Alegre,Brazil,2
+1999,Porto Alegre,Brazil,São Leopoldo,Brazil,2
+1999,Porto Alegre,Brazil,São Mateus do Sul,Brazil,1
+1999,Porto Alegre,Brazil,Tijuca,Brazil,3
+1999,Porto Alegre,Brazil,Westchester,United States,1
+1999,Prentiss,United States,Pune,India,1
+1999,Pulaski,United States,Seoul,South Korea,2
+1999,Pune,India,Rensselaer,United States,7
+1999,Pune,India,San Diego,United States,6
+1999,Pune,India,Santa Clara,United States,22
+1999,Pune,India,Schenectady,United States,25
+1999,Pune,India,Stockholm,Sweden,1
+1999,Pune,India,Turaiyur,India,2
+1999,Pune,India,Vinukonda,India,3
+1999,Putian,China,Xiamen,China,1
+1999,Qapqal Xibe,China,Rongshui Miao,China,1
+1999,Remscheid,Germany,Rosales,Mexico,1
+1999,Rensselaer,United States,Schenectady,United States,2
+1999,Richmond,United States,Se,Brazil,2
+1999,Rio Verde,Brazil,Vargem,Brazil,1
+1999,Riverside,United States,Shanghai,China,1
+1999,Rock Island,United States,Sorocaba,Brazil,1
+1999,Rockland,United States,San Luis Potosí,Mexico,1
+1999,Rostock,Germany,Tianjin,China,1
+1999,Rostock,Germany,Tokyo,Japan,2
+1999,Saarbrücken,Germany,Toronto,Canada,2
+1999,Saginaw,United States,São José dos Campos,Brazil,1
+1999,Saint Francois,United States,Schenectady,United States,1
+1999,Saint Joseph,United States,Salamanca,Mexico,3
+1999,Saltillo,Mexico,Wake,United States,4
+1999,San Diego,United States,Shanghai,China,4
+1999,San Diego,United States,Suzhou,China,1
+1999,San Diego,United States,Xiamen,China,6
+1999,San Diego,United States,Zengcheng,China,1
+1999,San Francisco,United States,Tlaltizapán,Mexico,1
+1999,San Mateo,United States,Santa Clara,United States,4
+1999,San Mateo,United States,Se,Brazil,2
+1999,San Mateo,United States,Shanghai,China,1
+1999,San Pedro Garza García,Mexico,Tuolumne,United States,1
+1999,Sanilac,United States,Wayne,United States,1
+1999,Santa Barbara,United States,Shanghai,China,4
+1999,Santa Cecília,Brazil,Saúde,Brazil,2
+1999,Santa Cecília,Brazil,Vila Mariana,Brazil,1
+1999,Santa Clara,United States,Santa Cruz,United States,4
+1999,Santa Clara,United States,Se,Brazil,4
+1999,Santa Clara,United States,Seram,India,1
+1999,Santa Clara,United States,Shanghai,China,4
+1999,Santa Clara,United States,Shenzhen,China,1
+1999,Santa Clara,United States,Travis,United States,4
+1999,Santa Clara,United States,Trivandrum,India,2
+1999,Santa Clara,United States,Turaiyur,India,2
+1999,Santa Clara,United States,Vinukonda,India,1
+1999,Santa Clara,United States,Wake,United States,4
+1999,Santa Clara,United States,Yokohama,Japan,4
+1999,Santa Cruz,United States,Se,Brazil,1
+1999,Santiago,Chile,Warren,United States,1
+1999,Santo André,Brazil,Se,Brazil,1
+1999,Saratoga,United States,Schenectady,United States,1
+1999,Saratoga,United States,Shanghai,China,2
+1999,Saratoga,United States,Waukesha,United States,2
+1999,Saúde,Brazil,São Lucas,Brazil,1
+1999,Saúde,Brazil,Vila Mariana,Brazil,8
+1999,Scenic Rim,Australia,Wuppertal,Germany,1
+1999,Schenectady,United States,Union,United States,3
+1999,Se,Brazil,Somerset,United States,1
+1999,Se,Brazil,Tatuape,Brazil,1
+1999,Se,Brazil,Valencia,Spain,1
+1999,Se,Brazil,Westchester,United States,1
+1999,Selters (Westerwald),Germany,Sulzbach (Taunus),Germany,1
+1999,Selters (Westerwald),Germany,Vinhedo,Brazil,6
+1999,Senden,Germany,Shanghai,China,6
+1999,Seneffe,Belgium,Shanghai,China,1
+1999,Seneffe,Belgium,Waterloo,Belgium,1
+1999,Seneffe,Belgium,Wezembeek-Oppem,Belgium,1
+1999,Seongnam,South Korea,Ulsan,China,1
+1999,Sertaozinho,Brazil,Suffolk,United States,1
+1999,Shanghai,China,Shenzhen,China,1
+1999,Shanghai,China,Somerset,United States,1
+1999,Shanghai,China,Speyer,Germany,1
+1999,Shanghai,China,Uttlesford,United Kingdom,2
+1999,Shanghai,China,Wake,United States,1
+1999,Shanghai,China,Waterloo,Belgium,1
+1999,Shanghai,China,Waukesha,United States,1
+1999,Shanghai,China,Wezembeek-Oppem,Belgium,1
+1999,Somerset,United States,Union,United States,1
+1999,Somerset,United States,Wake,United States,1
+1999,Story,United States,Tongchuan,China,1
+1999,Suffolk,United States,Thane,India,1
+1999,Sulzbach (Taunus),Germany,Vinhedo,Brazil,1
+1999,São Carlos,Brazil,Vancouver,Canada,4
+1999,Taubaté,Brazil,Wilnsdorf,Germany,1
+1999,Tel Aviv,Israel,Tokyo,Japan,1
+1999,Tel Aviv,Israel,Yokohama,Japan,1
+1999,Temixco,Mexico,Westchester,United States,2
+1999,Tepotzotlán,Mexico,Toluca,Mexico,2
+1999,Tepotzotlán,Mexico,Tultitlán,Mexico,1
+1999,Tepotzotlán,Mexico,Union,United States,1
+1999,Tezpur,India,Thane,India,1
+1999,Tianjin,China,Tokyo,Japan,1
+1999,Tianjin,China,Wettingen,Switzerland,2
+1999,Tokyo,Japan,Yokohama,Japan,7
+1999,Toluca,Mexico,Union,United States,2
+1999,Travis,United States,Wake,United States,2
+1999,Travis,United States,West Oxfordshire,United Kingdom,2
+1999,Trichur,India,Trivandrum,India,1
+1999,Tulancingo de Bravo,Mexico,Vanderburgh,United States,3
+1999,Vigo,United States,Zapopan,Mexico,1
+1999,Waterloo,Belgium,Wezembeek-Oppem,Belgium,1

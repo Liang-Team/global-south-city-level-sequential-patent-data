@@ -1,0 +1,278 @@
+year,city_1,country_1,city_2,country_2,weight
+2001,Ahmadabad,India,Dholka,India,2
+2001,Alameda,United States,Shanghai,China,7
+2001,Alipur,India,Fayette,United States,1
+2001,Alipur,India,Rockingham,United States,1
+2001,Amaralina,Brazil,Botafogo,Brazil,1
+2001,Amaralina,Brazil,Centro-Sul,Brazil,1
+2001,Amaralina,Brazil,Chittenden,United States,1
+2001,Araraquara,Brazil,Moema,Brazil,1
+2001,Aurangabad,India,Mumbai,India,26
+2001,Baba Bakala,India,Delhi,India,1
+2001,Baba Bakala,India,Gurgaon,India,1
+2001,Bangalore,India,Barasat,India,1
+2001,Bangalore,India,Bexar,United States,1
+2001,Bangalore,India,Hyderabad,India,2
+2001,Bangalore,India,King,United States,4
+2001,Bangalore,India,Loudon,United States,1
+2001,Bangalore,India,Snohomish,United States,1
+2001,Barasat,India,Hyderabad,India,2
+2001,Barra da Tijuca,Brazil,Botafogo,Brazil,1
+2001,Barra da Tijuca,Brazil,Jandira,Brazil,1
+2001,Beijing,China,Cixi,China,3
+2001,Beijing,China,Cuyahoga,United States,4
+2001,Beijing,China,Denton,United States,2
+2001,Beijing,China,Leon,United States,1
+2001,Beijing,China,North Vancouver,Canada,1
+2001,Beijing,China,Oakland,United States,1
+2001,Beijing,China,Outagamie,United States,12
+2001,Beijing,China,Shanghai,China,3
+2001,Beijing,China,Utrecht,Netherlands,1
+2001,Beijing,China,Vancouver,Canada,1
+2001,Beijing,China,Winnebago,United States,2
+2001,Beijing,China,Xinmin,China,1
+2001,Bela Vista,Brazil,Santeny,France,2
+2001,Bergen,United States,Distrito Federal,Mexico,2
+2001,Bergen,United States,Franklin,United States,2
+2001,Bergen,United States,La Buisse,France,2
+2001,Bergen,United States,Tultitlán,Mexico,2
+2001,Bexar,United States,King,United States,4
+2001,Bexar,United States,Loudon,United States,1
+2001,Bexar,United States,Snohomish,United States,1
+2001,Bilaspur,India,Ciampino,Italy,1
+2001,Bilaspur,India,Genazzano,Italy,1
+2001,Bilaspur,India,Monterotondo,Italy,1
+2001,Bilaspur,India,Napoli,Italy,1
+2001,Bilaspur,India,Roma,Italy,4
+2001,Bilaspur,India,Santa Marinella,Italy,1
+2001,Bombay,India,Mumbai,India,2
+2001,Bor,Turkey,Izmir,Turkey,1
+2001,Botafogo,Brazil,Centro-Sul,Brazil,1
+2001,Botafogo,Brazil,Chittenden,United States,1
+2001,Botafogo,Brazil,Jandira,Brazil,1
+2001,Brazoria,United States,Hangzhou,China,1
+2001,Bristol,United States,Broward,United States,2
+2001,Bristol,United States,Fort Tondiarpet,India,2
+2001,Bristol,United States,Middlesex,United States,1
+2001,Bristol,United States,Norfolk,United States,2
+2001,Bristol,United States,San Mateo,United States,4
+2001,Broward,United States,Fort Tondiarpet,India,2
+2001,Broward,United States,Middlesex,United States,1
+2001,Broward,United States,Norfolk,United States,2
+2001,Broward,United States,San Mateo,United States,4
+2001,Bucks,United States,Delhi,India,1
+2001,Bucks,United States,Distrito Federal,Mexico,1
+2001,Bucks,United States,King,United States,1
+2001,Bucks,United States,Medina,United States,1
+2001,Bucks,United States,Somerset,United States,1
+2001,Campinas,Brazil,Campo Grande,Brazil,1
+2001,Campinas,Brazil,Helsingborg,Sweden,1
+2001,Campinas,Brazil,Höganäs,Sweden,1
+2001,Campinas,Brazil,Lejre,Denmark,1
+2001,Campinas,Brazil,Mongaguá,Brazil,1
+2001,Campinas,Brazil,Morumbi,Brazil,1
+2001,Campinas,Brazil,Se,Brazil,3
+2001,Campinas,Brazil,Tres Aliancas,Brazil,1
+2001,Campo Grande,Brazil,Se,Brazil,3
+2001,Campo Grande,Brazil,Tres Aliancas,Brazil,1
+2001,Centro-Sul,Brazil,Chittenden,United States,1
+2001,Centro-Sul,Brazil,Pampulha,Brazil,2
+2001,Centro-Sul,Brazil,Saúde,Brazil,1
+2001,Centro-Sul,Brazil,Se,Brazil,1
+2001,Changsha,China,Johnson,United States,2
+2001,Charlottetown,Canada,Fredericton,Canada,1
+2001,Charlottetown,Canada,Lot 29,Canada,1
+2001,Charlottetown,Canada,Santiago,Chile,2
+2001,Ciampino,Italy,Genazzano,Italy,1
+2001,Ciampino,Italy,Monterotondo,Italy,1
+2001,Ciampino,Italy,Napoli,Italy,1
+2001,Ciampino,Italy,Roma,Italy,4
+2001,Ciampino,Italy,Santa Marinella,Italy,1
+2001,City of Cape Town,South Africa,San Francisco,United States,4
+2001,City of Cape Town,South Africa,Solano,United States,2
+2001,City of Cape Town,South Africa,Stellenbosch,South Africa,1
+2001,City of Tshwane,South Africa,Ekurhuleni,South Africa,1
+2001,Cixi,China,Shanghai,China,1
+2001,Consolação,Brazil,Paris,France,1
+2001,Consolação,Brazil,Santeny,France,2
+2001,Contra Costa,United States,Davidson,United States,2
+2001,Contra Costa,United States,Distrito Federal,Mexico,2
+2001,Copacabana,Brazil,Imbarie,Brazil,1
+2001,Cuyahoga,United States,Denton,United States,2
+2001,Dalian,China,Tianjin,China,4
+2001,Davidson,United States,Distrito Federal,Mexico,1
+2001,Delhi,India,Dholka,India,1
+2001,Delhi,India,Gurgaon,India,1
+2001,Delhi,India,King,United States,1
+2001,Delhi,India,Medina,United States,1
+2001,Delhi,India,Middlesex,United States,1
+2001,Delhi,India,Syddjurs,Denmark,1
+2001,Delhi,India,Warren,United States,1
+2001,Delhi,India,Wien,Austria,4
+2001,Dholka,India,Middlesex,United States,1
+2001,Dholka,India,Wien,Austria,1
+2001,Distrito Federal,Mexico,Franklin,United States,1
+2001,Distrito Federal,Mexico,La Buisse,France,1
+2001,Distrito Federal,Mexico,Nezahualcóyotl,Mexico,4
+2001,Distrito Federal,Mexico,Somerset,United States,1
+2001,Distrito Federal,Mexico,Tultitlán,Mexico,1
+2001,East Riding of Yorkshire,United Kingdom,London,United Kingdom,1
+2001,East Riding of Yorkshire,United Kingdom,North West Leicestershire,United Kingdom,1
+2001,East Riding of Yorkshire,United Kingdom,Powys,United Kingdom,1
+2001,East Riding of Yorkshire,United Kingdom,Shanghai,China,2
+2001,East Riding of Yorkshire,United Kingdom,Uttlesford,United Kingdom,1
+2001,Fairfield,United States,Hartford,United States,1
+2001,Fairfield,United States,Mumbai,India,1
+2001,Fairfield,United States,New Haven,United States,5
+2001,Fairfield,United States,Tolland,United States,1
+2001,Fayette,United States,Rockingham,United States,1
+2001,Florianopolis,Brazil,Joinville,Brazil,20
+2001,Florianopolis,Brazil,Matriz,Brazil,7
+2001,Fort Tondiarpet,India,Middlesex,United States,1
+2001,Fort Tondiarpet,India,Norfolk,United States,2
+2001,Fort Tondiarpet,India,San Mateo,United States,4
+2001,Franklin,United States,La Buisse,France,1
+2001,Franklin,United States,Tultitlán,Mexico,1
+2001,Fredericton,Canada,Lot 29,Canada,1
+2001,Fredericton,Canada,Santiago,Chile,2
+2001,Genazzano,Italy,Monterotondo,Italy,1
+2001,Genazzano,Italy,Napoli,Italy,1
+2001,Genazzano,Italy,Roma,Italy,4
+2001,Genazzano,Italy,Santa Marinella,Italy,1
+2001,Guadalajara,Mexico,Orange,United States,3
+2001,Guadalajara,Mexico,San Mateo,United States,1
+2001,Guadalajara,Mexico,Tampere,Finland,4
+2001,Guararema,Brazil,Jacareí,Brazil,1
+2001,Guararema,Brazil,São José dos Campos,Brazil,2
+2001,Guiding,China,Shenzhen,China,2
+2001,Hamilton,United States,Newcastle upon Tyne,United Kingdom,1
+2001,Hamilton,United States,Xinghua,China,1
+2001,Hamilton,United States,York,United States,1
+2001,Harford,United States,Mumbai,India,1
+2001,Harris,United States,Hefei,China,11
+2001,Harris,United States,Washtenaw,United States,1
+2001,Hartford,United States,Mumbai,India,1
+2001,Hartford,United States,New Haven,United States,5
+2001,Hartford,United States,Tolland,United States,1
+2001,Hefei,China,Jiangyin,China,1
+2001,Hefei,China,München,Germany,3
+2001,Hefei,China,Shenzhen,China,1
+2001,Hefei,China,Washtenaw,United States,11
+2001,Helsingborg,Sweden,Höganäs,Sweden,1
+2001,Helsingborg,Sweden,Lejre,Denmark,1
+2001,Hennepin,United States,Venda Nova,Brazil,1
+2001,Heraklion,Greece,Kovvur,India,1
+2001,Huizhou,China,Shanghai,China,1
+2001,Huizhou,China,Yantai,China,4
+2001,Hyderabad,India,Ku-ring-gai,Australia,4
+2001,Hyderabad,India,Resham Ghar Colony,India,16
+2001,Hyderabad,India,Sagar,India,4
+2001,Höganäs,Sweden,Lejre,Denmark,1
+2001,Jacareí,Brazil,São José dos Campos,Brazil,2
+2001,Jagarepagua,Brazil,Petrópolis,Brazil,1
+2001,Jardim Paulista,Brazil,Nova Almeida,Brazil,2
+2001,Ji An,China,Queens,United States,2
+2001,Jiangyin,China,München,Germany,3
+2001,Jiangyin,China,Shenzhen,China,1
+2001,Jinan,China,Maricopa,United States,2
+2001,Johnson,United States,Pinheiros,Brazil,1
+2001,Johnson,United States,Tippecanoe,United States,1
+2001,Joinville,Brazil,Matriz,Brazil,4
+2001,King,United States,Loudon,United States,4
+2001,King,United States,Medina,United States,1
+2001,King,United States,Snohomish,United States,4
+2001,Kolkata,India,Ramanagaram,India,1
+2001,Kolkata,India,Stockholm,Sweden,1
+2001,Kolkata,India,Uppsala,Sweden,1
+2001,Kozhikode,India,Neyyattinkara,India,4
+2001,Kozhikode,India,Trivandrum,India,3
+2001,Ku-ring-gai,Australia,Sagar,India,1
+2001,La Buisse,France,Tultitlán,Mexico,1
+2001,London,United Kingdom,North West Leicestershire,United Kingdom,1
+2001,London,United Kingdom,Powys,United Kingdom,1
+2001,London,United Kingdom,Shanghai,China,2
+2001,London,United Kingdom,Uttlesford,United Kingdom,1
+2001,Lot 29,Canada,Santiago,Chile,2
+2001,Loudon,United States,Snohomish,United States,1
+2001,Miami-Dade,United States,Naucalpan de Juárez,Mexico,1
+2001,Miami-Dade,United States,Sacramento,United States,1
+2001,Miami-Dade,United States,Saint Charles,United States,1
+2001,Miami-Dade,United States,San Mateo,United States,1
+2001,Miami-Dade,United States,Santa Clara,United States,2
+2001,Middlesex,United States,Mumbai,India,1
+2001,Middlesex,United States,Norfolk,United States,2
+2001,Middlesex,United States,San Mateo,United States,2
+2001,Middlesex,United States,Suffolk,United States,1
+2001,Middlesex,United States,Thane,India,1
+2001,Middlesex,United States,Wien,Austria,1
+2001,Mongaguá,Brazil,Morumbi,Brazil,1
+2001,Monterotondo,Italy,Napoli,Italy,1
+2001,Monterotondo,Italy,Roma,Italy,4
+2001,Monterotondo,Italy,Santa Marinella,Italy,1
+2001,Montgomery,United States,Shanghai,China,6
+2001,Montgomery,United States,Suzhou,China,1
+2001,Morris,United States,Mumbai,India,1
+2001,Mumbai,India,New Haven,United States,5
+2001,Mumbai,India,Suffolk,United States,1
+2001,Mumbai,India,Tolland,United States,1
+2001,Mumbai,India,Vadodara,India,2
+2001,München,Germany,Shenzhen,China,3
+2001,Napoli,Italy,Roma,Italy,4
+2001,Napoli,Italy,Santa Marinella,Italy,1
+2001,Naucalpan de Juárez,Mexico,Sacramento,United States,1
+2001,Naucalpan de Juárez,Mexico,Saint Charles,United States,1
+2001,Naucalpan de Juárez,Mexico,San Mateo,United States,1
+2001,Naucalpan de Juárez,Mexico,Santa Clara,United States,2
+2001,New Haven,United States,Tolland,United States,5
+2001,New York,United States,Pune,India,2
+2001,Newcastle upon Tyne,United Kingdom,Xinghua,China,1
+2001,Newcastle upon Tyne,United Kingdom,York,United States,1
+2001,Neyyattinkara,India,Trivandrum,India,12
+2001,Niterói,Brazil,Ramos,Brazil,1
+2001,Niterói,Brazil,São Carlos,Brazil,1
+2001,Nkonkobe,South Africa,Oakland,United States,1
+2001,Nkonkobe,South Africa,Washtenaw,United States,1
+2001,Nordeste,Brazil,Ribeirao Preto,Brazil,1
+2001,Norfolk,United States,San Mateo,United States,4
+2001,Norfolk,United States,Thane,India,1
+2001,North Vancouver,Canada,Utrecht,Netherlands,1
+2001,North Vancouver,Canada,Vancouver,Canada,1
+2001,North West Leicestershire,United Kingdom,Powys,United Kingdom,1
+2001,North West Leicestershire,United Kingdom,Shanghai,China,2
+2001,North West Leicestershire,United Kingdom,Uttlesford,United Kingdom,1
+2001,Oakland,United States,Washtenaw,United States,1
+2001,Orange,United States,San Mateo,United States,3
+2001,Orange,United States,Wuzhong,China,1
+2001,Outagamie,United States,Winnebago,United States,6
+2001,Paris,France,Santeny,France,2
+2001,Pindamonhangaba,Brazil,São José dos Campos,Brazil,6
+2001,Pindamonhangaba,Brazil,Taubaté,Brazil,6
+2001,Pinheiros,Brazil,Tippecanoe,United States,1
+2001,Powys,United Kingdom,Shanghai,China,2
+2001,Powys,United Kingdom,Uttlesford,United Kingdom,1
+2001,Ramanagaram,India,Stockholm,Sweden,1
+2001,Ramanagaram,India,Uppsala,Sweden,1
+2001,Ramos,Brazil,São Carlos,Brazil,1
+2001,Roma,Italy,Santa Marinella,Italy,4
+2001,Sacramento,United States,Saint Charles,United States,1
+2001,Sacramento,United States,San Mateo,United States,1
+2001,Sacramento,United States,Santa Clara,United States,2
+2001,Saint Charles,United States,San Mateo,United States,1
+2001,Saint Charles,United States,Santa Clara,United States,2
+2001,San Diego,United States,Suzhou,China,1
+2001,San Francisco,United States,Solano,United States,2
+2001,San Luis Potosí,Mexico,Waynesboro,United States,1
+2001,San Mateo,United States,Santa Clara,United States,2
+2001,Santa Clara,United States,Se,Brazil,3
+2001,Santa Clara,United States,Talcahuano,Chile,2
+2001,Saúde,Brazil,Se,Brazil,1
+2001,Se,Brazil,Tres Aliancas,Brazil,3
+2001,Shanghai,China,Uttlesford,United Kingdom,2
+2001,Shanghai,China,Yantai,China,1
+2001,Shanghai,China,Zhongshan,China,3
+2001,Stockholm,Sweden,Uppsala,Sweden,1
+2001,São José dos Campos,Brazil,São João d'Aliança,Brazil,2
+2001,São José dos Campos,Brazil,Taubaté,Brazil,6
+2001,Uppsala,Sweden,Wuhan,China,1
+2001,Utrecht,Netherlands,Vancouver,Canada,1
+2001,Xinghua,China,York,United States,1

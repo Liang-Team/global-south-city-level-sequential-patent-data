@@ -1,0 +1,50 @@
+year,city_1,country_1,city_2,country_2,weight
+1996,Alginet,Spain,Kingston,Canada,2
+1996,Alginet,Spain,Piracicaba,Brazil,1
+1996,Allegheny,United States,Beijing,China,1
+1996,Allegheny,United States,Dane,United States,1
+1996,Beijing,China,Dane,United States,1
+1996,Beijing,China,Palm Beach,United States,1
+1996,Benton,United States,Stellenbosch,South Africa,2
+1996,Berlin,Germany,Santiago,Chile,1
+1996,Broward,United States,New Haven,United States,1
+1996,Broward,United States,Nkonkobe,South Africa,1
+1996,Broward,United States,Oakland,United States,2
+1996,Broward,United States,Wayne,United States,1
+1996,Centro-Sul,Brazil,Noroeste,Brazil,1
+1996,Centro-Sul,Brazil,Pampulha,Brazil,1
+1996,Contra Costa,United States,Mumbai,India,1
+1996,Fort Tondiarpet,India,King,United States,2
+1996,Fort Tondiarpet,India,Story,United States,1
+1996,Hillerse,Germany,Leuven,Belgium,1
+1996,Hillerse,Germany,Santa Isabel Cholula,Mexico,1
+1996,Huddinge,Sweden,Johnson,United States,1
+1996,Huddinge,Sweden,Mumbai,India,1
+1996,Huddinge,Sweden,Stockholm,Sweden,2
+1996,Johnson,United States,Mumbai,India,1
+1996,Johnson,United States,Stockholm,Sweden,2
+1996,King,United States,Story,United States,2
+1996,Kingston,Canada,Piracicaba,Brazil,2
+1996,Lausanne,Switzerland,Santa Teresa,Brazil,1
+1996,Leuven,Belgium,Santa Isabel Cholula,Mexico,1
+1996,Moema,Brazil,Saúde,Brazil,1
+1996,Moema,Brazil,Se,Brazil,1
+1996,Moema,Brazil,São Caetano do Sul,Brazil,1
+1996,Monterrey,Mexico,San Pedro Garza García,Mexico,3
+1996,Mumbai,India,Stockholm,Sweden,2
+1996,New Haven,United States,Nkonkobe,South Africa,1
+1996,New Haven,United States,Oakland,United States,2
+1996,New Haven,United States,Se,Brazil,1
+1996,New Haven,United States,Wayne,United States,1
+1996,Nkonkobe,South Africa,Oakland,United States,2
+1996,Nkonkobe,South Africa,Wayne,United States,1
+1996,Noroeste,Brazil,Pampulha,Brazil,1
+1996,Oakland,United States,Wayne,United States,2
+1996,Pima,United States,Shanghai,China,1
+1996,Ribeirao Preto,Brazil,Se,Brazil,2
+1996,Ribeirao Preto,Brazil,Suffolk,United States,1
+1996,Saúde,Brazil,Se,Brazil,1
+1996,Saúde,Brazil,São Caetano do Sul,Brazil,1
+1996,Se,Brazil,São Caetano do Sul,Brazil,1
+1996,Shanghai,China,Walldorf,Germany,1
+1996,Stuttgart,Germany,Wuhan,China,1

@@ -1,0 +1,34 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1990,Apodaca,MX,Mexico,Monterrey,MX,Mexico,4
+1990,Apodaca,MX,Mexico,San Pedro Garza García,MX,Mexico,1
+1990,Brussel,BE,Belgium,Destelbergen,BE,Belgium,2
+1990,Brussel,BE,Belgium,Gent,BE,Belgium,4
+1990,Brussel,BE,Belgium,Iguala de la Independencia,MX,Mexico,2
+1990,Brussel,BE,Belgium,Zemst,BE,Belgium,2
+1990,City of Johannesburg,ZA,South Africa,Fairfax,US,United States,1
+1990,City of Johannesburg,ZA,South Africa,Middlesex,US,United States,2
+1990,Delhi,IN,India,Hanau,DE,Germany,1
+1990,Destelbergen,BE,Belgium,Gent,BE,Belgium,2
+1990,Destelbergen,BE,Belgium,Iguala de la Independencia,MX,Mexico,1
+1990,Destelbergen,BE,Belgium,Zemst,BE,Belgium,1
+1990,Fairfax,US,United States,Middlesex,US,United States,2
+1990,Gent,BE,Belgium,Iguala de la Independencia,MX,Mexico,2
+1990,Gent,BE,Belgium,Zemst,BE,Belgium,2
+1990,Huixquilucan,MX,Mexico,Jefferson,US,United States,1
+1990,Huixquilucan,MX,Mexico,Kawasaki,JP,Japan,1
+1990,Huixquilucan,MX,Mexico,Yokohama,JP,Japan,2
+1990,Iguala de la Independencia,MX,Mexico,Zemst,BE,Belgium,1
+1990,Ilha do Governador,BR,Brazil,Jagarepagua,BR,Brazil,1
+1990,Ilha do Governador,BR,Brazil,Lagoa,BR,Brazil,1
+1990,Jagarepagua,BR,Brazil,Lagoa,BR,Brazil,1
+1990,Jefferson,US,United States,Kawasaki,JP,Japan,1
+1990,Jefferson,US,United States,Yokohama,JP,Japan,2
+1990,Kawasaki,JP,Japan,Yokohama,JP,Japan,2
+1990,Königstein,DE,Germany,Mumbai,IN,India,4
+1990,Los Angeles,US,United States,San Pedro Garza García,MX,Mexico,2
+1990,Magny-les-Hameaux,FR,France,Saint-Martin-d'Uriage,FR,France,2
+1990,Magny-les-Hameaux,FR,France,São Carlos,BR,Brazil,1
+1990,Monterrey,MX,Mexico,San Pedro Garza García,MX,Mexico,2
+1990,New Haven,US,United States,Santo Amaro,BR,Brazil,1
+1990,Saint-Martin-d'Uriage,FR,France,São Carlos,BR,Brazil,4
+1990,San Diego,US,United States,Tijuana,MX,Mexico,2

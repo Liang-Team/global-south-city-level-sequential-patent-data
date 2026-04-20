@@ -1,0 +1,3160 @@
+year,city_1,country_1,city_2,country_2,weight
+2012,'s-Gravenhage,Netherlands,Alameda,United States,1
+2012,'s-Gravenhage,Netherlands,Shanghai,China,2
+2012,Adams,United States,Bangalore,India,1
+2012,Adams,United States,Denver,United States,1
+2012,Adams,United States,Douglas,United States,1
+2012,Adams,United States,Galway,Ireland,1
+2012,Adams,United States,Pierce,United States,1
+2012,Adams,United States,Se,Brazil,1
+2012,Addison,United States,Bangalore,India,4
+2012,Addison,United States,Dane,United States,1
+2012,Addison,United States,Gwinnett,United States,1
+2012,Agartala,India,Bangalore,India,1
+2012,Agartala,India,Kurnool,India,1
+2012,Agartala,India,Narasaraopet,India,1
+2012,Agra,India,Bangalore,India,2
+2012,Agra,India,Chandigarh,India,1
+2012,Agra,India,Chelan,United States,1
+2012,Agra,India,Dadri,India,1
+2012,Agra,India,Delhi,India,8
+2012,Agra,India,Gurgaon,India,1
+2012,Agra,India,Hyderabad,India,2
+2012,Agra,India,Kalka,India,1
+2012,Agra,India,Los Angeles,United States,1
+2012,Agra,India,Middlesex,United States,1
+2012,Agra,India,Mumbai,India,2
+2012,Agra,India,Santa Clara,United States,1
+2012,Ahmadabad,India,Bangalore,India,5
+2012,Ahmadabad,India,Hudson,United States,3
+2012,Ahmadabad,India,Junagadh,India,1
+2012,Ahmadabad,India,Kasganj,India,1
+2012,Ahmadabad,India,Nozay,France,1
+2012,Ahmadabad,India,Orange,United States,6
+2012,Ahmadabad,India,Palaiseau,France,1
+2012,Ahmadabad,India,Pune,India,3
+2012,Ahmadabad,India,Santa Clara,United States,3
+2012,Ahmadabad,India,Sivaganga,India,1
+2012,Ahmadnagar,India,Pima,United States,2
+2012,Ahmadnagar,India,Pune,India,4
+2012,Ahmadnagar,India,Ratnagiri,India,1
+2012,Ahmadnagar,India,Santa Clara,United States,1
+2012,Ahmadnagar,India,Vijayawada,India,1
+2012,Akbarpur,India,Bangalore,India,2
+2012,Akbarpur,India,San Francisco,United States,1
+2012,Akbarpur,India,Santa Clara,United States,1
+2012,Alachua,United States,Beijing,China,1
+2012,Alachua,United States,King,United States,5
+2012,Alachua,United States,Renhuai,China,1
+2012,Alachua,United States,Shenzhen,China,1
+2012,Alameda,United States,Bangalore,India,53
+2012,Alameda,United States,Beijing,China,25
+2012,Alameda,United States,Broward,United States,1
+2012,Alameda,United States,Centro-Sul,Brazil,2
+2012,Alameda,United States,Chengdu,China,1
+2012,Alameda,United States,Collin,United States,8
+2012,Alameda,United States,Contra Costa,United States,16
+2012,Alameda,United States,Dadri,India,2
+2012,Alameda,United States,Dalian,China,2
+2012,Alameda,United States,Dehra Dun,India,1
+2012,Alameda,United States,Delhi,India,1
+2012,Alameda,United States,Durham,United States,1
+2012,Alameda,United States,El Dorado,United States,3
+2012,Alameda,United States,Essex,United States,3
+2012,Alameda,United States,Franklin,United States,3
+2012,Alameda,United States,Fulton,United States,1
+2012,Alameda,United States,Gandhinagar,India,2
+2012,Alameda,United States,Ghaziabad,India,1
+2012,Alameda,United States,Gravataí,Brazil,3
+2012,Alameda,United States,Guangzhou,China,2
+2012,Alameda,United States,Gurgaon,India,1
+2012,Alameda,United States,Hillsborough,United States,6
+2012,Alameda,United States,Hyderabad,India,24
+2012,Alameda,United States,Johnson,United States,1
+2012,Alameda,United States,Lanzhou,China,2
+2012,Alameda,United States,Larimer,United States,1
+2012,Alameda,United States,Los Angeles,United States,1
+2012,Alameda,United States,Madison,United States,1
+2012,Alameda,United States,Marin,United States,1
+2012,Alameda,United States,Middlesex,United States,4
+2012,Alameda,United States,Multnomah,United States,6
+2012,Alameda,United States,Mumbai,India,2
+2012,Alameda,United States,New York,United States,2
+2012,Alameda,United States,Novo Hamburgo,Brazil,2
+2012,Alameda,United States,Orange,United States,2
+2012,Alameda,United States,Oslo,Norway,1
+2012,Alameda,United States,Ottawa,Canada,2
+2012,Alameda,United States,Porto Alegre,Brazil,25
+2012,Alameda,United States,Pune,India,21
+2012,Alameda,United States,Saint-Contest,France,1
+2012,Alameda,United States,Salt Lake,United States,1
+2012,Alameda,United States,San Diego,United States,1
+2012,Alameda,United States,San Francisco,United States,21
+2012,Alameda,United States,San Mateo,United States,32
+2012,Alameda,United States,Santa Clara,United States,70
+2012,Alameda,United States,Shanghai,China,35
+2012,Alameda,United States,Shenzhen,China,6
+2012,Alameda,United States,Stanislaus,United States,1
+2012,Alameda,United States,Sumter,United States,3
+2012,Alameda,United States,Travis,United States,8
+2012,Alameda,United States,Tulsa,United States,1
+2012,Alameda,United States,Ures,Mexico,1
+2012,Alameda,United States,Vinukonda,India,2
+2012,Alameda,United States,Vriddhachalam,India,1
+2012,Alameda,United States,Williamson,United States,3
+2012,Alameda,United States,Xinghua,China,3
+2012,Alameda,United States,Yolo,United States,7
+2012,Alameda,United States,Zengcheng,China,2
+2012,Albany,United States,Bangalore,India,1
+2012,Albany,United States,Suwon,South Korea,2
+2012,Alipur,India,Ambala,India,1
+2012,Alipur,India,Anoka,United States,3
+2012,Alipur,India,Bangalore,India,19
+2012,Alipur,India,Belgaum,India,1
+2012,Alipur,India,Bikaner,India,3
+2012,Alipur,India,Brahmapur,India,1
+2012,Alipur,India,Chintamani,India,1
+2012,Alipur,India,Chunchura,India,3
+2012,Alipur,India,Cuttack,India,1
+2012,Alipur,India,Darjiling,India,3
+2012,Alipur,India,Delhi,India,8
+2012,Alipur,India,Desoto,United States,1
+2012,Alipur,India,Durham,United States,6
+2012,Alipur,India,Eppingen,Germany,1
+2012,Alipur,India,Essex,United States,3
+2012,Alipur,India,Ghaziabad,India,2
+2012,Alipur,India,Gurgaon,India,1
+2012,Alipur,India,Haifa,Israel,3
+2012,Alipur,India,Hanmakonda,India,1
+2012,Alipur,India,Haora,India,1
+2012,Alipur,India,Hawaii,United States,1
+2012,Alipur,India,Heidelberg,Germany,1
+2012,Alipur,India,Hennepin,United States,3
+2012,Alipur,India,Himatnagar,India,1
+2012,Alipur,India,Jagtial,India,1
+2012,Alipur,India,Kalyan,India,1
+2012,Alipur,India,Kamakhyanagar,India,1
+2012,Alipur,India,Kanthi,India,3
+2012,Alipur,India,Los Angeles,United States,5
+2012,Alipur,India,Mangalore,India,3
+2012,Alipur,India,Maricopa,United States,3
+2012,Alipur,India,Medinipur,India,3
+2012,Alipur,India,Monmouth,United States,3
+2012,Alipur,India,Moradabad,India,1
+2012,Alipur,India,Morris,United States,3
+2012,Alipur,India,Mumbai,India,3
+2012,Alipur,India,Neckargemünd,Germany,1
+2012,Alipur,India,New York,United States,1
+2012,Alipur,India,Pune,India,9
+2012,Alipur,India,Richmond,United States,3
+2012,Alipur,India,Santa Clara,United States,12
+2012,Alipur,India,Santa Cruz,United States,1
+2012,Alipur,India,Shelby,United States,2
+2012,Alipur,India,Sikandarabad,India,4
+2012,Alipur,India,Travis,United States,6
+2012,Alipur,India,Vizianagaram,India,3
+2012,Alipur,India,Wake,United States,23
+2012,Alipur,India,Walldorf,Germany,1
+2012,Alipur,India,Weinheim,Germany,1
+2012,Alipur,India,Wiesloch,Germany,2
+2012,Alipur,India,Östringen,Germany,1
+2012,Allahabad,India,Bangalore,India,13
+2012,Allahabad,India,Delhi,India,1
+2012,Allahabad,India,Hyderabad,India,1
+2012,Allahabad,India,Jalgaon,India,1
+2012,Allahabad,India,Nadiad,India,1
+2012,Allahabad,India,Pune,India,1
+2012,Allahabad,India,Vijayawada,India,2
+2012,Allegheny,United States,Anne Arundel,United States,2
+2012,Allegheny,United States,Bangalore,India,3
+2012,Allegheny,United States,Beijing,China,9
+2012,Allegheny,United States,Chengdu Shì,China,1
+2012,Allegheny,United States,Delhi,India,16
+2012,Allegheny,United States,Harris,United States,1
+2012,Allegheny,United States,Jaguaré,Brazil,3
+2012,Allegheny,United States,Jerusalem,Israel,3
+2012,Allegheny,United States,Multnomah,United States,8
+2012,Allegheny,United States,Pike,United States,1
+2012,Allegheny,United States,San Mateo,United States,8
+2012,Allegheny,United States,Santa Clara,United States,32
+2012,Allen,United States,Queens,United States,1
+2012,Allen,United States,Wujiang,China,1
+2012,Allen,United States,Xinghua,China,1
+2012,Ambad,India,Franklin,United States,2
+2012,Ambad,India,Hoshiarpur,India,2
+2012,Ambala,India,Gurgaon,India,1
+2012,Ambala,India,Kalka,India,1
+2012,Amravati,India,Ashoknagar,India,1
+2012,Amravati,India,Jaipur,India,1
+2012,Amravati,India,Pune,India,1
+2012,Amsterdam,Netherlands,Bangalore,India,1
+2012,Amsterdam,Netherlands,Chengalpattu,India,1
+2012,Amsterdam,Netherlands,Hyderabad,India,1
+2012,Amsterdam,Netherlands,Inverclyde,United Kingdom,1
+2012,Amsterdam,Netherlands,Westchester,United States,5
+2012,Anda,China,Fuzhou,China,1
+2012,Anda,China,Shenzhen,China,1
+2012,Anda,China,Wuhu,China,1
+2012,Andaman and Nicobar Islands,India,Chengalpattu,India,1
+2012,Andaman and Nicobar Islands,India,Santa Clara,United States,3
+2012,Ankara,Turkey,Eindhoven,Netherlands,2
+2012,Ankara,Turkey,Fulton,United States,1
+2012,Ankara,Turkey,Jefferson,United States,2
+2012,Ankara,Turkey,London,United Kingdom,2
+2012,Ankara,Turkey,Los Angeles,United States,1
+2012,Ankara,Turkey,Santa Clara,United States,6
+2012,Ankara,Turkey,Westchester,United States,4
+2012,Anne Arundel,United States,Baltimore,United States,1
+2012,Anne Arundel,United States,Bangalore,India,3
+2012,Anne Arundel,United States,Fairfax,United States,1
+2012,Anne Arundel,United States,Istanbul,Turkey,1
+2012,Anne Arundel,United States,Montréal,Canada,1
+2012,Anoka,United States,Bangalore,India,2
+2012,Anoka,United States,Bikaner,India,1
+2012,Anoka,United States,Delhi,India,1
+2012,Anoka,United States,Hennepin,United States,1
+2012,Anoka,United States,Mangalore,India,1
+2012,Anoka,United States,Maricopa,United States,2
+2012,Anoka,United States,Mumbai,India,1
+2012,Anoka,United States,Ramsey,United States,1
+2012,Anoka,United States,Vizianagaram,India,1
+2012,Ansan,South Korea,Coimbatore,India,1
+2012,Antibes,France,Delhi,India,1
+2012,Arapahoe,United States,Bangalore,India,2
+2012,Arapahoe,United States,Hanmakonda,India,1
+2012,Arapahoe,United States,Larimer,United States,3
+2012,Arapahoe,United States,Multnomah,United States,1
+2012,Arapahoe,United States,Mumbai,India,2
+2012,Arapahoe,United States,Saint Louis,United States,1
+2012,Arapahoe,United States,Washington,United States,1
+2012,Araraquara,Brazil,Campinas,Brazil,2
+2012,Araraquara,Brazil,Jaguariúna,Brazil,1
+2012,Araras,Brazil,Campinas,Brazil,3
+2012,Arlington,United States,Bangalore,India,2
+2012,Arlington,United States,Beijing,China,1
+2012,Arlington,United States,Chelan,United States,1
+2012,Arlington,United States,Fayette,United States,1
+2012,Arlington,United States,Middlesex,United States,2
+2012,Arlington,United States,Norfolk,United States,2
+2012,Arlington,United States,San Diego,United States,2
+2012,Arlington,United States,Santa Clara,United States,2
+2012,Asansol,India,Bangalore,India,4
+2012,Asansol,India,Meerut,India,1
+2012,Asansol,India,Vadodara,India,1
+2012,Ashoknagar,India,Jaipur,India,1
+2012,Ashoknagar,India,Pune,India,1
+2012,Ashti,India,Chengalpattu,India,1
+2012,Ashti,India,Mumbai,India,1
+2012,Ashti,India,Pune,India,2
+2012,Asifabad,India,Hyderabad,India,1
+2012,Asifabad,India,Lucknow,India,1
+2012,Assis Chateaubriand,Brazil,Matriz,Brazil,2
+2012,Assis Chateaubriand,Brazil,Portao,Brazil,1
+2012,Assis Chateaubriand,Brazil,Santa Felicidade,Brazil,1
+2012,Aylesbury Vale,United Kingdom,Bangalore,India,2
+2012,Aylesbury Vale,United Kingdom,Saratoga,United States,1
+2012,Aylesbury Vale,United Kingdom,Schenectady,United States,2
+2012,Baba Bakala,India,Bangalore,India,1
+2012,Baba Bakala,India,Delhi,India,1
+2012,Baba Bakala,India,Dharapuram,India,1
+2012,Baba Bakala,India,Fort Tondiarpet,India,2
+2012,Baba Bakala,India,Hyderabad,India,1
+2012,Baba Bakala,India,Kanpur,India,1
+2012,Baba Bakala,India,Varanasi,India,1
+2012,Bad Schönborn,Germany,Bammental,Germany,1
+2012,Bad Schönborn,Germany,Bangalore,India,29
+2012,Bad Schönborn,Germany,Bruchsal,Germany,3
+2012,Bad Schönborn,Germany,Dielheim,Germany,3
+2012,Bad Schönborn,Germany,Hambrücken,Germany,1
+2012,Bad Schönborn,Germany,Heidelberg,Germany,9
+2012,Bad Schönborn,Germany,Hockenheim,Germany,3
+2012,Bad Schönborn,Germany,Karlsruhe,Germany,3
+2012,Bad Schönborn,Germany,Malsch,Germany,1
+2012,Bad Schönborn,Germany,Mannheim,Germany,3
+2012,Bad Schönborn,Germany,Mauer,Germany,1
+2012,Bad Schönborn,Germany,Mumbai,India,1
+2012,Bad Schönborn,Germany,Neustadt a.d. Waldnaab,Germany,3
+2012,Bad Schönborn,Germany,Patna,India,1
+2012,Bad Schönborn,Germany,Reichartshausen,Germany,1
+2012,Bad Schönborn,Germany,Schwetzingen,Germany,3
+2012,Bad Schönborn,Germany,Sinsheim,Germany,2
+2012,Bad Schönborn,Germany,Speyer,Germany,3
+2012,Bad Schönborn,Germany,St. Leon-Rot,Germany,3
+2012,Bad Schönborn,Germany,Waghäusel,Germany,3
+2012,Bad Schönborn,Germany,Walldorf,Germany,4
+2012,Bad Schönborn,Germany,Wiesloch,Germany,5
+2012,Baden,Austria,Calgary,Canada,1
+2012,Baden,Austria,Hartford,United States,1
+2012,Baden,Austria,Hillsborough,United States,1
+2012,Baden,Austria,Middlesex,United States,1
+2012,Baden,Austria,Shanghai,China,1
+2012,Baden,Austria,Wien,Austria,1
+2012,Baden,Switzerland,Bangalore,India,1
+2012,Baden,Switzerland,Fislisbach,Switzerland,1
+2012,Baltimore,United States,Bangalore,India,1
+2012,Bammental,Germany,Bangalore,India,9
+2012,Bammental,Germany,Heidelberg,Germany,1
+2012,Bammental,Germany,Malsch,Germany,1
+2012,Bammental,Germany,Mumbai,India,1
+2012,Bammental,Germany,Patna,India,1
+2012,Bammental,Germany,Waghäusel,Germany,1
+2012,Bangalore,India,Barasat,India,3
+2012,Bangalore,India,Bareilly,India,5
+2012,Bangalore,India,Bastrop,United States,3
+2012,Bangalore,India,Beawar,India,1
+2012,Bangalore,India,Beijing,China,1
+2012,Bangalore,India,Belgaum,India,2
+2012,Bangalore,India,Beltangadi,India,1
+2012,Bangalore,India,Bergen,United States,1
+2012,Bangalore,India,Bhopal,India,2
+2012,Bangalore,India,Bilaspur,India,1
+2012,Bangalore,India,Biswan,India,2
+2012,Bangalore,India,Bombay,India,5
+2012,Bangalore,India,Bottrop,Germany,1
+2012,Bangalore,India,Boulder,United States,5
+2012,Bangalore,India,Bracknell Forest,United Kingdom,1
+2012,Bangalore,India,Briec,France,1
+2012,Bangalore,India,Bristol,United States,1
+2012,Bangalore,India,Bronx,United States,3
+2012,Bangalore,India,Broward,United States,2
+2012,Bangalore,India,Bruchsal,Germany,6
+2012,Bangalore,India,Burago Di Molgora,Italy,1
+2012,Bangalore,India,Böhl-Iggelheim,Germany,1
+2012,Bangalore,India,Cambridge,United Kingdom,1
+2012,Bangalore,India,Carroll,United States,2
+2012,Bangalore,India,Carver,United States,3
+2012,Bangalore,India,Cavenago Di Brianza,Italy,1
+2012,Bangalore,India,Chandigarh,India,1
+2012,Bangalore,India,Chandragiri,India,1
+2012,Bangalore,India,Chelan,United States,1
+2012,Bangalore,India,Chengalpattu,India,4
+2012,Bangalore,India,Chester,United States,8
+2012,Bangalore,India,Chiltern,United Kingdom,2
+2012,Bangalore,India,Chintamani,India,1
+2012,Bangalore,India,Chittoor,India,2
+2012,Bangalore,India,Chorasi,India,1
+2012,Bangalore,India,City of St. Petersburg,Russia,4
+2012,Bangalore,India,Clark,United States,6
+2012,Bangalore,India,Cobb,United States,1
+2012,Bangalore,India,Cochin,India,3
+2012,Bangalore,India,Coimbatore,India,7
+2012,Bangalore,India,Collin,United States,26
+2012,Bangalore,India,Columbia,United States,2
+2012,Bangalore,India,Contra Costa,United States,26
+2012,Bangalore,India,Cook,United States,4
+2012,Bangalore,India,Cork,Ireland,1
+2012,Bangalore,India,Cowley,United States,1
+2012,Bangalore,India,Cuddapah,India,3
+2012,Bangalore,India,Cumberland,United States,2
+2012,Bangalore,India,Cuttack,India,3
+2012,Bangalore,India,Cuyahoga,United States,4
+2012,Bangalore,India,Dadri,India,11
+2012,Bangalore,India,Dakota,United States,3
+2012,Bangalore,India,Dallas,United States,7
+2012,Bangalore,India,Dane,United States,4
+2012,Bangalore,India,Darmstadt,Germany,1
+2012,Bangalore,India,Davangere,India,3
+2012,Bangalore,India,Dehra Dun,India,6
+2012,Bangalore,India,Delhi,India,80
+2012,Bangalore,India,Denton,United States,6
+2012,Bangalore,India,Denver,United States,1
+2012,Bangalore,India,Dharapuram,India,1
+2012,Bangalore,India,Dielheim,Germany,5
+2012,Bangalore,India,Dindigul,India,1
+2012,Bangalore,India,District of Columbia,United States,1
+2012,Bangalore,India,Dodge,United States,1
+2012,Bangalore,India,Douglas,United States,2
+2012,Bangalore,India,Dublin,Ireland,1
+2012,Bangalore,India,Durham,United States,1
+2012,Bangalore,India,Dutchess,United States,8
+2012,Bangalore,India,Düren,Germany,4
+2012,Bangalore,India,Düsseldorf,Germany,8
+2012,Bangalore,India,East Cambridgeshire,United Kingdom,1
+2012,Bangalore,India,Eastleigh,United Kingdom,1
+2012,Bangalore,India,Edmonton,Canada,3
+2012,Bangalore,India,El Dorado,United States,5
+2012,Bangalore,India,El Paso,United States,5
+2012,Bangalore,India,Eppingen,Germany,3
+2012,Bangalore,India,Erie,United States,2
+2012,Bangalore,India,Ernakulam,India,1
+2012,Bangalore,India,Erode,India,1
+2012,Bangalore,India,Espoo,Finland,1
+2012,Bangalore,India,Essex,United States,9
+2012,Bangalore,India,Fairfax,United States,1
+2012,Bangalore,India,Fairfax City,United States,6
+2012,Bangalore,India,Fairfield,United States,3
+2012,Bangalore,India,Fayette,United States,2
+2012,Bangalore,India,Fillmore,United States,2
+2012,Bangalore,India,Fislisbach,Switzerland,1
+2012,Bangalore,India,Forsyth,United States,4
+2012,Bangalore,India,Fort Bend,United States,1
+2012,Bangalore,India,Fort Tondiarpet,India,44
+2012,Bangalore,India,Franklin,United States,11
+2012,Bangalore,India,Freising,Germany,1
+2012,Bangalore,India,Fulton,United States,4
+2012,Bangalore,India,Gadag,India,1
+2012,Bangalore,India,Galway,Ireland,4
+2012,Bangalore,India,Gaya,India,2
+2012,Bangalore,India,Geisenhausen,Germany,1
+2012,Bangalore,India,Ghaziabad,India,8
+2012,Bangalore,India,Gjøvik,Norway,1
+2012,Bangalore,India,Glen Eira,Australia,2
+2012,Bangalore,India,Greenville,United States,4
+2012,Bangalore,India,Grenoble,France,5
+2012,Bangalore,India,Gurgaon,India,14
+2012,Bangalore,India,Gwinnett,United States,5
+2012,Bangalore,India,HaMerkaz,Israel,5
+2012,Bangalore,India,HaZafon,Israel,4
+2012,Bangalore,India,Haifa,Israel,25
+2012,Bangalore,India,Hambrücken,Germany,1
+2012,Bangalore,India,Hamilton,United States,1
+2012,Bangalore,India,Hanmakonda,India,2
+2012,Bangalore,India,Hanover,United States,1
+2012,Bangalore,India,Haora,India,3
+2012,Bangalore,India,Harris,United States,9
+2012,Bangalore,India,Heidelberg,Germany,32
+2012,Bangalore,India,Hennepin,United States,5
+2012,Bangalore,India,Herrenberg,Germany,4
+2012,Bangalore,India,Hillsborough,United States,6
+2012,Bangalore,India,Himatnagar,India,2
+2012,Bangalore,India,Hockenheim,Germany,5
+2012,Bangalore,India,Horgenzell,Germany,7
+2012,Bangalore,India,Hudson,United States,1
+2012,Bangalore,India,Hyderabad,India,54
+2012,Bangalore,India,Indore,India,5
+2012,Bangalore,India,Inverclyde,United Kingdom,1
+2012,Bangalore,India,Istanbul,Turkey,1
+2012,Bangalore,India,Jagtial,India,2
+2012,Bangalore,India,Jajapur,India,3
+2012,Bangalore,India,Jodhpur,India,1
+2012,Bangalore,India,Johnson,United States,1
+2012,Bangalore,India,Kamakhyanagar,India,2
+2012,Bangalore,India,Kane,United States,2
+2012,Bangalore,India,Kanpur,India,4
+2012,Bangalore,India,Karlsruhe,Germany,6
+2012,Bangalore,India,Kasganj,India,1
+2012,Bangalore,India,Khatima,India,2
+2012,Bangalore,India,King,United States,53
+2012,Bangalore,India,Knox,United States,2
+2012,Bangalore,India,Kornwestheim,Germany,2
+2012,Bangalore,India,Kozhikode,India,13
+2012,Bangalore,India,Kraichtal,Germany,2
+2012,Bangalore,India,Ku-ring-gai,Australia,2
+2012,Bangalore,India,Kumta,India,3
+2012,Bangalore,India,Kurnool,India,4
+2012,Bangalore,India,Köln,Germany,2
+2012,Bangalore,India,La Crosse,United States,2
+2012,Bangalore,India,Lafayette,United States,1
+2012,Bangalore,India,Larimer,United States,11
+2012,Bangalore,India,Le Versoud,France,1
+2012,Bangalore,India,Leavenworth,United States,1
+2012,Bangalore,India,Lehigh,United States,1
+2012,Bangalore,India,Leichhardt,Australia,1
+2012,Bangalore,India,Lempäälä,Finland,3
+2012,Bangalore,India,London,United Kingdom,1
+2012,Bangalore,India,Los Angeles,United States,21
+2012,Bangalore,India,Louisa,United States,3
+2012,Bangalore,India,Lucknow,India,15
+2012,Bangalore,India,Macedon Ranges,Australia,6
+2012,Bangalore,India,Macomb,United States,5
+2012,Bangalore,India,Madgaon,India,1
+2012,Bangalore,India,Madikeri,India,1
+2012,Bangalore,India,Madrid,Spain,6
+2012,Bangalore,India,Madurai,India,3
+2012,Bangalore,India,Malsch,Germany,11
+2012,Bangalore,India,Mambalam Gundy,India,2
+2012,Bangalore,India,Manassas,United States,2
+2012,Bangalore,India,Mangalore,India,1
+2012,Bangalore,India,Mannheim,Germany,7
+2012,Bangalore,India,Maple Ridge,Canada,1
+2012,Bangalore,India,Maricopa,United States,9
+2012,Bangalore,India,Marin,United States,6
+2012,Bangalore,India,Markdorf,Germany,14
+2012,Bangalore,India,Markham,Canada,4
+2012,Bangalore,India,Mauer,Germany,1
+2012,Bangalore,India,Mavelikara,India,1
+2012,Bangalore,India,Medchal,India,1
+2012,Bangalore,India,Medinipur,India,3
+2012,Bangalore,India,Medvedevskiy rayon,Russia,3
+2012,Bangalore,India,Meerut,India,4
+2012,Bangalore,India,Mercer,United States,2
+2012,Bangalore,India,Merrimack,United States,1
+2012,Bangalore,India,Meylan,France,6
+2012,Bangalore,India,Miami-Dade,United States,1
+2012,Bangalore,India,Middlesex,United States,28
+2012,Bangalore,India,Milano,Italy,2
+2012,Bangalore,India,Mirialguda,India,1
+2012,Bangalore,India,Monmouth,United States,16
+2012,Bangalore,India,Monroe,United States,13
+2012,Bangalore,India,Montgomery,United States,10
+2012,Bangalore,India,Moradabad,India,1
+2012,Bangalore,India,Morris,United States,1
+2012,Bangalore,India,Moscow City,Russia,13
+2012,Bangalore,India,Multnomah,United States,19
+2012,Bangalore,India,Mumbai,India,53
+2012,Bangalore,India,Mundargi,India,1
+2012,Bangalore,India,Munger,India,1
+2012,Bangalore,India,Municipiul Bucuresti,Romania,5
+2012,Bangalore,India,Mysore,India,12
+2012,Bangalore,India,Mühlhausen/Thüringen,Germany,1
+2012,Bangalore,India,München,Germany,6
+2012,Bangalore,India,Nagercoil,India,3
+2012,Bangalore,India,Nagpur,India,1
+2012,Bangalore,India,Namakkal,India,3
+2012,Bangalore,India,Narasaraopet,India,1
+2012,Bangalore,India,Nashik,India,1
+2012,Bangalore,India,Natrona,United States,3
+2012,Bangalore,India,Neckargemünd,Germany,3
+2012,Bangalore,India,Nelamangala,India,6
+2012,Bangalore,India,Neuhausen am Rheinfall,Switzerland,2
+2012,Bangalore,India,Neustadt a.d. Waldnaab,Germany,5
+2012,Bangalore,India,New Castle,United States,1
+2012,Bangalore,India,New London,United States,7
+2012,Bangalore,India,New York,United States,9
+2012,Bangalore,India,Norfolk,United States,11
+2012,Bangalore,India,Notre-Dame-de-Mésage,France,1
+2012,Bangalore,India,Nozay,France,1
+2012,Bangalore,India,Nye,United States,5
+2012,Bangalore,India,Oakland,United States,2
+2012,Bangalore,India,Offenbach am Main,Germany,1
+2012,Bangalore,India,Orange,United States,8
+2012,Bangalore,India,Oslo,Norway,1
+2012,Bangalore,India,Ottawa,Canada,4
+2012,Bangalore,India,Ottobrunn,Germany,4
+2012,Bangalore,India,Palaiseau,France,1
+2012,Bangalore,India,Palm Beach,United States,4
+2012,Bangalore,India,Passaic,United States,1
+2012,Bangalore,India,Patna,India,9
+2012,Bangalore,India,Peach,United States,2
+2012,Bangalore,India,Perundurai,India,1
+2012,Bangalore,India,Pfaffenhofen a.d. Glonn,Germany,1
+2012,Bangalore,India,Pfäffikon,Switzerland,2
+2012,Bangalore,India,Phelps,United States,1
+2012,Bangalore,India,Pierce,United States,3
+2012,Bangalore,India,Pinellas,United States,12
+2012,Bangalore,India,Placer,United States,6
+2012,Bangalore,India,Plymouth,United States,2
+2012,Bangalore,India,Portsmouth,United Kingdom,2
+2012,Bangalore,India,Prague,Czech Republic,1
+2012,Bangalore,India,Puducherry,India,7
+2012,Bangalore,India,Pune,India,59
+2012,Bangalore,India,Putnam,United States,1
+2012,Bangalore,India,Queens,United States,1
+2012,Bangalore,India,Quilon,India,1
+2012,Bangalore,India,Raichur,India,2
+2012,Bangalore,India,Rajahmundry,India,2
+2012,Bangalore,India,Rajkot,India,2
+2012,Bangalore,India,Ramanathapuram,India,3
+2012,Bangalore,India,Ramsey,United States,4
+2012,Bangalore,India,Ranchi,India,2
+2012,Bangalore,India,Rauenberg,Germany,1
+2012,Bangalore,India,Reichartshausen,Germany,1
+2012,Bangalore,India,Richmond,United States,1
+2012,Bangalore,India,Sacramento,United States,6
+2012,Bangalore,India,Sagar,India,2
+2012,Bangalore,India,Saint Clair,United States,2
+2012,Bangalore,India,Saint Edmundsbury,United Kingdom,1
+2012,Bangalore,India,Saint Louis,United States,2
+2012,Bangalore,India,Saint-Contest,France,1
+2012,Bangalore,India,Saint-Martin-d'Uriage,France,1
+2012,Bangalore,India,Sambalpur,India,2
+2012,Bangalore,India,San Diego,United States,18
+2012,Bangalore,India,San Francisco,United States,28
+2012,Bangalore,India,San Joaquin,United States,1
+2012,Bangalore,India,San Mateo,United States,29
+2012,Bangalore,India,Sandhausen,Germany,1
+2012,Bangalore,India,Santa Clara,United States,207
+2012,Bangalore,India,Saratoga,United States,5
+2012,Bangalore,India,Schenectady,United States,24
+2012,Bangalore,India,Schwetzingen,Germany,5
+2012,Bangalore,India,Se,Brazil,10
+2012,Bangalore,India,Sedgwick,United States,4
+2012,Bangalore,India,Shanghai,China,3
+2012,Bangalore,India,Sheffield,United Kingdom,2
+2012,Bangalore,India,Shivpuri,India,3
+2012,Bangalore,India,Sikar,India,3
+2012,Bangalore,India,Sinsheim,Germany,5
+2012,Bangalore,India,Sirsi,India,1
+2012,Bangalore,India,Somerset,United States,1
+2012,Bangalore,India,Sonoma,United States,7
+2012,Bangalore,India,South Cambridgeshire,United Kingdom,6
+2012,Bangalore,India,South Gloucestershire,United Kingdom,1
+2012,Bangalore,India,South Kesteven,United Kingdom,1
+2012,Bangalore,India,Southampton,United Kingdom,2
+2012,Bangalore,India,Speyer,Germany,5
+2012,Bangalore,India,St. Leon-Rot,Germany,5
+2012,Bangalore,India,Stetten,Germany,7
+2012,Bangalore,India,Stetten am kalten Markt,Germany,7
+2012,Bangalore,India,Stockholm,Sweden,2
+2012,Bangalore,India,Suffolk,United States,11
+2012,Bangalore,India,Summit,United States,1
+2012,Bangalore,India,Suwon,South Korea,4
+2012,Bangalore,India,Tadepallegudem,India,1
+2012,Bangalore,India,Tampere,Finland,4
+2012,Bangalore,India,Tel Aviv,Israel,7
+2012,Bangalore,India,Tellicherry,India,2
+2012,Bangalore,India,Tenali,India,1
+2012,Bangalore,India,Teton,United States,2
+2012,Bangalore,India,Thalwil,Switzerland,2
+2012,Bangalore,India,Thane,India,6
+2012,Bangalore,India,Tiruchchirappalli,India,1
+2012,Bangalore,India,Tiruppattur,India,1
+2012,Bangalore,India,Tompkins,United States,1
+2012,Bangalore,India,Toronto,Canada,5
+2012,Bangalore,India,Travis,United States,46
+2012,Bangalore,India,Trichur,India,1
+2012,Bangalore,India,Trivandrum,India,1
+2012,Bangalore,India,Turaiyur,India,7
+2012,Bangalore,India,Utah,United States,5
+2012,Bangalore,India,Vadodara,India,4
+2012,Bangalore,India,Vancouver,Canada,2
+2012,Bangalore,India,Vijapur,India,1
+2012,Bangalore,India,Vijayawada,India,4
+2012,Bangalore,India,Vinukonda,India,16
+2012,Bangalore,India,Vishakhapatnam,India,3
+2012,Bangalore,India,Volketswil,Switzerland,2
+2012,Bangalore,India,Waghäusel,Germany,18
+2012,Bangalore,India,Wake,United States,14
+2012,Bangalore,India,Walldorf,Germany,28
+2012,Bangalore,India,Warrington,United Kingdom,1
+2012,Bangalore,India,Warszawa,Poland,2
+2012,Bangalore,India,Washington,United States,28
+2012,Bangalore,India,Waukesha,United States,4
+2012,Bangalore,India,Weinheim,Germany,3
+2012,Bangalore,India,Wellington North,Canada,4
+2012,Bangalore,India,Westchester,United States,34
+2012,Bangalore,India,Wiesloch,Germany,16
+2012,Bangalore,India,Williamson,United States,17
+2012,Bangalore,India,Windsor and Maidenhead,United Kingdom,3
+2012,Bangalore,India,Worcester,United States,6
+2012,Bangalore,India,Yelbarga,India,2
+2012,Bangalore,India,Zürich,Switzerland,4
+2012,Bangalore,India,Östringen,Germany,3
+2012,Barakpur,India,Pune,India,5
+2012,Barakpur,India,San Francisco,United States,1
+2012,Barao de Geraldo,Brazil,Campinas,Brazil,3
+2012,Barasat,India,Natrona,United States,1
+2012,Bareilly,India,Boulder,United States,1
+2012,Bareilly,India,Chandigarh,India,1
+2012,Bareilly,India,Clark,United States,1
+2012,Bareilly,India,Delhi,India,1
+2012,Bareilly,India,San Mateo,United States,1
+2012,Bareilly,India,Travis,United States,1
+2012,Barsi,India,Kanpur,India,1
+2012,Barsi,India,Saint Louis,United States,1
+2012,Basel,Switzerland,Delhi,India,1
+2012,Basel,Switzerland,Neuhausen am Rheinfall,Switzerland,1
+2012,Basel,Switzerland,Westchester,United States,3
+2012,Bastrop,United States,Hyderabad,India,1
+2012,Bastrop,United States,Mumbai,India,1
+2012,Bathinda,India,Lower Gadigarh,India,1
+2012,Bathinda,India,Roorkee,India,1
+2012,Bathinda,India,Srinagar,India,3
+2012,Beawar,India,Dadri,India,1
+2012,Beawar,India,Delhi,India,6
+2012,Beawar,India,Haifa,Israel,1
+2012,Beawar,India,Vinukonda,India,1
+2012,Beijing,China,Bergen,United States,2
+2012,Beijing,China,Brisbane,Australia,1
+2012,Beijing,China,Bronx,United States,3
+2012,Beijing,China,Changsha,China,20
+2012,Beijing,China,Chelan,United States,1
+2012,Beijing,China,Chengdu,China,16
+2012,Beijing,China,Chengdu Shì,China,5
+2012,Beijing,China,Chizhou,China,3
+2012,Beijing,China,Choctaw,United States,5
+2012,Beijing,China,Coimbatore,India,2
+2012,Beijing,China,Cook,United States,8
+2012,Beijing,China,Dalian,China,7
+2012,Beijing,China,Dallas,United States,1
+2012,Beijing,China,Durham,United States,5
+2012,Beijing,China,Dutchess,United States,11
+2012,Beijing,China,Eagle,United States,4
+2012,Beijing,China,Edmonton,Canada,2
+2012,Beijing,China,El Dorado,United States,3
+2012,Beijing,China,Espoo,Finland,4
+2012,Beijing,China,Fairfield,United States,9
+2012,Beijing,China,Fort Bend,United States,5
+2012,Beijing,China,Fukuoka,Japan,1
+2012,Beijing,China,Fuzhou,China,5
+2012,Beijing,China,Gaocheng,China,5
+2012,Beijing,China,Gloucester,United States,1
+2012,Beijing,China,Guangzhou,China,53
+2012,Beijing,China,HaMerkaz,Israel,1
+2012,Beijing,China,HaZafon,Israel,4
+2012,Beijing,China,Hampshire,United States,2
+2012,Beijing,China,Hangzhou,China,18
+2012,Beijing,China,Harbin,China,3
+2012,Beijing,China,Harris,United States,6
+2012,Beijing,China,Hefei,China,4
+2012,Beijing,China,Helong,China,7
+2012,Beijing,China,Helsinki,Finland,2
+2012,Beijing,China,Hengyang Shì,China,3
+2012,Beijing,China,Hennepin,United States,17
+2012,Beijing,China,Heyuan,China,5
+2012,Beijing,China,Hudson,United States,1
+2012,Beijing,China,Huzhou,China,3
+2012,Beijing,China,Hwaseong,South Korea,4
+2012,Beijing,China,Jefferson,United States,4
+2012,Beijing,China,Ji An,China,2
+2012,Beijing,China,Ji'an,China,4
+2012,Beijing,China,Jinan,China,3
+2012,Beijing,China,Jingmen,China,2
+2012,Beijing,China,Kawasaki,Japan,1
+2012,Beijing,China,Kilchberg,Switzerland,3
+2012,Beijing,China,King,United States,141
+2012,Beijing,China,Kings,United States,4
+2012,Beijing,China,Knox,Australia,1
+2012,Beijing,China,Kunshan,China,3
+2012,Beijing,China,Lake,United States,1
+2012,Beijing,China,Lancaster,United Kingdom,1
+2012,Beijing,China,Lianyuan,China,3
+2012,Beijing,China,Los Alamos,United States,5
+2012,Beijing,China,Los Angeles,United States,25
+2012,Beijing,China,Ma'anshan,China,2
+2012,Beijing,China,Macomb,United States,9
+2012,Beijing,China,Madurai,India,8
+2012,Beijing,China,Maricopa,United States,2
+2012,Beijing,China,Markham,Canada,3
+2012,Beijing,China,Medina,United States,6
+2012,Beijing,China,Merrimack,United States,2
+2012,Beijing,China,Miami-Dade,United States,4
+2012,Beijing,China,Middlesex,United States,18
+2012,Beijing,China,Montano Lucino,Italy,6
+2012,Beijing,China,Multnomah,United States,3
+2012,Beijing,China,Männedorf,Switzerland,2
+2012,Beijing,China,Nacka,Sweden,1
+2012,Beijing,China,Nagercoil,India,2
+2012,Beijing,China,Nanchang,China,2
+2012,Beijing,China,Nanjing,China,16
+2012,Beijing,China,New York,United States,6
+2012,Beijing,China,Ninghe,China,15
+2012,Beijing,China,Norfolk,United States,5
+2012,Beijing,China,Nye,United States,2
+2012,Beijing,China,Orange,United States,5
+2012,Beijing,China,Otawara,Japan,3
+2012,Beijing,China,Ouachita,United States,1
+2012,Beijing,China,Ozaukee,United States,3
+2012,Beijing,China,Parramatta,Australia,2
+2012,Beijing,China,Passaic,United States,3
+2012,Beijing,China,Pickens,United States,5
+2012,Beijing,China,Pike,United States,5
+2012,Beijing,China,Plymouth,United States,6
+2012,Beijing,China,Pohang,South Korea,2
+2012,Beijing,China,Preston,United Kingdom,6
+2012,Beijing,China,Putnam,United States,2
+2012,Beijing,China,Qingdao,China,8
+2012,Beijing,China,Queens,United States,3
+2012,Beijing,China,Ramsey,United States,6
+2012,Beijing,China,Renhuai,China,1
+2012,Beijing,China,Rennes,France,2
+2012,Beijing,China,Richmond,United States,1
+2012,Beijing,China,Richmond Hill,Canada,4
+2012,Beijing,China,Saint Louis,United States,4
+2012,Beijing,China,San Diego,United States,7
+2012,Beijing,China,San Francisco,United States,18
+2012,Beijing,China,San Mateo,United States,25
+2012,Beijing,China,Santa Clara,United States,125
+2012,Beijing,China,Santa Cruz,United States,4
+2012,Beijing,China,Schenectady,United States,4
+2012,Beijing,China,Seoul,South Korea,9
+2012,Beijing,China,Shanghai,China,178
+2012,Beijing,China,Shenyang Shì,China,1
+2012,Beijing,China,Shenzhen,China,384
+2012,Beijing,China,Shijiazhuang,China,2
+2012,Beijing,China,Sollentuna,Sweden,3
+2012,Beijing,China,Southampton,United Kingdom,1
+2012,Beijing,China,Stockholm,Sweden,3
+2012,Beijing,China,Strathfield,Australia,4
+2012,Beijing,China,Suffolk,United States,2
+2012,Beijing,China,Suzhou,China,2
+2012,Beijing,China,Sydney,Australia,2
+2012,Beijing,China,Tampere,Finland,1
+2012,Beijing,China,Tel Aviv,Israel,1
+2012,Beijing,China,Thalwil,Switzerland,3
+2012,Beijing,China,Tianjin,China,1
+2012,Beijing,China,Tolland,United States,2
+2012,Beijing,China,Tongchuan,China,2
+2012,Beijing,China,Travis,United States,15
+2012,Beijing,China,Trivandrum,India,2
+2012,Beijing,China,Union,United States,3
+2012,Beijing,China,Vancouver,Canada,4
+2012,Beijing,China,Vantaa,Finland,3
+2012,Beijing,China,Vinukonda,India,2
+2012,Beijing,China,Wake,United States,5
+2012,Beijing,China,Washington,United States,2
+2012,Beijing,China,Wenzhou,China,3
+2012,Beijing,China,Westchester,United States,29
+2012,Beijing,China,Whatcom,United States,2
+2012,Beijing,China,Wollongong,Australia,2
+2012,Beijing,China,Worcester,United States,11
+2012,Beijing,China,Wuhan,China,14
+2012,Beijing,China,Wuxi,China,1
+2012,Beijing,China,Wuzhou,China,1
+2012,Beijing,China,Xi'an,China,4
+2012,Beijing,China,Xinghua,China,4
+2012,Beijing,China,Xinmin,China,2
+2012,Beijing,China,Xuzhou,China,2
+2012,Beijing,China,Yamato,Japan,1
+2012,Beijing,China,Yangpyeong,South Korea,5
+2012,Beijing,China,Yangzhou,China,1
+2012,Beijing,China,Yichun,China,1
+2012,Beijing,China,Yinchuan,China,1
+2012,Beijing,China,Zürich,Switzerland,3
+2012,Bela,India,Delhi,India,1
+2012,Belgaum,India,Bruchsal,Germany,1
+2012,Belgaum,India,Darmstadt,Germany,1
+2012,Belgaum,India,Heidelberg,Germany,1
+2012,Belgaum,India,Mannheim,Germany,2
+2012,Beltangadi,India,Fort Tondiarpet,India,1
+2012,Beltangadi,India,Perundurai,India,1
+2012,Belém,Brazil,Campinas,Brazil,1
+2012,Belém,Brazil,Jundiaí,Brazil,1
+2012,Belém,Brazil,Se,Brazil,1
+2012,Belém,Brazil,Vila Mariana,Brazil,1
+2012,Benton,United States,Delhi,India,1
+2012,Bergen,United States,Dutchess,United States,2
+2012,Bergen,United States,Essex,United States,3
+2012,Bergen,United States,Fairfield,United States,3
+2012,Bergen,United States,Fort Tondiarpet,India,2
+2012,Bergen,United States,Hudson,United States,6
+2012,Bergen,United States,Kings,United States,1
+2012,Bergen,United States,Mecklenburg,United States,3
+2012,Bergen,United States,Mercer,United States,3
+2012,Bergen,United States,Middlesex,United States,3
+2012,Bergen,United States,Monmouth,United States,3
+2012,Bergen,United States,Nassau,United States,2
+2012,Bergen,United States,New York,United States,2
+2012,Bergen,United States,Northampton,United States,3
+2012,Bergen,United States,Pune,India,3
+2012,Bergen,United States,Rockland,United States,1
+2012,Bergen,United States,Rpa 3,Brazil,1
+2012,Bergen,United States,San Mateo,United States,1
+2012,Bergen,United States,Shenzhen,China,3
+2012,Bergen,United States,Suffolk,United States,2
+2012,Bergen,United States,Thane,India,3
+2012,Bergen,United States,Westchester,United States,7
+2012,Bergen,United States,Xinmin,China,2
+2012,Bergen,United States,Zürich,Switzerland,1
+2012,Bernalillo,United States,Pune,India,1
+2012,Bhiwandi,India,Hyderabad,India,1
+2012,Bhopal,India,Dadri,India,1
+2012,Bhopal,India,Delhi,India,1
+2012,Bhopal,India,Dhule,India,1
+2012,Bhopal,India,Mumbai,India,3
+2012,Bhopal,India,Namakkal,India,1
+2012,Bhopal,India,Rockingham,United States,1
+2012,Bhopal,India,Yelbarga,India,1
+2012,Bhubaneshwar,India,Hyderabad,India,7
+2012,Bhubaneshwar,India,Madison,United States,1
+2012,Bhubaneshwar,India,Raipur,India,1
+2012,Bikaner,India,Delhi,India,1
+2012,Bikaner,India,Dupage,United States,3
+2012,Bikaner,India,Hennepin,United States,1
+2012,Bikaner,India,Mangalore,India,1
+2012,Bikaner,India,Mumbai,India,1
+2012,Bikaner,India,Vizianagaram,India,1
+2012,Bilaspur,India,Nagercoil,India,1
+2012,Bilaspur,India,Nashik,India,1
+2012,Biswan,India,Peach,United States,1
+2012,Biswan,India,Thalwil,Switzerland,1
+2012,Biswan,India,Volketswil,Switzerland,1
+2012,Bogan,Australia,San Francisco,United States,1
+2012,Bogan,Australia,Shanghai,China,4
+2012,Bombay,India,Mumbai,India,2
+2012,Bombay,India,Thane,India,1
+2012,Boqueirão,Brazil,Fazenda Rio Grande,Brazil,1
+2012,Boqueirão,Brazil,Matriz,Brazil,2
+2012,Boqueirão,Brazil,Palm Beach,United States,1
+2012,Boqueirão,Brazil,Portao,Brazil,2
+2012,Bottrop,Germany,Gjøvik,Norway,1
+2012,Boulder,United States,Clark,United States,1
+2012,Boulder,United States,Denver,United States,1
+2012,Boulder,United States,Fort Tondiarpet,India,1
+2012,Boulder,United States,Montrouge,France,1
+2012,Boulder,United States,Pinal,United States,1
+2012,Boulder,United States,Rotterdam,Netherlands,1
+2012,Boulder,United States,San Mateo,United States,1
+2012,Boulder,United States,Shanghai,China,1
+2012,Boulder,United States,Travis,United States,2
+2012,Bracknell Forest,United Kingdom,Eastleigh,United Kingdom,1
+2012,Bracknell Forest,United Kingdom,Portsmouth,United Kingdom,2
+2012,Brevard,United States,Guadalajara,Mexico,1
+2012,Briec,France,Pune,India,3
+2012,Brisbane,Australia,Hennepin,United States,1
+2012,Brisbane,Australia,Lake,United States,1
+2012,Brisbane,Australia,Saint Louis,United States,1
+2012,Bristol,United States,Santa Clara,United States,6
+2012,Bristol,United States,Shenzhen,China,2
+2012,Bristol,United States,Xiamen,China,3
+2012,Bronx,United States,Dutchess,United States,5
+2012,Bronx,United States,Fairfield,United States,1
+2012,Bronx,United States,Gurgaon,India,2
+2012,Bronx,United States,Middlesex,United States,1
+2012,Bronx,United States,Shanghai,China,1
+2012,Bronx,United States,Turaiyur,India,1
+2012,Bronx,United States,Westchester,United States,5
+2012,Bronx,United States,Williamson,United States,1
+2012,Broome,United States,Cobb,United States,1
+2012,Broome,United States,Sankari,India,1
+2012,Broome,United States,Washington,United States,1
+2012,Broward,United States,Collin,United States,1
+2012,Broward,United States,Denton,United States,1
+2012,Broward,United States,Pune,India,1
+2012,Broward,United States,Stanislaus,United States,1
+2012,Broward,United States,Tulsa,United States,1
+2012,Broward,United States,Ures,Mexico,1
+2012,Bruchsal,Germany,Darmstadt,Germany,1
+2012,Bruchsal,Germany,Dielheim,Germany,1
+2012,Bruchsal,Germany,Heidelberg,Germany,3
+2012,Bruchsal,Germany,Hockenheim,Germany,1
+2012,Bruchsal,Germany,Karlsruhe,Germany,1
+2012,Bruchsal,Germany,Mannheim,Germany,3
+2012,Bruchsal,Germany,Neustadt a.d. Waldnaab,Germany,1
+2012,Bruchsal,Germany,Schwetzingen,Germany,1
+2012,Bruchsal,Germany,Speyer,Germany,1
+2012,Bruchsal,Germany,St. Leon-Rot,Germany,1
+2012,Bruchsal,Germany,Walldorf,Germany,1
+2012,Bruchsal,Germany,Wiesloch,Germany,1
+2012,Brussel,Belgium,Dublin,Ireland,6
+2012,Brussel,Belgium,Istanbul,Turkey,4
+2012,Brussel,Belgium,New York,United States,2
+2012,Burago Di Molgora,Italy,Cavenago Di Brianza,Italy,1
+2012,Burago Di Molgora,Italy,Milano,Italy,2
+2012,Burlington,United States,Butler,United States,1
+2012,Burlington,United States,Gloucester,United States,3
+2012,Burlington,United States,San Diego,United States,1
+2012,Burlington,United States,Santa Clara,United States,1
+2012,Burlington,United States,Suffolk,United States,1
+2012,Burlington,United States,Xinghua,China,1
+2012,Burnaby,Canada,Pune,India,1
+2012,Butler,United States,Delhi,India,5
+2012,Butler,United States,Gloucester,United States,3
+2012,Butler,United States,San Diego,United States,1
+2012,Butler,United States,Santa Clara,United States,1
+2012,Butler,United States,Suffolk,United States,1
+2012,Butler,United States,Travis,United States,1
+2012,Butler,United States,Xinghua,China,1
+2012,Böblingen,Germany,Nanjangud,India,3
+2012,Böhl-Iggelheim,Germany,Walldorf,Germany,14
+2012,Cabell,United States,Jaunpur,India,1
+2012,Calgary,Canada,Hartford,United States,1
+2012,Calgary,Canada,Hillsborough,United States,1
+2012,Calgary,Canada,Middlesex,United States,1
+2012,Calgary,Canada,Shanghai,China,1
+2012,Calgary,Canada,Wien,Austria,1
+2012,Cambridge,United Kingdom,Saint Edmundsbury,United Kingdom,1
+2012,Campina Grande,Brazil,Prata,Brazil,2
+2012,Campinas,Brazil,Dadri,India,1
+2012,Campinas,Brazil,Delhi,India,1
+2012,Campinas,Brazil,Foz do Iguaçu,Brazil,18
+2012,Campinas,Brazil,Horsham,United Kingdom,1
+2012,Campinas,Brazil,Jacareí,Brazil,2
+2012,Campinas,Brazil,Jaguariúna,Brazil,2
+2012,Campinas,Brazil,Jundiaí,Brazil,1
+2012,Campinas,Brazil,London,United Kingdom,2
+2012,Campinas,Brazil,Morris,United States,1
+2012,Campinas,Brazil,Pune,India,1
+2012,Campinas,Brazil,Se,Brazil,3
+2012,Campinas,Brazil,Souzas,Brazil,3
+2012,Campinas,Brazil,Sumaré,Brazil,2
+2012,Campinas,Brazil,Travis,United States,1
+2012,Campinas,Brazil,Vila Mariana,Brazil,1
+2012,Campinas,Brazil,Wake,United States,1
+2012,Campo Belo,Brazil,Liberdade,Brazil,1
+2012,Canoas,Brazil,Porto Alegre,Brazil,4
+2012,Cardona,Spain,Centro,Brazil,4
+2012,Cardona,Spain,Madrid,Spain,4
+2012,Cardona,Spain,Rockland,United States,2
+2012,Carroll,United States,HaZafon,Israel,1
+2012,Carroll,United States,Haifa,Israel,2
+2012,Carroll,United States,Porto Alegre,Brazil,1
+2012,Carver,United States,El Paso,United States,1
+2012,Cavenago Di Brianza,Italy,Milano,Italy,2
+2012,Centro,Brazil,Edmonton,Canada,1
+2012,Centro,Brazil,Fort Bend,United States,2
+2012,Centro,Brazil,Madrid,Spain,17
+2012,Centro,Brazil,Móstoles,Spain,3
+2012,Centro,Brazil,Rockland,United States,7
+2012,Centro,Brazil,Saint-Cloud,France,1
+2012,Centro,Brazil,Se,Brazil,12
+2012,Centro,Brazil,Yokohama,Japan,4
+2012,Centro-Sul,Brazil,San Francisco,United States,6
+2012,Centro-Sul,Brazil,Santa Clara,United States,8
+2012,Centro-Sul,Brazil,Três Pontas,Brazil,1
+2012,Centro-Sul,Brazil,Zürichsee,Switzerland,1
+2012,Chandannagar,India,Guntur,India,1
+2012,Chandigarh,India,Delhi,India,1
+2012,Chandigarh,India,Erode,India,1
+2012,Chandigarh,India,Gurgaon,India,1
+2012,Chandigarh,India,Kalka,India,8
+2012,Chandigarh,India,King,United States,8
+2012,Chandigarh,India,Meerut,India,2
+2012,Chandigarh,India,Rajkot,India,1
+2012,Chandigarh,India,San Luis Obispo,United States,2
+2012,Chandigarh,India,Wake,United States,1
+2012,Chandragiri,India,Hennepin,United States,1
+2012,Changsha,China,Helong,China,1
+2012,Changsha,China,Nanjing,China,1
+2012,Changsha,China,New York,United States,4
+2012,Changsha,China,Qingdao,China,3
+2012,Changsha,China,San Diego,United States,4
+2012,Changsha,China,Santa Clara,United States,2
+2012,Changsha,China,Shenzhen,China,13
+2012,Changsha,China,Travis,United States,1
+2012,Changshu,China,Chengdu,China,1
+2012,Changzhou,China,Nanjing,China,1
+2012,Changzhou,China,Pima,United States,1
+2012,Changzhou,China,Shanghai,China,8
+2012,Changzhou,China,Taicang,China,1
+2012,Chelan,United States,Culpeper,United States,1
+2012,Chelan,United States,Los Angeles,United States,1
+2012,Chelan,United States,Maharashtra,India,1
+2012,Chelan,United States,Mumbai,India,1
+2012,Chelan,United States,San Diego,United States,2
+2012,Chengalpattu,India,Coimbatore,India,1
+2012,Chengalpattu,India,Hyderabad,India,1
+2012,Chengalpattu,India,Inverclyde,United Kingdom,1
+2012,Chengalpattu,India,Madurai,India,1
+2012,Chengalpattu,India,Mumbai,India,1
+2012,Chengalpattu,India,Pune,India,2
+2012,Chengalpattu,India,Westchester,United States,5
+2012,Chengannur,India,Travis,United States,1
+2012,Chengannur,India,Williamson,United States,1
+2012,Chengdu,China,Fulton,United States,4
+2012,Chengdu,China,Los Angeles,United States,2
+2012,Chengdu,China,Santa Clara,United States,6
+2012,Chengdu,China,Shanghai,China,2
+2012,Chengdu,China,Shenzhen,China,19
+2012,Chengdu Shì,China,Pike,United States,1
+2012,Cheongju,South Korea,Daejeon,South Korea,1
+2012,Cheongju,South Korea,Goheung,South Korea,3
+2012,Cheongju,South Korea,Seoul,South Korea,1
+2012,Cheongju,South Korea,Shanghai,China,1
+2012,Cheongju,South Korea,Ulsan,China,1
+2012,Chester,United States,Horgenzell,Germany,1
+2012,Chester,United States,Markdorf,Germany,2
+2012,Chester,United States,Orange,United States,1
+2012,Chester,United States,Stetten,Germany,1
+2012,Chester,United States,Stetten am kalten Markt,Germany,1
+2012,Chiltern,United Kingdom,Waukesha,United States,1
+2012,Chittenden,United States,Essex,United States,2
+2012,Chittenden,United States,Fort Tondiarpet,India,2
+2012,Chittenden,United States,Nassau,United States,2
+2012,Chittenden,United States,Wake,United States,2
+2012,Chittenden,United States,Williams,United States,2
+2012,Chittoor,India,Fort Tondiarpet,India,2
+2012,Chittoor,India,Hyderabad,India,2
+2012,Chittoor,India,Monmouth,United States,2
+2012,Chittoor,India,Rockland,United States,1
+2012,Chittoor,India,Tiruvannamalai,India,1
+2012,Chizhou,China,Santa Clara,United States,1
+2012,Choctaw,United States,Hennepin,United States,1
+2012,Choctaw,United States,Saint Louis,United States,1
+2012,Choctaw,United States,Washington,United States,1
+2012,Chongqing,China,Nanjing,China,4
+2012,Chongqing,China,Shenzhen,China,1
+2012,Chorasi,India,Fairfield,United States,1
+2012,Chorasi,India,Maricopa,United States,1
+2012,Chorasi,India,Pune,India,1
+2012,Chorasi,India,Turaiyur,India,1
+2012,Chorasi,India,Worcester,United States,1
+2012,Chotila,India,Montgomery,United States,1
+2012,Chotila,India,San Mateo,United States,1
+2012,Chunchura,India,Darjiling,India,1
+2012,Chunchura,India,Kanthi,India,1
+2012,Chunchura,India,Medinipur,India,1
+2012,City of Cape Town,South Africa,King,United States,9
+2012,City of Cape Town,South Africa,Ouachita,United States,1
+2012,City of Johannesburg,South Africa,HaMerkaz,Israel,3
+2012,City of Johannesburg,South Africa,Incourt,Belgium,1
+2012,City of Johannesburg,South Africa,Namur,Belgium,2
+2012,City of Johannesburg,South Africa,New York,United States,2
+2012,City of Johannesburg,South Africa,Oslo,Norway,2
+2012,City of Johannesburg,South Africa,Travis,United States,1
+2012,City of Tshwane,South Africa,Ekurhuleni,South Africa,1
+2012,City of Tshwane,South Africa,South Cambridgeshire,United Kingdom,1
+2012,Ciudad Madero,Mexico,Tampico,Mexico,3
+2012,Clackamas,United States,Eagle,United States,1
+2012,Clackamas,United States,Lancaster,United States,1
+2012,Clackamas,United States,Nkonkobe,South Africa,1
+2012,Clackamas,United States,Patiala,India,1
+2012,Clackamas,United States,Pima,United States,2
+2012,Clackamas,United States,Santa Clara,United States,1
+2012,Clackamas,United States,Shanghai,China,1
+2012,Clark,United States,Fulton,United States,1
+2012,Clark,United States,Jackson,United States,1
+2012,Clark,United States,Porto Alegre,Brazil,2
+2012,Clark,United States,San Mateo,United States,1
+2012,Clark,United States,Se,Brazil,1
+2012,Clark,United States,Travis,United States,1
+2012,Clatsop,United States,New York,United States,2
+2012,Clatsop,United States,Santa Clara,United States,1
+2012,Clatsop,United States,Shanghai,China,9
+2012,Cobb,United States,Columbia,United States,1
+2012,Cobb,United States,Glen Eira,Australia,1
+2012,Cobb,United States,Hillsborough,United States,10
+2012,Cobb,United States,Jalgaon,India,4
+2012,Cobb,United States,Ku-ring-gai,Australia,1
+2012,Cobb,United States,Macedon Ranges,Australia,5
+2012,Cobb,United States,Pune,India,14
+2012,Cobb,United States,Sankari,India,1
+2012,Cobb,United States,Washington,United States,1
+2012,Cobb,United States,Westchester,United States,2
+2012,Cochin,India,Delhi,India,1
+2012,Cochin,India,Fort Tondiarpet,India,1
+2012,Cochin,India,Mumbai,India,1
+2012,Cochin,India,Santa Clara,United States,1
+2012,Cochise,United States,Hangzhou,China,1
+2012,Cochise,United States,Pima,United States,1
+2012,Coimbatore,India,Delhi,India,1
+2012,Coimbatore,India,Fort Tondiarpet,India,1
+2012,Coimbatore,India,Gadag,India,1
+2012,Coimbatore,India,Lake,United States,1
+2012,Coimbatore,India,Madgaon,India,1
+2012,Coimbatore,India,Madurai,India,8
+2012,Coimbatore,India,Mumbai,India,1
+2012,Coimbatore,India,Nagercoil,India,1
+2012,Coimbatore,India,Parramatta,Australia,1
+2012,Coimbatore,India,Quilon,India,2
+2012,Coimbatore,India,Saint Louis,United States,1
+2012,Coimbatore,India,Sydney,Australia,1
+2012,Coimbatore,India,Trivandrum,India,2
+2012,Coimbatore,India,Turaiyur,India,2
+2012,Coimbatore,India,Vinukonda,India,1
+2012,Coimbatore,India,Washington,United States,1
+2012,Collier,United States,Turaiyur,India,1
+2012,Collin,United States,Contra Costa,United States,3
+2012,Collin,United States,Dallas,United States,8
+2012,Collin,United States,Denton,United States,5
+2012,Collin,United States,Gurgaon,India,1
+2012,Collin,United States,Hamilton,United States,2
+2012,Collin,United States,Hillsborough,United States,1
+2012,Collin,United States,Hyderabad,India,5
+2012,Collin,United States,Kaufman,United States,1
+2012,Collin,United States,Mechelen,Belgium,3
+2012,Collin,United States,Multnomah,United States,1
+2012,Collin,United States,Mumbai,India,1
+2012,Collin,United States,Oakland,United States,3
+2012,Collin,United States,Pune,India,1
+2012,Collin,United States,San Mateo,United States,1
+2012,Collin,United States,Santa Clara,United States,6
+2012,Collin,United States,Shanghai,China,12
+2012,Collin,United States,Shenzhen,China,2
+2012,Collin,United States,Stearns,United States,1
+2012,Collin,United States,Tarrant,United States,1
+2012,Collin,United States,Travis,United States,6
+2012,Collin,United States,Viluppuram,India,1
+2012,Collin,United States,Waukesha,United States,1
+2012,Columbia,United States,Hillsborough,United States,1
+2012,Columbia,United States,Jalgaon,India,1
+2012,Columbia,United States,Macedon Ranges,Australia,1
+2012,Columbia,United States,Pune,India,1
+2012,Columbia,United States,Richmond,United States,1
+2012,Columbia,United States,Westchester,United States,1
+2012,Columbia,United States,Yichun,China,1
+2012,Contra Costa,United States,Franklin,United States,6
+2012,Contra Costa,United States,Hangzhou,China,4
+2012,Contra Costa,United States,Hillsborough,United States,1
+2012,Contra Costa,United States,Hyderabad,India,4
+2012,Contra Costa,United States,Marin,United States,1
+2012,Contra Costa,United States,Multnomah,United States,2
+2012,Contra Costa,United States,Mumbai,India,2
+2012,Contra Costa,United States,San Diego,United States,1
+2012,Contra Costa,United States,San Mateo,United States,1
+2012,Contra Costa,United States,Santa Clara,United States,9
+2012,Contra Costa,United States,Shanghai,China,2
+2012,Contra Costa,United States,Sonoma,United States,1
+2012,Contra Costa,United States,Sumter,United States,1
+2012,Cook,United States,Dadri,India,1
+2012,Cook,United States,Delhi,India,1
+2012,Cook,United States,Dupage,United States,7
+2012,Cook,United States,Dutchess,United States,1
+2012,Cook,United States,Essex,United States,1
+2012,Cook,United States,Haifa,Israel,1
+2012,Cook,United States,Hyderabad,India,1
+2012,Cook,United States,Kane,United States,1
+2012,Cook,United States,London,United Kingdom,1
+2012,Cook,United States,Matriz,Brazil,1
+2012,Cook,United States,Montgomery,United States,1
+2012,Cook,United States,Multnomah,United States,4
+2012,Cook,United States,New York,United States,1
+2012,Cook,United States,Norfolk,United States,3
+2012,Cook,United States,Placer,United States,1
+2012,Cook,United States,Shanghai,China,4
+2012,Cook,United States,Tianjin,China,1
+2012,Cook,United States,Travis,United States,1
+2012,Cook,United States,Washington,United States,1
+2012,Cook,United States,Westchester,United States,1
+2012,Cook,United States,Wise,United States,1
+2012,Cook,United States,Xi'an,China,12
+2012,Cork,Ireland,Dublin,Ireland,1
+2012,Cowley,United States,Phelps,United States,1
+2012,Cowley,United States,Suffolk,United States,1
+2012,Cuddapah,India,Hyderabad,India,2
+2012,Cuddapah,India,Jajapur,India,2
+2012,Culpeper,United States,Maharashtra,India,1
+2012,Cumberland,United States,Essex,United States,6
+2012,Cumberland,United States,Fort Tondiarpet,India,2
+2012,Cumberland,United States,Hillsborough,United States,1
+2012,Cumberland,United States,Mercer,United States,2
+2012,Cumberland,United States,Orange,United States,1
+2012,Cumberland,United States,Pune,India,3
+2012,Cumberland,United States,Shanghai,China,2
+2012,Cuttack,India,Ghaziabad,India,1
+2012,Cuttack,India,Himatnagar,India,1
+2012,Cuttack,India,Jagtial,India,1
+2012,Cuttack,India,Kamakhyanagar,India,1
+2012,Cuttack,India,Los Angeles,United States,1
+2012,Cuttack,India,Pune,India,1
+2012,Cuttack,India,Rajpura,India,1
+2012,Cuttack,India,Sambalpur,India,2
+2012,Cuyahoga,United States,La Crosse,United States,2
+2012,Dadri,India,Delhi,India,27
+2012,Dadri,India,Dutchess,United States,1
+2012,Dadri,India,East Renfrewshire,United Kingdom,2
+2012,Dadri,India,El Dorado,United States,3
+2012,Dadri,India,Essex,United States,1
+2012,Dadri,India,Faridabad,India,4
+2012,Dadri,India,Fort Tondiarpet,India,2
+2012,Dadri,India,Fulton,United States,1
+2012,Dadri,India,Ghaziabad,India,6
+2012,Dadri,India,Gurgaon,India,2
+2012,Dadri,India,Hyderabad,India,3
+2012,Dadri,India,London,United Kingdom,1
+2012,Dadri,India,Madurai,India,2
+2012,Dadri,India,Matriz,Brazil,1
+2012,Dadri,India,McAllen,India,1
+2012,Dadri,India,Meerut,India,1
+2012,Dadri,India,Montgomery,United States,1
+2012,Dadri,India,Mumbai,India,1
+2012,Dadri,India,New York,United States,1
+2012,Dadri,India,North Ayrshire,United Kingdom,1
+2012,Dadri,India,Patiala,India,2
+2012,Dadri,India,Punalur,India,1
+2012,Dadri,India,Rajkot,India,1
+2012,Dadri,India,Ranchi,India,1
+2012,Dadri,India,San Francisco,United States,1
+2012,Dadri,India,San Mateo,United States,1
+2012,Dadri,India,Santa Clara,United States,12
+2012,Dadri,India,Sikandarabad,India,4
+2012,Dadri,India,South Lanarkshire,United Kingdom,2
+2012,Dadri,India,Tioga,United States,2
+2012,Dadri,India,Tournefeuille,France,1
+2012,Dadri,India,Travis,United States,9
+2012,Dadri,India,Wake,United States,1
+2012,Dadri,India,Warszawa,Poland,1
+2012,Dadri,India,Washington,United States,2
+2012,Dadri,India,West Lothian,United Kingdom,1
+2012,Dadri,India,Westchester,United States,1
+2012,Daejeon,South Korea,Goheung,South Korea,12
+2012,Daejeon,South Korea,Gyeongsan,South Korea,1
+2012,Daejeon,South Korea,Hwaseong,South Korea,2
+2012,Daejeon,South Korea,Seoul,South Korea,1
+2012,Daejeon,South Korea,Shanghai,China,4
+2012,Daejeon,South Korea,Ulsan,China,4
+2012,Dakota,United States,Delhi,India,1
+2012,Dakota,United States,Fort Tondiarpet,India,1
+2012,Dakota,United States,Hennepin,United States,3
+2012,Dakota,United States,Kurnool,India,1
+2012,Dakota,United States,Monroe,United States,1
+2012,Dakota,United States,Plymouth,United States,3
+2012,Dakota,United States,Prague,Czech Republic,1
+2012,Dakota,United States,Ramsey,United States,2
+2012,Dakota,United States,Vinukonda,India,1
+2012,Dakota,United States,Whatcom,United States,1
+2012,Dalian,China,Lanzhou,China,1
+2012,Dalian,China,Shenzhen,China,3
+2012,Dallas,United States,Delhi,India,1
+2012,Dallas,United States,Denton,United States,11
+2012,Dallas,United States,Fort Tondiarpet,India,13
+2012,Dallas,United States,Gurgaon,India,2
+2012,Dallas,United States,Hamilton,United States,4
+2012,Dallas,United States,Hyderabad,India,2
+2012,Dallas,United States,Kaufman,United States,2
+2012,Dallas,United States,Orange,United States,1
+2012,Dallas,United States,Pasco,United States,4
+2012,Dallas,United States,Pune,India,5
+2012,Dallas,United States,San Diego,United States,1
+2012,Dallas,United States,Santa Clara,United States,1
+2012,Dallas,United States,Shanghai,China,2
+2012,Dallas,United States,Stearns,United States,2
+2012,Dallas,United States,Sydney,Australia,1
+2012,Dallas,United States,Tarrant,United States,2
+2012,Dallas,United States,Trivandrum,India,1
+2012,Dallas,United States,Vinukonda,India,1
+2012,Dallas,United States,Wake,United States,7
+2012,Dallas,United States,Waukesha,United States,2
+2012,Dane,United States,Durham,United States,2
+2012,Dane,United States,Ghaziabad,India,1
+2012,Dane,United States,Gwinnett,United States,1
+2012,Dane,United States,Hyderabad,India,1
+2012,Dane,United States,Madison,United States,1
+2012,Dane,United States,Porto Alegre,Brazil,1
+2012,Dane,United States,San Francisco,United States,2
+2012,Dane,United States,Santa Clara,United States,2
+2012,Dane,United States,Travis,United States,1
+2012,Dane,United States,Vinukonda,India,1
+2012,Darjiling,India,Kanthi,India,1
+2012,Darjiling,India,Medinipur,India,1
+2012,Darmstadt,Germany,Heidelberg,Germany,1
+2012,Darmstadt,Germany,Mannheim,Germany,2
+2012,Dehra Dun,India,Delhi,India,7
+2012,Dehra Dun,India,Hyderabad,India,2
+2012,Dehra Dun,India,Lucknow,India,2
+2012,Dehra Dun,India,Munger,India,1
+2012,Dehra Dun,India,Oslo,Norway,1
+2012,Dehra Dun,India,Pune,India,6
+2012,Dehra Dun,India,Rajahmundry,India,1
+2012,Dehra Dun,India,Santa Clara,United States,1
+2012,Delhi,India,Dharapuram,India,1
+2012,Delhi,India,Douglas,United States,1
+2012,Delhi,India,Dutchess,United States,4
+2012,Delhi,India,Essex,United States,2
+2012,Delhi,India,Fairfax,United States,3
+2012,Delhi,India,Fairfield,United States,3
+2012,Delhi,India,Faridabad,India,8
+2012,Delhi,India,Fillmore,United States,2
+2012,Delhi,India,Fort Tondiarpet,India,14
+2012,Delhi,India,Franklin,United States,1
+2012,Delhi,India,Fulton,United States,5
+2012,Delhi,India,Ghaziabad,India,9
+2012,Delhi,India,Grenoble,France,1
+2012,Delhi,India,Gurgaon,India,18
+2012,Delhi,India,Haifa,Israel,1
+2012,Delhi,India,Hennepin,United States,1
+2012,Delhi,India,Horsham,United Kingdom,1
+2012,Delhi,India,Hyderabad,India,25
+2012,Delhi,India,Kanpur,India,2
+2012,Delhi,India,King,United States,2
+2012,Delhi,India,Knox,United States,1
+2012,Delhi,India,Le Touvet,France,1
+2012,Delhi,India,Leavenworth,United States,1
+2012,Delhi,India,London,United Kingdom,3
+2012,Delhi,India,Los Angeles,United States,5
+2012,Delhi,India,Loudoun,United States,2
+2012,Delhi,India,Lucknow,India,4
+2012,Delhi,India,Madurai,India,1
+2012,Delhi,India,Mangalore,India,1
+2012,Delhi,India,Maricopa,United States,1
+2012,Delhi,India,Matriz,Brazil,1
+2012,Delhi,India,Meerut,India,1
+2012,Delhi,India,Mercer,United States,1
+2012,Delhi,India,Middlesex,United States,4
+2012,Delhi,India,Monmouth,United States,1
+2012,Delhi,India,Monroe,United States,4
+2012,Delhi,India,Montgomery,United States,3
+2012,Delhi,India,Morris,United States,2
+2012,Delhi,India,Multnomah,United States,4
+2012,Delhi,India,Mumbai,India,7
+2012,Delhi,India,Munger,India,2
+2012,Delhi,India,Mylapore Tiruvallikk,India,1
+2012,Delhi,India,Nagpur,India,1
+2012,Delhi,India,Neuhausen am Rheinfall,Switzerland,3
+2012,Delhi,India,New York,United States,7
+2012,Delhi,India,Oslo,Norway,1
+2012,Delhi,India,Palayankottai,India,2
+2012,Delhi,India,Patiala,India,6
+2012,Delhi,India,Paud,India,3
+2012,Delhi,India,Plymouth,United States,1
+2012,Delhi,India,Puducherry,India,1
+2012,Delhi,India,Pune,India,19
+2012,Delhi,India,Queens,United States,1
+2012,Delhi,India,Rajahmundry,India,5
+2012,Delhi,India,Richmond,United States,1
+2012,Delhi,India,Saidapet,India,2
+2012,Delhi,India,Saint-Théoffrey,France,1
+2012,Delhi,India,San Diego,United States,1
+2012,Delhi,India,San Francisco,United States,6
+2012,Delhi,India,San Mateo,United States,4
+2012,Delhi,India,Santa Clara,United States,29
+2012,Delhi,India,Sikandarabad,India,13
+2012,Delhi,India,Sonipat,India,1
+2012,Delhi,India,Stratford-on-Avon,United Kingdom,1
+2012,Delhi,India,Thane,India,2
+2012,Delhi,India,Tioga,United States,1
+2012,Delhi,India,Tiruchchirappalli,India,1
+2012,Delhi,India,Tiruppattur,India,1
+2012,Delhi,India,Travis,United States,11
+2012,Delhi,India,Turaiyur,India,1
+2012,Delhi,India,Udagamandalam,India,1
+2012,Delhi,India,Vijapur,India,1
+2012,Delhi,India,Vizianagaram,India,1
+2012,Delhi,India,Wake,United States,3
+2012,Delhi,India,Washington,United States,2
+2012,Delhi,India,Westchester,United States,13
+2012,Delhi,India,Whatcom,United States,1
+2012,Delhi,India,Zürich,Switzerland,2
+2012,Denton,United States,Fort Tondiarpet,India,9
+2012,Denton,United States,Hyderabad,India,1
+2012,Denton,United States,Mumbai,India,1
+2012,Denton,United States,Pasco,United States,3
+2012,Denton,United States,Pune,India,1
+2012,Denton,United States,Santa Clara,United States,3
+2012,Denton,United States,Tarrant,United States,1
+2012,Denver,United States,Douglas,United States,1
+2012,Denver,United States,Fort Tondiarpet,India,1
+2012,Denver,United States,Pierce,United States,1
+2012,Desoto,United States,Ghaziabad,India,1
+2012,Desoto,United States,Shelby,United States,2
+2012,Dharapuram,India,Fort Tondiarpet,India,2
+2012,Dharapuram,India,Hyderabad,India,1
+2012,Dharapuram,India,Kanpur,India,1
+2012,Dhule,India,Mumbai,India,3
+2012,Dhule,India,Namakkal,India,1
+2012,Dielheim,Germany,Heidelberg,Germany,2
+2012,Dielheim,Germany,Hockenheim,Germany,1
+2012,Dielheim,Germany,Karlsruhe,Germany,1
+2012,Dielheim,Germany,Mannheim,Germany,1
+2012,Dielheim,Germany,Neustadt a.d. Waldnaab,Germany,1
+2012,Dielheim,Germany,Schwetzingen,Germany,1
+2012,Dielheim,Germany,Shanghai,China,4
+2012,Dielheim,Germany,Speyer,Germany,1
+2012,Dielheim,Germany,St. Leon-Rot,Germany,1
+2012,Dielheim,Germany,Walldorf,Germany,1
+2012,Dielheim,Germany,Wiesloch,Germany,1
+2012,Digras,India,Nalgonda,India,1
+2012,Digras,India,Sangli,India,1
+2012,District of Columbia,United States,Guadalajara,Mexico,1
+2012,District of Columbia,United States,Multnomah,United States,1
+2012,District of Columbia,United States,Washington,United States,5
+2012,Distrito Federal,Mexico,Guadalajara,Mexico,3
+2012,Distrito Federal,Mexico,Hermosillo,Mexico,1
+2012,Distrito Federal,Mexico,Mercer,United States,1
+2012,Distrito Federal,Mexico,San Mateo,United States,1
+2012,Distrito Federal,Mexico,Santa Clara,United States,10
+2012,Distrito Federal,Mexico,Stanislaus,United States,2
+2012,Distrito Federal,Mexico,Tultitlán,Mexico,2
+2012,Distrito Federal,Mexico,Wake,United States,1
+2012,Dodge,United States,Monroe,United States,1
+2012,Dongguan,China,Los Angeles,United States,4
+2012,Dongguan,China,Salt Lake,United States,1
+2012,Dongguan,China,Shenzhen,China,2
+2012,Douglas,United States,Fulton,United States,1
+2012,Douglas,United States,Multnomah,United States,1
+2012,Douglas,United States,Pierce,United States,1
+2012,Dublin,Ireland,Istanbul,Turkey,6
+2012,Dublin,Ireland,New York,United States,3
+2012,Dupage,United States,Lake,United States,3
+2012,Dupage,United States,Orange,United States,1
+2012,Dupage,United States,Pune,India,2
+2012,Dupage,United States,Shanghai,China,1
+2012,Dupage,United States,Xi'an,China,10
+2012,Durham,United States,Eagle,United States,1
+2012,Durham,United States,Jinhua Shì,China,1
+2012,Durham,United States,Lafayette,United States,1
+2012,Durham,United States,Larimer,United States,1
+2012,Durham,United States,Madison,United States,3
+2012,Durham,United States,Orange,United States,1
+2012,Durham,United States,Pima,United States,1
+2012,Durham,United States,Porto Alegre,Brazil,3
+2012,Durham,United States,Salt Lake,United States,1
+2012,Durham,United States,San Francisco,United States,4
+2012,Durham,United States,Santa Clara,United States,4
+2012,Durham,United States,Shanghai,China,19
+2012,Durham,United States,Travis,United States,2
+2012,Durham,United States,Wake,United States,6
+2012,Durham,United States,Zapopan,Mexico,1
+2012,Dutchess,United States,Essex,United States,1
+2012,Dutchess,United States,Fairfax City,United States,1
+2012,Dutchess,United States,Fairfield,United States,7
+2012,Dutchess,United States,London,United Kingdom,1
+2012,Dutchess,United States,Matriz,Brazil,1
+2012,Dutchess,United States,Montgomery,United States,1
+2012,Dutchess,United States,New York,United States,3
+2012,Dutchess,United States,Santa Clara,United States,1
+2012,Dutchess,United States,Shanghai,China,6
+2012,Dutchess,United States,Travis,United States,2
+2012,Dutchess,United States,Turaiyur,India,1
+2012,Dutchess,United States,Westchester,United States,7
+2012,Dutchess,United States,Williamson,United States,2
+2012,Dutchess,United States,Xinmin,China,2
+2012,Düren,Germany,Düsseldorf,Germany,2
+2012,Düren,Germany,Ottobrunn,Germany,1
+2012,Düsseldorf,Germany,Ottobrunn,Germany,2
+2012,Eagle,United States,Lancaster,United States,1
+2012,Eagle,United States,Pima,United States,3
+2012,Eagle,United States,Shanghai,China,1
+2012,Eagle,United States,Zapopan,Mexico,1
+2012,East Cambridgeshire,United Kingdom,South Cambridgeshire,United Kingdom,2
+2012,East Cambridgeshire,United Kingdom,South Kesteven,United Kingdom,1
+2012,Eastleigh,United Kingdom,Portsmouth,United Kingdom,2
+2012,Edmonton,Canada,Fort Bend,United States,2
+2012,Edmonton,Canada,Orange,United States,4
+2012,Edmonton,Canada,Saint-Cloud,France,1
+2012,Edmonton,Canada,Santa Clara,United States,1
+2012,Egmore Nungabakkam,India,Mumbai,India,2
+2012,Eindhoven,Netherlands,Shenzhen,China,3
+2012,El Dorado,United States,Vinukonda,India,2
+2012,El Paso,United States,Pune,India,5
+2012,El Paso,United States,Sangli,India,2
+2012,El Paso,United States,Weihai,China,2
+2012,Eluru,India,Hyderabad,India,1
+2012,Eluru,India,Panposh,India,1
+2012,Eppingen,Germany,Heidelberg,Germany,1
+2012,Eppingen,Germany,Neckargemünd,Germany,1
+2012,Eppingen,Germany,Walldorf,Germany,1
+2012,Eppingen,Germany,Weinheim,Germany,1
+2012,Eppingen,Germany,Wiesloch,Germany,2
+2012,Eppingen,Germany,Östringen,Germany,1
+2012,Ernakulam,India,Hennepin,United States,1
+2012,Ernakulam,India,Kottayam,India,1
+2012,Ernakulam,India,Mumbai,India,1
+2012,Ernakulam,India,San Diego,United States,1
+2012,Ernakulam,India,Santa Clara,United States,2
+2012,Ernakulam,India,Trivandrum,India,1
+2012,Erode,India,Fort Tondiarpet,India,3
+2012,Erode,India,Gurgaon,India,1
+2012,Erode,India,Palayankottai,India,2
+2012,Erode,India,Rajkot,India,1
+2012,Erode,India,Sivaganga,India,1
+2012,Erode,India,Tiruvadanai,India,1
+2012,Erode,India,Travis,United States,3
+2012,Erode,India,Uttamapalaiyam,India,1
+2012,Eslöv,Sweden,Shaoshan,China,1
+2012,Espoo,Finland,Helsinki,Finland,2
+2012,Espoo,Finland,Vantaa,Finland,1
+2012,Essex,United States,Fort Tondiarpet,India,3
+2012,Essex,United States,Gurgaon,India,2
+2012,Essex,United States,Hafnarfjörður,Iceland,1
+2012,Essex,United States,Hillsborough,United States,6
+2012,Essex,United States,Hudson,United States,3
+2012,Essex,United States,Hyderabad,India,7
+2012,Essex,United States,Johnson,United States,2
+2012,Essex,United States,Kolkata,India,1
+2012,Essex,United States,London,United Kingdom,1
+2012,Essex,United States,Los Angeles,United States,4
+2012,Essex,United States,Maricopa,United States,4
+2012,Essex,United States,Matriz,Brazil,1
+2012,Essex,United States,Mecklenburg,United States,1
+2012,Essex,United States,Mercer,United States,3
+2012,Essex,United States,Middlesex,United States,7
+2012,Essex,United States,Monmouth,United States,5
+2012,Essex,United States,Montgomery,United States,1
+2012,Essex,United States,Morris,United States,4
+2012,Essex,United States,Mumbai,India,2
+2012,Essex,United States,Nassau,United States,1
+2012,Essex,United States,New York,United States,5
+2012,Essex,United States,Northampton,United States,1
+2012,Essex,United States,Pune,India,1
+2012,Essex,United States,Ranchi,India,1
+2012,Essex,United States,Richmond,United States,6
+2012,Essex,United States,Roanoke City,United States,2
+2012,Essex,United States,San Francisco,United States,6
+2012,Essex,United States,San Mateo,United States,2
+2012,Essex,United States,Santa Clara,United States,3
+2012,Essex,United States,Shanghai,China,9
+2012,Essex,United States,Thane,India,1
+2012,Essex,United States,Travis,United States,15
+2012,Essex,United States,Vriddhachalam,India,1
+2012,Essex,United States,Wake,United States,1
+2012,Essex,United States,Westchester,United States,1
+2012,Essex,United States,Williams,United States,1
+2012,Essex,United States,Williamson,United States,6
+2012,Fairfax,United States,Istanbul,Turkey,1
+2012,Fairfax,United States,Loudoun,United States,1
+2012,Fairfax,United States,Moga,India,1
+2012,Fairfax,United States,Monmouth,United States,1
+2012,Fairfax,United States,Montgomery,United States,6
+2012,Fairfax,United States,Montréal,Canada,1
+2012,Fairfax,United States,Shenzhen,China,1
+2012,Fairfax,United States,Zürich,Switzerland,1
+2012,Fairfax City,United States,Middlesex,United States,1
+2012,Fairfax City,United States,Norfolk,United States,1
+2012,Fairfield,United States,Kilchberg,Switzerland,2
+2012,Fairfield,United States,New York,United States,1
+2012,Fairfield,United States,Passaic,United States,2
+2012,Fairfield,United States,Putnam,United States,3
+2012,Fairfield,United States,Shanghai,China,1
+2012,Fairfield,United States,Thalwil,Switzerland,2
+2012,Fairfield,United States,Westchester,United States,6
+2012,Fairfield,United States,Worcester,United States,1
+2012,Fairfield,United States,Xinmin,China,2
+2012,Fairfield,United States,Zürich,Switzerland,2
+2012,Faridabad,India,Ghaziabad,India,2
+2012,Faridabad,India,Gurgaon,India,1
+2012,Faridabad,India,McAllen,India,1
+2012,Faridabad,India,Middlesex,United States,1
+2012,Faridabad,India,Milano,Italy,1
+2012,Faridabad,India,Pune,India,1
+2012,Faridabad,India,Sikandarabad,India,1
+2012,Faridabad,India,Thane,India,1
+2012,Faridabad,India,Travacò Siccomario,Italy,1
+2012,Fatehabad,India,Lucknow,India,2
+2012,Fayette,United States,Middlesex,United States,1
+2012,Fayette,United States,Multnomah,United States,1
+2012,Fayette,United States,Santa Clara,United States,2
+2012,Fayette,United States,Shanghai,China,5
+2012,Fayette,United States,Travis,United States,1
+2012,Fazenda Rio Grande,Brazil,Matriz,Brazil,1
+2012,Fazenda Rio Grande,Brazil,Portao,Brazil,1
+2012,Fife,United Kingdom,Lucknow,India,1
+2012,Fife,United Kingdom,Mid Suffolk,United Kingdom,1
+2012,Fife,United Kingdom,Winchester,United Kingdom,1
+2012,Fillmore,United States,Neuhausen am Rheinfall,Switzerland,1
+2012,Fillmore,United States,Westchester,United States,2
+2012,Fillmore,United States,Zürich,Switzerland,1
+2012,Flein,Germany,Fort Tondiarpet,India,4
+2012,Flein,Germany,Mannheim,Germany,1
+2012,Flein,Germany,Nußloch,Germany,4
+2012,Flein,Germany,San Mateo,United States,4
+2012,Flein,Germany,Wörth am Rhein,Germany,3
+2012,Florianopolis,Brazil,Middlesex,United States,1
+2012,Forsyth,United States,Fulton,United States,1
+2012,Fort Bend,United States,Harris,United States,1
+2012,Fort Bend,United States,Ku-ring-gai,Australia,1
+2012,Fort Bend,United States,Saint-Cloud,France,2
+2012,Fort Tondiarpet,India,Grenoble,France,4
+2012,Fort Tondiarpet,India,Harris,United States,2
+2012,Fort Tondiarpet,India,Hyderabad,India,18
+2012,Fort Tondiarpet,India,Indore,India,1
+2012,Fort Tondiarpet,India,Jaipur,India,3
+2012,Fort Tondiarpet,India,Kanpur,India,2
+2012,Fort Tondiarpet,India,King,United States,5
+2012,Fort Tondiarpet,India,Kurnool,India,1
+2012,Fort Tondiarpet,India,Lake,United States,1
+2012,Fort Tondiarpet,India,Lalgudi,India,1
+2012,Fort Tondiarpet,India,Los Angeles,United States,6
+2012,Fort Tondiarpet,India,Lucknow,India,1
+2012,Fort Tondiarpet,India,Madurai,India,3
+2012,Fort Tondiarpet,India,Mambalam Gundy,India,7
+2012,Fort Tondiarpet,India,Mangalore,India,1
+2012,Fort Tondiarpet,India,Mannheim,Germany,1
+2012,Fort Tondiarpet,India,Maricopa,United States,1
+2012,Fort Tondiarpet,India,Monmouth,United States,4
+2012,Fort Tondiarpet,India,Monroe,United States,6
+2012,Fort Tondiarpet,India,Montgomery,United States,2
+2012,Fort Tondiarpet,India,Mumbai,India,1
+2012,Fort Tondiarpet,India,Municipiul Bucuresti,Romania,1
+2012,Fort Tondiarpet,India,Mylapore Tiruvallikk,India,3
+2012,Fort Tondiarpet,India,Mysore,India,1
+2012,Fort Tondiarpet,India,Nassau,United States,1
+2012,Fort Tondiarpet,India,New London,United States,3
+2012,Fort Tondiarpet,India,New York,United States,2
+2012,Fort Tondiarpet,India,Nußloch,Germany,4
+2012,Fort Tondiarpet,India,Palayankottai,India,6
+2012,Fort Tondiarpet,India,Pasco,United States,5
+2012,Fort Tondiarpet,India,Perundurai,India,5
+2012,Fort Tondiarpet,India,Plymouth,United States,1
+2012,Fort Tondiarpet,India,Rockland,United States,2
+2012,Fort Tondiarpet,India,Saidapet,India,2
+2012,Fort Tondiarpet,India,San Mateo,United States,4
+2012,Fort Tondiarpet,India,Santa Clara,United States,5
+2012,Fort Tondiarpet,India,Seeheim-Jugenheim,Germany,2
+2012,Fort Tondiarpet,India,Shivpuri,India,1
+2012,Fort Tondiarpet,India,Sivaganga,India,3
+2012,Fort Tondiarpet,India,Stratford-on-Avon,United Kingdom,1
+2012,Fort Tondiarpet,India,Tiruchchirappalli,India,1
+2012,Fort Tondiarpet,India,Tiruvadanai,India,3
+2012,Fort Tondiarpet,India,Tiruvannamalai,India,6
+2012,Fort Tondiarpet,India,Travis,United States,7
+2012,Fort Tondiarpet,India,Trichur,India,3
+2012,Fort Tondiarpet,India,Trivandrum,India,1
+2012,Fort Tondiarpet,India,Turaiyur,India,2
+2012,Fort Tondiarpet,India,Udagamandalam,India,4
+2012,Fort Tondiarpet,India,Utah,United States,1
+2012,Fort Tondiarpet,India,Uttamapalaiyam,India,3
+2012,Fort Tondiarpet,India,Vijapur,India,1
+2012,Fort Tondiarpet,India,Vinukonda,India,4
+2012,Fort Tondiarpet,India,Vishakhapatnam,India,1
+2012,Fort Tondiarpet,India,Wake,United States,1
+2012,Fort Tondiarpet,India,Westchester,United States,4
+2012,Fort Tondiarpet,India,Whatcom,United States,1
+2012,Fort Tondiarpet,India,Williams,United States,1
+2012,Fort Tondiarpet,India,Williamson,United States,3
+2012,Fort Tondiarpet,India,Wörth am Rhein,Germany,3
+2012,Fort Tondiarpet,India,Zürich,Switzerland,1
+2012,Foshan,China,Nanjing,China,2
+2012,Foshan,China,Shenzhen,China,3
+2012,Foz do Iguaçu,Brazil,Souzas,Brazil,6
+2012,Franklin,United States,Haifa,Israel,1
+2012,Franklin,United States,Hyderabad,India,1
+2012,Franklin,United States,Knox,United States,1
+2012,Franklin,United States,Middlesex,United States,2
+2012,Franklin,United States,Nelamangala,India,3
+2012,Franklin,United States,San Francisco,United States,2
+2012,Franklin,United States,Santa Clara,United States,1
+2012,Franklin,United States,Shanghai,China,1
+2012,Franklin,United States,Sonoma,United States,1
+2012,Franklin,United States,Suffolk,United States,1
+2012,Franklin,United States,Sumter,United States,1
+2012,Freising,Germany,Geisenhausen,Germany,1
+2012,Fukuoka,Japan,Kawasaki,Japan,1
+2012,Fulton,United States,Gwinnett,United States,1
+2012,Fulton,United States,Jackson,United States,1
+2012,Fulton,United States,King,United States,1
+2012,Fulton,United States,Middlesex,United States,2
+2012,Fulton,United States,Milwaukee,United States,1
+2012,Fulton,United States,Nanjing,China,5
+2012,Fulton,United States,Pune,India,3
+2012,Fulton,United States,Santa Clara,United States,2
+2012,Fulton,United States,Se,Brazil,1
+2012,Fulton,United States,Shanghai,China,1
+2012,Fulton,United States,Trichur,India,1
+2012,Fuzhou,China,Harbin,China,1
+2012,Fuzhou,China,King,United States,1
+2012,Fuzhou,China,Ningde,China,1
+2012,Fuzhou,China,Shenzhen,China,1
+2012,Fuzhou,China,Wuhan,China,1
+2012,Fuzhou,China,Wuhu,China,1
+2012,Fuzhou,China,Xiamen,China,2
+2012,Gadag,India,Madgaon,India,1
+2012,Gadag,India,Mumbai,India,1
+2012,Galway,Ireland,Se,Brazil,1
+2012,Gebze,Turkey,Shanghai,China,1
+2012,Genesee,United States,Ogle,United States,1
+2012,Genesee,United States,Ongole,India,1
+2012,Gentilly,France,Matriz,Brazil,2
+2012,Ghatal,India,Medinipur,India,1
+2012,Ghaziabad,India,Gurgaon,India,1
+2012,Ghaziabad,India,Himatnagar,India,1
+2012,Ghaziabad,India,Hyderabad,India,2
+2012,Ghaziabad,India,Jagtial,India,1
+2012,Ghaziabad,India,Kamakhyanagar,India,1
+2012,Ghaziabad,India,King,United States,2
+2012,Ghaziabad,India,Los Angeles,United States,1
+2012,Ghaziabad,India,Pune,India,1
+2012,Ghaziabad,India,Sainte-Julie,Canada,1
+2012,Ghaziabad,India,Santa Clara,United States,5
+2012,Ghaziabad,India,Shelby,United States,2
+2012,Ghaziabad,India,Sikandarabad,India,3
+2012,Ghaziabad,India,Tompkins,United States,1
+2012,Ghaziabad,India,Travis,United States,2
+2012,Glen Eira,Australia,Hillsborough,United States,1
+2012,Glen Eira,Australia,Hyderabad,India,1
+2012,Glen Eira,Australia,Pima,United States,1
+2012,Glen Eira,Australia,Pune,India,5
+2012,Gloucester,United States,San Diego,United States,3
+2012,Gloucester,United States,Santa Clara,United States,3
+2012,Gloucester,United States,Suffolk,United States,3
+2012,Gloucester,United States,Xinghua,China,3
+2012,Goheung,South Korea,Hwaseong,South Korea,3
+2012,Goheung,South Korea,Seoul,South Korea,3
+2012,Goheung,South Korea,Shanghai,China,9
+2012,Goheung,South Korea,Ulsan,China,12
+2012,Gravataí,Brazil,Novo Hamburgo,Brazil,2
+2012,Gravataí,Brazil,Porto Alegre,Brazil,12
+2012,Gravataí,Brazil,Santa Clara,United States,2
+2012,Greenville,United States,Hyderabad,India,2
+2012,Greenville,United States,Mundargi,India,2
+2012,Greenville,United States,Oakland,United States,1
+2012,Greenville,United States,Saratoga,United States,3
+2012,Greenville,United States,Schenectady,United States,3
+2012,Greenville,United States,Spartanburg,United States,2
+2012,Grenoble,France,Monroe,United States,2
+2012,Grenoble,France,Mumbai,India,2
+2012,Grenoble,France,Puducherry,India,2
+2012,Grenoble,France,Pune,India,1
+2012,Grenoble,France,Santa Clara,United States,1
+2012,Grenoble,France,Udagamandalam,India,1
+2012,Grenoble,France,Vinukonda,India,3
+2012,Guadalajara,Mexico,HaMerkaz,Israel,2
+2012,Guadalajara,Mexico,Hermosillo,Mexico,3
+2012,Guadalajara,Mexico,Mercer,United States,1
+2012,Guadalajara,Mexico,Multnomah,United States,2
+2012,Guadalajara,Mexico,Santa Clara,United States,6
+2012,Guadalajara,Mexico,Stanislaus,United States,1
+2012,Guadalajara,Mexico,Tultitlán,Mexico,1
+2012,Guadalajara,Mexico,Wake,United States,2
+2012,Guadalajara,Mexico,Washington,United States,6
+2012,Guadalajara,Mexico,Zapopan,Mexico,5
+2012,Guangzhou,China,Hampshire,United States,1
+2012,Guangzhou,China,Hangzhou,China,2
+2012,Guangzhou,China,Kobe,Japan,1
+2012,Guangzhou,China,Monroe,United States,1
+2012,Guangzhou,China,Santa Clara,United States,9
+2012,Guangzhou,China,Shanghai,China,4
+2012,Guangzhou,China,Shenzhen,China,25
+2012,Guangzhou,China,Tokyo,Japan,1
+2012,Guangzhou,China,Xiamen,China,1
+2012,Gunpo,South Korea,Seoul,South Korea,1
+2012,Gunpo,South Korea,Shanghai,China,2
+2012,Gunpo,South Korea,Ulsan,China,1
+2012,Guntur,India,Hyderabad,India,1
+2012,Guntur,India,Tanuku,India,1
+2012,Gurgaon,India,Hamilton,United States,6
+2012,Gurgaon,India,Harford,United States,1
+2012,Gurgaon,India,Hennepin,United States,1
+2012,Gurgaon,India,Hyderabad,India,5
+2012,Gurgaon,India,Kanpur,India,1
+2012,Gurgaon,India,Kaufman,United States,1
+2012,Gurgaon,India,Kenton,United States,1
+2012,Gurgaon,India,Larimer,United States,1
+2012,Gurgaon,India,McAllen,India,1
+2012,Gurgaon,India,Middlesex,United States,3
+2012,Gurgaon,India,Newport,United States,1
+2012,Gurgaon,India,Ottawa,Canada,2
+2012,Gurgaon,India,Palayankottai,India,1
+2012,Gurgaon,India,Rajkot,India,1
+2012,Gurgaon,India,Richmond,United States,2
+2012,Gurgaon,India,San Francisco,United States,3
+2012,Gurgaon,India,San Mateo,United States,1
+2012,Gurgaon,India,Santa Clara,United States,10
+2012,Gurgaon,India,Shanghai,China,1
+2012,Gurgaon,India,Stearns,United States,1
+2012,Gurgaon,India,Suffolk,United States,1
+2012,Gurgaon,India,Teller,United States,1
+2012,Gurgaon,India,Travis,United States,1
+2012,Gurgaon,India,Waukesha,United States,1
+2012,Gurgaon,India,Westchester,United States,2
+2012,Gwinnett,United States,Milwaukee,United States,1
+2012,Gwinnett,United States,Pune,India,4
+2012,Gwinnett,United States,Santa Clara,United States,1
+2012,Gwinnett,United States,Shanghai,China,1
+2012,Gyeongsan,South Korea,Hwaseong,South Korea,1
+2012,Gyeongsan,South Korea,Shanghai,China,1
+2012,HaMerkaz,Israel,HaZafon,Israel,2
+2012,HaMerkaz,Israel,Haifa,Israel,6
+2012,HaMerkaz,Israel,Porto Alegre,Brazil,4
+2012,HaMerkaz,Israel,San Mateo,United States,1
+2012,HaMerkaz,Israel,Santa Clara,United States,2
+2012,HaMerkaz,Israel,Shenzhen,China,1
+2012,HaMerkaz,Israel,Suffolk,United States,2
+2012,HaMerkaz,Israel,Tel Aviv,Israel,1
+2012,HaMerkaz,Israel,Travis,United States,2
+2012,HaZafon,Israel,Haifa,Israel,4
+2012,HaZafon,Israel,Porto Alegre,Brazil,1
+2012,HaZafon,Israel,Santa Clara,United States,1
+2012,HaZafon,Israel,Travis,United States,1
+2012,HaZafon,Israel,Westchester,United States,1
+2012,Hafnarfjörður,Iceland,Shanghai,China,2
+2012,Haifa,Israel,Knox,United States,1
+2012,Haifa,Israel,Larimer,United States,1
+2012,Haifa,Israel,Middlesex,United States,1
+2012,Haifa,Israel,Multnomah,United States,3
+2012,Haifa,Israel,Palm Beach,United States,1
+2012,Haifa,Israel,Porto Alegre,Brazil,2
+2012,Haifa,Israel,Sacramento,United States,1
+2012,Haifa,Israel,Shanghai,China,1
+2012,Haifa,Israel,Sonoma,United States,1
+2012,Haifa,Israel,Tel Aviv,Israel,2
+2012,Haifa,Israel,Travis,United States,10
+2012,Haifa,Israel,Washington,United States,7
+2012,Haikou,China,Xiamen,China,1
+2012,Hambrücken,Germany,Mauer,Germany,1
+2012,Hambrücken,Germany,Reichartshausen,Germany,1
+2012,Hambrücken,Germany,Sinsheim,Germany,1
+2012,Hambrücken,Germany,Wiesloch,Germany,1
+2012,Hamilton,United States,Harford,United States,4
+2012,Hamilton,United States,Kaufman,United States,2
+2012,Hamilton,United States,Kenton,United States,4
+2012,Hamilton,United States,Larimer,United States,4
+2012,Hamilton,United States,Newport,United States,4
+2012,Hamilton,United States,Schenectady,United States,3
+2012,Hamilton,United States,Stearns,United States,2
+2012,Hamilton,United States,Suffolk,United States,4
+2012,Hamilton,United States,Teller,United States,4
+2012,Hamilton,United States,Waukesha,United States,2
+2012,Hampshire,United States,Hillsborough,United States,1
+2012,Hampshire,United States,Hyderabad,India,1
+2012,Hampshire,United States,Shanghai,China,2
+2012,Hangzhou,China,Lhasa,China,2
+2012,Hangzhou,China,Nanjing,China,1
+2012,Hangzhou,China,Pima,United States,1
+2012,Hangzhou,China,San Francisco,United States,3
+2012,Hangzhou,China,Santa Clara,United States,6
+2012,Hangzhou,China,Shanghai,China,2
+2012,Hangzhou,China,Shenyang,China,5
+2012,Hangzhou,China,Shenzhen,China,19
+2012,Hangzhou,China,Zibo,China,1
+2012,Hanmakonda,India,Larimer,United States,3
+2012,Hanmakonda,India,Multnomah,United States,1
+2012,Hanmakonda,India,Ramsey,United States,1
+2012,Hanmakonda,India,Santa Clara,United States,1
+2012,Hanmakonda,India,Sikandarabad,India,1
+2012,Hanmakonda,India,Washington,United States,1
+2012,Hanover,United States,San Francisco,United States,1
+2012,Hanover,United States,San Mateo,United States,1
+2012,Hanover,United States,Santa Clara,United States,4
+2012,Harbin,China,Orange,United States,1
+2012,Harbin,China,Shanghai,China,2
+2012,Harbin,China,Shenzhen,China,4
+2012,Harbin,China,Westchester,United States,1
+2012,Harford,United States,Kenton,United States,1
+2012,Harford,United States,Larimer,United States,1
+2012,Harford,United States,Newport,United States,1
+2012,Harford,United States,Suffolk,United States,1
+2012,Harford,United States,Teller,United States,1
+2012,Harris,United States,Hyderabad,India,1
+2012,Harris,United States,Le Versoud,France,1
+2012,Harris,United States,Lucknow,India,1
+2012,Harris,United States,Middlesex,United States,4
+2012,Harris,United States,Monroe,United States,9
+2012,Harris,United States,Mundargi,India,1
+2012,Harris,United States,Notre-Dame-de-Mésage,France,1
+2012,Harris,United States,Porto Alegre,Brazil,3
+2012,Harris,United States,Puducherry,India,1
+2012,Harris,United States,Pune,India,4
+2012,Harris,United States,Richmond,United States,1
+2012,Harris,United States,Saint-Martin-d'Uriage,France,1
+2012,Harris,United States,San Francisco,United States,1
+2012,Harris,United States,Santa Clara,United States,1
+2012,Harris,United States,Shanghai,China,2
+2012,Harris,United States,Worcester,United States,6
+2012,Hartford,United States,Hillsborough,United States,1
+2012,Hartford,United States,Livingston,United States,2
+2012,Hartford,United States,Middlesex,United States,1
+2012,Hartford,United States,Nkonkobe,South Africa,3
+2012,Hartford,United States,Oakland,United States,5
+2012,Hartford,United States,Shanghai,China,7
+2012,Hartford,United States,Wayne,United States,2
+2012,Hartford,United States,Whatcom,United States,1
+2012,Hartford,United States,Wien,Austria,1
+2012,Hays,United States,Se,Brazil,1
+2012,Hays,United States,Travis,United States,1
+2012,Hefei,China,Hennepin,United States,1
+2012,Hefei,China,Santa Clara,United States,1
+2012,Hefei,China,Shanghai,China,1
+2012,Hefei,China,Shenzhen,China,4
+2012,Hefei,China,Xiamen,China,1
+2012,Heidelberg,Germany,Hockenheim,Germany,2
+2012,Heidelberg,Germany,Karlsruhe,Germany,3
+2012,Heidelberg,Germany,Malsch,Germany,3
+2012,Heidelberg,Germany,Mannheim,Germany,4
+2012,Heidelberg,Germany,Mumbai,India,1
+2012,Heidelberg,Germany,Neckargemünd,Germany,1
+2012,Heidelberg,Germany,Neustadt a.d. Waldnaab,Germany,2
+2012,Heidelberg,Germany,Offenbach am Main,Germany,1
+2012,Heidelberg,Germany,Patna,India,1
+2012,Heidelberg,Germany,Rauenberg,Germany,1
+2012,Heidelberg,Germany,Schwetzingen,Germany,2
+2012,Heidelberg,Germany,Se,Brazil,2
+2012,Heidelberg,Germany,Sinsheim,Germany,2
+2012,Heidelberg,Germany,Speyer,Germany,2
+2012,Heidelberg,Germany,St. Leon-Rot,Germany,2
+2012,Heidelberg,Germany,Waghäusel,Germany,6
+2012,Heidelberg,Germany,Walldorf,Germany,5
+2012,Heidelberg,Germany,Weinheim,Germany,1
+2012,Heidelberg,Germany,Wiesloch,Germany,6
+2012,Heidelberg,Germany,Östringen,Germany,1
+2012,Helong,China,Shanghai,China,2
+2012,Helong,China,Shenzhen,China,3
+2012,Hennepin,United States,Lake,United States,1
+2012,Hennepin,United States,Mangalore,India,1
+2012,Hennepin,United States,Monroe,United States,3
+2012,Hennepin,United States,Mumbai,India,1
+2012,Hennepin,United States,Plymouth,United States,5
+2012,Hennepin,United States,Ramsey,United States,1
+2012,Hennepin,United States,Saint Louis,United States,1
+2012,Hennepin,United States,San Diego,United States,1
+2012,Hennepin,United States,Santa Clara,United States,3
+2012,Hennepin,United States,Shanghai,China,2
+2012,Hennepin,United States,Vinukonda,India,3
+2012,Hennepin,United States,Vizianagaram,India,1
+2012,Hermosillo,Mexico,Mercer,United States,1
+2012,Hermosillo,Mexico,Santa Clara,United States,7
+2012,Hermosillo,Mexico,Stanislaus,United States,1
+2012,Hermosillo,Mexico,Tultitlán,Mexico,1
+2012,Heyuan,China,Huizhou,China,5
+2012,Heyuan,China,Shenzhen,China,9
+2012,Hillsborough,United States,Hudson,United States,1
+2012,Hillsborough,United States,Hyderabad,India,12
+2012,Hillsborough,United States,Jalgaon,India,4
+2012,Hillsborough,United States,Ku-ring-gai,Australia,1
+2012,Hillsborough,United States,Laval,Canada,1
+2012,Hillsborough,United States,Macedon Ranges,Australia,5
+2012,Hillsborough,United States,Matriz,Brazil,1
+2012,Hillsborough,United States,Mercer,United States,1
+2012,Hillsborough,United States,Merrimack,United States,3
+2012,Hillsborough,United States,Middlesex,United States,3
+2012,Hillsborough,United States,Multnomah,United States,1
+2012,Hillsborough,United States,Mumbai,India,1
+2012,Hillsborough,United States,New York,United States,2
+2012,Hillsborough,United States,Osceola,United States,1
+2012,Hillsborough,United States,Pasco,United States,8
+2012,Hillsborough,United States,Pinellas,United States,4
+2012,Hillsborough,United States,Pune,India,15
+2012,Hillsborough,United States,Rockingham,United States,1
+2012,Hillsborough,United States,San Mateo,United States,1
+2012,Hillsborough,United States,Santa Clara,United States,4
+2012,Hillsborough,United States,Shanghai,China,8
+2012,Hillsborough,United States,Snohomish,United States,1
+2012,Hillsborough,United States,Tel Aviv,Israel,1
+2012,Hillsborough,United States,Turaiyur,India,12
+2012,Hillsborough,United States,Vinukonda,India,4
+2012,Hillsborough,United States,Westchester,United States,2
+2012,Hillsborough,United States,Wien,Austria,1
+2012,Himatnagar,India,Jagtial,India,1
+2012,Himatnagar,India,Kamakhyanagar,India,1
+2012,Himatnagar,India,Los Angeles,United States,1
+2012,Himatnagar,India,Pune,India,1
+2012,Hockenheim,Germany,Karlsruhe,Germany,1
+2012,Hockenheim,Germany,Mannheim,Germany,1
+2012,Hockenheim,Germany,Neustadt a.d. Waldnaab,Germany,1
+2012,Hockenheim,Germany,Schwetzingen,Germany,1
+2012,Hockenheim,Germany,Speyer,Germany,1
+2012,Hockenheim,Germany,St. Leon-Rot,Germany,1
+2012,Hockenheim,Germany,Walldorf,Germany,1
+2012,Hockenheim,Germany,Wiesloch,Germany,1
+2012,Horgenzell,Germany,Markdorf,Germany,2
+2012,Horgenzell,Germany,Stetten,Germany,1
+2012,Horgenzell,Germany,Stetten am kalten Markt,Germany,1
+2012,Horsham,United Kingdom,London,United Kingdom,2
+2012,Horsham,United Kingdom,Morris,United States,1
+2012,Horsham,United Kingdom,Pune,India,1
+2012,Horsham,United Kingdom,Wake,United States,1
+2012,Houston,United States,Shanghai,China,2
+2012,Howard,United States,Shenyang Shì,China,1
+2012,Howard,United States,Wuxi,China,1
+2012,Howard,United States,Zhoushan,China,1
+2012,Huadian,China,Santa Clara,United States,2
+2012,Hubli,India,Travis,United States,1
+2012,Hubli,India,Williamson,United States,2
+2012,Hudson,United States,Kilchberg,Switzerland,1
+2012,Hudson,United States,Mecklenburg,United States,2
+2012,Hudson,United States,Mercer,United States,2
+2012,Hudson,United States,Middlesex,United States,3
+2012,Hudson,United States,Monmouth,United States,2
+2012,Hudson,United States,New York,United States,1
+2012,Hudson,United States,Northampton,United States,2
+2012,Hudson,United States,Orange,United States,2
+2012,Hudson,United States,Passaic,United States,1
+2012,Hudson,United States,Pinellas,United States,3
+2012,Hudson,United States,Ranchi,India,1
+2012,Hudson,United States,Richmond,United States,1
+2012,Hudson,United States,Santa Clara,United States,1
+2012,Hudson,United States,Thalwil,Switzerland,1
+2012,Hudson,United States,Thane,India,2
+2012,Hudson,United States,Westchester,United States,2
+2012,Hudson,United States,Zürich,Switzerland,1
+2012,Huixquilucan,Mexico,Querétaro,Mexico,7
+2012,Huizhou,China,Shenzhen,China,10
+2012,Huzhou,China,Shanghai,China,1
+2012,Huzhou,China,Shenzhen,China,4
+2012,Huzurnagar,India,Palmaner,India,1
+2012,Hwaseong,South Korea,Seoul,South Korea,4
+2012,Hwaseong,South Korea,Shanghai,China,2
+2012,Hwaseong,South Korea,Ulsan,China,1
+2012,Hyderabad,India,Indore,India,1
+2012,Hyderabad,India,Inverclyde,United Kingdom,1
+2012,Hyderabad,India,Jajapur,India,2
+2012,Hyderabad,India,Johnson,United States,1
+2012,Hyderabad,India,Kanpur,India,1
+2012,Hyderabad,India,King,United States,41
+2012,Hyderabad,India,Laval,Canada,1
+2012,Hyderabad,India,Lucknow,India,2
+2012,Hyderabad,India,Machilipatnam,India,3
+2012,Hyderabad,India,Madison,United States,1
+2012,Hyderabad,India,Madurai,India,1
+2012,Hyderabad,India,Mangalore,India,1
+2012,Hyderabad,India,Mecklenburg,United States,93
+2012,Hyderabad,India,Mesa,United States,3
+2012,Hyderabad,India,Middlesex,United States,3
+2012,Hyderabad,India,Monmouth,United States,8
+2012,Hyderabad,India,Monroe,United States,3
+2012,Hyderabad,India,Multnomah,United States,3
+2012,Hyderabad,India,Mumbai,India,14
+2012,Hyderabad,India,Munger,India,1
+2012,Hyderabad,India,New Castle,United States,18
+2012,Hyderabad,India,Oakland,United States,4
+2012,Hyderabad,India,Orange,United States,6
+2012,Hyderabad,India,Osceola,United States,7
+2012,Hyderabad,India,Panposh,India,1
+2012,Hyderabad,India,Pima,United States,3
+2012,Hyderabad,India,Puducherry,India,1
+2012,Hyderabad,India,Pune,India,37
+2012,Hyderabad,India,Raipur,India,1
+2012,Hyderabad,India,Rajahmundry,India,1
+2012,Hyderabad,India,Rajkot,India,1
+2012,Hyderabad,India,Ramachandrapuram,India,3
+2012,Hyderabad,India,Ramanuj Ganj,India,1
+2012,Hyderabad,India,Roanoke City,United States,7
+2012,Hyderabad,India,Rockingham,United States,1
+2012,Hyderabad,India,Rockland,United States,2
+2012,Hyderabad,India,Sacramento,United States,3
+2012,Hyderabad,India,Sainte-Julie,Canada,1
+2012,Hyderabad,India,San Bernardino,United States,1
+2012,Hyderabad,India,San Diego,United States,6
+2012,Hyderabad,India,San Francisco,United States,6
+2012,Hyderabad,India,San Mateo,United States,33
+2012,Hyderabad,India,Santa Clara,United States,18
+2012,Hyderabad,India,Saratoga,United States,4
+2012,Hyderabad,India,Siddipet,India,1
+2012,Hyderabad,India,Snohomish,United States,1
+2012,Hyderabad,India,Somerset,United States,1
+2012,Hyderabad,India,Spartanburg,United States,1
+2012,Hyderabad,India,Stark,United States,1
+2012,Hyderabad,India,Stratford-on-Avon,United Kingdom,1
+2012,Hyderabad,India,Sumter,United States,1
+2012,Hyderabad,India,Tadepallegudem,India,1
+2012,Hyderabad,India,Tanuku,India,1
+2012,Hyderabad,India,Tarrant,United States,1
+2012,Hyderabad,India,Tenali,India,5
+2012,Hyderabad,India,Tiruchchirappalli,India,1
+2012,Hyderabad,India,Tiruvannamalai,India,2
+2012,Hyderabad,India,Travis,United States,13
+2012,Hyderabad,India,Trichur,India,1
+2012,Hyderabad,India,Tumkur,India,1
+2012,Hyderabad,India,Union,United States,4
+2012,Hyderabad,India,Vinukonda,India,12
+2012,Hyderabad,India,Westchester,United States,5
+2012,Hyderabad,India,Williamson,United States,3
+2012,Hyderabad,India,Wise,United States,1
+2012,Hyderabad,India,Worcester,United States,1
+2012,Hyderabad,India,Yolo,United States,1
+2012,Ilaiyankudi,India,Madurai,India,3
+2012,Ilaiyankudi,India,Washington,United States,1
+2012,Incourt,Belgium,Namur,Belgium,1
+2012,Incourt,Belgium,Oslo,Norway,1
+2012,Incourt,Belgium,Travis,United States,1
+2012,Indore,India,Middlesex,United States,1
+2012,Indore,India,Pune,India,3
+2012,Ingham,United States,Jinhua,China,1
+2012,Ingham,United States,Jinhua Shì,China,1
+2012,Ingolstadt,Germany,Shanghai,China,3
+2012,Inverclyde,United Kingdom,Westchester,United States,5
+2012,Irinjalakuda,India,Quilon,India,1
+2012,Istanbul,Turkey,Montréal,Canada,1
+2012,Istanbul,Turkey,New York,United States,2
+2012,Istanbul,Turkey,Santa Clara,United States,5
+2012,Jackson,United States,Se,Brazil,1
+2012,Jackson,United States,Shanghai,China,1
+2012,Jagtial,India,Kamakhyanagar,India,1
+2012,Jagtial,India,Los Angeles,United States,1
+2012,Jagtial,India,Pune,India,1
+2012,Jaguaré,Brazil,Jerusalem,Israel,1
+2012,Jaipur,India,Mysore,India,1
+2012,Jaipur,India,Patna,India,1
+2012,Jaipur,India,Pune,India,1
+2012,Jaipur,India,Rampur,India,1
+2012,Jaipur,India,Trivandrum,India,1
+2012,Jaipur,India,Varanasi,India,1
+2012,Jajapur,India,Raichur,India,1
+2012,Jalgaon,India,Ku-ring-gai,Australia,1
+2012,Jalgaon,India,Macedon Ranges,Australia,4
+2012,Jalgaon,India,Nadiad,India,1
+2012,Jalgaon,India,Pune,India,4
+2012,Jalgaon,India,Westchester,United States,1
+2012,Jefferson,United States,Westchester,United States,1
+2012,Jinan,China,Kobe,Japan,1
+2012,Jinan,China,Ningbo,China,3
+2012,Jinan,China,Shanghai,China,1
+2012,Jinan,China,Tokyo,Japan,2
+2012,Jingjiang,China,Maanshan,China,1
+2012,Jinhua,China,Jinhua Shì,China,1
+2012,Jinhua,China,San Mateo,United States,1
+2012,Jinhua,China,Shanghai,China,3
+2012,Jinhua Shì,China,Shanghai,China,1
+2012,Johnson,United States,San Francisco,United States,3
+2012,Johnson,United States,San Mateo,United States,1
+2012,Johnson,United States,Santa Clara,United States,1
+2012,Johnson,United States,Schenectady,United States,2
+2012,Johnson,United States,Travis,United States,7
+2012,Johnson,United States,Williamson,United States,3
+2012,Junagadh,India,Pune,India,1
+2012,Jundiaí,Brazil,Se,Brazil,1
+2012,Jundiaí,Brazil,Vila Mariana,Brazil,1
+2012,Kalka,India,King,United States,3
+2012,Kalka,India,Meerut,India,1
+2012,Kalka,India,San Luis Obispo,United States,1
+2012,Kalyan,India,San Francisco,United States,2
+2012,Kamakhyanagar,India,Los Angeles,United States,1
+2012,Kamakhyanagar,India,Pune,India,1
+2012,Kangra,India,Turaiyur,India,2
+2012,Kangra,India,Washington,United States,1
+2012,Kanpur,India,Saint Louis,United States,1
+2012,Kanthi,India,Medinipur,India,1
+2012,Karimganj,India,Quilon,India,1
+2012,Karlsruhe,Germany,Malsch,Germany,2
+2012,Karlsruhe,Germany,Mannheim,Germany,1
+2012,Karlsruhe,Germany,Neustadt a.d. Waldnaab,Germany,1
+2012,Karlsruhe,Germany,Offenbach am Main,Germany,1
+2012,Karlsruhe,Germany,Rauenberg,Germany,1
+2012,Karlsruhe,Germany,Schwetzingen,Germany,1
+2012,Karlsruhe,Germany,Se,Brazil,2
+2012,Karlsruhe,Germany,Speyer,Germany,1
+2012,Karlsruhe,Germany,St. Leon-Rot,Germany,1
+2012,Karlsruhe,Germany,Waghäusel,Germany,1
+2012,Karlsruhe,Germany,Walldorf,Germany,1
+2012,Karlsruhe,Germany,Wiesloch,Germany,1
+2012,Kaufman,United States,Stearns,United States,1
+2012,Kaufman,United States,Waukesha,United States,1
+2012,Kawasaki,Japan,Shanghai,China,2
+2012,Kemalpaşa,Turkey,Tampere,Finland,4
+2012,Kenton,United States,Larimer,United States,1
+2012,Kenton,United States,Newport,United States,1
+2012,Kenton,United States,Suffolk,United States,1
+2012,Kenton,United States,Teller,United States,1
+2012,Kilchberg,Switzerland,Passaic,United States,3
+2012,Kilchberg,Switzerland,Putnam,United States,2
+2012,Kilchberg,Switzerland,Thalwil,Switzerland,3
+2012,Kilchberg,Switzerland,Westchester,United States,2
+2012,Kilchberg,Switzerland,Zürich,Switzerland,3
+2012,King,United States,Kornwestheim,Germany,1
+2012,King,United States,Lancaster,United Kingdom,1
+2012,King,United States,Lianyuan,China,2
+2012,King,United States,Meerut,India,1
+2012,King,United States,Middlesex,United States,2
+2012,King,United States,München,Germany,1
+2012,King,United States,New York,United States,5
+2012,King,United States,Pierce,United States,1
+2012,King,United States,Pune,India,6
+2012,King,United States,Renhuai,China,5
+2012,King,United States,San Luis Obispo,United States,1
+2012,King,United States,Santa Clara,United States,10
+2012,King,United States,Shanghai,China,36
+2012,King,United States,Shenzhen,China,6
+2012,King,United States,Snohomish,United States,6
+2012,King,United States,Summit,United States,1
+2012,King,United States,Suzhou,China,1
+2012,King,United States,Toronto,Canada,1
+2012,King,United States,Turaiyur,India,6
+2012,King,United States,Vinukonda,India,18
+2012,King,United States,Washington,United States,3
+2012,King,United States,Wenzhou,China,1
+2012,King,United States,Wollongong,Australia,4
+2012,King,United States,Wuhan,China,3
+2012,Kings,United States,Nassau,United States,2
+2012,Kings,United States,Rpa 3,Brazil,1
+2012,Kings,United States,Shanghai,China,1
+2012,Kings,United States,Suffolk,United States,2
+2012,Knox,Australia,Southampton,United Kingdom,1
+2012,Kobe,Japan,Shanghai,China,1
+2012,Kobe,Japan,Tokyo,Japan,3
+2012,Kolkata,India,Los Angeles,United States,1
+2012,Kolkata,India,Maricopa,United States,1
+2012,Kolkata,India,Monmouth,United States,1
+2012,Kolkata,India,Morris,United States,1
+2012,Kolkata,India,New York,United States,1
+2012,Kolkata,India,Richmond,United States,1
+2012,Kottayam,India,Mumbai,India,1
+2012,Kottayam,India,Trivandrum,India,1
+2012,Kozhikode,India,Mumbai,India,1
+2012,Ku-ring-gai,Australia,Macedon Ranges,Australia,1
+2012,Ku-ring-gai,Australia,Pune,India,1
+2012,Kurnool,India,Narasaraopet,India,1
+2012,Kurnool,India,Prague,Czech Republic,1
+2012,Kyoto,Japan,Merced,United States,1
+2012,Kyoto,Japan,Shanghai,China,1
+2012,Köln,Germany,Mumbai,India,1
+2012,Köln,Germany,Shanghai,China,1
+2012,Köln,Germany,Southampton,United Kingdom,1
+2012,Köln,Germany,Travis,United States,1
+2012,Köln,Germany,Wake,United States,1
+2012,Lafayette,United States,Wake,United States,1
+2012,Lake,United States,Nanjing,China,2
+2012,Lake,United States,Saint Louis,United States,1
+2012,Lake,United States,Shanghai,China,3
+2012,Lake,United States,Suffolk,United States,1
+2012,Lancaster,United States,Pima,United States,2
+2012,Lancaster,United States,Shanghai,China,2
+2012,Lanzhou,China,Shenzhen,China,5
+2012,Larimer,United States,Madison,United States,2
+2012,Larimer,United States,Middlesex,United States,1
+2012,Larimer,United States,Monroe,United States,4
+2012,Larimer,United States,Multnomah,United States,3
+2012,Larimer,United States,Newport,United States,1
+2012,Larimer,United States,Northampton,United States,2
+2012,Larimer,United States,Olmsted,United States,2
+2012,Larimer,United States,Orange,United States,2
+2012,Larimer,United States,Palm Beach,United States,1
+2012,Larimer,United States,Porto Alegre,Brazil,2
+2012,Larimer,United States,Pune,India,1
+2012,Larimer,United States,Sacramento,United States,1
+2012,Larimer,United States,Salt Lake,United States,1
+2012,Larimer,United States,Santa Clara,United States,2
+2012,Larimer,United States,Sonoma,United States,1
+2012,Larimer,United States,Suffolk,United States,1
+2012,Larimer,United States,Susner,India,1
+2012,Larimer,United States,Tel Aviv,Israel,1
+2012,Larimer,United States,Teller,United States,1
+2012,Larimer,United States,Wake,United States,1
+2012,Larimer,United States,Washington,United States,4
+2012,Laval,Canada,Middlesex,United States,1
+2012,Laval,Canada,Mumbai,India,1
+2012,Laval,Canada,Rockingham,United States,1
+2012,Laval,Canada,Santa Clara,United States,3
+2012,Le Touvet,France,Saint-Théoffrey,France,1
+2012,Le Touvet,France,Sikandarabad,India,1
+2012,Le Versoud,France,Notre-Dame-de-Mésage,France,1
+2012,Le Versoud,France,Saint-Martin-d'Uriage,France,1
+2012,Lehigh,United States,Mysore,India,1
+2012,Lehigh,United States,Northampton,United States,1
+2012,Lehigh,United States,Pune,India,2
+2012,Lehigh,United States,Shanghai,China,2
+2012,Leichhardt,Australia,San Francisco,United States,1
+2012,Lempäälä,Finland,Tampere,Finland,3
+2012,Leon,United States,Matriz,Brazil,2
+2012,Leon,United States,Quinta,Brazil,2
+2012,Lexington,United States,Shanghai,China,1
+2012,Lianyuan,China,Yichun,China,1
+2012,Linz,Austria,Shanghai,China,2
+2012,Linz,Austria,Wien,Austria,2
+2012,Livingston,United States,Nkonkobe,South Africa,2
+2012,Livingston,United States,Oakland,United States,4
+2012,Livingston,United States,Wayne,United States,2
+2012,London,United Kingdom,Matriz,Brazil,1
+2012,London,United Kingdom,Montgomery,United States,1
+2012,London,United Kingdom,Morris,United States,2
+2012,London,United Kingdom,New York,United States,1
+2012,London,United Kingdom,Pune,India,2
+2012,London,United Kingdom,Rpa 3,Brazil,2
+2012,London,United Kingdom,San Francisco,United States,3
+2012,London,United Kingdom,Santa Clara,United States,1
+2012,London,United Kingdom,Shanghai,China,3
+2012,London,United Kingdom,Tokyo,Japan,2
+2012,London,United Kingdom,Travis,United States,1
+2012,London,United Kingdom,Wake,United States,2
+2012,London,United Kingdom,Warrington,United Kingdom,1
+2012,London,United Kingdom,Westchester,United States,1
+2012,Londrina,Brazil,New Haven,United States,1
+2012,Londrina,Brazil,Santa Fe,United States,1
+2012,Londrina,Brazil,Se,Brazil,2
+2012,Longhai,China,Shanming,China,1
+2012,Longhai,China,Xiamen,China,1
+2012,Los Alamos,United States,Merrimack,United States,4
+2012,Los Alamos,United States,Middlesex,United States,5
+2012,Los Alamos,United States,Suffolk,United States,1
+2012,Los Alamos,United States,Worcester,United States,1
+2012,Los Angeles,United States,Maricopa,United States,4
+2012,Los Angeles,United States,Monmouth,United States,4
+2012,Los Angeles,United States,Morris,United States,4
+2012,Los Angeles,United States,Mumbai,India,1
+2012,Los Angeles,United States,New York,United States,2
+2012,Los Angeles,United States,Orange,United States,5
+2012,Los Angeles,United States,Pune,India,1
+2012,Los Angeles,United States,Richmond,United States,4
+2012,Los Angeles,United States,San Diego,United States,10
+2012,Los Angeles,United States,San Mateo,United States,1
+2012,Los Angeles,United States,Santa Clara,United States,7
+2012,Los Angeles,United States,Shanghai,China,1
+2012,Los Angeles,United States,Suffolk,United States,5
+2012,Los Angeles,United States,Turaiyur,India,1
+2012,Los Angeles,United States,Vinukonda,India,3
+2012,Los Angeles,United States,Wenzhou,China,1
+2012,Los Angeles,United States,Westchester,United States,6
+2012,Loudoun,United States,Pune,India,1
+2012,Lower Gadigarh,India,Roorkee,India,1
+2012,Lower Gadigarh,India,Srinagar,India,3
+2012,Lucknow,India,Mid Suffolk,United Kingdom,1
+2012,Lucknow,India,Monroe,United States,1
+2012,Lucknow,India,Mumbai,India,1
+2012,Lucknow,India,Munger,India,1
+2012,Lucknow,India,Pune,India,3
+2012,Lucknow,India,Rajahmundry,India,1
+2012,Lucknow,India,Winchester,United Kingdom,1
+2012,Macedon Ranges,Australia,Pune,India,3
+2012,Macedon Ranges,Australia,Turaiyur,India,1
+2012,Macedon Ranges,Australia,Westchester,United States,2
+2012,Machilipatnam,India,Ramachandrapuram,India,1
+2012,Machilipatnam,India,Santa Clara,United States,1
+2012,Macomb,United States,Nkonkobe,South Africa,2
+2012,Macomb,United States,Norfolk,United States,1
+2012,Macomb,United States,Oakland,United States,6
+2012,Macomb,United States,Saint Clair,United States,2
+2012,Macomb,United States,Shanghai,China,2
+2012,Macomb,United States,Shenzhen,China,1
+2012,Macomb,United States,Washington,United States,1
+2012,Macomb,United States,Washtenaw,United States,2
+2012,Macomb,United States,Wayne,United States,2
+2012,Madgaon,India,Mumbai,India,1
+2012,Madikeri,India,Mavelikara,India,1
+2012,Madikeri,India,Schenectady,United States,4
+2012,Madison,United States,Orange,United States,2
+2012,Madison,United States,Porto Alegre,Brazil,3
+2012,Madison,United States,Raipur,India,1
+2012,Madison,United States,Salt Lake,United States,1
+2012,Madison,United States,San Francisco,United States,2
+2012,Madison,United States,Santa Clara,United States,4
+2012,Madison,United States,Travis,United States,1
+2012,Madison,United States,Wake,United States,1
+2012,Madrid,Spain,Móstoles,Spain,3
+2012,Madrid,Spain,Rockland,United States,7
+2012,Madurai,India,Nagercoil,India,4
+2012,Madurai,India,Parramatta,Australia,4
+2012,Madurai,India,Saint Louis,United States,4
+2012,Madurai,India,Sydney,Australia,4
+2012,Madurai,India,Trivandrum,India,4
+2012,Madurai,India,Turaiyur,India,1
+2012,Madurai,India,Vinukonda,India,4
+2012,Madurai,India,Washington,United States,3
+2012,Maharashtra,India,Mumbai,India,1
+2012,Maharashtra,India,Thane,India,1
+2012,Mairiporã,Brazil,Se,Brazil,4
+2012,Malsch,Germany,Mumbai,India,1
+2012,Malsch,Germany,Offenbach am Main,Germany,2
+2012,Malsch,Germany,Patna,India,1
+2012,Malsch,Germany,Rauenberg,Germany,2
+2012,Malsch,Germany,Se,Brazil,4
+2012,Malsch,Germany,Waghäusel,Germany,3
+2012,Mambalam Gundy,India,Mylapore Tiruvallikk,India,1
+2012,Mambalam Gundy,India,Perundurai,India,1
+2012,Mangalore,India,Maricopa,United States,1
+2012,Mangalore,India,Mumbai,India,1
+2012,Mangalore,India,Siddipet,India,1
+2012,Mangalore,India,Vizianagaram,India,1
+2012,Mannheim,Germany,Neustadt a.d. Waldnaab,Germany,1
+2012,Mannheim,Germany,Nußloch,Germany,1
+2012,Mannheim,Germany,San Mateo,United States,1
+2012,Mannheim,Germany,Schwetzingen,Germany,1
+2012,Mannheim,Germany,Speyer,Germany,1
+2012,Mannheim,Germany,St. Leon-Rot,Germany,1
+2012,Mannheim,Germany,Walldorf,Germany,1
+2012,Mannheim,Germany,Wiesloch,Germany,1
+2012,Mannheim,Germany,Wörth am Rhein,Germany,1
+2012,Maricopa,United States,Markham,Canada,2
+2012,Maricopa,United States,Monmouth,United States,4
+2012,Maricopa,United States,Morris,United States,4
+2012,Maricopa,United States,Mumbai,India,1
+2012,Maricopa,United States,New York,United States,2
+2012,Maricopa,United States,Ramsey,United States,2
+2012,Maricopa,United States,Richmond,United States,4
+2012,Maricopa,United States,Shanghai,China,2
+2012,Maricopa,United States,Washington,United States,1
+2012,Marin,United States,Mumbai,India,1
+2012,Marin,United States,San Diego,United States,1
+2012,Marin,United States,San Francisco,United States,1
+2012,Marin,United States,San Mateo,United States,1
+2012,Marin,United States,Sonoma,United States,1
+2012,Markdorf,Germany,Stetten,Germany,2
+2012,Markdorf,Germany,Stetten am kalten Markt,Germany,2
+2012,Markham,Canada,Richmond Hill,Canada,4
+2012,Markham,Canada,Wellington North,Canada,1
+2012,Matriz,Brazil,Montgomery,United States,1
+2012,Matriz,Brazil,New York,United States,1
+2012,Matriz,Brazil,Palm Beach,United States,1
+2012,Matriz,Brazil,Portao,Brazil,4
+2012,Matriz,Brazil,Quinta,Brazil,1
+2012,Matriz,Brazil,Santa Felicidade,Brazil,2
+2012,Matriz,Brazil,Tel Aviv,Israel,1
+2012,Matriz,Brazil,Travis,United States,1
+2012,Matriz,Brazil,Westchester,United States,1
+2012,Mauer,Germany,Reichartshausen,Germany,1
+2012,Mauer,Germany,Sinsheim,Germany,1
+2012,Mauer,Germany,Wiesloch,Germany,1
+2012,Mavelikara,India,Schenectady,United States,4
+2012,Mechelen,Belgium,Oakland,United States,1
+2012,Mechelen,Belgium,Santa Clara,United States,1
+2012,Mechelen,Belgium,Shanghai,China,1
+2012,Mechelen,Belgium,Travis,United States,1
+2012,Mecklenburg,United States,Mercer,United States,1
+2012,Mecklenburg,United States,Middlesex,United States,1
+2012,Mecklenburg,United States,Monmouth,United States,1
+2012,Mecklenburg,United States,New Castle,United States,50
+2012,Mecklenburg,United States,Northampton,United States,1
+2012,Mecklenburg,United States,Pune,India,35
+2012,Mecklenburg,United States,San Mateo,United States,55
+2012,Mecklenburg,United States,Santa Clara,United States,2
+2012,Mecklenburg,United States,Suzhou,China,4
+2012,Mecklenburg,United States,Thane,India,1
+2012,Mecklenburg,United States,Union,United States,10
+2012,Mecklenburg,United States,Vinukonda,India,14
+2012,Medchal,India,Mundargi,India,2
+2012,Medchal,India,Mysore,India,2
+2012,Medinipur,India,Montgomery,United States,3
+2012,Medvedevskiy rayon,Russia,Moscow City,Russia,13
+2012,Medvedevskiy rayon,Russia,Sacramento,United States,3
+2012,Medway,United Kingdom,Pune,India,3
+2012,Meerut,India,Santa Clara,United States,6
+2012,Meerut,India,Vadodara,India,1
+2012,Melbourne,Australia,Montpellier,France,2
+2012,Melbourne,Australia,Orange,United States,3
+2012,Melbourne,Australia,Pune,India,5
+2012,Merced,United States,Shanghai,China,1
+2012,Mercer,United States,Middlesex,United States,1
+2012,Mercer,United States,Monmouth,United States,1
+2012,Mercer,United States,Northampton,United States,1
+2012,Mercer,United States,Santa Clara,United States,6
+2012,Mercer,United States,Shanghai,China,1
+2012,Mercer,United States,Stanislaus,United States,2
+2012,Mercer,United States,Thane,India,1
+2012,Mercer,United States,Tultitlán,Mexico,2
+2012,Mercer,United States,Ures,Mexico,1
+2012,Merrimack,United States,Middlesex,United States,2
+2012,Merrimack,United States,Pune,India,3
+2012,Meylan,France,Monterrey,Mexico,1
+2012,Miami-Dade,United States,Pune,India,1
+2012,Miami-Dade,United States,San Francisco,United States,1
+2012,Miami-Dade,United States,San Mateo,United States,1
+2012,Miami-Dade,United States,Santa Clara,United States,2
+2012,Miami-Dade,United States,Shanghai,China,1
+2012,Miami-Dade,United States,Sonoma,United States,1
+2012,Miami-Dade,United States,Vancouver,Canada,1
+2012,Mid Suffolk,United Kingdom,Winchester,United Kingdom,1
+2012,Middlesex,United States,Monmouth,United States,8
+2012,Middlesex,United States,Mumbai,India,2
+2012,Middlesex,United States,New York,United States,1
+2012,Middlesex,United States,Norfolk,United States,3
+2012,Middlesex,United States,Northampton,United States,1
+2012,Middlesex,United States,Palm Beach,United States,1
+2012,Middlesex,United States,Ranchi,India,1
+2012,Middlesex,United States,Richmond,United States,2
+2012,Middlesex,United States,Rockingham,United States,1
+2012,Middlesex,United States,Sacramento,United States,1
+2012,Middlesex,United States,Saint-Contest,France,1
+2012,Middlesex,United States,San Francisco,United States,5
+2012,Middlesex,United States,San Mateo,United States,1
+2012,Middlesex,United States,Santa Clara,United States,15
+2012,Middlesex,United States,Shanghai,China,32
+2012,Middlesex,United States,Sikandarabad,India,1
+2012,Middlesex,United States,Sonoma,United States,3
+2012,Middlesex,United States,Suffolk,United States,1
+2012,Middlesex,United States,Sydney,Australia,1
+2012,Middlesex,United States,Tel Aviv,Israel,1
+2012,Middlesex,United States,Thane,India,1
+2012,Middlesex,United States,Travis,United States,6
+2012,Middlesex,United States,Trichur,India,2
+2012,Middlesex,United States,Tulsa,United States,4
+2012,Middlesex,United States,Wake,United States,2
+2012,Middlesex,United States,Washington,United States,1
+2012,Middlesex,United States,Wien,Austria,1
+2012,Middlesex,United States,Worcester,United States,19
+2012,Middlesex,United States,Xinghua,China,1
+2012,Milano,Italy,Travacò Siccomario,Italy,1
+2012,Milwaukee,United States,Pune,India,3
+2012,Milwaukee,United States,Shanghai,China,1
+2012,Mirialguda,India,Tadepallegudem,India,1
+2012,Mississauga,Canada,Porto Alegre,Brazil,1
+2012,Mississauga,Canada,Qingdao,China,1
+2012,Mississauga,Canada,Richmond Hill,Canada,1
+2012,Mississauga,Canada,Santa Clara,United States,1
+2012,Mississauga,Canada,Toronto,Canada,3
+2012,Mississauga,Canada,Wellington North,Canada,1
+2012,Mobile,United States,Shanghai,China,1
+2012,Moema,Brazil,Vila Mariana,Brazil,2
+2012,Moga,India,Montgomery,United States,14
+2012,Moga,India,Somerset,United States,1
+2012,Monmouth,United States,Morris,United States,4
+2012,Monmouth,United States,New Castle,United States,2
+2012,Monmouth,United States,New York,United States,2
+2012,Monmouth,United States,Northampton,United States,1
+2012,Monmouth,United States,Richmond,United States,4
+2012,Monmouth,United States,Rockland,United States,2
+2012,Monmouth,United States,Santa Clara,United States,2
+2012,Monmouth,United States,Thane,India,1
+2012,Monmouth,United States,Tiruvannamalai,India,2
+2012,Monmouth,United States,Worcester,United States,8
+2012,Monmouth,United States,Zürich,Switzerland,1
+2012,Monroe,United States,Mumbai,India,1
+2012,Monroe,United States,Mundargi,India,2
+2012,Monroe,United States,Northampton,United States,4
+2012,Monroe,United States,Olmsted,United States,7
+2012,Monroe,United States,Pima,United States,2
+2012,Monroe,United States,Plymouth,United States,3
+2012,Monroe,United States,Puducherry,India,3
+2012,Monroe,United States,Pune,India,10
+2012,Monroe,United States,San Bernardino,United States,1
+2012,Monroe,United States,Santa Clara,United States,1
+2012,Monroe,United States,Shanghai,China,6
+2012,Monroe,United States,Shenzhen,China,3
+2012,Monroe,United States,Stratford-on-Avon,United Kingdom,1
+2012,Monroe,United States,Susner,India,2
+2012,Monroe,United States,Udagamandalam,India,1
+2012,Monroe,United States,Vinukonda,India,2
+2012,Monroe,United States,Westchester,United States,2
+2012,Monterrey,Mexico,Saltillo,Mexico,2
+2012,Montgomery,United States,New York,United States,1
+2012,Montgomery,United States,Saidapet,India,2
+2012,Montgomery,United States,San Mateo,United States,1
+2012,Montgomery,United States,Somerset,United States,4
+2012,Montgomery,United States,Travis,United States,1
+2012,Montgomery,United States,Westchester,United States,1
+2012,Montpellier,France,Orange,United States,2
+2012,Montpellier,France,Pune,India,2
+2012,Montrouge,France,Pinal,United States,1
+2012,Montrouge,France,Rotterdam,Netherlands,1
+2012,Montrouge,France,Shanghai,China,1
+2012,Moqhaka,South Africa,Tlokwe City Council,South Africa,1
+2012,Morris,United States,New York,United States,2
+2012,Morris,United States,Pune,India,1
+2012,Morris,United States,Richmond,United States,4
+2012,Morris,United States,Wake,United States,1
+2012,Moscow City,Russia,Sacramento,United States,13
+2012,Multnomah,United States,Placer,United States,1
+2012,Multnomah,United States,San Diego,United States,1
+2012,Multnomah,United States,San Mateo,United States,3
+2012,Multnomah,United States,Santa Clara,United States,18
+2012,Multnomah,United States,Shanghai,China,13
+2012,Multnomah,United States,Shenzhen,China,1
+2012,Multnomah,United States,Travis,United States,1
+2012,Multnomah,United States,Washington,United States,26
+2012,Multnomah,United States,Zapopan,Mexico,1
+2012,Mumbai,India,Nagpur,India,1
+2012,Mumbai,India,Namakkal,India,3
+2012,Mumbai,India,Patna,India,1
+2012,Mumbai,India,Paud,India,2
+2012,Mumbai,India,Pinellas,United States,3
+2012,Mumbai,India,Pune,India,10
+2012,Mumbai,India,Rockingham,United States,1
+2012,Mumbai,India,Saint Louis,United States,2
+2012,Mumbai,India,San Diego,United States,1
+2012,Mumbai,India,San Francisco,United States,1
+2012,Mumbai,India,San Mateo,United States,2
+2012,Mumbai,India,Santa Clara,United States,6
+2012,Mumbai,India,Shanghai,China,1
+2012,Mumbai,India,Somerset,United States,3
+2012,Mumbai,India,Southampton,United Kingdom,1
+2012,Mumbai,India,Stratford-on-Avon,United Kingdom,1
+2012,Mumbai,India,Thane,India,6
+2012,Mumbai,India,Travis,United States,1
+2012,Mumbai,India,Trivandrum,India,1
+2012,Mumbai,India,Vizianagaram,India,1
+2012,Mumbai,India,Waghäusel,Germany,1
+2012,Mumbai,India,Wake,United States,4
+2012,Mumbai,India,Washoe,United States,3
+2012,Mumbai,India,Westchester,United States,1
+2012,Mundargi,India,San Francisco,United States,1
+2012,Mundargi,India,Saratoga,United States,1
+2012,Mundargi,India,Schenectady,United States,1
+2012,Mundargi,India,Spartanburg,United States,1
+2012,Mundargi,India,Vinukonda,India,1
+2012,Munger,India,Pune,India,3
+2012,Munger,India,Rajahmundry,India,1
+2012,Municipiul Bucuresti,Romania,Utah,United States,1
+2012,Mylapore Tiruvallikk,India,Perambur Purasavakam,India,1
+2012,Mysore,India,Pune,India,2
+2012,Mysore,India,San Francisco,United States,1
+2012,Mysore,India,Somerset,United States,1
+2012,Mysore,India,Travis,United States,1
+2012,Mysore,India,Trivandrum,India,1
+2012,Móstoles,Spain,Rockland,United States,1
+2012,München,Germany,Pune,India,1
+2012,München,Germany,Santa Clara,United States,2
+2012,Nadiad,India,Pune,India,1
+2012,Nagercoil,India,Nashik,India,1
+2012,Nagercoil,India,Parramatta,Australia,1
+2012,Nagercoil,India,Saint Louis,United States,1
+2012,Nagercoil,India,Sydney,Australia,1
+2012,Nagercoil,India,Trivandrum,India,1
+2012,Nagercoil,India,Vinukonda,India,1
+2012,Nagpur,India,Westchester,United States,1
+2012,Namur,Belgium,Oslo,Norway,2
+2012,Namur,Belgium,Travis,United States,1
+2012,Nanchang,China,Ningbo,China,2
+2012,Nanchang,China,Santa Clara,United States,2
+2012,Nanchang,China,Shenzhen,China,1
+2012,Nanjing,China,San Francisco,United States,1
+2012,Nanjing,China,Santa Clara,United States,9
+2012,Nanjing,China,Shenzhen,China,22
+2012,Nanjing,China,Suffolk,United States,2
+2012,Nanjing,China,Wuhan,China,5
+2012,Nanjing,China,Zibo,China,1
+2012,Nashik,India,Pune,India,3
+2012,Nashik,India,Thane,India,1
+2012,Nassau,United States,Rpa 3,Brazil,2
+2012,Nassau,United States,Suffolk,United States,4
+2012,Nassau,United States,Wake,United States,1
+2012,Nassau,United States,Williams,United States,1
+2012,Nassau,United States,Wuhan,China,4
+2012,Natrona,United States,Pierce,United States,1
+2012,Natrona,United States,Shanghai,China,3
+2012,Neckargemünd,Germany,Walldorf,Germany,1
+2012,Neckargemünd,Germany,Weinheim,Germany,1
+2012,Neckargemünd,Germany,Wiesloch,Germany,2
+2012,Neckargemünd,Germany,Östringen,Germany,1
+2012,Neuhausen am Rheinfall,Switzerland,Westchester,United States,5
+2012,Neuhausen am Rheinfall,Switzerland,Zürich,Switzerland,1
+2012,Neustadt a.d. Waldnaab,Germany,Schwetzingen,Germany,1
+2012,Neustadt a.d. Waldnaab,Germany,Speyer,Germany,1
+2012,Neustadt a.d. Waldnaab,Germany,St. Leon-Rot,Germany,1
+2012,Neustadt a.d. Waldnaab,Germany,Walldorf,Germany,1
+2012,Neustadt a.d. Waldnaab,Germany,Wiesloch,Germany,1
+2012,New Castle,United States,Pune,India,6
+2012,New Castle,United States,San Mateo,United States,9
+2012,New Castle,United States,Santa Clara,United States,1
+2012,New Castle,United States,Union,United States,2
+2012,New Castle,United States,Vinukonda,India,2
+2012,New Castle,United States,Worcester,United States,1
+2012,New Haven,United States,Santa Fe,United States,1
+2012,New Haven,United States,Se,Brazil,2
+2012,New London,United States,Orange,United States,1
+2012,New London,United States,Pune,India,1
+2012,New London,United States,Travis,United States,1
+2012,New London,United States,Williamson,United States,3
+2012,New York,United States,Pinellas,United States,4
+2012,New York,United States,Porto Alegre,Brazil,2
+2012,New York,United States,Putnam,United States,1
+2012,New York,United States,Queens,United States,1
+2012,New York,United States,Richmond,United States,2
+2012,New York,United States,San Diego,United States,4
+2012,New York,United States,San Francisco,United States,3
+2012,New York,United States,Santa Clara,United States,11
+2012,New York,United States,Shanghai,China,9
+2012,New York,United States,Travis,United States,1
+2012,New York,United States,Westchester,United States,11
+2012,New York,United States,Zürich,Switzerland,1
+2012,Newmarket,Canada,Shanghai,China,1
+2012,Newport,United States,Suffolk,United States,1
+2012,Newport,United States,Teller,United States,1
+2012,Ningbo,China,Shanghai,China,4
+2012,Ningde,China,Wuhan,China,1
+2012,Ningde,China,Xiamen,China,2
+2012,Ninghe,China,Suzhou,China,8
+2012,Niterói,Brazil,San Mateo,United States,1
+2012,Niterói,Brazil,Santa Clara,United States,1
+2012,Niterói,Brazil,Segunda R.A,Brazil,1
+2012,Niterói,Brazil,Sexta R.A,Brazil,1
+2012,Nkonkobe,South Africa,Oakland,United States,8
+2012,Nkonkobe,South Africa,Plymouth,United States,1
+2012,Nkonkobe,South Africa,Santa Clara,United States,1
+2012,Nkonkobe,South Africa,Tecumseh,Canada,2
+2012,Nkonkobe,South Africa,Washtenaw,United States,1
+2012,Nkonkobe,South Africa,Wayne,United States,3
+2012,Nkonkobe,South Africa,Whatcom,United States,2
+2012,Norfolk,United States,Pfaffenhofen a.d. Glonn,Germany,1
+2012,Norfolk,United States,Shanghai,China,24
+2012,North Ayrshire,United Kingdom,West Lothian,United Kingdom,1
+2012,Northampton,United States,Olmsted,United States,2
+2012,Northampton,United States,Pune,India,1
+2012,Northampton,United States,Shanghai,China,2
+2012,Northampton,United States,Susner,India,1
+2012,Northampton,United States,Thane,India,1
+2012,Notre-Dame-de-Mésage,France,Saint-Martin-d'Uriage,France,1
+2012,Novo Hamburgo,Brazil,Porto Alegre,Brazil,8
+2012,Novo Hamburgo,Brazil,Santa Clara,United States,2
+2012,Nozay,France,Palaiseau,France,1
+2012,Nußloch,Germany,San Mateo,United States,4
+2012,Nußloch,Germany,Wörth am Rhein,Germany,3
+2012,Nye,United States,Porto Alegre,Brazil,3
+2012,Nye,United States,San Diego,United States,1
+2012,Nye,United States,Santa Clara,United States,1
+2012,Oakland,United States,Plymouth,United States,1
+2012,Oakland,United States,Saint Clair,United States,1
+2012,Oakland,United States,Santa Clara,United States,1
+2012,Oakland,United States,Saratoga,United States,2
+2012,Oakland,United States,Shanghai,China,1
+2012,Oakland,United States,Travis,United States,1
+2012,Oakland,United States,Washtenaw,United States,2
+2012,Oakland,United States,Wayne,United States,6
+2012,Oakland,United States,Whatcom,United States,2
+2012,Offenbach am Main,Germany,Rauenberg,Germany,1
+2012,Offenbach am Main,Germany,Se,Brazil,2
+2012,Offenbach am Main,Germany,Waghäusel,Germany,1
+2012,Ogle,United States,Ongole,India,1
+2012,Oldham,United Kingdom,Xi'an,China,2
+2012,Olmsted,United States,Pune,India,1
+2012,Olmsted,United States,Shenzhen,China,1
+2012,Olmsted,United States,Susner,India,1
+2012,Orange,United States,Porto Alegre,Brazil,2
+2012,Orange,United States,Pune,India,13
+2012,Orange,United States,Salt Lake,United States,1
+2012,Orange,United States,San Diego,United States,2
+2012,Orange,United States,Santa Clara,United States,14
+2012,Orange,United States,Shanghai,China,11
+2012,Orange,United States,Stark,United States,1
+2012,Orange,United States,Suffolk,United States,1
+2012,Orange,United States,Sydney,Australia,1
+2012,Orange,United States,Trivandrum,India,1
+2012,Orange,United States,Tumkur,India,1
+2012,Orange,United States,Vinukonda,India,1
+2012,Orange,United States,Wake,United States,1
+2012,Orange,United States,Westchester,United States,1
+2012,Osasco,Brazil,Polk,United States,2
+2012,Osasco,Brazil,Se,Brazil,2
+2012,Oslo,Norway,Travis,United States,1
+2012,Ottawa,Canada,Santa Clara,United States,2
+2012,Ouachita,United States,Shanghai,China,4
+2012,Ouachita,United States,Suffolk,United States,4
+2012,Ouachita,United States,Worcester,United States,4
+2012,Oxford,United Kingdom,Santa Clara,United States,3
+2012,Oxford,United Kingdom,Shenzhen,China,1
+2012,Oxford,United Kingdom,Thane,India,2
+2012,Oxford,United Kingdom,Tlaltizapán,Mexico,3
+2012,Ozaukee,United States,Union,United States,1
+2012,Ozaukee,United States,Worcester,United States,1
+2012,Palayankottai,India,San Francisco,United States,3
+2012,Palayankottai,India,Sivaganga,India,2
+2012,Palayankottai,India,Tiruvadanai,India,2
+2012,Palayankottai,India,Uttamapalaiyam,India,2
+2012,Palm Beach,United States,Portao,Brazil,1
+2012,Palm Beach,United States,Pune,India,1
+2012,Palm Beach,United States,Sacramento,United States,1
+2012,Palm Beach,United States,Sonoma,United States,1
+2012,Palm Beach,United States,Tel Aviv,Israel,1
+2012,Palm Beach,United States,Travis,United States,1
+2012,Palm Beach,United States,Washington,United States,1
+2012,Parramatta,Australia,Saint Louis,United States,1
+2012,Parramatta,Australia,Sydney,Australia,1
+2012,Parramatta,Australia,Trivandrum,India,1
+2012,Parramatta,Australia,Vinukonda,India,1
+2012,Pasco,United States,Turaiyur,India,6
+2012,Pasco,United States,Vinukonda,India,3
+2012,Passaic,United States,Putnam,United States,2
+2012,Passaic,United States,Thalwil,Switzerland,3
+2012,Passaic,United States,Westchester,United States,2
+2012,Passaic,United States,Zürich,Switzerland,3
+2012,Patiala,India,Sikandarabad,India,2
+2012,Patna,India,Rampur,India,1
+2012,Patna,India,Varanasi,India,1
+2012,Patna,India,Waghäusel,Germany,1
+2012,Paud,India,Pima,United States,3
+2012,Paud,India,Pune,India,5
+2012,Paud,India,Rueil-Malmaison,France,1
+2012,Peach,United States,Thalwil,Switzerland,1
+2012,Peach,United States,Volketswil,Switzerland,1
+2012,Pfäffikon,Switzerland,San Francisco,United States,6
+2012,Pfäffikon,Switzerland,San Mateo,United States,2
+2012,Pfäffikon,Switzerland,Santa Clara,United States,14
+2012,Pfäffikon,Switzerland,Zürich,Switzerland,1
+2012,Phelps,United States,Suffolk,United States,1
+2012,Piacenza,Italy,Shenzhen,China,1
+2012,Pierce,United States,Santa Clara,United States,1
+2012,Pierce,United States,Shanghai,China,4
+2012,Pima,United States,Pune,India,38
+2012,Pima,United States,San Diego,United States,3
+2012,Pima,United States,San Luis Obispo,United States,1
+2012,Pima,United States,Santa Clara,United States,6
+2012,Pima,United States,Shanghai,China,24
+2012,Pima,United States,Toronto,Canada,1
+2012,Pima,United States,Travis,United States,3
+2012,Pima,United States,Westchester,United States,4
+2012,Pima,United States,Xinghua,China,1
+2012,Pima,United States,Zapopan,Mexico,1
+2012,Pinal,United States,Rotterdam,Netherlands,1
+2012,Pinal,United States,Shanghai,China,1
+2012,Pinellas,United States,Somerset,United States,1
+2012,Placer,United States,Santa Clara,United States,2
+2012,Plymouth,United States,Ramsey,United States,3
+2012,Plymouth,United States,Vinukonda,India,3
+2012,Plymouth,United States,Whatcom,United States,2
+2012,Polk,United States,Se,Brazil,1
+2012,Portao,Brazil,Santa Felicidade,Brazil,1
+2012,Porto Alegre,Brazil,Salt Lake,United States,1
+2012,Porto Alegre,Brazil,San Francisco,United States,2
+2012,Porto Alegre,Brazil,Santa Clara,United States,19
+2012,Porto Alegre,Brazil,Travis,United States,1
+2012,Porto Alegre,Brazil,Wake,United States,1
+2012,Porto Alegre,Brazil,Westchester,United States,8
+2012,Puducherry,India,San Bernardino,United States,1
+2012,Punalur,India,Tioga,United States,1
+2012,Punalur,India,Washington,United States,1
+2012,Pune,India,Rajahmundry,India,3
+2012,Pune,India,Ratnagiri,India,2
+2012,Pune,India,Rueil-Malmaison,France,1
+2012,Pune,India,Salt Lake,United States,1
+2012,Pune,India,San Diego,United States,3
+2012,Pune,India,San Francisco,United States,17
+2012,Pune,India,San Mateo,United States,37
+2012,Pune,India,Sangli,India,1
+2012,Pune,India,Santa Clara,United States,40
+2012,Pune,India,Shanghai,China,6
+2012,Pune,India,Shrigonda,India,2
+2012,Pune,India,Thane,India,3
+2012,Pune,India,Travis,United States,4
+2012,Pune,India,Union,United States,2
+2012,Pune,India,Utah,United States,1
+2012,Pune,India,Vijayawada,India,4
+2012,Pune,India,Wake,United States,29
+2012,Pune,India,Westchester,United States,5
+2012,Pune,India,Yolo,United States,8
+2012,Putnam,United States,Thalwil,Switzerland,2
+2012,Putnam,United States,Zürich,Switzerland,2
+2012,Pyeongtaek,South Korea,Seongnam,South Korea,1
+2012,Pyeongtaek,South Korea,Shanghai,China,2
+2012,Pyeongtaek,South Korea,Suncheon,South Korea,1
+2012,Pyeongtaek,South Korea,Suwon,South Korea,1
+2012,Qingdao,China,Richmond Hill,Canada,1
+2012,Qingdao,China,Shanghai,China,4
+2012,Qingdao,China,Shenzhen,China,63
+2012,Qingdao,China,Tianjin,China,18
+2012,Qingdao,China,Toronto,Canada,3
+2012,Qingdao,China,Wellington North,Canada,1
+2012,Qingjiang,China,Shanghai,China,1
+2012,Qitaihe,China,Shanghai,China,5
+2012,Queens,United States,San Francisco,United States,1
+2012,Queens,United States,San Mateo,United States,1
+2012,Queens,United States,Santa Clara,United States,2
+2012,Queens,United States,Wujiang,China,1
+2012,Queens,United States,Xinghua,China,1
+2012,Ramachandrapuram,India,Santa Clara,United States,1
+2012,Rampur,India,Varanasi,India,1
+2012,Ramsey,United States,Shanghai,China,3
+2012,Ranchi,India,Richmond,United States,1
+2012,Ranchi,India,San Mateo,United States,2
+2012,Ranchi,India,Warszawa,Poland,2
+2012,Ratnagiri,India,Vijayawada,India,1
+2012,Rauenberg,Germany,Se,Brazil,2
+2012,Rauenberg,Germany,Waghäusel,Germany,1
+2012,Reichartshausen,Germany,Sinsheim,Germany,1
+2012,Reichartshausen,Germany,Wiesloch,Germany,1
+2012,Renhuai,China,Shenzhen,China,1
+2012,Ribeirao Preto,Brazil,Summit,United States,1
+2012,Richmond,United States,Santa Clara,United States,1
+2012,Richmond,United States,Travis,United States,1
+2012,Richmond,United States,Yichun,China,1
+2012,Richmond Hill,Canada,Shanghai,China,1
+2012,Richmond Hill,Canada,Toronto,Canada,4
+2012,Richmond Hill,Canada,Wellington North,Canada,1
+2012,Roanoke City,United States,Spartanburg,United States,1
+2012,Rockingham,United States,Santa Clara,United States,3
+2012,Rockland,United States,Shenzhen,China,3
+2012,Rockland,United States,Tiruvannamalai,India,1
+2012,Roorkee,India,Srinagar,India,3
+2012,Rotterdam,Netherlands,Shanghai,China,1
+2012,Rpa 3,Brazil,Suffolk,United States,2
+2012,Rugao,China,Xiamen,China,1
+2012,Sacramento,United States,Sonoma,United States,1
+2012,Sacramento,United States,Tel Aviv,Israel,1
+2012,Sacramento,United States,Washington,United States,1
+2012,Saharanpur,India,Thane,India,1
+2012,Saidapet,India,Sollentuna,Sweden,1
+2012,Saidapet,India,Stockholm,Sweden,2
+2012,Saidapet,India,Upplands-Väsby,Sweden,1
+2012,Saint Louis,United States,Sydney,Australia,1
+2012,Saint Louis,United States,Trivandrum,India,1
+2012,Saint Louis,United States,Vinukonda,India,1
+2012,Saint Louis,United States,Washington,United States,1
+2012,Saint-Contest,France,Santa Clara,United States,1
+2012,Saint-Contest,France,Travis,United States,1
+2012,Saint-Théoffrey,France,Sikandarabad,India,1
+2012,Sainte-Julie,Canada,Santa Clara,United States,1
+2012,Salt Lake,United States,Santa Clara,United States,7
+2012,Salt Lake,United States,Shanghai,China,1
+2012,Salt Lake,United States,Shenzhen,China,1
+2012,Salt Lake,United States,Utah,United States,1
+2012,Salt Lake,United States,Yokohama,Japan,1
+2012,San Diego,United States,Santa Clara,United States,9
+2012,San Diego,United States,Shanghai,China,13
+2012,San Diego,United States,Shenzhen,China,10
+2012,San Diego,United States,Sikandarabad,India,1
+2012,San Diego,United States,Suffolk,United States,3
+2012,San Diego,United States,Suzhou,China,1
+2012,San Diego,United States,Travis,United States,1
+2012,San Diego,United States,Xinghua,China,6
+2012,San Francisco,United States,San Mateo,United States,37
+2012,San Francisco,United States,Sangli,India,1
+2012,San Francisco,United States,Santa Clara,United States,108
+2012,San Francisco,United States,Shanghai,China,28
+2012,San Francisco,United States,Shenzhen,China,2
+2012,San Francisco,United States,Siskiyou,United States,1
+2012,San Francisco,United States,Sonoma,United States,2
+2012,San Francisco,United States,South Gloucestershire,United Kingdom,1
+2012,San Francisco,United States,Tokyo,Japan,1
+2012,San Francisco,United States,Travis,United States,23
+2012,San Francisco,United States,Vinukonda,India,1
+2012,San Francisco,United States,Williamson,United States,9
+2012,San Francisco,United States,Wuhan,China,1
+2012,San Francisco,United States,Yolo,United States,5
+2012,San Francisco,United States,Zürich,Switzerland,3
+2012,San Joaquin,United States,Santa Clara,United States,3
+2012,San Luis Obispo,United States,Shanghai,China,1
+2012,San Luis Obispo,United States,Toronto,Canada,1
+2012,San Luis Obispo,United States,Xinghua,China,1
+2012,San Mateo,United States,Santa Clara,United States,92
+2012,San Mateo,United States,Segunda R.A,Brazil,1
+2012,San Mateo,United States,Sexta R.A,Brazil,1
+2012,San Mateo,United States,Shanghai,China,16
+2012,San Mateo,United States,Shenzhen,China,4
+2012,San Mateo,United States,Somerset,United States,1
+2012,San Mateo,United States,Tel Aviv,Israel,1
+2012,San Mateo,United States,Travis,United States,8
+2012,San Mateo,United States,Union,United States,2
+2012,San Mateo,United States,Vijayawada,India,1
+2012,San Mateo,United States,Vinukonda,India,3
+2012,San Mateo,United States,Warszawa,Poland,2
+2012,San Mateo,United States,Westmeath,Ireland,1
+2012,San Mateo,United States,Williamson,United States,3
+2012,San Mateo,United States,Wuhan,China,1
+2012,San Mateo,United States,Wörth am Rhein,Germany,3
+2012,San Mateo,United States,Xinghua,China,1
+2012,San Mateo,United States,Yolo,United States,5
+2012,San Mateo,United States,Zürich,Switzerland,1
+2012,Sangli,India,Siskiyou,United States,1
+2012,Sankari,India,Washington,United States,1
+2012,Santa Clara,United States,Santa Cruz,United States,2
+2012,Santa Clara,United States,Se,Brazil,4
+2012,Santa Clara,United States,Segunda R.A,Brazil,1
+2012,Santa Clara,United States,Sexta R.A,Brazil,1
+2012,Santa Clara,United States,Shanghai,China,112
+2012,Santa Clara,United States,Shenzhen,China,37
+2012,Santa Clara,United States,Sikandarabad,India,7
+2012,Santa Clara,United States,Sonoma,United States,1
+2012,Santa Clara,United States,South Gloucestershire,United Kingdom,2
+2012,Santa Clara,United States,Stanislaus,United States,7
+2012,Santa Clara,United States,Strathfield,Australia,1
+2012,Santa Clara,United States,Suffolk,United States,1
+2012,Santa Clara,United States,Suwon,South Korea,1
+2012,Santa Clara,United States,Suzhou,China,7
+2012,Santa Clara,United States,Sydney,Australia,1
+2012,Santa Clara,United States,Teton,United States,2
+2012,Santa Clara,United States,Toronto,Canada,1
+2012,Santa Clara,United States,Travis,United States,15
+2012,Santa Clara,United States,Trivandrum,India,1
+2012,Santa Clara,United States,Tultitlán,Mexico,7
+2012,Santa Clara,United States,Udagamandalam,India,1
+2012,Santa Clara,United States,Ures,Mexico,2
+2012,Santa Clara,United States,Vijayawada,India,2
+2012,Santa Clara,United States,Vinukonda,India,1
+2012,Santa Clara,United States,Vriddhachalam,India,1
+2012,Santa Clara,United States,Wake,United States,5
+2012,Santa Clara,United States,Washington,United States,10
+2012,Santa Clara,United States,Waukesha,United States,1
+2012,Santa Clara,United States,Wenzhou,China,1
+2012,Santa Clara,United States,Westchester,United States,3
+2012,Santa Clara,United States,Westmeath,Ireland,1
+2012,Santa Clara,United States,Williamson,United States,3
+2012,Santa Clara,United States,Worcester,United States,1
+2012,Santa Clara,United States,Wuhan,China,2
+2012,Santa Clara,United States,Xinghua,China,8
+2012,Santa Clara,United States,Yokohama,Japan,7
+2012,Santa Clara,United States,Zengcheng,China,4
+2012,Santa Clara,United States,Zürich,Switzerland,7
+2012,Santa Cruz,United States,Westchester,United States,1
+2012,Santa Fe,United States,Se,Brazil,2
+2012,Sanya,China,Shenzhen,China,2
+2012,Saratoga,United States,Schenectady,United States,12
+2012,Saratoga,United States,Spartanburg,United States,1
+2012,Schenectady,United States,Spartanburg,United States,1
+2012,Schwetzingen,Germany,Speyer,Germany,1
+2012,Schwetzingen,Germany,St. Leon-Rot,Germany,1
+2012,Schwetzingen,Germany,Walldorf,Germany,1
+2012,Schwetzingen,Germany,Wiesloch,Germany,1
+2012,Se,Brazil,Sumaré,Brazil,1
+2012,Se,Brazil,Suwon,South Korea,4
+2012,Se,Brazil,Travis,United States,1
+2012,Se,Brazil,Valinhos,Brazil,3
+2012,Se,Brazil,Vila Mariana,Brazil,1
+2012,Se,Brazil,Waghäusel,Germany,2
+2012,Se,Brazil,Waukesha,United States,4
+2012,Se,Brazil,Westchester,United States,4
+2012,Se,Brazil,Yokohama,Japan,4
+2012,Segunda R.A,Brazil,Sexta R.A,Brazil,1
+2012,Seongnam,South Korea,Shanghai,China,1
+2012,Seongnam,South Korea,Suncheon,South Korea,1
+2012,Seoul,South Korea,Shanghai,China,6
+2012,Seoul,South Korea,Suwon,South Korea,2
+2012,Seoul,South Korea,Ulsan,China,3
+2012,Seoul,South Korea,Yangpyeong,South Korea,5
+2012,Shanghai,China,Shenyang Shì,China,1
+2012,Shanghai,China,Shenzhen,China,95
+2012,Shanghai,China,Snohomish,United States,9
+2012,Shanghai,China,Sollentuna,Sweden,1
+2012,Shanghai,China,Sonoma,United States,2
+2012,Shanghai,China,Southampton,United Kingdom,1
+2012,Shanghai,China,Speyer,Germany,9
+2012,Shanghai,China,Suffolk,United States,4
+2012,Shanghai,China,Suncheon,South Korea,1
+2012,Shanghai,China,Suwon,South Korea,3
+2012,Shanghai,China,Suzhou,China,5
+2012,Shanghai,China,Sydney,Australia,3
+2012,Shanghai,China,Taicang,China,5
+2012,Shanghai,China,Tel Aviv,Israel,1
+2012,Shanghai,China,Tianjin,China,4
+2012,Shanghai,China,Tokyo,Japan,15
+2012,Shanghai,China,Toronto,Canada,2
+2012,Shanghai,China,Travis,United States,30
+2012,Shanghai,China,Tulsa,United States,4
+2012,Shanghai,China,Ubstadt-Weiher,Germany,2
+2012,Shanghai,China,Ulsan,China,7
+2012,Shanghai,China,Wake,United States,8
+2012,Shanghai,China,Washington,United States,20
+2012,Shanghai,China,Weingarten,Germany,3
+2012,Shanghai,China,Wien,Austria,2
+2012,Shanghai,China,Williamson,United States,5
+2012,Shanghai,China,Worcester,United States,18
+2012,Shanghai,China,Wuhan,China,21
+2012,Shanghai,China,Wujiang,China,6
+2012,Shanghai,China,Xi'an,China,2
+2012,Shanghai,China,Xinghua,China,1
+2012,Shanghai,China,Yokohama,Japan,11
+2012,Shanghai,China,York,United States,3
+2012,Shanming,China,Xiamen,China,1
+2012,Shenyang Shì,China,Shenzhen,China,1
+2012,Shenyang Shì,China,Wuxi,China,1
+2012,Shenyang Shì,China,Zhoushan,China,1
+2012,Shenzhen,China,Suzhou,China,9
+2012,Shenzhen,China,Tianjin,China,63
+2012,Shenzhen,China,Wake,United States,5
+2012,Shenzhen,China,Washington,United States,4
+2012,Shenzhen,China,Weifang,China,2
+2012,Shenzhen,China,Weihai,China,3
+2012,Shenzhen,China,Westmeath,Ireland,3
+2012,Shenzhen,China,Wuhan,China,11
+2012,Shenzhen,China,Xi'an,China,12
+2012,Shenzhen,China,Xiamen,China,10
+2012,Shenzhen,China,Yan'an,China,1
+2012,Shenzhen,China,Yinchuan,China,1
+2012,Shenzhen,China,Yokohama,Japan,1
+2012,Shenzhen,China,Zengcheng,China,1
+2012,Shenzhen,China,Zhuhai,China,6
+2012,Shenzhen,China,Zibo,China,1
+2012,Sikandarabad,India,Travis,United States,3
+2012,Sikar,India,Windsor and Maidenhead,United Kingdom,1
+2012,Sinsheim,Germany,Waghäusel,Germany,2
+2012,Sinsheim,Germany,Walldorf,Germany,1
+2012,Sinsheim,Germany,Wiesloch,Germany,2
+2012,Sirsi,India,Turaiyur,India,1
+2012,Sivaganga,India,Tiruvadanai,India,1
+2012,Sivaganga,India,Uttamapalaiyam,India,1
+2012,Sollentuna,Sweden,Stockholm,Sweden,3
+2012,Sollentuna,Sweden,Upplands-Väsby,Sweden,1
+2012,Somerset,United States,Vinukonda,India,1
+2012,Sonoma,United States,Tel Aviv,Israel,1
+2012,Sonoma,United States,Washington,United States,1
+2012,South Cambridgeshire,United Kingdom,South Kesteven,United Kingdom,2
+2012,South Cambridgeshire,United Kingdom,Stockholm,Sweden,2
+2012,South Lanarkshire,United Kingdom,Travis,United States,1
+2012,Southampton,United Kingdom,Travis,United States,1
+2012,Southampton,United Kingdom,Wake,United States,1
+2012,Speyer,Germany,St. Leon-Rot,Germany,1
+2012,Speyer,Germany,Ubstadt-Weiher,Germany,2
+2012,Speyer,Germany,Walldorf,Germany,1
+2012,Speyer,Germany,Weingarten,Germany,1
+2012,Speyer,Germany,Wiesloch,Germany,1
+2012,St. Leon-Rot,Germany,Walldorf,Germany,1
+2012,St. Leon-Rot,Germany,Wiesloch,Germany,1
+2012,Stanislaus,United States,Tulsa,United States,1
+2012,Stanislaus,United States,Tultitlán,Mexico,3
+2012,Stanislaus,United States,Ures,Mexico,2
+2012,Stearns,United States,Waukesha,United States,1
+2012,Stetten,Germany,Stetten am kalten Markt,Germany,1
+2012,Stockholm,Sweden,Upplands-Väsby,Sweden,2
+2012,Suffolk,United States,Teller,United States,1
+2012,Suffolk,United States,Worcester,United States,5
+2012,Suffolk,United States,Xinghua,China,1
+2012,Suwon,South Korea,Waukesha,United States,1
+2012,Suzhou,China,Xinghua,China,3
+2012,Sydney,Australia,Trivandrum,India,2
+2012,Sydney,Australia,Vinukonda,India,1
+2012,São Carlos,Brazil,São José dos Campos,Brazil,10
+2012,Tai An,China,Tokyo,Japan,1
+2012,Talcher,India,Vinukonda,India,2
+2012,Tel Aviv,Israel,Washington,United States,6
+2012,Tellicherry,India,Vinukonda,India,1
+2012,Thalwil,Switzerland,Volketswil,Switzerland,1
+2012,Thalwil,Switzerland,Westchester,United States,2
+2012,Thalwil,Switzerland,Zürich,Switzerland,3
+2012,Tioga,United States,Washington,United States,2
+2012,Tiruvadanai,India,Uttamapalaiyam,India,1
+2012,Tlajomulco de Zúñiga,Mexico,Zapopan,Mexico,1
+2012,Tokyo,Japan,Yokohama,Japan,2
+2012,Tokyo,Japan,Zengcheng,China,9
+2012,Toronto,Canada,Wellington North,Canada,3
+2012,Toronto,Canada,Westchester,United States,2
+2012,Toronto,Canada,Xinghua,China,1
+2012,Tournefeuille,France,Travis,United States,1
+2012,Travis,United States,Turaiyur,India,2
+2012,Travis,United States,Wake,United States,1
+2012,Travis,United States,Westchester,United States,2
+2012,Travis,United States,Williamson,United States,35
+2012,Travis,United States,Worcester,United States,2
+2012,Trivandrum,India,Vinukonda,India,1
+2012,Tulsa,United States,Ures,Mexico,1
+2012,Tultitlán,Mexico,Ures,Mexico,1
+2012,Turaiyur,India,Vinukonda,India,3
+2012,Turaiyur,India,Washington,United States,2
+2012,Turaiyur,India,Westchester,United States,3
+2012,Turaiyur,India,Williamson,United States,1
+2012,Union,United States,Worcester,United States,1
+2012,Vinukonda,India,Westchester,United States,1
+2012,Vinukonda,India,Xinghua,China,2
+2012,Vinukonda,India,Yolo,United States,1
+2012,Waghäusel,Germany,Walldorf,Germany,2
+2012,Waghäusel,Germany,Wiesloch,Germany,2
+2012,Wake,United States,Washoe,United States,1
+2012,Wake,United States,Westchester,United States,3
+2012,Wake,United States,Williams,United States,1
+2012,Walldorf,Germany,Weinheim,Germany,1
+2012,Walldorf,Germany,Wiesloch,Germany,4
+2012,Walldorf,Germany,Östringen,Germany,1
+2012,Washington,United States,Zapopan,Mexico,1
+2012,Washtenaw,United States,Wayne,United States,1
+2012,Weinheim,Germany,Wiesloch,Germany,2
+2012,Weinheim,Germany,Östringen,Germany,1
+2012,Westchester,United States,Williamson,United States,3
+2012,Westchester,United States,Xinmin,China,2
+2012,Westchester,United States,Zürich,Switzerland,4
+2012,Wiesloch,Germany,Östringen,Germany,2
+2012,Wuhan,China,Xiamen,China,2
+2012,Wujiang,China,Xinghua,China,1
+2012,Wuxi,China,Zhoushan,China,1

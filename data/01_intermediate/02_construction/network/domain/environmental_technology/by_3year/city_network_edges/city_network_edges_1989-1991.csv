@@ -1,0 +1,67 @@
+city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight,period
+Ahmadabad,IN,India,Honolulu,US,United States,1,1989-1991
+Amherstburg,CA,Canada,Maidstone,CA,Canada,1,1989-1991
+Amherstburg,CA,Canada,Nkonkobe,ZA,South Africa,1,1989-1991
+Ankara,TR,Turkey,Chelan,US,United States,1,1989-1991
+Apodaca,MX,Mexico,Monterrey,MX,Mexico,6,1989-1991
+Apodaca,MX,Mexico,San Pedro Garza García,MX,Mexico,2,1989-1991
+Atizapán de Zaragoza,MX,Mexico,Dallas,US,United States,1,1989-1991
+Atizapán de Zaragoza,MX,Mexico,Distrito Federal,MX,Mexico,1,1989-1991
+Atizapán de Zaragoza,MX,Mexico,Tepotzotlán,MX,Mexico,1,1989-1991
+Bhiwandi,IN,India,Bombay,IN,India,1,1989-1991
+Bhiwandi,IN,India,Mumbai,IN,India,2,1989-1991
+Bombay,IN,India,Mumbai,IN,India,2,1989-1991
+Brussel,BE,Belgium,Destelbergen,BE,Belgium,2,1989-1991
+Brussel,BE,Belgium,Gent,BE,Belgium,4,1989-1991
+Brussel,BE,Belgium,Iguala de la Independencia,MX,Mexico,2,1989-1991
+Brussel,BE,Belgium,Zemst,BE,Belgium,2,1989-1991
+Chengalpattu,IN,India,Karlsruhe,DE,Germany,1,1989-1991
+Chengalpattu,IN,India,Stutensee,DE,Germany,1,1989-1991
+City of Johannesburg,ZA,South Africa,City of Tshwane,ZA,South Africa,1,1989-1991
+City of Johannesburg,ZA,South Africa,Fairfax,US,United States,1,1989-1991
+City of Johannesburg,ZA,South Africa,Middlesex,US,United States,2,1989-1991
+Dallas,US,United States,Distrito Federal,MX,Mexico,1,1989-1991
+Dallas,US,United States,Tepotzotlán,MX,Mexico,1,1989-1991
+Delhi,IN,India,Essex,US,United States,1,1989-1991
+Delhi,IN,India,Hanau,DE,Germany,2,1989-1991
+Delhi,IN,India,Summit,US,United States,1,1989-1991
+Destelbergen,BE,Belgium,Gent,BE,Belgium,2,1989-1991
+Destelbergen,BE,Belgium,Iguala de la Independencia,MX,Mexico,1,1989-1991
+Destelbergen,BE,Belgium,Zemst,BE,Belgium,1,1989-1991
+Distrito Federal,MX,Mexico,Tepotzotlán,MX,Mexico,1,1989-1991
+Essex,US,United States,Summit,US,United States,1,1989-1991
+Fairfax,US,United States,Middlesex,US,United States,2,1989-1991
+Gent,BE,Belgium,Iguala de la Independencia,MX,Mexico,2,1989-1991
+Gent,BE,Belgium,Zemst,BE,Belgium,2,1989-1991
+Hangzhou,CN,China,Shanghai,CN,China,1,1989-1991
+Howard,US,United States,Prince George's,US,United States,4,1989-1991
+Howard,US,United States,Shanghai,CN,China,8,1989-1991
+Hudiksvall,SE,Sweden,Mandeni,ZA,South Africa,2,1989-1991
+Huixquilucan,MX,Mexico,Jefferson,US,United States,1,1989-1991
+Huixquilucan,MX,Mexico,Kawasaki,JP,Japan,1,1989-1991
+Huixquilucan,MX,Mexico,Yokohama,JP,Japan,2,1989-1991
+Iguala de la Independencia,MX,Mexico,Zemst,BE,Belgium,1,1989-1991
+Ilha do Governador,BR,Brazil,Jagarepagua,BR,Brazil,1,1989-1991
+Ilha do Governador,BR,Brazil,Lagoa,BR,Brazil,1,1989-1991
+Jagarepagua,BR,Brazil,Lagoa,BR,Brazil,1,1989-1991
+Jefferson,US,United States,Kawasaki,JP,Japan,1,1989-1991
+Jefferson,US,United States,Yokohama,JP,Japan,2,1989-1991
+Karlsruhe,DE,Germany,Stutensee,DE,Germany,1,1989-1991
+Kawasaki,JP,Japan,Yokohama,JP,Japan,2,1989-1991
+Königstein,DE,Germany,Mumbai,IN,India,4,1989-1991
+Los Angeles,US,United States,San Pedro Garza García,MX,Mexico,4,1989-1991
+Magny-les-Hameaux,FR,France,Saint-Martin-d'Uriage,FR,France,2,1989-1991
+Magny-les-Hameaux,FR,France,São Carlos,BR,Brazil,1,1989-1991
+Maidstone,CA,Canada,Nkonkobe,ZA,South Africa,1,1989-1991
+Midland,US,United States,Santiago,CL,Chile,1,1989-1991
+Monterrey,MX,Mexico,San Pedro Garza García,MX,Mexico,6,1989-1991
+New Haven,US,United States,Santo Amaro,BR,Brazil,3,1989-1991
+New Haven,US,United States,Se,BR,Brazil,3,1989-1991
+Orange,US,United States,Pima,US,United States,2,1989-1991
+Orange,US,United States,Zapopan,MX,Mexico,1,1989-1991
+Pima,US,United States,Zapopan,MX,Mexico,2,1989-1991
+Prince George's,US,United States,Shanghai,CN,China,8,1989-1991
+Saint-Martin-d'Uriage,FR,France,São Carlos,BR,Brazil,4,1989-1991
+San Diego,US,United States,Tijuana,MX,Mexico,2,1989-1991
+San Pedro Garza García,MX,Mexico,Worcester,US,United States,2,1989-1991
+Santa Clara,US,United States,Santiago,CL,Chile,1,1989-1991

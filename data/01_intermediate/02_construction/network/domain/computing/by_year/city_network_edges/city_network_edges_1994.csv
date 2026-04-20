@@ -1,0 +1,56 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1994,Alameda,US,United States,Contra Costa,US,United States,5
+1994,Alameda,US,United States,Distrito Federal,MX,Mexico,5
+1994,Alameda,US,United States,Marin,US,United States,5
+1994,Alameda,US,United States,Montgomery,US,United States,5
+1994,Alameda,US,United States,Santa Clara,US,United States,5
+1994,Bangalore,IN,India,Collin,US,United States,2
+1994,Bangalore,IN,India,Dallas,US,United States,3
+1994,Bangalore,IN,India,Fort Bend,US,United States,2
+1994,Bangalore,IN,India,Harris,US,United States,1
+1994,Beijing,CN,China,Gao'an,CN,China,1
+1994,Campinas,BR,Brazil,Centro,BR,Brazil,1
+1994,Campinas,BR,Brazil,Dallas,US,United States,1
+1994,Campinas,BR,Brazil,Indaiatuba,BR,Brazil,5
+1994,Campinas,BR,Brazil,Nice,FR,France,3
+1994,Campinas,BR,Brazil,Saint-Jeannet,FR,France,3
+1994,Campinas,BR,Brazil,Salto,BR,Brazil,4
+1994,Campinas,BR,Brazil,São Caetano do Sul,BR,Brazil,3
+1994,Campinas,BR,Brazil,Wake,US,United States,8
+1994,Campinas,BR,Brazil,Westchester,US,United States,3
+1994,Centro,BR,Brazil,Wake,US,United States,4
+1994,Collin,US,United States,Dallas,US,United States,1
+1994,Contra Costa,US,United States,Distrito Federal,MX,Mexico,1
+1994,Contra Costa,US,United States,Marin,US,United States,1
+1994,Contra Costa,US,United States,Montgomery,US,United States,1
+1994,Contra Costa,US,United States,Santa Clara,US,United States,1
+1994,Dallas,US,United States,Wake,US,United States,4
+1994,Delhi,IN,India,Oktibbeha,US,United States,2
+1994,Distrito Federal,MX,Mexico,Marin,US,United States,1
+1994,Distrito Federal,MX,Mexico,Montgomery,US,United States,1
+1994,Distrito Federal,MX,Mexico,Santa Clara,US,United States,1
+1994,Fort Bend,US,United States,Harris,US,United States,2
+1994,Guadalajara,MX,Mexico,Middlesex,US,United States,1
+1994,Harris,US,United States,Mumbai,IN,India,2
+1994,Harris,US,United States,Nye,US,United States,3
+1994,Harris,US,United States,San Andrés Cholula,MX,Mexico,1
+1994,Hartford,US,United States,Pune,IN,India,2
+1994,Indaiatuba,BR,Brazil,Salto,BR,Brazil,1
+1994,Kullu,IN,India,San Diego,US,United States,2
+1994,Marin,US,United States,Montgomery,US,United States,1
+1994,Marin,US,United States,Santa Clara,US,United States,1
+1994,Montgomery,US,United States,Santa Clara,US,United States,1
+1994,Mumbai,IN,India,Nye,US,United States,1
+1994,Nice,FR,France,Saint-Jeannet,FR,France,1
+1994,Nice,FR,France,São Caetano do Sul,BR,Brazil,1
+1994,Nice,FR,France,Westchester,US,United States,1
+1994,Nye,US,United States,San Andrés Cholula,MX,Mexico,1
+1994,Pune,IN,India,Santa Clara,US,United States,4
+1994,Pune,IN,India,Santa Cruz,US,United States,1
+1994,Querétaro,MX,Mexico,Regina,CA,Canada,1
+1994,Rongshui Miao,CN,China,Wangen im Allgäu,DE,Germany,1
+1994,Saint-Jeannet,FR,France,São Caetano do Sul,BR,Brazil,1
+1994,Saint-Jeannet,FR,France,Westchester,US,United States,1
+1994,Santa Clara,US,United States,Santa Cruz,US,United States,4
+1994,Santa Clara,US,United States,Xi'an,CN,China,2
+1994,São Caetano do Sul,BR,Brazil,Westchester,US,United States,1

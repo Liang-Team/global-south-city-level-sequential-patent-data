@@ -1,0 +1,3356 @@
+year,city_1,country_1,city_2,country_2,weight
+2014,'s-Hertogenbosch,Netherlands,Bangalore,India,1
+2014,'s-Hertogenbosch,Netherlands,Druten,Netherlands,1
+2014,'s-Hertogenbosch,Netherlands,Eindhoven,Netherlands,1
+2014,'s-Hertogenbosch,Netherlands,Hyderabad,India,1
+2014,'s-Hertogenbosch,Netherlands,Mayuram,India,1
+2014,'s-Hertogenbosch,Netherlands,Shanghai,China,1
+2014,Aachen,Germany,Alipur,India,2
+2014,Ada,United States,Bangalore,India,5
+2014,Adoni,India,Alameda,United States,2
+2014,Adoni,India,Bangalore,India,1
+2014,Adoni,India,Santa Clara,United States,1
+2014,Adoni,India,Travis,United States,1
+2014,Agra,India,Antibes,France,1
+2014,Agra,India,Bahadurgarh,India,1
+2014,Agra,India,Bangalore,India,2
+2014,Agra,India,Bareilly,India,2
+2014,Agra,India,Chandigarh,India,1
+2014,Agra,India,Dadri,India,4
+2014,Agra,India,Delhi,India,9
+2014,Agra,India,Gurgaon,India,1
+2014,Agra,India,San Francisco,United States,1
+2014,Agra,India,Santa Clara,United States,3
+2014,Agra,India,Valbonne,France,1
+2014,Agra,India,Villeneuve-Loubet,France,1
+2014,Ahmadabad,India,Columbia,United States,1
+2014,Ahmadabad,India,Cuyahoga,United States,3
+2014,Ahmadabad,India,Delaware,United States,1
+2014,Ahmadabad,India,Dholka,India,2
+2014,Ahmadabad,India,Hudson,United States,3
+2014,Ahmadabad,India,Hyderabad,India,1
+2014,Ahmadabad,India,Junagadh,India,1
+2014,Ahmadabad,India,Kawasaki,Japan,1
+2014,Ahmadabad,India,Lake,United States,1
+2014,Ahmadabad,India,Ontario,United States,1
+2014,Ahmadabad,India,Orange,United States,6
+2014,Ahmadabad,India,Pune,India,2
+2014,Ahmadabad,India,Rajkot,India,1
+2014,Ahmadabad,India,Santa Clara,United States,4
+2014,Ahmadabad,India,Summit,United States,1
+2014,Ahmadnagar,India,Glen Eira,Australia,1
+2014,Ahmadnagar,India,Orange,United States,1
+2014,Ahmadnagar,India,Pune,India,1
+2014,Ahmadnagar,India,Vijayawada,India,1
+2014,Akbarpur,India,Bangalore,India,1
+2014,Akbarpur,India,Indore,India,2
+2014,Akbarpur,India,Jaipur,India,2
+2014,Akbarpur,India,Karnal,India,2
+2014,Akbarpur,India,Rajapalaiyam,India,1
+2014,Akbarpur,India,Wake,United States,1
+2014,Alachua,United States,Bangalore,India,2
+2014,Alachua,United States,Guangzhou,China,1
+2014,Alachua,United States,Martin,United States,1
+2014,Alachua,United States,Nassau,United States,1
+2014,Alachua,United States,New York,United States,1
+2014,Alachua,United States,Saint Lucie,United States,1
+2014,Alameda,United States,Alipur,India,5
+2014,Alameda,United States,Bangalore,India,61
+2014,Alameda,United States,Beijing,China,20
+2014,Alameda,United States,Burlington,United States,1
+2014,Alameda,United States,Clark,United States,1
+2014,Alameda,United States,Cochin,India,5
+2014,Alameda,United States,"Cochrane, Unorganized, North Part",Canada,1
+2014,Alameda,United States,Coimbatore,India,3
+2014,Alameda,United States,Contra Costa,United States,5
+2014,Alameda,United States,Cook,United States,1
+2014,Alameda,United States,Dadri,India,1
+2014,Alameda,United States,DeKalb,United States,1
+2014,Alameda,United States,Delhi,India,4
+2014,Alameda,United States,District of Columbia,United States,1
+2014,Alameda,United States,Fort Tondiarpet,India,6
+2014,Alameda,United States,Franklin,United States,2
+2014,Alameda,United States,Ghaziabad,India,1
+2014,Alameda,United States,Glen Eira,Australia,1
+2014,Alameda,United States,Guadalajara,Mexico,2
+2014,Alameda,United States,Guangzhou,China,1
+2014,Alameda,United States,Gurgaon,India,2
+2014,Alameda,United States,Hangzhou,China,4
+2014,Alameda,United States,Hyderabad,India,9
+2014,Alameda,United States,Issy-les-Moulineaux,France,1
+2014,Alameda,United States,Istanbul,Turkey,2
+2014,Alameda,United States,Jaipur,India,1
+2014,Alameda,United States,Jinan,China,5
+2014,Alameda,United States,Kauai,United States,3
+2014,Alameda,United States,Kharar,India,1
+2014,Alameda,United States,King,United States,8
+2014,Alameda,United States,Kings,United States,2
+2014,Alameda,United States,Kurnool,India,1
+2014,Alameda,United States,Kuzhittura,India,1
+2014,Alameda,United States,Lake,United States,1
+2014,Alameda,United States,Lanzhou,China,1
+2014,Alameda,United States,London,United Kingdom,3
+2014,Alameda,United States,Marin,United States,1
+2014,Alameda,United States,Middlesex,United States,2
+2014,Alameda,United States,Monroe,United States,1
+2014,Alameda,United States,Mumbai,India,2
+2014,Alameda,United States,Mysore,India,1
+2014,Alameda,United States,Mérida,Mexico,1
+2014,Alameda,United States,Nanjing,China,1
+2014,Alameda,United States,New York,United States,12
+2014,Alameda,United States,Oakland,United States,3
+2014,Alameda,United States,Orange,United States,3
+2014,Alameda,United States,Pierce,United States,1
+2014,Alameda,United States,Prince George,United States,2
+2014,Alameda,United States,Pruszków,Poland,1
+2014,Alameda,United States,Puducherry,India,3
+2014,Alameda,United States,Pune,India,5
+2014,Alameda,United States,Raipur,India,1
+2014,Alameda,United States,Rice,United States,1
+2014,Alameda,United States,San Diego,United States,1
+2014,Alameda,United States,San Francisco,United States,19
+2014,Alameda,United States,San Mateo,United States,24
+2014,Alameda,United States,Santa Clara,United States,137
+2014,Alameda,United States,Santa Cruz,United States,1
+2014,Alameda,United States,Shanghai,China,49
+2014,Alameda,United States,Shenzhen,China,6
+2014,Alameda,United States,Sikandarabad,India,2
+2014,Alameda,United States,Southampton,United Kingdom,1
+2014,Alameda,United States,Suriapet,India,1
+2014,Alameda,United States,Sydney,Australia,1
+2014,Alameda,United States,Tel Aviv,Israel,1
+2014,Alameda,United States,Tippecanoe,United States,1
+2014,Alameda,United States,Tirur,India,1
+2014,Alameda,United States,Travis,United States,3
+2014,Alameda,United States,Trivandrum,India,2
+2014,Alameda,United States,Turaiyur,India,1
+2014,Alameda,United States,Vaughan,Canada,2
+2014,Alameda,United States,Vinukonda,India,3
+2014,Alameda,United States,Wake,United States,3
+2014,Alameda,United States,Woerden,Netherlands,1
+2014,Alameda,United States,Wuhan,China,2
+2014,Alameda,United States,Zapopan,Mexico,2
+2014,Alameda,United States,Zengcheng,China,1
+2014,Albany,United States,Bangalore,India,6
+2014,Albany,United States,Beijing,China,1
+2014,Albany,United States,Garching b. München,Germany,2
+2014,Albany,United States,Harris,United States,1
+2014,Albany,United States,King,United States,2
+2014,Albany,United States,Monterrey,Mexico,1
+2014,Albany,United States,Schenectady,United States,2
+2014,Aligarh,India,Baba Bakala,India,1
+2014,Aligarh,India,Bangalore,India,1
+2014,Aligarh,India,Delhi,India,2
+2014,Aligarh,India,Faridabad,India,1
+2014,Aligarh,India,Ghaziabad,India,1
+2014,Aligarh,India,Jaipur,India,1
+2014,Aligarh,India,Saint Albans,United Kingdom,1
+2014,Aligarh,India,Sonipat,India,1
+2014,Alipur,India,Allegheny,United States,2
+2014,Alipur,India,Altdorf b. Nürnberg,Germany,1
+2014,Alipur,India,Bangalore,India,30
+2014,Alipur,India,Barakpur,India,1
+2014,Alipur,India,Barasat,India,1
+2014,Alipur,India,Benton,United States,2
+2014,Alipur,India,Bokaro Steel City,India,1
+2014,Alipur,India,Boulder,United States,2
+2014,Alipur,India,Böblingen,Germany,2
+2014,Alipur,India,Centro,Brazil,4
+2014,Alipur,India,Chatham,United States,2
+2014,Alipur,India,Chittenden,United States,1
+2014,Alipur,India,Chunchura,India,6
+2014,Alipur,India,Columbia,United States,1
+2014,Alipur,India,Contra Costa,United States,2
+2014,Alipur,India,Davidson,United States,1
+2014,Alipur,India,Delhi,India,6
+2014,Alipur,India,Dharapuram,India,1
+2014,Alipur,India,Durham,United States,1
+2014,Alipur,India,Dutchess,United States,4
+2014,Alipur,India,Duval,United States,11
+2014,Alipur,India,Essex,United States,2
+2014,Alipur,India,Faridabad,India,1
+2014,Alipur,India,Fatehabad,India,1
+2014,Alipur,India,Fort Tondiarpet,India,13
+2014,Alipur,India,Frankfurt am Main,Germany,1
+2014,Alipur,India,Ghaziabad,India,1
+2014,Alipur,India,Granville,United States,3
+2014,Alipur,India,Guntur,India,6
+2014,Alipur,India,Gurgaon,India,2
+2014,Alipur,India,Gwalior,India,2
+2014,Alipur,India,Haora,India,1
+2014,Alipur,India,Honolulu,United States,6
+2014,Alipur,India,Hyderabad,India,2
+2014,Alipur,India,Jaipur,India,1
+2014,Alipur,India,Karnal,India,1
+2014,Alipur,India,Kolkata,India,1
+2014,Alipur,India,Kota,India,2
+2014,Alipur,India,KwaDukuza,South Africa,1
+2014,Alipur,India,Los Angeles,United States,17
+2014,Alipur,India,Maricopa,United States,1
+2014,Alipur,India,Markham,Canada,1
+2014,Alipur,India,Matosinhos,Portugal,1
+2014,Alipur,India,Middlesex,United States,1
+2014,Alipur,India,Monmouth,United States,1
+2014,Alipur,India,Monterey,United States,1
+2014,Alipur,India,Montgomery,United States,8
+2014,Alipur,India,Morris,United States,1
+2014,Alipur,India,Namakkal,India,1
+2014,Alipur,India,New York,United States,1
+2014,Alipur,India,Norfolk,United States,2
+2014,Alipur,India,Oakland,United States,2
+2014,Alipur,India,Polur,India,1
+2014,Alipur,India,Pune,India,3
+2014,Alipur,India,Renfrewshire,United Kingdom,2
+2014,Alipur,India,Richmond,United States,1
+2014,Alipur,India,San Bernardino,United States,1
+2014,Alipur,India,San Mateo,United States,3
+2014,Alipur,India,Santa Clara,United States,29
+2014,Alipur,India,Santa Cruz,United States,1
+2014,Alipur,India,Shrirampur,India,4
+2014,Alipur,India,Tiruppur,India,1
+2014,Alipur,India,Travis,United States,12
+2014,Alipur,India,Tübingen,Germany,2
+2014,Alipur,India,Varanasi,India,1
+2014,Alipur,India,Wake,United States,40
+2014,Alipur,India,Westchester,United States,9
+2014,Alipur,India,Williams,United States,1
+2014,Alipur,India,Williamson,United States,14
+2014,Allahabad,India,Bangalore,India,1
+2014,Allahabad,India,Hennepin,United States,3
+2014,Allahabad,India,London,United Kingdom,1
+2014,Allegheny,United States,Beijing,China,5
+2014,Allegheny,United States,Briec,France,1
+2014,Allegheny,United States,Burlington,United States,1
+2014,Allegheny,United States,Butler,United States,1
+2014,Allegheny,United States,Camden,United States,1
+2014,Allegheny,United States,Delaware,United States,1
+2014,Allegheny,United States,Gloucester,United States,1
+2014,Allegheny,United States,Goioxim,Brazil,4
+2014,Allegheny,United States,Habersham,United States,1
+2014,Allegheny,United States,Haora,India,1
+2014,Allegheny,United States,KwaDukuza,South Africa,1
+2014,Allegheny,United States,Montgomery,United States,4
+2014,Allegheny,United States,Oakland,United States,1
+2014,Allegheny,United States,Ottobrunn,Germany,1
+2014,Allegheny,United States,Pune,India,1
+2014,Allegheny,United States,Santa Clara,United States,1
+2014,Allegheny,United States,Shanghai,China,5
+2014,Allegheny,United States,Suzhou,China,1
+2014,Allegheny,United States,Washington,United States,1
+2014,Allegheny,United States,Woking,United Kingdom,1
+2014,Altdorf b. Nürnberg,Germany,Bangalore,India,1
+2014,Altdorf b. Nürnberg,Germany,Böblingen,Germany,1
+2014,Altdorf b. Nürnberg,Germany,Travis,United States,1
+2014,Alwar,India,Kozhikode,India,1
+2014,Alwar,India,Vayalipad,India,1
+2014,Ambala,India,Hisar,India,1
+2014,Ambala,India,Jhansi,India,1
+2014,Ambala,India,Kharar,India,1
+2014,Ambala,India,Patiala,India,1
+2014,Ambala,India,Santa Clara,United States,1
+2014,Amethi,India,Delhi,India,2
+2014,Amethi,India,Kanpur,India,1
+2014,Amethi,India,Santa Clara,United States,5
+2014,Amethi,India,Tiruppur,India,1
+2014,Amravati,India,Bangalore,India,1
+2014,Amroha,India,Dadri,India,1
+2014,Amroha,India,Neukirch,Germany,1
+2014,Amroha,India,Taufkirchen,Germany,1
+2014,Anantapur,India,Fife,United Kingdom,2
+2014,Anantapur,India,Hyderabad,India,3
+2014,Anantapur,India,Vinukonda,India,1
+2014,Anekal,India,Bangalore,India,2
+2014,Ankara,Turkey,Hamburg,Germany,1
+2014,Ankara,Turkey,Karlsfeld,Germany,1
+2014,Ankara,Turkey,Kocaeli Merkezi,Turkey,16
+2014,Ankara,Turkey,London,United Kingdom,2
+2014,Ankara,Turkey,Monroe,United States,1
+2014,Ankara,Turkey,Montgomery,United States,1
+2014,Ankara,Turkey,Poing,Germany,1
+2014,Ankara,Turkey,Springe,Germany,1
+2014,Anoka,United States,Bangalore,India,1
+2014,Anoka,United States,Bikaner,India,1
+2014,Anoka,United States,City of Johannesburg,South Africa,1
+2014,Anoka,United States,Dakota,United States,1
+2014,Anoka,United States,Dallas,United States,1
+2014,Anoka,United States,Ellis,United States,1
+2014,Anoka,United States,Hennepin,United States,1
+2014,Anoka,United States,Plymouth,United States,1
+2014,Anoka,United States,Ramsey,United States,2
+2014,Anshan,China,Shenzhen,China,1
+2014,Antalya,Turkey,San Mateo,United States,2
+2014,Antalya,Turkey,Santa Clara,United States,2
+2014,Antibes,France,Chandigarh,India,1
+2014,Antibes,France,Delhi,India,1
+2014,Antibes,France,Valbonne,France,1
+2014,Antibes,France,Villeneuve-Loubet,France,1
+2014,Antonio Bezerra,Brazil,Centro,Brazil,2
+2014,Antonio Bezerra,Brazil,Sorocaba,Brazil,1
+2014,Antonio Bezerra,Brazil,Wake,United States,1
+2014,Anyang,South Korea,Bangalore,India,38
+2014,Anyang,South Korea,Seoul,South Korea,8
+2014,Anyang,South Korea,Suwon,South Korea,28
+2014,Apodaca,Mexico,Guadalupe,Mexico,4
+2014,Apodaca,Mexico,Monterrey,Mexico,4
+2014,Arapahoe,United States,Bangalore,India,4
+2014,Arapahoe,United States,Berks,United States,1
+2014,Arapahoe,United States,Boulder,United States,2
+2014,Arapahoe,United States,Chester,United States,5
+2014,Arapahoe,United States,Dadri,India,3
+2014,Arapahoe,United States,Delaware,United States,1
+2014,Arapahoe,United States,Denver,United States,2
+2014,Arapahoe,United States,Dupage,United States,1
+2014,Arapahoe,United States,Hyderabad,India,1
+2014,Arapahoe,United States,Kent,United States,1
+2014,Arapahoe,United States,Mambalam Gundy,India,2
+2014,Arapahoe,United States,Mercer,United States,1
+2014,Arapahoe,United States,Montgomery,United States,1
+2014,Arapahoe,United States,Multnomah,United States,1
+2014,Arapahoe,United States,New Castle,United States,1
+2014,Arapahoe,United States,Pune,India,2
+2014,Arapahoe,United States,Saint Louis,United States,1
+2014,Arapahoe,United States,Santa Clara,United States,1
+2014,Arapahoe,United States,Shanghai,China,1
+2014,Araraquara,Brazil,Campinas,Brazil,9
+2014,Araraquara,Brazil,Limeira,Brazil,3
+2014,Araraquara,Brazil,Santa Bárbara d'Oeste,Brazil,6
+2014,Archuleta,United States,Collin,United States,1
+2014,Archuleta,United States,Franklin,United States,1
+2014,Archuleta,United States,Fulton,United States,1
+2014,Archuleta,United States,Hyderabad,India,11
+2014,Archuleta,United States,Mecklenburg,United States,1
+2014,Archuleta,United States,Morris,United States,1
+2014,Archuleta,United States,Saint Louis,United States,1
+2014,Archuleta,United States,San Bernardino,United States,1
+2014,Archuleta,United States,Sussex,United States,1
+2014,Areal,Brazil,Cruzeiro,Brazil,1
+2014,Arlington,United States,Bangalore,India,3
+2014,Arlington,United States,Beijing,China,1
+2014,Arlington,United States,Dane,United States,1
+2014,Arlington,United States,Middlesex,United States,4
+2014,Arlington,United States,Mumbai,India,2
+2014,Arlington,United States,Norfolk,United States,2
+2014,Arlington,United States,Orange,United States,1
+2014,Arlington,United States,San Diego,United States,1
+2014,Arlington,United States,Santa Clara,United States,1
+2014,Arlington,United States,Vinukonda,India,1
+2014,Asansol,India,Bangalore,India,3
+2014,Asansol,India,Gulbarga,India,1
+2014,Asansol,India,Kanpur,India,1
+2014,Asansol,India,Sepulveda Blvd,India,1
+2014,Ashland,United States,Shanghai,China,1
+2014,Ashoknagar,India,Ghaziabad,India,1
+2014,Auraiya,India,Bangalore,India,1
+2014,Auraiya,India,Kannami,Japan,1
+2014,Ba,China,Guangzhou,China,1
+2014,Ba,China,Jiangmen,China,2
+2014,Baba Bakala,India,Bangalore,India,1
+2014,Baba Bakala,India,Dadri,India,4
+2014,Baba Bakala,India,Gurgaon,India,1
+2014,Baba Bakala,India,Sonipat,India,1
+2014,Bad Schönborn,Germany,Biblis,Germany,1
+2014,Bad Schönborn,Germany,Fort Tondiarpet,India,1
+2014,Bad Schönborn,Germany,Heidelberg,Germany,1
+2014,Bad Schönborn,Germany,Karlsruhe,Germany,1
+2014,Bad Schönborn,Germany,Neckargemünd,Germany,1
+2014,Bad Schönborn,Germany,Shanghai,China,3
+2014,Badami,India,Bangalore,India,3
+2014,Badami,India,Sagar,India,1
+2014,Bageshwar,India,West Bengal,India,1
+2014,Bahadurgarh,India,Bareilly,India,1
+2014,Bahadurgarh,India,Delhi,India,5
+2014,Bahadurgarh,India,Lucknow,India,1
+2014,Bahadurgarh,India,San Francisco,United States,1
+2014,Bahadurgarh,India,Santa Clara,United States,3
+2014,Bahraich,India,Delhi,India,1
+2014,Bahraich,India,Mumbai,India,1
+2014,Balneário Camboriú,Brazil,Bela Cruz,Brazil,1
+2014,Balneário Camboriú,Brazil,Santa Maria,Brazil,3
+2014,Baltimore,United States,Bangalore,India,4
+2014,Baltimore,United States,Schenectady,United States,1
+2014,Bangalore,India,Barakpur,India,3
+2014,Bangalore,India,Barasat,India,4
+2014,Bangalore,India,Beijing,China,11
+2014,Bangalore,India,Benton,United States,1
+2014,Bangalore,India,Bergen op Zoom,Netherlands,6
+2014,Bangalore,India,Berks,United States,1
+2014,Bangalore,India,Bhimunipatnam,India,2
+2014,Bangalore,India,Bhubaneshwar,India,4
+2014,Bangalore,India,Bidar,India,2
+2014,Bangalore,India,Bijapur,India,3
+2014,Bangalore,India,Bokaro Steel City,India,4
+2014,Bangalore,India,Bombay,India,3
+2014,Bangalore,India,Bossier,United States,1
+2014,Bangalore,India,Boulder,United States,2
+2014,Bangalore,India,Boulogne-sur-Mer,France,1
+2014,Bangalore,India,Brevard,United States,6
+2014,Bangalore,India,Brisbane,Australia,2
+2014,Bangalore,India,Bristol,United States,3
+2014,Bangalore,India,Broomfield,United States,1
+2014,Bangalore,India,Broward,United States,6
+2014,Bangalore,India,Buch a. Erlbach,Germany,1
+2014,Bangalore,India,Böblingen,Germany,10
+2014,Bangalore,India,Callaway,United States,1
+2014,Bangalore,India,Centro,Brazil,4
+2014,Bangalore,India,Chandigarh,India,1
+2014,Bangalore,India,Chandragiri,India,3
+2014,Bangalore,India,Chaves,United States,2
+2014,Bangalore,India,Chester,United States,6
+2014,Bangalore,India,Chhatarpur,India,1
+2014,Bangalore,India,Chiba,Japan,2
+2014,Bangalore,India,Chirala,India,1
+2014,Bangalore,India,Chittenden,United States,12
+2014,Bangalore,India,Clackamas,United States,1
+2014,Bangalore,India,Clark,United States,4
+2014,Bangalore,India,Cochin,India,24
+2014,Bangalore,India,"Cochrane, Unorganized, North Part",Canada,1
+2014,Bangalore,India,Collier,United States,10
+2014,Bangalore,India,Collin,United States,13
+2014,Bangalore,India,Columbia,United States,5
+2014,Bangalore,India,Contra Costa,United States,21
+2014,Bangalore,India,Cuddapah,India,1
+2014,Bangalore,India,Cumberland,United States,1
+2014,Bangalore,India,Dadri,India,15
+2014,Bangalore,India,Dakota,United States,3
+2014,Bangalore,India,Dallas,United States,7
+2014,Bangalore,India,Dane,United States,1
+2014,Bangalore,India,Darmstadt,Germany,2
+2014,Bangalore,India,Davangere,India,6
+2014,Bangalore,India,Davidson,United States,1
+2014,Bangalore,India,DeKalb,United States,1
+2014,Bangalore,India,Dehra Dun,India,6
+2014,Bangalore,India,Delaware,United States,3
+2014,Bangalore,India,Delhi,India,69
+2014,Bangalore,India,Denton,United States,2
+2014,Bangalore,India,Dharapuram,India,1
+2014,Bangalore,India,District of Columbia,United States,4
+2014,Bangalore,India,Druten,Netherlands,1
+2014,Bangalore,India,Dupage,United States,2
+2014,Bangalore,India,Durham,United States,4
+2014,Bangalore,India,Dutchess,United States,15
+2014,Bangalore,India,Eastleigh,United Kingdom,1
+2014,Bangalore,India,Eindhoven,Netherlands,3
+2014,Bangalore,India,El Dorado,United States,4
+2014,Bangalore,India,El Paso,United States,1
+2014,Bangalore,India,Erie,United States,8
+2014,Bangalore,India,Erlangen,Germany,3
+2014,Bangalore,India,Essex,United States,9
+2014,Bangalore,India,Fairfax,United States,2
+2014,Bangalore,India,Fairfax City,United States,2
+2014,Bangalore,India,Fairfield,United States,3
+2014,Bangalore,India,Faridabad,India,1
+2014,Bangalore,India,Fatehabad,India,3
+2014,Bangalore,India,Fayette,United States,4
+2014,Bangalore,India,Firozpur,India,2
+2014,Bangalore,India,Forsyth,United States,4
+2014,Bangalore,India,Fort Bend,United States,7
+2014,Bangalore,India,Fort Tondiarpet,India,73
+2014,Bangalore,India,Frankfurt am Main,Germany,3
+2014,Bangalore,India,Franklin,United States,10
+2014,Bangalore,India,Fulton,United States,7
+2014,Bangalore,India,Gannavaram,India,3
+2014,Bangalore,India,Garching b. München,Germany,4
+2014,Bangalore,India,Gdańsk,Poland,5
+2014,Bangalore,India,Ghaziabad,India,10
+2014,Bangalore,India,Gila,United States,1
+2014,Bangalore,India,Glen Eira,Australia,3
+2014,Bangalore,India,Gold Coast,Australia,1
+2014,Bangalore,India,Gorakhpur,India,1
+2014,Bangalore,India,Grafton,United States,3
+2014,Bangalore,India,Greenville,United States,8
+2014,Bangalore,India,Grenoble,France,2
+2014,Bangalore,India,Guadalajara,Mexico,1
+2014,Bangalore,India,Gulbarga,India,3
+2014,Bangalore,India,Gurgaon,India,15
+2014,Bangalore,India,Gwalior,India,7
+2014,Bangalore,India,Gwinnett,United States,4
+2014,Bangalore,India,Gärtringen,Germany,1
+2014,Bangalore,India,Göppingen,Germany,1
+2014,Bangalore,India,Göttingen,Germany,1
+2014,Bangalore,India,HaMerkaz,Israel,7
+2014,Bangalore,India,HaZafon,Israel,3
+2014,Bangalore,India,Haifa,Israel,13
+2014,Bangalore,India,Hamburg,Germany,3
+2014,Bangalore,India,Hamilton,United States,1
+2014,Bangalore,India,Hampshire,United States,5
+2014,Bangalore,India,Hangzhou,China,1
+2014,Bangalore,India,Hanko,Finland,1
+2014,Bangalore,India,Haora,India,2
+2014,Bangalore,India,Haridwar,India,1
+2014,Bangalore,India,Harris,United States,1
+2014,Bangalore,India,Hartford,United States,3
+2014,Bangalore,India,Heidelberg,Germany,1
+2014,Bangalore,India,Hennepin,United States,11
+2014,Bangalore,India,Hernando,United States,2
+2014,Bangalore,India,Hillsborough,United States,4
+2014,Bangalore,India,Hindupur,India,3
+2014,Bangalore,India,Hisar,India,1
+2014,Bangalore,India,Hubli,India,5
+2014,Bangalore,India,Hudson,United States,1
+2014,Bangalore,India,Hukeri,India,1
+2014,Bangalore,India,Hwaseong,South Korea,3
+2014,Bangalore,India,Hyderabad,India,68
+2014,Bangalore,India,Imphal,India,1
+2014,Bangalore,India,Indore,India,3
+2014,Bangalore,India,Jahazpur,India,2
+2014,Bangalore,India,Jaipur,India,3
+2014,Bangalore,India,Jamkhandi,India,2
+2014,Bangalore,India,Jerusalem,Israel,1
+2014,Bangalore,India,Kadiri,India,2
+2014,Bangalore,India,Kakinada,India,2
+2014,Bangalore,India,Kandukur,India,1
+2014,Bangalore,India,Kannami,Japan,1
+2014,Bangalore,India,Kanpur,India,11
+2014,Bangalore,India,Karimnagar,India,6
+2014,Bangalore,India,Karlsruhe,Germany,1
+2014,Bangalore,India,Kauai,United States,8
+2014,Bangalore,India,Kaufering,Germany,3
+2014,Bangalore,India,Kendujhar,India,2
+2014,Bangalore,India,Kenosha,United States,7
+2014,Bangalore,India,Kent,United States,8
+2014,Bangalore,India,Khammam,India,3
+2014,Bangalore,India,King,United States,12
+2014,Bangalore,India,Kings,United States,1
+2014,Bangalore,India,Kolhapur,India,1
+2014,Bangalore,India,Kolkata,India,1
+2014,Bangalore,India,Kovilpatti,India,1
+2014,Bangalore,India,Kozhikode,India,4
+2014,Bangalore,India,Kumta,India,4
+2014,Bangalore,India,Kurnool,India,2
+2014,Bangalore,India,La Crosse,United States,4
+2014,Bangalore,India,Larimer,United States,2
+2014,Bangalore,India,Lavertezzo,Switzerland,4
+2014,Bangalore,India,Leavenworth,United States,2
+2014,Bangalore,India,Lee,United States,1
+2014,Bangalore,India,Leipzig,Germany,2
+2014,Bangalore,India,Lexington,United States,5
+2014,Bangalore,India,Licking,United States,4
+2014,Bangalore,India,Livingston,United States,1
+2014,Bangalore,India,London,United Kingdom,1
+2014,Bangalore,India,Los Angeles,United States,9
+2014,Bangalore,India,Loudoun,United States,14
+2014,Bangalore,India,Lublin,Poland,1
+2014,Bangalore,India,Lucknow,India,3
+2014,Bangalore,India,Lund,Sweden,1
+2014,Bangalore,India,Macomb,United States,3
+2014,Bangalore,India,Madgaon,India,3
+2014,Bangalore,India,Madhubani,India,3
+2014,Bangalore,India,Madurai,India,9
+2014,Bangalore,India,Mahe,India,2
+2014,Bangalore,India,Malappuram,India,1
+2014,Bangalore,India,Malmö,Sweden,2
+2014,Bangalore,India,Malvern Hills,United Kingdom,2
+2014,Bangalore,India,Manatee,United States,2
+2014,Bangalore,India,Mandvi,India,1
+2014,Bangalore,India,Mangalore,India,3
+2014,Bangalore,India,Mannheim,Germany,1
+2014,Bangalore,India,Maricopa,United States,28
+2014,Bangalore,India,Marin,United States,1
+2014,Bangalore,India,Marion,United States,1
+2014,Bangalore,India,Markham,Canada,1
+2014,Bangalore,India,Mathura,India,1
+2014,Bangalore,India,Matosinhos,Portugal,1
+2014,Bangalore,India,Mayuram,India,1
+2014,Bangalore,India,McHenry,United States,2
+2014,Bangalore,India,Meerut,India,5
+2014,Bangalore,India,Mercer,United States,2
+2014,Bangalore,India,Merrimack,United States,1
+2014,Bangalore,India,Miami-Dade,United States,2
+2014,Bangalore,India,Middlesex,United States,57
+2014,Bangalore,India,Monmouth,United States,35
+2014,Bangalore,India,Monroe,United States,19
+2014,Bangalore,India,Monterey,United States,1
+2014,Bangalore,India,Montgomery,United States,3
+2014,Bangalore,India,Montréal-Ouest,Canada,1
+2014,Bangalore,India,Moore,United States,4
+2014,Bangalore,India,Moradabad,India,3
+2014,Bangalore,India,Multnomah,United States,23
+2014,Bangalore,India,Mumbai,India,33
+2014,Bangalore,India,Mundargi,India,5
+2014,Bangalore,India,Mysore,India,7
+2014,Bangalore,India,München,Germany,1
+2014,Bangalore,India,Nadiad,India,2
+2014,Bangalore,India,Nagpur,India,1
+2014,Bangalore,India,Namakkal,India,3
+2014,Bangalore,India,Nanjangud,India,3
+2014,Bangalore,India,Nassau,United States,11
+2014,Bangalore,India,Nelamangala,India,1
+2014,Bangalore,India,New Castle,United States,2
+2014,Bangalore,India,New London,United States,13
+2014,Bangalore,India,New York,United States,1
+2014,Bangalore,India,Nizamabad,India,2
+2014,Bangalore,India,Norfolk,United States,4
+2014,Bangalore,India,Nufringen,Germany,3
+2014,Bangalore,India,Nurmijärvi,Finland,1
+2014,Bangalore,India,Oakland,United States,5
+2014,Bangalore,India,Ocean,United States,1
+2014,Bangalore,India,Orange,United States,8
+2014,Bangalore,India,Oslo,Norway,2
+2014,Bangalore,India,Ottawa,Canada,3
+2014,Bangalore,India,Palayankottai,India,6
+2014,Bangalore,India,Palghat,India,3
+2014,Bangalore,India,Palm Beach,United States,18
+2014,Bangalore,India,Panaji,India,1
+2014,Bangalore,India,Pasco,United States,1
+2014,Bangalore,India,Patiala,India,1
+2014,Bangalore,India,Patna,India,8
+2014,Bangalore,India,Periyakulam,India,2
+2014,Bangalore,India,Perundurai,India,1
+2014,Bangalore,India,Pfäffikon,Switzerland,1
+2014,Bangalore,India,Philadelphia,United States,2
+2014,Bangalore,India,Pilibhit,India,1
+2014,Bangalore,India,Pinellas,United States,2
+2014,Bangalore,India,Piparia,India,1
+2014,Bangalore,India,Placer,United States,7
+2014,Bangalore,India,Plymouth,United States,5
+2014,Bangalore,India,Polur,India,2
+2014,Bangalore,India,Portage,United States,4
+2014,Bangalore,India,Prague,Czech Republic,2
+2014,Bangalore,India,Pruszków,Poland,1
+2014,Bangalore,India,Puducherry,India,3
+2014,Bangalore,India,Pune,India,48
+2014,Bangalore,India,Putnam,United States,4
+2014,Bangalore,India,Puttur,India,1
+2014,Bangalore,India,Rajapalaiyam,India,1
+2014,Bangalore,India,Ramanagaram,India,5
+2014,Bangalore,India,Ramanathapuram,India,2
+2014,Bangalore,India,Ramsey,United States,6
+2014,Bangalore,India,Ranchi,India,2
+2014,Bangalore,India,Ratnagiri,India,1
+2014,Bangalore,India,Reilingen,Germany,1
+2014,Bangalore,India,Richmond,United States,4
+2014,Bangalore,India,Rockingham,United States,2
+2014,Bangalore,India,Roskilde,Denmark,4
+2014,Bangalore,India,Rushmoor,United Kingdom,1
+2014,Bangalore,India,Rutherford,United States,2
+2014,Bangalore,India,Sacramento,United States,11
+2014,Bangalore,India,Sagar,India,8
+2014,Bangalore,India,Saharanpur,India,1
+2014,Bangalore,India,Saint-Sulpice,Switzerland,4
+2014,Bangalore,India,Salzgitter,Germany,1
+2014,Bangalore,India,Sambalpur,India,6
+2014,Bangalore,India,Samen,Switzerland,2
+2014,Bangalore,India,San Diego,United States,76
+2014,Bangalore,India,San Francisco,United States,14
+2014,Bangalore,India,San Mateo,United States,43
+2014,Bangalore,India,Santa Barbara,United States,5
+2014,Bangalore,India,Santa Clara,United States,311
+2014,Bangalore,India,Satyamangalam,India,4
+2014,Bangalore,India,Schenectady,United States,15
+2014,Bangalore,India,Schwetzingen,Germany,1
+2014,Bangalore,India,Sedgwick,United States,10
+2014,Bangalore,India,Seoul,South Korea,155
+2014,Bangalore,India,Sepulveda Blvd,India,3
+2014,Bangalore,India,Shanghai,China,2
+2014,Bangalore,India,Shenzhen,China,6
+2014,Bangalore,India,Shimoga,India,1
+2014,Bangalore,India,Shivpuri,India,1
+2014,Bangalore,India,Sikar,India,1
+2014,Bangalore,India,Sindelfingen,Germany,6
+2014,Bangalore,India,Sinsheim,Germany,5
+2014,Bangalore,India,Sirsa,India,2
+2014,Bangalore,India,Solano,United States,1
+2014,Bangalore,India,Solapur,India,3
+2014,Bangalore,India,Sonoma,United States,1
+2014,Bangalore,India,South Cambridgeshire,United Kingdom,6
+2014,Bangalore,India,Southampton,United Kingdom,4
+2014,Bangalore,India,Srinagar,India,1
+2014,Bangalore,India,Stockholm,Sweden,1
+2014,Bangalore,India,Stuttgart,Germany,3
+2014,Bangalore,India,Suffolk,United States,1
+2014,Bangalore,India,Sultanpur,India,3
+2014,Bangalore,India,Sunam,India,3
+2014,Bangalore,India,Suwon,South Korea,532
+2014,Bangalore,India,Taufkirchen (Vils),Germany,1
+2014,Bangalore,India,Tel Aviv,Israel,7
+2014,Bangalore,India,Thane,India,3
+2014,Bangalore,India,Thurston,United States,1
+2014,Bangalore,India,Tippecanoe,United States,3
+2014,Bangalore,India,Tiruppur,India,1
+2014,Bangalore,India,Tiruvalla,India,8
+2014,Bangalore,India,Tiruvannamalai,India,1
+2014,Bangalore,India,Toronto,Canada,1
+2014,Bangalore,India,Travis,United States,102
+2014,Bangalore,India,Trichur,India,6
+2014,Bangalore,India,Trivandrum,India,8
+2014,Bangalore,India,Turaiyur,India,12
+2014,Bangalore,India,Untereisesheim,Germany,1
+2014,Bangalore,India,Utah,United States,1
+2014,Bangalore,India,Vadodara,India,3
+2014,Bangalore,India,Vaikam,India,1
+2014,Bangalore,India,Varanasi,India,3
+2014,Bangalore,India,Vaughan,Canada,4
+2014,Bangalore,India,Vayalipad,India,1
+2014,Bangalore,India,Vellore,India,2
+2014,Bangalore,India,Vesilahti,Finland,1
+2014,Bangalore,India,Victoria,United States,3
+2014,Bangalore,India,Vijayawada,India,2
+2014,Bangalore,India,Vinukonda,India,8
+2014,Bangalore,India,Vriddhachalam,India,2
+2014,Bangalore,India,Wake,United States,33
+2014,Bangalore,India,Waldbrunn,Germany,1
+2014,Bangalore,India,Walldorf,Germany,5
+2014,Bangalore,India,Washington,United States,51
+2014,Bangalore,India,Washoe,United States,6
+2014,Bangalore,India,Wayne,United States,5
+2014,Bangalore,India,Weil der Stadt,Germany,1
+2014,Bangalore,India,Welwyn Hatfield,United Kingdom,3
+2014,Bangalore,India,Wesseling,Germany,1
+2014,Bangalore,India,Westchester,United States,31
+2014,Bangalore,India,Whatcom,United States,2
+2014,Bangalore,India,Williams,United States,4
+2014,Bangalore,India,Williamson,United States,40
+2014,Bangalore,India,Worcester,United States,26
+2014,Bangalore,India,Yangpyeong,South Korea,16
+2014,Bangalore,India,Yolo,United States,1
+2014,Bangalore,India,Yongin,South Korea,4
+2014,Bangalore,India,Zürich,Switzerland,1
+2014,Bangarapet,India,Belgaum,India,1
+2014,Bangarapet,India,Burnet,United States,1
+2014,Bangarapet,India,Travis,United States,1
+2014,Barakpur,India,Barasat,India,4
+2014,Barakpur,India,Cochin,India,1
+2014,Barakpur,India,Hyderabad,India,1
+2014,Barakpur,India,Travis,United States,1
+2014,Barakpur,India,Westchester,United States,1
+2014,Barao de Geraldo,Brazil,Campinas,Brazil,15
+2014,Barao de Geraldo,Brazil,Martins,Brazil,2
+2014,Barao de Geraldo,Brazil,Taboão da Serra,Brazil,1
+2014,Barao de Geraldo,Brazil,Valinhos,Brazil,2
+2014,Barasat,India,Kolkata,India,1
+2014,Barasat,India,Medinipur,India,5
+2014,Bareilly,India,Delhi,India,6
+2014,Bareilly,India,San Francisco,United States,1
+2014,Bareilly,India,Santa Clara,United States,3
+2014,Barra da Tijuca,Brazil,Ilha do Governador,Brazil,1
+2014,Barueri,Brazil,Se,Brazil,4
+2014,Basingstoke and Deane,United Kingdom,Pune,India,1
+2014,Basingstoke and Deane,United Kingdom,Puteaux,France,1
+2014,Basingstoke and Deane,United Kingdom,San Francisco,United States,1
+2014,Beijing,China,Bergen,United States,5
+2014,Beijing,China,Berlin,Germany,1
+2014,Beijing,China,Boulder,United States,2
+2014,Beijing,China,Broome,United States,6
+2014,Beijing,China,Burlington,United States,1
+2014,Beijing,China,Böblingen,Germany,1
+2014,Beijing,China,Changsha,China,3
+2014,Beijing,China,Changzhi Shì,China,2
+2014,Beijing,China,Charlottesville,United States,1
+2014,Beijing,China,Chengdu,China,12
+2014,Beijing,China,Chittenden,United States,6
+2014,Beijing,China,Choctaw,United States,5
+2014,Beijing,China,Chongqing,China,1
+2014,Beijing,China,"Cochrane, Unorganized, North Part",Canada,1
+2014,Beijing,China,Collier,United States,2
+2014,Beijing,China,Collin,United States,3
+2014,Beijing,China,Contra Costa,United States,6
+2014,Beijing,China,Cook,United States,30
+2014,Beijing,China,Dadri,India,2
+2014,Beijing,China,Dalian,China,6
+2014,Beijing,China,Dallas,United States,1
+2014,Beijing,China,Daqina,China,8
+2014,Beijing,China,Delhi,India,2
+2014,Beijing,China,Dongguan,China,4
+2014,Beijing,China,Dupage,United States,12
+2014,Beijing,China,Durham,United States,1
+2014,Beijing,China,Dutchess,United States,4
+2014,Beijing,China,Eagle,United States,3
+2014,Beijing,China,Eindhoven,Netherlands,10
+2014,Beijing,China,Esplugues de Llobregat,Spain,2
+2014,Beijing,China,Fairfield,United States,8
+2014,Beijing,China,Fillmore,United States,6
+2014,Beijing,China,Foshan,China,1
+2014,Beijing,China,Frankfurt am Main,Germany,1
+2014,Beijing,China,Fukuoka,Japan,4
+2014,Beijing,China,Fuzhou,China,11
+2014,Beijing,China,Galveston,United States,4
+2014,Beijing,China,Gaocheng,China,2
+2014,Beijing,China,Guangzhou,China,6
+2014,Beijing,China,Haifa,Israel,6
+2014,Beijing,China,Hangzhou,China,56
+2014,Beijing,China,Hefei,China,31
+2014,Beijing,China,Helong,China,2
+2014,Beijing,China,Helsinki,Finland,2
+2014,Beijing,China,Hennepin,United States,12
+2014,Beijing,China,Hillsborough,United States,4
+2014,Beijing,China,Hurstville,Australia,1
+2014,Beijing,China,Hwaseong,South Korea,2
+2014,Beijing,China,Jiangyin,China,1
+2014,Beijing,China,Jinan,China,8
+2014,Beijing,China,Joondalup,Australia,2
+2014,Beijing,China,Kalamazoo,United States,2
+2014,Beijing,China,Kawasaki,Japan,3
+2014,Beijing,China,King,United States,116
+2014,Beijing,China,Knox,United States,4
+2014,Beijing,China,Kyoto,Japan,18
+2014,Beijing,China,Larimer,United States,1
+2014,Beijing,China,Leavenworth,United States,1
+2014,Beijing,China,Lianyungang,China,1
+2014,Beijing,China,Lohmar,Germany,1
+2014,Beijing,China,London,United Kingdom,4
+2014,Beijing,China,Los Alamos,United States,7
+2014,Beijing,China,Los Angeles,United States,9
+2014,Beijing,China,Loudoun,United States,5
+2014,Beijing,China,Lucknow,India,5
+2014,Beijing,China,Macedon Ranges,Australia,1
+2014,Beijing,China,Markham,Canada,13
+2014,Beijing,China,Mecklenburg,United States,3
+2014,Beijing,China,Melbourne,Australia,1
+2014,Beijing,China,Mercer,United States,1
+2014,Beijing,China,Mianyang,China,3
+2014,Beijing,China,Middlesex,United States,18
+2014,Beijing,China,Mitaka,Japan,1
+2014,Beijing,China,Monroe,United States,1
+2014,Beijing,China,Multnomah,United States,8
+2014,Beijing,China,München,Germany,2
+2014,Beijing,China,Nanjing,China,4
+2014,Beijing,China,Nassau,United States,2
+2014,Beijing,China,Navajo,United States,1
+2014,Beijing,China,New York,United States,13
+2014,Beijing,China,Ningbo,China,9
+2014,Beijing,China,Ninghe,China,13
+2014,Beijing,China,Nizhniy Novgorod gorsovet,Russia,2
+2014,Beijing,China,Norfolk,United States,12
+2014,Beijing,China,Oakland,United States,5
+2014,Beijing,China,Orange,United States,11
+2014,Beijing,China,Pickens,United States,6
+2014,Beijing,China,Pinellas,United States,2
+2014,Beijing,China,Plymouth,United States,4
+2014,Beijing,China,Prague,Czech Republic,2
+2014,Beijing,China,Putnam,United States,4
+2014,Beijing,China,Qingdao,China,7
+2014,Beijing,China,Quanzhou,China,2
+2014,Beijing,China,Raguhn-Jeßnitz,Germany,1
+2014,Beijing,China,Rice,United States,4
+2014,Beijing,China,Richmond,United States,6
+2014,Beijing,China,Richmond Hill,Canada,15
+2014,Beijing,China,Saint Louis,United States,2
+2014,Beijing,China,Saint-Paul,France,2
+2014,Beijing,China,San Diego,United States,10
+2014,Beijing,China,San Francisco,United States,16
+2014,Beijing,China,San Mateo,United States,16
+2014,Beijing,China,Santa Clara,United States,190
+2014,Beijing,China,Santa Cruz,United States,2
+2014,Beijing,China,Seminole,United States,1
+2014,Beijing,China,Seoul,South Korea,98
+2014,Beijing,China,Shanghai,China,286
+2014,Beijing,China,Shenzhen,China,193
+2014,Beijing,China,Shijiazhuang,China,3
+2014,Beijing,China,South Cambridgeshire,United Kingdom,2
+2014,Beijing,China,Suwon,South Korea,3
+2014,Beijing,China,Suzhou,China,7
+2014,Beijing,China,Taizhou,China,3
+2014,Beijing,China,Tianjin,China,4
+2014,Beijing,China,Tokyo,Japan,16
+2014,Beijing,China,Tongchuan,China,1
+2014,Beijing,China,Toronto,Canada,9
+2014,Beijing,China,Tournefeuille,France,3
+2014,Beijing,China,Travis,United States,25
+2014,Beijing,China,Tübingen,Germany,1
+2014,Beijing,China,Union,United States,3
+2014,Beijing,China,Vaughan,Canada,4
+2014,Beijing,China,Vinukonda,India,1
+2014,Beijing,China,Wake,United States,28
+2014,Beijing,China,Walldorf,Germany,1
+2014,Beijing,China,Washington,United States,4
+2014,Beijing,China,Wayne,United States,5
+2014,Beijing,China,Westchester,United States,68
+2014,Beijing,China,Whatcom,United States,1
+2014,Beijing,China,Whitehorse,Australia,5
+2014,Beijing,China,Williamson,United States,7
+2014,Beijing,China,Worcester,United States,15
+2014,Beijing,China,Wuhan,China,1
+2014,Beijing,China,Wuxi,China,1
+2014,Beijing,China,Xi'an,China,8
+2014,Beijing,China,Xianyang,China,1
+2014,Beijing,China,Yangpyeong,South Korea,6
+2014,Beijing,China,Yates,United States,6
+2014,Beijing,China,Yibin Shì,China,1
+2014,Beijing,China,Yokohama,Japan,2
+2014,Beijing,China,Yueyang,China,4
+2014,Beijing,China,Zhangjiakou,China,5
+2014,Beijing,China,Zhuhai,China,2
+2014,Bela Cruz,Brazil,Santa Maria,Brazil,3
+2014,Belgaum,India,Burnet,United States,1
+2014,Belgaum,India,Travis,United States,1
+2014,Benton,United States,City of Cape Town,South Africa,1
+2014,Benton,United States,King,United States,2
+2014,Benton,United States,Los Angeles,United States,2
+2014,Benton,United States,Mysore,India,1
+2014,Benton,United States,Shanghai,China,4
+2014,Benton,United States,Wake,United States,2
+2014,Benton,United States,Williamson,United States,2
+2014,Bergen,United States,Campinas,Brazil,1
+2014,Bergen,United States,Kings,United States,1
+2014,Bergen,United States,Nassau,United States,2
+2014,Bergen,United States,New York,United States,2
+2014,Bergen,United States,Orange,United States,1
+2014,Bergen,United States,Rpa 3,Brazil,1
+2014,Bergen,United States,Santa Clara,United States,4
+2014,Bergen,United States,Santa Cruz,United States,1
+2014,Bergen,United States,Se,Brazil,2
+2014,Bergen,United States,Suffolk,United States,2
+2014,Bergen op Zoom,Netherlands,Los Angeles,United States,1
+2014,Berks,United States,Chester,United States,5
+2014,Berks,United States,Delaware,United States,1
+2014,Berks,United States,Mercer,United States,1
+2014,Berks,United States,Montgomery,United States,1
+2014,Berlin,Germany,Clayton,United States,3
+2014,Berlin,Germany,Dadri,India,3
+2014,Berlin,Germany,Fort Tondiarpet,India,1
+2014,Berlin,Germany,Frankfurt am Main,Germany,1
+2014,Berlin,Germany,Hamilton,United States,1
+2014,Berlin,Germany,New York,United States,3
+2014,Berlin,Germany,Shenzhen,China,2
+2014,Berlin,Germany,Toronto,Canada,3
+2014,Berlin,Germany,Westchester,United States,4
+2014,Bhimavaram,India,Chirala,India,1
+2014,Bhimavaram,India,Dutchess,United States,1
+2014,Bhimavaram,India,Stuttgart,Germany,1
+2014,Bhimunipatnam,India,Indore,India,1
+2014,Bhimunipatnam,India,Vijayawada,India,1
+2014,Bhiwandi,India,HaMerkaz,Israel,1
+2014,Bhopal,India,Dublin,Ireland,1
+2014,Bhopal,India,Erode,India,1
+2014,Bhopal,India,Nilanga,India,1
+2014,Bhopal,India,Pollachi,India,1
+2014,Bhopal,India,Pune,India,2
+2014,Bhopal,India,Santa Clara,United States,1
+2014,Bhubaneshwar,India,Fort Bend,United States,1
+2014,Bhubaneshwar,India,Kent,United States,2
+2014,Biblis,Germany,Heidelberg,Germany,1
+2014,Biblis,Germany,Neckargemünd,Germany,1
+2014,Biblis,Germany,Shanghai,China,3
+2014,Bidar,India,Davangere,India,1
+2014,Bihar Sharif,India,Harris,United States,2
+2014,Bihar Sharif,India,Mohol,India,1
+2014,Bihar Sharif,India,Monroe,United States,1
+2014,Bijapur,India,Mumbai,India,1
+2014,Bombay,India,Delhi,India,1
+2014,Boone,United States,Centro,Brazil,1
+2014,Boone,United States,Delhi,India,2
+2014,Boone,United States,Hyderabad,India,2
+2014,Boone,United States,King,United States,2
+2014,Boone,United States,Monterey,United States,2
+2014,Boone,United States,New York,United States,1
+2014,Boone,United States,Salt Lake,United States,1
+2014,Boone,United States,Santiago,Chile,1
+2014,Boone,United States,Westchester,United States,1
+2014,Boroondara,Australia,Florianopolis,Brazil,1
+2014,Boroondara,Australia,Melbourne,Australia,2
+2014,Boroondara,Australia,Se,Brazil,1
+2014,Boroondara,Australia,Stonnington,Australia,1
+2014,Bossier,United States,Multnomah,United States,1
+2014,Botafogo,Brazil,Móstoles,Spain,10
+2014,Boulder,United States,Broomfield,United States,1
+2014,Boulder,United States,Dakota,United States,2
+2014,Boulder,United States,Denver,United States,4
+2014,Boulder,United States,Erie,United States,1
+2014,Boulder,United States,Hyderabad,India,1
+2014,Boulder,United States,Kent,United States,1
+2014,Boulder,United States,Larimer,United States,1
+2014,Boulder,United States,Mambalam Gundy,India,2
+2014,Boulder,United States,Nagpur,India,1
+2014,Boulder,United States,Santa Clara,United States,8
+2014,Boulder,United States,Sedgwick,United States,1
+2014,Boulder,United States,Washington,United States,2
+2014,Boulder,United States,Zhuhai,China,2
+2014,Boulogne-sur-Mer,France,San Diego,United States,1
+2014,Brahmapur,India,Dallas,United States,1
+2014,Bras,Brazil,Campinas,Brazil,2
+2014,Bras,Brazil,Flores,Brazil,1
+2014,Bras,Brazil,Hortolândia,Brazil,1
+2014,Bremen,Germany,Köln,Germany,1
+2014,Bremen,Germany,Papenburg,Germany,1
+2014,Bremen,Germany,Punta Arenas,Chile,2
+2014,Bremen,Germany,Vina del Mar,Chile,4
+2014,Bremen,Germany,Worpswede,Germany,1
+2014,Brevard,United States,Erie,United States,6
+2014,Brevard,United States,Guadalajara,Mexico,1
+2014,Briec,France,Franklin,United States,1
+2014,Briec,France,Hyderabad,India,1
+2014,Briec,France,Issy-les-Moulineaux,France,1
+2014,Briec,France,Merrimack,United States,1
+2014,Briec,France,Ottobrunn,Germany,1
+2014,Briec,France,Pune,India,3
+2014,Briec,France,Walldorf,Germany,1
+2014,Briec,France,Washington,United States,1
+2014,Briec,France,Woking,United Kingdom,1
+2014,Brisbane,Australia,Kurnool,India,1
+2014,Brisbane,Australia,Mahe,India,1
+2014,Brisbane,Australia,Orange,United States,1
+2014,Brisbane,Australia,Patna,India,1
+2014,Brisbane,Australia,Shanghai,China,1
+2014,Bristol,United States,Grafton,United States,1
+2014,Bristol,United States,Turaiyur,India,1
+2014,Brodowski,Brazil,Muzambinho,Brazil,1
+2014,Brodowski,Brazil,São Carlos,Brazil,5
+2014,Brodowski,Brazil,Vila Andrade,Brazil,1
+2014,Brodowski,Brazil,Vila Mariana,Brazil,1
+2014,Broome,United States,Cobb,United States,1
+2014,Broome,United States,Cook,United States,1
+2014,Broome,United States,Dupage,United States,1
+2014,Broome,United States,Pickens,United States,1
+2014,Broome,United States,Sankari,India,1
+2014,Broome,United States,Shanghai,China,1
+2014,Broomfield,United States,Larimer,United States,1
+2014,Broward,United States,Santa Clara,United States,1
+2014,Buch a. Erlbach,Germany,Collin,United States,2
+2014,Bucks,United States,Shrirampur,India,1
+2014,Burlington,United States,Butler,United States,1
+2014,Burlington,United States,Camden,United States,2
+2014,Burlington,United States,"Cochrane, Unorganized, North Part",Canada,1
+2014,Burlington,United States,Delaware,United States,1
+2014,Burlington,United States,Gloucester,United States,1
+2014,Burlington,United States,Habersham,United States,1
+2014,Burlington,United States,Santa Clara,United States,2
+2014,Burlington,United States,Suzhou,China,2
+2014,Burnet,United States,Travis,United States,1
+2014,Buseck,Germany,City of Tshwane,South Africa,2
+2014,Bussy-Saint-Georges,France,Shanghai,China,2
+2014,Butanta,Brazil,Moema,Brazil,1
+2014,Butanta,Brazil,Pirituba,Brazil,1
+2014,Butanta,Brazil,Vila Andrade,Brazil,1
+2014,Butler,United States,Camden,United States,1
+2014,Butler,United States,Delaware,United States,1
+2014,Butler,United States,Delhi,India,5
+2014,Butler,United States,Ethekwini,South Africa,1
+2014,Butler,United States,Gloucester,United States,1
+2014,Butler,United States,Habersham,United States,1
+2014,Butler,United States,Hyderabad,India,1
+2014,Butler,United States,Malappuram,India,1
+2014,Butler,United States,Niagara,United States,1
+2014,Butler,United States,North Sydney,Australia,1
+2014,Butler,United States,Rockland,United States,1
+2014,Butler,United States,Santa Clara,United States,1
+2014,Butler,United States,Se,Brazil,1
+2014,Butler,United States,Shanghai,China,1
+2014,Butler,United States,Suzhou,China,1
+2014,Butler,United States,Travis,United States,1
+2014,Böblingen,Germany,Delhi,India,1
+2014,Böblingen,Germany,Dutchess,United States,1
+2014,Böblingen,Germany,Gärtringen,Germany,1
+2014,Böblingen,Germany,Nufringen,Germany,1
+2014,Böblingen,Germany,Pune,India,1
+2014,Böblingen,Germany,Shanghai,China,3
+2014,Böblingen,Germany,Shimoga,India,1
+2014,Böblingen,Germany,Sindelfingen,Germany,2
+2014,Böblingen,Germany,Stuttgart,Germany,2
+2014,Böblingen,Germany,Travis,United States,1
+2014,Böblingen,Germany,Tübingen,Germany,1
+2014,Böblingen,Germany,Williamson,United States,1
+2014,Cajazeiras do Piauí,Brazil,Calmon,Brazil,1
+2014,Cajazeiras do Piauí,Brazil,Ibes,Brazil,1
+2014,Cajeme,Mexico,Culiacán,Mexico,1
+2014,Cajeme,Mexico,Imuris,Mexico,1
+2014,Cajeme,Mexico,Nogales,Mexico,3
+2014,Cajeme,Mexico,Santa Cruz,United States,1
+2014,Callaway,United States,San Francisco,United States,1
+2014,Calmon,Brazil,Ibes,Brazil,1
+2014,Camden,United States,Delaware,United States,1
+2014,Camden,United States,Gloucester,United States,1
+2014,Camden,United States,Habersham,United States,1
+2014,Camden,United States,Nanjing,China,1
+2014,Camden,United States,Santa Clara,United States,2
+2014,Camden,United States,Suzhou,China,2
+2014,Camden,United States,Washtenaw,United States,1
+2014,Campinas,Brazil,Carapicuíba,Brazil,2
+2014,Campinas,Brazil,Carlos Gomes,Brazil,1
+2014,Campinas,Brazil,Dadri,India,1
+2014,Campinas,Brazil,Delhi,India,1
+2014,Campinas,Brazil,Flores,Brazil,2
+2014,Campinas,Brazil,Ghaziabad,India,1
+2014,Campinas,Brazil,Harris,United States,1
+2014,Campinas,Brazil,Hortolândia,Brazil,2
+2014,Campinas,Brazil,Jaguariúna,Brazil,2
+2014,Campinas,Brazil,Jundiaí,Brazil,2
+2014,Campinas,Brazil,Limeira,Brazil,4
+2014,Campinas,Brazil,Martins,Brazil,3
+2014,Campinas,Brazil,Marília,Brazil,5
+2014,Campinas,Brazil,Meridiano,Brazil,2
+2014,Campinas,Brazil,Monroe,United States,1
+2014,Campinas,Brazil,Nobres,Brazil,3
+2014,Campinas,Brazil,San Diego,United States,2
+2014,Campinas,Brazil,Santa Bárbara d'Oeste,Brazil,9
+2014,Campinas,Brazil,Se,Brazil,10
+2014,Campinas,Brazil,Sumaré,Brazil,4
+2014,Campinas,Brazil,Travis,United States,3
+2014,Campinas,Brazil,Valinhos,Brazil,5
+2014,Campinas,Brazil,Vinhedo,Brazil,2
+2014,Campinas,Brazil,Votorantim,Brazil,1
+2014,Cananéia,Brazil,Jefferson,United States,1
+2014,Cananéia,Brazil,Sumaré,Brazil,1
+2014,Cananéia,Brazil,Westchester,United States,1
+2014,Canoas,Brazil,Novo Hamburgo,Brazil,2
+2014,Canoas,Brazil,Porto Alegre,Brazil,6
+2014,Canoas,Brazil,Sapucaia do Sul,Brazil,2
+2014,Carapicuíba,Brazil,Se,Brazil,3
+2014,Carroll,United States,Fort Tondiarpet,India,6
+2014,Carroll,United States,Santa Clara,United States,3
+2014,Caxias,Brazil,Flores da Cunha,Brazil,1
+2014,Centro,Brazil,Delhi,India,4
+2014,Centro,Brazil,Dutchess,United States,3
+2014,Centro,Brazil,Faridabad,India,4
+2014,Centro,Brazil,Frankfurt am Main,Germany,4
+2014,Centro,Brazil,Ghaziabad,India,4
+2014,Centro,Brazil,Harris,United States,1
+2014,Centro,Brazil,Matosinhos,Portugal,4
+2014,Centro,Brazil,New York,United States,1
+2014,Centro,Brazil,Rockland,United States,2
+2014,Centro,Brazil,Salt Lake,United States,1
+2014,Centro,Brazil,Santiago,Chile,1
+2014,Centro,Brazil,Se,Brazil,1
+2014,Centro,Brazil,Sorocaba,Brazil,2
+2014,Centro,Brazil,Wake,United States,2
+2014,Centro,Brazil,Westchester,United States,9
+2014,Centro-Sul,Brazil,Hortolândia,Brazil,1
+2014,Centro-Sul,Brazil,New York,United States,3
+2014,Champaign,United States,Delhi,India,1
+2014,Champaign,United States,Dupage,United States,1
+2014,Champaign,United States,Lake,United States,1
+2014,Champaign,United States,McLean,United States,1
+2014,Champaign,United States,Monroe,United States,2
+2014,Champaign,United States,Saint Louis,United States,1
+2014,Champaign,United States,Santa Clara,United States,2
+2014,Chandigarh,India,Dadri,India,2
+2014,Chandigarh,India,Delhi,India,5
+2014,Chandigarh,India,Ghaziabad,India,1
+2014,Chandigarh,India,Mambalam Gundy,India,1
+2014,Chandigarh,India,Mylapore Tiruvallikk,India,1
+2014,Chandigarh,India,Sikandarabad,India,1
+2014,Chandigarh,India,Valbonne,France,1
+2014,Chandigarh,India,Villeneuve-Loubet,France,1
+2014,Chandragiri,India,Karimnagar,India,1
+2014,Chandragiri,India,Nizamabad,India,1
+2014,Changanacheri,India,Fort Tondiarpet,India,1
+2014,Changanacheri,India,Hanmakonda,India,1
+2014,Changanacheri,India,Jogipet,India,1
+2014,Changsha,China,Changzhi Shì,China,1
+2014,Changsha,China,Guangzhou,China,3
+2014,Changsha,China,Helong,China,9
+2014,Changsha,China,Shanghai,China,13
+2014,Changsha,China,Shenzhen,China,124
+2014,Changzhi Shì,China,Hangzhou,China,1
+2014,Changzhi Shì,China,Shanghai,China,1
+2014,Changzhi Shì,China,Shenzhen,China,6
+2014,Charleston,United States,Nkonkobe,South Africa,1
+2014,Charlottesville,United States,Chittenden,United States,1
+2014,Charlottesville,United States,Erongarícuaro,Mexico,1
+2014,Charlottesville,United States,Nassau,United States,2
+2014,Charlottesville,United States,Oakland,United States,1
+2014,Charlottesville,United States,Wake,United States,1
+2014,Charlottesville,United States,Westchester,United States,3
+2014,Charlottesville,United States,Zapopan,Mexico,2
+2014,Chatham,United States,Wake,United States,4
+2014,Chavakkad,India,Gwinnett,United States,1
+2014,Chaves,United States,El Dorado,United States,1
+2014,Chaves,United States,Glen Eira,Australia,2
+2014,Chaves,United States,Hillsborough,United States,4
+2014,Chaves,United States,Hyderabad,India,6
+2014,Chaves,United States,Orange,United States,2
+2014,Chaves,United States,Pune,India,5
+2014,Chaves,United States,Santa Clara,United States,4
+2014,Chaves,United States,Seminole,United States,1
+2014,Chelan,United States,Nkonkobe,South Africa,2
+2014,Chelan,United States,Oakland,United States,2
+2014,Chelan,United States,Prince George's,United States,1
+2014,Chelan,United States,Pune,India,1
+2014,Chengalpattu,India,Delhi,India,2
+2014,Chengalpattu,India,Fort Tondiarpet,India,2
+2014,Chengalpattu,India,Hyderabad,India,3
+2014,Chengalpattu,India,Medak,India,1
+2014,Chengalpattu,India,Medchal,India,1
+2014,Chengalpattu,India,Mylapore Tiruvallikk,India,1
+2014,Chengalpattu,India,West Bengal,India,1
+2014,Chengdu,China,Eindhoven,Netherlands,1
+2014,Chengdu,China,Fenyang,China,1
+2014,Chengdu,China,Los Angeles,United States,3
+2014,Chengdu,China,Mianyang,China,1
+2014,Chengdu,China,Middlesex,United States,1
+2014,Chengdu,China,Richmond Hill,Canada,1
+2014,Chengdu,China,San Diego,United States,3
+2014,Chengdu,China,Shanghai,China,2
+2014,Chengdu,China,Shenzhen,China,5
+2014,Chengdu,China,Unterensingen,Germany,8
+2014,Chengdu,China,Worcester,United States,1
+2014,Chengdu,China,Xi'an,China,1
+2014,Chengdu Shì,China,Huizhou,China,1
+2014,Chengdu Shì,China,Shenzhen,China,4
+2014,Chester,United States,Delaware,United States,5
+2014,Chester,United States,Mercer,United States,5
+2014,Chester,United States,Montgomery,United States,5
+2014,Chester,United States,Placer,United States,1
+2014,Chhatarpur,India,Davangere,India,1
+2014,Chhatarpur,India,Mandvi,India,1
+2014,Chhatarpur,India,Nanjangud,India,1
+2014,Chintamani,India,Mathura,India,1
+2014,Chintamani,India,Santa Clara,United States,1
+2014,Chirala,India,Dutchess,United States,1
+2014,Chirala,India,San Mateo,United States,1
+2014,Chirala,India,Stuttgart,Germany,1
+2014,Chirawa,India,Jaipur,India,1
+2014,Chirawa,India,Mumbai,India,1
+2014,Chirawa,India,Rajpura,India,1
+2014,Chitradurga,India,Vellore,India,1
+2014,Chittenden,United States,Fairfax City,United States,1
+2014,Chittenden,United States,Kanpur,India,1
+2014,Chittenden,United States,Middlesex,United States,5
+2014,Chittenden,United States,Nassau,United States,3
+2014,Chittenden,United States,Shanghai,China,4
+2014,Chittenden,United States,Travis,United States,1
+2014,Chittenden,United States,Tübingen,Germany,1
+2014,Chittenden,United States,Union,United States,1
+2014,Chittenden,United States,Wake,United States,1
+2014,Chittenden,United States,Westchester,United States,3
+2014,Chittenden,United States,Williamson,United States,1
+2014,Chittenden,United States,Worcester,United States,8
+2014,Chizhou,China,Shanghai,China,4
+2014,Choctaw,United States,Hennepin,United States,3
+2014,Chongqing,China,Hefei,China,3
+2014,Chongqing,China,Helong,China,1
+2014,Chongqing,China,Shanghai,China,5
+2014,Chongqing,China,Shenzhen,China,5
+2014,Chunchura,India,Fort Tondiarpet,India,1
+2014,Chunchura,India,Guntur,India,1
+2014,Cidade Dutra,Brazil,São Carlos,Brazil,1
+2014,City of Cape Town,South Africa,King,United States,28
+2014,City of Cape Town,South Africa,Orange,United States,2
+2014,City of Cape Town,South Africa,Prince William,United States,3
+2014,City of Cape Town,South Africa,Santa Clara,United States,1
+2014,City of Cape Town,South Africa,Stellenbosch,South Africa,2
+2014,City of Johannesburg,South Africa,Columbia,United States,3
+2014,City of Johannesburg,South Africa,Cork,Ireland,1
+2014,City of Johannesburg,South Africa,Cuyahoga,United States,3
+2014,City of Johannesburg,South Africa,Dakota,United States,1
+2014,City of Johannesburg,South Africa,Dallas,United States,1
+2014,City of Johannesburg,South Africa,Ekurhuleni,South Africa,1
+2014,City of Johannesburg,South Africa,Ellis,United States,1
+2014,City of Johannesburg,South Africa,Eysins,Switzerland,6
+2014,City of Johannesburg,South Africa,Founex,Switzerland,1
+2014,City of Johannesburg,South Africa,Kopanong,South Africa,1
+2014,City of Johannesburg,South Africa,Lake,United States,9
+2014,City of Johannesburg,South Africa,Linden,Germany,3
+2014,City of Johannesburg,South Africa,Loudoun,United States,1
+2014,City of Johannesburg,South Africa,Montgomery,United States,1
+2014,City of Johannesburg,South Africa,Montpellier,France,1
+2014,City of Johannesburg,South Africa,Namur,Belgium,1
+2014,City of Johannesburg,South Africa,New Haven,United States,1
+2014,City of Johannesburg,South Africa,New York,United States,1
+2014,City of Johannesburg,South Africa,North Dumfries,Canada,3
+2014,City of Johannesburg,South Africa,Orange,United States,1
+2014,City of Johannesburg,South Africa,Oslo,Norway,1
+2014,City of Johannesburg,South Africa,San Francisco,United States,1
+2014,City of Johannesburg,South Africa,Santa Clara,United States,2
+2014,City of Johannesburg,South Africa,Shenzhen,China,2
+2014,City of Johannesburg,South Africa,Travis,United States,1
+2014,City of Johannesburg,South Africa,Trélex,Switzerland,1
+2014,City of Johannesburg,South Africa,Wake,United States,1
+2014,City of Johannesburg,South Africa,Waukesha,United States,3
+2014,Clackamas,United States,Guadalajara,Mexico,1
+2014,Clark,United States,Washoe,United States,2
+2014,Clayton,United States,Dadri,India,3
+2014,Clayton,United States,Hamilton,United States,1
+2014,Clayton,United States,New York,United States,2
+2014,Clayton,United States,Toronto,Canada,3
+2014,Clayton,United States,Westchester,United States,3
+2014,Cobb,United States,Sankari,India,1
+2014,Cochin,India,Erode,India,1
+2014,Cochin,India,Fort Tondiarpet,India,3
+2014,Cochin,India,Ghaziabad,India,1
+2014,Cochin,India,Gurgaon,India,2
+2014,Cochin,India,Harris,United States,1
+2014,Cochin,India,Kanpur,India,1
+2014,Cochin,India,King,United States,1
+2014,Cochin,India,Lucknow,India,1
+2014,Cochin,India,Monroe,United States,2
+2014,Cochin,India,Puducherry,India,1
+2014,Cochin,India,Saint-Sulpice,Switzerland,1
+2014,Cochin,India,Travis,United States,1
+2014,Cochin,India,Varanasi,India,1
+2014,Cochin,India,Vayalipad,India,1
+2014,"Cochrane, Unorganized, North Part",Canada,Hyderabad,India,1
+2014,"Cochrane, Unorganized, North Part",Canada,Issy-les-Moulineaux,France,2
+2014,"Cochrane, Unorganized, North Part",Canada,Malsch,Germany,2
+2014,"Cochrane, Unorganized, North Part",Canada,Middlesex,United States,1
+2014,"Cochrane, Unorganized, North Part",Canada,Pune,India,2
+2014,"Cochrane, Unorganized, North Part",Canada,Worcester,United States,3
+2014,Coimbatore,India,Fort Tondiarpet,India,6
+2014,Coimbatore,India,Harris,United States,1
+2014,Coimbatore,India,Periyakulam,India,1
+2014,Coimbatore,India,Prince George's,United States,1
+2014,Coimbatore,India,Saint Louis,United States,1
+2014,Coimbatore,India,Santa Clara,United States,8
+2014,Coimbatore,India,Summit,United States,1
+2014,Coimbatore,India,Tindivanam,India,1
+2014,Coimbatore,India,Tiruppur,India,4
+2014,Coimbatore,India,Washington,United States,40
+2014,Collier,United States,District of Columbia,United States,2
+2014,Collier,United States,Hennepin,United States,2
+2014,Collier,United States,Monroe,United States,1
+2014,Collier,United States,Prague,Czech Republic,1
+2014,Collier,United States,Travis,United States,3
+2014,Collin,United States,Cook,United States,6
+2014,Collin,United States,Dadri,India,1
+2014,Collin,United States,Dallas,United States,10
+2014,Collin,United States,Denton,United States,3
+2014,Collin,United States,Fort Tondiarpet,India,3
+2014,Collin,United States,Franklin,United States,1
+2014,Collin,United States,Fulton,United States,1
+2014,Collin,United States,Haridwar,India,1
+2014,Collin,United States,Hennepin,United States,1
+2014,Collin,United States,Hyderabad,India,14
+2014,Collin,United States,Istanbul,Turkey,1
+2014,Collin,United States,Mecklenburg,United States,1
+2014,Collin,United States,Morris,United States,1
+2014,Collin,United States,Ottawa,Canada,1
+2014,Collin,United States,Pune,India,3
+2014,Collin,United States,Ramsey,United States,1
+2014,Collin,United States,Saint Louis,United States,1
+2014,Collin,United States,San Bernardino,United States,1
+2014,Collin,United States,San Diego,United States,1
+2014,Collin,United States,Santa Clara,United States,2
+2014,Collin,United States,Shanghai,China,2
+2014,Collin,United States,Shimoga,India,1
+2014,Collin,United States,Sussex,United States,1
+2014,Collin,United States,Worcester,United States,1
+2014,Columbia,United States,Cuyahoga,United States,4
+2014,Columbia,United States,Delaware,United States,1
+2014,Columbia,United States,Fatehabad,India,1
+2014,Columbia,United States,Franklin,United States,1
+2014,Columbia,United States,Kawasaki,Japan,1
+2014,Columbia,United States,Lake,United States,4
+2014,Columbia,United States,Linden,Germany,1
+2014,Columbia,United States,Middlesex,United States,1
+2014,Columbia,United States,North Dumfries,Canada,1
+2014,Columbia,United States,Ontario,United States,1
+2014,Columbia,United States,Pune,India,1
+2014,Columbia,United States,South Cambridgeshire,United Kingdom,1
+2014,Columbia,United States,Summit,United States,1
+2014,Columbia,United States,Travis,United States,1
+2014,Columbia,United States,Waukesha,United States,1
+2014,Contra Costa,United States,Dutchess,United States,1
+2014,Contra Costa,United States,Franklin,United States,4
+2014,Contra Costa,United States,Hangzhou,China,7
+2014,Contra Costa,United States,Heidelberg,Germany,2
+2014,Contra Costa,United States,Hernando,United States,2
+2014,Contra Costa,United States,Hyderabad,India,3
+2014,Contra Costa,United States,Issy-les-Moulineaux,France,1
+2014,Contra Costa,United States,Monterey,United States,1
+2014,Contra Costa,United States,Multnomah,United States,2
+2014,Contra Costa,United States,Namakkal,India,1
+2014,Contra Costa,United States,Nassau,United States,2
+2014,Contra Costa,United States,Pierce,United States,1
+2014,Contra Costa,United States,Rice,United States,1
+2014,Contra Costa,United States,San Mateo,United States,10
+2014,Contra Costa,United States,Santa Clara,United States,10
+2014,Contra Costa,United States,Shanghai,China,26
+2014,Contra Costa,United States,Travis,United States,1
+2014,Contra Costa,United States,Trivandrum,India,2
+2014,Contra Costa,United States,Varanasi,India,1
+2014,Contra Costa,United States,Victoria,United States,1
+2014,Contra Costa,United States,Woerden,Netherlands,1
+2014,Contra Costa,United States,Xinghua,China,1
+2014,Cook,United States,Dacorum,United Kingdom,1
+2014,Cook,United States,Dallas,United States,2
+2014,Cook,United States,Dupage,United States,18
+2014,Cook,United States,Fairfield,United States,24
+2014,Cook,United States,Fukuoka,Japan,2
+2014,Cook,United States,Glen Eira,Australia,2
+2014,Cook,United States,Gulbarga,India,1
+2014,Cook,United States,HaMerkaz,Israel,1
+2014,Cook,United States,Joondalup,Australia,1
+2014,Cook,United States,Kane,United States,12
+2014,Cook,United States,Lucknow,India,1
+2014,Cook,United States,Nagpur,India,2
+2014,Cook,United States,New York,United States,13
+2014,Cook,United States,Pickens,United States,1
+2014,Cook,United States,Pune,India,13
+2014,Cook,United States,Qingjiang,China,3
+2014,Cook,United States,San Bernardino,United States,2
+2014,Cook,United States,San Mateo,United States,1
+2014,Cook,United States,Santa Clara,United States,1
+2014,Cook,United States,Se,Brazil,32
+2014,Cook,United States,Shanghai,China,2
+2014,Cook,United States,Tongchuan,China,1
+2014,Cook,United States,Union,United States,1
+2014,Cook,United States,Wake,United States,2
+2014,Cook,United States,Wayne,United States,1
+2014,Copacabana,Brazil,Madrid,Spain,4
+2014,Copacabana,Brazil,New York,United States,1
+2014,Copacabana,Brazil,Rockland,United States,2
+2014,Copacabana,Brazil,Se,Brazil,1
+2014,Cork,Ireland,Kopanong,South Africa,1
+2014,Cruzeiro,Brazil,Se,Brazil,1
+2014,Culiacán,Mexico,Imuris,Mexico,1
+2014,Culiacán,Mexico,Nogales,Mexico,3
+2014,Culiacán,Mexico,Santa Cruz,United States,1
+2014,Cumberland,United States,Essex,United States,6
+2014,Cumberland,United States,Fort Tondiarpet,India,2
+2014,Cumberland,United States,Ghaziabad,India,1
+2014,Cumberland,United States,Patiala,India,1
+2014,Cuyahoga,United States,Delaware,United States,3
+2014,Cuyahoga,United States,Kawasaki,Japan,3
+2014,Cuyahoga,United States,Lake,United States,6
+2014,Cuyahoga,United States,Linden,Germany,1
+2014,Cuyahoga,United States,North Dumfries,Canada,1
+2014,Cuyahoga,United States,Ontario,United States,3
+2014,Cuyahoga,United States,Se,Brazil,1
+2014,Cuyahoga,United States,Summit,United States,3
+2014,Cuyahoga,United States,Waukesha,United States,1
+2014,Dacorum,United Kingdom,HaMerkaz,Israel,1
+2014,Dacorum,United Kingdom,Shanghai,China,1
+2014,Dadri,India,Delhi,India,59
+2014,Dadri,India,Exeter,United Kingdom,2
+2014,Dadri,India,Faridabad,India,5
+2014,Dadri,India,Fort Tondiarpet,India,3
+2014,Dadri,India,Ghaziabad,India,31
+2014,Dadri,India,Glasgow,United Kingdom,2
+2014,Dadri,India,Gurgaon,India,12
+2014,Dadri,India,Hamilton,United States,1
+2014,Dadri,India,Hyderabad,India,5
+2014,Dadri,India,Indore,India,5
+2014,Dadri,India,Jhunjhunun,India,1
+2014,Dadri,India,Kalka,India,1
+2014,Dadri,India,Karur,India,1
+2014,Dadri,India,Kharar,India,2
+2014,Dadri,India,King,United States,1
+2014,Dadri,India,Larimer,United States,2
+2014,Dadri,India,Lucknow,India,1
+2014,Dadri,India,Ludhiana,India,1
+2014,Dadri,India,Meerut,India,1
+2014,Dadri,India,Moscow City,Russia,2
+2014,Dadri,India,Neukirch,Germany,1
+2014,Dadri,India,New Castle,United States,1
+2014,Dadri,India,New York,United States,3
+2014,Dadri,India,Norfolk,United States,2
+2014,Dadri,India,Oberbergkirchen,Germany,1
+2014,Dadri,India,Palwal,India,1
+2014,Dadri,India,Renfrewshire,United Kingdom,2
+2014,Dadri,India,Rohtak,India,2
+2014,Dadri,India,San Diego,United States,2
+2014,Dadri,India,San Francisco,United States,2
+2014,Dadri,India,Santa Clara,United States,13
+2014,Dadri,India,Seoul,South Korea,3
+2014,Dadri,India,Shimoga,India,1
+2014,Dadri,India,Sikandarabad,India,7
+2014,Dadri,India,Sirsa,India,2
+2014,Dadri,India,Taufkirchen,Germany,1
+2014,Dadri,India,Toronto,Canada,3
+2014,Dadri,India,Travacò Siccomario,Italy,2
+2014,Dadri,India,Travis,United States,2
+2014,Dadri,India,Westchester,United States,3
+2014,Dadri,India,Wigan,United Kingdom,3
+2014,Dakota,United States,Dallas,United States,1
+2014,Dakota,United States,Denver,United States,1
+2014,Dakota,United States,Ellis,United States,1
+2014,Dakota,United States,Essex,United States,2
+2014,Dakota,United States,Lee,United States,1
+2014,Dakota,United States,New York,United States,1
+2014,Dakota,United States,Orange,United States,1
+2014,Dakota,United States,Turaiyur,India,1
+2014,Dakota,United States,Washington,United States,1
+2014,Dakota,United States,Zhuhai,China,1
+2014,Dalian,China,Hangzhou,China,1
+2014,Dalian,China,Shanghai,China,1
+2014,Dalian,China,Shenzhen,China,3
+2014,Dallas,United States,Denton,United States,10
+2014,Dallas,United States,Ellis,United States,1
+2014,Dallas,United States,Fort Tondiarpet,India,5
+2014,Dallas,United States,Hillsborough,United States,5
+2014,Dallas,United States,Hyderabad,India,9
+2014,Dallas,United States,Middlesex,United States,2
+2014,Dallas,United States,Orange,United States,1
+2014,Dallas,United States,Pasco,United States,2
+2014,Dallas,United States,Periyakulam,India,1
+2014,Dallas,United States,Pune,India,1
+2014,Dallas,United States,Qingjiang,China,1
+2014,Dallas,United States,Sacramento,United States,1
+2014,Dallas,United States,San Mateo,United States,2
+2014,Dallas,United States,Santa Clara,United States,1
+2014,Dallas,United States,Shanghai,China,2
+2014,Dallas,United States,São Pedro do Cordeiro,Brazil,1
+2014,Dallas,United States,Tarrant,United States,2
+2014,Dallas,United States,Wake,United States,2
+2014,Dallas,United States,Westchester,United States,1
+2014,Dane,United States,Orange,United States,1
+2014,Dane,United States,Santa Clara,United States,1
+2014,Dane,United States,Shanghai,China,4
+2014,Daqina,China,Shanghai,China,2
+2014,Darmstadt,Germany,Frankfurt am Main,Germany,1
+2014,Darmstadt,Germany,Leipzig,Germany,1
+2014,Davangere,India,Mandvi,India,1
+2014,Davangere,India,Nanjangud,India,1
+2014,Davidson,United States,Los Angeles,United States,1
+2014,Davidson,United States,Wake,United States,2
+2014,Davidson,United States,Williamson,United States,1
+2014,DeKalb,United States,Pruszków,Poland,1
+2014,DeKalb,United States,San Francisco,United States,2
+2014,DeKalb,United States,Santa Clara,United States,1
+2014,Degana,India,Egmore Nungabakkam,India,1
+2014,Degana,India,Saidapet,India,1
+2014,Dehra Dun,India,Delhi,India,2
+2014,Dehra Dun,India,Faridabad,India,1
+2014,Dehra Dun,India,Mumbai,India,1
+2014,Dehra Dun,India,Santa Clara,United States,3
+2014,Dehra Dun,India,Trivandrum,India,1
+2014,Delaware,United States,Gloucester,United States,1
+2014,Delaware,United States,Habersham,United States,1
+2014,Delaware,United States,Hennepin,United States,3
+2014,Delaware,United States,Kawasaki,Japan,1
+2014,Delaware,United States,Lake,United States,1
+2014,Delaware,United States,Mercer,United States,1
+2014,Delaware,United States,Montgomery,United States,1
+2014,Delaware,United States,Ontario,United States,1
+2014,Delaware,United States,Ramsey,United States,1
+2014,Delaware,United States,Santa Clara,United States,1
+2014,Delaware,United States,Summit,United States,1
+2014,Delaware,United States,Suzhou,China,1
+2014,Delaware,United States,Washington,United States,1
+2014,Delhi,India,Dupage,United States,1
+2014,Delhi,India,Eindhoven,Netherlands,1
+2014,Delhi,India,Erie,United States,1
+2014,Delhi,India,Essex,United States,1
+2014,Delhi,India,Faridabad,India,4
+2014,Delhi,India,Fort Tondiarpet,India,2
+2014,Delhi,India,Frankfurt am Main,Germany,1
+2014,Delhi,India,Ghaziabad,India,36
+2014,Delhi,India,Grenoble,France,2
+2014,Delhi,India,Gurgaon,India,26
+2014,Delhi,India,Haora,India,2
+2014,Delhi,India,Herrenberg,Germany,2
+2014,Delhi,India,Hidalgo,United States,2
+2014,Delhi,India,Hyderabad,India,32
+2014,Delhi,India,Indore,India,1
+2014,Delhi,India,Jaipur,India,1
+2014,Delhi,India,Jhunjhunun,India,1
+2014,Delhi,India,Jogipet,India,2
+2014,Delhi,India,Kanpur,India,2
+2014,Delhi,India,Karnal,India,2
+2014,Delhi,India,Kendujhar,India,1
+2014,Delhi,India,Kharar,India,2
+2014,Delhi,India,King,United States,3
+2014,Delhi,India,L'Haÿ-les-Roses,France,6
+2014,Delhi,India,Lake,United States,1
+2014,Delhi,India,Larimer,United States,2
+2014,Delhi,India,Lucknow,India,2
+2014,Delhi,India,Madurai,India,2
+2014,Delhi,India,Matosinhos,Portugal,1
+2014,Delhi,India,McLean,United States,1
+2014,Delhi,India,Medak,India,2
+2014,Delhi,India,Medchal,India,3
+2014,Delhi,India,Meerut,India,1
+2014,Delhi,India,Metzingen,Germany,1
+2014,Delhi,India,Middlesex,United States,2
+2014,Delhi,India,Monroe,United States,2
+2014,Delhi,India,Monterey,United States,1
+2014,Delhi,India,Mumbai,India,7
+2014,Delhi,India,Musiri,India,1
+2014,Delhi,India,Mylapore Tiruvallikk,India,2
+2014,Delhi,India,Norfolk,United States,1
+2014,Delhi,India,Orange,United States,1
+2014,Delhi,India,Palayankottai,India,2
+2014,Delhi,India,Patiala,India,2
+2014,Delhi,India,Rajahmundry,India,1
+2014,Delhi,India,Rewari,India,2
+2014,Delhi,India,Rockland,United States,1
+2014,Delhi,India,Roorkee,India,1
+2014,Delhi,India,Sagar,India,1
+2014,Delhi,India,Saint Albans,United Kingdom,1
+2014,Delhi,India,Saint Louis,United States,1
+2014,Delhi,India,Salt Lake,United States,4
+2014,Delhi,India,San Francisco,United States,8
+2014,Delhi,India,Santa Clara,United States,40
+2014,Delhi,India,Seoul,South Korea,3
+2014,Delhi,India,Seregno,Italy,1
+2014,Delhi,India,Sikandarabad,India,11
+2014,Delhi,India,Sonipat,India,2
+2014,Delhi,India,South Cambridgeshire,United Kingdom,1
+2014,Delhi,India,Stuttgart,Germany,1
+2014,Delhi,India,Tippecanoe,United States,2
+2014,Delhi,India,Travis,United States,6
+2014,Delhi,India,Trichur,India,1
+2014,Delhi,India,Tumkur,India,1
+2014,Delhi,India,Tübingen,Germany,1
+2014,Delhi,India,Valbonne,France,1
+2014,Delhi,India,Villeneuve-Loubet,France,1
+2014,Delhi,India,Wake,United States,1
+2014,Delhi,India,Westchester,United States,5
+2014,Denton,United States,Hillsborough,United States,1
+2014,Denton,United States,Hyderabad,India,2
+2014,Denton,United States,Pune,India,1
+2014,Denton,United States,Santa Clara,United States,1
+2014,Denton,United States,São Pedro do Cordeiro,Brazil,1
+2014,Denton,United States,Tarrant,United States,1
+2014,Denton,United States,Turaiyur,India,1
+2014,Denver,United States,Kent,United States,1
+2014,Denver,United States,Mambalam Gundy,India,2
+2014,Denver,United States,Washington,United States,1
+2014,Denver,United States,Zhuhai,China,1
+2014,Deoria,India,Kanpur,India,1
+2014,Dhanbad,India,Lund,Sweden,2
+2014,Dhanbad,India,Malmö,Sweden,1
+2014,Dhanbad,India,Vellinge,Sweden,2
+2014,Dharapuram,India,Fort Tondiarpet,India,1
+2014,Dharmapuri,India,Fort Tondiarpet,India,2
+2014,Dharmapuri,India,Hyderabad,India,1
+2014,Dist. Huajuapam,Mexico,Granada,Spain,3
+2014,Dist. Huajuapam,Mexico,Madrid,Spain,2
+2014,District of Columbia,United States,Marin,United States,1
+2014,District of Columbia,United States,Monroe,United States,1
+2014,District of Columbia,United States,Mérida,Mexico,1
+2014,District of Columbia,United States,Sydney,Australia,1
+2014,Distrito Federal,Mexico,Santa Clara,United States,1
+2014,Dodge,United States,Pima,United States,5
+2014,Dodge,United States,Pune,India,7
+2014,Dodge,United States,Tel Aviv,Israel,1
+2014,Domriaganj,India,Ghaziabad,India,1
+2014,Domriaganj,India,King,United States,1
+2014,Domène,France,Hyderabad,India,1
+2014,Domène,France,La Tronche,France,1
+2014,Domène,France,Lucknow,India,1
+2014,Dongguan,China,Hangzhou,China,1
+2014,Dongguan,China,Jinan,China,4
+2014,Dongguan,China,Shanghai,China,2
+2014,Dongguan,China,Shenzhen,China,2
+2014,Douglas,United States,Fulton,United States,1
+2014,Douglas,United States,Gent,Belgium,1
+2014,Douglas,United States,Gurgaon,India,4
+2014,Druten,Netherlands,Eindhoven,Netherlands,1
+2014,Druten,Netherlands,Hyderabad,India,1
+2014,Druten,Netherlands,Mayuram,India,1
+2014,Druten,Netherlands,Shanghai,China,1
+2014,Dublin,Ireland,Pune,India,1
+2014,Dublin,Ireland,Santa Clara,United States,1
+2014,Dundee,United Kingdom,Hyderabad,India,1
+2014,Dundee,United Kingdom,Saint Louis,United States,1
+2014,Dupage,United States,Fairfield,United States,8
+2014,Dupage,United States,Kane,United States,4
+2014,Dupage,United States,Lake,United States,1
+2014,Dupage,United States,Lucknow,India,1
+2014,Dupage,United States,McHenry,United States,1
+2014,Dupage,United States,McLean,United States,1
+2014,Dupage,United States,Monroe,United States,2
+2014,Dupage,United States,New Castle,United States,1
+2014,Dupage,United States,New York,United States,4
+2014,Dupage,United States,Orange,United States,2
+2014,Dupage,United States,Pickens,United States,1
+2014,Dupage,United States,Pune,India,5
+2014,Dupage,United States,Qingjiang,China,2
+2014,Dupage,United States,Saint Louis,United States,1
+2014,Dupage,United States,San Mateo,United States,1
+2014,Dupage,United States,Santa Clara,United States,2
+2014,Dupage,United States,Se,Brazil,4
+2014,Dupage,United States,Shanghai,China,2
+2014,Dupage,United States,Vijayawada,India,1
+2014,Dupage,United States,Vinukonda,India,1
+2014,Dupage,United States,Wayne,United States,1
+2014,Durham,United States,Granville,United States,1
+2014,Durham,United States,Guangzhou,China,1
+2014,Durham,United States,Hangzhou,China,1
+2014,Durham,United States,Harris,United States,3
+2014,Durham,United States,Mercer,United States,1
+2014,Durham,United States,Merrimack,United States,1
+2014,Durham,United States,Se,Brazil,4
+2014,Durham,United States,Shanghai,China,13
+2014,Durham,United States,Shenzhen,China,2
+2014,Durham,United States,Travis,United States,1
+2014,Durham,United States,Wake,United States,3
+2014,Durham,United States,Westchester,United States,1
+2014,Dutchess,United States,Fayette,United States,1
+2014,Dutchess,United States,Fort Tondiarpet,India,1
+2014,Dutchess,United States,Imphal,India,1
+2014,Dutchess,United States,Middlesex,United States,1
+2014,Dutchess,United States,Monmouth,United States,1
+2014,Dutchess,United States,Nashik,India,1
+2014,Dutchess,United States,Nezahualcóyotl,Mexico,1
+2014,Dutchess,United States,Orange,United States,1
+2014,Dutchess,United States,Pune,India,2
+2014,Dutchess,United States,Shanghai,China,1
+2014,Dutchess,United States,Shenzhen,China,2
+2014,Dutchess,United States,Stuttgart,Germany,1
+2014,Dutchess,United States,Travis,United States,1
+2014,Dutchess,United States,Westchester,United States,6
+2014,Duval,United States,Pune,India,1
+2014,Eagle,United States,Huzhou,China,1
+2014,Eagle,United States,Jinhua,China,1
+2014,Eagle,United States,Lancaster,United States,2
+2014,Eagle,United States,Pima,United States,3
+2014,Eagle,United States,Shanghai,China,8
+2014,Eastleigh,United Kingdom,Toronto,Canada,1
+2014,Eastleigh,United Kingdom,Travis,United States,2
+2014,Ecublens,Switzerland,Istanbul,Turkey,2
+2014,Ecublens,Switzerland,Lutry,Switzerland,2
+2014,Egmore Nungabakkam,India,Fort Tondiarpet,India,1
+2014,Egmore Nungabakkam,India,Saidapet,India,1
+2014,Eindhoven,Netherlands,Hangzhou,China,3
+2014,Eindhoven,Netherlands,Hyderabad,India,1
+2014,Eindhoven,Netherlands,Mayuram,India,1
+2014,Eindhoven,Netherlands,Shanghai,China,2
+2014,Ekurhuleni,South Africa,Founex,Switzerland,1
+2014,Ekurhuleni,South Africa,Trélex,Switzerland,1
+2014,El Dorado,United States,Hanko,Finland,3
+2014,El Dorado,United States,Hillsborough,United States,1
+2014,El Dorado,United States,Hyderabad,India,1
+2014,El Dorado,United States,Lund,Sweden,3
+2014,El Dorado,United States,Malmö,Sweden,6
+2014,El Dorado,United States,Nurmijärvi,Finland,3
+2014,El Dorado,United States,Placer,United States,6
+2014,El Dorado,United States,Pune,India,1
+2014,El Dorado,United States,Sacramento,United States,11
+2014,El Dorado,United States,Shenzhen,China,1
+2014,El Paso,United States,Esplugues de Llobregat,Spain,2
+2014,El Paso,United States,Manatee,United States,1
+2014,El Paso,United States,Palghat,India,2
+2014,El Paso,United States,Santa Clara,United States,5
+2014,El Paso,United States,Xinhuang Dong Dongzu,China,1
+2014,Erie,United States,Hyderabad,India,1
+2014,Erie,United States,San Diego,United States,5
+2014,Erie,United States,San Francisco,United States,1
+2014,Erie,United States,Santa Clara,United States,2
+2014,Erode,India,Fort Tondiarpet,India,3
+2014,Erode,India,Lucknow,India,1
+2014,Erode,India,Pollachi,India,1
+2014,Erode,India,Tiruppur,India,1
+2014,Erode,India,Udumalaippettai,India,1
+2014,Erode,India,Varanasi,India,1
+2014,Erode,India,Vayalipad,India,1
+2014,Erongarícuaro,Mexico,Zapopan,Mexico,1
+2014,Eslöv,Sweden,Shenzhen,China,2
+2014,Esplugues de Llobregat,Spain,Manatee,United States,2
+2014,Esplugues de Llobregat,Spain,Xinhuang Dong Dongzu,China,2
+2014,Essex,United States,Fort Tondiarpet,India,2
+2014,Essex,United States,Ghaziabad,India,2
+2014,Essex,United States,Hillsborough,United States,2
+2014,Essex,United States,Kovilpatti,India,3
+2014,Essex,United States,Le Pecq,France,1
+2014,Essex,United States,Los Angeles,United States,1
+2014,Essex,United States,Maricopa,United States,1
+2014,Essex,United States,Mercer,United States,2
+2014,Essex,United States,Monmouth,United States,1
+2014,Essex,United States,Morris,United States,1
+2014,Essex,United States,New York,United States,1
+2014,Essex,United States,Patiala,India,2
+2014,Essex,United States,Richmond,United States,1
+2014,Essex,United States,Shanghai,China,1
+2014,Essex,United States,Turaiyur,India,4
+2014,Essex,United States,Union,United States,1
+2014,Essex,United States,Westchester,United States,5
+2014,Essex,United States,Worcester,United States,1
+2014,Esslingen am Neckar,Germany,Schelklingen,Germany,1
+2014,Esslingen am Neckar,Germany,Shenzhen,China,1
+2014,Ethekwini,South Africa,Niagara,United States,1
+2014,Exeter,United Kingdom,Ghaziabad,India,1
+2014,Exeter,United Kingdom,Norfolk,United States,1
+2014,Eysins,Switzerland,Shenzhen,China,3
+2014,Fairfax,United States,Leavenworth,United States,1
+2014,Fairfax,United States,Philadelphia,United States,1
+2014,Fairfax,United States,Trichur,India,1
+2014,Fairfax City,United States,Hyderabad,India,1
+2014,Fairfax City,United States,Middlesex,United States,1
+2014,Fairfield,United States,Fillmore,United States,1
+2014,Fairfield,United States,Hyderabad,India,1
+2014,Fairfield,United States,Kane,United States,8
+2014,Fairfield,United States,Los Alamos,United States,1
+2014,Fairfield,United States,New York,United States,9
+2014,Fairfield,United States,Pune,India,2
+2014,Fairfield,United States,Putnam,United States,1
+2014,Fairfield,United States,Richmond,United States,1
+2014,Fairfield,United States,Se,Brazil,8
+2014,Fairfield,United States,Wake,United States,1
+2014,Fairfield,United States,Westchester,United States,5
+2014,Fairfield,United States,Yates,United States,1
+2014,Faridabad,India,Forsyth,United States,1
+2014,Faridabad,India,Frankfurt am Main,Germany,1
+2014,Faridabad,India,Ghaziabad,India,3
+2014,Faridabad,India,Gurgaon,India,1
+2014,Faridabad,India,Hays,United States,1
+2014,Faridabad,India,Hyderabad,India,1
+2014,Faridabad,India,Matosinhos,Portugal,1
+2014,Faridabad,India,Mumbai,India,1
+2014,Faridabad,India,Nassau,United States,1
+2014,Faridabad,India,Se,Brazil,1
+2014,Faridabad,India,Travacò Siccomario,Italy,3
+2014,Faridabad,India,Treviolo,Italy,1
+2014,Faridabad,India,Vijayawada,India,1
+2014,Faridabad,India,Westchester,United States,1
+2014,Faridabad,India,Williamson,United States,1
+2014,Farroupilha,Brazil,Porto Alegre,Brazil,5
+2014,Fatehabad,India,HaZafon,Israel,2
+2014,Fatehabad,India,Haifa,Israel,1
+2014,Fatehabad,India,Kanpur,India,1
+2014,Fatehabad,India,Travis,United States,1
+2014,Fayette,United States,Middlesex,United States,1
+2014,Fayette,United States,Nashik,India,1
+2014,Fayette,United States,New York,United States,1
+2014,Fayette,United States,Pune,India,1
+2014,Fayette,United States,Se,Brazil,2
+2014,Fayette,United States,Westchester,United States,1
+2014,Fenyang,China,Shanghai,China,1
+2014,Fife,United Kingdom,Hyderabad,India,6
+2014,Fife,United Kingdom,Vinukonda,India,2
+2014,Fillmore,United States,New York,United States,1
+2014,Fillmore,United States,Putnam,United States,1
+2014,Fillmore,United States,Westchester,United States,6
+2014,Fillmore,United States,Yates,United States,2
+2014,Firozpur,India,Monroe,United States,1
+2014,Firozpur,India,Wake,United States,1
+2014,Flores,Brazil,Hortolândia,Brazil,1
+2014,Florianopolis,Brazil,Melbourne,Australia,2
+2014,Florianopolis,Brazil,Oxford,United Kingdom,2
+2014,Florianopolis,Brazil,Se,Brazil,4
+2014,Florianopolis,Brazil,Stonnington,Australia,1
+2014,Forsyth,United States,Fulton,United States,1
+2014,Forsyth,United States,Gwinnett,United States,2
+2014,Forsyth,United States,Hyderabad,India,1
+2014,Forsyth,United States,Nassau,United States,2
+2014,Forsyth,United States,San Mateo,United States,1
+2014,Forsyth,United States,Santa Clara,United States,1
+2014,Forsyth,United States,Travis,United States,1
+2014,Forsyth,United States,Westchester,United States,2
+2014,Fort Bend,United States,Hyderabad,India,1
+2014,Fort Bend,United States,Kent,United States,2
+2014,Fort Bend,United States,Orange,United States,1
+2014,Fort Bend,United States,Pune,India,1
+2014,Fort Tondiarpet,India,Gladsaxe,Denmark,1
+2014,Fort Tondiarpet,India,Guntur,India,1
+2014,Fort Tondiarpet,India,Gurgaon,India,2
+2014,Fort Tondiarpet,India,Gwinnett,United States,20
+2014,Fort Tondiarpet,India,Harris,United States,17
+2014,Fort Tondiarpet,India,Hubli,India,1
+2014,Fort Tondiarpet,India,Hyderabad,India,13
+2014,Fort Tondiarpet,India,Karlsruhe,Germany,1
+2014,Fort Tondiarpet,India,King,United States,43
+2014,Fort Tondiarpet,India,Kota,India,1
+2014,Fort Tondiarpet,India,Kumbakonam,India,2
+2014,Fort Tondiarpet,India,Kurnool,India,4
+2014,Fort Tondiarpet,India,Lucknow,India,2
+2014,Fort Tondiarpet,India,Madurai,India,3
+2014,Fort Tondiarpet,India,Maricopa,United States,1
+2014,Fort Tondiarpet,India,Mecklenburg,United States,5
+2014,Fort Tondiarpet,India,Monmouth,United States,1
+2014,Fort Tondiarpet,India,Monroe,United States,7
+2014,Fort Tondiarpet,India,Mumbai,India,5
+2014,Fort Tondiarpet,India,New York,United States,6
+2014,Fort Tondiarpet,India,Paderborn,Germany,1
+2014,Fort Tondiarpet,India,Periyakulam,India,2
+2014,Fort Tondiarpet,India,Perundurai,India,1
+2014,Fort Tondiarpet,India,Plymouth,United States,1
+2014,Fort Tondiarpet,India,Pollachi,India,4
+2014,Fort Tondiarpet,India,Puducherry,India,1
+2014,Fort Tondiarpet,India,Pune,India,3
+2014,Fort Tondiarpet,India,Saint Louis,United States,2
+2014,Fort Tondiarpet,India,San Bernardino,United States,1
+2014,Fort Tondiarpet,India,San Diego,United States,4
+2014,Fort Tondiarpet,India,San Francisco,United States,3
+2014,Fort Tondiarpet,India,San Mateo,United States,1
+2014,Fort Tondiarpet,India,Santa Clara,United States,14
+2014,Fort Tondiarpet,India,Sonipat,India,1
+2014,Fort Tondiarpet,India,Tindivanam,India,4
+2014,Fort Tondiarpet,India,Tiruchchirappalli,India,5
+2014,Fort Tondiarpet,India,Tiruppur,India,2
+2014,Fort Tondiarpet,India,Tiruvannamalai,India,1
+2014,Fort Tondiarpet,India,Travis,United States,4
+2014,Fort Tondiarpet,India,Trivandrum,India,2
+2014,Fort Tondiarpet,India,Tumkur,India,1
+2014,Fort Tondiarpet,India,Turaiyur,India,2
+2014,Fort Tondiarpet,India,Union,United States,1
+2014,Fort Tondiarpet,India,Varanasi,India,2
+2014,Fort Tondiarpet,India,Vayalipad,India,2
+2014,Fort Tondiarpet,India,Vellore,India,4
+2014,Fort Tondiarpet,India,Virudunagar,India,4
+2014,Fort Tondiarpet,India,Vishakhapatnam,India,1
+2014,Fort Tondiarpet,India,Wake,United States,3
+2014,Fort Tondiarpet,India,Washington,United States,3
+2014,Fort Tondiarpet,India,Welwyn Hatfield,United Kingdom,1
+2014,Fort Tondiarpet,India,Westchester,United States,7
+2014,Foshan,China,Guangzhou,China,1
+2014,Foshan,China,Hangzhou,China,1
+2014,Foshan,China,Shanghai,China,17
+2014,Foshan,China,Shenzhen,China,10
+2014,Foshan,China,Xiangtan,China,2
+2014,Foshan,China,Yangzhou,China,1
+2014,Founex,Switzerland,Trélex,Switzerland,1
+2014,Franco da Rocha,Brazil,New York,United States,1
+2014,Franco da Rocha,Brazil,Se,Brazil,2
+2014,Frankfurt am Main,Germany,Ghaziabad,India,1
+2014,Frankfurt am Main,Germany,Leipzig,Germany,1
+2014,Frankfurt am Main,Germany,Matosinhos,Portugal,1
+2014,Franklin,United States,Fulton,United States,1
+2014,Franklin,United States,Glen Eira,Australia,1
+2014,Franklin,United States,Hangzhou,China,7
+2014,Franklin,United States,Hyderabad,India,11
+2014,Franklin,United States,Kumta,India,1
+2014,Franklin,United States,Mecklenburg,United States,1
+2014,Franklin,United States,Merrimack,United States,2
+2014,Franklin,United States,Middlesex,United States,1
+2014,Franklin,United States,Morris,United States,1
+2014,Franklin,United States,Pune,India,3
+2014,Franklin,United States,Saint Louis,United States,1
+2014,Franklin,United States,San Bernardino,United States,1
+2014,Franklin,United States,San Mateo,United States,1
+2014,Franklin,United States,Santa Clara,United States,3
+2014,Franklin,United States,Shanghai,China,9
+2014,Franklin,United States,Suffolk,United States,1
+2014,Franklin,United States,Sussex,United States,1
+2014,Franklin,United States,Victoria,United States,1
+2014,Franklin,United States,Wuhan,China,1
+2014,Fukuoka,Japan,Joondalup,Australia,2
+2014,Fulton,United States,Gent,Belgium,1
+2014,Fulton,United States,Gurgaon,India,4
+2014,Fulton,United States,Hyderabad,India,11
+2014,Fulton,United States,Khammam,India,1
+2014,Fulton,United States,King,United States,1
+2014,Fulton,United States,Mecklenburg,United States,2
+2014,Fulton,United States,Middlesex,United States,2
+2014,Fulton,United States,Morris,United States,1
+2014,Fulton,United States,Saint Louis,United States,1
+2014,Fulton,United States,San Bernardino,United States,1
+2014,Fulton,United States,San Mateo,United States,2
+2014,Fulton,United States,Sussex,United States,1
+2014,Fulton,United States,Trichur,India,2
+2014,Fulton,United States,Turaiyur,India,1
+2014,Fuzhou,China,Guangzhou,China,1
+2014,Fuzhou,China,Hangzhou,China,2
+2014,Fuzhou,China,Shenzhen,China,3
+2014,Fuzhou,China,Xiamen,China,2
+2014,Gajapatinagaram,India,Kangra,India,1
+2014,Galway,Ireland,Guntur,India,2
+2014,Galway,Ireland,Middlesex,United States,2
+2014,Galway,Ireland,Trivandrum,India,2
+2014,Gandhinagar,India,Los Angeles,United States,3
+2014,Gannavaram,India,Palghat,India,1
+2014,Garching b. München,Germany,Schenectady,United States,4
+2014,Gaston,United States,Mecklenburg,United States,3
+2014,Gaston,United States,Mumbai,India,1
+2014,Gdańsk,Poland,Multnomah,United States,1
+2014,Gdańsk,Poland,Washington,United States,2
+2014,Gent,Belgium,Gurgaon,India,4
+2014,Ghaziabad,India,Glasgow,United Kingdom,2
+2014,Ghaziabad,India,Gurgaon,India,1
+2014,Ghaziabad,India,Hyderabad,India,3
+2014,Ghaziabad,India,Kalka,India,1
+2014,Ghaziabad,India,Kanpur,India,1
+2014,Ghaziabad,India,King,United States,1
+2014,Ghaziabad,India,L'Haÿ-les-Roses,France,3
+2014,Ghaziabad,India,Matosinhos,Portugal,1
+2014,Ghaziabad,India,Moscow City,Russia,2
+2014,Ghaziabad,India,Norfolk,United States,1
+2014,Ghaziabad,India,Oberbergkirchen,Germany,1
+2014,Ghaziabad,India,Panaji,India,1
+2014,Ghaziabad,India,Patiala,India,1
+2014,Ghaziabad,India,Ramanathapuram,India,1
+2014,Ghaziabad,India,Renfrewshire,United Kingdom,2
+2014,Ghaziabad,India,Salt Lake,United States,2
+2014,Ghaziabad,India,San Diego,United States,1
+2014,Ghaziabad,India,Santa Clara,United States,5
+2014,Ghaziabad,India,Sikandarabad,India,5
+2014,Ghaziabad,India,Thanesar,India,1
+2014,Ghaziabad,India,Travis,United States,1
+2014,Ghaziabad,India,Wigan,United Kingdom,3
+2014,Gila,United States,Utah,United States,1
+2014,Gladsaxe,Denmark,Saidapet,India,1
+2014,Glasgow,United Kingdom,Renfrewshire,United Kingdom,2
+2014,Glasgow,United Kingdom,Wigan,United Kingdom,2
+2014,Glen Eira,Australia,Hillsborough,United States,1
+2014,Glen Eira,Australia,New York,United States,1
+2014,Glen Eira,Australia,Orange,United States,1
+2014,Glen Eira,Australia,Pune,India,7
+2014,Glen Eira,Australia,Vijayawada,India,1
+2014,Gloucester,United States,Habersham,United States,1
+2014,Gloucester,United States,Santa Clara,United States,1
+2014,Gloucester,United States,Suzhou,China,1
+2014,Goch,Germany,Hyderabad,India,1
+2014,Goioxim,Brazil,Montgomery,United States,4
+2014,Gold Coast,Australia,Portage,United States,1
+2014,Gold Coast,Australia,Solano,United States,1
+2014,Gold Coast,Australia,Travis,United States,1
+2014,Goodhue,United States,Hyderabad,India,1
+2014,Goodhue,United States,Monroe,United States,1
+2014,Goodhue,United States,Olmsted,United States,1
+2014,Goyang,South Korea,Seoul,South Korea,1
+2014,Goyang,South Korea,Shenzhen,China,1
+2014,Goyang,South Korea,Ulsan,China,1
+2014,Grafton,United States,Turaiyur,India,1
+2014,Granada,Spain,Madrid,Spain,6
+2014,Granville,United States,Shenzhen,China,1
+2014,Granville,United States,Wake,United States,3
+2014,Greenlee,United States,Kumbakonam,India,1
+2014,Greenlee,United States,Palayankottai,India,2
+2014,Greenlee,United States,Sattankulam,India,1
+2014,Greenville,United States,Janglat Mandi,India,4
+2014,Greenville,United States,Kocaeli Merkezi,Turkey,3
+2014,Greenville,United States,Saratoga,United States,3
+2014,Guadalajara,Mexico,Hermosillo,Mexico,1
+2014,Guadalajara,Mexico,Multnomah,United States,2
+2014,Guadalajara,Mexico,Pima,United States,7
+2014,Guadalajara,Mexico,San Francisco,United States,3
+2014,Guadalajara,Mexico,Stanislaus,United States,1
+2014,Guadalajara,Mexico,Travis,United States,2
+2014,Guadalajara,Mexico,Washington,United States,7
+2014,Guadalajara,Mexico,Washoe,United States,3
+2014,Guadalajara,Mexico,Zapopan,Mexico,12
+2014,Guadalupe,Mexico,Monterrey,Mexico,4
+2014,Guangzhou,China,Hangzhou,China,1
+2014,Guangzhou,China,Harris,United States,3
+2014,Guangzhou,China,Jiangmen,China,2
+2014,Guangzhou,China,Kalamazoo,United States,1
+2014,Guangzhou,China,King,United States,6
+2014,Guangzhou,China,Martin,United States,1
+2014,Guangzhou,China,Merrimack,United States,1
+2014,Guangzhou,China,Nanjing,China,1
+2014,Guangzhou,China,New York,United States,1
+2014,Guangzhou,China,Peterborough,United Kingdom,1
+2014,Guangzhou,China,Saint Lucie,United States,1
+2014,Guangzhou,China,Santa Clara,United States,9
+2014,Guangzhou,China,Shanghai,China,3
+2014,Guangzhou,China,Shenzhen,China,42
+2014,Guangzhou,China,Zhuhai,China,10
+2014,Guarulhos,Brazil,Itaim Bibi,Brazil,1
+2014,Guarulhos,Brazil,Jardim São Luis,Brazil,1
+2014,Guarulhos,Brazil,Moreilandia,Brazil,1
+2014,Guarulhos,Brazil,Perdizes,Brazil,1
+2014,Guarulhos,Brazil,São João d'Aliança,Brazil,1
+2014,Gulbarga,India,Kanpur,India,1
+2014,Gulbarga,India,Sepulveda Blvd,India,1
+2014,Guntur,India,Middlesex,United States,1
+2014,Guntur,India,Trivandrum,India,1
+2014,Guntur,India,Vishakhapatnam,India,1
+2014,Gurgaon,India,Hillsborough,United States,2
+2014,Gurgaon,India,Hyderabad,India,35
+2014,Gurgaon,India,Madurai,India,1
+2014,Gurgaon,India,Markham,Canada,1
+2014,Gurgaon,India,Mecklenburg,United States,2
+2014,Gurgaon,India,Montgomery,United States,1
+2014,Gurgaon,India,Montréal,Canada,3
+2014,Gurgaon,India,Mumbai,India,4
+2014,Gurgaon,India,Palayankottai,India,1
+2014,Gurgaon,India,Roorkee,India,1
+2014,Gurgaon,India,Travis,United States,2
+2014,Gurgaon,India,Trichur,India,1
+2014,Gurgaon,India,Vinukonda,India,2
+2014,Gurgaon,India,Wake,United States,1
+2014,Gwalior,India,Jahazpur,India,1
+2014,Gwalior,India,Moradabad,India,1
+2014,Gwalior,India,Trichur,India,1
+2014,Gwinnett,United States,Saint Louis,United States,1
+2014,Gwinnett,United States,Santa Clara,United States,1
+2014,Gwinnett,United States,Travis,United States,2
+2014,Gärtringen,Germany,Stuttgart,Germany,1
+2014,Gärtringen,Germany,Williamson,United States,1
+2014,Göttingen,Germany,Taufkirchen (Vils),Germany,1
+2014,Göttingen,Germany,Washington,United States,1
+2014,HaMerkaz,Israel,Haifa,Israel,4
+2014,HaMerkaz,Israel,Jerusalem,Israel,1
+2014,HaMerkaz,Israel,Kauai,United States,2
+2014,HaMerkaz,Israel,New Westminster,Canada,1
+2014,HaMerkaz,Israel,Nkonkobe,South Africa,1
+2014,HaMerkaz,Israel,Oakland,United States,1
+2014,HaMerkaz,Israel,Paris,France,1
+2014,HaMerkaz,Israel,Plymouth,United States,2
+2014,HaMerkaz,Israel,Porto Alegre,Brazil,2
+2014,HaMerkaz,Israel,Sacramento,United States,2
+2014,HaMerkaz,Israel,Shanghai,China,1
+2014,HaMerkaz,Israel,Sinan,China,1
+2014,HaMerkaz,Israel,Tai'an,China,1
+2014,HaMerkaz,Israel,Tel Aviv,Israel,5
+2014,HaMerkaz,Israel,Turate,Italy,2
+2014,HaMerkaz,Israel,Vancouver,Canada,2
+2014,HaZafon,Israel,Haifa,Israel,3
+2014,HaZafon,Israel,Istanbul,Turkey,2
+2014,HaZafon,Israel,Shanghai,China,1
+2014,HaZafon,Israel,Tel Aviv,Israel,1
+2014,Habersham,United States,Santa Clara,United States,1
+2014,Habersham,United States,Suzhou,China,1
+2014,Haifa,Israel,Istanbul,Turkey,2
+2014,Haifa,Israel,Middlesex,United States,1
+2014,Haifa,Israel,Multnomah,United States,1
+2014,Haifa,Israel,Mumbai,India,2
+2014,Haifa,Israel,Sacramento,United States,5
+2014,Haifa,Israel,San Francisco,United States,2
+2014,Haifa,Israel,Santa Clara,United States,3
+2014,Haifa,Israel,Tel Aviv,Israel,5
+2014,Haifa,Israel,Washington,United States,10
+2014,Haifa,Israel,Yolo,United States,1
+2014,Hamburg,Germany,Springe,Germany,1
+2014,Hamilton,United States,Hyderabad,India,1
+2014,Hamilton,United States,Shanghai,China,2
+2014,Hamilton,United States,Toronto,Canada,1
+2014,Hamilton,United States,Westchester,United States,1
+2014,Hamilton,United States,Williamson,United States,1
+2014,Hampshire,United States,Marin,United States,1
+2014,Hampshire,United States,Merrimack,United States,1
+2014,Hampshire,United States,San Mateo,United States,2
+2014,Hampshire,United States,Santa Clara,United States,1
+2014,Hangzhou,China,Harris,United States,3
+2014,Hangzhou,China,Hefei,China,3
+2014,Hangzhou,China,Jinan,China,4
+2014,Hangzhou,China,Lanzhou,China,1
+2014,Hangzhou,China,Merrimack,United States,1
+2014,Hangzhou,China,San Bernardino,United States,4
+2014,Hangzhou,China,San Diego,United States,2
+2014,Hangzhou,China,Santa Clara,United States,14
+2014,Hangzhou,China,Shanghai,China,7
+2014,Hangzhou,China,Shenzhen,China,60
+2014,Hangzhou,China,Suffolk,United States,1
+2014,Hangzhou,China,Suzhou,China,1
+2014,Hangzhou,China,Travis,United States,2
+2014,Hangzhou,China,Wuhan,China,6
+2014,Hangzhou,China,Wuxi,China,1
+2014,Hangzhou,China,Xiangtan,China,1
+2014,Hangzhou,China,Zengcheng,China,1
+2014,Hanko,Finland,Lund,Sweden,1
+2014,Hanko,Finland,Malmö,Sweden,2
+2014,Hanko,Finland,Nurmijärvi,Finland,1
+2014,Hanko,Finland,Placer,United States,2
+2014,Hanko,Finland,Sacramento,United States,2
+2014,Hanmakonda,India,Hyderabad,India,4
+2014,Hanmakonda,India,Jogipet,India,1
+2014,Haora,India,Tippecanoe,United States,1
+2014,Harbin,China,Helong,China,1
+2014,Harbin,China,Shanghai,China,1
+2014,Harbin,China,Shenzhen,China,3
+2014,Haridwar,India,Pune,India,2
+2014,Harris,United States,Jincheng,China,2
+2014,Harris,United States,King,United States,2
+2014,Harris,United States,Madurai,India,3
+2014,Harris,United States,Maricopa,United States,1
+2014,Harris,United States,Merrimack,United States,3
+2014,Harris,United States,Monroe,United States,8
+2014,Harris,United States,Monterrey,Mexico,1
+2014,Harris,United States,Natrona,United States,1
+2014,Harris,United States,Periyakulam,India,1
+2014,Harris,United States,Pierce,United States,1
+2014,Harris,United States,Pune,India,17
+2014,Harris,United States,Shanghai,China,3
+2014,Harris,United States,Thurston,United States,1
+2014,Harris,United States,Turaiyur,India,1
+2014,Harris,United States,Walworth,United States,2
+2014,Harris,United States,Washington,United States,1
+2014,Hartford,United States,Huizhou,China,1
+2014,Hartford,United States,Macomb,United States,1
+2014,Hartford,United States,Nkonkobe,South Africa,1
+2014,Hartford,United States,Oakland,United States,1
+2014,Hartford,United States,Shanghai,China,1
+2014,Hartford,United States,Wayne,United States,1
+2014,Hartford,United States,Yangzhou,China,1
+2014,Hays,United States,Williamson,United States,1
+2014,Hefei,China,King,United States,5
+2014,Hefei,China,Shanghai,China,2
+2014,Hefei,China,Shenzhen,China,1
+2014,Hefei,China,Suzhou,China,3
+2014,Heidelberg,Germany,Montréal-Ouest,Canada,1
+2014,Heidelberg,Germany,Neckargemünd,Germany,1
+2014,Heidelberg,Germany,Shanghai,China,13
+2014,Heidelberg,Germany,Xinghua,China,1
+2014,Helong,China,Santa Clara,United States,6
+2014,Helong,China,Shanghai,China,14
+2014,Helong,China,Shenzhen,China,116
+2014,Helsinki,Finland,Santa Clara,United States,4
+2014,Helsinki,Finland,Toronto,Canada,1
+2014,Hendricks,United States,Pune,India,1
+2014,Hendricks,United States,Saginaw,United States,1
+2014,Hendricks,United States,Santa Clara,United States,1
+2014,Hendricks,United States,Tonalá,Mexico,1
+2014,Hendricks,United States,Zapopan,Mexico,3
+2014,Hengyang Shì,China,Shenzhen,China,2
+2014,Hennepin,United States,Placer,United States,2
+2014,Hennepin,United States,Plymouth,United States,1
+2014,Hennepin,United States,Prague,Czech Republic,2
+2014,Hennepin,United States,Ramsey,United States,7
+2014,Hennepin,United States,Washington,United States,3
+2014,Henrico,United States,Richmond,United States,1
+2014,Henrico,United States,Suzhou,China,1
+2014,Hermosillo,Mexico,Stanislaus,United States,1
+2014,Hermosillo,Mexico,Travis,United States,2
+2014,Hernando,United States,San Mateo,United States,2
+2014,Hernando,United States,Santa Clara,United States,1
+2014,Herrenberg,Germany,Metzingen,Germany,1
+2014,Herrenberg,Germany,Stuttgart,Germany,1
+2014,Hidalgo,United States,South Cambridgeshire,United Kingdom,2
+2014,Hillsborough,United States,Hyderabad,India,4
+2014,Hillsborough,United States,Mercer,United States,1
+2014,Hillsborough,United States,Norfolk,United States,2
+2014,Hillsborough,United States,Pune,India,7
+2014,Hillsborough,United States,Santa Clara,United States,1
+2014,Hillsborough,United States,Travis,United States,2
+2014,Hillsborough,United States,Zapopan,Mexico,4
+2014,Hiratsuka,Japan,Neyagawa,Japan,2
+2014,Hiratsuka,Japan,Shenzhen,China,2
+2014,Hisar,India,Jhansi,India,1
+2014,Hisar,India,Kharar,India,1
+2014,Hisar,India,Patiala,India,1
+2014,Hisar,India,Santa Clara,United States,1
+2014,Honolulu,United States,San Mateo,United States,1
+2014,Honolulu,United States,Santa Clara,United States,3
+2014,Hubli,India,Hukeri,India,1
+2014,Hudson,United States,Maricopa,United States,8
+2014,Hudson,United States,Orange,United States,2
+2014,Hudson,United States,Santa Clara,United States,1
+2014,Huixquilucan,Mexico,Sant Cugat del Vallès,Spain,1
+2014,Huizhou,China,Shenzhen,China,4
+2014,Huizhou,China,Xi'an,China,2
+2014,Hurstville,Australia,Lohmar,Germany,1
+2014,Huzhou,China,Lancaster,United States,1
+2014,Huzhou,China,Shanghai,China,3
+2014,Huzhou,China,Shenzhen,China,3
+2014,Huzhou,China,Travis,United States,1
+2014,Hwaseong,South Korea,Seoul,South Korea,2
+2014,Hwaseong,South Korea,Sunam,India,1
+2014,Hyderabad,India,Indore,India,3
+2014,Hyderabad,India,Issy-les-Moulineaux,France,1
+2014,Hyderabad,India,Jaipur,India,2
+2014,Hyderabad,India,Jogipet,India,2
+2014,Hyderabad,India,Junagadh,India,1
+2014,Hyderabad,India,Kaikalur,India,2
+2014,Hyderabad,India,Kanpur,India,3
+2014,Hyderabad,India,Karimnagar,India,4
+2014,Hyderabad,India,King,United States,22
+2014,Hyderabad,India,Kota,India,1
+2014,Hyderabad,India,Kozhikode,India,2
+2014,Hyderabad,India,Kumta,India,1
+2014,Hyderabad,India,La Tronche,France,1
+2014,Hyderabad,India,Lake,United States,2
+2014,Hyderabad,India,Larimer,United States,2
+2014,Hyderabad,India,Loudoun,United States,2
+2014,Hyderabad,India,Lucknow,India,1
+2014,Hyderabad,India,Macedon Ranges,Australia,1
+2014,Hyderabad,India,Malappuram,India,1
+2014,Hyderabad,India,Mangalore,India,1
+2014,Hyderabad,India,Mannheim,Germany,1
+2014,Hyderabad,India,Mayuram,India,1
+2014,Hyderabad,India,Mecklenburg,United States,11
+2014,Hyderabad,India,Medak,India,3
+2014,Hyderabad,India,Medchal,India,5
+2014,Hyderabad,India,Merrimack,United States,2
+2014,Hyderabad,India,Middlesex,United States,11
+2014,Hyderabad,India,Midlothian,United Kingdom,1
+2014,Hyderabad,India,Monmouth,United States,6
+2014,Hyderabad,India,Monroe,United States,8
+2014,Hyderabad,India,Monterey,United States,1
+2014,Hyderabad,India,Morris,United States,11
+2014,Hyderabad,India,Mumbai,India,33
+2014,Hyderabad,India,Mylapore Tiruvallikk,India,3
+2014,Hyderabad,India,Mysore,India,1
+2014,Hyderabad,India,Nassau,United States,2
+2014,Hyderabad,India,New Castle,United States,1
+2014,Hyderabad,India,Nimach,India,1
+2014,Hyderabad,India,Oakland,United States,6
+2014,Hyderabad,India,Ocean,United States,3
+2014,Hyderabad,India,Olmsted,United States,1
+2014,Hyderabad,India,Orange,United States,9
+2014,Hyderabad,India,Prince William,United States,1
+2014,Hyderabad,India,Pune,India,12
+2014,Hyderabad,India,Punganuru,India,2
+2014,Hyderabad,India,Raipur,India,1
+2014,Hyderabad,India,Rajahmundry,India,1
+2014,Hyderabad,India,Rajkot,India,1
+2014,Hyderabad,India,Rogers,United States,1
+2014,Hyderabad,India,Sacramento,United States,4
+2014,Hyderabad,India,Saint Johns,United States,2
+2014,Hyderabad,India,Saint Louis,United States,12
+2014,Hyderabad,India,San Bernardino,United States,11
+2014,Hyderabad,India,San Diego,United States,4
+2014,Hyderabad,India,San Francisco,United States,3
+2014,Hyderabad,India,San Mateo,United States,34
+2014,Hyderabad,India,Santa Clara,United States,53
+2014,Hyderabad,India,Seminole,United States,4
+2014,Hyderabad,India,Shanghai,China,1
+2014,Hyderabad,India,Sikandarabad,India,2
+2014,Hyderabad,India,Solapur,India,1
+2014,Hyderabad,India,South Cambridgeshire,United Kingdom,2
+2014,Hyderabad,India,Stockholm,Sweden,1
+2014,Hyderabad,India,Stuttgart,Germany,1
+2014,Hyderabad,India,Suffolk,United States,2
+2014,Hyderabad,India,Sussex,United States,11
+2014,Hyderabad,India,Tadepallegudem,India,2
+2014,Hyderabad,India,Thane,India,3
+2014,Hyderabad,India,Travis,United States,18
+2014,Hyderabad,India,Vinukonda,India,3
+2014,Hyderabad,India,Walldorf,Germany,2
+2014,Hyderabad,India,Washington,United States,1
+2014,Hyderabad,India,Westchester,United States,1
+2014,Hyderabad,India,Worcester,United States,2
+2014,Ibirité,Brazil,New York,United States,4
+2014,Ibirité,Brazil,Westchester,United States,2
+2014,Imphal,India,Orange,United States,1
+2014,Imuris,Mexico,Nogales,Mexico,3
+2014,Imuris,Mexico,Santa Cruz,United States,1
+2014,Indore,India,Jaipur,India,2
+2014,Indore,India,Karnal,India,2
+2014,Indore,India,Pune,India,3
+2014,Indore,India,Santa Clara,United States,1
+2014,Indore,India,Sikandarabad,India,2
+2014,Indore,India,Vijayawada,India,1
+2014,Ingham,United States,Shenzhen,China,1
+2014,Inhaúma,Brazil,Jagarepagua,Brazil,1
+2014,Inhaúma,Brazil,Niterói,Brazil,3
+2014,Issy-les-Moulineaux,France,Malsch,Germany,1
+2014,Issy-les-Moulineaux,France,Mannheim,Germany,1
+2014,Issy-les-Moulineaux,France,Pune,India,4
+2014,Issy-les-Moulineaux,France,Shanghai,China,1
+2014,Issy-les-Moulineaux,France,Walldorf,Germany,1
+2014,Istanbul,Turkey,King,United States,2
+2014,Istanbul,Turkey,Kings,United States,2
+2014,Istanbul,Turkey,London,United Kingdom,2
+2014,Istanbul,Turkey,Lutry,Switzerland,1
+2014,Istanbul,Turkey,Middlesex,United States,2
+2014,Istanbul,Turkey,New York,United States,12
+2014,Istanbul,Turkey,Oakland,United States,2
+2014,Istanbul,Turkey,Ottawa,Canada,1
+2014,Istanbul,Turkey,Prince George,United States,2
+2014,Istanbul,Turkey,Saint-Martin-le-Vinoux,France,1
+2014,Istanbul,Turkey,San Diego,United States,1
+2014,Istanbul,Turkey,San Francisco,United States,15
+2014,Istanbul,Turkey,San Mateo,United States,10
+2014,Istanbul,Turkey,Santa Clara,United States,27
+2014,Istanbul,Turkey,Tel Aviv,Israel,2
+2014,Itaim Bibi,Brazil,Jardim São Luis,Brazil,1
+2014,Itaim Bibi,Brazil,Moreilandia,Brazil,1
+2014,Itaim Bibi,Brazil,Perdizes,Brazil,1
+2014,Itaim Bibi,Brazil,São João d'Aliança,Brazil,1
+2014,Itapevi,Brazil,Se,Brazil,1
+2014,Itapoá,Brazil,R.A. Oeste,Brazil,1
+2014,Izmir,Turkey,Shenzhen,China,1
+2014,Jagarepagua,Brazil,Niterói,Brazil,3
+2014,Jaguariúna,Brazil,Travis,United States,1
+2014,Jaipur,India,Karnal,India,2
+2014,Jaipur,India,Kota,India,1
+2014,Jaipur,India,Monmouth,United States,1
+2014,Jaipur,India,Mumbai,India,1
+2014,Jaipur,India,Rajpura,India,1
+2014,Jaipur,India,Santa Clara,United States,1
+2014,Jaipur,India,Tel Aviv,Israel,1
+2014,Jaisalmer,India,Travis,United States,3
+2014,Jaisalmer,India,Williamson,United States,2
+2014,Jardim Paulista,Brazil,Pinheiros,Brazil,1
+2014,Jardim São Luis,Brazil,Moreilandia,Brazil,1
+2014,Jardim São Luis,Brazil,Perdizes,Brazil,1
+2014,Jardim São Luis,Brazil,São João d'Aliança,Brazil,1
+2014,Jefferson,United States,Macomb,United States,1
+2014,Jefferson,United States,Nkonkobe,South Africa,1
+2014,Jefferson,United States,Oakland,United States,1
+2014,Jefferson,United States,Sumaré,Brazil,1
+2014,Jefferson,United States,Washtenaw,United States,1
+2014,Jefferson,United States,Westchester,United States,1
+2014,Jerusalem,Israel,Lecce,Italy,1
+2014,Jerusalem,Israel,Santiago,Chile,1
+2014,Jerusalem,Israel,Shanghai,China,5
+2014,Jerusalem,Israel,Tai'an,China,1
+2014,Jerusalem,Israel,Tel Aviv,Israel,2
+2014,Jhansi,India,Kharar,India,1
+2014,Jhansi,India,Patiala,India,1
+2014,Jhansi,India,Santa Clara,United States,1
+2014,Jiangyin,China,Lianyungang,China,1
+2014,Jiangyin,China,Shenzhen,China,7
+2014,Jinan,China,Santa Clara,United States,1
+2014,Jinan,China,Shanghai,China,6
+2014,Jinan,China,Shenzhen,China,13
+2014,Jinan,China,Xi'an,China,2
+2014,Jinhua,China,Lancaster,United States,1
+2014,Jinhua,China,Pima,United States,1
+2014,Jinhua,China,Santa Clara,United States,1
+2014,Jinhua,China,Shanghai,China,3
+2014,Jinhua,China,Shenzhen,China,2
+2014,Jogipet,India,Medchal,India,2
+2014,Johnson,United States,Plymouth,United States,1
+2014,Johnson,United States,Shanghai,China,5
+2014,Junagadh,India,Pune,India,2
+2014,Junagadh,India,Rajkot,India,1
+2014,Kalamazoo,United States,Santa Clara,United States,2
+2014,Kalka,India,Moscow City,Russia,2
+2014,Kandukur,India,Marion,United States,1
+2014,Kandukur,India,Travis,United States,1
+2014,Kane,United States,New York,United States,4
+2014,Kane,United States,Se,Brazil,4
+2014,Kangra,India,Tiruchchirappalli,India,2
+2014,Kangra,India,Turaiyur,India,1
+2014,Kanpur,India,Santa Clara,United States,6
+2014,Kanpur,India,Sepulveda Blvd,India,1
+2014,Kanpur,India,Tiruppur,India,1
+2014,Karimnagar,India,Kumta,India,2
+2014,Karimnagar,India,Nizamabad,India,1
+2014,Karlsfeld,Germany,Poing,Germany,1
+2014,Karlsruhe,Germany,Nanjing,China,1
+2014,Karlsruhe,Germany,Sandhausen,Germany,1
+2014,Karlsruhe,Germany,Santa Clara,United States,2
+2014,Karlsruhe,Germany,Untereisesheim,Germany,1
+2014,Karlsruhe,Germany,Walldorf,Germany,1
+2014,Kauai,United States,Santa Clara,United States,5
+2014,Kauai,United States,Vaughan,Canada,3
+2014,Kawasaki,Japan,Lake,United States,1
+2014,Kawasaki,Japan,Ontario,United States,1
+2014,Kawasaki,Japan,Shenzhen,China,2
+2014,Kawasaki,Japan,Summit,United States,1
+2014,Kawasaki,Japan,Wakō,Japan,2
+2014,Kemalpaşa,Turkey,Tampere,Finland,4
+2014,Kent,United States,Mambalam Gundy,India,1
+2014,Khammam,India,King,United States,1
+2014,Khammam,India,Santa Clara,United States,1
+2014,Khammam,India,Travis,United States,1
+2014,Kharar,India,Patiala,India,1
+2014,Kharar,India,Santa Clara,United States,2
+2014,Kharar,India,Sikandarabad,India,1
+2014,Kharar,India,Sirsa,India,1
+2014,Kharar,India,Sonipat,India,1
+2014,King,United States,Leavenworth,United States,1
+2014,King,United States,Maricopa,United States,3
+2014,King,United States,Monterey,United States,1
+2014,King,United States,Monterrey,Mexico,2
+2014,King,United States,Nanjing,China,1
+2014,King,United States,Philadelphia,United States,3
+2014,King,United States,Pierce,United States,1
+2014,King,United States,Prince Albert,South Africa,7
+2014,King,United States,Prince William,United States,2
+2014,King,United States,Puducherry,India,1
+2014,King,United States,Pune,India,2
+2014,King,United States,Quanzhou,China,1
+2014,King,United States,Rpa 3,Brazil,3
+2014,King,United States,San Diego,United States,3
+2014,King,United States,Santa Clara,United States,8
+2014,King,United States,Shanghai,China,26
+2014,King,United States,Shenzhen,China,6
+2014,King,United States,South Cambridgeshire,United Kingdom,1
+2014,King,United States,Tokyo,Japan,5
+2014,King,United States,Westchester,United States,5
+2014,King,United States,Xi'an,China,3
+2014,King,United States,Århus,Denmark,1
+2014,Kings,United States,London,United Kingdom,2
+2014,Kings,United States,Middlesex,United States,2
+2014,Kings,United States,Nassau,United States,2
+2014,Kings,United States,New York,United States,12
+2014,Kings,United States,Oakland,United States,2
+2014,Kings,United States,Prince George,United States,2
+2014,Kings,United States,Rpa 3,Brazil,1
+2014,Kings,United States,San Francisco,United States,13
+2014,Kings,United States,San Mateo,United States,10
+2014,Kings,United States,Santa Barbara,United States,5
+2014,Kings,United States,Santa Clara,United States,23
+2014,Kings,United States,Suffolk,United States,2
+2014,Knox,United States,Orange,United States,1
+2014,Knox,United States,Wake,United States,1
+2014,Kocaeli Merkezi,Turkey,Körfez,Turkey,9
+2014,Kocaeli Merkezi,Turkey,Saratoga,United States,1
+2014,Kokubunji,Japan,Osaka,Japan,2
+2014,Kokubunji,Japan,Shenzhen,China,3
+2014,Kokubunji,Japan,Tokyo,Japan,4
+2014,Kokubunji,Japan,Yokohama,Japan,2
+2014,Kolhapur,India,Turaiyur,India,1
+2014,Kota,India,Pune,India,1
+2014,Kozhikode,India,Vayalipad,India,1
+2014,Kullu,India,Trivandrum,India,2
+2014,Kumbakonam,India,Palayankottai,India,1
+2014,Kunming,China,Stockholm,Sweden,1
+2014,Kunming,China,Xi'an,China,2
+2014,Kurnool,India,Mahe,India,1
+2014,Kurnool,India,Patna,India,1
+2014,Kurnool,India,Suriapet,India,1
+2014,Kurnool,India,Tirur,India,1
+2014,Kurnool,India,Virudunagar,India,1
+2014,Kuzhittura,India,Santa Clara,United States,2
+2014,KwaDukuza,South Africa,Oakland,United States,1
+2014,Köln,Germany,Papenburg,Germany,1
+2014,Köln,Germany,Punta Arenas,Chile,2
+2014,Köln,Germany,Vina del Mar,Chile,4
+2014,Köln,Germany,Worpswede,Germany,1
+2014,Kędzierzyn-Koźle,Poland,Shanghai,China,1
+2014,La Tronche,France,Lucknow,India,1
+2014,Lagoa,Brazil,Tijuca,Brazil,1
+2014,Lagoa,Brazil,Vila Isabel,Brazil,1
+2014,Lake,United States,Linden,Germany,3
+2014,Lake,United States,McLean,United States,1
+2014,Lake,United States,Middlesex,United States,1
+2014,Lake,United States,Monmouth,United States,1
+2014,Lake,United States,Monroe,United States,2
+2014,Lake,United States,North Dumfries,Canada,3
+2014,Lake,United States,Ocean,United States,1
+2014,Lake,United States,Ontario,United States,1
+2014,Lake,United States,Saint Louis,United States,1
+2014,Lake,United States,San Mateo,United States,1
+2014,Lake,United States,Santa Clara,United States,2
+2014,Lake,United States,Summit,United States,1
+2014,Lake,United States,Travis,United States,1
+2014,Lake,United States,Vinukonda,India,1
+2014,Lake,United States,Waukesha,United States,3
+2014,Lancaster,United States,Pima,United States,1
+2014,Lancaster,United States,Shanghai,China,6
+2014,Lanzhou,China,Zengcheng,China,1
+2014,Larimer,United States,Northampton,United States,1
+2014,Larimer,United States,Qingdao,China,2
+2014,Larimer,United States,Shanghai,China,3
+2014,Larimer,United States,Sikandarabad,India,2
+2014,Le Pecq,France,Shanghai,China,1
+2014,Le Pecq,France,Union,United States,1
+2014,Le Pecq,France,Worcester,United States,1
+2014,Leavenworth,United States,Philadelphia,United States,1
+2014,Leavenworth,United States,Trichur,India,1
+2014,Lecce,Italy,Santiago,Chile,1
+2014,Lee,United States,New York,United States,1
+2014,Lee,United States,Orange,United States,1
+2014,Legnano,Italy,Parabiago,Italy,1
+2014,Legnano,Italy,San Francisco,United States,2
+2014,Legnano,Italy,San Mateo,United States,1
+2014,Legnano,Italy,Santa Clara,United States,3
+2014,Legnano,Italy,Shanghai,China,1
+2014,Lehigh,United States,Santa Clara,United States,3
+2014,Lehigh,United States,Shanghai,China,4
+2014,Lexington,United States,Multnomah,United States,2
+2014,Lexington,United States,Pune,India,1
+2014,Lianyungang,China,Shenzhen,China,7
+2014,Licking,United States,Monmouth,United States,3
+2014,Licking,United States,Travis,United States,1
+2014,Licking,United States,Worcester,United States,2
+2014,Limeira,Brazil,Santa Bárbara d'Oeste,Brazil,3
+2014,Linden,Germany,North Dumfries,Canada,1
+2014,Linden,Germany,Waukesha,United States,1
+2014,Linhai,China,Shenzhen,China,7
+2014,Liuzhou,China,Shenzhen,China,1
+2014,Livingston,United States,Middlesex,United States,1
+2014,Livingston,United States,Norfolk,United States,1
+2014,London,United Kingdom,Middlesex,United States,2
+2014,London,United Kingdom,New York,United States,12
+2014,London,United Kingdom,Oakland,United States,2
+2014,London,United Kingdom,Prince George,United States,2
+2014,London,United Kingdom,Raipur,India,1
+2014,London,United Kingdom,San Francisco,United States,13
+2014,London,United Kingdom,San Mateo,United States,10
+2014,London,United Kingdom,Santa Clara,United States,25
+2014,London,United Kingdom,Shanghai,China,1
+2014,Longkou,China,Shenzhen,China,3
+2014,Longyan,China,Shenzhen,China,2
+2014,Longyan,China,Zhenjiang,China,1
+2014,Los Alamos,United States,Middlesex,United States,3
+2014,Los Angeles,United States,Maricopa,United States,1
+2014,Los Angeles,United States,Matriz,Brazil,4
+2014,Los Angeles,United States,Monmouth,United States,1
+2014,Los Angeles,United States,Morris,United States,1
+2014,Los Angeles,United States,New York,United States,1
+2014,Los Angeles,United States,Nkonkobe,South Africa,3
+2014,Los Angeles,United States,Oakland,United States,2
+2014,Los Angeles,United States,Orange,United States,10
+2014,Los Angeles,United States,Pune,India,1
+2014,Los Angeles,United States,Richmond,United States,1
+2014,Los Angeles,United States,San Diego,United States,4
+2014,Los Angeles,United States,Santiago,Chile,1
+2014,Los Angeles,United States,Se,Brazil,3
+2014,Los Angeles,United States,Shanghai,China,1
+2014,Los Angeles,United States,Travis,United States,4
+2014,Los Angeles,United States,Turaiyur,India,1
+2014,Los Angeles,United States,Vinukonda,India,1
+2014,Los Angeles,United States,Wake,United States,17
+2014,Los Angeles,United States,Washtenaw,United States,1
+2014,Los Angeles,United States,Williamson,United States,13
+2014,Los Angeles,United States,Zengcheng,China,7
+2014,Loudoun,United States,Lucknow,India,1
+2014,Loudoun,United States,Middlesex,United States,9
+2014,Loudoun,United States,Montgomery,United States,1
+2014,Loudoun,United States,Wake,United States,1
+2014,Loudoun,United States,Westchester,United States,1
+2014,Loudoun,United States,Worcester,United States,3
+2014,Lucknow,India,Pune,India,2
+2014,Lucknow,India,Santa Clara,United States,1
+2014,Lucknow,India,Varanasi,India,2
+2014,Lucknow,India,Vayalipad,India,2
+2014,Lucknow,India,Westchester,United States,1
+2014,Lund,Sweden,Malmö,Sweden,3
+2014,Lund,Sweden,Nurmijärvi,Finland,1
+2014,Lund,Sweden,Placer,United States,2
+2014,Lund,Sweden,Sacramento,United States,2
+2014,Lund,Sweden,Vellinge,Sweden,2
+2014,Macedon Ranges,Australia,Melbourne,Australia,1
+2014,Macedon Ranges,Australia,Nassau,United States,1
+2014,Macedon Ranges,Australia,Putnam,United States,1
+2014,Macedon Ranges,Australia,Suffolk,United States,2
+2014,Macomb,United States,Nkonkobe,South Africa,1
+2014,Macomb,United States,Oakland,United States,1
+2014,Macomb,United States,Washtenaw,United States,1
+2014,Macomb,United States,Wayne,United States,1
+2014,Madrid,Spain,New York,United States,2
+2014,Madrid,Spain,Rockland,United States,4
+2014,Madrid,Spain,Se,Brazil,2
+2014,Madurai,India,Monroe,United States,1
+2014,Madurai,India,Palayankottai,India,2
+2014,Madurai,India,Proddatur,India,1
+2014,Madurai,India,Puttur,India,1
+2014,Madurai,India,Santa Clara,United States,2
+2014,Madurai,India,Shanghai,China,3
+2014,Madurai,India,Vinukonda,India,1
+2014,Madurai,India,Walworth,United States,1
+2014,Mahe,India,Patna,India,1
+2014,Malmö,Sweden,Nurmijärvi,Finland,2
+2014,Malmö,Sweden,Placer,United States,4
+2014,Malmö,Sweden,Sacramento,United States,4
+2014,Malmö,Sweden,Vellinge,Sweden,1
+2014,Malsch,Germany,Pune,India,1
+2014,Malvern Hills,United Kingdom,Richmond,United States,1
+2014,Malvern Hills,United Kingdom,Rutherford,United States,1
+2014,Malvern Hills,United Kingdom,Williams,United States,1
+2014,Mambalam Gundy,India,Mylapore Tiruvallikk,India,1
+2014,Manatee,United States,Xinhuang Dong Dongzu,China,1
+2014,Mandvi,India,Nanjangud,India,1
+2014,Mannheim,Germany,Pune,India,2
+2014,Mannheim,Germany,Reilingen,Germany,1
+2014,Mannheim,Germany,Schwetzingen,Germany,1
+2014,Mannheim,Germany,Sinsheim,Germany,1
+2014,Mannheim,Germany,Waldbrunn,Germany,1
+2014,Mannheim,Germany,Walldorf,Germany,1
+2014,Maricopa,United States,Middlesex,United States,3
+2014,Maricopa,United States,Monmouth,United States,1
+2014,Maricopa,United States,Morris,United States,1
+2014,Maricopa,United States,Multnomah,United States,3
+2014,Maricopa,United States,Mumbai,India,4
+2014,Maricopa,United States,Nanyang Shì,China,1
+2014,Maricopa,United States,Natrona,United States,1
+2014,Maricopa,United States,New York,United States,1
+2014,Maricopa,United States,Pierce,United States,1
+2014,Maricopa,United States,Richmond,United States,1
+2014,Maricopa,United States,Rushmoor,United Kingdom,1
+2014,Maricopa,United States,Sacramento,United States,2
+2014,Maricopa,United States,San Diego,United States,4
+2014,Maricopa,United States,Santa Clara,United States,3
+2014,Maricopa,United States,Shanghai,China,2
+2014,Maricopa,United States,Shenzhen,China,6
+2014,Maricopa,United States,South Cambridgeshire,United Kingdom,1
+2014,Maricopa,United States,Sultanpur,India,1
+2014,Maricopa,United States,Thurston,United States,1
+2014,Maricopa,United States,Vinukonda,India,4
+2014,Maricopa,United States,Washington,United States,4
+2014,Marin,United States,Merrimack,United States,1
+2014,Marin,United States,Mérida,Mexico,1
+2014,Marin,United States,San Mateo,United States,2
+2014,Marin,United States,Santa Clara,United States,1
+2014,Marin,United States,Sydney,Australia,1
+2014,Marion,United States,Travis,United States,1
+2014,Markham,Canada,Richmond Hill,Canada,4
+2014,Markham,Canada,Shanghai,China,2
+2014,Markham,Canada,Tongchuan,China,1
+2014,Markham,Canada,Toronto,Canada,5
+2014,Martin,United States,New York,United States,1
+2014,Martin,United States,Saint Lucie,United States,1
+2014,Martins,Brazil,Valinhos,Brazil,1
+2014,Mathura,India,Santa Clara,United States,1
+2014,Matriz,Brazil,Portao,Brazil,2
+2014,Mayuram,India,Shanghai,China,1
+2014,McLean,United States,Monroe,United States,2
+2014,McLean,United States,Saint Louis,United States,1
+2014,McLean,United States,Santa Clara,United States,2
+2014,Mecklenburg,United States,Morris,United States,1
+2014,Mecklenburg,United States,Mumbai,India,3
+2014,Mecklenburg,United States,Pune,India,1
+2014,Mecklenburg,United States,Saidapet,India,4
+2014,Mecklenburg,United States,Saint Louis,United States,1
+2014,Mecklenburg,United States,San Bernardino,United States,1
+2014,Mecklenburg,United States,Sussex,United States,1
+2014,Mecklenburg,United States,Thane,India,1
+2014,Mecklenburg,United States,Turaiyur,India,1
+2014,Mecklenburg,United States,Union,United States,1
+2014,Mecklenburg,United States,Vinukonda,India,4
+2014,Medak,India,Medchal,India,1
+2014,Medak,India,Mylapore Tiruvallikk,India,1
+2014,Medchal,India,Mylapore Tiruvallikk,India,1
+2014,Medchal,India,Santa Clara,United States,1
+2014,Medchal,India,Wake,United States,1
+2014,Meerut,India,Seoul,South Korea,3
+2014,Melbourne,Australia,Putnam,United States,1
+2014,Melbourne,Australia,Se,Brazil,2
+2014,Melbourne,Australia,Stonnington,Australia,2
+2014,Melesse,France,Saint-Malo,France,1
+2014,Melesse,France,Shanghai,China,1
+2014,Mercer,United States,Montgomery,United States,1
+2014,Mercer,United States,Shanghai,China,3
+2014,Merrimack,United States,Pune,India,2
+2014,Merrimack,United States,Punganuru,India,1
+2014,Merrimack,United States,San Mateo,United States,2
+2014,Merrimack,United States,Santa Clara,United States,1
+2014,Merrimack,United States,Shanghai,China,3
+2014,Merrimack,United States,Suffolk,United States,1
+2014,Metzingen,Germany,Stuttgart,Germany,1
+2014,Miami-Dade,United States,Saint Louis,United States,3
+2014,Miami-Dade,United States,Se,Brazil,3
+2014,Miami-Dade,United States,Sirsa,India,1
+2014,Miami-Dade,United States,Travis,United States,4
+2014,Miami-Dade,United States,Williamson,United States,4
+2014,Mianyang,China,Richmond Hill,Canada,1
+2014,Mianyang,China,Shanghai,China,1
+2014,Mianyang,China,Shenzhen,China,2
+2014,Middlesex,United States,Monmouth,United States,3
+2014,Middlesex,United States,Morris,United States,1
+2014,Middlesex,United States,Mumbai,India,2
+2014,Middlesex,United States,Mundargi,India,1
+2014,Middlesex,United States,Mysore,India,1
+2014,Middlesex,United States,Nashik,India,1
+2014,Middlesex,United States,Navajo,United States,1
+2014,Middlesex,United States,New York,United States,13
+2014,Middlesex,United States,Norfolk,United States,2
+2014,Middlesex,United States,Oakland,United States,2
+2014,Middlesex,United States,Ocean,United States,1
+2014,Middlesex,United States,Prince George,United States,2
+2014,Middlesex,United States,Pune,India,1
+2014,Middlesex,United States,Rockingham,United States,1
+2014,Middlesex,United States,Sacramento,United States,1
+2014,Middlesex,United States,San Francisco,United States,12
+2014,Middlesex,United States,San Mateo,United States,10
+2014,Middlesex,United States,Santa Clara,United States,25
+2014,Middlesex,United States,Shanghai,China,7
+2014,Middlesex,United States,Shenzhen,China,6
+2014,Middlesex,United States,South Cambridgeshire,United Kingdom,1
+2014,Middlesex,United States,Suffolk,United States,1
+2014,Middlesex,United States,Tel Aviv,Israel,1
+2014,Middlesex,United States,Trichur,India,3
+2014,Middlesex,United States,Trivandrum,India,1
+2014,Middlesex,United States,Tübingen,Germany,2
+2014,Middlesex,United States,Vinukonda,India,2
+2014,Middlesex,United States,Wake,United States,1
+2014,Middlesex,United States,Washington,United States,1
+2014,Middlesex,United States,Worcester,United States,22
+2014,Midlothian,United Kingdom,San Mateo,United States,1
+2014,Midlothian,United Kingdom,Santa Clara,United States,1
+2014,Milwaukee,United States,Pune,India,2
+2014,Milwaukee,United States,Shanghai,China,2
+2014,Milwaukee,United States,Williamson,United States,1
+2014,Mitaka,Japan,Santa Clara,United States,2
+2014,Mitaka,Japan,Tokyo,Japan,2
+2014,Moema,Brazil,Pirituba,Brazil,1
+2014,Moema,Brazil,Vila Andrade,Brazil,1
+2014,Mohol,India,Sangli,India,2
+2014,Monmouth,United States,Morris,United States,1
+2014,Monmouth,United States,New Castle,United States,2
+2014,Monmouth,United States,New York,United States,1
+2014,Monmouth,United States,Ocean,United States,11
+2014,Monmouth,United States,Ottawa,Canada,9
+2014,Monmouth,United States,Prince William,United States,1
+2014,Monmouth,United States,Richmond,United States,1
+2014,Monmouth,United States,Santa Clara,United States,4
+2014,Monmouth,United States,Travis,United States,2
+2014,Monmouth,United States,Westchester,United States,1
+2014,Monmouth,United States,Worcester,United States,8
+2014,Monroe,United States,Montgomery,United States,1
+2014,Monroe,United States,Mumbai,India,2
+2014,Monroe,United States,New London,United States,1
+2014,Monroe,United States,Olmsted,United States,1
+2014,Monroe,United States,Orange,United States,1
+2014,Monroe,United States,Saint Louis,United States,2
+2014,Monroe,United States,Santa Clara,United States,4
+2014,Monroe,United States,Shanghai,China,10
+2014,Monroe,United States,Shenzhen,China,4
+2014,Monroe,United States,Thane,India,1
+2014,Monroe,United States,Travis,United States,6
+2014,Monroe,United States,Turaiyur,India,1
+2014,Monroe,United States,Wake,United States,3
+2014,Monroe,United States,Walworth,United States,1
+2014,Monterey,United States,San Mateo,United States,3
+2014,Monterey,United States,Santa Clara,United States,1
+2014,Monterrey,Mexico,Rutherford,United States,4
+2014,Monterrey,Mexico,Travis,United States,2
+2014,Montgomery,United States,Raipur,India,1
+2014,Montgomery,United States,San Diego,United States,1
+2014,Montgomery,United States,Shanghai,China,2
+2014,Montgomery,United States,Travis,United States,1
+2014,Montgomery,United States,Wake,United States,2
+2014,Montpellier,France,New Haven,United States,1
+2014,Montpellier,France,Orange,United States,1
+2014,Mooca,Brazil,Oliveira,Brazil,1
+2014,Moore,United States,Travis,United States,4
+2014,Moore,United States,Wake,United States,4
+2014,Moradabad,India,Trichur,India,1
+2014,Moreilandia,Brazil,Perdizes,Brazil,1
+2014,Moreilandia,Brazil,São João d'Aliança,Brazil,1
+2014,Morris,United States,Mumbai,India,1
+2014,Morris,United States,New York,United States,2
+2014,Morris,United States,Richmond,United States,1
+2014,Morris,United States,Saint Louis,United States,1
+2014,Morris,United States,San Bernardino,United States,1
+2014,Morris,United States,Sussex,United States,1
+2014,Moscow City,Russia,Shenzhen,China,1
+2014,Multnomah,United States,Pima,United States,2
+2014,Multnomah,United States,Saint Louis,United States,1
+2014,Multnomah,United States,San Mateo,United States,1
+2014,Multnomah,United States,Santa Clara,United States,12
+2014,Multnomah,United States,Shanghai,China,23
+2014,Multnomah,United States,Toronto,Canada,1
+2014,Multnomah,United States,Washington,United States,25
+2014,Multnomah,United States,Zapopan,Mexico,1
+2014,Mumbai,India,New York,United States,1
+2014,Mumbai,India,Norfolk,United States,1
+2014,Mumbai,India,Palm Beach,United States,1
+2014,Mumbai,India,Pune,India,4
+2014,Mumbai,India,Rajpura,India,1
+2014,Mumbai,India,Ramanathapuram,India,1
+2014,Mumbai,India,Saint Johns,United States,1
+2014,Mumbai,India,San Francisco,United States,10
+2014,Mumbai,India,Shivpuri,India,1
+2014,Mumbai,India,Travis,United States,3
+2014,Mumbai,India,Willoughby,Australia,1
+2014,Mundargi,India,Santa Clara,United States,1
+2014,Mundargi,India,Suffolk,United States,2
+2014,Munger,India,Pune,India,2
+2014,Muzaffarpur,India,Sonkach,India,1
+2014,Muzambinho,Brazil,São Carlos,Brazil,5
+2014,Muzambinho,Brazil,Vila Andrade,Brazil,1
+2014,Muzambinho,Brazil,Vila Mariana,Brazil,1
+2014,Mysore,India,Santa Clara,United States,3
+2014,Mysore,India,Santa Cruz,United States,1
+2014,Mérida,Mexico,Sydney,Australia,1
+2014,Mühlhausen/Thüringen,Germany,Tellicherry,India,1
+2014,Nagpur,India,Piparia,India,1
+2014,Nagpur,India,Santa Clara,United States,2
+2014,Nagpur,India,Vaikam,India,1
+2014,Nalbari,India,Salem,United States,1
+2014,Namakkal,India,Santa Clara,United States,1
+2014,Namakkal,India,Varanasi,India,1
+2014,Namur,Belgium,Oslo,Norway,1
+2014,Nanchang,China,Shenzhen,China,8
+2014,Nanded,India,Pune,India,1
+2014,Nanjing,China,Oakland,United States,2
+2014,Nanjing,China,Orange,United States,5
+2014,Nanjing,China,Saint Johns,United States,1
+2014,Nanjing,China,San Francisco,United States,1
+2014,Nanjing,China,Sandhausen,Germany,1
+2014,Nanjing,China,Santa Clara,United States,1
+2014,Nanjing,China,Shanghai,China,15
+2014,Nanjing,China,Sheboygan,United States,2
+2014,Nanjing,China,Shenzhen,China,7
+2014,Nanjing,China,Traunstein,Germany,1
+2014,Nanjing,China,Walldorf,Germany,1
+2014,Nanjing,China,Washington,United States,1
+2014,Nanjing,China,Washtenaw,United States,1
+2014,Nantong,China,Qingdao,China,1
+2014,Nanyang Shì,China,San Diego,United States,1
+2014,Nanyang Shì,China,Shanghai,China,1
+2014,Nashik,India,Pune,India,2
+2014,Nashik,India,Thane,India,1
+2014,Nassau,United States,Rpa 3,Brazil,2
+2014,Nassau,United States,San Mateo,United States,2
+2014,Nassau,United States,Suffolk,United States,8
+2014,Nassau,United States,Tel Aviv,Israel,1
+2014,Nassau,United States,Vishakhapatnam,India,1
+2014,Nassau,United States,Westchester,United States,8
+2014,Natrona,United States,Pierce,United States,2
+2014,Natrona,United States,Shanghai,China,2
+2014,Natrona,United States,Thurston,United States,1
+2014,Natrona,United States,Washington,United States,1
+2014,Navsari,India,Santa Clara,United States,1
+2014,Neckargemünd,Germany,Shanghai,China,3
+2014,Neukirch,Germany,Taufkirchen,Germany,1
+2014,New Castle,United States,Santa Clara,United States,1
+2014,New Castle,United States,Shanghai,China,1
+2014,New Castle,United States,Travis,United States,1
+2014,New Haven,United States,Orange,United States,1
+2014,New London,United States,Travis,United States,1
+2014,New Westminster,Canada,Paris,France,1
+2014,New Westminster,Canada,Sinan,China,1
+2014,New Westminster,Canada,Vancouver,Canada,2
+2014,New York,United States,Nkonkobe,South Africa,1
+2014,New York,United States,Oakland,United States,13
+2014,New York,United States,Orange,United States,1
+2014,New York,United States,Oxford,United Kingdom,1
+2014,New York,United States,Prince George,United States,12
+2014,New York,United States,Pune,India,1
+2014,New York,United States,Putnam,United States,3
+2014,New York,United States,Richmond,United States,1
+2014,New York,United States,Riverside,United States,2
+2014,New York,United States,Rockland,United States,1
+2014,New York,United States,Saint Lucie,United States,1
+2014,New York,United States,Salt Lake,United States,1
+2014,New York,United States,San Diego,United States,1
+2014,New York,United States,San Francisco,United States,75
+2014,New York,United States,San Mateo,United States,60
+2014,New York,United States,Santa Clara,United States,138
+2014,New York,United States,Santiago,Chile,4
+2014,New York,United States,Se,Brazil,12
+2014,New York,United States,Shanghai,China,3
+2014,New York,United States,Stearns,United States,1
+2014,New York,United States,Toronto,Canada,2
+2014,New York,United States,Wake,United States,3
+2014,New York,United States,Westchester,United States,24
+2014,New York,United States,Xi'an,China,1
+2014,New York,United States,Yates,United States,1
+2014,Neyagawa,Japan,Shenzhen,China,1
+2014,Nieder-Hilbersheim,Germany,Se,Brazil,2
+2014,Nieder-Hilbersheim,Germany,Travis,United States,4
+2014,Nilanga,India,Pune,India,1
+2014,Ningbo,China,Orange,United States,1
+2014,Ningbo,China,Shanghai,China,5
+2014,Ningbo,China,Shenzhen,China,1
+2014,Nizhniy Novgorod gorsovet,Russia,Santa Clara,United States,4
+2014,Nkonkobe,South Africa,Oakland,United States,9
+2014,Nkonkobe,South Africa,Orange,United States,1
+2014,Nkonkobe,South Africa,Ouachita,United States,1
+2014,Nkonkobe,South Africa,Tecumseh,Canada,1
+2014,Nkonkobe,South Africa,Tel Aviv,Israel,1
+2014,Nkonkobe,South Africa,Washtenaw,United States,2
+2014,Nkonkobe,South Africa,Wayne,United States,1
+2014,Nogales,Mexico,Santa Cruz,United States,3
+2014,Nordheim,Germany,Shillong,India,1
+2014,Nordheim,Germany,Viernheim,Germany,1
+2014,Nordheim,Germany,Walldorf,Germany,1
+2014,Nordheim,Germany,Wiesloch,Germany,1
+2014,Norfolk,United States,Renfrewshire,United Kingdom,1
+2014,Norfolk,United States,Travis,United States,1
+2014,Norfolk,United States,Worcester,United States,1
+2014,Norfolk,United States,Zapopan,Mexico,3
+2014,North Dumfries,Canada,Waukesha,United States,1
+2014,North Sydney,Australia,Rockland,United States,1
+2014,North Sydney,Australia,Se,Brazil,1
+2014,Northampton,United States,Shanghai,China,3
+2014,Novo Hamburgo,Brazil,Porto Alegre,Brazil,6
+2014,Novo Hamburgo,Brazil,Sapucaia do Sul,Brazil,2
+2014,Nufringen,Germany,Sindelfingen,Germany,1
+2014,Nurmijärvi,Finland,Placer,United States,2
+2014,Nurmijärvi,Finland,Sacramento,United States,2
+2014,Oakland,United States,Orange,United States,1
+2014,Oakland,United States,Prince George,United States,2
+2014,Oakland,United States,San Francisco,United States,12
+2014,Oakland,United States,San Mateo,United States,15
+2014,Oakland,United States,Santa Clara,United States,25
+2014,Oakland,United States,Shanghai,China,1
+2014,Oakland,United States,Tel Aviv,Israel,1
+2014,Oakland,United States,Travis,United States,1
+2014,Oakland,United States,Wake,United States,2
+2014,Oakland,United States,Washtenaw,United States,5
+2014,Oakland,United States,Westchester,United States,1
+2014,Oakland,United States,Zapopan,Mexico,1
+2014,Oberbergkirchen,Germany,Wigan,United Kingdom,1
+2014,Ontario,United States,Summit,United States,1
+2014,Orange,United States,Pima,United States,3
+2014,Orange,United States,Pune,India,10
+2014,Orange,United States,Qingjiang,China,1
+2014,Orange,United States,Ramsey,United States,1
+2014,Orange,United States,Riverside,United States,1
+2014,Orange,United States,Santa Clara,United States,15
+2014,Orange,United States,Santa Cruz,United States,1
+2014,Orange,United States,Santiago,Chile,1
+2014,Orange,United States,Seminole,United States,2
+2014,Orange,United States,Shanghai,China,10
+2014,Orange,United States,Shenzhen,China,1
+2014,Orange,United States,Vijayawada,India,2
+2014,Orange,United States,Vinukonda,India,1
+2014,Orange,United States,Wake,United States,7
+2014,Orange,United States,Washington,United States,3
+2014,Orange,United States,Washtenaw,United States,1
+2014,Orange,United States,Worcester,United States,1
+2014,Orange,United States,Xi'an,China,1
+2014,Orange,United States,Zengcheng,China,2
+2014,Orange,United States,Zhuji,China,1
+2014,Osaka,Japan,Shenzhen,China,1
+2014,Osaka,Japan,Tokyo,Japan,1
+2014,Osaka,Japan,Yokohama,Japan,1
+2014,Ottawa,Canada,San Diego,United States,1
+2014,Ottawa,Canada,Shanghai,China,4
+2014,Ottawa,Canada,Worcester,United States,2
+2014,Ottobrunn,Germany,Pune,India,1
+2014,Ottobrunn,Germany,Washington,United States,1
+2014,Ottobrunn,Germany,Woking,United Kingdom,1
+2014,Ouachita,United States,Wayne,United States,1
+2014,Oxford,United Kingdom,Santiago,Chile,1
+2014,Oxford,United Kingdom,Westchester,United States,2
+2014,Palghat,India,Santa Clara,United States,5
+2014,Papenburg,Germany,Punta Arenas,Chile,2
+2014,Papenburg,Germany,Vina del Mar,Chile,4
+2014,Papenburg,Germany,Worpswede,Germany,1
+2014,Parabiago,Italy,San Francisco,United States,2
+2014,Parabiago,Italy,San Mateo,United States,1
+2014,Parabiago,Italy,Santa Clara,United States,3
+2014,Parabiago,Italy,Shanghai,China,1
+2014,Paris,France,Sinan,China,1
+2014,Paris,France,Vancouver,Canada,2
+2014,Patiala,India,Santa Clara,United States,1
+2014,Patiala,India,Suzhou,China,2
+2014,Patna,India,Travis,United States,1
+2014,Patna,India,Westchester,United States,2
+2014,Perdizes,Brazil,São João d'Aliança,Brazil,1
+2014,Periyakulam,India,San Mateo,United States,1
+2014,Pfäffikon,Switzerland,Santa Clara,United States,4
+2014,Pfäffikon,Switzerland,Zürich,Switzerland,1
+2014,Philadelphia,United States,Rpa 3,Brazil,1
+2014,Philadelphia,United States,Trichur,India,1
+2014,Pickens,United States,Shanghai,China,1
+2014,Pierce,United States,Rice,United States,1
+2014,Pierce,United States,Shanghai,China,5
+2014,Pierce,United States,Thurston,United States,1
+2014,Pierce,United States,Washington,United States,1
+2014,Pierce,United States,Woerden,Netherlands,1
+2014,Pilibhit,India,Vellore,India,1
+2014,Pima,United States,Pinellas,United States,2
+2014,Pima,United States,Pueblo Nuevo,Mexico,2
+2014,Pima,United States,Pune,India,31
+2014,Pima,United States,Santa Clara,United States,4
+2014,Pima,United States,Shanghai,China,53
+2014,Pima,United States,Tel Aviv,Israel,1
+2014,Pima,United States,Whatcom,United States,1
+2014,Pinellas,United States,Santa Clara,United States,2
+2014,Pinellas,United States,Se,Brazil,3
+2014,Pinellas,United States,Shanghai,China,2
+2014,Pingxiang,China,Shanghai,China,4
+2014,Piparia,India,Vaikam,India,1
+2014,Pirituba,Brazil,Vila Andrade,Brazil,1
+2014,Placer,United States,Sacramento,United States,4
+2014,Placer,United States,Shanghai,China,1
+2014,Plymouth,United States,Porto Alegre,Brazil,2
+2014,Plymouth,United States,Ramsey,United States,2
+2014,Plymouth,United States,Shanghai,China,5
+2014,Plymouth,United States,Turate,Italy,2
+2014,Polur,India,Williams,United States,2
+2014,Portage,United States,Solano,United States,1
+2014,Portage,United States,Travis,United States,1
+2014,Portage,United States,Westchester,United States,1
+2014,Porto,Brazil,Porto Alegre,Brazil,1
+2014,Porto Alegre,Brazil,San Francisco,United States,2
+2014,Porto Alegre,Brazil,Santa Clara,United States,2
+2014,Porto Alegre,Brazil,Sapucaia do Sul,Brazil,6
+2014,Porto Alegre,Brazil,Turate,Italy,2
+2014,Prince George,United States,San Francisco,United States,12
+2014,Prince George,United States,San Mateo,United States,10
+2014,Prince George,United States,Santa Clara,United States,23
+2014,Prince George's,United States,Pune,India,1
+2014,Prince George's,United States,Saint Louis,United States,1
+2014,Prince George's,United States,Shanghai,China,1
+2014,Prince George's,United States,Snohomish,United States,1
+2014,Prince George's,United States,Summit,United States,1
+2014,Proddatur,India,Turaiyur,India,1
+2014,Pruszków,Poland,San Francisco,United States,2
+2014,Pruszków,Poland,Santa Clara,United States,1
+2014,Puducherry,India,Pune,India,1
+2014,Puducherry,India,Saint-Sulpice,Switzerland,1
+2014,Puducherry,India,Santa Clara,United States,1
+2014,Puducherry,India,Turaiyur,India,1
+2014,Puducherry,India,Vinukonda,India,1
+2014,Pueblo Nuevo,Mexico,Travis,United States,1
+2014,Pueblo Nuevo,Mexico,Westchester,United States,1
+2014,Pune,India,Puteaux,France,1
+2014,Pune,India,Rajkot,India,2
+2014,Pune,India,Ramsey,United States,1
+2014,Pune,India,Richmond,United States,1
+2014,Pune,India,Sacramento,United States,1
+2014,Pune,India,Saginaw,United States,1
+2014,Pune,India,San Bernardino,United States,5
+2014,Pune,India,San Diego,United States,3
+2014,Pune,India,San Francisco,United States,3
+2014,Pune,India,San Mateo,United States,5
+2014,Pune,India,Sangli,India,2
+2014,Pune,India,Santa Clara,United States,52
+2014,Pune,India,Seminole,United States,4
+2014,Pune,India,Sonipat,India,1
+2014,Pune,India,Suffolk,United States,1
+2014,Pune,India,Tarrant,United States,3
+2014,Pune,India,Tel Aviv,Israel,2
+2014,Pune,India,Thane,India,4
+2014,Pune,India,Travis,United States,2
+2014,Pune,India,Udaipur,India,2
+2014,Pune,India,Vasai,India,3
+2014,Pune,India,Vijayawada,India,3
+2014,Pune,India,Vinukonda,India,4
+2014,Pune,India,Wake,United States,7
+2014,Pune,India,Walldorf,Germany,1
+2014,Pune,India,Washington,United States,1
+2014,Pune,India,Whatcom,United States,4
+2014,Pune,India,Woking,United Kingdom,1
+2014,Pune,India,Århus,Denmark,1
+2014,Punta Arenas,Chile,Vina del Mar,Chile,8
+2014,Punta Arenas,Chile,Worpswede,Germany,2
+2014,Puteaux,France,San Francisco,United States,1
+2014,Putian,China,Xiamen,China,2
+2014,Putnam,United States,Roskilde,Denmark,1
+2014,Putnam,United States,Shanghai,China,2
+2014,Putnam,United States,Stearns,United States,2
+2014,Putnam,United States,Wake,United States,2
+2014,Putnam,United States,Westchester,United States,14
+2014,Putnam,United States,Yates,United States,1
+2014,Qingdao,China,Seoul,South Korea,1
+2014,Qingdao,China,Shanghai,China,1
+2014,Qingdao,China,Shenzhen,China,7
+2014,Qingjiang,China,Wake,United States,2
+2014,R.A. Sul,Brazil,São Carlos,Brazil,2
+2014,Ra 05,Brazil,Sapiranga,Brazil,1
+2014,Raguhn-Jeßnitz,Germany,Shanghai,China,2
+2014,Raipur,India,Rajahmundry,India,1
+2014,Rajapalaiyam,India,Wake,United States,1
+2014,Rajpura,India,San Diego,United States,1
+2014,Rajpura,India,Sitamarhi,India,1
+2014,Ramanagaram,India,Surajpur,India,1
+2014,Ramsey,United States,Washington,United States,1
+2014,Reilingen,Germany,Schwetzingen,Germany,1
+2014,Reilingen,Germany,Sinsheim,Germany,1
+2014,Reilingen,Germany,Waldbrunn,Germany,1
+2014,Renfrewshire,United Kingdom,Travis,United States,1
+2014,Renfrewshire,United Kingdom,Wigan,United Kingdom,2
+2014,Rice,United States,Shanghai,China,2
+2014,Rice,United States,Shenzhen,China,4
+2014,Rice,United States,Woerden,Netherlands,1
+2014,Richmond,United States,Rutherford,United States,1
+2014,Richmond,United States,Suzhou,China,1
+2014,Richmond,United States,Westchester,United States,3
+2014,Richmond,United States,Williams,United States,1
+2014,Richmond Hill,Canada,Shanghai,China,1
+2014,Richmond Hill,Canada,Shenzhen,China,2
+2014,Richmond Hill,Canada,Toronto,Canada,2
+2014,Richmond Hill,Canada,Travis,United States,1
+2014,Richmond Hill,Canada,Wake,United States,2
+2014,Riverside,United States,Se,Brazil,1
+2014,Riverside,United States,Zhuji,China,1
+2014,Rockingham,United States,Worcester,United States,2
+2014,Rockland,United States,Se,Brazil,2
+2014,Rockland,United States,Westchester,United States,4
+2014,Roskilde,Denmark,Westchester,United States,1
+2014,Rpa 3,Brazil,Suffolk,United States,2
+2014,Rushmoor,United Kingdom,San Diego,United States,3
+2014,Rutherford,United States,Williams,United States,1
+2014,Sacramento,United States,Santa Clara,United States,2
+2014,Sacramento,United States,South Cambridgeshire,United Kingdom,1
+2014,Sacramento,United States,Tarrant,United States,1
+2014,Sacramento,United States,Tel Aviv,Israel,1
+2014,Sacramento,United States,Washington,United States,7
+2014,Saginaw,United States,Santa Clara,United States,1
+2014,Saharanpur,India,Santa Clara,United States,1
+2014,Saint Johns,United States,San Francisco,United States,1
+2014,Saint Johns,United States,Shanghai,China,8
+2014,Saint Louis,United States,San Bernardino,United States,1
+2014,Saint Louis,United States,Santa Clara,United States,4
+2014,Saint Louis,United States,Se,Brazil,1
+2014,Saint Louis,United States,Shanghai,China,1
+2014,Saint Louis,United States,Summit,United States,1
+2014,Saint Louis,United States,Sussex,United States,1
+2014,Saint-Malo,France,Shanghai,China,1
+2014,Salt Lake,United States,Santa Clara,United States,1
+2014,Salt Lake,United States,Santiago,Chile,1
+2014,Salt Lake,United States,Westchester,United States,1
+2014,Salzgitter,Germany,Washington,United States,1
+2014,San Bernardino,United States,Sussex,United States,1
+2014,San Bernardino,United States,Wake,United States,1
+2014,San Diego,United States,Santa Clara,United States,15
+2014,San Diego,United States,Shanghai,China,15
+2014,San Diego,United States,Shenzhen,China,1
+2014,San Diego,United States,Sitamarhi,India,1
+2014,San Diego,United States,Travis,United States,1
+2014,San Diego,United States,Vaughan,Canada,1
+2014,San Francisco,United States,San Mateo,United States,70
+2014,San Francisco,United States,Santa Barbara,United States,5
+2014,San Francisco,United States,Santa Clara,United States,178
+2014,San Francisco,United States,Shanghai,China,14
+2014,San Francisco,United States,Shenzhen,China,3
+2014,San Francisco,United States,Travis,United States,4
+2014,San Francisco,United States,Washoe,United States,1
+2014,San Francisco,United States,Ya'an,China,2
+2014,San Francisco,United States,Yixing,China,1
+2014,San Francisco,United States,Zapopan,Mexico,1
+2014,San Francisco,United States,Zhangjiakou,China,3
+2014,San Mateo,United States,Santa Clara,United States,179
+2014,San Mateo,United States,Seoul,South Korea,5
+2014,San Mateo,United States,Shanghai,China,24
+2014,San Mateo,United States,Shenzhen,China,2
+2014,San Mateo,United States,Vinukonda,India,2
+2014,San Mateo,United States,Washington,United States,2
+2014,San Mateo,United States,Wayne,United States,1
+2014,San Mateo,United States,Yangpyeong,South Korea,1
+2014,San Mateo,United States,Zapopan,Mexico,3
+2014,San Mateo,United States,Zhangjiakou,China,1
+2014,Sandhausen,Germany,Walldorf,Germany,1
+2014,Sandoval,United States,Shanghai,China,2
+2014,Santa Clara,United States,Santa Cruz,United States,8
+2014,Santa Clara,United States,Seoul,South Korea,5
+2014,Santa Clara,United States,Shanghai,China,167
+2014,Santa Clara,United States,Shenzhen,China,16
+2014,Santa Clara,United States,Sikandarabad,India,1
+2014,Santa Clara,United States,Suffolk,United States,1
+2014,Santa Clara,United States,Sulya,India,6
+2014,Santa Clara,United States,Suzhou,China,6
+2014,Santa Clara,United States,Tel Aviv,Israel,1
+2014,Santa Clara,United States,Thane,India,4
+2014,Santa Clara,United States,Tippecanoe,United States,5
+2014,Santa Clara,United States,Tiruppur,India,5
+2014,Santa Clara,United States,Tokyo,Japan,4
+2014,Santa Clara,United States,Toronto,Canada,8
+2014,Santa Clara,United States,Travis,United States,13
+2014,Santa Clara,United States,Udupi,India,1
+2014,Santa Clara,United States,Union,United States,2
+2014,Santa Clara,United States,Untereisesheim,Germany,2
+2014,Santa Clara,United States,Varanasi,India,1
+2014,Santa Clara,United States,Vinukonda,India,9
+2014,Santa Clara,United States,Wadgaon,India,2
+2014,Santa Clara,United States,Wake,United States,26
+2014,Santa Clara,United States,Walldorf,Germany,2
+2014,Santa Clara,United States,Washington,United States,6
+2014,Santa Clara,United States,Westchester,United States,2
+2014,Santa Clara,United States,Whatcom,United States,2
+2014,Santa Clara,United States,Williamson,United States,9
+2014,Santa Clara,United States,Worcester,United States,1
+2014,Santa Clara,United States,Wuhan,China,3
+2014,Santa Clara,United States,Wuxi,China,4
+2014,Santa Clara,United States,Xi'an,China,1
+2014,Santa Clara,United States,Ya'an,China,4
+2014,Santa Clara,United States,Yangpyeong,South Korea,1
+2014,Santa Clara,United States,Yokohama,Japan,3
+2014,Santa Clara,United States,Zürich,Switzerland,4
+2014,Santiago,Chile,Travis,United States,2
+2014,Santiago,Chile,Westchester,United States,3
+2014,Schelklingen,Germany,Shenzhen,China,1
+2014,Schenectady,United States,Shanghai,China,4
+2014,Schwetzingen,Germany,Sinsheim,Germany,1
+2014,Schwetzingen,Germany,Waldbrunn,Germany,1
+2014,Se,Brazil,Stonnington,Australia,1
+2014,Se,Brazil,São José dos Campos,Brazil,3
+2014,Se,Brazil,Tokyo,Japan,3
+2014,Se,Brazil,Travis,United States,4
+2014,Se,Brazil,Uberlândia,Brazil,8
+2014,Se,Brazil,Volusia,United States,1
+2014,Se,Brazil,Westchester,United States,2
+2014,Sedgwick,United States,Vinukonda,India,1
+2014,Seminole,United States,Williamson,United States,1
+2014,Seoul,South Korea,Shenzhen,China,1
+2014,Seoul,South Korea,Suwon,South Korea,114
+2014,Seoul,South Korea,Ulsan,China,1
+2014,Seoul,South Korea,Xinghua,China,2
+2014,Seoul,South Korea,Yangpyeong,South Korea,5
+2014,Seregno,Italy,Sikandarabad,India,1
+2014,Shanghai,China,Sheboygan,United States,8
+2014,Shanghai,China,Shenzhen,China,233
+2014,Shanghai,China,Snohomish,United States,1
+2014,Shanghai,China,Stearns,United States,1
+2014,Shanghai,China,Stockholm,Sweden,3
+2014,Shanghai,China,Suffolk,United States,3
+2014,Shanghai,China,Suzhou,China,9
+2014,Shanghai,China,Taizhou,China,1
+2014,Shanghai,China,Tel Aviv,Israel,2
+2014,Shanghai,China,Thurston,United States,1
+2014,Shanghai,China,Tianjin,China,5
+2014,Shanghai,China,Travis,United States,13
+2014,Shanghai,China,Tulsa,United States,1
+2014,Shanghai,China,Union,United States,3
+2014,Shanghai,China,Wake,United States,12
+2014,Shanghai,China,Walldorf,Germany,1
+2014,Shanghai,China,Washington,United States,18
+2014,Shanghai,China,Washtenaw,United States,3
+2014,Shanghai,China,Westchester,United States,11
+2014,Shanghai,China,Whatcom,United States,7
+2014,Shanghai,China,Williamson,United States,12
+2014,Shanghai,China,Winchester,United Kingdom,2
+2014,Shanghai,China,Woerden,Netherlands,2
+2014,Shanghai,China,Worcester,United States,7
+2014,Shanghai,China,Wuhan,China,6
+2014,Shanghai,China,Wuxi,China,1
+2014,Shanghai,China,Xi'an,China,3
+2014,Shanghai,China,Xiamen,China,2
+2014,Shanghai,China,Xinghua,China,6
+2014,Shanghai,China,Ya'an,China,4
+2014,Shanghai,China,Yangzhou,China,2
+2014,Shanghai,China,Yixing,China,2
+2014,Shanghai,China,Zhangjiakou,China,1
+2014,Shanming,China,Xiamen,China,2
+2014,Shenyang,China,Shenzhen,China,4
+2014,Shenzhen,China,Sollentuna,Sweden,1
+2014,Shenzhen,China,Somerset,United States,2
+2014,Shenzhen,China,Surrey,Canada,2
+2014,Shenzhen,China,Suwon,South Korea,5
+2014,Shenzhen,China,Suzhou,China,4
+2014,Shenzhen,China,Svalöv,Sweden,1
+2014,Shenzhen,China,Tai An,China,17
+2014,Shenzhen,China,Taishan,China,1
+2014,Shenzhen,China,Tel Aviv,Israel,6
+2014,Shenzhen,China,Tianjin,China,2
+2014,Shenzhen,China,Tokyo,Japan,7
+2014,Shenzhen,China,Travis,United States,3
+2014,Shenzhen,China,Ulsan,China,2
+2014,Shenzhen,China,Unincorporated Australian Capital Territory,Australia,1
+2014,Shenzhen,China,Vancouver,Canada,1
+2014,Shenzhen,China,Wakayama,Japan,1
+2014,Shenzhen,China,Wake,United States,18
+2014,Shenzhen,China,Wakō,Japan,1
+2014,Shenzhen,China,Weihai,China,4
+2014,Shenzhen,China,Worcester,United States,1
+2014,Shenzhen,China,Wuhan,China,41
+2014,Shenzhen,China,Wuxi,China,8
+2014,Shenzhen,China,Xi'an,China,5
+2014,Shenzhen,China,Xiamen,China,2
+2014,Shenzhen,China,Xiangtan,China,3
+2014,Shenzhen,China,Xuzhou,China,6
+2014,Shenzhen,China,Yibin Shì,China,1
+2014,Shenzhen,China,Yinchuan,China,1
+2014,Shenzhen,China,Yokohama,Japan,2
+2014,Shenzhen,China,Zhangjiakou,China,4
+2014,Shenzhen,China,Zhenjiang,China,5
+2014,Shenzhen,China,Zhongshan,China,5
+2014,Shenzhen,China,Zhuhai,China,2
+2014,Shillong,India,Viernheim,Germany,1
+2014,Shillong,India,Walldorf,Germany,1
+2014,Shillong,India,Wiesloch,Germany,1
+2014,Shimoga,India,Stuttgart,Germany,1
+2014,Sikandarabad,India,Sirsa,India,2
+2014,Sikandarabad,India,Taufkirchen (Vils),Germany,1
+2014,Sikandarabad,India,Thanesar,India,1
+2014,Sinan,China,Vancouver,Canada,2
+2014,Sinsheim,Germany,Waldbrunn,Germany,1
+2014,Sinsheim,Germany,Walldorf,Germany,1
+2014,Sirsa,India,Taufkirchen (Vils),Germany,1
+2014,Solano,United States,Travis,United States,1
+2014,Solapur,India,Thane,India,1
+2014,Sorocaba,Brazil,Tatuí,Brazil,5
+2014,Sorocaba,Brazil,Wake,United States,6
+2014,South Cambridgeshire,United Kingdom,Thurston,United States,1
+2014,South Cambridgeshire,United Kingdom,Washington,United States,2
+2014,Southampton,United Kingdom,Wake,United States,1
+2014,Srinagar,India,Trivandrum,India,1
+2014,Stanislaus,United States,Travis,United States,2
+2014,Stearns,United States,Wake,United States,1
+2014,Stearns,United States,Westchester,United States,5
+2014,Stuttgart,Germany,Weil der Stadt,Germany,1
+2014,Stuttgart,Germany,Williamson,United States,1
+2014,Sulya,India,Wake,United States,2
+2014,Sumaré,Brazil,Vinhedo,Brazil,1
+2014,Sumaré,Brazil,Votorantim,Brazil,1
+2014,Sumaré,Brazil,Westchester,United States,1
+2014,Suriapet,India,Tirur,India,1
+2014,Surrey,Canada,Vancouver,Canada,1
+2014,Suwon,South Korea,Xinghua,China,2
+2014,São Carlos,Brazil,Vila Andrade,Brazil,5
+2014,São Carlos,Brazil,Vila Mariana,Brazil,5
+2014,São Pedro do Cordeiro,Brazil,Tarrant,United States,1
+2014,Tai An,China,Wuhan,China,2
+2014,Talcher,India,Westchester,United States,1
+2014,Tatuí,Brazil,Wake,United States,1
+2014,Taufkirchen (Vils),Germany,Washington,United States,1
+2014,Tel Aviv,Israel,Vishakhapatnam,India,1
+2014,Thurston,United States,Washington,United States,2
+2014,Tianjin,China,Yidu,China,1
+2014,Tijuca,Brazil,Vila Isabel,Brazil,1
+2014,Tokyo,Japan,Wakayama,Japan,1
+2014,Tokyo,Japan,Yokohama,Japan,1
+2014,Toluca,Mexico,Travis,United States,1
+2014,Tonalá,Mexico,Zapopan,Mexico,3
+2014,Tongchuan,China,Toronto,Canada,1
+2014,Toronto,Canada,Travis,United States,2
+2014,Toronto,Canada,Westchester,United States,3
+2014,Tournefeuille,France,Travis,United States,1
+2014,Travacò Siccomario,Italy,Treviolo,Italy,1
+2014,Travacò Siccomario,Italy,Vijayawada,India,1
+2014,Travis,United States,Turaiyur,India,2
+2014,Travis,United States,Tübingen,Germany,1
+2014,Travis,United States,Vaughan,Canada,1
+2014,Travis,United States,Vesilahti,Finland,1
+2014,Travis,United States,Wake,United States,14
+2014,Travis,United States,Westchester,United States,3
+2014,Travis,United States,Williamson,United States,18
+2014,Travis,United States,Worcester,United States,2
+2014,Treviolo,Italy,Vijayawada,India,1
+2014,Turaiyur,India,Vinukonda,India,1
+2014,Union,United States,Worcester,United States,2
+2014,Valbonne,France,Villeneuve-Loubet,France,1
+2014,Varanasi,India,Vayalipad,India,2
+2014,Vayalipad,India,Vellore,India,1
+2014,Viernheim,Germany,Walldorf,Germany,1
+2014,Viernheim,Germany,Wiesloch,Germany,1
+2014,Vila Andrade,Brazil,Vila Mariana,Brazil,1
+2014,Vina del Mar,Chile,Worpswede,Germany,4
+2014,Vinhedo,Brazil,Votorantim,Brazil,1
+2014,Wake,United States,Westchester,United States,8
+2014,Wake,United States,Williamson,United States,17
+2014,Wake,United States,Worcester,United States,1
+2014,Wake,United States,Xi'an,China,1
+2014,Wake,United States,Zapopan,Mexico,1
+2014,Walldorf,Germany,Wiesloch,Germany,1
+2014,Washington,United States,Woking,United Kingdom,1
+2014,Washington,United States,Yolo,United States,6
+2014,Washington,United States,Zapopan,Mexico,3
+2014,Washington,United States,Zhuhai,China,1
+2014,Westchester,United States,Williamson,United States,2
+2014,Westchester,United States,Yates,United States,6
+2014,Whatcom,United States,Ya'an,China,1
+2014,Worcester,United States,Xi'an,China,1

@@ -1,0 +1,67 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1999,Alameda,US,United States,Beijing,CN,China,1
+1999,Alameda,US,United States,Pima,US,United States,1
+1999,Alameda,US,United States,Polk,US,United States,1
+1999,Araraquara,BR,Brazil,Itaim Bibi,BR,Brazil,1
+1999,Araraquara,BR,Brazil,Moema,BR,Brazil,1
+1999,Araraquara,BR,Brazil,Saúde,BR,Brazil,3
+1999,Ba,CN,China,Orange,US,United States,1
+1999,Bangalore,IN,India,Lucknow,IN,India,3
+1999,Beijing,CN,China,Lee,US,United States,6
+1999,Beijing,CN,China,Pima,US,United States,1
+1999,Beijing,CN,China,Polk,US,United States,1
+1999,Birmenstorf,CH,Switzerland,Hausen,CH,Switzerland,1
+1999,Birmenstorf,CH,Switzerland,Tianjin,CN,China,1
+1999,Bucks,US,United States,Santiago,CL,Chile,2
+1999,Centro,BR,Brazil,Varzea do Caldas,BR,Brazil,36
+1999,Centro-Sul,BR,Brazil,Lauro de Freitas,BR,Brazil,1
+1999,City of Johannesburg,ZA,South Africa,Lander,US,United States,1
+1999,Coatzacoalcos,MX,Mexico,Nueces,US,United States,1
+1999,Dalian,CN,China,Tokyo,JP,Japan,1
+1999,Dalian,CN,China,Yokohama,JP,Japan,6
+1999,Delhi,IN,India,Faridabad,IN,India,28
+1999,Delhi,IN,India,Lalpur,IN,India,1
+1999,Dona Ana,US,United States,El Paso,US,United States,2
+1999,Dona Ana,US,United States,Franklin,US,United States,1
+1999,Dona Ana,US,United States,Juárez,MX,Mexico,1
+1999,Dülmen,DE,Germany,Shanghai,CN,China,1
+1999,Ekurhuleni,ZA,South Africa,Mogale City,ZA,South Africa,1
+1999,El Paso,US,United States,Franklin,US,United States,2
+1999,El Paso,US,United States,Juárez,MX,Mexico,2
+1999,El Paso,US,United States,Rosales,MX,Mexico,1
+1999,Faridabad,IN,India,Lalpur,IN,India,4
+1999,Franklin,US,United States,Juárez,MX,Mexico,1
+1999,Freguesia do Ó,BR,Brazil,Tucuruvi,BR,Brazil,1
+1999,Guadalupe,MX,Mexico,Monterrey,MX,Mexico,2
+1999,Guadalupe,MX,Mexico,San Pedro Garza García,MX,Mexico,3
+1999,Gurgaon,IN,India,Kirchheim b. München,DE,Germany,1
+1999,Hangzhou,CN,China,Montgomery,US,United States,2
+1999,Hangzhou,CN,China,Santa Clara,US,United States,1
+1999,Hausen,CH,Switzerland,Tianjin,CN,China,1
+1999,Itaim Bibi,BR,Brazil,Moema,BR,Brazil,1
+1999,Itaim Bibi,BR,Brazil,Saúde,BR,Brazil,3
+1999,Jinhua,CN,China,Zhenjiang,CN,China,1
+1999,Johnson,US,United States,Prentiss,US,United States,2
+1999,Johnson,US,United States,Pune,IN,India,2
+1999,Kunming,CN,China,Wayne,US,United States,1
+1999,Lorena,BR,Brazil,Moji-Mirim,BR,Brazil,1
+1999,Los Angeles,US,United States,Nkonkobe,ZA,South Africa,1
+1999,Los Angeles,US,United States,Oakland,US,United States,1
+1999,Middlesex,US,United States,Suffolk,US,United States,1
+1999,Middlesex,US,United States,Thane,IN,India,1
+1999,Moema,BR,Brazil,Saúde,BR,Brazil,3
+1999,Montenegro,BR,Brazil,Triunfo,BR,Brazil,2
+1999,Monterrey,MX,Mexico,San Pedro Garza García,MX,Mexico,6
+1999,Montgomery,US,United States,Pima,US,United States,1
+1999,Montgomery,US,United States,Santa Clara,US,United States,2
+1999,Montgomery,US,United States,Santiago,CL,Chile,1
+1999,Montgomery,US,United States,Shanghai,CN,China,1
+1999,Nkonkobe,ZA,South Africa,Oakland,US,United States,1
+1999,Pima,US,United States,Polk,US,United States,1
+1999,Pima,US,United States,Santiago,CL,Chile,1
+1999,Prentiss,US,United States,Pune,IN,India,1
+1999,San Diego,US,United States,Shanghai,CN,China,3
+1999,Santo André,BR,Brazil,Se,BR,Brazil,1
+1999,Shanghai,CN,China,Shenzhen,CN,China,1
+1999,Suffolk,US,United States,Thane,IN,India,1
+1999,Tokyo,JP,Japan,Yokohama,JP,Japan,6

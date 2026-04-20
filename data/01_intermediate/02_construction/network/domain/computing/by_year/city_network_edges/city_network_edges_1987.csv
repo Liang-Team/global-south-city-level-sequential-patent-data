@@ -1,0 +1,20 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1987,Allahabad,IN,India,Santa Clara,US,United States,1
+1987,Bangalore,IN,India,Santa Clara,US,United States,2
+1987,Beijing,CN,China,Linfen,CN,China,3
+1987,Beijing,CN,China,Shenzhen,CN,China,3
+1987,Beijing,CN,China,Tianjin,CN,China,6
+1987,Beijing,CN,China,Yuncheng,CN,China,21
+1987,Campbell,US,United States,Centro,BR,Brazil,1
+1987,Lagoa,BR,Brazil,Meier,BR,Brazil,1
+1987,Lagoa,BR,Brazil,Paris,FR,France,1
+1987,Lagoa,BR,Brazil,Saulx-les-Chartreux,FR,France,1
+1987,Linfen,CN,China,Shenzhen,CN,China,1
+1987,Linfen,CN,China,Tianjin,CN,China,2
+1987,Linfen,CN,China,Yuncheng,CN,China,7
+1987,Meier,BR,Brazil,Paris,FR,France,1
+1987,Meier,BR,Brazil,Saulx-les-Chartreux,FR,France,1
+1987,Paris,FR,France,Saulx-les-Chartreux,FR,France,1
+1987,Shenzhen,CN,China,Tianjin,CN,China,2
+1987,Shenzhen,CN,China,Yuncheng,CN,China,7
+1987,Tianjin,CN,China,Yuncheng,CN,China,14

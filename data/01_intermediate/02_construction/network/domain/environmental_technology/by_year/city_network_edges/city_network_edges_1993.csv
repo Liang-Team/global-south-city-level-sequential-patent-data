@@ -1,0 +1,45 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1993,Brussel,BE,Belgium,Chilpancingo de los Bravo,MX,Mexico,2
+1993,Brussel,BE,Belgium,Destelbergen,BE,Belgium,2
+1993,Brussel,BE,Belgium,Gent,BE,Belgium,4
+1993,Brussel,BE,Belgium,Zemst,BE,Belgium,2
+1993,Caerphilly,GB,United Kingdom,Cardiff,GB,United Kingdom,1
+1993,Caerphilly,GB,United Kingdom,City of Johannesburg,ZA,South Africa,1
+1993,Caerphilly,GB,United Kingdom,Morris,US,United States,1
+1993,Cardiff,GB,United Kingdom,City of Johannesburg,ZA,South Africa,1
+1993,Cardiff,GB,United Kingdom,Morris,US,United States,1
+1993,Chilpancingo de los Bravo,MX,Mexico,Destelbergen,BE,Belgium,1
+1993,Chilpancingo de los Bravo,MX,Mexico,Gent,BE,Belgium,2
+1993,Chilpancingo de los Bravo,MX,Mexico,Zemst,BE,Belgium,1
+1993,City of Johannesburg,ZA,South Africa,Morris,US,United States,1
+1993,City of Tshwane,ZA,South Africa,Madibeng,ZA,South Africa,2
+1993,Cook,US,United States,Dolgoprudny,RU,Russia,1
+1993,Cook,US,United States,Guadalupe,MX,Mexico,1
+1993,Cook,US,United States,Madrid,ES,Spain,1
+1993,Cook,US,United States,Moscow City,RU,Russia,5
+1993,Cook,US,United States,Podol'skiy rayon,RU,Russia,1
+1993,Delhi,IN,India,Dottikon,CH,Switzerland,1
+1993,Delhi,IN,India,Zollikofen,CH,Switzerland,1
+1993,Destelbergen,BE,Belgium,Gent,BE,Belgium,2
+1993,Destelbergen,BE,Belgium,Zemst,BE,Belgium,1
+1993,Dolgoprudny,RU,Russia,Guadalupe,MX,Mexico,1
+1993,Dolgoprudny,RU,Russia,Madrid,ES,Spain,1
+1993,Dolgoprudny,RU,Russia,Moscow City,RU,Russia,5
+1993,Dolgoprudny,RU,Russia,Podol'skiy rayon,RU,Russia,1
+1993,Dottikon,CH,Switzerland,Zollikofen,CH,Switzerland,1
+1993,Fort Tondiarpet,IN,India,Lehigh,US,United States,6
+1993,Gagny,FR,France,Paris,FR,France,1
+1993,Gagny,FR,France,Se,BR,Brazil,1
+1993,Gent,BE,Belgium,Zemst,BE,Belgium,2
+1993,Guadalupe,MX,Mexico,Madrid,ES,Spain,1
+1993,Guadalupe,MX,Mexico,Moscow City,RU,Russia,5
+1993,Guadalupe,MX,Mexico,Podol'skiy rayon,RU,Russia,1
+1993,Madrid,ES,Spain,Moscow City,RU,Russia,5
+1993,Madrid,ES,Spain,Podol'skiy rayon,RU,Russia,1
+1993,Moscow City,RU,Russia,Podol'skiy rayon,RU,Russia,5
+1993,Oakland,US,United States,Rosales,MX,Mexico,1
+1993,Oakland,US,United States,Toronto,CA,Canada,1
+1993,Orange,US,United States,San Bernardo,CL,Chile,1
+1993,Paris,FR,France,Se,BR,Brazil,1
+1993,Rosales,MX,Mexico,Toronto,CA,Canada,1
+1993,Shanghai,CN,China,Westchester,US,United States,1

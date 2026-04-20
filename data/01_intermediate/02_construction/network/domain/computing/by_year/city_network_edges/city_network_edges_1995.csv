@@ -1,0 +1,65 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1995,Allegheny,US,United States,Bangalore,IN,India,6
+1995,Allegheny,US,United States,Orange,US,United States,6
+1995,Anoka,US,United States,Bangalore,IN,India,3
+1995,Anyang Shì,CN,China,Saginaw,US,United States,1
+1995,Anyang Shì,CN,China,Tarrant,US,United States,1
+1995,Bangalore,IN,India,Boulder,US,United States,1
+1995,Bangalore,IN,India,Collin,US,United States,1
+1995,Bangalore,IN,India,Dallas,US,United States,3
+1995,Bangalore,IN,India,Norfolk,US,United States,1
+1995,Bangalore,IN,India,Orange,US,United States,2
+1995,Bangalore,IN,India,Santa Clara,US,United States,1
+1995,Bangalore,IN,India,Travis,US,United States,3
+1995,Beijing,CN,China,Gao'an,CN,China,1
+1995,Boulder,US,United States,Travis,US,United States,3
+1995,Briec,FR,France,Shanghai,CN,China,1
+1995,Brussel,BE,Belgium,Leuven,BE,Belgium,2
+1995,Brussel,BE,Belgium,Se,BR,Brazil,1
+1995,Campinas,BR,Brazil,Champaign,US,United States,2
+1995,Campinas,BR,Brazil,Collin,US,United States,1
+1995,Campinas,BR,Brazil,Dallas,US,United States,1
+1995,Campinas,BR,Brazil,Durham,US,United States,1
+1995,Campinas,BR,Brazil,Schenectady,US,United States,1
+1995,Campinas,BR,Brazil,Wake,US,United States,1
+1995,Collin,US,United States,Dallas,US,United States,5
+1995,Collin,US,United States,Durham,US,United States,1
+1995,Collin,US,United States,Ganganagar,IN,India,2
+1995,Collin,US,United States,Wake,US,United States,1
+1995,Cook,US,United States,Macomb,US,United States,1
+1995,Cook,US,United States,Maricopa,US,United States,1
+1995,Cook,US,United States,Nadadores,MX,Mexico,1
+1995,Cook,US,United States,Oakland,US,United States,5
+1995,Cook,US,United States,Sanming,CN,China,1
+1995,Cook,US,United States,Santa Clara,US,United States,2
+1995,Dallas,US,United States,Durham,US,United States,1
+1995,Dallas,US,United States,Ganganagar,IN,India,2
+1995,Dallas,US,United States,Wake,US,United States,1
+1995,Durham,US,United States,Wake,US,United States,1
+1995,Fujisawa,JP,Japan,Kawasaki,JP,Japan,2
+1995,Fujisawa,JP,Japan,Se,BR,Brazil,1
+1995,Fujisawa,JP,Japan,Yokohama,JP,Japan,5
+1995,Haifa,IL,Israel,Ninghe,CN,China,1
+1995,Kawasaki,JP,Japan,Se,BR,Brazil,2
+1995,Kawasaki,JP,Japan,Yokohama,JP,Japan,10
+1995,Leuven,BE,Belgium,Se,BR,Brazil,2
+1995,Liberdade,BR,Brazil,Lincoln,US,United States,1
+1995,Los Angeles,US,United States,Saint Mary's,US,United States,3
+1995,Los Angeles,US,United States,Stafford,US,United States,1
+1995,Los Angeles,US,United States,Zaragoza,MX,Mexico,1
+1995,Macomb,US,United States,Maricopa,US,United States,1
+1995,Macomb,US,United States,Nadadores,MX,Mexico,1
+1995,Macomb,US,United States,Oakland,US,United States,5
+1995,Maricopa,US,United States,Mumbai,IN,India,3
+1995,Maricopa,US,United States,Nadadores,MX,Mexico,1
+1995,Maricopa,US,United States,Oakland,US,United States,5
+1995,Marl,DE,Germany,Shanghai,CN,China,1
+1995,Nadadores,MX,Mexico,Oakland,US,United States,5
+1995,Norfolk,US,United States,Trichur,IN,India,1
+1995,Ribeirao Preto,BR,Brazil,Sertaozinho,BR,Brazil,6
+1995,Saginaw,US,United States,Tarrant,US,United States,1
+1995,Saint Mary's,US,United States,Stafford,US,United States,3
+1995,Saint Mary's,US,United States,Zaragoza,MX,Mexico,3
+1995,Sanming,CN,China,Santa Clara,US,United States,2
+1995,Se,BR,Brazil,Yokohama,JP,Japan,5
+1995,Stafford,US,United States,Zaragoza,MX,Mexico,1

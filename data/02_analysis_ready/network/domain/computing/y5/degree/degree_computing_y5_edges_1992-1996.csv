@@ -1,0 +1,191 @@
+city_1,country_1,city_2,country_2,weight,period
+Agrate Brianza,Italy,Agrate Brianza,Italy,3,1992-1996
+Agrate Brianza,Italy,Milano,Italy,3,1992-1996
+Agrate Brianza,Italy,Porto Alegre,Brazil,3,1992-1996
+Agrate Brianza,Italy,Viadana,Italy,3,1992-1996
+Alachua,United States,Alachua,United States,10,1992-1996
+Alachua,United States,Miyazaki,Japan,5,1992-1996
+Alachua,United States,Viçosa,Brazil,5,1992-1996
+Alameda,United States,Alameda,United States,33,1992-1996
+Alameda,United States,Bangalore,India,2,1992-1996
+Alameda,United States,Contra Costa,United States,5,1992-1996
+Alameda,United States,Distrito Federal,Mexico,21,1992-1996
+Alameda,United States,Marin,United States,5,1992-1996
+Alameda,United States,Montgomery,United States,12,1992-1996
+Alameda,United States,Naucalpan de Juárez,Mexico,2,1992-1996
+Alameda,United States,Philadelphia,United States,7,1992-1996
+Alameda,United States,Santa Clara,United States,29,1992-1996
+Anekal,India,Itami,Japan,4,1992-1996
+Ankara,Turkey,Kawasaki,Japan,1,1992-1996
+Arluno,Italy,Bellano,Italy,1,1992-1996
+Arluno,Italy,Campobasso,Italy,1,1992-1996
+Arluno,Italy,Milano,Italy,1,1992-1996
+Arluno,Italy,Porto Alegre,Brazil,1,1992-1996
+Bangalore,India,Bangalore,India,5,1992-1996
+Bangalore,India,Boulder,United States,1,1992-1996
+Bangalore,India,Collin,United States,3,1992-1996
+Bangalore,India,Cook,United States,2,1992-1996
+Bangalore,India,Dallas,United States,3,1992-1996
+Bangalore,India,Fort Bend,United States,2,1992-1996
+Bangalore,India,Harris,United States,1,1992-1996
+Bangalore,India,Lake,United States,2,1992-1996
+Bangalore,India,Multnomah,United States,1,1992-1996
+Bangalore,India,Oktibbeha,United States,1,1992-1996
+Bangalore,India,San Francisco,United States,5,1992-1996
+Bangalore,India,Santa Clara,United States,4,1992-1996
+Bangalore,India,Travis,United States,3,1992-1996
+Beijing,China,Beijing,China,27,1992-1996
+Beijing,China,Gao'an,China,1,1992-1996
+Bellano,Italy,Campobasso,Italy,1,1992-1996
+Bellano,Italy,Milano,Italy,1,1992-1996
+Bellano,Italy,Porto Alegre,Brazil,1,1992-1996
+Bhopal,India,Harris,United States,1,1992-1996
+Bhopal,India,Montgomery,United States,1,1992-1996
+Bhopal,India,Pinellas,United States,1,1992-1996
+Boulder,United States,Travis,United States,3,1992-1996
+Brussel,Belgium,Leuven,Belgium,2,1992-1996
+Brussel,Belgium,Se,Brazil,1,1992-1996
+Butler,United States,City of Johannesburg,South Africa,1,1992-1996
+Campinas,Brazil,Campinas,Brazil,11,1992-1996
+Campinas,Brazil,Dallas,United States,1,1992-1996
+Campinas,Brazil,Indaiatuba,Brazil,5,1992-1996
+Campinas,Brazil,Salto,Brazil,4,1992-1996
+Campinas,Brazil,Schenectady,United States,1,1992-1996
+Campinas,Brazil,Wake,United States,4,1992-1996
+Campobasso,Italy,Milano,Italy,1,1992-1996
+Campobasso,Italy,Porto Alegre,Brazil,1,1992-1996
+Chengdu,China,Qingdao,China,1,1992-1996
+Chihuahua,Mexico,Chihuahua,Mexico,3,1992-1996
+City of Johannesburg,China,Gao'an,China,1,1992-1996
+City of Johannesburg,South Africa,City of Johannesburg,South Africa,15,1992-1996
+City of Johannesburg,South Africa,City of Tshwane,South Africa,19,1992-1996
+City of Tshwane,South Africa,City of Tshwane,South Africa,27,1992-1996
+City of Tshwane,South Africa,Matjhabeng,South Africa,10,1992-1996
+Collin,United States,Dallas,United States,3,1992-1996
+Contra Costa,United States,Distrito Federal,Mexico,1,1992-1996
+Contra Costa,United States,Marin,United States,1,1992-1996
+Contra Costa,United States,Montgomery,United States,1,1992-1996
+Contra Costa,United States,Santa Clara,United States,1,1992-1996
+Cook,United States,Lake,United States,1,1992-1996
+Cook,United States,Macomb,United States,1,1992-1996
+Cook,United States,Maricopa,United States,1,1992-1996
+Cook,United States,Nadadores,Mexico,1,1992-1996
+Cook,United States,Oakland,United States,5,1992-1996
+Dallas,United States,Dallas,United States,3,1992-1996
+Dallas,United States,Wake,United States,4,1992-1996
+Delhi,India,Delhi,India,3,1992-1996
+Delhi,India,Fairfield,United States,2,1992-1996
+Delhi,India,Gurgaon,India,1,1992-1996
+Delhi,India,Los Angeles,United States,1,1992-1996
+Delhi,India,Oakland,United States,1,1992-1996
+Delhi,India,Santa Clara,United States,1,1992-1996
+Dharwad,India,Sundhoffen,France,1,1992-1996
+Dharwad,India,Tirthalli,India,1,1992-1996
+Distrito Federal,Mexico,Distrito Federal,Mexico,1,1992-1996
+Distrito Federal,Mexico,Marin,United States,1,1992-1996
+Distrito Federal,Mexico,Montgomery,United States,3,1992-1996
+Distrito Federal,Mexico,Naucalpan de Juárez,Mexico,1,1992-1996
+Distrito Federal,Mexico,Philadelphia,United States,2,1992-1996
+Distrito Federal,Mexico,Santa Clara,United States,7,1992-1996
+Essex,United States,Hyderabad,India,1,1992-1996
+Essex,United States,Middlesex,United States,1,1992-1996
+Fairfield,United States,Fairfield,United States,1,1992-1996
+Fairfield,United States,Gurgaon,India,2,1992-1996
+Fairfield,United States,Los Angeles,United States,2,1992-1996
+Fairfield,United States,Oakland,United States,2,1992-1996
+Fairfield,United States,Santa Clara,United States,2,1992-1996
+Florianopolis,Brazil,Florianopolis,Brazil,2,1992-1996
+Fort Bend,United States,Fort Bend,United States,5,1992-1996
+Fort Bend,United States,Harris,United States,19,1992-1996
+Fort Bend,United States,Nalgonda,India,9,1992-1996
+Fremont,United States,Harris,United States,1,1992-1996
+Fremont,United States,Mumbai,India,1,1992-1996
+Fremont,United States,Union,United States,1,1992-1996
+Fujisawa,Japan,Kawasaki,Japan,2,1992-1996
+Fujisawa,Japan,Se,Brazil,1,1992-1996
+Fujisawa,Japan,Yokohama,Japan,5,1992-1996
+Guadalajara,Mexico,Middlesex,United States,1,1992-1996
+Guilin,China,Guilin,China,6,1992-1996
+Gurgaon,India,Los Angeles,United States,1,1992-1996
+Gurgaon,India,Oakland,United States,1,1992-1996
+Gurgaon,India,Santa Clara,United States,1,1992-1996
+Haifa,Israel,Ninghe,China,1,1992-1996
+Harris,United States,Harris,United States,5,1992-1996
+Harris,United States,Montgomery,United States,1,1992-1996
+Harris,United States,Mumbai,India,3,1992-1996
+Harris,United States,Nalgonda,India,9,1992-1996
+Harris,United States,Nye,United States,3,1992-1996
+Harris,United States,Pinellas,United States,1,1992-1996
+Harris,United States,San Andrés Cholula,Mexico,1,1992-1996
+Harris,United States,Union,United States,1,1992-1996
+Hudson,United States,Mumbai,India,1,1992-1996
+Hudson,United States,Union,United States,1,1992-1996
+Hyderabad,India,Middlesex,United States,1,1992-1996
+Indaiatuba,Brazil,Salto,Brazil,1,1992-1996
+Itami,Japan,Itami,Japan,6,1992-1996
+Kawasaki,Japan,Kawasaki,Japan,1,1992-1996
+Kawasaki,Japan,Se,Brazil,2,1992-1996
+Kawasaki,Japan,Yokohama,Japan,10,1992-1996
+King,United States,King,United States,1,1992-1996
+King,United States,Matriz,Brazil,2,1992-1996
+Leuven,Belgium,Leuven,Belgium,1,1992-1996
+Leuven,Belgium,Se,Brazil,2,1992-1996
+Liberdade,Brazil,Lincoln,United States,1,1992-1996
+Los Angeles,United States,Oakland,United States,1,1992-1996
+Los Angeles,United States,Saint Mary's,United States,3,1992-1996
+Los Angeles,United States,Santa Clara,United States,1,1992-1996
+Los Angeles,United States,Stafford,United States,1,1992-1996
+Los Angeles,United States,Zaragoza,Mexico,1,1992-1996
+Lucknow,India,Tianjin,China,1,1992-1996
+Macomb,United States,Maricopa,United States,1,1992-1996
+Macomb,United States,Nadadores,Mexico,1,1992-1996
+Macomb,United States,Oakland,United States,5,1992-1996
+Maricopa,United States,Maricopa,United States,3,1992-1996
+Maricopa,United States,Mumbai,India,3,1992-1996
+Maricopa,United States,Nadadores,Mexico,1,1992-1996
+Maricopa,United States,Oakland,United States,5,1992-1996
+Marin,United States,Montgomery,United States,1,1992-1996
+Marin,United States,Santa Clara,United States,1,1992-1996
+Milano,Italy,Porto Alegre,Brazil,2,1992-1996
+Milano,Italy,Viadana,Italy,1,1992-1996
+Miyazaki,Japan,Viçosa,Brazil,1,1992-1996
+Montgomery,United States,Philadelphia,United States,1,1992-1996
+Montgomery,United States,Pinellas,United States,1,1992-1996
+Montgomery,United States,Santa Clara,United States,3,1992-1996
+Mumbai,India,Nye,United States,1,1992-1996
+Mumbai,India,Union,United States,2,1992-1996
+Nadadores,Mexico,Oakland,United States,5,1992-1996
+Naucalpan de Juárez,Mexico,Santa Clara,United States,2,1992-1996
+Nkandla,South Africa,The Msunduzi,South Africa,1,1992-1996
+Nkonkobe,South Africa,Nkonkobe,South Africa,1,1992-1996
+Nye,United States,San Andrés Cholula,Mexico,1,1992-1996
+Oakland,United States,Oakland,United States,10,1992-1996
+Oakland,United States,Santa Clara,United States,1,1992-1996
+Philadelphia,United States,Santa Clara,United States,2,1992-1996
+Porto Alegre,Brazil,Viadana,Italy,1,1992-1996
+Puducherry,India,Santa Clara,United States,1,1992-1996
+Puducherry,India,Travis,United States,1,1992-1996
+Pune,India,Santa Clara,United States,4,1992-1996
+Pune,India,Santa Cruz,United States,1,1992-1996
+Ribeirao Preto,Brazil,Ribeirao Preto,Brazil,1,1992-1996
+Ribeirao Preto,Brazil,Sertaozinho,Brazil,6,1992-1996
+Saint Mary's,United States,Saint Mary's,United States,3,1992-1996
+Saint Mary's,United States,Stafford,United States,3,1992-1996
+Saint Mary's,United States,Zaragoza,Mexico,3,1992-1996
+Santa Clara,United States,Santa Clara,United States,13,1992-1996
+Santa Clara,United States,Santa Cruz,United States,4,1992-1996
+Santa Clara,United States,Travis,United States,1,1992-1996
+Santa Clara,United States,Xi'an,China,4,1992-1996
+Santiago,Chile,Santiago,Chile,1,1992-1996
+Se,Brazil,Se,Brazil,1,1992-1996
+Se,Brazil,Yokohama,Japan,5,1992-1996
+Sertaozinho,Brazil,Sertaozinho,Brazil,3,1992-1996
+Shenyang Shì,China,Shenyang Shì,China,1,1992-1996
+Stafford,United States,Zaragoza,Mexico,1,1992-1996
+Sundhoffen,France,Tirthalli,India,1,1992-1996
+Suzhou,China,Suzhou,China,1,1992-1996
+Tianshui,China,Tianshui,China,10,1992-1996
+Tijuca,Brazil,Tijuca,Brazil,3,1992-1996
+Travis,United States,Travis,United States,3,1992-1996
+Wake,United States,Wake,United States,6,1992-1996
+Yokohama,Japan,Yokohama,Japan,10,1992-1996

@@ -1,0 +1,1708 @@
+year,city_1,country_1,city_2,country_2,weight
+2009,'s-Gravenhage,Netherlands,Bangalore,India,1
+2009,Aachen,Germany,Eindhoven,Netherlands,4
+2009,Aachen,Germany,Shanghai,China,4
+2009,Aachen,Germany,Shenzhen,China,4
+2009,Aachen,Germany,Wien,Austria,4
+2009,Ada,United States,Alameda,United States,1
+2009,Ada,United States,Bangalore,India,2
+2009,Ada,United States,King,United States,1
+2009,Ada,United States,Santa Clara,United States,1
+2009,Adams,United States,Bangalore,India,3
+2009,Addanki,India,Agra,India,1
+2009,Addanki,India,Chhindwara,India,1
+2009,Addanki,India,Delhi,India,2
+2009,Addanki,India,Dwarka,India,1
+2009,Addanki,India,Faridabad,India,1
+2009,Addanki,India,Franklin,United States,1
+2009,Addanki,India,Gurgaon,India,2
+2009,Adliswil,Switzerland,Beijing,China,2
+2009,Agra,India,Chhindwara,India,1
+2009,Agra,India,Delhi,India,8
+2009,Agra,India,Franklin,United States,1
+2009,Agra,India,Santa Clara,United States,1
+2009,Ahmadabad,India,Fort Tondiarpet,India,1
+2009,Ahmadabad,India,Hyderabad,India,1
+2009,Akbarpur,India,Mylapore Tiruvallikk,India,1
+2009,Alameda,United States,Bangalore,India,23
+2009,Alameda,United States,Beijing,China,1
+2009,Alameda,United States,Chandragiri,India,1
+2009,Alameda,United States,Contra Costa,United States,1
+2009,Alameda,United States,Cook,United States,2
+2009,Alameda,United States,Cumberland,United States,1
+2009,Alameda,United States,Dakota,United States,1
+2009,Alameda,United States,Delhi,India,3
+2009,Alameda,United States,Ernakulam,India,2
+2009,Alameda,United States,Erode,India,2
+2009,Alameda,United States,Essex,United States,5
+2009,Alameda,United States,Fatehabad,India,4
+2009,Alameda,United States,Fort Tondiarpet,India,2
+2009,Alameda,United States,Hennepin,United States,1
+2009,Alameda,United States,Hyderabad,India,6
+2009,Alameda,United States,Jabalpur,India,1
+2009,Alameda,United States,King,United States,1
+2009,Alameda,United States,LaPorte,United States,1
+2009,Alameda,United States,Lake,United States,2
+2009,Alameda,United States,Larimer,United States,1
+2009,Alameda,United States,Lucknow,India,2
+2009,Alameda,United States,Marin,United States,1
+2009,Alameda,United States,Middlesex,United States,1
+2009,Alameda,United States,Multnomah,United States,1
+2009,Alameda,United States,Mumbai,India,1
+2009,Alameda,United States,Mundargi,India,1
+2009,Alameda,United States,Mysore,India,3
+2009,Alameda,United States,New London,United States,1
+2009,Alameda,United States,New York,United States,1
+2009,Alameda,United States,Patna,India,2
+2009,Alameda,United States,Porto Alegre,Brazil,2
+2009,Alameda,United States,Pune,India,7
+2009,Alameda,United States,Rani,India,1
+2009,Alameda,United States,Rpa 3,Brazil,1
+2009,Alameda,United States,San Diego,United States,1
+2009,Alameda,United States,San Francisco,United States,5
+2009,Alameda,United States,San Mateo,United States,10
+2009,Alameda,United States,Santa Clara,United States,55
+2009,Alameda,United States,Sirsa,India,2
+2009,Alameda,United States,Takkalai,India,1
+2009,Alameda,United States,Vadodara,India,2
+2009,Alameda,United States,Vinukonda,India,2
+2009,Alameda,United States,Wake,United States,1
+2009,Albany,United States,Beijing,China,1
+2009,Albany,United States,Fairfield,United States,1
+2009,Albany,United States,Westchester,United States,1
+2009,Aligarh,India,Bangalore,India,5
+2009,Aligarh,India,Delhi,India,2
+2009,Aligarh,India,Ghaziabad,India,2
+2009,Aligarh,India,Hyderabad,India,1
+2009,Aligarh,India,Westchester,United States,1
+2009,Alipur,India,Bangalore,India,15
+2009,Alipur,India,Beawar,India,1
+2009,Alipur,India,Clarke,United States,1
+2009,Alipur,India,Dadri,India,4
+2009,Alipur,India,Delhi,India,28
+2009,Alipur,India,El Dorado,United States,1
+2009,Alipur,India,Essex,United States,1
+2009,Alipur,India,Fairfax City,United States,2
+2009,Alipur,India,Gurgaon,India,2
+2009,Alipur,India,Hyderabad,India,2
+2009,Alipur,India,Kalka,India,1
+2009,Alipur,India,Krishnanagar,India,1
+2009,Alipur,India,Los Angeles,United States,10
+2009,Alipur,India,Matar,India,2
+2009,Alipur,India,Medinipur,India,6
+2009,Alipur,India,Middlesex,United States,4
+2009,Alipur,India,Monroe,United States,3
+2009,Alipur,India,Mumbai,India,1
+2009,Alipur,India,New York,United States,2
+2009,Alipur,India,Parur,India,1
+2009,Alipur,India,Pinal,United States,1
+2009,Alipur,India,Pune,India,1
+2009,Alipur,India,Sacramento,United States,1
+2009,Alipur,India,Santa Clara,United States,2
+2009,Alipur,India,Tamluk,India,1
+2009,Alipur,India,Tenkasi,India,2
+2009,Alipur,India,Travis,United States,3
+2009,Alipur,India,Westchester,United States,2
+2009,Alipur,India,Williamson,United States,1
+2009,Alipur,India,Zürich,Switzerland,1
+2009,Allahabad,India,Bangalore,India,3
+2009,Allahabad,India,Pune,India,1
+2009,Allahabad,India,Sikandarabad,India,1
+2009,Allahabad,India,Travis,United States,2
+2009,Allegheny,United States,Bangalore,India,12
+2009,Allegheny,United States,Beijing,China,3
+2009,Allegheny,United States,Briec,France,1
+2009,Allegheny,United States,Durham,United States,2
+2009,Allegheny,United States,Fairfield,United States,1
+2009,Allegheny,United States,Los Angeles,United States,5
+2009,Allegheny,United States,Lycoming,United States,6
+2009,Allegheny,United States,Plymouth,United States,6
+2009,Allegheny,United States,Putnam,United States,1
+2009,Allegheny,United States,Toronto,Canada,1
+2009,Allegheny,United States,Travis,United States,2
+2009,Allegheny,United States,Westchester,United States,2
+2009,Altdorf b. Nürnberg,Germany,Bangalore,India,2
+2009,Altdorf b. Nürnberg,Germany,Guwahati,India,1
+2009,Altdorf b. Nürnberg,Germany,Wannweil,Germany,1
+2009,Altdorf b. Nürnberg,Germany,Wildberg,Germany,1
+2009,Alwaye,India,Bangalore,India,1
+2009,Alwaye,India,Delhi,India,1
+2009,Ambad,India,Ludhiana,India,2
+2009,Ambad,India,Santa Clara,United States,2
+2009,Ambikapur,India,Bangalore,India,1
+2009,Ambikapur,India,Coimbatore,India,1
+2009,Ambikapur,India,Haldwani,India,1
+2009,Ambikapur,India,Hyderabad,India,1
+2009,Ambikapur,India,Mumbai,India,2
+2009,Ambikapur,India,Trivandrum,India,1
+2009,Ambikapur,India,Washington,United States,1
+2009,Amsterdam,Netherlands,Bangalore,India,1
+2009,Amsterdam,Netherlands,Cape May,United States,1
+2009,Amsterdam,Netherlands,Chittenden,United States,1
+2009,Amsterdam,Netherlands,Dalian,China,1
+2009,Amsterdam,Netherlands,Durham,United States,1
+2009,Amsterdam,Netherlands,Ehningen,Germany,1
+2009,Amsterdam,Netherlands,Fulton,United States,1
+2009,Amsterdam,Netherlands,København,Denmark,1
+2009,Amsterdam,Netherlands,Roskilde,Denmark,1
+2009,Amsterdam,Netherlands,Westchester,United States,1
+2009,Anantapur,India,Bangalore,India,1
+2009,Anantapur,India,Clark,United States,1
+2009,Anantapur,India,Santa Clara,United States,1
+2009,Anda,China,Beijing,China,1
+2009,Anda,China,Chongqing,China,1
+2009,Anda,China,Suzhou,China,1
+2009,Anda,China,Wuhan,China,1
+2009,Ankara,Turkey,Dallas,United States,1
+2009,Ankara,Turkey,Istanbul,Turkey,2
+2009,Ankara,Turkey,King,United States,5
+2009,Ankara,Turkey,London,United Kingdom,2
+2009,Ankara,Turkey,San Mateo,United States,1
+2009,Ankara,Turkey,Santa Clara,United States,3
+2009,Anqing,China,Hefei,China,1
+2009,Antalya,Turkey,Arlington,United States,1
+2009,Antalya,Turkey,Daejeon,South Korea,1
+2009,Antalya,Turkey,Middlesex,United States,1
+2009,Antibes,France,Caromb,France,1
+2009,Antibes,France,Delhi,India,1
+2009,Antibes,France,Santa Clara,United States,1
+2009,Antibes,France,Tezpur,India,1
+2009,Arapahoe,United States,Bangalore,India,1
+2009,Arapahoe,United States,Hyderabad,India,2
+2009,Arapahoe,United States,Morris,United States,1
+2009,Arlington,United States,Bangalore,India,1
+2009,Arlington,United States,Beijing,China,1
+2009,Arlington,United States,Chaves,United States,1
+2009,Arlington,United States,Cook,United States,1
+2009,Arlington,United States,Daejeon,South Korea,1
+2009,Arlington,United States,Dallas,United States,1
+2009,Arlington,United States,Delhi,India,2
+2009,Arlington,United States,Middlesex,United States,1
+2009,Arlington,United States,San Diego,United States,1
+2009,Atizapán de Zaragoza,Mexico,General Bravo,Mexico,1
+2009,Atizapán de Zaragoza,Mexico,Saltillo,Mexico,1
+2009,Atizapán de Zaragoza,Mexico,Santa Clara,United States,1
+2009,Atizapán de Zaragoza,Mexico,Ventura,United States,1
+2009,Augsburg,Germany,Istanbul,Turkey,3
+2009,Aylesbury Vale,United Kingdom,Bangalore,India,1
+2009,Ba,China,Beijing,China,3
+2009,Bagnolet,France,Shanghai,China,5
+2009,Bahadurgarh,India,Ranchi,India,1
+2009,Bangalore,India,Barakpur,India,3
+2009,Bangalore,India,Beawar,India,4
+2009,Bangalore,India,Beijing,China,2
+2009,Bangalore,India,Belgaum,India,2
+2009,Bangalore,India,Beltangadi,India,6
+2009,Bangalore,India,Bhavnagar,India,5
+2009,Bangalore,India,Bhilwara,India,1
+2009,Bangalore,India,Bokaro Steel City,India,1
+2009,Bangalore,India,Boone,United States,1
+2009,Bangalore,India,Bruchsal,Germany,2
+2009,Bangalore,India,Buc,France,2
+2009,Bangalore,India,Budapesti,Hungary,1
+2009,Bangalore,India,Bulkley-Nechako G,Canada,2
+2009,Bangalore,India,Burnet,United States,1
+2009,Bangalore,India,Cape May,United States,1
+2009,Bangalore,India,Carver,United States,15
+2009,Bangalore,India,Charlottesville,United States,2
+2009,Bangalore,India,Chaves,United States,1
+2009,Bangalore,India,Cheboygan,United States,6
+2009,Bangalore,India,Chidambaram,India,1
+2009,Bangalore,India,Chittenden,United States,1
+2009,Bangalore,India,Chorasi,India,1
+2009,Bangalore,India,Clark,United States,1
+2009,Bangalore,India,Clarke,United States,5
+2009,Bangalore,India,Cobb,United States,5
+2009,Bangalore,India,Coimbatore,India,6
+2009,Bangalore,India,Collin,United States,15
+2009,Bangalore,India,Contra Costa,United States,27
+2009,Bangalore,India,Cook,United States,5
+2009,Bangalore,India,Dadri,India,8
+2009,Bangalore,India,Dakota,United States,4
+2009,Bangalore,India,Dalian,China,1
+2009,Bangalore,India,Dallas,United States,6
+2009,Bangalore,India,Dane,United States,4
+2009,Bangalore,India,Darmstadt,Germany,2
+2009,Bangalore,India,De Bilt,Netherlands,6
+2009,Bangalore,India,DeKalb,United States,1
+2009,Bangalore,India,Delhi,India,57
+2009,Bangalore,India,Denton,United States,3
+2009,Bangalore,India,Dhampur,India,1
+2009,Bangalore,India,Dhanbad,India,1
+2009,Bangalore,India,Dupage,United States,4
+2009,Bangalore,India,Durham,United States,2
+2009,Bangalore,India,Dutchess,United States,5
+2009,Bangalore,India,Eastleigh,United Kingdom,1
+2009,Bangalore,India,Egmore Nungabakkam,India,5
+2009,Bangalore,India,Ehningen,Germany,1
+2009,Bangalore,India,Essex,United States,1
+2009,Bangalore,India,Fairfield,United States,2
+2009,Bangalore,India,Faridabad,India,1
+2009,Bangalore,India,Fort Tondiarpet,India,26
+2009,Bangalore,India,Franklin,United States,12
+2009,Bangalore,India,Fulton,United States,5
+2009,Bangalore,India,Gannavaram,India,3
+2009,Bangalore,India,Ghaziabad,India,3
+2009,Bangalore,India,Greenville,United States,1
+2009,Bangalore,India,Gurgaon,India,17
+2009,Bangalore,India,Guwahati,India,2
+2009,Bangalore,India,Gwinnett,United States,4
+2009,Bangalore,India,HaMerkaz,Israel,4
+2009,Bangalore,India,HaZafon,Israel,1
+2009,Bangalore,India,Haldwani,India,1
+2009,Bangalore,India,Harris,United States,1
+2009,Bangalore,India,Hazaribag,India,5
+2009,Bangalore,India,Heddesheim,Germany,1
+2009,Bangalore,India,Helsinki,Finland,3
+2009,Bangalore,India,Hennepin,United States,7
+2009,Bangalore,India,Hertsmere,United Kingdom,2
+2009,Bangalore,India,Hockenheim,Germany,2
+2009,Bangalore,India,Hyderabad,India,33
+2009,Bangalore,India,Indore,India,1
+2009,Bangalore,India,Ingham,United States,2
+2009,Bangalore,India,Jabalpur,India,1
+2009,Bangalore,India,Jackson,United States,9
+2009,Bangalore,India,Jaipur,India,4
+2009,Bangalore,India,Jefferson,United States,5
+2009,Bangalore,India,Kalka,India,5
+2009,Bangalore,India,Kalyan,India,1
+2009,Bangalore,India,Kane,United States,1
+2009,Bangalore,India,Kankauli,India,1
+2009,Bangalore,India,Kanpur,India,3
+2009,Bangalore,India,Kendujhar,India,3
+2009,Bangalore,India,Kerzenheim,Germany,2
+2009,Bangalore,India,Kharar,India,3
+2009,Bangalore,India,King,United States,25
+2009,Bangalore,India,Kozhikode,India,2
+2009,Bangalore,India,København,Denmark,1
+2009,Bangalore,India,LaPorte,United States,3
+2009,Bangalore,India,Lake,United States,1
+2009,Bangalore,India,Larimer,United States,9
+2009,Bangalore,India,Leavenworth,United States,1
+2009,Bangalore,India,Lehigh,United States,1
+2009,Bangalore,India,Leinfelden-Echterdingen,Germany,1
+2009,Bangalore,India,Livingston,United States,3
+2009,Bangalore,India,London,United Kingdom,4
+2009,Bangalore,India,Los Angeles,United States,23
+2009,Bangalore,India,Loudoun,United States,2
+2009,Bangalore,India,Lucknow,India,5
+2009,Bangalore,India,Ludhiana,India,2
+2009,Bangalore,India,Lycoming,United States,2
+2009,Bangalore,India,Macomb,United States,5
+2009,Bangalore,India,Madurai,India,5
+2009,Bangalore,India,Mannheim,Germany,6
+2009,Bangalore,India,Maricopa,United States,16
+2009,Bangalore,India,Matar,India,1
+2009,Bangalore,India,Mecklenburg,United States,4
+2009,Bangalore,India,Medinipur,India,9
+2009,Bangalore,India,Meerut,India,1
+2009,Bangalore,India,Middlesex,United States,28
+2009,Bangalore,India,Milton Keynes,United Kingdom,2
+2009,Bangalore,India,Monmouth,United States,1
+2009,Bangalore,India,Monroe,United States,6
+2009,Bangalore,India,Monterey,United States,9
+2009,Bangalore,India,Montpellier,France,1
+2009,Bangalore,India,Morris,United States,1
+2009,Bangalore,India,Multnomah,United States,16
+2009,Bangalore,India,Mumbai,India,12
+2009,Bangalore,India,Mundargi,India,4
+2009,Bangalore,India,Murshidabad,India,5
+2009,Bangalore,India,Mysore,India,1
+2009,Bangalore,India,Natrona,United States,1
+2009,Bangalore,India,Neustadt a.d. Waldnaab,Germany,2
+2009,Bangalore,India,Neustadt an der Weinstraße,Germany,3
+2009,Bangalore,India,New Castle,United States,2
+2009,Bangalore,India,New York,United States,5
+2009,Bangalore,India,Norfolk,United States,3
+2009,Bangalore,India,Northampton,United States,2
+2009,Bangalore,India,Oakland,United States,16
+2009,Bangalore,India,Oberhausen-Rheinhausen,Germany,2
+2009,Bangalore,India,Ocean,United States,2
+2009,Bangalore,India,Orange,United States,3
+2009,Bangalore,India,Palayankottai,India,2
+2009,Bangalore,India,Parbhani,India,1
+2009,Bangalore,India,Parur,India,4
+2009,Bangalore,India,Patiala,India,1
+2009,Bangalore,India,Patna,India,1
+2009,Bangalore,India,Pfaffenhofen a.d. Glonn,Germany,2
+2009,Bangalore,India,Philadelphia,United States,2
+2009,Bangalore,India,Pima,United States,2
+2009,Bangalore,India,Plymouth,United States,3
+2009,Bangalore,India,Pollachi,India,5
+2009,Bangalore,India,Portsmouth,United Kingdom,2
+2009,Bangalore,India,Prince William,United States,1
+2009,Bangalore,India,Puducherry,India,2
+2009,Bangalore,India,Pune,India,17
+2009,Bangalore,India,Purnia,India,5
+2009,Bangalore,India,Raipur,India,2
+2009,Bangalore,India,Rani,India,1
+2009,Bangalore,India,Riverside,United States,2
+2009,Bangalore,India,Roma,Italy,1
+2009,Bangalore,India,Roskilde,Denmark,1
+2009,Bangalore,India,Saint Clair,United States,9
+2009,Bangalore,India,Saint Louis,United States,3
+2009,Bangalore,India,San Diego,United States,43
+2009,Bangalore,India,San Francisco,United States,16
+2009,Bangalore,India,San Mateo,United States,16
+2009,Bangalore,India,Sandhausen,Germany,1
+2009,Bangalore,India,Santa Clara,United States,172
+2009,Bangalore,India,Santa Cruz,United States,1
+2009,Bangalore,India,Saratoga,United States,3
+2009,Bangalore,India,Saundatti,India,1
+2009,Bangalore,India,Schenectady,United States,2
+2009,Bangalore,India,Seoul,South Korea,1
+2009,Bangalore,India,Shenzhen,China,1
+2009,Bangalore,India,Shimoga,India,2
+2009,Bangalore,India,Silchar,India,2
+2009,Bangalore,India,Sindelfingen,Germany,2
+2009,Bangalore,India,Sirsa,India,1
+2009,Bangalore,India,Siuri,India,1
+2009,Bangalore,India,Sonoma,United States,3
+2009,Bangalore,India,South Cambridgeshire,United Kingdom,3
+2009,Bangalore,India,Southampton,United Kingdom,1
+2009,Bangalore,India,Speyer,Germany,2
+2009,Bangalore,India,Tenkasi,India,1
+2009,Bangalore,India,Tezpur,India,1
+2009,Bangalore,India,Thane,India,2
+2009,Bangalore,India,Thurston,United States,5
+2009,Bangalore,India,Tindivanam,India,2
+2009,Bangalore,India,Tippecanoe,United States,3
+2009,Bangalore,India,Tiruchchirappalli,India,4
+2009,Bangalore,India,Tokyo,Japan,1
+2009,Bangalore,India,Trafford,United Kingdom,1
+2009,Bangalore,India,Travis,United States,27
+2009,Bangalore,India,Trivandrum,India,13
+2009,Bangalore,India,Turaiyur,India,4
+2009,Bangalore,India,Udaipur,India,1
+2009,Bangalore,India,Ujjain,India,1
+2009,Bangalore,India,Ulster,United States,1
+2009,Bangalore,India,Vaniyambadi,India,1
+2009,Bangalore,India,Vellore,India,1
+2009,Bangalore,India,Vinukonda,India,6
+2009,Bangalore,India,Vriddhachalam,India,1
+2009,Bangalore,India,Wake,United States,9
+2009,Bangalore,India,Wannweil,Germany,2
+2009,Bangalore,India,Wardha,India,1
+2009,Bangalore,India,Warren,United States,6
+2009,Bangalore,India,Washington,United States,27
+2009,Bangalore,India,Waukesha,United States,7
+2009,Bangalore,India,Wayne,United States,10
+2009,Bangalore,India,Westchester,United States,12
+2009,Bangalore,India,Wildberg,Germany,2
+2009,Bangalore,India,Williamson,United States,7
+2009,Bangalore,India,Yamato,Japan,1
+2009,Bangalore,India,Zürich,Switzerland,1
+2009,Bannock,United States,Shanghai,China,3
+2009,Bannock,United States,Travis,United States,3
+2009,Barakpur,India,Gwinnett,United States,1
+2009,Barao de Geraldo,Brazil,Campinas,Brazil,2
+2009,Barao de Geraldo,Brazil,Lagoa,Brazil,1
+2009,Barao de Geraldo,Brazil,Modena,Italy,1
+2009,Barao de Geraldo,Brazil,Moema,Brazil,1
+2009,Barao de Geraldo,Brazil,San Felice Sul Panaro,Italy,1
+2009,Barcelona,Spain,Juárez,Mexico,2
+2009,Barra Bonita,Brazil,Lago di Lugano,Switzerland,1
+2009,Barra Bonita,Brazil,Se,Brazil,1
+2009,Beawar,India,Clarke,United States,1
+2009,Beawar,India,Dadri,India,1
+2009,Beawar,India,Delhi,India,1
+2009,Beawar,India,Gurgaon,India,1
+2009,Beawar,India,Parur,India,1
+2009,Beijing,China,Benton,United States,3
+2009,Beijing,China,Briec,France,2
+2009,Beijing,China,Broome,United States,33
+2009,Beijing,China,Cadolzburg,Germany,4
+2009,Beijing,China,Changchun,China,1
+2009,Beijing,China,Changzhou,China,2
+2009,Beijing,China,Chelan,United States,3
+2009,Beijing,China,Chengdu,China,4
+2009,Beijing,China,Chongqing,China,1
+2009,Beijing,China,"Cochrane, Unorganized, North Part",Canada,1
+2009,Beijing,China,Collin,United States,1
+2009,Beijing,China,Contra Costa,United States,2
+2009,Beijing,China,Cook,United States,13
+2009,Beijing,China,Cumberland,United States,7
+2009,Beijing,China,Delhi,India,1
+2009,Beijing,China,Deschutes,United States,6
+2009,Beijing,China,Dupage,United States,37
+2009,Beijing,China,Durham,United States,10
+2009,Beijing,China,Dutchess,United States,5
+2009,Beijing,China,Espoo,Finland,3
+2009,Beijing,China,Essex,United States,2
+2009,Beijing,China,Fairfield,United States,6
+2009,Beijing,China,Fort Bend,United States,5
+2009,Beijing,China,Franklin,United States,4
+2009,Beijing,China,Fulton,United States,40
+2009,Beijing,China,Guangzhou,China,5
+2009,Beijing,China,HaZafon,Israel,2
+2009,Beijing,China,Haarlem,Netherlands,1
+2009,Beijing,China,Haifa,Israel,6
+2009,Beijing,China,Hangzhou,China,26
+2009,Beijing,China,Harbin,China,2
+2009,Beijing,China,Harris,United States,8
+2009,Beijing,China,Hefei,China,13
+2009,Beijing,China,Helsinki,Finland,5
+2009,Beijing,China,Hennepin,United States,6
+2009,Beijing,China,Hillsborough,United States,2
+2009,Beijing,China,Hwaseong,South Korea,2
+2009,Beijing,China,Jackson,United States,1
+2009,Beijing,China,King,United States,127
+2009,Beijing,China,Lake,United States,2
+2009,Beijing,China,Los Angeles,United States,51
+2009,Beijing,China,Maricopa,United States,6
+2009,Beijing,China,Marin,United States,4
+2009,Beijing,China,Mercer,United States,2
+2009,Beijing,China,Merrimack,United States,2
+2009,Beijing,China,Middlesex,United States,6
+2009,Beijing,China,Monroe,United States,12
+2009,Beijing,China,Monterey,United States,4
+2009,Beijing,China,Montréal,Canada,2
+2009,Beijing,China,Multnomah,United States,1
+2009,Beijing,China,München,Germany,5
+2009,Beijing,China,Nanjing,China,1
+2009,Beijing,China,New York,United States,7
+2009,Beijing,China,Oppegård,Norway,1
+2009,Beijing,China,Orange,United States,7
+2009,Beijing,China,Osaka,Japan,1
+2009,Beijing,China,Oulu,Finland,2
+2009,Beijing,China,Palm Beach,United States,4
+2009,Beijing,China,Pima,United States,2
+2009,Beijing,China,Prince William,United States,1
+2009,Beijing,China,Putnam,United States,2
+2009,Beijing,China,Pyhtää,Finland,2
+2009,Beijing,China,Qianjiang,China,3
+2009,Beijing,China,Ramsey,United States,6
+2009,Beijing,China,Rizhao,China,2
+2009,Beijing,China,San Diego,United States,6
+2009,Beijing,China,San Francisco,United States,7
+2009,Beijing,China,San Mateo,United States,16
+2009,Beijing,China,Santa Clara,United States,147
+2009,Beijing,China,Seminole,United States,5
+2009,Beijing,China,Seoul,South Korea,3
+2009,Beijing,China,Shanghai,China,97
+2009,Beijing,China,Shenzhen,China,67
+2009,Beijing,China,Somero,Finland,2
+2009,Beijing,China,Somerset,United States,1
+2009,Beijing,China,Southampton,United Kingdom,4
+2009,Beijing,China,Stavanger,Norway,1
+2009,Beijing,China,Suffolk,United States,3
+2009,Beijing,China,Suzhou,China,5
+2009,Beijing,China,Sydney,Australia,1
+2009,Beijing,China,Tel Aviv,Israel,1
+2009,Beijing,China,Tippecanoe,United States,5
+2009,Beijing,China,Tokyo,Japan,4
+2009,Beijing,China,Toronto,Canada,2
+2009,Beijing,China,Travis,United States,4
+2009,Beijing,China,Union,United States,1
+2009,Beijing,China,Wake,United States,13
+2009,Beijing,China,Washington,United States,15
+2009,Beijing,China,Weihai,China,3
+2009,Beijing,China,Westchester,United States,101
+2009,Beijing,China,Will,United States,1
+2009,Beijing,China,Williamson,United States,5
+2009,Beijing,China,Wuhan,China,5
+2009,Beijing,China,Xi'an,China,2
+2009,Beijing,China,Xiamen,China,4
+2009,Beijing,China,Xinhuang Dong Dongzu,China,3
+2009,Beijing,China,Yokohama,Japan,4
+2009,Belfast,United Kingdom,Saltillo,Mexico,3
+2009,Bellary,India,Cochin,India,1
+2009,Bellary,India,Fort Tondiarpet,India,1
+2009,Bellary,India,Jinhua,China,1
+2009,Bellary,India,Xiangfan,China,1
+2009,Beltangadi,India,Hyderabad,India,1
+2009,Benton,United States,Franklin,United States,1
+2009,Benton,United States,Hennepin,United States,1
+2009,Benton,United States,Ramsey,United States,2
+2009,Berlin,Germany,Mambalam Gundy,India,1
+2009,Berlin,Germany,Shenzhen,China,1
+2009,Bhavnagar,India,Murshidabad,India,1
+2009,Bhavnagar,India,Pollachi,India,1
+2009,Bhavnagar,India,Purnia,India,1
+2009,Bhavnagar,India,Trivandrum,India,1
+2009,Bhilwara,India,Fort Tondiarpet,India,1
+2009,Bhilwara,India,Puducherry,India,1
+2009,Bhopal,India,Kanpur,India,2
+2009,Bhopal,India,Solapur,India,1
+2009,Bhubaneshwar,India,Lund,Sweden,1
+2009,Bhubaneshwar,India,Udupi,India,1
+2009,Bikaner,India,Kottayam,India,1
+2009,Bikaner,India,Mumbai,India,2
+2009,Bokaro Steel City,India,Saundatti,India,1
+2009,Bombay,India,Mumbai,India,1
+2009,Boone,United States,Lehigh,United States,1
+2009,Boone,United States,Santa Clara,United States,1
+2009,Briec,France,Durham,United States,2
+2009,Briec,France,Gurgaon,India,4
+2009,Briec,France,Los Angeles,United States,5
+2009,Briec,France,Putnam,United States,1
+2009,Briec,France,Toronto,Canada,1
+2009,Briec,France,Travis,United States,1
+2009,Briec,France,Westchester,United States,2
+2009,Briec,France,Zengcheng,China,1
+2009,Brighton and Hove,United Kingdom,Harris,United States,1
+2009,Brighton and Hove,United Kingdom,Horsham,United Kingdom,1
+2009,Brighton and Hove,United Kingdom,Hyderabad,India,2
+2009,Bristol,United States,Fayette,United States,1
+2009,Bristol,United States,Hampden,United States,1
+2009,Bristol,United States,Loudoun,United States,1
+2009,Bristol,United States,Mysore,India,1
+2009,Bristol,United States,Norfolk,United States,1
+2009,Bristol,United States,Santa Clara,United States,1
+2009,Bristol,United States,Shanghai,China,1
+2009,Bristol,United States,Worcester,United States,2
+2009,Broome,United States,Cook,United States,3
+2009,Broome,United States,Dupage,United States,8
+2009,Broome,United States,Fulton,United States,8
+2009,Broome,United States,Shanghai,China,11
+2009,Broward,United States,Mylapore Tiruvallikk,India,3
+2009,Broward,United States,Pune,India,1
+2009,Broward,United States,Volusia,United States,3
+2009,Bruchsal,Germany,Darmstadt,Germany,1
+2009,Bruchsal,Germany,Hockenheim,Germany,1
+2009,Bruchsal,Germany,Kerzenheim,Germany,1
+2009,Bruchsal,Germany,Mannheim,Germany,1
+2009,Bruchsal,Germany,Speyer,Germany,1
+2009,Brussel,Belgium,Shanghai,China,2
+2009,Brussel,Belgium,Wiesloch,Germany,1
+2009,Budapesti,Hungary,Sandhausen,Germany,1
+2009,Burlington,United States,Camden,United States,2
+2009,Burlington,United States,Delaware,United States,2
+2009,Burlington,United States,Delhi,India,1
+2009,Burlington,United States,Fairfield,United States,1
+2009,Burlington,United States,Gloucester,United States,1
+2009,Burlington,United States,Gwinnett,United States,1
+2009,Burlington,United States,Philadelphia,United States,3
+2009,Burlington,United States,Suzhou,China,7
+2009,Burnet,United States,Hyderabad,India,2
+2009,Burnet,United States,Travis,United States,2
+2009,Burnet,United States,Williamson,United States,1
+2009,Cadereyta Jiménez,Mexico,Monterrey,Mexico,1
+2009,Camden,United States,Delaware,United States,1
+2009,Camden,United States,Fairfield,United States,1
+2009,Camden,United States,Gloucester,United States,1
+2009,Camden,United States,Philadelphia,United States,1
+2009,Camden,United States,Suzhou,China,5
+2009,Campinas,Brazil,Hortolândia,Brazil,1
+2009,Campinas,Brazil,Jaguariúna,Brazil,3
+2009,Campinas,Brazil,Lagoa,Brazil,2
+2009,Campinas,Brazil,McHenry,United States,2
+2009,Campinas,Brazil,Modena,Italy,2
+2009,Campinas,Brazil,Moema,Brazil,2
+2009,Campinas,Brazil,Paulínia,Brazil,2
+2009,Campinas,Brazil,San Felice Sul Panaro,Italy,2
+2009,Campinas,Brazil,Santo Antônio de Posse,Brazil,1
+2009,Campinas,Brazil,Travis,United States,1
+2009,Cannanore,India,Madurai,India,5
+2009,Cape May,United States,Chittenden,United States,1
+2009,Cape May,United States,Dalian,China,1
+2009,Cape May,United States,Durham,United States,1
+2009,Cape May,United States,Ehningen,Germany,1
+2009,Cape May,United States,Fulton,United States,1
+2009,Cape May,United States,København,Denmark,1
+2009,Cape May,United States,Roskilde,Denmark,1
+2009,Cape May,United States,Westchester,United States,1
+2009,Caromb,France,Tezpur,India,1
+2009,Carvalho de Brito,Brazil,Centro-Sul,Brazil,1
+2009,Carver,United States,Plymouth,United States,1
+2009,Centro,Brazil,Centro-Sul,Brazil,2
+2009,Centro,Brazil,Champaign,United States,3
+2009,Centro,Brazil,Eusébio,Brazil,9
+2009,Centro,Brazil,Mérida,Mexico,1
+2009,Chandigarh,India,Dadri,India,2
+2009,Chandigarh,India,Delhi,India,1
+2009,Chandigarh,India,Ghaziabad,India,1
+2009,Chandigarh,India,Puducherry,India,1
+2009,Chandigarh,India,Raipur,India,1
+2009,Chandragiri,India,Delhi,India,1
+2009,Chandragiri,India,Essex,United States,1
+2009,Chandragiri,India,Mysore,India,1
+2009,Chandragiri,India,San Francisco,United States,1
+2009,Chandragiri,India,San Mateo,United States,3
+2009,Chandrapur,India,King,United States,2
+2009,Chandrapur,India,Philadelphia,United States,1
+2009,Changzhou,China,Eagle,United States,1
+2009,Changzhou,China,Hennepin,United States,1
+2009,Changzhou,China,King,United States,1
+2009,Chaves,United States,Cook,United States,1
+2009,Chaves,United States,Dallas,United States,1
+2009,Cheboygan,United States,Oakland,United States,2
+2009,Cheboygan,United States,Saint Clair,United States,1
+2009,Cheboygan,United States,Warren,United States,1
+2009,Cheboygan,United States,Wayne,United States,1
+2009,Chelan,United States,King,United States,1
+2009,Chengdu,China,Hennepin,United States,1
+2009,Chengdu,China,Shanghai,China,2
+2009,Chengdu,China,Xi'an,China,1
+2009,Chhindwara,India,Franklin,United States,1
+2009,Chittenden,United States,Dalian,China,1
+2009,Chittenden,United States,Durham,United States,1
+2009,Chittenden,United States,Ehningen,Germany,1
+2009,Chittenden,United States,Fulton,United States,1
+2009,Chittenden,United States,København,Denmark,1
+2009,Chittenden,United States,Roskilde,Denmark,1
+2009,Chittenden,United States,Westchester,United States,1
+2009,Choctaw,United States,Shanghai,China,4
+2009,Chongqing,China,Hangzhou,China,1
+2009,Chongqing,China,Hefei,China,1
+2009,Chongqing,China,Suzhou,China,1
+2009,Chongqing,China,Wuhan,China,2
+2009,Chorasi,India,Santa Clara,United States,1
+2009,Chotila,India,Hyderabad,India,1
+2009,Chotila,India,Montgomery,United States,1
+2009,Chotila,India,San Mateo,United States,1
+2009,City of Cape Town,South Africa,San Mateo,United States,1
+2009,City of Cape Town,South Africa,Santa Clara,United States,1
+2009,City of Johannesburg,South Africa,City of Tshwane,South Africa,1
+2009,City of Johannesburg,South Africa,Ekurhuleni,South Africa,2
+2009,City of Johannesburg,South Africa,Fairfax City,United States,1
+2009,City of Johannesburg,South Africa,Los Angeles,United States,1
+2009,City of Johannesburg,South Africa,Mogale City,South Africa,1
+2009,City of Johannesburg,South Africa,New York,United States,1
+2009,City of Johannesburg,South Africa,Zürich,Switzerland,1
+2009,City of Tshwane,South Africa,Colfax,United States,1
+2009,City of Tshwane,South Africa,Ekurhuleni,South Africa,1
+2009,City of Tshwane,South Africa,Fairfield,United States,1
+2009,City of Tshwane,South Africa,Savosa,Switzerland,1
+2009,Clackamas,United States,Delhi,India,1
+2009,Clark,United States,Cook,United States,1
+2009,Clark,United States,Mumbai,India,1
+2009,Clark,United States,Santa Clara,United States,1
+2009,Clarke,United States,Dadri,India,1
+2009,Clarke,United States,Gurgaon,India,1
+2009,Clarke,United States,Lake,United States,1
+2009,Clarke,United States,Mecklenburg,United States,1
+2009,Clarke,United States,Parur,India,1
+2009,Clarke,United States,Travis,United States,3
+2009,Clarke,United States,Ulster,United States,1
+2009,Clarke,United States,Wake,United States,1
+2009,Clarke,United States,Washington,United States,1
+2009,Clarke,United States,Westchester,United States,1
+2009,Cobb,United States,DeKalb,United States,5
+2009,Cobb,United States,Gwinnett,United States,5
+2009,Cochin,India,Fort Tondiarpet,India,1
+2009,Cochin,India,Jinhua,China,1
+2009,Cochin,India,Orange,United States,2
+2009,Cochin,India,Palayankottai,India,1
+2009,Cochin,India,Xiangfan,China,1
+2009,"Cochrane, Unorganized, North Part",Canada,Santa Clara,United States,1
+2009,"Cochrane, Unorganized, North Part",Canada,Travis,United States,1
+2009,Coimbatore,India,Haldwani,India,1
+2009,Coimbatore,India,Hyderabad,India,1
+2009,Coimbatore,India,Los Angeles,United States,2
+2009,Coimbatore,India,Madurai,India,3
+2009,Coimbatore,India,Maricopa,United States,2
+2009,Coimbatore,India,Mumbai,India,2
+2009,Coimbatore,India,Nymburk,Czech Republic,2
+2009,Coimbatore,India,Puducherry,India,1
+2009,Coimbatore,India,Sedgwick,United States,1
+2009,Coimbatore,India,Trivandrum,India,1
+2009,Coimbatore,India,Udupi,India,1
+2009,Coimbatore,India,Washington,United States,1
+2009,Colfax,United States,Fairfield,United States,1
+2009,Colfax,United States,Savosa,Switzerland,1
+2009,Collin,United States,Dallas,United States,3
+2009,Collin,United States,De Bilt,Netherlands,2
+2009,Collin,United States,Delhi,India,1
+2009,Collin,United States,Dupage,United States,1
+2009,Collin,United States,Franklin,United States,3
+2009,Collin,United States,Hillsborough,United States,2
+2009,Collin,United States,Jackson,United States,2
+2009,Collin,United States,Monterey,United States,3
+2009,Collin,United States,Mundargi,India,1
+2009,Collin,United States,Nanjing,China,2
+2009,Collin,United States,Santa Clara,United States,4
+2009,Contra Costa,United States,LaPorte,United States,1
+2009,Contra Costa,United States,Middlesex,United States,9
+2009,Contra Costa,United States,San Francisco,United States,1
+2009,Contra Costa,United States,Santa Clara,United States,5
+2009,Cook,United States,Dallas,United States,1
+2009,Cook,United States,Dupage,United States,3
+2009,Cook,United States,Fulton,United States,3
+2009,Cook,United States,King,United States,3
+2009,Cook,United States,Lake,United States,1
+2009,Cook,United States,Lucknow,India,1
+2009,Cook,United States,Middlesex,United States,1
+2009,Cook,United States,Mumbai,India,1
+2009,Cook,United States,Shanghai,China,5
+2009,Cook,United States,Tanuku,India,1
+2009,Cumberland,United States,Dane,United States,1
+2009,Cumberland,United States,Delhi,India,1
+2009,Cumberland,United States,Hillsborough,United States,1
+2009,Cumberland,United States,Madison,United States,1
+2009,Cumberland,United States,Mercer,United States,1
+2009,Cumberland,United States,Merrimack,United States,2
+2009,Cumberland,United States,Middlesex,United States,1
+2009,Cumberland,United States,Midlothian,United Kingdom,1
+2009,Cumberland,United States,New London,United States,1
+2009,Cumberland,United States,Orange,United States,3
+2009,Cumberland,United States,Peterborough,United Kingdom,1
+2009,Cumberland,United States,Porto Alegre,Brazil,1
+2009,Cumberland,United States,Pune,India,1
+2009,Cumberland,United States,Santa Clara,United States,7
+2009,Cumberland,United States,Shanghai,China,3
+2009,Cumberland,United States,South Cambridgeshire,United Kingdom,1
+2009,Cuyahoga,United States,Dallas,United States,1
+2009,Cuyahoga,United States,Delhi,India,5
+2009,Cuyahoga,United States,Fairfax City,United States,1
+2009,Cuyahoga,United States,Los Angeles,United States,6
+2009,Cuyahoga,United States,Middlesex,United States,1
+2009,Cuyahoga,United States,Santa Clara,United States,1
+2009,Cuyahoga,United States,Westchester,United States,1
+2009,Dadri,India,Delhi,India,17
+2009,Dadri,India,Erfurt,Germany,1
+2009,Dadri,India,Essex,United States,1
+2009,Dadri,India,Ghaziabad,India,7
+2009,Dadri,India,Gurgaon,India,1
+2009,Dadri,India,HaMerkaz,Israel,2
+2009,Dadri,India,Howard,United States,1
+2009,Dadri,India,Hyderabad,India,2
+2009,Dadri,India,Lucknow,India,2
+2009,Dadri,India,Marin,United States,1
+2009,Dadri,India,New York,United States,1
+2009,Dadri,India,Palghat,India,1
+2009,Dadri,India,Parur,India,1
+2009,Dadri,India,Patiala,India,1
+2009,Dadri,India,Puducherry,India,2
+2009,Dadri,India,Raipur,India,2
+2009,Dadri,India,San Mateo,United States,3
+2009,Dadri,India,Santa Clara,United States,8
+2009,Dadri,India,Shanghai,China,2
+2009,Dadri,India,Westchester,United States,1
+2009,Daejeon,South Korea,Middlesex,United States,1
+2009,Daejeon,South Korea,Suncheon,South Korea,1
+2009,Daejeon,South Korea,Ulsan,China,1
+2009,Dakota,United States,Hennepin,United States,2
+2009,Dakota,United States,Jackson,United States,1
+2009,Dakota,United States,Middlesex,United States,1
+2009,Dakota,United States,Mundargi,India,1
+2009,Dakota,United States,Santa Clara,United States,2
+2009,Dakota,United States,Vinukonda,India,1
+2009,Dalian,China,Durham,United States,1
+2009,Dalian,China,Ehningen,Germany,1
+2009,Dalian,China,Fulton,United States,1
+2009,Dalian,China,København,Denmark,1
+2009,Dalian,China,Roskilde,Denmark,1
+2009,Dalian,China,Westchester,United States,1
+2009,Dallas,United States,Delhi,India,5
+2009,Dallas,United States,Fairfax City,United States,1
+2009,Dallas,United States,Istanbul,Turkey,2
+2009,Dallas,United States,Los Angeles,United States,6
+2009,Dallas,United States,Loudoun,United States,2
+2009,Dallas,United States,Middlesex,United States,1
+2009,Dallas,United States,Santa Clara,United States,2
+2009,Dallas,United States,Westchester,United States,1
+2009,Dane,United States,Kane,United States,1
+2009,Dane,United States,Madison,United States,1
+2009,Dane,United States,Mecklenburg,United States,1
+2009,Dane,United States,Midlothian,United Kingdom,1
+2009,Dane,United States,Peterborough,United Kingdom,1
+2009,Dane,United States,Prince William,United States,1
+2009,Dane,United States,Pune,India,1
+2009,Dane,United States,South Cambridgeshire,United Kingdom,1
+2009,Dane,United States,Trafford,United Kingdom,1
+2009,Dane,United States,Trivandrum,India,1
+2009,Darjiling,India,King,United States,14
+2009,Darmstadt,Germany,Hockenheim,Germany,1
+2009,Darmstadt,Germany,Kerzenheim,Germany,1
+2009,Darmstadt,Germany,Mannheim,Germany,1
+2009,Darmstadt,Germany,Speyer,Germany,1
+2009,De Bilt,Netherlands,Dupage,United States,1
+2009,De Bilt,Netherlands,Franklin,United States,2
+2009,De Bilt,Netherlands,Jackson,United States,2
+2009,De Bilt,Netherlands,Monterey,United States,2
+2009,De Bilt,Netherlands,Santa Clara,United States,2
+2009,DeKalb,United States,Gwinnett,United States,1
+2009,Delaware,United States,Gloucester,United States,1
+2009,Delaware,United States,Philadelphia,United States,2
+2009,Delaware,United States,Suzhou,China,5
+2009,Delhi,India,Dhanbad,India,1
+2009,Delhi,India,Durham,United States,2
+2009,Delhi,India,Dwarka,India,2
+2009,Delhi,India,Eastleigh,United Kingdom,1
+2009,Delhi,India,Erfurt,Germany,1
+2009,Delhi,India,Essex,United States,2
+2009,Delhi,India,Fairfax City,United States,12
+2009,Delhi,India,Fairfield,United States,2
+2009,Delhi,India,Faridabad,India,7
+2009,Delhi,India,Fort Tondiarpet,India,9
+2009,Delhi,India,Fulton,United States,8
+2009,Delhi,India,Ghaziabad,India,16
+2009,Delhi,India,Greenville,United States,1
+2009,Delhi,India,Gurgaon,India,13
+2009,Delhi,India,Gwinnett,United States,1
+2009,Delhi,India,HaMerkaz,Israel,2
+2009,Delhi,India,Heddesheim,Germany,1
+2009,Delhi,India,Hillsborough,United States,1
+2009,Delhi,India,Howard,United States,1
+2009,Delhi,India,Hyderabad,India,2
+2009,Delhi,India,Kalka,India,2
+2009,Delhi,India,Kozhikode,India,1
+2009,Delhi,India,Lausanne,Switzerland,1
+2009,Delhi,India,Los Angeles,United States,71
+2009,Delhi,India,Loudoun,United States,2
+2009,Delhi,India,Lucknow,India,5
+2009,Delhi,India,Mannheim,Germany,2
+2009,Delhi,India,Meerut,India,5
+2009,Delhi,India,Mercer,United States,1
+2009,Delhi,India,Middlesex,United States,19
+2009,Delhi,India,Monroe,United States,2
+2009,Delhi,India,Mumbai,India,13
+2009,Delhi,India,Mysore,India,1
+2009,Delhi,India,Neustadt a.d. Waldnaab,Germany,1
+2009,Delhi,India,Neustadt an der Weinstraße,Germany,4
+2009,Delhi,India,New Haven,United States,2
+2009,Delhi,India,New York,United States,12
+2009,Delhi,India,Oberhausen-Rheinhausen,Germany,1
+2009,Delhi,India,Palghat,India,1
+2009,Delhi,India,Philadelphia,United States,1
+2009,Delhi,India,Prince William,United States,2
+2009,Delhi,India,Puducherry,India,1
+2009,Delhi,India,Pune,India,3
+2009,Delhi,India,Raipur,India,1
+2009,Delhi,India,Ratangarh,India,1
+2009,Delhi,India,San Francisco,United States,3
+2009,Delhi,India,San Mateo,United States,6
+2009,Delhi,India,Santa Clara,United States,32
+2009,Delhi,India,Satna,India,1
+2009,Delhi,India,Shanghai,China,4
+2009,Delhi,India,Sikandarabad,India,1
+2009,Delhi,India,Southampton,United Kingdom,1
+2009,Delhi,India,Talcher,India,1
+2009,Delhi,India,Travis,United States,2
+2009,Delhi,India,Turaiyur,India,1
+2009,Delhi,India,Villard-Bonnot,France,3
+2009,Delhi,India,Wake,United States,3
+2009,Delhi,India,Westchester,United States,27
+2009,Delhi,India,Williamson,United States,1
+2009,Delhi,India,Worcester,United States,1
+2009,Delhi,India,Yokohama,Japan,6
+2009,Delhi,India,Zürich,Switzerland,1
+2009,Denton,United States,Jaipur,India,1
+2009,Denton,United States,Lucknow,India,1
+2009,Deschutes,United States,Maricopa,United States,1
+2009,Deschutes,United States,Santa Clara,United States,5
+2009,Deschutes,United States,Shanghai,China,1
+2009,Deschutes,United States,Washington,United States,2
+2009,Dhanbad,India,Fort Tondiarpet,India,1
+2009,Dhanbad,India,Heddesheim,Germany,1
+2009,Dhanbad,India,Mannheim,Germany,1
+2009,Dhanbad,India,Neustadt an der Weinstraße,Germany,1
+2009,Distrito Federal,Mexico,King,United States,3
+2009,Dongguan,China,Sollentuna,Sweden,3
+2009,Dongguan,China,Xi'an,China,7
+2009,Dublin,Ireland,Middlesex,United States,2
+2009,Dublin,Ireland,Shanghai,China,2
+2009,Dupage,United States,Franklin,United States,1
+2009,Dupage,United States,Fulton,United States,8
+2009,Dupage,United States,Jackson,United States,1
+2009,Dupage,United States,Lake,United States,2
+2009,Dupage,United States,Monterey,United States,1
+2009,Dupage,United States,Santa Clara,United States,1
+2009,Dupage,United States,Shanghai,China,11
+2009,Durham,United States,Dutchess,United States,3
+2009,Durham,United States,Ehningen,Germany,1
+2009,Durham,United States,Fulton,United States,1
+2009,Durham,United States,København,Denmark,1
+2009,Durham,United States,Los Angeles,United States,13
+2009,Durham,United States,Monroe,United States,1
+2009,Durham,United States,Montpellier,France,1
+2009,Durham,United States,Putnam,United States,2
+2009,Durham,United States,Roskilde,Denmark,1
+2009,Durham,United States,Shanghai,China,1
+2009,Durham,United States,Toronto,Canada,2
+2009,Durham,United States,Travis,United States,2
+2009,Durham,United States,Wake,United States,7
+2009,Durham,United States,Westchester,United States,9
+2009,Dutchess,United States,Fairfield,United States,1
+2009,Dutchess,United States,Montpellier,France,3
+2009,Dutchess,United States,Palm Beach,United States,1
+2009,Dutchess,United States,Suffolk,United States,1
+2009,Dutchess,United States,Westchester,United States,3
+2009,Dwarka,India,Faridabad,India,1
+2009,Dwarka,India,Gurgaon,India,2
+2009,Eastleigh,United Kingdom,Greenville,United States,1
+2009,Eastleigh,United Kingdom,Southampton,United Kingdom,1
+2009,Egmore Nungabakkam,India,Kota,India,1
+2009,Ehningen,Germany,Fulton,United States,1
+2009,Ehningen,Germany,København,Denmark,1
+2009,Ehningen,Germany,Roskilde,Denmark,1
+2009,Ehningen,Germany,Westchester,United States,1
+2009,Eindhoven,Netherlands,Shanghai,China,1
+2009,Eindhoven,Netherlands,Shenzhen,China,1
+2009,Eindhoven,Netherlands,Wien,Austria,1
+2009,El Dorado,United States,Pinal,United States,1
+2009,El Dorado,United States,Placer,United States,1
+2009,El Dorado,United States,Sacramento,United States,4
+2009,El Dorado,United States,Shanghai,China,3
+2009,El Paso,United States,Pune,India,1
+2009,El Paso,United States,Santa Clara,United States,4
+2009,Eningen unter Achalm,Germany,Grenoble,France,1
+2009,Eningen unter Achalm,Germany,Hangzhou,China,1
+2009,Eningen unter Achalm,Germany,Lanzhou,China,1
+2009,Eningen unter Achalm,Germany,Shenzhen,China,1
+2009,Eppstein,Germany,Monroe,United States,1
+2009,Eppstein,Germany,Shenzhen,China,2
+2009,Erfurt,Germany,Essex,United States,1
+2009,Erfurt,Germany,HaMerkaz,Israel,2
+2009,Erfurt,Germany,Howard,United States,1
+2009,Ernakulam,India,Essex,United States,2
+2009,Ernakulam,India,Hyderabad,India,2
+2009,Ernakulam,India,Mysore,India,2
+2009,Ernakulam,India,Patna,India,2
+2009,Ernakulam,India,San Mateo,United States,2
+2009,Erode,India,Fort Tondiarpet,India,1
+2009,Erode,India,Gulbarga,India,1
+2009,Erode,India,Santa Clara,United States,3
+2009,Erode,India,Travis,United States,1
+2009,Erode,India,Vadodara,India,1
+2009,Erode,India,Vinukonda,India,1
+2009,Essex,United States,Fort Tondiarpet,India,2
+2009,Essex,United States,HaMerkaz,Israel,2
+2009,Essex,United States,Howard,United States,1
+2009,Essex,United States,Hyderabad,India,2
+2009,Essex,United States,Istanbul,Turkey,1
+2009,Essex,United States,Kapadvanj,India,1
+2009,Essex,United States,Monroe,United States,2
+2009,Essex,United States,Mysore,India,3
+2009,Essex,United States,Patiala,India,2
+2009,Essex,United States,Patna,India,2
+2009,Essex,United States,San Francisco,United States,1
+2009,Essex,United States,San Mateo,United States,5
+2009,Essex,United States,Santa Clara,United States,2
+2009,Essex,United States,Shenzhen,China,1
+2009,Essex,United States,Union,United States,1
+2009,Essex,United States,Westchester,United States,2
+2009,Fairfax City,United States,Los Angeles,United States,12
+2009,Fairfax City,United States,Middlesex,United States,3
+2009,Fairfax City,United States,Santa Clara,United States,2
+2009,Fairfax City,United States,Westchester,United States,2
+2009,Fairfax City,United States,Zürich,Switzerland,1
+2009,Fairfield,United States,Lausanne,Switzerland,1
+2009,Fairfield,United States,Los Angeles,United States,3
+2009,Fairfield,United States,Lucknow,India,1
+2009,Fairfield,United States,New Haven,United States,2
+2009,Fairfield,United States,Savosa,Switzerland,1
+2009,Fairfield,United States,Schenectady,United States,1
+2009,Fairfield,United States,Suffolk,United States,1
+2009,Fairfield,United States,Suzhou,China,1
+2009,Fairfield,United States,Travis,United States,1
+2009,Fairfield,United States,Westchester,United States,4
+2009,Fairfield,United States,Worcester,United States,1
+2009,Faridabad,India,Ghaziabad,India,1
+2009,Faridabad,India,Gurgaon,India,2
+2009,Faridabad,India,Mumbai,India,1
+2009,Faridabad,India,Tiruchchirappalli,India,1
+2009,Fatehabad,India,Santa Clara,United States,8
+2009,Fayette,United States,Hampden,United States,1
+2009,Fayette,United States,Loudoun,United States,1
+2009,Fayette,United States,Norfolk,United States,1
+2009,Fayette,United States,Shanghai,China,1
+2009,Fayette,United States,Worcester,United States,2
+2009,Florianopolis,Brazil,Joinville,Brazil,1
+2009,Fort Bend,United States,Harris,United States,15
+2009,Fort Bend,United States,Middlesex,United States,5
+2009,Fort Tondiarpet,India,Gulbarga,India,1
+2009,Fort Tondiarpet,India,Heddesheim,Germany,1
+2009,Fort Tondiarpet,India,Hyderabad,India,1
+2009,Fort Tondiarpet,India,Jabalpur,India,1
+2009,Fort Tondiarpet,India,Jinhua,China,1
+2009,Fort Tondiarpet,India,King,United States,3
+2009,Fort Tondiarpet,India,Ludhiana,India,2
+2009,Fort Tondiarpet,India,Mannheim,Germany,1
+2009,Fort Tondiarpet,India,Middlesex,United States,3
+2009,Fort Tondiarpet,India,Mumbai,India,1
+2009,Fort Tondiarpet,India,Neustadt an der Weinstraße,Germany,4
+2009,Fort Tondiarpet,India,New York,United States,1
+2009,Fort Tondiarpet,India,Puducherry,India,1
+2009,Fort Tondiarpet,India,Santa Clara,United States,1
+2009,Fort Tondiarpet,India,Thane,India,1
+2009,Fort Tondiarpet,India,Tiruchchirappalli,India,1
+2009,Fort Tondiarpet,India,Travis,United States,1
+2009,Fort Tondiarpet,India,Vellore,India,1
+2009,Fort Tondiarpet,India,Vinukonda,India,1
+2009,Fort Tondiarpet,India,Xiangfan,China,1
+2009,Franklin,United States,Hennepin,United States,1
+2009,Franklin,United States,Hyderabad,India,4
+2009,Franklin,United States,Jackson,United States,2
+2009,Franklin,United States,Monmouth,United States,1
+2009,Franklin,United States,Monterey,United States,3
+2009,Franklin,United States,Pune,India,2
+2009,Franklin,United States,Ramsey,United States,2
+2009,Franklin,United States,San Mateo,United States,1
+2009,Franklin,United States,Santa Clara,United States,3
+2009,Franklin,United States,Shanghai,China,1
+2009,Fulton,United States,København,Denmark,1
+2009,Fulton,United States,Milton Keynes,United Kingdom,2
+2009,Fulton,United States,New York,United States,4
+2009,Fulton,United States,Roskilde,Denmark,1
+2009,Fulton,United States,Santa Clara,United States,2
+2009,Fulton,United States,Shanghai,China,11
+2009,Fulton,United States,Westchester,United States,1
+2009,Gadarwara,India,Santa Clara,United States,1
+2009,Gannavaram,India,San Mateo,United States,1
+2009,Gannavaram,India,Santa Clara,United States,1
+2009,General Bravo,Mexico,Saltillo,Mexico,1
+2009,General Bravo,Mexico,Santa Clara,United States,1
+2009,General Bravo,Mexico,Ventura,United States,1
+2009,Genesee,United States,McDonough,United States,1
+2009,Genesee,United States,Pune,India,1
+2009,Genesee,United States,Turaiyur,India,1
+2009,Genesee,United States,Warren,United States,1
+2009,Ghaziabad,India,Mumbai,India,1
+2009,Ghaziabad,India,Orange,United States,3
+2009,Ghaziabad,India,Patiala,India,1
+2009,Ghaziabad,India,Paud,India,1
+2009,Ghaziabad,India,Puducherry,India,1
+2009,Ghaziabad,India,Pune,India,2
+2009,Ghaziabad,India,Raipur,India,1
+2009,Ghaziabad,India,San Francisco,United States,3
+2009,Ghaziabad,India,Santa Clara,United States,3
+2009,Ghaziabad,India,Sikandarabad,India,1
+2009,Ghaziabad,India,South Cambridgeshire,United Kingdom,1
+2009,Ghaziabad,India,Vriddhachalam,India,1
+2009,Gloucester,United States,Philadelphia,United States,1
+2009,Gloucester,United States,Suzhou,China,4
+2009,Goheung,South Korea,Ulsan,China,1
+2009,Goioxim,Brazil,Grünheide (Mark),Germany,1
+2009,Goioxim,Brazil,Uhldingen-Mühlhofen,Germany,1
+2009,Greenville,United States,Southampton,United Kingdom,1
+2009,Grenoble,France,Hangzhou,China,1
+2009,Grenoble,France,Lanzhou,China,1
+2009,Grenoble,France,Shenzhen,China,1
+2009,Grundy,United States,Piracicaba,Brazil,3
+2009,Gräfenberg,Germany,Makana,South Africa,1
+2009,Grünheide (Mark),Germany,Uhldingen-Mühlhofen,Germany,1
+2009,Guangyuan,China,Hefei,China,1
+2009,Guangyuan,China,Shenzhen,China,12
+2009,Guangzhou,China,Hadano,Japan,1
+2009,Guangzhou,China,Isehara,Japan,1
+2009,Guangzhou,China,Sagamihara,Japan,1
+2009,Guangzhou,China,Stavanger,Norway,1
+2009,Guangzhou,China,Xi'an,China,1
+2009,Gulbarga,India,Travis,United States,1
+2009,Gulbarga,India,Vinukonda,India,1
+2009,Gurgaon,India,Indore,India,1
+2009,Gurgaon,India,Kalka,India,1
+2009,Gurgaon,India,Los Angeles,United States,1
+2009,Gurgaon,India,Monroe,United States,1
+2009,Gurgaon,India,Parur,India,1
+2009,Gurgaon,India,Pune,India,1
+2009,Gurgaon,India,San Mateo,United States,1
+2009,Gurgaon,India,Santa Clara,United States,2
+2009,Gurgaon,India,Wake,United States,3
+2009,Gurgaon,India,Westchester,United States,2
+2009,Guwahati,India,Wannweil,Germany,1
+2009,Guwahati,India,Wildberg,Germany,1
+2009,Gwinnett,United States,Philadelphia,United States,1
+2009,HaMerkaz,Israel,Howard,United States,2
+2009,HaMerkaz,Israel,Tultitlán,Mexico,1
+2009,HaZafon,Israel,Haifa,Israel,12
+2009,HaZafon,Israel,Orange,United States,2
+2009,HaZafon,Israel,Pima,United States,4
+2009,Hadano,Japan,Isehara,Japan,1
+2009,Hadano,Japan,Sagamihara,Japan,1
+2009,Haifa,Israel,Pima,United States,12
+2009,Haldwani,India,Hyderabad,India,1
+2009,Haldwani,India,Mumbai,India,2
+2009,Haldwani,India,Trivandrum,India,1
+2009,Haldwani,India,Washington,United States,1
+2009,Hampden,United States,Loudoun,United States,1
+2009,Hampden,United States,Norfolk,United States,1
+2009,Hampden,United States,Shanghai,China,1
+2009,Hampden,United States,Worcester,United States,2
+2009,Hangzhou,China,Hefei,China,1
+2009,Hangzhou,China,Lanzhou,China,1
+2009,Hangzhou,China,Qingdao,China,3
+2009,Hangzhou,China,San Mateo,United States,1
+2009,Hangzhou,China,Santa Clara,United States,1
+2009,Hangzhou,China,Shanghai,China,2
+2009,Hangzhou,China,Shenzhen,China,1
+2009,Hangzhou,China,Wuhan,China,1
+2009,Harris,United States,Horsham,United Kingdom,1
+2009,Harris,United States,Hyderabad,India,2
+2009,Harris,United States,Middlesex,United States,3
+2009,Harris,United States,Monroe,United States,1
+2009,Harris,United States,Nye,United States,2
+2009,Harris,United States,Porto Alegre,Brazil,1
+2009,Harris,United States,Vinukonda,India,1
+2009,Hartford,United States,Oakland,United States,4
+2009,Hartford,United States,Shanghai,China,1
+2009,Hays,United States,Pune,India,1
+2009,Hays,United States,Travis,United States,1
+2009,Hazaribag,India,San Diego,United States,1
+2009,Hazaribag,India,Ujjain,India,1
+2009,Heddesheim,Germany,Mannheim,Germany,1
+2009,Heddesheim,Germany,Neustadt an der Weinstraße,Germany,1
+2009,Hefei,China,King,United States,1
+2009,Hefei,China,Santa Clara,United States,1
+2009,Hefei,China,Shenzhen,China,4
+2009,Hefei,China,Wuhan,China,1
+2009,Hefei,China,Wuhu,China,1
+2009,Heidelberg,Germany,Neustadt an der Weinstraße,Germany,1
+2009,Heidelberg,Germany,Shanghai,China,1
+2009,Heidelberg,Germany,Shenzhen,China,1
+2009,Heidelberg,Germany,Zürich,Switzerland,1
+2009,Helong,China,Shenzhen,China,1
+2009,Helong,China,Suzhou,China,1
+2009,Helsinki,Finland,Oulu,Finland,1
+2009,Helsinki,Finland,Pyhtää,Finland,1
+2009,Hennepin,United States,Jackson,United States,2
+2009,Hennepin,United States,King,United States,1
+2009,Hennepin,United States,Marin,United States,1
+2009,Hennepin,United States,Mysore,India,1
+2009,Hennepin,United States,Pune,India,3
+2009,Hennepin,United States,Ramsey,United States,2
+2009,Hennepin,United States,West Berkshire,United Kingdom,1
+2009,Hertsmere,United Kingdom,San Diego,United States,1
+2009,Hezhou,China,Monroe,United States,3
+2009,Hezhou,China,Shanghai,China,1
+2009,Hillsborough,United States,Markham,Canada,1
+2009,Hillsborough,United States,Mercer,United States,1
+2009,Hillsborough,United States,Newmarket,Canada,1
+2009,Hillsborough,United States,Pune,India,3
+2009,Hillsborough,United States,Santa Clara,United States,4
+2009,Hillsborough,United States,Shanghai,China,3
+2009,Hillsborough,United States,Travis,United States,1
+2009,Hockenheim,Germany,Kerzenheim,Germany,1
+2009,Hockenheim,Germany,Mannheim,Germany,1
+2009,Hockenheim,Germany,Speyer,Germany,1
+2009,Hopa,Turkey,Stockholm,Sweden,2
+2009,Hopa,Turkey,Värmdö,Sweden,1
+2009,Horsham,United Kingdom,Hyderabad,India,2
+2009,Hortolândia,Brazil,Santo Antônio de Posse,Brazil,1
+2009,Hortolândia,Brazil,Travis,United States,1
+2009,Hyderabad,India,King,United States,85
+2009,Hyderabad,India,Los Angeles,United States,1
+2009,Hyderabad,India,Machilipatnam,India,12
+2009,Hyderabad,India,Mesa,United States,4
+2009,Hyderabad,India,Morris,United States,2
+2009,Hyderabad,India,Mumbai,India,3
+2009,Hyderabad,India,Mysore,India,2
+2009,Hyderabad,India,New York,United States,3
+2009,Hyderabad,India,Norfolk,United States,1
+2009,Hyderabad,India,Patna,India,2
+2009,Hyderabad,India,Pima,United States,6
+2009,Hyderabad,India,Pune,India,7
+2009,Hyderabad,India,Ramachandrapuram,India,12
+2009,Hyderabad,India,Saint Charles,United States,3
+2009,Hyderabad,India,San Diego,United States,7
+2009,Hyderabad,India,San Francisco,United States,2
+2009,Hyderabad,India,San Mateo,United States,5
+2009,Hyderabad,India,Santa Clara,United States,38
+2009,Hyderabad,India,Somerset,United States,1
+2009,Hyderabad,India,Suffolk,United States,1
+2009,Hyderabad,India,Travis,United States,8
+2009,Hyderabad,India,Trivandrum,India,1
+2009,Hyderabad,India,Vijayawada,India,3
+2009,Hyderabad,India,Vinukonda,India,10
+2009,Hyderabad,India,Vishakhapatnam,India,1
+2009,Hyderabad,India,Washington,United States,1
+2009,Hyderabad,India,Westchester,United States,1
+2009,Hyderabad,India,Williamson,United States,2
+2009,Indore,India,Kanpur,India,1
+2009,Ingham,United States,Los Angeles,United States,1
+2009,Ingham,United States,Maricopa,United States,2
+2009,Ingham,United States,Saint Clair,United States,1
+2009,Ingham,United States,Shenzhen,China,1
+2009,Ipiguá,Brazil,King,United States,1
+2009,Isehara,Japan,Sagamihara,Japan,1
+2009,Istanbul,Turkey,Izmir,Turkey,5
+2009,Istanbul,Turkey,Malatya Merkezi,Turkey,3
+2009,Istanbul,Turkey,Santa Clara,United States,4
+2009,Itapecerica da Serra,Brazil,Nova Almeida,Brazil,2
+2009,Izmir,Turkey,Malatya Merkezi,Turkey,1
+2009,Izmir,Turkey,Washoe,United States,2
+2009,Jackson,United States,Middlesex,United States,1
+2009,Jackson,United States,Monterey,United States,2
+2009,Jackson,United States,Ocean,United States,1
+2009,Jackson,United States,Santa Clara,United States,2
+2009,Jackson,United States,Vinukonda,India,1
+2009,Jagarepagua,Brazil,Lagoa,Brazil,1
+2009,Jaipur,India,Lucknow,India,1
+2009,Jaipur,India,Santa Clara,United States,1
+2009,Jamshedpur,India,Kumbakonam,India,1
+2009,Jefferson,United States,Livingston,United States,1
+2009,Jefferson,United States,Macomb,United States,1
+2009,Jefferson,United States,Oakland,United States,1
+2009,Jefferson,United States,Wayne,United States,1
+2009,Ji'an,China,Lufeng,China,1
+2009,Jingmen,China,Lianyuan,China,1
+2009,Jingmen,China,Manatee,United States,1
+2009,Jingmen,China,Shanghai,China,2
+2009,Jingmen,China,Ya'an,China,1
+2009,Jinhua,China,Shanghai,China,1
+2009,Jinhua,China,Xiangfan,China,1
+2009,Jodhpur,India,Maricopa,United States,1
+2009,Kalka,India,Monroe,United States,1
+2009,Kalyan,India,Pune,India,1
+2009,Kalyan,India,San Francisco,United States,2
+2009,Kane,United States,Mecklenburg,United States,1
+2009,Kane,United States,Prince William,United States,1
+2009,Kane,United States,Trafford,United Kingdom,1
+2009,Kane,United States,Trivandrum,India,1
+2009,Kanpur,India,Solapur,India,1
+2009,Kapadvanj,India,Patiala,India,1
+2009,Kawasaki,Japan,Shanghai,China,2
+2009,Kerzenheim,Germany,Mannheim,Germany,1
+2009,Kerzenheim,Germany,Speyer,Germany,1
+2009,King,United States,Los Angeles,United States,1
+2009,King,United States,Mercer,United States,1
+2009,King,United States,Middlesex,United States,3
+2009,King,United States,Monroe,United States,1
+2009,King,United States,Montréal,Canada,4
+2009,King,United States,New York,United States,5
+2009,King,United States,Norfolk,United States,1
+2009,King,United States,Philadelphia,United States,2
+2009,King,United States,Pierce,United States,1
+2009,King,United States,Pune,India,4
+2009,King,United States,Rae Bareli,India,1
+2009,King,United States,San Francisco,United States,2
+2009,King,United States,San Mateo,United States,2
+2009,King,United States,Santa Clara,United States,9
+2009,King,United States,Shanghai,China,28
+2009,King,United States,Somerset,United States,1
+2009,King,United States,South Cambridgeshire,United Kingdom,1
+2009,King,United States,Suffolk,United States,1
+2009,King,United States,Tanuku,India,3
+2009,King,United States,Vijayawada,India,2
+2009,King,United States,Vinukonda,India,14
+2009,King,United States,Westchester,United States,4
+2009,King,United States,Wuhan,China,1
+2009,Kottapeta,India,Nanded,India,1
+2009,Kottayam,India,Mumbai,India,2
+2009,Kozhikode,India,Mannheim,Germany,1
+2009,Kozhikode,India,Neustadt a.d. Waldnaab,Germany,1
+2009,Kozhikode,India,Oberhausen-Rheinhausen,Germany,1
+2009,Krishnanagar,India,Tamluk,India,1
+2009,Krishnanagar,India,Williamson,United States,1
+2009,Kunshan,China,Montréal,Canada,1
+2009,Kunshan,China,Shanghai,China,2
+2009,København,Denmark,Roskilde,Denmark,1
+2009,København,Denmark,Westchester,United States,1
+2009,Lago di Lugano,Switzerland,Se,Brazil,1
+2009,Lagoa,Brazil,Modena,Italy,1
+2009,Lagoa,Brazil,Moema,Brazil,1
+2009,Lagoa,Brazil,San Felice Sul Panaro,Italy,1
+2009,Lake,United States,Lucknow,India,1
+2009,Lake,United States,Mecklenburg,United States,1
+2009,Lake,United States,Travis,United States,3
+2009,Lake,United States,Ulster,United States,1
+2009,Lake,United States,Wake,United States,1
+2009,Lake,United States,Washington,United States,1
+2009,Lake,United States,Westchester,United States,1
+2009,Lalgudi,India,Leuven,Belgium,2
+2009,Lalgudi,India,Temse,Belgium,1
+2009,Lanzhou,China,Shenzhen,China,1
+2009,Larimer,United States,Rpa 3,Brazil,1
+2009,Larimer,United States,Santa Clara,United States,2
+2009,Larimer,United States,Sonoma,United States,9
+2009,Larimer,United States,Zengcheng,China,3
+2009,Lausanne,Switzerland,New Haven,United States,2
+2009,Lausanne,Switzerland,Shanghai,China,1
+2009,Lausanne,Switzerland,Worcester,United States,1
+2009,Leavenworth,United States,Mumbai,India,1
+2009,Leavenworth,United States,Santa Clara,United States,7
+2009,Lehigh,United States,Santa Clara,United States,1
+2009,Leinfelden-Echterdingen,Germany,Santa Clara,United States,1
+2009,Leuven,Belgium,Temse,Belgium,2
+2009,Lianyuan,China,Manatee,United States,1
+2009,Lianyuan,China,Shanghai,China,2
+2009,Lianyuan,China,Ya'an,China,1
+2009,Linn,United States,Shenzhen,China,1
+2009,Livingston,United States,Macomb,United States,1
+2009,Livingston,United States,Oakland,United States,1
+2009,Livingston,United States,Wayne,United States,1
+2009,Los Angeles,United States,Maricopa,United States,2
+2009,Los Angeles,United States,Mesa,United States,1
+2009,Los Angeles,United States,Middlesex,United States,16
+2009,Los Angeles,United States,Monroe,United States,4
+2009,Los Angeles,United States,New Castle,United States,1
+2009,Los Angeles,United States,Nymburk,Czech Republic,1
+2009,Los Angeles,United States,Orange,United States,4
+2009,Los Angeles,United States,Pune,India,1
+2009,Los Angeles,United States,Putnam,United States,5
+2009,Los Angeles,United States,Saint Clair,United States,1
+2009,Los Angeles,United States,San Francisco,United States,1
+2009,Los Angeles,United States,San Mateo,United States,1
+2009,Los Angeles,United States,Santa Clara,United States,14
+2009,Los Angeles,United States,Schenectady,United States,3
+2009,Los Angeles,United States,Shanghai,China,8
+2009,Los Angeles,United States,Silchar,India,1
+2009,Los Angeles,United States,Suffolk,United States,1
+2009,Los Angeles,United States,Toronto,Canada,5
+2009,Los Angeles,United States,Travis,United States,5
+2009,Los Angeles,United States,Turaiyur,India,2
+2009,Los Angeles,United States,Westchester,United States,28
+2009,Los Angeles,United States,Worcester,United States,2
+2009,Los Angeles,United States,Xi'an,China,1
+2009,Los Angeles,United States,Zürich,Switzerland,1
+2009,Losheim am See,Germany,Suzhou,China,1
+2009,Loudoun,United States,Monterrey,Mexico,1
+2009,Loudoun,United States,New York,United States,1
+2009,Loudoun,United States,Norfolk,United States,1
+2009,Loudoun,United States,Prince William,United States,1
+2009,Loudoun,United States,Shanghai,China,1
+2009,Loudoun,United States,Westchester,United States,2
+2009,Loudoun,United States,Worcester,United States,2
+2009,Lucknow,India,Meerut,India,1
+2009,Lucknow,India,Rewari,India,1
+2009,Lucknow,India,San Francisco,United States,1
+2009,Lucknow,India,Santa Clara,United States,2
+2009,Lucknow,India,Sikandarabad,India,1
+2009,Lucknow,India,Villard-Bonnot,France,1
+2009,Ludhiana,India,Santa Clara,United States,1
+2009,Ludhiana,India,Thane,India,1
+2009,Lund,Sweden,Udupi,India,1
+2009,Lycoming,United States,Plymouth,United States,1
+2009,Macedon Ranges,Australia,Nanjing,China,1
+2009,Macedon Ranges,Australia,Santa Clara,United States,3
+2009,Machilipatnam,India,Ramachandrapuram,India,4
+2009,Machilipatnam,India,Santa Clara,United States,4
+2009,Macomb,United States,Oakland,United States,1
+2009,Macomb,United States,Wayne,United States,1
+2009,Madison,United States,Midlothian,United Kingdom,1
+2009,Madison,United States,Peterborough,United Kingdom,1
+2009,Madison,United States,Pune,India,1
+2009,Madison,United States,South Cambridgeshire,United Kingdom,1
+2009,Madurai,India,Mumbai,India,1
+2009,Mambalam Gundy,India,Shenzhen,China,1
+2009,Manatee,United States,Shanghai,China,2
+2009,Manatee,United States,Ya'an,China,1
+2009,Mannheim,Germany,Neustadt a.d. Waldnaab,Germany,1
+2009,Mannheim,Germany,Neustadt an der Weinstraße,Germany,1
+2009,Mannheim,Germany,Oberhausen-Rheinhausen,Germany,1
+2009,Mannheim,Germany,Speyer,Germany,1
+2009,Maricopa,United States,Saint Clair,United States,2
+2009,Maricopa,United States,Santa Clara,United States,5
+2009,Maricopa,United States,Shanghai,China,1
+2009,Maricopa,United States,Tokyo,Japan,2
+2009,Maricopa,United States,Turaiyur,India,2
+2009,Maricopa,United States,Washington,United States,2
+2009,Maricopa,United States,Yamato,Japan,2
+2009,Marin,United States,Monterey,United States,1
+2009,Marin,United States,Pune,India,2
+2009,Marin,United States,San Francisco,United States,1
+2009,Marin,United States,Santa Clara,United States,2
+2009,Marin,United States,Shanghai,China,2
+2009,Marin,United States,Turaiyur,India,1
+2009,Marin,United States,Westchester,United States,5
+2009,Markham,Canada,Newmarket,Canada,1
+2009,Markham,Canada,Shanghai,China,3
+2009,Matar,India,Medinipur,India,3
+2009,Matar,India,Tenkasi,India,1
+2009,McDonough,United States,Pune,India,1
+2009,McDonough,United States,Turaiyur,India,1
+2009,McDonough,United States,Warren,United States,1
+2009,McHenry,United States,Paulínia,Brazil,1
+2009,Mecklenburg,United States,New York,United States,1
+2009,Mecklenburg,United States,Prince William,United States,1
+2009,Mecklenburg,United States,Sindelfingen,Germany,1
+2009,Mecklenburg,United States,Trafford,United Kingdom,1
+2009,Mecklenburg,United States,Travis,United States,3
+2009,Mecklenburg,United States,Trivandrum,India,1
+2009,Mecklenburg,United States,Ulster,United States,1
+2009,Mecklenburg,United States,Wake,United States,1
+2009,Mecklenburg,United States,Washington,United States,1
+2009,Mecklenburg,United States,Westchester,United States,1
+2009,Medinipur,India,Parbhani,India,6
+2009,Medinipur,India,Siuri,India,6
+2009,Medinipur,India,Tenkasi,India,3
+2009,Meerut,India,Villard-Bonnot,France,1
+2009,Mercer,United States,Santa Clara,United States,2
+2009,Mercer,United States,Shanghai,China,1
+2009,Merrimack,United States,Santa Clara,United States,1
+2009,Mesa,United States,Santa Clara,United States,2
+2009,Middlesex,United States,Monmouth,United States,1
+2009,Middlesex,United States,Mundargi,India,1
+2009,Middlesex,United States,New York,United States,1
+2009,Middlesex,United States,Norfolk,United States,1
+2009,Middlesex,United States,Ocean,United States,1
+2009,Middlesex,United States,Prince William,United States,1
+2009,Middlesex,United States,Santa Clara,United States,9
+2009,Middlesex,United States,Shanghai,China,3
+2009,Middlesex,United States,South Oxfordshire,United Kingdom,1
+2009,Middlesex,United States,Suffolk,United States,2
+2009,Middlesex,United States,Tanuku,India,1
+2009,Middlesex,United States,Thane,India,1
+2009,Middlesex,United States,Vinukonda,India,2
+2009,Middlesex,United States,Washington,United States,1
+2009,Middlesex,United States,Westchester,United States,5
+2009,Middlesex,United States,Worcester,United States,2
+2009,Midlothian,United Kingdom,Peterborough,United Kingdom,1
+2009,Midlothian,United Kingdom,Pune,India,1
+2009,Midlothian,United Kingdom,South Cambridgeshire,United Kingdom,1
+2009,Milton Keynes,United Kingdom,Santa Clara,United States,1
+2009,Milwaukee,United States,Saint Joseph,United States,1
+2009,Milwaukee,United States,Saratoga,United States,1
+2009,Milwaukee,United States,Schenectady,United States,1
+2009,Milwaukee,United States,Shanghai,China,1
+2009,Milwaukee,United States,Tippecanoe,United States,1
+2009,Milwaukee,United States,Waukesha,United States,1
+2009,Mississauga,Canada,Nkonkobe,South Africa,1
+2009,Modena,Italy,Moema,Brazil,1
+2009,Modena,Italy,San Felice Sul Panaro,Italy,1
+2009,Moema,Brazil,San Felice Sul Panaro,Italy,1
+2009,Monmouth,United States,Pune,India,1
+2009,Monroe,United States,San Francisco,United States,1
+2009,Monroe,United States,San Mateo,United States,1
+2009,Monroe,United States,Shanghai,China,18
+2009,Monroe,United States,Shenzhen,China,2
+2009,Monroe,United States,Wake,United States,1
+2009,Monterey,United States,Sacramento,United States,1
+2009,Monterey,United States,San Mateo,United States,2
+2009,Monterey,United States,Santa Clara,United States,7
+2009,Monterey,United States,Santiago,Chile,1
+2009,Monterey,United States,Westchester,United States,5
+2009,Monterrey,Mexico,San Agustín Tlaxiaca,Mexico,1
+2009,Monterrey,Mexico,San Pedro Garza García,Mexico,1
+2009,Montgomery,United States,San Mateo,United States,1
+2009,Montréal,Canada,Shanghai,China,2
+2009,Multnomah,United States,Porto Alegre,Brazil,1
+2009,Multnomah,United States,Pune,India,1
+2009,Multnomah,United States,Santa Clara,United States,4
+2009,Multnomah,United States,Shanghai,China,1
+2009,Multnomah,United States,Thurston,United States,2
+2009,Multnomah,United States,Wake,United States,1
+2009,Multnomah,United States,Washington,United States,12
+2009,Mumbai,India,Pune,India,5
+2009,Mumbai,India,Raipur,India,1
+2009,Mumbai,India,Santa Clara,United States,2
+2009,Mumbai,India,Somerset,United States,1
+2009,Mumbai,India,Thane,India,1
+2009,Mumbai,India,Trivandrum,India,2
+2009,Mumbai,India,Udaipur,India,1
+2009,Mumbai,India,Washington,United States,2
+2009,Mumbai,India,Westchester,United States,3
+2009,Mundargi,India,Santa Clara,United States,8
+2009,Mundargi,India,Turaiyur,India,5
+2009,Murshidabad,India,Pollachi,India,1
+2009,Murshidabad,India,Purnia,India,1
+2009,Murshidabad,India,Trivandrum,India,1
+2009,Mylapore Tiruvallikk,India,Shenzhen,China,7
+2009,Mylapore Tiruvallikk,India,Volusia,United States,1
+2009,Mysore,India,Patna,India,2
+2009,Mysore,India,San Francisco,United States,1
+2009,Mysore,India,San Mateo,United States,5
+2009,Mysore,India,Santa Clara,United States,1
+2009,München,Germany,Shenzhen,China,2
+2009,Nanjing,China,Santa Clara,United States,3
+2009,Nanjing,China,Shanghai,China,1
+2009,Nanjing,China,Shenzhen,China,7
+2009,Nantong,China,Shenzhen,China,1
+2009,Natrona,United States,Shanghai,China,1
+2009,Natrona,United States,Thurston,United States,1
+2009,Neustadt a.d. Waldnaab,Germany,Oberhausen-Rheinhausen,Germany,1
+2009,Neustadt an der Weinstraße,Germany,Shanghai,China,1
+2009,New Haven,United States,Worcester,United States,2
+2009,New London,United States,Porto Alegre,Brazil,1
+2009,New London,United States,Santa Clara,United States,4
+2009,New York,United States,Prince William,United States,2
+2009,New York,United States,San Francisco,United States,1
+2009,New York,United States,Santa Clara,United States,5
+2009,New York,United States,Shanghai,China,1
+2009,New York,United States,Sindelfingen,Germany,1
+2009,New York,United States,Westchester,United States,6
+2009,Newmarket,Canada,Shanghai,China,3
+2009,Ninghe,China,Shenzhen,China,2
+2009,Nkonkobe,South Africa,Oneida,United States,1
+2009,Nkonkobe,South Africa,Wayne,United States,1
+2009,Norfolk,United States,Pfaffenhofen a.d. Glonn,Germany,1
+2009,Norfolk,United States,Shanghai,China,1
+2009,Norfolk,United States,Suffolk,United States,3
+2009,Norfolk,United States,Thane,India,1
+2009,Norfolk,United States,Worcester,United States,4
+2009,Nye,United States,Porto Alegre,Brazil,2
+2009,Oakland,United States,Saint Clair,United States,2
+2009,Oakland,United States,Shanghai,China,14
+2009,Oakland,United States,Warren,United States,2
+2009,Oakland,United States,Wayne,United States,4
+2009,Ocean,United States,Vinukonda,India,1
+2009,Oppegård,Norway,Stavanger,Norway,1
+2009,Orange,United States,Pune,India,2
+2009,Orange,United States,San Francisco,United States,3
+2009,Orange,United States,Santa Clara,United States,3
+2009,Orange,United States,Shanghai,China,6
+2009,Ottawa,Canada,Vadodara,India,1
+2009,Oulu,Finland,Pyhtää,Finland,1
+2009,Palayankottai,India,Santa Clara,United States,2
+2009,Palayankottai,India,Thane,India,1
+2009,Parbhani,India,Siuri,India,1
+2009,Patna,India,San Diego,United States,5
+2009,Patna,India,San Mateo,United States,2
+2009,Paud,India,Pune,India,2
+2009,Peterborough,United Kingdom,Pune,India,1
+2009,Peterborough,United Kingdom,South Cambridgeshire,United Kingdom,1
+2009,Philadelphia,United States,Suzhou,China,5
+2009,Pierce,United States,Shanghai,China,6
+2009,Pima,United States,Satara,India,2
+2009,Pinal,United States,Sacramento,United States,1
+2009,Placer,United States,Sacramento,United States,2
+2009,Placer,United States,Shanghai,China,1
+2009,Pollachi,India,Purnia,India,1
+2009,Pollachi,India,Trivandrum,India,1
+2009,Porto Alegre,Brazil,Santa Clara,United States,4
+2009,Porto Alegre,Brazil,Tel Aviv,Israel,1
+2009,Porto Alegre,Brazil,Wake,United States,1
+2009,Prince William,United States,Trafford,United Kingdom,1
+2009,Prince William,United States,Trivandrum,India,1
+2009,Prince William,United States,Westchester,United States,4
+2009,Puducherry,India,Raipur,India,1
+2009,Puducherry,India,Sedgwick,United States,3
+2009,Pune,India,San Francisco,United States,2
+2009,Pune,India,San Mateo,United States,2
+2009,Pune,India,Santa Clara,United States,48
+2009,Pune,India,Shenzhen,China,1
+2009,Pune,India,South Cambridgeshire,United Kingdom,1
+2009,Pune,India,Suffolk,United States,1
+2009,Pune,India,Travis,United States,18
+2009,Pune,India,Turaiyur,India,1
+2009,Pune,India,Wake,United States,5
+2009,Pune,India,Warren,United States,1
+2009,Pune,India,Washington,United States,2
+2009,Pune,India,West Berkshire,United Kingdom,1
+2009,Pune,India,Westchester,United States,3
+2009,Pune,India,Windsor and Maidenhead,United Kingdom,1
+2009,Pune,India,Worcester,United States,1
+2009,Purnia,India,Trivandrum,India,1
+2009,Putnam,United States,Toronto,Canada,1
+2009,Putnam,United States,Travis,United States,1
+2009,Putnam,United States,Westchester,United States,2
+2009,Rae Bareli,India,South Cambridgeshire,United Kingdom,1
+2009,Ramachandrapuram,India,Santa Clara,United States,4
+2009,Ratangarh,India,Satna,India,1
+2009,Rewari,India,Sikandarabad,India,1
+2009,Richmond,United States,Shanghai,China,6
+2009,Riverside,United States,San Diego,United States,1
+2009,Riverside,United States,San Mateo,United States,1
+2009,Riverside,United States,Santa Clara,United States,2
+2009,Riverside,United States,Vinukonda,India,2
+2009,Roma,Italy,San Diego,United States,1
+2009,Roskilde,Denmark,Westchester,United States,1
+2009,Rpa 3,Brazil,Santa Clara,United States,2
+2009,Sacramento,United States,San Mateo,United States,2
+2009,Sacramento,United States,Santa Clara,United States,4
+2009,Sacramento,United States,Santiago,Chile,1
+2009,Sacramento,United States,Shanghai,China,3
+2009,Saint Clair,United States,Warren,United States,1
+2009,Saint Clair,United States,Wayne,United States,1
+2009,Saint Joseph,United States,Saratoga,United States,1
+2009,Saint Joseph,United States,Schenectady,United States,1
+2009,Saint Joseph,United States,Shanghai,China,1
+2009,Saint Joseph,United States,Tippecanoe,United States,1
+2009,Saint Joseph,United States,Waukesha,United States,1
+2009,Saltillo,Mexico,Santa Clara,United States,1
+2009,Saltillo,Mexico,Ventura,United States,1
+2009,San Agustín Tlaxiaca,Mexico,San Pedro Garza García,Mexico,1
+2009,San Diego,United States,Santa Clara,United States,1
+2009,San Diego,United States,Somerset,United States,3
+2009,San Diego,United States,Tijuana,Mexico,2
+2009,San Diego,United States,Ujjain,India,1
+2009,San Diego,United States,Vinukonda,India,3
+2009,San Francisco,United States,San Mateo,United States,19
+2009,San Francisco,United States,Santa Clara,United States,40
+2009,San Francisco,United States,Shanghai,China,15
+2009,San Francisco,United States,Sirsa,India,2
+2009,San Francisco,United States,South Cambridgeshire,United Kingdom,6
+2009,San Francisco,United States,Tompkins,United States,1
+2009,San Mateo,United States,Santa Clara,United States,42
+2009,San Mateo,United States,Santiago,Chile,2
+2009,San Mateo,United States,South Cambridgeshire,United Kingdom,4
+2009,San Mateo,United States,Vinukonda,India,8
+2009,Santa Clara,United States,Santiago,Chile,4
+2009,Santa Clara,United States,Shanghai,China,75
+2009,Santa Clara,United States,Shenzhen,China,16
+2009,Santa Clara,United States,Sirsa,India,2
+2009,Santa Clara,United States,Solapur,India,1
+2009,Santa Clara,United States,South Cambridgeshire,United Kingdom,8
+2009,Santa Clara,United States,Thane,India,1
+2009,Santa Clara,United States,Travis,United States,1
+2009,Santa Clara,United States,Turaiyur,India,1
+2009,Santa Clara,United States,Union,United States,1
+2009,Santa Clara,United States,Vadodara,India,3
+2009,Santa Clara,United States,Ventura,United States,1
+2009,Santa Clara,United States,Vinukonda,India,4
+2009,Santa Clara,United States,Washington,United States,10
+2009,Santa Clara,United States,Westchester,United States,9
+2009,Santa Clara,United States,Worcester,United States,2
+2009,Santa Clara,United States,Zhangjiakou,China,1
+2009,Santa Clara,United States,Zürich,Switzerland,1
+2009,Santo Antônio de Posse,Brazil,Travis,United States,1
+2009,Santos,Brazil,Se,Brazil,1
+2009,Saratoga,United States,Schenectady,United States,1
+2009,Saratoga,United States,Shanghai,China,1
+2009,Saratoga,United States,Tippecanoe,United States,1
+2009,Saratoga,United States,Waukesha,United States,1
+2009,Schenectady,United States,Shanghai,China,1
+2009,Schenectady,United States,Tippecanoe,United States,1
+2009,Schenectady,United States,Waukesha,United States,1
+2009,Schopfheim,Germany,Shenzhen,China,1
+2009,Schuyler,United States,Shanghai,China,2
+2009,Sedgwick,United States,Tiruchchirappalli,India,1
+2009,Seminole,United States,Williamson,United States,1
+2009,Seoul,South Korea,Shanghai,China,35
+2009,Seoul,South Korea,Ulsan,China,1
+2009,Seoul,South Korea,Ulsan,South Korea,3
+2009,Shanghai,China,Shenzhen,China,7
+2009,Shanghai,China,Tippecanoe,United States,1
+2009,Shanghai,China,Tompkins,United States,2
+2009,Shanghai,China,Tongxiang,China,2
+2009,Shanghai,China,Travis,United States,17
+2009,Shanghai,China,Wake,United States,3
+2009,Shanghai,China,Washington,United States,2
+2009,Shanghai,China,Waukesha,United States,1
+2009,Shanghai,China,Westchester,United States,1
+2009,Shanghai,China,Wien,Austria,1
+2009,Shanghai,China,Wiesloch,Germany,2
+2009,Shanghai,China,Williamson,United States,9
+2009,Shanghai,China,Worcester,United States,12
+2009,Shanghai,China,Wuhan,China,4
+2009,Shanghai,China,Xinghua,China,3
+2009,Shanghai,China,Ya'an,China,2
+2009,Shanghai,China,Zhangjiakou,China,2
+2009,Shenzhen,China,Suzhou,China,1
+2009,Shenzhen,China,Tianjin,China,18
+2009,Shenzhen,China,Weihai,China,4
+2009,Shenzhen,China,Wien,Austria,1
+2009,Shenzhen,China,Zhangjiakou,China,2
+2009,Shenzhen,China,Zürich,Switzerland,2
+2009,Solapur,India,Westchester,United States,1
+2009,Sollentuna,Sweden,Zengcheng,China,3
+2009,South Cambridgeshire,United Kingdom,Vriddhachalam,India,1
+2009,South Oxfordshire,United Kingdom,Vinukonda,India,1
+2009,Stockholm,Sweden,Värmdö,Sweden,2
+2009,Suffolk,United States,Thane,India,2
+2009,Suffolk,United States,Westchester,United States,3
+2009,Suffolk,United States,Worcester,United States,4
+2009,Suncheon,South Korea,Ulsan,China,1
+2009,Suzhou,China,Wuhan,China,1
+2009,Tamluk,India,Williamson,United States,1
+2009,Tezpur,India,Williamson,United States,1
+2009,Thane,India,Worcester,United States,2
+2009,Thurston,United States,Washington,United States,3
+2009,Tippecanoe,United States,Waukesha,United States,1
+2009,Tokyo,Japan,Yamato,Japan,1
+2009,Tokyo,Japan,Yokohama,Japan,2
+2009,Toronto,Canada,Travis,United States,1
+2009,Toronto,Canada,Westchester,United States,2
+2009,Trafford,United Kingdom,Trivandrum,India,1
+2009,Travis,United States,Ulster,United States,3
+2009,Travis,United States,Vinukonda,India,1
+2009,Travis,United States,Wake,United States,3
+2009,Travis,United States,Washington,United States,3
+2009,Travis,United States,Westchester,United States,7
+2009,Travis,United States,Williamson,United States,20
+2009,Trivandrum,India,Washington,United States,1
+2009,Turaiyur,India,Warren,United States,1
+2009,Ulsan,China,Ulsan,South Korea,3
+2009,Ulster,United States,Wake,United States,1
+2009,Ulster,United States,Washington,United States,1
+2009,Ulster,United States,Westchester,United States,1
+2009,Vinukonda,India,West Berkshire,United Kingdom,1
+2009,Wake,United States,Washington,United States,1
+2009,Wake,United States,Westchester,United States,3
+2009,Wannweil,Germany,Wildberg,Germany,1
+2009,Warren,United States,Wayne,United States,1
+2009,Washington,United States,Waukesha,United States,1
+2009,Washington,United States,Westchester,United States,1
+2009,Westchester,United States,Xi'an,China,4

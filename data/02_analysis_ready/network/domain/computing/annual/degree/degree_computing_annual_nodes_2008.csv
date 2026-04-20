@@ -1,0 +1,714 @@
+year,city,country
+2008,'s-Gravenhage,Netherlands
+2008,Aachen,Germany
+2008,Aalborg,Denmark
+2008,Agra,India
+2008,Ahmadabad,India
+2008,Ajax,Canada
+2008,Akbarpur,India
+2008,Alachua,United States
+2008,Alameda,United States
+2008,Albany,United States
+2008,Alexandria,United States
+2008,Alipur,India
+2008,Allegheny,United States
+2008,Alleppey,India
+2008,Altlußheim,Germany
+2008,Alto de Pinheiros,Brazil
+2008,Altrip,Germany
+2008,Ambad,India
+2008,Anand,India
+2008,Anantapur,India
+2008,Anekal,India
+2008,Ankara,Turkey
+2008,Anne Arundel,United States
+2008,Anoka,United States
+2008,Antibes,France
+2008,Anyang,South Korea
+2008,Arapahoe,United States
+2008,Araraquara,Brazil
+2008,Arlington,United States
+2008,Asansol,India
+2008,Athens,Greece
+2008,Azamgarh,India
+2008,Ba,China
+2008,Bad Bramstedt,Germany
+2008,Bad Schönborn,Germany
+2008,Baden,Switzerland
+2008,Balaghat,India
+2008,Baltimore,United States
+2008,Bangalore,India
+2008,Banki,India
+2008,Bantval,India
+2008,Baoding,China
+2008,Barasat,India
+2008,Barcelona,Spain
+2008,Barddhaman,India
+2008,Bareilly,India
+2008,Bari,Italy
+2008,Barnstable,United States
+2008,Barra da Tijuca,Brazil
+2008,Barrie,Canada
+2008,Barueri,Brazil
+2008,Basingstoke and Deane,United Kingdom
+2008,Bastrop,United States
+2008,Bazpur,India
+2008,Beijing,China
+2008,Belcarra,Canada
+2008,Belgaum,India
+2008,Bellheim,Germany
+2008,Bergen,United States
+2008,Berlin,Germany
+2008,Bernalillo,United States
+2008,Bexar,United States
+2008,Bhilwara,India
+2008,Bhubaneshwar,India
+2008,Binau,Germany
+2008,Bischofswiesen,Germany
+2008,Bodensee,Germany
+2008,Bokaro Steel City,India
+2008,Bombay,India
+2008,Boone,United States
+2008,Boroondara,Australia
+2008,Boulder,United States
+2008,Bradford,United Kingdom
+2008,Braga (São Vítor),Portugal
+2008,Bragança (Sé),Portugal
+2008,Brevard,United States
+2008,Bristol,United Kingdom
+2008,Bristol,United States
+2008,Broome,United States
+2008,Broomfield,United States
+2008,Broward,United States
+2008,Bruchsal,Germany
+2008,Buc,France
+2008,Bucks,United States
+2008,Buffalo City,South Africa
+2008,Burgos,Spain
+2008,Burlington,United States
+2008,Butler,United States
+2008,Böhl-Iggelheim,Germany
+2008,Cadereyta Jiménez,Mexico
+2008,Cadolzburg,Germany
+2008,Cagnes-sur-Mer,France
+2008,Calgary,Canada
+2008,Camden,United States
+2008,Campinas,Brazil
+2008,Campo Belo,Brazil
+2008,Cannanore,India
+2008,Carter,United States
+2008,Carver,United States
+2008,Centro,Brazil
+2008,Centro,Mexico
+2008,Champaign,United States
+2008,Chandigarh,India
+2008,Chandrapur,India
+2008,Changchun,China
+2008,Changzhou,China
+2008,Chatham,United States
+2008,Chaves,United States
+2008,Cheboygan,United States
+2008,Chelan,United States
+2008,Chengalpattu,India
+2008,Chengdu,China
+2008,Chengdu Shì,China
+2008,Cherokee,United States
+2008,Chester,United States
+2008,Chesterfield,United States
+2008,Chirala,India
+2008,Chirayinkil,India
+2008,Chitradurga,India
+2008,Chittenden,United States
+2008,Chizhou,China
+2008,Choctaw,United States
+2008,Chorasi,India
+2008,Chotila,India
+2008,City of Cape Town,South Africa
+2008,City of Johannesburg,South Africa
+2008,City of Tshwane,South Africa
+2008,Clackamas,United States
+2008,Clark,United States
+2008,Coatzintla,Mexico
+2008,Cobb,United States
+2008,Coimbatore,India
+2008,Collier,United States
+2008,Collin,United States
+2008,Columbia,United States
+2008,Contra Costa,United States
+2008,Cook,United States
+2008,Cordeiros,Brazil
+2008,Cotia,Brazil
+2008,Cuddalore,India
+2008,Cumberland,United States
+2008,Cuttack,India
+2008,Dadri,India
+2008,Daejeon,South Korea
+2008,Dakota,United States
+2008,Dalian,China
+2008,Dallas,United States
+2008,Dane,United States
+2008,Davidson,United States
+2008,Dazu,China
+2008,Delaware,United States
+2008,Delhi,India
+2008,Delta,Canada
+2008,Denton,United States
+2008,Deschutes,United States
+2008,Dettenheim,Germany
+2008,Dhampur,India
+2008,Dharmapuri,India
+2008,Dindigul,India
+2008,District of Columbia,United States
+2008,Distrito Federal,Mexico
+2008,Dongguan,China
+2008,Dossenheim,Germany
+2008,Dublin,Ireland
+2008,Dupage,United States
+2008,Durham,United States
+2008,Durmersheim,Germany
+2008,Dutchess,United States
+2008,Duval,United States
+2008,Eastleigh,United Kingdom
+2008,Edingen-Neckarhausen,Germany
+2008,Egmore Nungabakkam,India
+2008,Eitensheim,Germany
+2008,Ekurhuleni,South Africa
+2008,El Dorado,United States
+2008,Erie,United States
+2008,Erlangen,Germany
+2008,Ernakulam,India
+2008,Erode,India
+2008,Eschweiler,Germany
+2008,Essex,United States
+2008,Fairfax,United States
+2008,Fairfax City,United States
+2008,Fairfield,United States
+2008,Falkensee,Germany
+2008,Faridabad,India
+2008,Fayette,United States
+2008,Fort Bend,United States
+2008,Fort Tondiarpet,India
+2008,Foshan,China
+2008,Frankfurt am Main,Germany
+2008,Franklin,United States
+2008,Frederick,United States
+2008,Freienbach,Switzerland
+2008,Fresno,United States
+2008,Fujisawa,Japan
+2008,Fulton,United States
+2008,Fuzhou,China
+2008,Gadarwara,India
+2008,Gaiberg,Germany
+2008,Ganganagar,India
+2008,Gaocheng,China
+2008,Garbsen,Germany
+2008,Gebenstorf,Switzerland
+2008,Gebze,Turkey
+2008,George,South Africa
+2008,Ghaziabad,India
+2008,Gladwin,United States
+2008,Glasgow,United Kingdom
+2008,Glonn,Germany
+2008,Gloucester,United States
+2008,Goheung,South Korea
+2008,Gondelsheim,Germany
+2008,Gopichettipalaiyam,India
+2008,Grafton,United States
+2008,Grenoble,France
+2008,Guadalajara,Mexico
+2008,Guangyuan,China
+2008,Guangzhou,China
+2008,Guilford,United States
+2008,Gulbarga,India
+2008,Gumi,South Korea
+2008,Guntur,India
+2008,Gurgaon,India
+2008,Gwinnett,United States
+2008,Gärtringen,Germany
+2008,Gäufelden,Germany
+2008,HaMerkaz,Israel
+2008,HaZafon,Israel
+2008,Haifa,Israel
+2008,Hamburg,Germany
+2008,Hamilton,United States
+2008,Hampshire,United States
+2008,Handan,China
+2008,Hangzhou,China
+2008,Hanmakonda,India
+2008,Hannover,Germany
+2008,Harderwijk,Netherlands
+2008,Hardin,United States
+2008,Harris,United States
+2008,Hartford,United States
+2008,Hattingen,Germany
+2008,Hays,United States
+2008,Hazaribag,India
+2008,Headingley,Canada
+2008,Heddesheim,Germany
+2008,Hefei,China
+2008,Heidelberg,Germany
+2008,Helong,China
+2008,Helsinki,Finland
+2008,Hennepin,United States
+2008,Hillsborough,United States
+2008,Hockenheim,Germany
+2008,Holving,France
+2008,Hornsby,Australia
+2008,Hortolândia,Brazil
+2008,Hosur,India
+2008,Howard,United States
+2008,Huai'an,China
+2008,Hubli,India
+2008,Hudson,United States
+2008,Huizhou,China
+2008,Hundling,France
+2008,Hunterdon,United States
+2008,Huzhou,China
+2008,Hyderabad,India
+2008,Höpfingen,Germany
+2008,Idstein,Germany
+2008,Ilvesheim,Germany
+2008,Indore,India
+2008,Inoa,Brazil
+2008,Iperó,Brazil
+2008,Ipswich,United Kingdom
+2008,Island,United States
+2008,Istanbul,Turkey
+2008,Itaim Bibi,Brazil
+2008,Ixtlahuaca,Mexico
+2008,Izmir,Turkey
+2008,Jaipur,India
+2008,Jalandhar,India
+2008,Jamshedpur,India
+2008,Jefferson,United States
+2008,Jerusalem,Israel
+2008,Ji An,China
+2008,Jiamusi,China
+2008,Jiangbei,China
+2008,Jiangmen,China
+2008,Jiaxing,China
+2008,Jilin,China
+2008,Jinan,China
+2008,Jingjiang,China
+2008,Jingmen,China
+2008,Jinzhong,China
+2008,Jodhpur,India
+2008,Kakinada,India
+2008,Kalka,India
+2008,Kalyani,India
+2008,Kamakura,Japan
+2008,Kane,United States
+2008,Kangasala,Finland
+2008,Kanpur,India
+2008,Karimganj,India
+2008,Karimnagar,India
+2008,Karlsdorf-Neuthard,Germany
+2008,Karlsruhe,Germany
+2008,Karlstein a. Main,Germany
+2008,Kawasaki,Japan
+2008,Keltern,Germany
+2008,Kent,United States
+2008,Ketsch,Germany
+2008,Khammam,India
+2008,Kharar,India
+2008,Kildare,Ireland
+2008,King,United States
+2008,Kingborough,Australia
+2008,Kings,United States
+2008,Kitchener,Canada
+2008,Kobe,Japan
+2008,Kodungallur,India
+2008,Koganei,Japan
+2008,Koksijde,Belgium
+2008,Kottayam,India
+2008,Kozhikode,India
+2008,Kraichtal,Germany
+2008,Krishnagiri,India
+2008,Kukshi,India
+2008,Kumbakonam,India
+2008,Kunming,China
+2008,Kurnool,India
+2008,KwaDukuza,South Africa
+2008,Lafayette,United States
+2008,Lagoa,Brazil
+2008,Lake,United States
+2008,Landau in der Pfalz,Germany
+2008,Larimer,United States
+2008,Laupheim,Germany
+2008,Le Cannet,France
+2008,Leavenworth,United States
+2008,Lebanon,United States
+2008,Lehigh,United States
+2008,Leichlingen (Rhld.),Germany
+2008,Leimen,Germany
+2008,Leingarten,Germany
+2008,Leioa,Spain
+2008,Lindau (Bodensee),Germany
+2008,Linfen,China
+2008,Linz,Austria
+2008,Litchfield,United States
+2008,Liuzhou,China
+2008,Lohja,Finland
+2008,London,United Kingdom
+2008,Longchuan,China
+2008,Longueil,Canada
+2008,Lorsch,Germany
+2008,Los Alamos,United States
+2008,Los Angeles,United States
+2008,Loudoun,United States
+2008,Lucknow,India
+2008,Ludhiana,India
+2008,Ludwigshafen am Rhein,Germany
+2008,Luzhou,China
+2008,Maassluis,Netherlands
+2008,Machilipatnam,India
+2008,Macomb,United States
+2008,Madison,United States
+2008,Madrid,Spain
+2008,Madurai,India
+2008,Maharashtra,India
+2008,Malappuram,India
+2008,Malavalli,India
+2008,Maldah,India
+2008,Malsch,Germany
+2008,Mambalam Gundy,India
+2008,Manatee,United States
+2008,Mangalore,India
+2008,Manisa Merkezi Merkezi,Turkey
+2008,Mannheim,Germany
+2008,Maricopa,United States
+2008,Marion,United States
+2008,Markham,Canada
+2008,Martigny,Switzerland
+2008,Matriz,Brazil
+2008,Mauer,Germany
+2008,Maxdorf,Germany
+2008,McDonough,United States
+2008,Meckesheim,Germany
+2008,Mecklenburg,United States
+2008,Medchal,India
+2008,Medinipur,India
+2008,Mercer,United States
+2008,Merrimack,United States
+2008,Merzig,Germany
+2008,Mesa,United States
+2008,Mettuppalaiyam,India
+2008,Miami-Dade,United States
+2008,Middlesex,United States
+2008,Midland,United States
+2008,Milton Keynes,United Kingdom
+2008,Milwaukee,United States
+2008,Mississauga,Canada
+2008,Moema,Brazil
+2008,Mogi das Cruzes,Brazil
+2008,Monmouth,United States
+2008,Monroe,United States
+2008,Monterrey,Mexico
+2008,Montgomery,United States
+2008,Montréal,Canada
+2008,Morris,United States
+2008,Morumbi,Brazil
+2008,Multnomah,United States
+2008,Mumbai,India
+2008,Mundargi,India
+2008,Muzaffarnagar,India
+2008,Mylapore Tiruvallikk,India
+2008,Mysore,India
+2008,Mühlhausen,Germany
+2008,Mühlhausen/Thüringen,Germany
+2008,München,Germany
+2008,Nadiad,India
+2008,Nagaon,India
+2008,Nagaur,India
+2008,Nagpur,India
+2008,Namakkal,India
+2008,Nanchang,China
+2008,Nanjing,China
+2008,Nanning,China
+2008,Nantong,China
+2008,Narsampet,India
+2008,Nassau,United States
+2008,Natrona,United States
+2008,Neckargemünd,Germany
+2008,Neckarsteinach,Germany
+2008,Nellore,India
+2008,Neulußheim,Germany
+2008,Neustadt a.d. Waldnaab,Germany
+2008,Neustadt an der Weinstraße,Germany
+2008,New Castle,United States
+2008,New Haven,United States
+2008,New London,United States
+2008,New York,United States
+2008,Newmarket,Canada
+2008,Niagara,United States
+2008,Nice,France
+2008,Niefern-Öschelbronn,Germany
+2008,Ningbo,China
+2008,Ninghe,China
+2008,Nizamabad,India
+2008,Nizhniy Novgorod gorsovet,Russia
+2008,Nkonkobe,South Africa
+2008,Norfolk,United States
+2008,Nuevo Laredo,Mexico
+2008,Nußloch,Germany
+2008,Nye,United States
+2008,Nürnberg,Germany
+2008,Oakland,United States
+2008,Oberhausen-Rheinhausen,Germany
+2008,Ocean,United States
+2008,Oetwil am See,Switzerland
+2008,Olmsted,United States
+2008,Ongole,India
+2008,Onondaga,United States
+2008,Orange,United States
+2008,Osaka,Japan
+2008,Osterburken,Germany
+2008,Ottawa,Canada
+2008,Ottawa,United States
+2008,Oxford,United Kingdom
+2008,Palayankottai,India
+2008,Palghat,India
+2008,Palm Beach,United States
+2008,Palsana,India
+2008,Patan,India
+2008,Patiala,India
+2008,Paud,India
+2008,Paulínia,Brazil
+2008,Pauri,India
+2008,Pedreira,Brazil
+2008,Peoria,United States
+2008,Periyakulam,India
+2008,Pfarrkirchen,Germany
+2008,Pfinztal,Germany
+2008,Philadelphia,United States
+2008,Pierce,United States
+2008,Pima,United States
+2008,Plymouth,United States
+2008,Pollachi,India
+2008,Portage,United States
+2008,Portao,Brazil
+2008,Prince George's,United States
+2008,Prince William,United States
+2008,Providence,United States
+2008,Puducherry,India
+2008,Pune,India
+2008,Putnam,United States
+2008,Qiannan Buyei and Miao,China
+2008,Qingdao,China
+2008,Qingjiang,China
+2008,Qiqihar,China
+2008,Queens,United States
+2008,Quierschied,Germany
+2008,Quilon,India
+2008,Raichur,India
+2008,Raipur,India
+2008,Rajahmundry,India
+2008,Ramachandrapuram,India
+2008,Ramsey,United States
+2008,Ranchi,India
+2008,Ranstadt,Germany
+2008,Rastatt,Germany
+2008,Rauenberg,Germany
+2008,Razole,India
+2008,Reichstett,France
+2008,Reilingen,Germany
+2008,Rice,United States
+2008,Richmond,United States
+2008,Richmond Hill,Canada
+2008,Riverside,United States
+2008,Rockingham,United States
+2008,Rockland,United States
+2008,Rostock,Germany
+2008,Rpa 3,Brazil
+2008,Rülzheim,Germany
+2008,Saarbrücken,Germany
+2008,Sacramento,United States
+2008,Sadabad,India
+2008,Safidon,India
+2008,Sagamihara,Japan
+2008,Saidapet,India
+2008,Saint Clair,United States
+2008,Saint Joseph,United States
+2008,Saint Louis,United States
+2008,Salt Lake,United States
+2008,San Agustín Tlaxiaca,Mexico
+2008,San Bernardino,United States
+2008,San Diego,United States
+2008,San Francisco,United States
+2008,San Mateo,United States
+2008,San Pedro Garza García,Mexico
+2008,Sandhausen,Germany
+2008,Sankt Augustin,Germany
+2008,Sankt Nikola an der Donau,Austria
+2008,Santa Barbara,United States
+2008,Santa Clara,United States
+2008,Santa Cruz,United States
+2008,Santa Fe,United States
+2008,Santana,Brazil
+2008,Santiago,Chile
+2008,Santo Amaro,Brazil
+2008,Santo André,Brazil
+2008,Saratoga,United States
+2008,Sattur,India
+2008,Satyavedu,India
+2008,Sauverny,France
+2008,Schenectady,United States
+2008,Schriesheim,Germany
+2008,Schwetzingen,Germany
+2008,Scott,United States
+2008,Se,Brazil
+2008,Sedgwick,United States
+2008,Seminole,United States
+2008,Seongnam,South Korea
+2008,Seoul,South Korea
+2008,Shanghai,China
+2008,Sharp,United States
+2008,Sheffield,United Kingdom
+2008,Shenyang,China
+2008,Shenyang Shì,China
+2008,Shenzhen,China
+2008,Shijiazhuang,China
+2008,Shrirampur,India
+2008,Sibsagar,India
+2008,Sihui,China
+2008,Sikandarabad,India
+2008,Siliguri,India
+2008,Singrauli,India
+2008,Sinsheim,Germany
+2008,Snohomish,United States
+2008,Sobradinho,Brazil
+2008,Solapur,India
+2008,Sollentuna,Sweden
+2008,Somerset,United States
+2008,Sonoma,United States
+2008,Sorocaba,Brazil
+2008,South Cambridgeshire,United Kingdom
+2008,Southampton,United Kingdom
+2008,Spechbach,Germany
+2008,Speyer,Germany
+2008,St. Ingbert,Germany
+2008,St. Leon-Rot,Germany
+2008,Stockholm,Sweden
+2008,Stutensee,Germany
+2008,Suffolk,United States
+2008,Suihua,China
+2008,Sullivan,United States
+2008,Sultanabad,India
+2008,Sundargarh,India
+2008,Suresnes,France
+2008,Suwon,South Korea
+2008,Suzhou,China
+2008,Sydney,Australia
+2008,São Bernardo do Campo,Brazil
+2008,São Carlos,Brazil
+2008,São Lucas,Brazil
+2008,Tacheng,China
+2008,Tadepallegudem,India
+2008,Taiyuan,China
+2008,Talcahuano,Chile
+2008,Talcher,India
+2008,Tampere,Finland
+2008,Tarrant,United States
+2008,Taufkirchen (Vils),Germany
+2008,Tecate,Mexico
+2008,Tecumseh,Canada
+2008,Tel Aviv,Israel
+2008,Tenali,India
+2008,Test Valley,United Kingdom
+2008,Thane,India
+2008,Tholey,Germany
+2008,Tippecanoe,United States
+2008,Tiruchchirappalli,India
+2008,Tiruppur,India
+2008,Tiruvalla,India
+2008,Tiruvidaimarudur,India
+2008,Tokyo,Japan
+2008,Tompkins,United States
+2008,Tongliang,China
+2008,Toronto,Canada
+2008,Torreón,Mexico
+2008,Travis,United States
+2008,Trichur,India
+2008,Trivandrum,India
+2008,Tsukuba,Japan
+2008,Tumkur,India
+2008,Turaiyur,India
+2008,Tübingen,Germany
+2008,Uberlândia,Brazil
+2008,Ubstadt-Weiher,Germany
+2008,Udaipur,India
+2008,Udumalaippettai,India
+2008,Uhingen,Germany
+2008,Ujjain,India
+2008,Ulm,Germany
+2008,Ulsan,China
+2008,Umeå,Sweden
+2008,Unincorporated Australian Capital Territory,Australia
+2008,Unnao,India
+2008,Unterhaching,Germany
+2008,Vaihingen an der Enz,Germany
+2008,Valbonne,France
+2008,Valinhos,Brazil
+2008,Varanasi,India
+2008,Vayalipad,India
+2008,Vermilion,United States
+2008,Victoria,Canada
+2008,Vidisha,India
+2008,Vijayawada,India
+2008,Vila Mariana,Brazil
+2008,Villebon-sur-Yvette,France
+2008,Villeneuve-Loubet,France
+2008,Vinukonda,India
+2008,Vishakhapatnam,India
+2008,Waghäusel,Germany
+2008,Wake,United States
+2008,Waldorf,Germany
+2008,Waldsee,Germany
+2008,Walldorf,Germany
+2008,Walzbachtal,Germany
+2008,Warren,United States
+2008,Warringah,Australia
+2008,Washington,United States
+2008,Waukesha,United States
+2008,Wayne,United States
+2008,Weihai,China
+2008,Weil im Schönbuch,Germany
+2008,Weimar,Germany
+2008,Weingarten,Germany
+2008,Weinheim,Germany
+2008,West Lothian,United Kingdom
+2008,West Torrens,Australia
+2008,Westchester,United States
+2008,Whittlesea,Australia
+2008,Wien,Austria
+2008,Wiesbaden,Germany
+2008,Wiesloch,Germany
+2008,Will,United States
+2008,Williams,United States
+2008,Williamson,United States
+2008,Winchester,United Kingdom
+2008,Winnipeg,Canada
+2008,Wokingham,United Kingdom
+2008,Worcester,United States
+2008,Wuhan,China
+2008,Wuhu,China
+2008,Wuxi,China
+2008,Würselen,Germany
+2008,Xi'an,China
+2008,Xinghua,China
+2008,Xinhuang Dong Dongzu,China
+2008,Xuchang,China
+2008,Xuzhou,China
+2008,Yamato,Japan
+2008,Yangjiang,China
+2008,Yichang,China
+2008,Yokohama,Japan
+2008,Zapopan,Mexico
+2008,Zengcheng,China
+2008,Zhenjiang,China
+2008,Zhongshan,China
+2008,Zhuhai,China
+2008,Zweibrücken,Germany
+2008,Zürich,Switzerland
+2008,Östringen,Germany
+2008,Überherrn,Germany

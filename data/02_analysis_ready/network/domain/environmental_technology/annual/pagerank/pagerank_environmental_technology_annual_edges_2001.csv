@@ -1,0 +1,98 @@
+year,city_1,country_1,city_2,country_2,weight
+2001,Allegheny,United States,Bangalore,India,3
+2001,Allegheny,United States,Orange,United States,3
+2001,Ambad,India,Mumbai,India,3
+2001,Ankara,Turkey,Mecklenburg,United States,2
+2001,Ankara,Turkey,Merrimack,United States,1
+2001,Ankara,Turkey,Midland,United States,1
+2001,Baden,Switzerland,Mumbai,India,1
+2001,Bangalore,India,Floreffe,Belgium,1
+2001,Bangalore,India,Namur,Belgium,1
+2001,Bangalore,India,Orange,United States,1
+2001,Bangalore,India,Ottignies-Louvain-la-Neuve,Belgium,1
+2001,Bangalore,India,Rockland,United States,1
+2001,Bangalore,India,Westchester,United States,2
+2001,Barueri,Brazil,Santana de Parnaíba,Brazil,1
+2001,Beijing,China,Cixi,China,3
+2001,Beijing,China,Goheung,South Korea,1
+2001,Beijing,China,Seoul,South Korea,1
+2001,Beijing,China,Shanghai,China,3
+2001,Beijing,China,Suwon,South Korea,1
+2001,Bombay,India,Kalyan,India,2
+2001,Bombay,India,Mumbai,India,2
+2001,Brazoria,United States,Hangzhou,China,1
+2001,Campinas,Brazil,Helsingborg,Sweden,1
+2001,Campinas,Brazil,Höganäs,Sweden,1
+2001,Campinas,Brazil,Lejre,Denmark,1
+2001,Centro,Brazil,Joinville,Brazil,1
+2001,Centro,Brazil,Mirim doce,Brazil,4
+2001,Changchun,China,Langweid a. Lech,Germany,1
+2001,Changde,China,Edmonton,Canada,1
+2001,Chester,United States,Delaware,United States,1
+2001,Chester,United States,New Castle,United States,2
+2001,Chester,United States,Shanghai,China,4
+2001,City of Johannesburg,South Africa,Emfuleni,South Africa,2
+2001,City of Johannesburg,South Africa,Metsimaholo,South Africa,2
+2001,Cixi,China,Shanghai,China,1
+2001,Cuernavaca,Mexico,Distrito Federal,Mexico,6
+2001,Delaware,United States,New Castle,United States,2
+2001,Delaware,United States,Shanghai,China,4
+2001,Ekurhuleni,South Africa,Saldanha Bay,South Africa,2
+2001,Emfuleni,South Africa,Metsimaholo,South Africa,2
+2001,Essex,United States,Maricopa,United States,1
+2001,Essex,United States,Nkonkobe,South Africa,1
+2001,Essex,United States,Shanghai,China,1
+2001,Floreffe,Belgium,Namur,Belgium,1
+2001,Floreffe,Belgium,Ottignies-Louvain-la-Neuve,Belgium,1
+2001,Goheung,South Korea,Seoul,South Korea,1
+2001,Goheung,South Korea,Suwon,South Korea,1
+2001,Guadalajara,Mexico,Gwinnett,United States,1
+2001,Guadalajara,Mexico,Saint Louis,United States,1
+2001,Guadalupe,Mexico,Monterrey,Mexico,2
+2001,Guadalupe,Mexico,San Pedro Garza García,Mexico,1
+2001,Gwinnett,United States,Saint Louis,United States,1
+2001,Hamilton,United States,Pima,United States,1
+2001,Hamilton,United States,Santiago,Chile,1
+2001,Haora,India,Tel Aviv,Israel,6
+2001,Harbin,China,Keerbergen,Belgium,2
+2001,Helsingborg,Sweden,Höganäs,Sweden,1
+2001,Helsingborg,Sweden,Lejre,Denmark,1
+2001,Higashimatsuyama,Japan,Kawagoe,Japan,1
+2001,Higashimatsuyama,Japan,Ninghe,China,1
+2001,Hitachi,Japan,Hitachinaka,Japan,2
+2001,Hitachi,Japan,Nasrullahganj,India,1
+2001,Hitachi,Japan,Tsuchiura,Japan,1
+2001,Hitachinaka,Japan,Nasrullahganj,India,2
+2001,Hitachinaka,Japan,Tsuchiura,Japan,2
+2001,Hyderabad,India,Ku-ring-gai,Australia,4
+2001,Hyderabad,India,Sagar,India,4
+2001,Höganäs,Sweden,Lejre,Denmark,1
+2001,Jardim Paulista,Brazil,Nova Almeida,Brazil,2
+2001,Kalyan,India,Mumbai,India,4
+2001,Kawagoe,Japan,Ninghe,China,1
+2001,Ku-ring-gai,Australia,Sagar,India,1
+2001,Maricopa,United States,Shanghai,China,1
+2001,Mecklenburg,United States,Merrimack,United States,2
+2001,Mecklenburg,United States,Midland,United States,2
+2001,Merrimack,United States,Midland,United States,1
+2001,Milwaukee,United States,Ozaukee,United States,2
+2001,Milwaukee,United States,Shanghai,China,2
+2001,Monterrey,Mexico,San Pedro Garza García,Mexico,2
+2001,Namur,Belgium,Ottignies-Louvain-la-Neuve,Belgium,1
+2001,Nasrullahganj,India,Tsuchiura,Japan,1
+2001,Naucalpan de Juárez,Mexico,Nicolás Romero,Mexico,1
+2001,Naucalpan de Juárez,Mexico,Temixco,Mexico,1
+2001,New Castle,United States,Shanghai,China,8
+2001,Nicolás Romero,Mexico,Temixco,Mexico,1
+2001,Niterói,Brazil,Ramos,Brazil,1
+2001,Niterói,Brazil,São Carlos,Brazil,1
+2001,Ozaukee,United States,Shanghai,China,4
+2001,Pima,United States,Santiago,Chile,1
+2001,Pinellas,United States,Santa Clara,United States,1
+2001,Pinellas,United States,Shanghai,China,1
+2001,Porto Alegre,Brazil,Vila Leopoldina,Brazil,3
+2001,Ramos,Brazil,São Carlos,Brazil,1
+2001,Rockland,United States,Westchester,United States,2
+2001,Santa Clara,United States,Shanghai,China,1
+2001,Se,Brazil,Valinhos,Brazil,2
+2001,Seoul,South Korea,Suwon,South Korea,1

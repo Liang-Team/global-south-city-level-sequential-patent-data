@@ -1,0 +1,854 @@
+year,city_1,country_1,city_2,country_2,weight
+2008,Alamance,United States,Bangalore,India,2
+2008,Alamance,United States,Cape May,United States,2
+2008,Alamance,United States,Churchill,United States,1
+2008,Alamance,United States,Cleveland,United States,1
+2008,Alamance,United States,Hyderabad,India,1
+2008,Alamance,United States,Kane,United States,2
+2008,Alamance,United States,Madison,United States,2
+2008,Alamance,United States,New London,United States,2
+2008,Alamance,United States,Nijmegen,Netherlands,1
+2008,Alamance,United States,Orange,United States,1
+2008,Alamance,United States,Saint Charles,United States,1
+2008,Alamance,United States,Saint Louis,United States,11
+2008,Alamance,United States,San Mateo,United States,1
+2008,Alamance,United States,Yolo,United States,3
+2008,Alameda,United States,Bangalore,India,2
+2008,Alameda,United States,Barnstable,United States,1
+2008,Alameda,United States,Beijing,China,2
+2008,Alameda,United States,Contra Costa,United States,1
+2008,Alameda,United States,Pinellas,United States,1
+2008,Alameda,United States,Pune,India,1
+2008,Alameda,United States,Richmond,United States,1
+2008,Alameda,United States,San Mateo,United States,2
+2008,Alameda,United States,Santa Clara,United States,5
+2008,Alameda,United States,Sonoma,United States,1
+2008,Albany,United States,Bangalore,India,4
+2008,Albany,United States,Franklin,United States,1
+2008,Albany,United States,Greenville,United States,2
+2008,Albany,United States,Saratoga,United States,2
+2008,Albany,United States,Schenectady,United States,6
+2008,Ananindeua,Brazil,Aturiai,Brazil,1
+2008,Ananindeua,Brazil,Belém,Brazil,3
+2008,Ananindeua,Brazil,Marituba,Brazil,1
+2008,Anqiu,China,Dongguan,China,1
+2008,Anqiu,China,Shanghai,China,5
+2008,Anqiu,China,Shenzhen,China,2
+2008,Antibes,France,Bangalore,India,4
+2008,Apodaca,Mexico,Xalpan,Mexico,1
+2008,Araxá,Brazil,Belém,Brazil,1
+2008,Araxá,Brazil,Nordeste,Brazil,1
+2008,Araxá,Brazil,Oeste,Brazil,1
+2008,Arbon,Switzerland,Beijing,China,1
+2008,Arnsberg,Germany,Beijing,China,1
+2008,Arnsberg,Germany,Düsseldorf,Germany,1
+2008,Arnsberg,Germany,Hillsborough,United States,1
+2008,Arnsberg,Germany,Strafford,United States,1
+2008,Arnsberg,Germany,Ulster,United States,1
+2008,Aschaffenburg,Germany,Beijing,China,1
+2008,Aschaffenburg,Germany,Bruchköbel,Germany,1
+2008,Aturiai,Brazil,Belém,Brazil,3
+2008,Aturiai,Brazil,Marituba,Brazil,1
+2008,Aurangabad,India,Jalna,India,2
+2008,Baden,Austria,Beijing,China,1
+2008,Baden,Switzerland,Beijing,China,2
+2008,Baden,Switzerland,Ixtlán,Mexico,1
+2008,Baden,Switzerland,Turgi,Switzerland,1
+2008,Baden,Switzerland,Västerås,Sweden,2
+2008,Bangalore,India,Barddhaman,India,11
+2008,Bangalore,India,Berlin,Germany,3
+2008,Bangalore,India,Butler,United States,8
+2008,Bangalore,India,Camden,United States,1
+2008,Bangalore,India,Cape May,United States,20
+2008,Bangalore,India,Champaign,United States,16
+2008,Bangalore,India,Churchill,United States,2
+2008,Bangalore,India,Cleveland,United States,10
+2008,Bangalore,India,Coimbatore,India,4
+2008,Bangalore,India,Cuyahoga,United States,2
+2008,Bangalore,India,Dallas,United States,8
+2008,Bangalore,India,Delaware,United States,1
+2008,Bangalore,India,Delhi,India,2
+2008,Bangalore,India,Dindigul,India,1
+2008,Bangalore,India,Egmore Nungabakkam,India,1
+2008,Bangalore,India,Erie,United States,2
+2008,Bangalore,India,Fort Tondiarpet,India,2
+2008,Bangalore,India,Franklin,United States,1
+2008,Bangalore,India,Greenville,United States,2
+2008,Bangalore,India,Heidelberg,Germany,2
+2008,Bangalore,India,Hillsborough,United States,8
+2008,Bangalore,India,Hyderabad,India,2
+2008,Bangalore,India,Kane,United States,12
+2008,Bangalore,India,Kiel,Germany,1
+2008,Bangalore,India,Lherm,France,1
+2008,Bangalore,India,Livingston,United States,4
+2008,Bangalore,India,Los Angeles,United States,11
+2008,Bangalore,India,Lucknow,India,1
+2008,Bangalore,India,Madison,United States,4
+2008,Bangalore,India,Mangalore,India,1
+2008,Bangalore,India,Mercer,United States,1
+2008,Bangalore,India,Middlesex,United States,15
+2008,Bangalore,India,Monmouth,United States,1
+2008,Bangalore,India,Montgomery,United States,8
+2008,Bangalore,India,Morris,United States,2
+2008,Bangalore,India,Namur,Belgium,1
+2008,Bangalore,India,New London,United States,12
+2008,Bangalore,India,Nijmegen,Netherlands,2
+2008,Bangalore,India,Oakland,United States,4
+2008,Bangalore,India,Orange,United States,12
+2008,Bangalore,India,Passaic,United States,8
+2008,Bangalore,India,Rice,United States,8
+2008,Bangalore,India,Rotterdam,Netherlands,11
+2008,Bangalore,India,Sacramento,United States,24
+2008,Bangalore,India,Saint Charles,United States,10
+2008,Bangalore,India,Saint Louis,United States,158
+2008,Bangalore,India,San Diego,United States,3
+2008,Bangalore,India,San Mateo,United States,2
+2008,Bangalore,India,Santa Clara,United States,5
+2008,Bangalore,India,Saratoga,United States,3
+2008,Bangalore,India,Schenectady,United States,13
+2008,Bangalore,India,Speyer,Germany,2
+2008,Bangalore,India,St. Ingbert,Germany,2
+2008,Bangalore,India,Toulouse,France,1
+2008,Bangalore,India,Walldorf,Germany,2
+2008,Bangalore,India,Washington,United States,16
+2008,Bangalore,India,Washtenaw,United States,2
+2008,Bangalore,India,Weinheim,Germany,2
+2008,Bangalore,India,Yolo,United States,70
+2008,Bangalore,India,Yuba,United States,8
+2008,Bangalore,India,Zweibrücken,Germany,2
+2008,Baotou,China,Beijing,China,1
+2008,Barao de Geraldo,Brazil,Campinas,Brazil,5
+2008,Barao de Geraldo,Brazil,Cosmópolis,Brazil,1
+2008,Barao de Geraldo,Brazil,São Lucas,Brazil,1
+2008,Barao de Geraldo,Brazil,Valinhos,Brazil,1
+2008,Barddhaman,India,Rotterdam,Netherlands,4
+2008,Bareilly,India,Faridabad,India,1
+2008,Bareilly,India,Los Angeles,United States,1
+2008,Bareilly,India,Ventura,United States,4
+2008,Barnstable,United States,Beijing,China,1
+2008,Barnstable,United States,San Mateo,United States,1
+2008,Barnstable,United States,Santa Clara,United States,3
+2008,Barra da Tijuca,Brazil,Botafogo,Brazil,1
+2008,Barra da Tijuca,Brazil,Ilha do Governador,Brazil,1
+2008,Barra da Tijuca,Brazil,Tijuca,Brazil,1
+2008,Beijing,China,Bonn,Germany,1
+2008,Beijing,China,Braga (São Vítor),Portugal,1
+2008,Beijing,China,Bragança (Sé),Portugal,2
+2008,Beijing,China,Bruchköbel,Germany,1
+2008,Beijing,China,Bucks,United States,1
+2008,Beijing,China,Busan,South Korea,1
+2008,Beijing,China,Changzhou,China,3
+2008,Beijing,China,Cheongwon,South Korea,1
+2008,Beijing,China,Chuzhou,China,6
+2008,Beijing,China,Clackamas,United States,1
+2008,Beijing,China,Columbia,United States,2
+2008,Beijing,China,Columbiana,United States,1
+2008,Beijing,China,Contra Costa,United States,1
+2008,Beijing,China,Dakota,United States,1
+2008,Beijing,China,Dalian,China,2
+2008,Beijing,China,Dallas,United States,1
+2008,Beijing,China,DeKalb,United States,1
+2008,Beijing,China,Dehra Dun,India,1
+2008,Beijing,China,Diekholzen,Germany,1
+2008,Beijing,China,Dormagen,Germany,1
+2008,Beijing,China,Dortmund,Germany,1
+2008,Beijing,China,Düsseldorf,Germany,1
+2008,Beijing,China,Erlangen,Germany,1
+2008,Beijing,China,Espoo,Finland,1
+2008,Beijing,China,Fairfax,United States,1
+2008,Beijing,China,Feldkirchen-Westerham,Germany,1
+2008,Beijing,China,Foshan,China,7
+2008,Beijing,China,Fürstenfeldbruck,Germany,1
+2008,Beijing,China,Gailingen am Hochrhein,Germany,1
+2008,Beijing,China,Gaoyou,China,1
+2008,Beijing,China,Hanau,Germany,1
+2008,Beijing,China,Herzogenaurach,Germany,1
+2008,Beijing,China,Heze,China,1
+2008,Beijing,China,Hillsborough,United States,1
+2008,Beijing,China,Horgenzell,Germany,1
+2008,Beijing,China,Istanbul,Turkey,2
+2008,Beijing,China,Jinan,China,1
+2008,Beijing,China,Karlstein a. Main,Germany,2
+2008,Beijing,China,King,United States,1
+2008,Beijing,China,Kunshan,China,3
+2008,Beijing,China,Köln,Germany,2
+2008,Beijing,China,Laufen-Uhwiesen,Switzerland,1
+2008,Beijing,China,Linz,Austria,7
+2008,Beijing,China,Maricopa,United States,1
+2008,Beijing,China,Multnomah,United States,1
+2008,Beijing,China,Nanjing,China,2
+2008,Beijing,China,Nidderau,Germany,1
+2008,Beijing,China,Nürnberg,Germany,1
+2008,Beijing,China,Obertraubling,Germany,2
+2008,Beijing,China,Pinellas,United States,1
+2008,Beijing,China,Richland,United States,1
+2008,Beijing,China,Richmond,United States,1
+2008,Beijing,China,Rimbach,Germany,2
+2008,Beijing,China,San Mateo,United States,2
+2008,Beijing,China,Santa Clara,United States,9
+2008,Beijing,China,Santiago,Chile,1
+2008,Beijing,China,Seoul,South Korea,1
+2008,Beijing,China,Shanghai,China,10
+2008,Beijing,China,Shenzhen,China,15
+2008,Beijing,China,Sindelfingen,Germany,1
+2008,Beijing,China,Sinzing,Germany,4
+2008,Beijing,China,Sollentuna,Sweden,1
+2008,Beijing,China,Solna,Sweden,1
+2008,Beijing,China,Sonoma,United States,1
+2008,Beijing,China,Spelthorne,United Kingdom,2
+2008,Beijing,China,Stockholm,Sweden,2
+2008,Beijing,China,Strafford,United States,1
+2008,Beijing,China,Stuttgart,Germany,2
+2008,Beijing,China,Suwon,South Korea,4
+2008,Beijing,China,Takasago,Japan,4
+2008,Beijing,China,Taufkirchen,Germany,1
+2008,Beijing,China,Tianjin,China,4
+2008,Beijing,China,Tokyo,Japan,16
+2008,Beijing,China,Ulster,United States,1
+2008,Beijing,China,Vaihingen an der Enz,Germany,1
+2008,Beijing,China,Winterthur,Switzerland,1
+2008,Beijing,China,Wuhan,China,1
+2008,Beijing,China,Yongin,South Korea,1
+2008,Beijing,China,Zaragoza,Spain,1
+2008,Beijing,China,Zhengzhou,China,4
+2008,Belém,Brazil,Marituba,Brazil,3
+2008,Belém,Brazil,Nordeste,Brazil,1
+2008,Belém,Brazil,Oeste,Brazil,1
+2008,Bergen,United States,Kings,United States,1
+2008,Bergen,United States,Rpa 3,Brazil,1
+2008,Berlin,Germany,Delhi,India,1
+2008,Berlin,Germany,Heidelberg,Germany,1
+2008,Berlin,Germany,Kiel,Germany,1
+2008,Berlin,Germany,Speyer,Germany,1
+2008,Berlin,Germany,St. Ingbert,Germany,1
+2008,Berlin,Germany,Walldorf,Germany,1
+2008,Berlin,Germany,Weinheim,Germany,1
+2008,Berlin,Germany,Zweibrücken,Germany,1
+2008,Bhubaneshwar,India,Delhi,India,4
+2008,Bonn,Germany,Shanghai,China,1
+2008,Bonn,Germany,Sindelfingen,Germany,1
+2008,Botafogo,Brazil,Ilha do Governador,Brazil,2
+2008,Botafogo,Brazil,Jagarepagua,Brazil,1
+2008,Botafogo,Brazil,Tijuca,Brazil,1
+2008,Braga (São Vítor),Portugal,Bragança (Sé),Portugal,1
+2008,Braga (São Vítor),Portugal,Karlstein a. Main,Germany,1
+2008,Bragança (Sé),Portugal,Karlstein a. Main,Germany,2
+2008,Broward,United States,Middlesex,United States,1
+2008,Broward,United States,Vinukonda,India,1
+2008,Bucks,United States,Shanghai,China,3
+2008,Budapesti,Hungary,Nagykanizsai/Zalakaros,Hungary,1
+2008,Budapesti,Hungary,Shanghai,China,1
+2008,Budapesti,Hungary,Szentes,Hungary,1
+2008,Budapesti,Hungary,Téti,Hungary,1
+2008,Budapesti,Hungary,Törökszentmiklós,Hungary,1
+2008,Budapesti,Hungary,Veresegyház,Hungary,1
+2008,Burnaby,Canada,Orange,United States,3
+2008,Burnaby,Canada,Pune,India,1
+2008,Busan,South Korea,Cheongwon,South Korea,1
+2008,Bussigny-près-Lausanne,Switzerland,Changchun,China,4
+2008,Bussigny-près-Lausanne,Switzerland,Saint-Sulpice,Switzerland,1
+2008,Butler,United States,Cape May,United States,2
+2008,Butler,United States,Champaign,United States,2
+2008,Butler,United States,Cleveland,United States,1
+2008,Butler,United States,Dallas,United States,1
+2008,Butler,United States,Hillsborough,United States,1
+2008,Butler,United States,Kane,United States,1
+2008,Butler,United States,Los Angeles,United States,1
+2008,Butler,United States,Montgomery,United States,1
+2008,Butler,United States,New London,United States,1
+2008,Butler,United States,Passaic,United States,1
+2008,Butler,United States,Rice,United States,1
+2008,Butler,United States,Sacramento,United States,3
+2008,Butler,United States,Saint Charles,United States,1
+2008,Butler,United States,Saint Louis,United States,17
+2008,Butler,United States,Washington,United States,2
+2008,Butler,United States,Yolo,United States,8
+2008,Butler,United States,Yuba,United States,1
+2008,Cadereyta Jiménez,Mexico,Monterrey,Mexico,1
+2008,Cadereyta Jiménez,Mexico,Tavagnacco,Italy,1
+2008,Cambridge,Canada,"Cochrane, Unorganized, North Part",Canada,1
+2008,Cambridge,Canada,Shenzhen,China,1
+2008,Cambridge,Canada,Toronto,Canada,1
+2008,Camden,United States,Delaware,United States,1
+2008,Camden,United States,Mercer,United States,1
+2008,Camden,United States,Monmouth,United States,1
+2008,Campinas,Brazil,Niterói,Brazil,1
+2008,Campinas,Brazil,Piracicaba,Brazil,2
+2008,Campinas,Brazil,São Lucas,Brazil,1
+2008,Campinas,Brazil,Valinhos,Brazil,3
+2008,Cape May,United States,Champaign,United States,4
+2008,Cape May,United States,Churchill,United States,2
+2008,Cape May,United States,Cleveland,United States,4
+2008,Cape May,United States,Dallas,United States,2
+2008,Cape May,United States,Hillsborough,United States,2
+2008,Cape May,United States,Hyderabad,India,2
+2008,Cape May,United States,Kane,United States,6
+2008,Cape May,United States,Los Angeles,United States,2
+2008,Cape May,United States,Madison,United States,4
+2008,Cape May,United States,Montgomery,United States,2
+2008,Cape May,United States,New London,United States,6
+2008,Cape May,United States,Nijmegen,Netherlands,2
+2008,Cape May,United States,Orange,United States,2
+2008,Cape May,United States,Passaic,United States,2
+2008,Cape May,United States,Rice,United States,2
+2008,Cape May,United States,Sacramento,United States,6
+2008,Cape May,United States,Saint Charles,United States,4
+2008,Cape May,United States,Saint Louis,United States,56
+2008,Cape May,United States,San Mateo,United States,2
+2008,Cape May,United States,Washington,United States,4
+2008,Cape May,United States,Yolo,United States,22
+2008,Cape May,United States,Yuba,United States,2
+2008,Centro-Sul,Brazil,Ceyrat,France,1
+2008,Centro-Sul,Brazil,Nordeste,Brazil,1
+2008,Centro-Sul,Brazil,Noroeste,Brazil,1
+2008,Centro-Sul,Brazil,Pampulha,Brazil,1
+2008,Centro-Sul,Brazil,Ra 03,Brazil,1
+2008,Centro-Sul,Brazil,Vespasiano,Brazil,1
+2008,Centro-Sul,Brazil,Vila Mariana,Brazil,1
+2008,Centro-Sul,Brazil,Voulaines-les-Templiers,France,1
+2008,Ceyrat,France,Noroeste,Brazil,1
+2008,Ceyrat,France,Ra 03,Brazil,1
+2008,Ceyrat,France,Voulaines-les-Templiers,France,1
+2008,Champaign,United States,Cleveland,United States,2
+2008,Champaign,United States,Dallas,United States,2
+2008,Champaign,United States,Hillsborough,United States,2
+2008,Champaign,United States,Kane,United States,2
+2008,Champaign,United States,Los Angeles,United States,2
+2008,Champaign,United States,Montgomery,United States,2
+2008,Champaign,United States,New London,United States,2
+2008,Champaign,United States,Passaic,United States,2
+2008,Champaign,United States,Rice,United States,2
+2008,Champaign,United States,Sacramento,United States,6
+2008,Champaign,United States,Saint Charles,United States,2
+2008,Champaign,United States,Saint Louis,United States,34
+2008,Champaign,United States,Washington,United States,4
+2008,Champaign,United States,Yolo,United States,16
+2008,Champaign,United States,Yuba,United States,2
+2008,Changchun,China,Huzhou,China,3
+2008,Changchun,China,Saint-Sulpice,Switzerland,8
+2008,Chengdu,China,Hangzhou,China,5
+2008,Chengdu,China,Tianjin,China,3
+2008,Churchill,United States,Cleveland,United States,1
+2008,Churchill,United States,Hyderabad,India,1
+2008,Churchill,United States,Kane,United States,2
+2008,Churchill,United States,Madison,United States,2
+2008,Churchill,United States,New London,United States,2
+2008,Churchill,United States,Nijmegen,Netherlands,1
+2008,Churchill,United States,Orange,United States,1
+2008,Churchill,United States,Saint Charles,United States,1
+2008,Churchill,United States,Saint Louis,United States,11
+2008,Churchill,United States,San Mateo,United States,1
+2008,Churchill,United States,Yolo,United States,3
+2008,Chuzhou,China,Nanjing,China,2
+2008,Chuzhou,China,Shanghai,China,2
+2008,Chuzhou,China,Wuhan,China,1
+2008,City of Cape Town,South Africa,Middlesex,United States,1
+2008,City of Johannesburg,South Africa,City of Tshwane,South Africa,2
+2008,City of Johannesburg,South Africa,Montgomery,United States,1
+2008,City of Johannesburg,South Africa,Nelson Mandela Bay,South Africa,2
+2008,Clackamas,United States,Columbiana,United States,1
+2008,Clackamas,United States,Maricopa,United States,1
+2008,Cleveland,United States,Dallas,United States,1
+2008,Cleveland,United States,Hillsborough,United States,1
+2008,Cleveland,United States,Hyderabad,India,1
+2008,Cleveland,United States,Kane,United States,3
+2008,Cleveland,United States,Los Angeles,United States,1
+2008,Cleveland,United States,Madison,United States,2
+2008,Cleveland,United States,Montgomery,United States,1
+2008,Cleveland,United States,New London,United States,3
+2008,Cleveland,United States,Nijmegen,Netherlands,1
+2008,Cleveland,United States,Orange,United States,1
+2008,Cleveland,United States,Passaic,United States,1
+2008,Cleveland,United States,Rice,United States,1
+2008,Cleveland,United States,Sacramento,United States,3
+2008,Cleveland,United States,Saint Charles,United States,2
+2008,Cleveland,United States,Saint Louis,United States,28
+2008,Cleveland,United States,San Mateo,United States,1
+2008,Cleveland,United States,Washington,United States,2
+2008,Cleveland,United States,Yolo,United States,11
+2008,Cleveland,United States,Yuba,United States,1
+2008,Coacalco de Berriozábal,Mexico,Distrito Federal,Mexico,2
+2008,Coacalco de Berriozábal,Mexico,Monterrey,Mexico,2
+2008,Coacalco de Berriozábal,Mexico,Tepotzotlán,Mexico,1
+2008,"Cochrane, Unorganized, North Part",Canada,Shenzhen,China,1
+2008,"Cochrane, Unorganized, North Part",Canada,Toronto,Canada,1
+2008,Coelho da Rocha,Brazil,Niterói,Brazil,1
+2008,Collin,United States,Shanghai,China,2
+2008,Columbiana,United States,Maricopa,United States,1
+2008,Contra Costa,United States,Los Angeles,United States,1
+2008,Contra Costa,United States,Pinellas,United States,1
+2008,Contra Costa,United States,Pune,India,1
+2008,Contra Costa,United States,Richmond,United States,1
+2008,Contra Costa,United States,San Mateo,United States,1
+2008,Contra Costa,United States,Santa Clara,United States,4
+2008,Contra Costa,United States,Sonoma,United States,1
+2008,Cuautlancingo,Mexico,Freising,Germany,1
+2008,Cuautlancingo,Mexico,Ocoyucan,Mexico,1
+2008,Cuautlancingo,Mexico,Tiefenbach,Germany,1
+2008,Cuyahoga,United States,Schenectady,United States,2
+2008,Cuyahoga,United States,Shanghai,China,3
+2008,Dadri,India,Delhi,India,1
+2008,Dadri,India,Faridabad,India,6
+2008,Dakota,United States,DeKalb,United States,1
+2008,Dakota,United States,Diekholzen,Germany,1
+2008,Dakota,United States,Richland,United States,1
+2008,Dalian,China,Foshan,China,1
+2008,Dalian,China,Shenzhen,China,6
+2008,Dalian,China,Spelthorne,United Kingdom,1
+2008,Dallas,United States,Hillsborough,United States,1
+2008,Dallas,United States,Kane,United States,1
+2008,Dallas,United States,Los Angeles,United States,1
+2008,Dallas,United States,Montgomery,United States,1
+2008,Dallas,United States,New London,United States,1
+2008,Dallas,United States,Passaic,United States,1
+2008,Dallas,United States,Rice,United States,1
+2008,Dallas,United States,Sacramento,United States,3
+2008,Dallas,United States,Saint Charles,United States,1
+2008,Dallas,United States,Saint Louis,United States,17
+2008,Dallas,United States,Washington,United States,2
+2008,Dallas,United States,Yolo,United States,8
+2008,Dallas,United States,Yuba,United States,1
+2008,Davidson,United States,Franklin,United States,1
+2008,Davidson,United States,Hyderabad,India,1
+2008,DeKalb,United States,Diekholzen,Germany,1
+2008,DeKalb,United States,Richland,United States,1
+2008,Dehra Dun,India,Dortmund,Germany,1
+2008,Dehra Dun,India,Feldkirchen-Westerham,Germany,1
+2008,Dehra Dun,India,Horgenzell,Germany,1
+2008,Dehra Dun,India,Taufkirchen,Germany,1
+2008,Delaware,United States,Mercer,United States,1
+2008,Delaware,United States,Monmouth,United States,1
+2008,Delhi,India,Gurgaon,India,3
+2008,Delhi,India,Heidelberg,Germany,1
+2008,Delhi,India,Nandura,India,4
+2008,Delhi,India,Speyer,Germany,1
+2008,Delhi,India,St. Ingbert,Germany,1
+2008,Delhi,India,Walldorf,Germany,1
+2008,Delhi,India,Weinheim,Germany,1
+2008,Delhi,India,Westchester,United States,3
+2008,Delhi,India,Zweibrücken,Germany,1
+2008,Diekholzen,Germany,Richland,United States,1
+2008,Dindigul,India,Schenectady,United States,1
+2008,Distrito Federal,Mexico,Gwinnett,United States,1
+2008,Distrito Federal,Mexico,Hamilton,United States,1
+2008,Distrito Federal,Mexico,Mercer,United States,1
+2008,Distrito Federal,Mexico,Middlesex,United States,1
+2008,Distrito Federal,Mexico,Monterrey,Mexico,6
+2008,Distrito Federal,Mexico,Tepotzotlán,Mexico,2
+2008,Dom Bosco,Brazil,Lorena,Brazil,4
+2008,Dongguan,China,Shanghai,China,5
+2008,Dongguan,China,Shenzhen,China,2
+2008,Dongyang,China,New Haven,United States,6
+2008,Dormagen,Germany,Köln,Germany,4
+2008,Dormagen,Germany,Leverkusen,Germany,1
+2008,Dormagen,Germany,Shanghai,China,3
+2008,Dormagen,Germany,Shenzhen,China,1
+2008,Dortmund,Germany,Feldkirchen-Westerham,Germany,1
+2008,Dortmund,Germany,Horgenzell,Germany,1
+2008,Dortmund,Germany,Taufkirchen,Germany,1
+2008,Dublin,Ireland,Fairfax City,United States,2
+2008,Dublin,Ireland,Kildare,Ireland,2
+2008,Dublin,Ireland,London,United Kingdom,2
+2008,Dublin,Ireland,Maricopa,United States,2
+2008,Dublin,Ireland,Marion,United States,4
+2008,Dublin,Ireland,Shanghai,China,2
+2008,Dublin,Ireland,Travis,United States,2
+2008,Dublin,Ireland,Unincorporated Australian Capital Territory,Australia,2
+2008,Dupage,United States,Huangshi,China,1
+2008,Dupage,United States,Suzhou,China,1
+2008,Dupage,United States,Xinghua,China,1
+2008,Düsseldorf,Germany,Hillsborough,United States,1
+2008,Düsseldorf,Germany,Strafford,United States,1
+2008,Düsseldorf,Germany,Ulster,United States,1
+2008,Eindhoven,Netherlands,Shanghai,China,1
+2008,Erlangen,Germany,Santiago,Chile,1
+2008,Erlangen,Germany,Stuttgart,Germany,1
+2008,Espoo,Finland,Kauniainen,Finland,1
+2008,Espoo,Finland,Rinconada,Chile,1
+2008,Espoo,Finland,Sollentuna,Sweden,1
+2008,Espoo,Finland,Solna,Sweden,1
+2008,Fairfax City,United States,Kildare,Ireland,1
+2008,Fairfax City,United States,London,United Kingdom,1
+2008,Fairfax City,United States,Maricopa,United States,1
+2008,Fairfax City,United States,Marion,United States,2
+2008,Fairfax City,United States,Shanghai,China,1
+2008,Fairfax City,United States,Travis,United States,1
+2008,Fairfax City,United States,Unincorporated Australian Capital Territory,Australia,1
+2008,Faridabad,India,Los Angeles,United States,1
+2008,Faridabad,India,Ventura,United States,4
+2008,Feldkirchen-Westerham,Germany,Horgenzell,Germany,1
+2008,Feldkirchen-Westerham,Germany,Taufkirchen,Germany,1
+2008,Fort Tondiarpet,India,Greenville,United States,2
+2008,Fort Tondiarpet,India,Mangalore,India,1
+2008,Fort Tondiarpet,India,Puducherry,India,3
+2008,Fort Tondiarpet,India,Rewa,India,4
+2008,Fort Tondiarpet,India,Santa Clara,United States,2
+2008,Fort Tondiarpet,India,Trichur,India,6
+2008,Foshan,China,Gaoyou,China,1
+2008,Foshan,China,Jinan,China,2
+2008,Foshan,China,Shanghai,China,1
+2008,Foshan,China,Shenzhen,China,6
+2008,Franklin,United States,Greenville,United States,2
+2008,Franklin,United States,Hyderabad,India,1
+2008,Franklin,United States,Saratoga,United States,1
+2008,Franklin,United States,Schenectady,United States,1
+2008,Freising,Germany,Ocoyucan,Mexico,1
+2008,Freising,Germany,Tiefenbach,Germany,1
+2008,Fürstenfeldbruck,Germany,Herzogenaurach,Germany,1
+2008,Fürstenfeldbruck,Germany,Linz,Austria,1
+2008,Gailingen am Hochrhein,Germany,Winterthur,Switzerland,1
+2008,Gaoyou,China,Shenzhen,China,1
+2008,Gongju,South Korea,Seongnam,South Korea,1
+2008,Gongju,South Korea,Ulsan,China,1
+2008,Greenville,United States,Nordhorn,Germany,2
+2008,Greenville,United States,Rewa,India,1
+2008,Greenville,United States,Saratoga,United States,2
+2008,Greenville,United States,Schenectady,United States,2
+2008,Greenville,United States,Shanghai,China,1
+2008,Greenville,United States,Tiruchchirappalli,India,2
+2008,Greenville,United States,Trichur,India,1
+2008,Guangzhou,China,Ningbo,China,1
+2008,Guangzhou,China,Shanghai,China,1
+2008,Guangzhou,China,Wuhan,China,9
+2008,Gurgaon,India,Westchester,United States,1
+2008,Gwinnett,United States,Mercer,United States,1
+2008,Göteborg,Sweden,Shanghai,China,2
+2008,Hakuba,Japan,Pune,India,1
+2008,Hakuba,Japan,Washtenaw,United States,1
+2008,Hamilton,United States,Middlesex,United States,1
+2008,Hanau,Germany,Nidderau,Germany,1
+2008,Hangzhou,China,Payne,United States,2
+2008,Hangzhou,China,Santa Clara,United States,4
+2008,Hartford,United States,Hyderabad,India,2
+2008,Heidelberg,Germany,Speyer,Germany,1
+2008,Heidelberg,Germany,St. Ingbert,Germany,1
+2008,Heidelberg,Germany,Walldorf,Germany,1
+2008,Heidelberg,Germany,Weinheim,Germany,1
+2008,Heidelberg,Germany,Zweibrücken,Germany,1
+2008,Herzogenaurach,Germany,Linz,Austria,1
+2008,Hillsborough,United States,Kane,United States,1
+2008,Hillsborough,United States,Los Angeles,United States,1
+2008,Hillsborough,United States,Montgomery,United States,1
+2008,Hillsborough,United States,Nagpur,India,1
+2008,Hillsborough,United States,New London,United States,1
+2008,Hillsborough,United States,Passaic,United States,1
+2008,Hillsborough,United States,Pune,India,1
+2008,Hillsborough,United States,Rice,United States,1
+2008,Hillsborough,United States,Sacramento,United States,3
+2008,Hillsborough,United States,Saint Charles,United States,1
+2008,Hillsborough,United States,Saint Louis,United States,17
+2008,Hillsborough,United States,Strafford,United States,1
+2008,Hillsborough,United States,Ulster,United States,1
+2008,Hillsborough,United States,Washington,United States,2
+2008,Hillsborough,United States,Yolo,United States,8
+2008,Hillsborough,United States,Yuba,United States,1
+2008,Horgenzell,Germany,Taufkirchen,Germany,1
+2008,Huaibei,China,San Diego,United States,4
+2008,Huangshi,China,Suzhou,China,1
+2008,Huangshi,China,Xinghua,China,1
+2008,Hyderabad,India,Kane,United States,2
+2008,Hyderabad,India,Madison,United States,2
+2008,Hyderabad,India,New London,United States,2
+2008,Hyderabad,India,Nijmegen,Netherlands,1
+2008,Hyderabad,India,Orange,United States,1
+2008,Hyderabad,India,Saint Charles,United States,1
+2008,Hyderabad,India,Saint Louis,United States,11
+2008,Hyderabad,India,San Mateo,United States,1
+2008,Hyderabad,India,Suffolk,United States,1
+2008,Hyderabad,India,Yolo,United States,3
+2008,Ilha do Governador,Brazil,Jagarepagua,Brazil,2
+2008,Ilha do Governador,Brazil,Niterói,Brazil,1
+2008,Ilha do Governador,Brazil,Penha,Brazil,2
+2008,Ilha do Governador,Brazil,Ramos,Brazil,2
+2008,Ilha do Governador,Brazil,Tijuca,Brazil,1
+2008,Iraja,Brazil,Niterói,Brazil,2
+2008,Iraja,Brazil,Tijuca,Brazil,1
+2008,Ixtlán,Mexico,Turgi,Switzerland,1
+2008,Ixtlán,Mexico,Västerås,Sweden,2
+2008,Izumisano,Japan,Shanghai,China,4
+2008,Jagarepagua,Brazil,Niterói,Brazil,1
+2008,James City,United States,Shenzhen,China,3
+2008,Jinan,China,Shenzhen,China,2
+2008,Kane,United States,Los Angeles,United States,1
+2008,Kane,United States,Madison,United States,4
+2008,Kane,United States,Montgomery,United States,1
+2008,Kane,United States,New London,United States,5
+2008,Kane,United States,Nijmegen,Netherlands,2
+2008,Kane,United States,Orange,United States,2
+2008,Kane,United States,Passaic,United States,1
+2008,Kane,United States,Rice,United States,1
+2008,Kane,United States,Sacramento,United States,3
+2008,Kane,United States,Saint Charles,United States,3
+2008,Kane,United States,Saint Louis,United States,39
+2008,Kane,United States,San Mateo,United States,2
+2008,Kane,United States,Washington,United States,2
+2008,Kane,United States,Yolo,United States,14
+2008,Kane,United States,Yuba,United States,1
+2008,Kauniainen,Finland,Rinconada,Chile,1
+2008,Kildare,Ireland,London,United Kingdom,1
+2008,Kildare,Ireland,Maricopa,United States,1
+2008,Kildare,Ireland,Marion,United States,2
+2008,Kildare,Ireland,Shanghai,China,1
+2008,Kildare,Ireland,Travis,United States,1
+2008,Kildare,Ireland,Unincorporated Australian Capital Territory,Australia,1
+2008,King,United States,Linz,Austria,1
+2008,King,United States,Obertraubling,Germany,1
+2008,King,United States,Sinzing,Germany,1
+2008,Kings,United States,New York,United States,2
+2008,Kings,United States,Rpa 3,Brazil,1
+2008,Kings,United States,Santiago,Chile,1
+2008,Kunming,China,New York,United States,4
+2008,Kunming,China,Santa Clara,United States,6
+2008,Köln,Germany,Shanghai,China,2
+2008,Lagoa,Brazil,Quinta,Brazil,1
+2008,Lagoa,Brazil,Rio Grande,Brazil,2
+2008,Lanzhou,China,Suzhou,China,2
+2008,Leverkusen,Germany,Shanghai,China,2
+2008,Leverkusen,Germany,Shenzhen,China,1
+2008,Lherm,France,Toulouse,France,1
+2008,Linz,Austria,Obertraubling,Germany,2
+2008,Linz,Austria,Rimbach,Germany,2
+2008,Linz,Austria,Sinzing,Germany,4
+2008,Livingston,United States,Oakland,United States,1
+2008,Livingston,United States,Shanghai,China,1
+2008,Livingston,United States,Waukesha,United States,1
+2008,London,United Kingdom,Maricopa,United States,1
+2008,London,United Kingdom,Marion,United States,2
+2008,London,United Kingdom,Shanghai,China,1
+2008,London,United Kingdom,Travis,United States,1
+2008,London,United Kingdom,Unincorporated Australian Capital Territory,Australia,1
+2008,Longfang,China,Philadelphia,United States,2
+2008,Los Angeles,United States,Montgomery,United States,1
+2008,Los Angeles,United States,New London,United States,1
+2008,Los Angeles,United States,Orange,United States,9
+2008,Los Angeles,United States,Passaic,United States,1
+2008,Los Angeles,United States,Pune,India,1
+2008,Los Angeles,United States,Rice,United States,1
+2008,Los Angeles,United States,Sacramento,United States,3
+2008,Los Angeles,United States,Saint Charles,United States,1
+2008,Los Angeles,United States,Saint Louis,United States,17
+2008,Los Angeles,United States,San Diego,United States,3
+2008,Los Angeles,United States,Santa Clara,United States,4
+2008,Los Angeles,United States,Shanghai,China,2
+2008,Los Angeles,United States,Ventura,United States,4
+2008,Los Angeles,United States,Washington,United States,2
+2008,Los Angeles,United States,Yolo,United States,8
+2008,Los Angeles,United States,Yuba,United States,1
+2008,Macomb,United States,McDonough,United States,1
+2008,Macomb,United States,Nkonkobe,South Africa,1
+2008,Macomb,United States,Oakland,United States,2
+2008,Macomb,United States,Thane,India,1
+2008,Macomb,United States,Wayne,United States,1
+2008,Madison,United States,New London,United States,4
+2008,Madison,United States,Nijmegen,Netherlands,2
+2008,Madison,United States,Orange,United States,2
+2008,Madison,United States,Saint Charles,United States,2
+2008,Madison,United States,Saint Louis,United States,22
+2008,Madison,United States,San Mateo,United States,2
+2008,Madison,United States,Yolo,United States,6
+2008,Makana,South Africa,Multnomah,United States,2
+2008,Mambalam Gundy,India,Vejle,Denmark,1
+2008,Maricopa,United States,Marion,United States,2
+2008,Maricopa,United States,Shanghai,China,1
+2008,Maricopa,United States,Travis,United States,1
+2008,Maricopa,United States,Unincorporated Australian Capital Territory,Australia,1
+2008,Marion,United States,Shanghai,China,2
+2008,Marion,United States,Travis,United States,2
+2008,Marion,United States,Unincorporated Australian Capital Territory,Australia,2
+2008,McDonough,United States,Nkonkobe,South Africa,1
+2008,McDonough,United States,Oakland,United States,1
+2008,McDonough,United States,Wayne,United States,1
+2008,Medellín,Mexico,San Luis Potosí,Mexico,3
+2008,Medellín,Mexico,Tuxtla Gutiérrez,Mexico,1
+2008,Mercer,United States,Monmouth,United States,1
+2008,Middlesex,United States,Morris,United States,2
+2008,Middlesex,United States,Vinukonda,India,1
+2008,Monterrey,Mexico,Tavagnacco,Italy,1
+2008,Monterrey,Mexico,Tepotzotlán,Mexico,2
+2008,Montgomery,United States,Nelson Mandela Bay,South Africa,2
+2008,Montgomery,United States,New London,United States,1
+2008,Montgomery,United States,Passaic,United States,1
+2008,Montgomery,United States,Rice,United States,1
+2008,Montgomery,United States,Sacramento,United States,3
+2008,Montgomery,United States,Saint Charles,United States,1
+2008,Montgomery,United States,Saint Louis,United States,17
+2008,Montgomery,United States,Washington,United States,2
+2008,Montgomery,United States,Xi'an,China,4
+2008,Montgomery,United States,Yolo,United States,8
+2008,Montgomery,United States,Yuba,United States,1
+2008,Morris,United States,Zhengzhou,China,1
+2008,Multnomah,United States,Santa Clara,United States,1
+2008,Mumbai,India,San Mateo,United States,2
+2008,Mumbai,India,Thane,India,1
+2008,Nagpur,India,Pune,India,1
+2008,Nagykanizsai/Zalakaros,Hungary,Shanghai,China,1
+2008,Nagykanizsai/Zalakaros,Hungary,Szentes,Hungary,1
+2008,Nagykanizsai/Zalakaros,Hungary,Téti,Hungary,1
+2008,Nagykanizsai/Zalakaros,Hungary,Törökszentmiklós,Hungary,1
+2008,Nagykanizsai/Zalakaros,Hungary,Veresegyház,Hungary,1
+2008,Nanjing,China,Ozaukee,United States,4
+2008,Nanjing,China,Passaic,United States,1
+2008,Nanjing,China,Shanghai,China,1
+2008,New London,United States,Nijmegen,Netherlands,2
+2008,New London,United States,Orange,United States,2
+2008,New London,United States,Passaic,United States,1
+2008,New London,United States,Rice,United States,1
+2008,New London,United States,Sacramento,United States,3
+2008,New London,United States,Saint Charles,United States,3
+2008,New London,United States,Saint Louis,United States,39
+2008,New London,United States,San Mateo,United States,2
+2008,New London,United States,Washington,United States,2
+2008,New London,United States,Yolo,United States,14
+2008,New London,United States,Yuba,United States,1
+2008,New York,United States,Riverside,United States,1
+2008,New York,United States,San Mateo,United States,1
+2008,New York,United States,Santa Clara,United States,3
+2008,New York,United States,Santiago,Chile,3
+2008,New York,United States,Se,Brazil,1
+2008,Nijmegen,Netherlands,Orange,United States,1
+2008,Nijmegen,Netherlands,Saint Charles,United States,1
+2008,Nijmegen,Netherlands,Saint Louis,United States,11
+2008,Nijmegen,Netherlands,San Mateo,United States,1
+2008,Nijmegen,Netherlands,Yolo,United States,3
+2008,Ningbo,China,Shanghai,China,5
+2008,Niterói,Brazil,Tijuca,Brazil,2
+2008,Nkonkobe,South Africa,Oakland,United States,1
+2008,Nkonkobe,South Africa,Saint Clair,United States,2
+2008,Nkonkobe,South Africa,Wayne,United States,3
+2008,Nordeste,Brazil,Oeste,Brazil,1
+2008,Nordeste,Brazil,Vila Mariana,Brazil,1
+2008,Nordhorn,Germany,Tiruchchirappalli,India,1
+2008,Noroeste,Brazil,Ra 03,Brazil,1
+2008,Noroeste,Brazil,Voulaines-les-Templiers,France,1
+2008,Nürnberg,Germany,Vaihingen an der Enz,Germany,1
+2008,Oakland,United States,Shanghai,China,2
+2008,Oakland,United States,Thane,India,1
+2008,Oakland,United States,Washtenaw,United States,1
+2008,Oakland,United States,Waukesha,United States,1
+2008,Oakland,United States,Wayne,United States,1
+2008,Obertraubling,Germany,Rimbach,Germany,1
+2008,Obertraubling,Germany,Sinzing,Germany,2
+2008,Ocoyucan,Mexico,Tiefenbach,Germany,1
+2008,Orange,United States,Pune,India,3
+2008,Orange,United States,Saint Charles,United States,1
+2008,Orange,United States,Saint Louis,United States,11
+2008,Orange,United States,San Diego,United States,9
+2008,Orange,United States,San Mateo,United States,1
+2008,Orange,United States,Yolo,United States,3
+2008,Pampulha,Brazil,Vespasiano,Brazil,1
+2008,Panipat,India,Santa Clara,United States,2
+2008,Panipat,India,Wake,United States,1
+2008,Paris,France,Shenzhen,China,1
+2008,Paris,France,Southend-on-Sea,United Kingdom,1
+2008,Passaic,United States,Rice,United States,1
+2008,Passaic,United States,Sacramento,United States,3
+2008,Passaic,United States,Saint Charles,United States,1
+2008,Passaic,United States,Saint Louis,United States,17
+2008,Passaic,United States,Washington,United States,2
+2008,Passaic,United States,Yolo,United States,8
+2008,Passaic,United States,Yuba,United States,1
+2008,Payne,United States,Santa Clara,United States,2
+2008,Penha,Brazil,Ramos,Brazil,1
+2008,Pinellas,United States,Richmond,United States,1
+2008,Pinellas,United States,San Mateo,United States,1
+2008,Pinellas,United States,Sonoma,United States,1
+2008,Pinheiros,Brazil,Poços de Caldas,Brazil,1
+2008,Plymouth,United States,Shanghai,China,11
+2008,Prague,Czech Republic,Thane,India,4
+2008,Pune,India,Santa Clara,United States,4
+2008,Pune,India,Washtenaw,United States,1
+2008,Quinta,Brazil,Rio Grande,Brazil,2
+2008,R.A. Leste,Brazil,R.A. Sul,Brazil,2
+2008,Ra 03,Brazil,Voulaines-les-Templiers,France,1
+2008,Rewa,India,Trichur,India,4
+2008,Rice,United States,Sacramento,United States,3
+2008,Rice,United States,Saint Charles,United States,1
+2008,Rice,United States,Saint Louis,United States,17
+2008,Rice,United States,Washington,United States,2
+2008,Rice,United States,Yolo,United States,8
+2008,Rice,United States,Yuba,United States,1
+2008,Richmond,United States,San Mateo,United States,1
+2008,Richmond,United States,Sonoma,United States,1
+2008,Rimbach,Germany,Sinzing,Germany,2
+2008,Riverside,United States,Se,Brazil,1
+2008,Roanoke City,United States,Saratoga,United States,4
+2008,Roanoke City,United States,Schenectady,United States,2
+2008,Roanoke City,United States,Shanghai,China,6
+2008,Sacramento,United States,Saint Charles,United States,3
+2008,Sacramento,United States,Saint Louis,United States,51
+2008,Sacramento,United States,Washington,United States,6
+2008,Sacramento,United States,Yolo,United States,24
+2008,Sacramento,United States,Yuba,United States,3
+2008,Saint Charles,United States,Saint Louis,United States,28
+2008,Saint Charles,United States,San Mateo,United States,1
+2008,Saint Charles,United States,Washington,United States,2
+2008,Saint Charles,United States,Yolo,United States,11
+2008,Saint Charles,United States,Yuba,United States,1
+2008,Saint Clair,United States,Wayne,United States,4
+2008,Saint Louis,United States,San Mateo,United States,11
+2008,Saint Louis,United States,Washington,United States,34
+2008,Saint Louis,United States,Yolo,United States,169
+2008,Saint Louis,United States,Yuba,United States,17
+2008,San Diego,United States,Shanghai,China,1
+2008,San Luis Potosí,Mexico,Tuxtla Gutiérrez,Mexico,3
+2008,San Mateo,United States,Santa Clara,United States,3
+2008,San Mateo,United States,Santiago,Chile,1
+2008,San Mateo,United States,Sonoma,United States,1
+2008,San Mateo,United States,Yolo,United States,3
+2008,Santa Clara,United States,Shanghai,China,6
+2008,Santa Clara,United States,Shenzhen,China,1
+2008,Santa Clara,United States,Wake,United States,2
+2008,Santiago,Chile,Stuttgart,Germany,1
+2008,Saratoga,United States,Schenectady,United States,4
+2008,Saratoga,United States,Shanghai,China,6
+2008,Schenectady,United States,Shanghai,China,26
+2008,Schenectady,United States,Wake,United States,1
+2008,Se,Brazil,São Bernardo do Campo,Brazil,2
+2008,Seongnam,South Korea,Ulsan,China,1
+2008,Seoul,South Korea,Suwon,South Korea,4
+2008,Seoul,South Korea,Yongin,South Korea,1
+2008,Shanghai,China,Shenzhen,China,15
+2008,Shanghai,China,Sindelfingen,Germany,1
+2008,Shanghai,China,Szentes,Hungary,1
+2008,Shanghai,China,Travis,United States,1
+2008,Shanghai,China,Téti,Hungary,1
+2008,Shanghai,China,Törökszentmiklós,Hungary,1
+2008,Shanghai,China,Unincorporated Australian Capital Territory,Australia,1
+2008,Shanghai,China,Veresegyház,Hungary,1
+2008,Shanghai,China,Wake,United States,9
+2008,Shanghai,China,Waukesha,United States,1
+2008,Shanghai,China,Wuhan,China,1
+2008,Shenzhen,China,Southend-on-Sea,United Kingdom,1
+2008,Shenzhen,China,Spelthorne,United Kingdom,1
+2008,Shenzhen,China,Toronto,Canada,1
+2008,Shenzhen,China,Wuhan,China,1
+2008,Sollentuna,Sweden,Solna,Sweden,1
+2008,Speyer,Germany,St. Ingbert,Germany,1
+2008,Speyer,Germany,Walldorf,Germany,1
+2008,Speyer,Germany,Weinheim,Germany,1
+2008,Speyer,Germany,Zweibrücken,Germany,1
+2008,St. Ingbert,Germany,Walldorf,Germany,1
+2008,St. Ingbert,Germany,Weinheim,Germany,1
+2008,St. Ingbert,Germany,Zweibrücken,Germany,1
+2008,Strafford,United States,Ulster,United States,1
+2008,Suwon,South Korea,Yongin,South Korea,4
+2008,Suzhou,China,Xinghua,China,1
+2008,Szentes,Hungary,Téti,Hungary,1
+2008,Szentes,Hungary,Törökszentmiklós,Hungary,1
+2008,Szentes,Hungary,Veresegyház,Hungary,1
+2008,Takasago,Japan,Tokyo,Japan,2
+2008,Tianjin,China,Zhengzhou,China,1
+2008,Travis,United States,Unincorporated Australian Capital Territory,Australia,1
+2008,Turgi,Switzerland,Västerås,Sweden,2
+2008,Téti,Hungary,Törökszentmiklós,Hungary,1
+2008,Téti,Hungary,Veresegyház,Hungary,1
+2008,Törökszentmiklós,Hungary,Veresegyház,Hungary,1
+2008,Vila Nery,Brazil,Zollikon,Switzerland,1
+2008,Vila Nery,Brazil,Zürich,Switzerland,2
+2008,Walldorf,Germany,Weinheim,Germany,1
+2008,Walldorf,Germany,Zweibrücken,Germany,1
+2008,Washington,United States,Yolo,United States,16
+2008,Washington,United States,Yuba,United States,2
+2008,Weinheim,Germany,Zweibrücken,Germany,1
+2008,Yolo,United States,Yuba,United States,8
+2008,Zollikon,Switzerland,Zürich,Switzerland,2

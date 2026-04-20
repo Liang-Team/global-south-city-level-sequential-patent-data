@@ -1,0 +1,70 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1991,Alachua,US,United States,Los Angeles,US,United States,6
+1991,Alachua,US,United States,Middlesex,US,United States,6
+1991,Alachua,US,United States,Saint Louis,US,United States,6
+1991,Alachua,US,United States,San Diego,US,United States,6
+1991,Alachua,US,United States,Thane,IN,India,6
+1991,Ankara,TR,Turkey,Istanbul,TR,Turkey,8
+1991,Atizapán de Zaragoza,MX,Mexico,Tlalnepantla,MX,Mexico,1
+1991,Bad Langensalza,DE,Germany,Bad Saarow,DE,Germany,1
+1991,Bad Langensalza,DE,Germany,Bangalore,IN,India,1
+1991,Bad Langensalza,DE,Germany,Berlin,DE,Germany,2
+1991,Bad Langensalza,DE,Germany,Greifswald,DE,Germany,1
+1991,Bad Saarow,DE,Germany,Bangalore,IN,India,1
+1991,Bad Saarow,DE,Germany,Berlin,DE,Germany,2
+1991,Bad Saarow,DE,Germany,Greifswald,DE,Germany,1
+1991,Bangalore,IN,India,Berlin,DE,Germany,2
+1991,Bangalore,IN,India,Greifswald,DE,Germany,1
+1991,Beijing,CN,China,Burlington,US,United States,2
+1991,Beijing,CN,China,Camden,US,United States,1
+1991,Beijing,CN,China,Douglas,US,United States,1
+1991,Beijing,CN,China,Epalinges,CH,Switzerland,1
+1991,Beijing,CN,China,Montgomery,US,United States,4
+1991,Beijing,CN,China,New Haven,US,United States,1
+1991,Beijing,CN,China,Oakland,US,United States,1
+1991,Beijing,CN,China,Prince George's,US,United States,1
+1991,Beijing,CN,China,Sydney,AU,Australia,1
+1991,Bergen,US,United States,Fort Tondiarpet,IN,India,1
+1991,Berlin,DE,Germany,City of Cape Town,ZA,South Africa,1
+1991,Berlin,DE,Germany,City of Tshwane,ZA,South Africa,3
+1991,Berlin,DE,Germany,Greifswald,DE,Germany,2
+1991,Berlin,DE,Germany,Quedlinburg,DE,Germany,1
+1991,Burlington,US,United States,Camden,US,United States,2
+1991,Burlington,US,United States,Oakland,US,United States,2
+1991,Burlington,US,United States,Prince George's,US,United States,2
+1991,Camden,US,United States,Oakland,US,United States,1
+1991,Camden,US,United States,Prince George's,US,United States,1
+1991,Centro,BR,Brazil,Paris,FR,France,4
+1991,Chester,US,United States,Montgomery,US,United States,1
+1991,Chester,US,United States,Pen,IN,India,1
+1991,City of Cape Town,ZA,South Africa,Quedlinburg,DE,Germany,1
+1991,City of Johannesburg,ZA,South Africa,Verviers,BE,Belgium,1
+1991,Distrito Federal,MX,Mexico,Rpa 3,BR,Brazil,1
+1991,Douglas,US,United States,Epalinges,CH,Switzerland,1
+1991,Douglas,US,United States,Montgomery,US,United States,4
+1991,Douglas,US,United States,New Haven,US,United States,1
+1991,Douglas,US,United States,Sydney,AU,Australia,1
+1991,Epalinges,CH,Switzerland,Montgomery,US,United States,4
+1991,Epalinges,CH,Switzerland,New Haven,US,United States,1
+1991,Epalinges,CH,Switzerland,Sydney,AU,Australia,1
+1991,Eschwege,DE,Germany,Ethekwini,ZA,South Africa,1
+1991,Essex,US,United States,Santiago,CL,Chile,1
+1991,Galveston,US,United States,Se,BR,Brazil,2
+1991,Los Angeles,US,United States,Middlesex,US,United States,2
+1991,Los Angeles,US,United States,Saint Louis,US,United States,2
+1991,Los Angeles,US,United States,San Diego,US,United States,2
+1991,Los Angeles,US,United States,Thane,IN,India,2
+1991,Middlesex,US,United States,Saint Louis,US,United States,2
+1991,Middlesex,US,United States,San Diego,US,United States,2
+1991,Middlesex,US,United States,Thane,IN,India,2
+1991,Montgomery,US,United States,New Haven,US,United States,4
+1991,Montgomery,US,United States,Pen,IN,India,1
+1991,Montgomery,US,United States,Sydney,AU,Australia,4
+1991,New Haven,US,United States,Sydney,AU,Australia,1
+1991,Oakland,US,United States,Prince George's,US,United States,1
+1991,Puente Alto,CL,Chile,Santiago,CL,Chile,2
+1991,Puente Alto,CL,Chile,Westchester,US,United States,2
+1991,Saint Louis,US,United States,San Diego,US,United States,2
+1991,Saint Louis,US,United States,Thane,IN,India,2
+1991,San Diego,US,United States,Thane,IN,India,2
+1991,Santiago,CL,Chile,Westchester,US,United States,2

@@ -1,0 +1,1786 @@
+year,person_id,city,country
+1997,0,Beijing,China
+1997,211746,Aachen,Germany
+1997,211752,Düsseldorf,Germany
+1997,213059,Eutin,Germany
+1997,213060,Shanghai,China
+1997,213061,Shanghai,China
+1997,213062,Shanghai,China
+1997,354737,Krefeld,Germany
+1997,393925,Milano,Italy
+1997,393926,Arluno,Italy
+1997,393927,Tirthalli,India
+1997,393928,Viadana,Italy
+1997,585118,Siping,China
+1997,585119,Siping,China
+1997,585120,Siping,China
+1997,585537,Wuhan,China
+1997,641978,Pulheim,Germany
+1997,675821,Beijing,China
+1997,675822,Beijing,China
+1997,675823,Beijing,China
+1997,709761,Sasvad,India
+1997,709762,Sasvad,India
+1997,775971,Santa Bárbara d'Oeste,Brazil
+1997,789960,Leichlingen (Rhld.),Germany
+1997,797221,Leverkusen,Germany
+1997,802501,Odenthal,Germany
+1997,915818,Bergen,United States
+1997,1897142,Geesthacht,Germany
+1997,3556374,Plön,Germany
+1997,3557777,Bischofsheim,Germany
+1997,3557778,Bad Vilbel,Germany
+1997,3557779,Frankfurt am Main,Germany
+1997,3557780,Egelsbach,Germany
+1997,3557781,Hofheim am Taunus,Germany
+1997,3576905,Hofheim am Taunus,Germany
+1997,3587795,Mylapore Tiruvallikk,India
+1997,3660990,Mumbai,India
+1997,3660991,Kullu,India
+1997,3660992,Thane,India
+1997,3660993,Hatta,India
+1997,3660994,Thane,India
+1997,3660995,Kelkheim (Taunus),Germany
+1997,3672394,Mumbai,India
+1997,3677590,City of Tshwane,South Africa
+1997,3677591,City of Tshwane,South Africa
+1997,3678958,Chikmagalur,India
+1997,3678959,Mumbai,India
+1997,3678960,Thane,India
+1997,3678961,Mumbai,India
+1997,3678962,Kullu,India
+1997,3679414,Ekurhuleni,South Africa
+1997,3680657,City of Johannesburg,South Africa
+1997,3683970,Madrid,Spain
+1997,3683971,São Domingos,Brazil
+1997,3683972,Schwaig b. Nürnberg,Germany
+1997,3683973,Frankfurt am Main,Germany
+1997,3685275,Vila Isabel,Brazil
+1997,3687771,Mumbai,India
+1997,3688948,Çorlu,Turkey
+1997,3692084,Vila Andrade,Brazil
+1997,3693111,Shenyang Shì,China
+1997,3693112,Shenyang Shì,China
+1997,3693113,Shenyang Shì,China
+1997,3695537,City of Johannesburg,South Africa
+1997,3699281,Goharganj,India
+1997,3699282,Goharganj,India
+1997,3699283,Goharganj,India
+1997,3699284,Goharganj,India
+1997,3700312,Mumbai,India
+1997,3700313,Mumbai,India
+1997,3700314,Mumbai,India
+1997,3700567,Ekurhuleni,South Africa
+1997,3700568,Lutry,Switzerland
+1997,3700927,Haora,India
+1997,3700928,Haora,India
+1997,3700929,Alipur,India
+1997,3701018,Pune,India
+1997,3701019,Pune,India
+1997,3701021,Pune,India
+1997,3701022,Pune,India
+1997,3701023,Pune,India
+1997,3701089,Delhi,India
+1997,3701090,Delhi,India
+1997,3701091,Chandigarh,India
+1997,3701887,Lucknow,India
+1997,3701888,Dadri,India
+1997,3701889,Dadri,India
+1997,3702628,Delhi,India
+1997,3702630,Delhi,India
+1997,3702631,Delhi,India
+1997,3702935,Pune,India
+1997,3702936,Pune,India
+1997,3702937,Pune,India
+1997,3702938,Pune,India
+1997,3705523,Kolkata,India
+1997,3705524,Kolkata,India
+1997,3705525,Kolkata,India
+1997,3705526,Haora,India
+1997,3705804,City of Tshwane,South Africa
+1997,3706307,Beijing,China
+1997,3706814,Perambur Purasavakam,India
+1997,3708121,Santa Bárbara d'Oeste,Brazil
+1997,3708175,Lucknow,India
+1997,3708176,Lucknow,India
+1997,3708177,Lucknow,India
+1997,3708178,Lucknow,India
+1997,3709574,Faridabad,India
+1997,3709575,Faridabad,India
+1997,3709576,Delhi,India
+1997,3709577,Delhi,India
+1997,3709578,Faridabad,India
+1997,3709579,Faridabad,India
+1997,3709580,Faridabad,India
+1997,3709699,Perambur Purasavakam,India
+1997,3710286,Lucknow,India
+1997,3710287,Lucknow,India
+1997,3710288,Lucknow,India
+1997,3710289,Lucknow,India
+1997,3710290,Lucknow,India
+1997,3710291,Lucknow,India
+1997,3710292,Lucknow,India
+1997,3711009,Ekurhuleni,South Africa
+1997,3711010,Midvaal,South Africa
+1997,3711011,City of Cape Town,South Africa
+1997,3711180,Faridabad,India
+1997,3711181,Faridabad,India
+1997,3711182,Delhi,India
+1997,3711183,Faridabad,India
+1997,3711416,Faridabad,India
+1997,3711417,Faridabad,India
+1997,3711418,Faridabad,India
+1997,3711419,Faridabad,India
+1997,3711420,Faridabad,India
+1997,3711421,Faridabad,India
+1997,3711422,Faridabad,India
+1997,3711423,Faridabad,India
+1997,3711424,Faridabad,India
+1997,3711425,Faridabad,India
+1997,3711426,Faridabad,India
+1997,3711427,Faridabad,India
+1997,3711428,Faridabad,India
+1997,3711429,Faridabad,India
+1997,3711430,Faridabad,India
+1997,3711431,Delhi,India
+1997,3712595,Chandigarh,India
+1997,3712596,Chandigarh,India
+1997,3712597,Chandigarh,India
+1997,3712598,Chandigarh,India
+1997,3712599,Haora,India
+1997,3712600,Chandannagar,India
+1997,3712601,Chandannagar,India
+1997,3712931,Mumbai,India
+1997,3715642,City of Johannesburg,South Africa
+1997,3716893,Lucknow,India
+1997,3716894,Lucknow,India
+1997,3716895,Lucknow,India
+1997,3716896,Lucknow,India
+1997,3716897,Lucknow,India
+1997,3716898,Lucknow,India
+1997,3716899,Lucknow,India
+1997,3716900,Lucknow,India
+1997,3717033,City of Johannesburg,South Africa
+1997,3717066,Beijing,China
+1997,3719141,Pirque,Chile
+1997,3722158,Pune,India
+1997,3722159,Pune,India
+1997,3722160,Pune,India
+1997,3722272,Pune,India
+1997,3722273,Pune,India
+1997,3723085,Stellenbosch,South Africa
+1997,3730914,Almoloya de Juárez,Mexico
+1997,3732283,Centro-Sul,Brazil
+1997,3742772,Greater Sudbury,Canada
+1997,3742773,Greater Sudbury,Canada
+1997,3742774,Beijing,China
+1997,3744701,Monterrey,Mexico
+1997,3748397,Chaohu,China
+1997,3748398,Yinjiang Tujia and Miao,China
+1997,3750416,Istanbul,Turkey
+1997,3757387,Khara Hais,South Africa
+1997,3757388,Ba-Phalaborwa,South Africa
+1997,3757827,Tepotzotlán,Mexico
+1997,3761397,Westchester,United States
+1997,3761398,Shanghai,China
+1997,3766145,Bombay,India
+1997,3766498,Zhengzhou,China
+1997,3766499,Zhengzhou,China
+1997,3770585,City of Johannesburg,South Africa
+1997,3770995,Beijing,China
+1997,3770996,Contra Costa,United States
+1997,3770997,Alameda,United States
+1997,3770998,Contra Costa,United States
+1997,3770999,Contra Costa,United States
+1997,3774884,Ankara,Turkey
+1997,3775769,Huai'an,China
+1997,3783010,Pampulha,Brazil
+1997,3783011,Contagem,Brazil
+1997,3783012,Pampulha,Brazil
+1997,3783013,Ra 01,Brazil
+1997,3784209,Mumbai,India
+1997,3784210,Bombay,India
+1997,3786084,Ekurhuleni,South Africa
+1997,3786959,Ekurhuleni,South Africa
+1997,3787797,Delhi,India
+1997,3787798,Delhi,India
+1997,3789812,Kelkheim (Taunus),Germany
+1997,3789813,Kriftel,Germany
+1997,3789814,Frankfurt am Main,Germany
+1997,3789815,Hacılar,Turkey
+1997,3789816,Köln,Germany
+1997,3790257,Shenzhen,China
+1997,3790258,Shenzhen,China
+1997,3790259,Shenzhen,China
+1997,3790260,Shenzhen,China
+1997,3790261,Shenzhen,China
+1997,3790262,Shenzhen,China
+1997,3790263,Shenzhen,China
+1997,3790264,Shenzhen,China
+1997,3790265,Shenzhen,China
+1997,3795760,Ekurhuleni,South Africa
+1997,3797495,Hamburg,Germany
+1997,3800170,Bangalore,India
+1997,3800171,Delhi,India
+1997,3803013,Centro-Sul,Brazil
+1997,3807207,Karlsruhe,Germany
+1997,3807208,Oftersheim,Germany
+1997,3807209,Nicolás Romero,Mexico
+1997,3807210,Köln,Germany
+1997,3807211,Köln,Germany
+1997,3807212,Steenokkerzeel,Belgium
+1997,3817882,Beijing,China
+1997,3817883,Beijing,China
+1997,3817884,Beijing,China
+1997,3817885,Beijing,China
+1997,3817886,Beijing,China
+1997,3826066,Querétaro,Mexico
+1997,3826067,Querétaro,Mexico
+1997,3826384,Montgomery,United States
+1997,3826385,Hengyang Shì,China
+1997,3827749,Chandigarh,India
+1997,3827750,Delhi,India
+1997,3827751,Gurgaon,India
+1997,3827861,Shanghai,China
+1997,3828158,Atizapán de Zaragoza,Mexico
+1997,3828159,Salinas,Mexico
+1997,3829623,Kullu,India
+1997,3829628,Perambur Purasavakam,India
+1997,3830959,São Bernardo do Campo,Brazil
+1997,3832143,São Bernardo do Campo,Brazil
+1997,3833292,Foshan,China
+1997,3833293,Foshan,China
+1997,3833294,Foshan,China
+1997,3833295,Foshan,China
+1997,3835858,Jardim São Luis,Brazil
+1997,3835859,Jardim São Luis,Brazil
+1997,3848387,Matriz,Brazil
+1997,3849129,City of Tshwane,South Africa
+1997,3849130,City of Tshwane,South Africa
+1997,3849131,City of Tshwane,South Africa
+1997,3849135,City of Tshwane,South Africa
+1997,3849136,City of Tshwane,South Africa
+1997,3851986,Mercer,United States
+1997,3851987,Ethekwini,South Africa
+1997,3856059,Sulusaray,Turkey
+1997,3856060,Kadınhanı,Turkey
+1997,3860416,City of Tshwane,South Africa
+1997,3860417,City of Tshwane,South Africa
+1997,3860418,City of Tshwane,South Africa
+1997,3866561,Jardim São Luis,Brazil
+1997,3866562,Itaim Bibi,Brazil
+1997,3866563,Jardim São Luis,Brazil
+1997,3887484,San Andrés Cholula,Mexico
+1997,3895207,Manisa Merkezi Merkezi,Turkey
+1997,3895208,Manisa Merkezi Merkezi,Turkey
+1997,3895209,Manisa Merkezi Merkezi,Turkey
+1997,3895210,Manisa Merkezi Merkezi,Turkey
+1997,3895211,Manisa Merkezi Merkezi,Turkey
+1997,3895212,Manisa Merkezi Merkezi,Turkey
+1997,3899074,Sexta Regiao,Brazil
+1997,3899075,Sexta Regiao,Brazil
+1997,3899076,Sexta Regiao,Brazil
+1997,3899077,Sexta Regiao,Brazil
+1997,3899956,Gävle,Sweden
+1997,3899957,Sandviken,Sweden
+1997,3899958,Taboão da Serra,Brazil
+1997,3910245,João Pessoa,Brazil
+1997,3913348,Jabaquara,Brazil
+1997,3914949,Bangalore,India
+1997,3914950,Bangalore,India
+1997,3919743,Joinville,Brazil
+1997,3919744,Campo Belo,Brazil
+1997,5219536,Delhi,India
+1997,5226301,Beijing,China
+1997,5230650,Dallas,United States
+1997,5232164,Schenectady,United States
+1997,5241885,London,United Kingdom
+1997,5243537,Ramsey,United States
+1997,5246025,Collin,United States
+1997,5252056,Würzburg,Germany
+1997,5252058,Frederick,United States
+1997,5252339,Fort Tondiarpet,India
+1997,5252340,Collin,United States
+1997,5252341,Dallas,United States
+1997,5259259,Anoka,United States
+1997,5259263,Ramsey,United States
+1997,5261018,Mumbai,India
+1997,5261020,Franklin,United States
+1997,5261021,Union,United States
+1997,5261022,Harris,United States
+1997,5270713,City of Johannesburg,South Africa
+1997,5275531,Nkonkobe,South Africa
+1997,5281803,Nagano,Japan
+1997,5290498,Distrito Federal,Mexico
+1997,5290503,Alameda,United States
+1997,5290504,Alameda,United States
+1997,5290506,Montgomery,United States
+1997,5290509,Santa Clara,United States
+1997,5294365,Bangalore,India
+1997,5294366,Middlesex,United States
+1997,5294367,Middlesex,United States
+1997,5295293,Harris,United States
+1997,5302791,Lake,United States
+1997,5318748,Tianjin,China
+1997,5318749,Tianjin,China
+1997,5318750,Tianjin,China
+1997,5318751,Tianjin,China
+1997,5350195,Bietigheim-Bissingen,Germany
+1997,5356024,Shanghai,China
+1997,5368517,Delaware,United States
+1997,5370297,Hyderabad,India
+1997,5370298,Hyderabad,India
+1997,5370299,Hyderabad,India
+1997,5370300,Hyderabad,India
+1997,5370301,Hyderabad,India
+1997,5374838,Oakland,United States
+1997,5375833,Hyderabad,India
+1997,5389122,Delhi,India
+1997,5389123,Delhi,India
+1997,5400760,Bath and North East Somerset,United Kingdom
+1997,5405435,San Bernardino,United States
+1997,5405653,City of Tshwane,South Africa
+1997,5427405,Trivandrum,India
+1997,5427407,Trivandrum,India
+1997,5429548,Beijing,China
+1997,5429549,Beijing,China
+1997,5429786,Cambria,United States
+1997,5429788,Schenectady,United States
+1997,5429789,Schoharie,United States
+1997,5429790,Schenectady,United States
+1997,5436901,Mulhouse,France
+1997,5436902,Ankara,Turkey
+1997,5439349,Ravensburg,Germany
+1997,5462868,Delhi,India
+1997,5462871,Montgomery,United States
+1997,5469717,Delhi,India
+1997,5469718,Delhi,India
+1997,5478055,Mercer,United States
+1997,5478056,Somerset,United States
+1997,5480777,Heidenheim an der Brenz,Germany
+1997,5497029,Querétaro,Mexico
+1997,5497030,Querétaro,Mexico
+1997,5554000,Se,Brazil
+1997,5554004,Se,Brazil
+1997,5556965,Westchester,United States
+1997,5563793,Santiago,Chile
+1997,5563794,Santiago,Chile
+1997,5563795,Santiago,Chile
+1997,5565247,San Diego,United States
+1997,5567319,Contra Costa,United States
+1997,5567347,Pune,India
+1997,5571364,Rpa 3,Brazil
+1997,5571576,Hyderabad,India
+1997,5571578,Hyderabad,India
+1997,5573008,Drakenstein,South Africa
+1997,5573009,Drakenstein,South Africa
+1997,5586690,Harris,United States
+1997,5597403,Remseck am Neckar,Germany
+1997,5598674,Nkonkobe,South Africa
+1997,5603402,Calgary,Canada
+1997,5612113,Oakland,United States
+1997,5637446,Fujieda,Japan
+1997,5645604,Orange,United States
+1997,5653870,Pune,India
+1997,5654290,Nkandla,South Africa
+1997,5662531,Beijing,China
+1997,5662532,Beijing,China
+1997,5664469,Monroe,United States
+1997,5665263,Santa Clara,United States
+1997,5669507,Amherstburg,Canada
+1997,5669508,Nkonkobe,South Africa
+1997,5669509,Fraser-Fort George F,Canada
+1997,5671813,Wuppertal,Germany
+1997,5680244,Beijing,China
+1997,5685429,Beijing,China
+1997,5685430,Beijing,China
+1997,5691841,Ahmadabad,India
+1997,5691842,Ahmadabad,India
+1997,5691843,Ahmadabad,India
+1997,5732311,City of Cape Town,South Africa
+1997,5732312,City of Cape Town,South Africa
+1997,5741763,Fayette,United States
+1997,5742477,Calgary,Canada
+1997,5752696,Milano,Italy
+1997,5752697,Se,Brazil
+1997,5774441,Faridabad,India
+1997,5774443,Faridabad,India
+1997,5774444,Faridabad,India
+1997,5774446,Faridabad,India
+1997,5777410,Delhi,India
+1997,5784350,Beijing,China
+1997,5784351,Beijing,China
+1997,5792689,Middlesex,United States
+1997,5799789,Lucknow,India
+1997,5809237,Bangalore,India
+1997,5809238,Bangalore,India
+1997,5809239,Bangalore,India
+1997,5809240,Bangalore,India
+1997,5816237,Santa Clara,United States
+1997,5818597,Guangzhou,China
+1997,5822109,Montgomery,United States
+1997,5822827,Beijing,China
+1997,5822828,Beijing,China
+1997,5822829,Beijing,China
+1997,5822830,Beijing,China
+1997,5825914,Fulton,United States
+1997,5825975,Harris,United States
+1997,5836344,Nkonkobe,South Africa
+1997,5847478,Faridabad,India
+1997,5847482,Faridabad,India
+1997,5847499,Faridabad,India
+1997,5847888,Delhi,India
+1997,5849330,Delaware,United States
+1997,5852974,Pune,India
+1997,5858274,Atizapán de Zaragoza,Mexico
+1997,5858275,Tepotzotlán,Mexico
+1997,5858276,Distrito Federal,Mexico
+1997,5858277,Tepotzotlán,Mexico
+1997,5858278,Tepotzotlán,Mexico
+1997,5859575,Se,Brazil
+1997,5859576,Se,Brazil
+1997,5878593,Wuppertal,Germany
+1997,5879639,Macomb,United States
+1997,5883012,Joinville,Brazil
+1997,5887746,Beijing,China
+1997,5894637,Travis,United States
+1997,5894638,Travis,United States
+1997,5922730,Göttingen,Germany
+1997,5926824,Beijing,China
+1997,5927003,Beijing,China
+1997,5927004,Beijing,China
+1997,5927005,Beijing,China
+1997,5927006,Beijing,China
+1997,5927007,Beijing,China
+1997,5927008,Beijing,China
+1997,5927009,Beijing,China
+1997,5940833,Middlesex,United States
+1997,5944526,New York,United States
+1997,5968576,Beijing,China
+1997,5968577,Beijing,China
+1997,5968578,Beijing,China
+1997,5969698,São Leopoldo,Brazil
+1997,5972642,Mumbai,India
+1997,5972643,Mumbai,India
+1997,5973569,Changchun,China
+1997,5984272,Middlesex,United States
+1997,5984273,Middlesex,United States
+1997,5990391,City of Johannesburg,South Africa
+1997,5993156,Saltillo,Mexico
+1997,5993162,Monterrey,Mexico
+1997,5993163,Saltillo,Mexico
+1997,5994473,Saltillo,Mexico
+1997,5994474,Tepotzotlán,Mexico
+1997,6009558,Nkonkobe,South Africa
+1997,6009559,Wayne,United States
+1997,6009560,Ouachita,United States
+1997,6009561,Livingston,United States
+1997,6009563,Wayne,United States
+1997,6009564,Oakland,United States
+1997,6009565,Jefferson,United States
+1997,6011376,Querétaro,Mexico
+1997,6011377,Querétaro,Mexico
+1997,6025963,São José dos Campos,Brazil
+1997,6025964,São José dos Campos,Brazil
+1997,6038862,Pune,India
+1997,6038863,Pune,India
+1997,6046745,Wake,United States
+1997,6053815,Lucknow,India
+1997,6054890,Gwinnett,United States
+1997,6092700,Warren,United States
+1997,6114186,Westchester,United States
+1997,6117625,Faridabad,India
+1997,6117626,Gurgaon,India
+1997,6117627,Delhi,India
+1997,6121407,Distrito Federal,Mexico
+1997,6122200,Bucks,United States
+1997,6126694,Beijing,China
+1997,6127017,Nkonkobe,South Africa
+1997,6130947,Harris,United States
+1997,6132767,Worcester,United States
+1997,6137338,Lyngby-Taarbæk,Denmark
+1997,6137339,Rudersdal,Denmark
+1997,6137340,Lyngby-Taarbæk,Denmark
+1997,6137341,Ballerup,Denmark
+1997,6137342,Furesø,Denmark
+1997,6137343,Lyngby-Taarbæk,Denmark
+1997,6137344,Matriz,Brazil
+1997,6142595,Se,Brazil
+1997,6145500,Monterrey,Mexico
+1997,6158045,Biel-Benken,Switzerland
+1997,6202749,Delhi,India
+1997,6204287,Centro-Sul,Brazil
+1997,6206126,Iretama,Brazil
+1997,6206604,Xilin Gol,China
+1997,6216931,Lucknow,India
+1997,6252824,Washtenaw,United States
+1997,6261765,Porto Alegre,Brazil
+1997,6261766,Porto Alegre,Brazil
+1997,6275199,Lucknow,India
+1997,6275200,Delhi,India
+1997,6275202,Gurgaon,India
+1997,6278950,Vanderburgh,United States
+1997,6279955,Beijing,China
+1997,6279956,Beijing,China
+1997,6279957,Beijing,China
+1997,6279958,Beijing,China
+1997,6279959,Beijing,China
+1997,6279960,Beijing,China
+1997,6279961,Beijing,China
+1997,6279962,Beijing,China
+1997,6279963,Beijing,China
+1997,6280460,Santo André,Brazil
+1997,6280461,São Bernardo do Campo,Brazil
+1997,6280668,Göteborg,Sweden
+1997,6298888,Belém,Brazil
+1997,6298889,Barcarena,Brazil
+1997,6298890,Barcarena,Brazil
+1997,6304717,Calgary,Canada
+1997,6329023,Trivandrum,India
+1997,6329024,Trivandrum,India
+1997,6329025,Trivandrum,India
+1997,6339658,Macomb,United States
+1997,6341794,Santa Clara,United States
+1997,6343199,Tippecanoe,United States
+1997,6345831,Harbin,China
+1997,6345832,Harbin,China
+1997,6345833,Harbin,China
+1997,6345834,Harbin,China
+1997,6345835,Harbin,China
+1997,6345836,Harbin,China
+1997,6345837,Harbin,China
+1997,6352999,Chesterfield,United States
+1997,6354577,Dongguan,China
+1997,6362516,Jefferson,United States
+1997,6374625,Hyderabad,India
+1997,6374626,Hyderabad,India
+1997,6374627,Hyderabad,India
+1997,6380768,Essex,United States
+1997,6383040,Hyderabad,India
+1997,6383041,Hyderabad,India
+1997,6383815,Delhi,India
+1997,6386201,Bangalore,India
+1997,6386202,Bangalore,India
+1997,6390431,Los Angeles,United States
+1997,6404012,Distrito Federal,Mexico
+1997,6406866,Dutchess,United States
+1997,6415554,Faridabad,India
+1997,6425369,Wuppertal,Germany
+1997,6425370,Lindlar,Germany
+1997,6425371,Wuppertal,Germany
+1997,6425372,Lohmar,Germany
+1997,6425373,Beijing,China
+1997,6425745,Beijing,China
+1997,6428842,Schenectady,United States
+1997,6438074,Distrito Federal,Mexico
+1997,6451329,Chengdu,China
+1997,6451330,Chengdu,China
+1997,6451331,Chengdu,China
+1997,6451332,Chengdu,China
+1997,6451333,Chengdu,China
+1997,6451334,Chengdu,China
+1997,6451335,Chengdu,China
+1997,6496786,Schenectady,United States
+1997,6500375,Delhi,India
+1997,6506778,Shanghai,China
+1997,6506779,Gräfelfing,Germany
+1997,6506780,Planegg,Germany
+1997,6506781,Monterey,United States
+1997,6523022,Allende,Mexico
+1997,6527939,Serra,Brazil
+1997,6534010,Zhuhai,China
+1997,6536539,München,Germany
+1997,6539169,Faridabad,India
+1997,6539171,Faridabad,India
+1997,6539172,Faridabad,India
+1997,6547805,Bangalore,India
+1997,6547806,Allegheny,United States
+1997,6551639,Travis,United States
+1997,6556392,Beijing,China
+1997,6556393,Beijing,China
+1997,6556394,Beijing,China
+1997,6556395,Beijing,China
+1997,6581353,Pinellas,United States
+1997,6601078,Pune,India
+1997,6612361,Travis,United States
+1997,6643698,Saltillo,Mexico
+1997,6643699,Summit,United States
+1997,6645905,Beijing,China
+1997,6645906,Beijing,China
+1997,6645907,Beijing,China
+1997,6645908,Beijing,China
+1997,6647813,Centro-Sul,Brazil
+1997,6647814,Centro-Sul,Brazil
+1997,6647815,Centro-Sul,Brazil
+1997,6651639,San Pedro Garza García,Mexico
+1997,6651640,Monterrey,Mexico
+1997,6651641,San Pedro Garza García,Mexico
+1997,6651642,San Pedro Garza García,Mexico
+1997,6672375,Lucknow,India
+1997,6672376,Lucknow,India
+1997,6672377,Lucknow,India
+1997,6675518,Lucknow,India
+1997,6690812,New Castle,United States
+1997,6693089,Fort Tondiarpet,India
+1997,6698852,Marin,United States
+1997,6698854,Alameda,United States
+1997,6714551,Hyderabad,India
+1997,6730913,Hampshire,United States
+1997,6744436,Joinville,Brazil
+1997,6744437,Primeira R.A,Brazil
+1997,6744438,Joinville,Brazil
+1997,6744439,Joinville,Brazil
+1997,6744440,Joinville,Brazil
+1997,6747367,City of Johannesburg,South Africa
+1997,6753926,Cuernavaca,Mexico
+1997,6753927,San Mateo,United States
+1997,6758259,Mumbai,India
+1997,6758260,Dehra Dun,India
+1997,6758261,Bangalore,India
+1997,6758262,Bangalore,India
+1997,6781385,Antwerpen,Belgium
+1997,6781386,Bracknell Forest,United Kingdom
+1997,6781387,Würzburg,Germany
+1997,6781388,Ekurhuleni,South Africa
+1997,6810684,São José dos Campos,Brazil
+1997,6811956,São Leopoldo,Brazil
+1997,6822183,Faridabad,India
+1997,6822185,Faridabad,India
+1997,6822186,Faridabad,India
+1997,6822187,Faridabad,India
+1997,6823548,Saint Louis,United States
+1997,6823550,Montgomery,United States
+1997,6823551,Montgomery,United States
+1997,6824123,Nagano,Japan
+1997,6824124,Bangalore,India
+1997,6824125,Bangalore,India
+1997,6829927,Union,United States
+1997,6835105,Lucknow,India
+1997,6856269,Vinukonda,India
+1997,6856270,Vinukonda,India
+1997,6856271,Vinukonda,India
+1997,6887412,Bergen,United States
+1997,6891656,Orange,United States
+1997,6903947,Ningbo,China
+1997,6924334,Milwaukee,United States
+1997,6936949,Faridabad,India
+1997,6941326,Essex,United States
+1997,6946767,Ramsey,United States
+1997,6971579,San Mateo,United States
+1997,6973504,Hirakata,Japan
+1997,6975174,Bangalore,India
+1997,7004286,Se,Brazil
+1997,7050969,Washington,United States
+1997,7058184,Saratoga,United States
+1997,7068982,Travis,United States
+1997,7104270,Pune,India
+1997,7104271,Pune,India
+1997,7104272,Pune,India
+1997,7104273,Pune,India
+1997,7104274,Pune,India
+1997,7104275,Pune,India
+1997,7104276,Pune,India
+1997,7104277,Pune,India
+1997,7104278,Pune,India
+1997,7104279,Pune,India
+1997,7111871,Delhi,India
+1997,7119606,São Carlos,Brazil
+1997,7119607,Se,Brazil
+1997,7119608,São Carlos,Brazil
+1997,7134878,Harris,United States
+1997,7139904,Delhi,India
+1997,7139905,Albany,United States
+1997,7139906,Albany,United States
+1997,7167024,Lander,United States
+1997,7167025,City of Johannesburg,South Africa
+1997,7197524,Nelson Mandela Bay,South Africa
+1997,7218684,Lucknow,India
+1997,7218685,Lucknow,India
+1997,7223343,Centro,Brazil
+1997,7224307,Lucknow,India
+1997,7227807,Porto Alegre,Brazil
+1997,7229815,Delhi,India
+1997,7260834,Shanghai,China
+1997,7292079,Distrito Federal,Mexico
+1997,7292080,Santa Clara,United States
+1997,7292081,Santa Clara,United States
+1997,7292082,Santa Clara,United States
+1997,7296477,Fremont,United States
+1997,7310863,Beijing,China
+1997,7323653,Westchester,United States
+1997,7330872,Faridabad,India
+1997,7330873,Faridabad,India
+1997,7330874,Faridabad,India
+1997,7330875,Faridabad,India
+1997,7368793,Cook,United States
+1997,7384504,Baienfurt,Germany
+1997,7409821,Oneida,United States
+1997,7438296,Mexicali,Mexico
+1997,7469968,Brazilia,Brazil
+1997,7469969,Montes Claros,Brazil
+1997,7469970,Montes Claros,Brazil
+1997,7469971,Montes Claros,Brazil
+1997,7471600,Brazilia,Brazil
+1997,7474698,Beijing,China
+1997,7474699,Callaway,United States
+1997,7492106,San Mateo,United States
+1997,7525607,Hyderabad,India
+1997,7554078,Pune,India
+1997,7593354,Se,Brazil
+1997,7629238,Ramsey,United States
+1997,7632904,Xi'an,China
+1997,7668459,Nkonkobe,South Africa
+1997,7715610,Pune,India
+1997,7751643,Bangalore,India
+1997,7758589,Se,Brazil
+1997,7758590,Se,Brazil
+1997,7758591,Se,Brazil
+1997,7786437,São Leopoldo,Brazil
+1997,7786449,Esteio,Brazil
+1997,7801149,Pune,India
+1997,7814353,Maribyrnong,Australia
+1997,7814354,Nkonkobe,South Africa
+1997,7814355,Hillsborough,United States
+1997,7844126,Oakland,United States
+1997,7847076,Zibo,China
+1997,7855800,Joinville,Brazil
+1997,7861015,Chengdu,China
+1997,7885720,Guangzhou,China
+1997,7885721,Guangzhou,China
+1997,7885723,Guangzhou,China
+1997,7885724,Guangzhou,China
+1997,7897670,Mumbai,India
+1997,7901642,Norfolk,United States
+1997,7901643,City of Tshwane,South Africa
+1997,7911731,Santa Clara,United States
+1997,7912355,Miami-Dade,United States
+1997,7918910,Guadalajara,Mexico
+1997,7930272,Shenzhen,China
+1997,7930273,Hefei,China
+1997,7930274,Hangzhou,China
+1997,7930275,Jinan,China
+1997,7930276,Handan,China
+1997,7980044,Gurgaon,India
+1997,7988057,Fayette,United States
+1997,8010479,Santa Clara,United States
+1997,8024722,Dalian,China
+1997,8024724,Dalian,China
+1997,8055932,Se,Brazil
+1997,8114821,Bovenden,Germany
+1997,8114822,Friedland,Germany
+1997,8134782,Oakland,United States
+1997,8141259,Santa Clara,United States
+1997,8149154,Erie,United States
+1997,8151406,Palm Beach,United States
+1997,8165611,Lutry,Switzerland
+1997,8187711,Se,Brazil
+1997,8193987,LaSalle,Canada
+1997,8219756,Rohrendorf bei Krems,Austria
+1997,8225672,Jessamine,United States
+1997,8267179,Pune,India
+1997,8299966,Palm Beach,United States
+1997,8311239,Beijing,China
+1997,8311240,Beijing,China
+1997,8311241,Beijing,China
+1997,8311242,Beijing,China
+1997,8311243,Beijing,China
+1997,8311244,Beijing,China
+1997,8311245,Beijing,China
+1997,8314895,Bangalore,India
+1997,8314896,Bangalore,India
+1997,8314897,Anoka,United States
+1997,8314898,Ramsey,United States
+1997,8317860,Beijing,China
+1997,8317861,Beijing,China
+1997,8317862,Beijing,China
+1997,8317863,Beijing,China
+1997,8317864,Beijing,China
+1997,8317865,Beijing,China
+1997,8332167,Dallas,United States
+1997,8341854,Shanghai,China
+1997,8379565,Lake,United States
+1997,8409536,City of Tshwane,South Africa
+1997,8485005,Bangalore,India
+1997,8540223,Nkonkobe,South Africa
+1997,8631408,Montgomery,United States
+1997,8667477,Pima,United States
+1997,8716666,City of Johannesburg,South Africa
+1997,8725800,Beijing,China
+1997,8725801,Beijing,China
+1997,8725802,Beijing,China
+1997,8787177,Shanghai,China
+1997,8804099,Cuyahoga,United States
+1997,8827376,Ninghe,China
+1997,8852801,Fort Tondiarpet,India
+1997,8852802,Fort Tondiarpet,India
+1997,8852803,Mumbai,India
+1997,8852804,Mumbai,India
+1997,8860508,Nkonkobe,South Africa
+1997,8879691,Monroe,United States
+1997,8971651,Monterrey,Mexico
+1997,8995126,Nkonkobe,South Africa
+1997,8995127,Leamington,Canada
+1997,8997300,Querétaro,Mexico
+1997,8997301,Querétaro,Mexico
+1997,9012797,Palm Beach,United States
+1997,9027887,Los Angeles,United States
+1997,9032656,Badiraguato,Mexico
+1997,9072460,Waukesha,United States
+1997,9099650,Beijing,China
+1997,9099651,Alameda,United States
+1997,9099652,San Mateo,United States
+1997,9102945,Monterrey,Mexico
+1997,9122487,Amstetten,Austria
+1997,9122488,Sankt Pölten,Austria
+1997,9122490,Chester,United States
+1997,9122491,New Castle,United States
+1997,9127777,Schenectady,United States
+1997,9153502,Dutchess,United States
+1997,9183483,Jinhua,China
+1997,9263234,Alipur,India
+1997,9277414,Bangalore,India
+1997,9281456,Pima,United States
+1997,9284913,Santiago,Chile
+1997,9310840,Bangalore,India
+1997,9361086,Vinukonda,India
+1997,9397514,Ghaziabad,India
+1997,9429998,Centro,Brazil
+1997,9429999,Centro,Brazil
+1997,9446434,Lucas,United States
+1997,9460629,Bursa,Turkey
+1997,9467968,Nkonkobe,South Africa
+1997,9605862,Los Angeles,United States
+1997,9634623,Oakland,United States
+1997,9634710,Delhi,India
+1997,9641790,Ningbo,China
+1997,9649266,Greenville,United States
+1997,9731448,Allegheny,United States
+1997,9767444,Centro,Brazil
+1997,9773497,Monterrey,Mexico
+1997,9818853,Santiago,Chile
+1997,9859941,Alameda,United States
+1997,9874938,Schenectady,United States
+1997,9884955,Richmond,United States
+1997,9888917,Oakland,United States
+1997,9905989,City of Johannesburg,South Africa
+1997,9913090,City of Johannesburg,South Africa
+1997,9913091,City of Tshwane,South Africa
+1997,9913092,City of Tshwane,South Africa
+1997,9924804,Delhi,India
+1997,9924805,Delhi,India
+1997,9924806,Delhi,India
+1997,9924807,Delhi,India
+1997,9925476,Raipur,India
+1997,9925477,Nanded,India
+1997,9925478,Mumbai,India
+1997,9926055,São José dos Campos,Brazil
+1997,9930646,Guadalajara,Mexico
+1997,9936600,Alameda,United States
+1997,9937133,Guangzhou,China
+1997,9937134,Guangzhou,China
+1997,9937189,Jinan,China
+1997,9941635,Hampshire,United States
+1997,9941636,Merrimack,United States
+1997,9941637,City of Tshwane,South Africa
+1997,9942065,Dehra Dun,India
+1997,9942066,Dehra Dun,India
+1997,9942067,Dehra Dun,India
+1997,9942068,Dehra Dun,India
+1997,9942069,Dehra Dun,India
+1997,9942070,Dehra Dun,India
+1997,9944727,Mexicali,Mexico
+1997,9944751,Nkonkobe,South Africa
+1997,9946239,Monterrey,Mexico
+1997,9947132,Vinukonda,India
+1997,9947133,Vinukonda,India
+1997,9947134,Vinukonda,India
+1997,9947135,Vinukonda,India
+1997,9947621,Jorhat,India
+1997,9947622,Jorhat,India
+1997,9947623,Jorhat,India
+1997,9948761,Nkonkobe,South Africa
+1997,9948762,Wayne,United States
+1997,9948976,Jundiaí,Brazil
+1997,9949734,Ekurhuleni,South Africa
+1997,9950569,Cuernavaca,Mexico
+1997,9951473,Mumbai,India
+1997,9951945,Ahome,Mexico
+1997,9954466,Pune,India
+1997,9964168,Miranda,Brazil
+1997,9964421,Delhi,India
+1997,9964422,Delhi,India
+1997,9964423,Delhi,India
+1997,9968528,Distrito Federal,Mexico
+1997,9968529,Distrito Federal,Mexico
+1997,9972424,Lerma,Mexico
+1997,9972425,Toluca,Mexico
+1997,9972426,Toluca,Mexico
+1997,9974972,Istanbul,Turkey
+1997,9976568,Santiago,Chile
+1997,9976569,Santiago,Chile
+1997,9976570,Santiago,Chile
+1997,9976571,Santiago,Chile
+1997,9978047,Ekurhuleni,South Africa
+1997,9985336,City of Cape Town,South Africa
+1997,9986487,Bernalillo,United States
+1997,9986905,Shanghai,China
+1997,9989090,Zhuhai,China
+1997,9989091,Zhuhai,China
+1997,9989934,Oneida,United States
+1997,9989935,Gloucester,United States
+1997,9994882,Culiacán,Mexico
+1997,9996608,Melchor Ocampo,Mexico
+1997,9996610,Atizapán de Zaragoza,Mexico
+1997,9996611,Atizapán de Zaragoza,Mexico
+1997,10004797,Centro,Brazil
+1997,10004798,Centro,Brazil
+1997,10016568,Mumbai,India
+1997,10016569,Somerset,United States
+1997,10016570,Fairfield,United States
+1997,10017441,Santiago,Chile
+1997,10019646,Delhi,India
+1997,10019647,Fulton,United States
+1997,10031068,Chengdu,China
+1997,10031069,Chengdu,China
+1997,10031070,Chengdu,China
+1997,10031071,Chengdu,China
+1997,10033414,Toluca,Mexico
+1997,10034702,Distrito Federal,Mexico
+1997,10035347,Ernakulam,India
+1997,10035348,Cochin,India
+1997,10035349,Fort Tondiarpet,India
+1997,10035350,Cochin,India
+1997,10038832,Mumbai,India
+1997,10041653,City of Tshwane,South Africa
+1997,10042544,Bangalore,India
+1997,10042545,Middlesex,United States
+1997,10052608,Bangalore,India
+1997,10052609,Breda,Netherlands
+1997,10052610,Hardinxveld-Giessendam,Netherlands
+1997,10052611,Maassluis,Netherlands
+1997,10052979,Guadalupe,Mexico
+1997,10052980,Guadalupe,Mexico
+1997,10052981,Monterrey,Mexico
+1997,10058364,Querétaro,Mexico
+1997,10058365,Querétaro,Mexico
+1997,10058366,Philadelphia,United States
+1997,10058633,City of Tshwane,South Africa
+1997,10058634,City of Tshwane,South Africa
+1997,10058635,City of Tshwane,South Africa
+1997,10062724,Santa Cecília,Brazil
+1997,10062725,Milwaukee,United States
+1997,10075136,Barra de Macae,Brazil
+1997,10078185,Tultitlán,Mexico
+1997,10080217,Delhi,India
+1997,10080670,Mpofana,South Africa
+1997,10080671,Mpofana,South Africa
+1997,10088553,Nkonkobe,South Africa
+1997,10089576,Pune,India
+1997,10097212,Bangalore,India
+1997,10101271,Ekurhuleni,South Africa
+1997,10104447,Ekurhuleni,South Africa
+1997,10110762,San Andrés Cholula,Mexico
+1997,10111440,Alipur,India
+1997,10111491,Alipur,India
+1997,10111492,Alipur,India
+1997,10112382,Chandigarh,India
+1997,10116034,Haldwani,India
+1997,10118740,Hyderabad,India
+1997,10118741,Hyderabad,India
+1997,10118742,Hyderabad,India
+1997,10125606,Hefei,China
+1997,10125608,Kings,United States
+1997,10128500,Guadalupe,Mexico
+1997,10129373,Fort Tondiarpet,India
+1997,10131113,Huddinge,Sweden
+1997,10131114,Hässleholm,Sweden
+1997,10131115,Hingoli,India
+1997,10131116,Hingoli,India
+1997,10133694,Wuhan,China
+1997,10133695,Cuyahoga,United States
+1997,10133696,Cuyahoga,United States
+1997,10133697,Cuyahoga,United States
+1997,10141093,Ninghe,China
+1997,10141094,Harris,United States
+1997,10148829,Distrito Federal,Mexico
+1997,10149756,Mumbai,India
+1997,10154816,Nkonkobe,South Africa
+1997,10155601,Distrito Federal,Mexico
+1997,10164537,Zhengzhou,China
+1997,10164538,Morris,United States
+1997,10166201,Delhi,India
+1997,10166202,Delhi,India
+1997,10166474,Chandigarh,India
+1997,10168431,Culiacán,Mexico
+1997,10170472,City of Johannesburg,South Africa
+1997,10173407,Bussum,Netherlands
+1997,10173408,Huizen,Netherlands
+1997,10173409,Distrito Federal,Mexico
+1997,10173410,Milwaukee,United States
+1997,10173411,Hennepin,United States
+1997,10173412,Washington,United States
+1997,10182123,Centro,Brazil
+1997,10182124,Centro,Brazil
+1997,10182125,Centro,Brazil
+1997,10182126,Centro,Brazil
+1997,10182127,Centro,Brazil
+1997,10184626,São Bernardo,Brazil
+1997,10185838,Ankara,Turkey
+1997,10185839,Santa Clara,United States
+1997,10189589,Faridabad,India
+1997,10190797,Oostende,Belgium
+1997,10191299,Ghaziabad,India
+1997,10191300,Lucknow,India
+1997,10194319,George,South Africa
+1997,10196236,Cuernavaca,Mexico
+1997,10196458,City of Johannesburg,South Africa
+1997,10196459,City of Johannesburg,South Africa
+1997,10207775,City of Tshwane,South Africa
+1997,10210552,Chatham-Kent,Canada
+1997,10210553,Nkonkobe,South Africa
+1997,10218697,São Carlos,Brazil
+1997,10218698,São Carlos,Brazil
+1997,10218699,Alachua,United States
+1997,10218870,Bangalore,India
+1997,10218871,DeKalb,United States
+1997,10223334,Hyderabad,India
+1997,10224985,Ekurhuleni,South Africa
+1997,10225932,Bangalore,India
+1997,10225933,Bangalore,India
+1997,10225934,Bangalore,India
+1997,10225935,Bangalore,India
+1997,10225936,Bangalore,India
+1997,10225937,Bangalore,India
+1997,10225938,Bangalore,India
+1997,10225939,Santa Clara,United States
+1997,10226631,Bangalore,India
+1997,10230187,Delhi,India
+1997,10237917,Schenectady,United States
+1997,10241683,Faridabad,India
+1997,10241684,Delhi,India
+1997,10241730,Delhi,India
+1997,10242151,Shanghai,China
+1997,10242551,Shenyang,China
+1997,10242552,Shenyang,China
+1997,10249815,Beijing,China
+1997,10249816,Beijing,China
+1997,10254425,City of Tshwane,South Africa
+1997,10254426,City of Tshwane,South Africa
+1997,10257591,Distrito Federal,Mexico
+1997,10263088,Shanghai,China
+1997,10263089,Orange,United States
+1997,10265827,City of Cape Town,South Africa
+1997,10266761,Lucknow,India
+1997,10268624,Port Phillip,Australia
+1997,10269298,Guadalupe,Mexico
+1997,10269299,Monterrey,Mexico
+1997,10269842,Nkonkobe,South Africa
+1997,10271441,Liberdade,Brazil
+1997,10271442,Los Angeles,United States
+1997,10282480,Beijing,China
+1997,10282481,Beijing,China
+1997,10282482,Beijing,China
+1997,10282701,Dadri,India
+1997,10285810,Shijiazhuang,China
+1997,10296556,San Andrés Cholula,Mexico
+1997,10296760,Jaguaribe,Brazil
+1997,10296937,City of Johannesburg,South Africa
+1997,10299930,Beijing,China
+1997,10299931,Middlesex,United States
+1997,10300507,City of Johannesburg,South Africa
+1997,10304137,San Andrés Cholula,Mexico
+1997,10305262,Shenyang Shì,China
+1997,10306998,Ethekwini,South Africa
+1997,10306999,Ethekwini,South Africa
+1997,10307882,Se,Brazil
+1997,10307883,Centro,Brazil
+1997,10307884,Centro,Brazil
+1997,10307885,Niagara,United States
+1997,10308678,Alameda,United States
+1997,10311557,Bangalore,India
+1997,10312060,City of Johannesburg,South Africa
+1997,10312061,City of Johannesburg,South Africa
+1997,10316166,City of Tshwane,South Africa
+1997,10316531,Neuss,Germany
+1997,10316532,Bursa,Turkey
+1997,10323907,City of Cape Town,South Africa
+1997,10326963,München,Germany
+1997,10326964,Daegu,South Korea
+1997,10329403,Mirim doce,Brazil
+1997,10344787,Guangzhou,China
+1997,10347892,Pune,India
+1997,10347893,Pune,India
+1997,10347894,Pune,India
+1997,10347895,Pune,India
+1997,10348417,Istanbul,Turkey
+1997,10358064,Akbarpur,India
+1997,10358065,Hyderabad,India
+1997,10358066,Hyderabad,India
+1997,10358067,Hyderabad,India
+1997,10358068,Hyderabad,India
+1997,10365299,Nicolás Romero,Mexico
+1997,10367296,Delhi,India
+1997,10376956,Rioverde,Mexico
+1997,10376957,Rioverde,Mexico
+1997,10384165,San Pedro Garza García,Mexico
+1997,10384166,San Pedro Garza García,Mexico
+1997,10384801,Beijing,China
+1997,10385096,Monterrey,Mexico
+1997,10388778,Zhenjiang,China
+1997,10388779,Zhenjiang,China
+1997,10388780,Zhenjiang,China
+1997,10388781,Zhenjiang,China
+1997,10389387,Monterrey,Mexico
+1997,10389530,Monterrey,Mexico
+1997,10389531,Dallas,United States
+1997,10390701,Pune,India
+1997,10392974,U.T.P. Oeste,Brazil
+1997,10393744,Distrito Federal,Mexico
+1997,10402268,Uppsala,Sweden
+1997,10404834,Ninghe,China
+1997,10404835,Ninghe,China
+1997,10406856,Guangzhou,China
+1997,10406857,Guangzhou,China
+1997,10406858,Guangzhou,China
+1997,10413486,Monterrey,Mexico
+1997,10413487,Monterrey,Mexico
+1997,10417410,Shanghai,China
+1997,10422632,Centro,Brazil
+1997,10422633,Centro,Brazil
+1997,10424169,Wuhan,China
+1997,10431725,Overath,Germany
+1997,10431850,Nkonkobe,South Africa
+1997,10431851,Mercer,United States
+1997,10431852,Livingston,United States
+1997,10431853,Wayne,United States
+1997,10438613,Ningbo,China
+1997,10438614,Ningbo,China
+1997,10440304,Montréal,Canada
+1997,10440305,Ethekwini,South Africa
+1997,10440918,Shanghai,China
+1997,10440919,Bergen,United States
+1997,10440920,Prince George,United States
+1997,10445726,Istanbul,Turkey
+1997,10456182,Ourinhos,Brazil
+1997,10456820,Travis,United States
+1997,10456821,Travis,United States
+1997,10460204,Lucknow,India
+1997,10461396,Nkonkobe,South Africa
+1997,10461397,Nkonkobe,South Africa
+1997,10461538,Santa Bárbara d'Oeste,Brazil
+1997,10462907,Ekurhuleni,South Africa
+1997,10463949,Beijing,China
+1997,10467896,Mumbai,India
+1997,10467899,Thane,India
+1997,10480149,Mumbai,India
+1997,10483709,City of Johannesburg,South Africa
+1997,10485040,Vinukonda,India
+1997,10486339,Cape Breton,Canada
+1997,10498126,Beijing,China
+1997,10498127,Beijing,China
+1997,10498128,Beijing,China
+1997,10499672,Xiamen,China
+1997,10501830,Vadodara,India
+1997,10503504,Delhi,India
+1997,10507927,León,Mexico
+1997,10507928,Cadereyta Jiménez,Mexico
+1997,10507930,San Juan del Río,Mexico
+1997,10508289,São José dos Campos,Brazil
+1997,10514265,Pittsburg,United States
+1997,10517093,Chengalpattu,India
+1997,10525142,Beijing,China
+1997,10531590,Fangchenggang,China
+1997,10534677,Xi'an,China
+1997,10534679,Xi'an,China
+1997,10549700,Broward,United States
+1997,10549701,Harrison,United States
+1997,10552932,Pune,India
+1997,10553864,Rosales,Mexico
+1997,10557402,Cadereyta Jiménez,Mexico
+1997,10557403,Cadereyta Jiménez,Mexico
+1997,10557404,Cadereyta Jiménez,Mexico
+1997,10560181,Rajpura,India
+1997,10563093,San Diego,United States
+1997,10565226,Distrito Federal,Mexico
+1997,10565406,Bangalore,India
+1997,10565407,Larimer,United States
+1997,10567971,Rosales,Mexico
+1997,10567972,El Paso,United States
+1997,10572050,Porto Alegre,Brazil
+1997,10572148,Mysore,India
+1997,10574974,Cariacica,Brazil
+1997,10574975,Vitoria,Brazil
+1997,10574976,Serra,Brazil
+1997,10574977,Serra,Brazil
+1997,10574978,Serra,Brazil
+1997,10574979,Vitoria,Brazil
+1997,10574980,Vitoria,Brazil
+1997,10576425,Cuernavaca,Mexico
+1997,10576888,Cook,United States
+1997,10576889,Dupage,United States
+1997,10578047,Burlington,United States
+1997,10579967,Santiago,Chile
+1997,10579968,Santiago,Chile
+1997,10579970,Erie,United States
+1997,10579971,Erie,United States
+1997,10579972,Erie,United States
+1997,10586789,Cook,United States
+1997,10602928,Mumbai,India
+1997,10604346,Nkonkobe,South Africa
+1997,10604347,Oakland,United States
+1997,10604348,Wayne,United States
+1997,10605895,Beijing,China
+1997,10608014,Beijing,China
+1997,10608606,Beijing,China
+1997,10610639,Dalian,China
+1997,10610640,Montgomery,United States
+1997,10611360,Centro,Brazil
+1997,10611361,Centro,Brazil
+1997,10611861,Zibo,China
+1997,10611862,Santa Clara,United States
+1997,10612533,Ji An,China
+1997,10613321,Delhi,India
+1997,10613322,Montgomery,United States
+1997,10613404,Vitoria,Brazil
+1997,10613405,Vitoria,Brazil
+1997,10613406,Vitoria,Brazil
+1997,10614757,Panaji,India
+1997,10616014,Monroe,United States
+1997,10620421,Piracicaba,Brazil
+1997,10623121,City of Johannesburg,South Africa
+1997,10625623,Washington,United States
+1997,10625624,City of Johannesburg,South Africa
+1997,10626564,Lucknow,India
+1997,10626565,Lucknow,India
+1997,10626566,Sakoli,India
+1997,10626567,Lucknow,India
+1997,10626568,Lucknow,India
+1997,10626569,Lucknow,India
+1997,10628761,Santiago,Chile
+1997,10629808,Se,Brazil
+1997,10630216,Shenzhen,China
+1997,10635340,Se,Brazil
+1997,10637498,Naucalpan de Juárez,Mexico
+1997,10640312,Guadalajara,Mexico
+1997,10640313,Guadalajara,Mexico
+1997,10640314,Guadalajara,Mexico
+1997,10640315,Guadalajara,Mexico
+1997,10640316,Guadalajara,Mexico
+1997,10641315,Santiago,Chile
+1997,10644430,Shenzhen,China
+1997,10644431,San Bernardino,United States
+1997,10644649,Beijing,China
+1997,10644650,Lake,United States
+1997,10644651,Dupage,United States
+1997,10646151,Sakoli,India
+1997,10653066,Shanghai,China
+1997,10660407,Mungaoli,India
+1997,10660408,Mungaoli,India
+1997,10661316,Beijing,China
+1997,10661620,Pune,India
+1997,10661621,Ranchi,India
+1997,10661622,Ranchi,India
+1997,10661623,Ranchi,India
+1997,10661624,Ranchi,India
+1997,10663712,Beijing,China
+1997,10663713,Beijing,China
+1997,10666625,Beijing,China
+1997,10666626,Beijing,China
+1997,10670018,Los Angeles,United States
+1997,10672791,Santiago,Chile
+1997,10672792,Santiago,Chile
+1997,10672793,Santiago,Chile
+1997,10672794,Santiago,Chile
+1997,10672795,Santiago,Chile
+1997,10672796,Santiago,Chile
+1997,10677472,Cadereyta Jiménez,Mexico
+1997,10680819,Shanghai,China
+1997,10680820,Montgomery,United States
+1997,10695628,Hyderabad,India
+1997,10695629,Arlington,United States
+1997,10702252,Campinas,Brazil
+1997,10702893,City of Tshwane,South Africa
+1997,10702894,Ekurhuleni,South Africa
+1997,10704248,Cuernavaca,Mexico
+1997,10714865,Nogales,Mexico
+1997,10719285,Faridabad,India
+1997,10719286,Gurgaon,India
+1997,10719287,Faridabad,India
+1997,10720798,Hanmakonda,India
+1997,10722969,Rpa 3,Brazil
+1997,10724060,Saltillo,Mexico
+1997,10725485,Taiyuan,China
+1997,10725487,Travis,United States
+1997,10725590,Schenectady,United States
+1997,10727367,Ahmadabad,India
+1997,10727368,Kennebec,United States
+1997,10727370,Ahmadabad,India
+1997,10727886,San Juan,United States
+1997,10729883,Böheimkirchen,Austria
+1997,10731621,Soledad de Graciano Sánchez,Mexico
+1997,10731622,Celaya,Mexico
+1997,10731623,Querétaro,Mexico
+1997,10731624,San Luis Potosí,Mexico
+1997,10731625,Santa Cruz de Juventino Rosas,Mexico
+1997,10733292,Pune,India
+1997,10735324,Bangalore,India
+1997,10737671,Bangalore,India
+1997,10743066,Mumbai,India
+1997,10743243,Bangalore,India
+1997,10749682,Nkonkobe,South Africa
+1997,10749683,Nkonkobe,South Africa
+1997,10749684,Sonoma,United States
+1997,10749685,San Bernardino,United States
+1997,10753264,City of Cape Town,South Africa
+1997,10753265,City of Cape Town,South Africa
+1997,10754569,Lucknow,India
+1997,10754570,Lucknow,India
+1997,10754571,Lucknow,India
+1997,10756498,München,Germany
+1997,10756499,Ilmenau,Germany
+1997,10756500,Chirawa,India
+1997,10756501,Chirawa,India
+1997,10757019,Atizapán de Zaragoza,Mexico
+1997,10757020,Rutherford,United States
+1997,10757279,Shanghai,China
+1997,12471631,Gebze,Turkey
+1997,12477580,Kleinmachnow,Germany
+1997,12506867,Joinville,Brazil
+1997,12518092,Vinhedo,Brazil
+1997,12519166,Langenfeld (Rhld.),Germany
+1997,12521414,Langenfeld (Rhld.),Germany
+1997,12529410,Joinville,Brazil
+1997,12532265,Joinville,Brazil
+1997,12537050,Bragança Paulista,Brazil
+1997,12537601,Hamilton,United States
+1997,12539303,Gurgaon,India
+1997,12541410,Ocoyucan,Mexico
+1997,12561889,Nanchang,China
+1997,12586672,Bad Dürkheim,Germany
+1997,12651337,Drakenstein,South Africa
+1997,12688285,Diadema,Brazil
+1997,12697376,City of Cape Town,South Africa
+1997,12698503,São Paulo,Brazil
+1997,12974785,Jardim Belval,Brazil
+1997,12978702,Yokohama,Japan
+1997,12986734,Euskirchen,Germany
+1997,12990017,City of Cape Town,South Africa
+1997,12990950,Vinhedo,Brazil
+1997,12992747,Stuttgart,Germany
+1997,12992748,Arnsberg,Germany
+1997,12997104,Selters (Westerwald),Germany
+1997,12997105,Monheim am Rhein,Germany
+1997,12998854,Beijing,China
+1997,13000780,Oyama,Japan
+1997,13002043,Langenfeld (Rhld.),Germany
+1997,13003694,Bergisch Gladbach,Germany
+1997,13005373,Tatuape,Brazil
+1997,13005383,Santana de Parnaíba,Brazil
+1997,13005578,Frankfurt am Main,Germany
+1997,13006092,Langenfeld (Rhld.),Germany
+1997,13011181,Ballerup,Denmark
+1997,13014222,Joinville,Brazil
+1997,13014223,Joinville,Brazil
+1997,13042603,Burscheid,Germany
+1997,13048451,Joinville,Brazil
+1997,13048459,Jardim Paulista,Brazil
+1997,13053188,Shimotsuke,Japan
+1997,13084289,Hirakata,Japan
+1997,13091521,Hamilton,United States
+1997,13092725,Pomezia,Italy
+1997,13094307,Hamilton,United States
+1997,13104424,Hyderabad,India
+1997,13119896,Istanbul,Turkey
+1997,13132703,City of Tshwane,South Africa
+1997,13160269,City of Johannesburg,South Africa
+1997,13163698,Joinville,Brazil
+1997,13178880,Jinan,China
+1997,13367071,Furesø,Denmark
+1997,13412504,Gladsaxe,Denmark
+1997,13453091,Ringerike,Norway
+1997,13456900,Marion,United States
+1997,13461199,Marion,United States
+1997,13461608,Tokushima,Japan
+1997,13472148,Honolulu,United States
+1997,13485729,Hyderabad,India
+1997,13490066,Anqing,China
+1997,13506810,Old Heritage City,India
+1997,13506811,Gurgaon,India
+1997,13512806,City of Johannesburg,South Africa
+1997,13513859,Uda,Japan
+1997,13513860,Tokushima,Japan
+1997,13513861,Shenzhen,China
+1997,13513862,Suzhou,China
+1997,13517269,Gladsaxe,Denmark
+1997,13517333,Distrito Federal,Mexico
+1997,13520303,Istanbul,Turkey
+1997,13522471,Joinville,Brazil
+1997,13522472,São José dos Campos,Brazil
+1997,13522664,Hyderabad,India
+1997,13523375,Zhengzhou,China
+1997,13523376,Zhengzhou,China
+1997,13523627,Marion,United States
+1997,13523628,Marion,United States
+1997,13523629,Chandragiri,India
+1997,13523630,Boone,United States
+1997,13523631,Marion,United States
+1997,13523632,Marion,United States
+1997,13523633,Marion,United States
+1997,13525251,Kocaeli Merkezi,Turkey
+1997,13525507,Beijing,China
+1997,13525603,São Caetano do Sul,Brazil
+1997,13526577,Istanbul,Turkey
+1997,13532716,Mumbai,India
+1997,13536104,Leverkusen,Germany
+1997,13538677,Istanbul,Turkey
+1997,13538678,Istanbul,Turkey
+1997,13540114,Nanchang,China
+1997,13540115,Nanchang,China
+1997,13542721,Kocaeli Merkezi,Turkey
+1997,13542722,Kocaeli Merkezi,Turkey
+1997,13542724,Enez,Turkey
+1997,13542725,Enez,Turkey
+1997,13547711,San Agustín Tlaxiaca,Mexico
+1997,13548231,Joinville,Brazil
+1997,13548658,Leverkusen,Germany
+1997,13548659,Düsseldorf,Germany
+1997,13549601,Jardim Paulista,Brazil
+1997,13550822,Wuppertal,Germany
+1997,13550823,Monheim am Rhein,Germany
+1997,13566021,City of Tshwane,South Africa
+1997,13567363,Bangalore,India
+1997,14642781,Zhuhai,China
+1997,14644057,City of Tshwane,South Africa
+1997,15389606,Se,Brazil
+1997,15405366,Botafogo,Brazil
+1997,15405451,Jacareí,Brazil
+1997,15405452,São José dos Campos,Brazil
+1997,15405573,Joinville,Brazil
+1997,15695344,Barra da Tijuca,Brazil
+1997,15706027,São Leopoldo,Brazil
+1997,15717011,São Caetano do Sul,Brazil
+1997,15717020,Matriz,Brazil
+1997,15717021,Matriz,Brazil
+1997,15717022,Joinville,Brazil
+1997,15717023,Joinville,Brazil
+1997,15717024,Joinville,Brazil
+1997,15717025,Joinville,Brazil
+1997,15717026,Joinville,Brazil
+1997,15717080,Brazilia,Brazil
+1997,15717117,Ilha do Governador,Brazil
+1997,15717142,Republica,Brazil
+1997,15717161,Pampulha,Brazil
+1997,15717162,Pampulha,Brazil
+1997,15717168,Centro-Sul,Brazil
+1997,15729599,Mooca,Brazil
+1997,15729608,Campo Belo,Brazil
+1997,15729617,Porto Alegre,Brazil
+1997,15729620,Itaim Bibi,Brazil
+1997,15729654,Centro,Brazil
+1997,15729662,Barueri,Brazil
+1997,15729663,Santa Felicidade,Brazil
+1997,15729665,Jundiaí,Brazil
+1997,15729668,Campinas,Brazil
+1997,15729669,Campinas,Brazil
+1997,15729698,Paranapanema,Brazil
+1997,15729703,Votuporanga,Brazil
+1997,15729708,Barra da Tijuca,Brazil
+1997,15729709,Iraja,Brazil
+1997,15729710,Nova Almeida,Brazil
+1997,15729721,Jundiaí,Brazil
+1997,15729754,Souzas,Brazil
+1997,15729758,Joinville,Brazil
+1997,15729809,Campinas,Brazil
+1997,15729841,Unidade Territorial I,Brazil
+1997,15729849,Centro-Sul,Brazil
+1997,15729851,Joinville,Brazil
+1997,15729852,Joinville,Brazil
+1997,16240344,Mississauga,Canada
+1997,16396529,Foshan,China
+1997,16476377,Faridabad,India
+1997,16484838,Hyderabad,India
+1997,16487622,Mumbai,India
+1997,16513339,Suzhou,China
+1997,16533463,Chandigarh,India
+1997,16543626,Niterói,Brazil
+1997,16543627,Vila Isabel,Brazil
+1997,16545524,Shenzhen,China
+1997,16545526,Shanghai,China
+1997,16545527,Xi'an,China
+1997,16545529,Nanjing,China
+1997,16554646,Erkrath,Germany
+1997,16566332,Shenzhen,China
+1997,16569641,Shanghai,China
+1997,16569642,Shanghai,China
+1997,16575316,Köln,Germany
+1997,16575318,Nicolás Romero,Mexico
+1997,16582642,Vancouver,Canada
+1997,16582644,Hangzhou,China
+1997,16582645,Haikou,China
+1997,16595220,Delhi,India
+1997,16595224,Faridabad,India
+1997,16595225,Faridabad,India
+1997,16595226,Lalpur,India
+1997,16596626,Tultitlán,Mexico
+1997,16603842,Nicolás Romero,Mexico
+1997,16603843,Nicolás Romero,Mexico
+1997,16603844,Distrito Federal,Mexico
+1997,16604908,City of Johannesburg,South Africa
+1997,16605932,Beijing,China
+1997,16606333,Nanchong,China
+1997,16609105,City of Johannesburg,South Africa
+1997,16610159,Limeira,Brazil
+1997,16629209,Naucalpan de Juárez,Mexico
+1997,16629210,Naucalpan de Juárez,Mexico
+1997,16630498,Tianjin,China
+1997,16631697,Nanjing,China
+1997,16631858,Beijing,China
+1997,16778342,Beijing,China
+1997,16799966,Beijing,China
+1997,16799967,Beijing,China
+1997,16837400,Washtenaw,United States
+1997,16931419,Chengdu,China
+1997,17356364,Beijing,China
+1997,17938997,Shanghai,China
+1997,17939075,Wuhai,China
+1997,17939192,Beijing,China
+1997,17939194,Shanghai,China
+1997,17939195,Shanghai,China
+1997,17939196,Shanghai,China
+1997,17939306,Beijing,China
+1997,17939456,Dalian,China
+1997,17939620,Beijing,China
+1997,17939622,Beijing,China
+1997,17939750,Hangzhou,China
+1997,17939848,Xi'an,China
+1997,17939933,Guangzhou,China
+1997,17940312,Shanghai,China
+1997,17940499,Qingdao,China
+1997,17940754,Shanghai,China
+1997,17941523,Changzhou,China
+1997,17942319,Beijing,China
+1997,17942341,Beijing,China
+1997,17942421,Wuhan,China
+1997,17942428,Shanghai,China
+1997,17942710,Shenzhen,China
+1997,17943256,Guilin,China
+1997,17943257,Guilin,China
+1997,17943733,Beijing,China
+1997,17943782,Beijing,China
+1997,17943954,Beijing,China
+1997,17944163,Neijiang,China
+1997,17944186,Beijing,China
+1997,17944219,Suzhou,China
+1997,17944221,Shanghai,China
+1997,17944223,Jinan,China
+1997,17944224,Jinan,China
+1997,17944225,Jinan,China
+1997,17944226,Jinan,China
+1997,17944261,Beijing,China
+1997,17944262,Contra Costa,United States
+1997,17944263,Alameda,United States
+1997,17944264,Contra Costa,United States
+1997,17944273,Nanjing,China
+1997,17944275,Shaoxing,China
+1997,17944303,Anyang,China
+1997,17944318,Nantong,China
+1997,17944336,Qiqihar,China
+1997,17944348,Beijing,China
+1997,17944349,Beijing,China
+1997,17944350,Beijing,China
+1997,17944368,Guangzhou,China
+1997,17944375,Ningbo,China
+1997,17944376,Shanghai,China
+1997,17944377,Shanghai,China
+1997,17944379,Beijing,China
+1997,17944383,Wuhan,China
+1997,17944384,Wuhan,China
+1997,17944389,Shanghai,China
+1997,17944390,Shanghai,China
+1997,17944391,Shanghai,China
+1997,17944392,Zibo,China
+1997,17944403,Shanghai,China
+1997,17944404,Shanghai,China
+1997,17944405,Shanghai,China
+1997,17944406,Beijing,China
+1997,17944411,Shenzhen,China
+1997,17944418,Beijing,China
+1997,17944421,Hangzhou,China
+1997,17944423,Hangzhou,China
+1997,17944433,Zhengzhou,China
+1997,17944435,Zhuhai,China
+1997,17944442,Beijing,China
+1997,17944443,Beijing,China
+1997,17944444,Beijing,China
+1997,17944445,Beijing,China
+1997,17944446,Beijing,China
+1997,17944447,Jixi,China
+1997,17944448,Luliang,China
+1997,17944449,Qingdao,China
+1997,17944454,Beijing,China
+1997,17944456,Zhengzhou,China
+1997,17944457,Shanghai,China
+1997,17944458,Shanghai,China
+1997,17944459,Shanghai,China
+1997,17944460,Shanghai,China
+1997,17944473,Beijing,China
+1997,17944474,Beijing,China
+1997,17944475,Beijing,China
+1997,17944476,Beijing,China
+1997,17944477,Beijing,China
+1997,17944478,Beijing,China
+1997,17944479,Beijing,China
+1997,17944481,Qingdao,China
+1997,17944482,Qingdao,China
+1997,17944483,Qingdao,China
+1997,17944484,Qingdao,China
+1997,17944485,Qingdao,China
+1997,17944491,Harbin,China
+1997,17944507,Laibin,China
+1997,17944515,Beijing,China
+1997,17944517,Beijing,China
+1997,17944528,Beijing,China
+1997,17944531,Qingdao,China
+1997,17944532,Qingdao,China
+1997,17944533,Qingdao,China
+1997,17944537,Dongying,China
+1997,17944541,Wuxi,China
+1997,17944551,Jinan,China
+1997,17944552,Shanghai,China
+1997,17944556,Xi'an,China
+1997,17944557,Fuzhou,China
+1997,17944558,Shenyang,China
+1997,17944569,Beijing,China
+1997,17944570,Chengdu,China
+1997,17944571,Chengdu,China
+1997,17944572,Liling,China
+1997,17944578,Mudanjiang,China
+1997,17944579,Los Angeles,United States
+1997,17944582,Foshan,China
+1997,17944584,Shanghai,China
+1997,17944592,Tianjin,China
+1997,17944593,Tianjin,China
+1997,17944594,Tianjin,China
+1997,17944595,Tianjin,China
+1997,17946690,Beijing,China
+1997,17956501,Anshan,China
+1997,19460429,Shenzhen,China
+1997,24291430,Hyderabad,India
+1997,24295110,Rodgau,Germany
+1997,24345684,Barra da Tijuca,Brazil
+1997,24354269,Bergisch Gladbach,Germany
+1997,24543062,San Andrés Cholula,Mexico
+1997,25005173,Vadodara,India
+1997,25067050,Faridabad,India
+1997,25072903,Istanbul,Turkey
+1997,25082487,Copacabana,Brazil
+1997,25084899,Chihuahua,Mexico
+1997,25518324,Santa Felicidade,Brazil
+1997,25633460,Abano Terme,Italy
+1997,25640888,Tlokwe City Council,South Africa
+1997,25640889,Tlokwe City Council,South Africa
+1997,25641423,City of Tshwane,South Africa
+1997,25641424,Ekurhuleni,South Africa
+1997,25641425,City of Tshwane,South Africa
+1997,25641950,Bergen,United States
+1997,25641951,City of Johannesburg,South Africa
+1997,25643393,Los Angeles,United States
+1997,25643825,Santa Bárbara d'Oeste,Brazil
+1997,25643910,Guangzhou,China
+1997,25643911,Shanghai,China
+1997,25643975,Santiago,Chile
+1997,25643976,Los Angeles,United States
+1997,25644473,City of Tshwane,South Africa
+1997,25644474,City of Tshwane,South Africa
+1997,25644475,Mangaung,South Africa
+1997,25673757,City of Cape Town,South Africa
+1997,25704929,Gebze,Turkey
+1997,25806213,Huichapan,Mexico
+1997,25806214,Guadalupe,Mexico
+1997,25806215,San Pedro Garza García,Mexico
+1997,25806216,Monterrey,Mexico
+1997,25806217,San Pedro Garza García,Mexico
+1997,25806218,Monterrey,Mexico
+1997,26368725,Pori,Finland
+1997,26472916,Valparaíso,Brazil
+1997,26475750,Ulvila,Finland
+1997,26475751,Pori,Finland
+1997,26475752,Espoo,Finland
+1997,26475753,Espoo,Finland
+1997,26475754,Vantaa,Finland
+1997,26475755,Santiago,Chile
+1997,29562174,KwaDukuza,South Africa
+1997,29666991,Midvaal,South Africa
+1997,32801272,Jindo,South Korea
+1997,33507527,Naucalpan de Juárez,Mexico
+1997,33507530,Victoria,Mexico
+1997,33507531,Victoria,Mexico
+1997,33507532,Victoria,Mexico
+1997,33507550,Naucalpan de Juárez,Mexico
+1997,33507553,Tultitlán,Mexico
+1997,33507575,Distrito Federal,Mexico
+1997,33514238,Naucalpan de Juárez,Mexico
+1997,33514245,Naucalpan de Juárez,Mexico
+1997,33514246,Naucalpan de Juárez,Mexico
+1997,33514249,Distrito Federal,Mexico
+1997,33514250,Distrito Federal,Mexico
+1997,33514252,Distrito Federal,Mexico
+1997,33514256,Centro,Mexico
+1997,33514274,Chiconcuac,Mexico
+1997,33514275,Cajeme,Mexico
+1997,33514278,Chiconcuac,Mexico
+1997,35185031,Mumbai,India
+1997,36668244,Istanbul,Turkey
+1997,36671676,Rudersdal,Denmark
+1997,36671679,Istanbul,Turkey
+1997,36673413,Kazan,Turkey
+1997,36673479,Istanbul,Turkey
+1997,36990273,Middlesex,United States
+1997,37119460,Charlottesville,United States
+1997,37119461,Charlottesville,United States
+1997,37750806,Mumbai,India
+1997,37775261,Winnipeg,Canada
+1997,37790096,Shenzhen,China
+1997,37800397,Beijing,China
+1997,37800398,Beijing,China
+1997,37805581,Bragança Paulista,Brazil
+1997,37810637,City of Tshwane,South Africa
+1997,37823087,Steve Tshwete,South Africa
+1997,42702438,Tianjin,China
+1997,44877816,Santiago,Chile
+1997,44878126,Wuhan,China
+1997,44880661,Lhasa,China
+1997,44881262,Delhi,India
+1997,44881264,Delhi,India
+1997,44881576,Delhi,India
+1997,44888702,San Mateo Atenco,Mexico
+1997,44892211,Naucalpan de Juárez,Mexico
+1997,46937781,Barao de Geraldo,Brazil
+1997,46944390,Santo Amaro,Brazil
+1997,46944393,Mauá,Brazil
+1997,46949283,Jardim São Luis,Brazil
+1997,46949288,Barao de Geraldo,Brazil
+1997,46967456,Pune,India
+1997,46980860,Chandannagar,India
+1997,46980871,Lucknow,India
+1997,46988362,Lucknow,India
+1997,47001052,Lucknow,India
+1997,47004266,Lucknow,India
+1997,47016675,Lucknow,India
+1997,47042159,Lucknow,India
+1997,47111568,Ekurhuleni,South Africa
+1997,47122546,Lucknow,India
+1997,49128791,Vinhedo,Brazil
+1997,49675171,Bursa,Turkey
+1997,51900048,São João d'Aliança,Brazil
+1997,51971799,São João d'Aliança,Brazil
+1997,52091231,Lucknow,India
+1997,52140268,Lucknow,India
+1997,52213379,Lucknow,India
+1997,52254223,Lucknow,India
+1997,52255217,Lucknow,India
+1997,52904363,Pampulha,Brazil
+1997,52971468,Centro-Sul,Brazil
+1997,53090369,Pampulha,Brazil
+1997,53222643,Norte,Brazil
+1997,53222920,Pampulha,Brazil

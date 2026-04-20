@@ -1,0 +1,106 @@
+year,city_1,country_1,city_2,country_2,weight
+1998,Allegheny,United States,Ankara,Turkey,2
+1998,Allegheny,United States,Fairfax,United States,2
+1998,Allegheny,United States,New York,United States,2
+1998,Allegheny,United States,Union,United States,2
+1998,Ankara,Turkey,Fairfax,United States,2
+1998,Ankara,Turkey,Harris,United States,1
+1998,Ankara,Turkey,Monroe,United States,1
+1998,Ankara,Turkey,New York,United States,2
+1998,Ankara,Turkey,Union,United States,2
+1998,Arlington,United States,Coos,United States,1
+1998,Arlington,United States,Essex,United States,2
+1998,Arlington,United States,Middlesex,United States,1
+1998,Arlington,United States,Mumbai,India,1
+1998,Bangalore,India,Santa Clara,United States,2
+1998,Bangalore,India,Somerset,United States,1
+1998,Bangalore,India,Union,United States,1
+1998,Beijing,China,King,United States,8
+1998,Beijing,China,Santa Clara,United States,1
+1998,Bristol,United States,Middlesex,United States,1
+1998,Bristol,United States,Nanjing,China,1
+1998,Bristol,United States,Norfolk,United States,3
+1998,Bristol,United States,San Benito,United States,1
+1998,Bristol,United States,Santa Clara,United States,1
+1998,Bristol,United States,Santa Cruz,United States,1
+1998,Bristol,United States,Seneca,United States,1
+1998,Bristol,United States,Worcester,United States,1
+1998,Centro,Brazil,Santa Clara,United States,1
+1998,Centro,Brazil,Tompkins,United States,1
+1998,Coimbatore,India,Delhi,India,1
+1998,Cook,United States,Yenişehir,Turkey,1
+1998,Coos,United States,Essex,United States,2
+1998,Coos,United States,Middlesex,United States,1
+1998,Coos,United States,Mumbai,India,1
+1998,Delhi,India,Santa Clara,United States,5
+1998,Delhi,India,Travis,United States,2
+1998,Delhi,India,Wake,United States,2
+1998,Delhi,India,Westchester,United States,2
+1998,Distrito Federal,Mexico,Longueil,Canada,1
+1998,Distrito Federal,Mexico,Montréal,Canada,5
+1998,Distrito Federal,Mexico,Verdun,Canada,1
+1998,Drakenstein,South Africa,Maricopa,United States,3
+1998,Essex,United States,Middlesex,United States,2
+1998,Essex,United States,Mumbai,India,2
+1998,Fairfax,United States,New York,United States,2
+1998,Fairfax,United States,Union,United States,2
+1998,Franklin,United States,Harris,United States,1
+1998,Franklin,United States,Multnomah,United States,1
+1998,Franklin,United States,Mumbai,India,2
+1998,Franklin,United States,Union,United States,1
+1998,Harris,United States,Monroe,United States,1
+1998,Harris,United States,Multnomah,United States,1
+1998,Harris,United States,Mumbai,India,2
+1998,Harris,United States,Union,United States,1
+1998,Hyderabad,India,Westchester,United States,2
+1998,King,United States,Santa Clara,United States,2
+1998,Longueil,Canada,Montréal,Canada,5
+1998,Longueil,Canada,Verdun,Canada,1
+1998,Middlesex,United States,Mumbai,India,1
+1998,Middlesex,United States,Nanjing,China,1
+1998,Middlesex,United States,Norfolk,United States,3
+1998,Middlesex,United States,San Benito,United States,1
+1998,Middlesex,United States,Santa Clara,United States,1
+1998,Middlesex,United States,Santa Cruz,United States,1
+1998,Middlesex,United States,Seneca,United States,1
+1998,Middlesex,United States,Worcester,United States,1
+1998,Montréal,Canada,Verdun,Canada,5
+1998,Multnomah,United States,Mumbai,India,2
+1998,Multnomah,United States,Union,United States,1
+1998,Mumbai,India,Union,United States,2
+1998,Mumbai,India,Wake,United States,1
+1998,Nanjing,China,Norfolk,United States,3
+1998,Nanjing,China,San Benito,United States,1
+1998,Nanjing,China,Santa Clara,United States,1
+1998,Nanjing,China,Santa Cruz,United States,1
+1998,Nanjing,China,Seneca,United States,1
+1998,Nanjing,China,Worcester,United States,1
+1998,New York,United States,Union,United States,2
+1998,Norfolk,United States,San Benito,United States,3
+1998,Norfolk,United States,Santa Clara,United States,3
+1998,Norfolk,United States,Santa Cruz,United States,3
+1998,Norfolk,United States,Seneca,United States,3
+1998,Norfolk,United States,Worcester,United States,3
+1998,Pune,India,San Francisco,United States,2
+1998,Pune,India,Santa Clara,United States,4
+1998,San Benito,United States,Santa Clara,United States,1
+1998,San Benito,United States,Santa Cruz,United States,1
+1998,San Benito,United States,Seneca,United States,1
+1998,San Benito,United States,Worcester,United States,1
+1998,San Francisco,United States,Santa Clara,United States,8
+1998,Santa Clara,United States,Santa Cruz,United States,1
+1998,Santa Clara,United States,Scott,United States,1
+1998,Santa Clara,United States,Seneca,United States,1
+1998,Santa Clara,United States,Tompkins,United States,1
+1998,Santa Clara,United States,Travis,United States,4
+1998,Santa Clara,United States,Wake,United States,4
+1998,Santa Clara,United States,Westchester,United States,2
+1998,Santa Clara,United States,Worcester,United States,1
+1998,Santa Clara,United States,Xi'an,China,3
+1998,Santa Clara,United States,Zapopan,Mexico,1
+1998,Santa Cruz,United States,Seneca,United States,1
+1998,Santa Cruz,United States,Worcester,United States,1
+1998,Scott,United States,Zapopan,Mexico,1
+1998,Seneca,United States,Worcester,United States,1
+1998,Somerset,United States,Union,United States,1
+1998,Travis,United States,Wake,United States,2

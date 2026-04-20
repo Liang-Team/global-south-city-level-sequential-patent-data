@@ -1,0 +1,808 @@
+person_id,city,country,period
+8543272,Porto Alegre,Brazil,1980-1982
+46950294,Brazilia,Brazil,1980-1982
+46944384,Brazilia,Brazil,1980-1982
+46938252,Zona 3,Brazil,1980-1982
+8543271,Porto Alegre,Brazil,1980-1982
+8541497,Se,Brazil,1980-1982
+8482131,City of Cape Town,South Africa,1980-1982
+2348430,City of Tshwane,South Africa,1980-1982
+2348657,Ekurhuleni,South Africa,1980-1982
+2350153,City of Tshwane,South Africa,1980-1982
+2350154,Tlokwe City Council,South Africa,1980-1982
+2350155,City of Tshwane,South Africa,1980-1982
+2350156,City of Tshwane,South Africa,1980-1982
+2357300,Monash,Australia,1980-1982
+2357301,Nelson Mandela Bay,South Africa,1980-1982
+2357302,Mornington Peninsula,Australia,1980-1982
+2359628,Lagoa,Brazil,1980-1982
+2360247,Cristalina,Brazil,1980-1982
+2362693,Darmstadt,Germany,1980-1982
+2362694,Centro,Brazil,1980-1982
+2362695,Strasbourg,France,1980-1982
+2362696,Ober-Ramstadt,Germany,1980-1982
+2365062,Saúde,Brazil,1980-1982
+8164248,City of Johannesburg,South Africa,1980-1982
+8165771,Se,Brazil,1980-1982
+8166372,Ambad,India,1980-1982
+8166373,Giridih,India,1980-1982
+8166374,Giridih,India,1980-1982
+8175302,Monterrey,Mexico,1980-1982
+8179922,Istanbul,Turkey,1980-1982
+8183991,Indore,India,1980-1982
+8187315,Mazatlán,Mexico,1980-1982
+8195893,Zaragoza,Mexico,1980-1982
+8200937,Tepotzotlán,Mexico,1980-1982
+8203170,Distrito Federal,Mexico,1980-1982
+8203873,Istanbul,Turkey,1980-1982
+8213821,Tlokwe City Council,South Africa,1980-1982
+8219536,Tultitlán,Mexico,1980-1982
+8221154,Briec,France,1980-1982
+8033833,City of Johannesburg,South Africa,1980-1982
+8034509,Poços de Caldas,Brazil,1980-1982
+8035642,Godhra,India,1980-1982
+8037766,Guadalupe,Mexico,1980-1982
+8057508,Jiménez,Mexico,1980-1982
+8083956,City of Johannesburg,South Africa,1980-1982
+8086372,Monterrey,Mexico,1980-1982
+8086373,San Pedro Garza García,Mexico,1980-1982
+8086979,Bangalore,India,1980-1982
+8087424,Jaipur,India,1980-1982
+8091137,Distrito Federal,Mexico,1980-1982
+8104837,City of Cape Town,South Africa,1980-1982
+8121456,Nkonkobe,South Africa,1980-1982
+8121806,Distrito Federal,Mexico,1980-1982
+8154985,München,Germany,1980-1982
+8154986,Pirque,Chile,1980-1982
+7964495,Distrito Federal,Mexico,1980-1982
+7967836,City of Johannesburg,South Africa,1980-1982
+7970913,Mylapore Tiruvallikk,India,1980-1982
+7972567,Hingoli,India,1980-1982
+7972568,Vallentuna,Sweden,1980-1982
+7979506,Santiago,Chile,1980-1982
+7986962,Zaragoza,Mexico,1980-1982
+7986963,Zaragoza,Mexico,1980-1982
+7986964,Zaragoza,Mexico,1980-1982
+8001744,City of Matlosana,South Africa,1980-1982
+8003421,Mexicali,Mexico,1980-1982
+8015609,Santa Bárbara d'Oeste,Brazil,1980-1982
+8018901,Westmoreland,United States,1980-1982
+8018903,Westmoreland,United States,1980-1982
+8018911,Allegheny,United States,1980-1982
+8030796,Mysore,India,1980-1982
+7903009,City of Tshwane,South Africa,1980-1982
+7903011,City of Tshwane,South Africa,1980-1982
+7903012,City of Tshwane,South Africa,1980-1982
+7903538,Beijing,China,1980-1982
+7903539,Fairfield,United States,1980-1982
+7906337,Se,Brazil,1980-1982
+7907404,City of Johannesburg,South Africa,1980-1982
+7911575,City of Cape Town,South Africa,1980-1982
+7923961,Querétaro,Mexico,1980-1982
+7924774,Kottayam,India,1980-1982
+7924775,Brazos,United States,1980-1982
+7924891,Dearborn,United States,1980-1982
+7936713,Monterrey,Mexico,1980-1982
+7952219,Matjhabeng,South Africa,1980-1982
+7957865,Se,Brazil,1980-1982
+7964494,Distrito Federal,Mexico,1980-1982
+7794457,City of Tshwane,South Africa,1980-1982
+7794857,Miami-Dade,United States,1980-1982
+7794858,Cuernavaca,Mexico,1980-1982
+7799941,City of Tshwane,South Africa,1980-1982
+7804089,Horizontina,Brazil,1980-1982
+7814699,Distrito Federal,Mexico,1980-1982
+7819888,Tultitlán,Mexico,1980-1982
+7827502,Bangalore,India,1980-1982
+7849520,Tijuana,Mexico,1980-1982
+7854230,Río Blanco,Mexico,1980-1982
+7861037,Chapala,Mexico,1980-1982
+7878738,Lagoa,Brazil,1980-1982
+7882217,Distrito Federal,Mexico,1980-1982
+7888120,Se,Brazil,1980-1982
+7893671,Ekurhuleni,South Africa,1980-1982
+7898645,Kanpur,India,1980-1982
+7677631,Compostela,Mexico,1980-1982
+7695933,Distrito Federal,Mexico,1980-1982
+7735556,City of Johannesburg,South Africa,1980-1982
+7735557,City of Johannesburg,South Africa,1980-1982
+7735561,City of Johannesburg,South Africa,1980-1982
+7735562,City of Johannesburg,South Africa,1980-1982
+7746774,Distrito Federal,Mexico,1980-1982
+7746775,Distrito Federal,Mexico,1980-1982
+7752454,Ekurhuleni,South Africa,1980-1982
+7770670,Nkonkobe,South Africa,1980-1982
+7773482,Mainz,Germany,1980-1982
+7773483,Se,Brazil,1980-1982
+7773484,Queens,United States,1980-1982
+7782169,Distrito Federal,Mexico,1980-1982
+7782305,Rustenburg,South Africa,1980-1982
+7787049,City of Johannesburg,South Africa,1980-1982
+7490746,Mumbai,India,1980-1982
+7579759,Shanghai,China,1980-1982
+7579761,Los Angeles,United States,1980-1982
+7583547,Monterrey,Mexico,1980-1982
+7596794,City of Johannesburg,South Africa,1980-1982
+7621442,Monterrey,Mexico,1980-1982
+7621443,Monterrey,Mexico,1980-1982
+7628347,Distrito Federal,Mexico,1980-1982
+7628423,Distrito Federal,Mexico,1980-1982
+7632819,Swartland,South Africa,1980-1982
+7634385,Monterrey,Mexico,1980-1982
+7642435,Los Reyes,Mexico,1980-1982
+7659238,Comendador Gomes,Brazil,1980-1982
+7660390,Centro,Brazil,1980-1982
+7660391,Colbert,United States,1980-1982
+7676691,Guadalajara,Mexico,1980-1982
+6812426,DeKalb,United States,1980-1982
+6812427,DeKalb,United States,1980-1982
+6825246,Bradford,United States,1980-1982
+6825247,Bradford,United States,1980-1982
+6840705,City of Johannesburg,South Africa,1980-1982
+6919757,Modimolle,South Africa,1980-1982
+6986968,Centro,Brazil,1980-1982
+7054863,Miami-Dade,United States,1980-1982
+7054864,Miami-Dade,United States,1980-1982
+7054865,Miami-Dade,United States,1980-1982
+7054866,Guadalajara,Mexico,1980-1982
+7054867,Guadalajara,Mexico,1980-1982
+7215613,Santiago,Chile,1980-1982
+7231854,Santiago,Chile,1980-1982
+7366242,Delhi,India,1980-1982
+7403766,Port Phillip,Australia,1980-1982
+6150667,Shanghai,China,1980-1982
+6223866,City of Tshwane,South Africa,1980-1982
+6236936,Burghausen,Germany,1980-1982
+6261811,Franklin,United States,1980-1982
+6307147,Nkonkobe,South Africa,1980-1982
+6319675,Salt Lake,United States,1980-1982
+6476710,Distrito Federal,Mexico,1980-1982
+6476711,Distrito Federal,Mexico,1980-1982
+6476712,Distrito Federal,Mexico,1980-1982
+6535089,San Pedro Garza García,Mexico,1980-1982
+6549780,Nacka,Sweden,1980-1982
+6652038,San Mateo,United States,1980-1982
+6740477,Fredericton,Canada,1980-1982
+6740478,Fredericton,Canada,1980-1982
+6800658,Distrito Federal,Mexico,1980-1982
+6812425,Gwinnett,United States,1980-1982
+5765238,Dupage,United States,1980-1982
+5782626,Bucks,United States,1980-1982
+5814552,Iretama,Brazil,1980-1982
+5908828,Santa Clara,United States,1980-1982
+5936796,Se,Brazil,1980-1982
+5940770,Düsseldorf,Germany,1980-1982
+5941832,Distrito Federal,Mexico,1980-1982
+5947810,Santa Clara,United States,1980-1982
+5980649,Kaarst,Germany,1980-1982
+5995371,Oberasbach,Germany,1980-1982
+6021114,Burghausen,Germany,1980-1982
+6048001,Westchester,United States,1980-1982
+6048002,Atizapán de Zaragoza,Mexico,1980-1982
+6065036,Story,United States,1980-1982
+6144247,Franklin,United States,1980-1982
+6147714,Bucks,United States,1980-1982
+5376003,New York,United States,1980-1982
+5401501,Nkonkobe,South Africa,1980-1982
+5401502,Nkonkobe,South Africa,1980-1982
+5401503,Nkonkobe,South Africa,1980-1982
+5401504,Nkonkobe,South Africa,1980-1982
+5401505,Nkonkobe,South Africa,1980-1982
+5422168,City of Johannesburg,South Africa,1980-1982
+5431236,Nkonkobe,South Africa,1980-1982
+5449242,Fairfield,United States,1980-1982
+5464226,Cook,United States,1980-1982
+5465731,Boroondara,Australia,1980-1982
+5581573,Tecumseh,Canada,1980-1982
+5603977,Allegheny,United States,1980-1982
+5633474,Bronx,United States,1980-1982
+5634151,Stockholm,Sweden,1980-1982
+5671859,Erkrath,Germany,1980-1982
+2395485,Ekurhuleni,South Africa,1980-1982
+2397638,Distrito Federal,Mexico,1980-1982
+2405811,Jardim Paulista,Brazil,1980-1982
+2406411,Botafogo,Brazil,1980-1982
+2406713,Naucalpan de Juárez,Mexico,1980-1982
+2407053,Sobradinho,Brazil,1980-1982
+2409506,Moema,Brazil,1980-1982
+2409507,Consolação,Brazil,1980-1982
+2409931,Caxias,Brazil,1980-1982
+2410785,Pedreira,Brazil,1980-1982
+2410786,Pedreira,Brazil,1980-1982
+2410787,Pedreira,Brazil,1980-1982
+2416288,Bad Fallingbostel,Germany,1980-1982
+5234017,Putnam,United States,1980-1982
+5236272,Burghausen,Germany,1980-1982
+5270028,Alameda,United States,1980-1982
+2369421,Nova Aurora,Brazil,1980-1982
+2369926,Itapoá,Brazil,1980-1982
+2369927,Alzenau,Germany,1980-1982
+2374963,Hilden,Germany,1980-1982
+2374964,City of Johannesburg,South Africa,1980-1982
+2374965,Ratingen,Germany,1980-1982
+2385334,Thane,India,1980-1982
+2385335,Thane,India,1980-1982
+2385336,Thane,India,1980-1982
+2392106,West Vancouver,Canada,1980-1982
+2392107,City of Cape Town,South Africa,1980-1982
+2393118,Ribeirao Preto,Brazil,1980-1982
+2344124,City of Tshwane,South Africa,1980-1982
+2344125,City of Tshwane,South Africa,1980-1982
+2344494,City of Johannesburg,South Africa,1980-1982
+2344495,City of Johannesburg,South Africa,1980-1982
+2345135,City of Johannesburg,South Africa,1980-1982
+2345136,City of Tshwane,South Africa,1980-1982
+2346179,Ethekwini,South Africa,1980-1982
+2347478,City of Johannesburg,South Africa,1980-1982
+2347795,City of Johannesburg,South Africa,1980-1982
+2347903,Thane,India,1980-1982
+2347904,Hazaribag,India,1980-1982
+2347905,Thane,India,1980-1982
+2347906,Hazaribag,India,1980-1982
+2348117,Nelson Mandela Bay,South Africa,1980-1982
+2348118,Nelson Mandela Bay,South Africa,1980-1982
+2348429,City of Johannesburg,South Africa,1980-1982
+2339919,City of Cape Town,South Africa,1980-1982
+2340020,City of Cape Town,South Africa,1980-1982
+2340186,Ciudad Madero,Mexico,1980-1982
+2340321,Ekurhuleni,South Africa,1980-1982
+2341229,City of Johannesburg,South Africa,1980-1982
+2341667,City of Tshwane,South Africa,1980-1982
+2341688,Ethekwini,South Africa,1980-1982
+2341985,City of Johannesburg,South Africa,1980-1982
+2342200,Ekurhuleni,South Africa,1980-1982
+2342519,City of Tshwane,South Africa,1980-1982
+2343053,Ethekwini,South Africa,1980-1982
+2343879,Bucks,United States,1980-1982
+2343880,Moema,Brazil,1980-1982
+2343881,Bucks,United States,1980-1982
+2344122,City of Tshwane,South Africa,1980-1982
+2344123,City of Tshwane,South Africa,1980-1982
+2329005,Istanbul,Turkey,1980-1982
+2329752,Cona,China,1980-1982
+2329753,Heidelberg,Germany,1980-1982
+2331430,Atizapán de Zaragoza,Mexico,1980-1982
+2333501,Rutesheim,Germany,1980-1982
+2333502,Steinenbronn,Germany,1980-1982
+2333503,Bangalore,India,1980-1982
+2333504,Fellbach,Germany,1980-1982
+2333505,Ostfildern,Germany,1980-1982
+2333506,Tamm,Germany,1980-1982
+2333958,Vila Sonia,Brazil,1980-1982
+2335494,Nova Aurora,Brazil,1980-1982
+2338258,City of Cape Town,South Africa,1980-1982
+2339873,City of Johannesburg,South Africa,1980-1982
+2339874,City of Johannesburg,South Africa,1980-1982
+2339918,City of Cape Town,South Africa,1980-1982
+0,Centro,South Africa,1980-1982
+550109,Istanbul,Turkey,1980-1982
+2217020,Krefeld,Germany,1980-1982
+2227247,Leverkusen,Germany,1980-1982
+2227248,Leverkusen,Germany,1980-1982
+2228462,Sandhausen,Germany,1980-1982
+2230071,Hanau,Germany,1980-1982
+2250449,Leverkusen,Germany,1980-1982
+2253723,Karl,Germany,1980-1982
+2279348,Ditzingen,Germany,1980-1982
+2283345,Hilden,Germany,1980-1982
+2290144,Rodenbach,Germany,1980-1982
+2324498,Langenfeld (Rhld.),Germany,1980-1982
+2327850,City of Tshwane,South Africa,1980-1982
+2328696,City of Cape Town,South Africa,1980-1982
+8482130,Herzogenaurach,Germany,1980-1982
+8543273,Se,Brazil,1980-1982
+8543274,Porto Alegre,Brazil,1980-1982
+8644054,Talcahuano,Chile,1980-1982
+8699799,Ribeirao Preto,Brazil,1980-1982
+8792702,Se,Brazil,1980-1982
+8851633,Monterrey,Mexico,1980-1982
+8865915,München,Germany,1980-1982
+9237718,Se,Brazil,1980-1982
+15607603,Portao,Brazil,1980-1982
+16258475,Baise,China,1980-1982
+44852570,Jardim Redentor,Brazil,1980-1982
+44852571,Leverkusen,Germany,1980-1982
+44852572,Wuppertal,Germany,1980-1982
+44852730,Guarulhos,Brazil,1980-1982
+44852731,Mairiporã,Brazil,1980-1982
+8221155,Istanbul,Turkey,1980-1982
+8230595,Se,Brazil,1980-1982
+8250554,Mogale City,South Africa,1980-1982
+8266071,Hilden,Germany,1980-1982
+8266072,City of Johannesburg,South Africa,1980-1982
+8276738,Se,Brazil,1980-1982
+8336710,Distrito Federal,Mexico,1980-1982
+8354231,Taboão da Serra,Brazil,1980-1982
+8358142,Beijing,China,1980-1982
+8381274,Distrito Federal,Mexico,1980-1982
+8401491,City of Johannesburg,South Africa,1980-1982
+8401492,Nelson Mandela Bay,South Africa,1980-1982
+8428063,Zapopan,Mexico,1980-1982
+8428064,Zapopan,Mexico,1980-1982
+8449953,City of Cape Town,South Africa,1980-1982
+8482129,München,Germany,1980-1982
+5644292,Cass,United States,1980-1982
+5622331,Fairfax,United States,1980-1982
+5514100,Monterrey,Mexico,1980-1982
+2292360,Mecklenburg,United States,1980-1982
+2292361,Botafogo,Brazil,1980-1982
+2292560,City of Johannesburg,South Africa,1980-1982
+2293624,Bombay,India,1980-1982
+2295862,Matjhabeng,South Africa,1980-1982
+2296314,Ekurhuleni,South Africa,1980-1982
+2299139,Metsimaholo,South Africa,1980-1982
+2299178,Emfuleni,South Africa,1980-1982
+2299275,City of Cape Town,South Africa,1980-1982
+2299691,Ethekwini,South Africa,1980-1982
+2300750,Thane,India,1980-1982
+2300751,Thane,India,1980-1982
+2301147,Distrito Federal,Mexico,1980-1982
+2301148,Adams,United States,1980-1982
+2301295,Ekurhuleni,South Africa,1980-1982
+2301776,City of Johannesburg,South Africa,1980-1982
+6644873,City of Johannesburg,South Africa,1980-1982
+6758040,San Pedro Garza García,Mexico,1980-1982
+6758041,San Pedro Garza García,Mexico,1980-1982
+6780296,City of Cape Town,South Africa,1980-1982
+5822966,Mumbai,India,1980-1982
+5822967,Mumbai,India,1980-1982
+5875984,Monterrey,Mexico,1980-1982
+5917253,San Pedro Garza García,Mexico,1980-1982
+5949486,Brazileia,Brazil,1980-1982
+5949487,Brazileia,Brazil,1980-1982
+5949488,Brazileia,Brazil,1980-1982
+6021289,Distrito Federal,Mexico,1980-1982
+7002858,Ahmadabad,India,1980-1982
+7003000,Osasco,Brazil,1980-1982
+7014807,City of Johannesburg,South Africa,1980-1982
+7027064,São José dos Campos,Brazil,1980-1982
+7027065,São José dos Campos,Brazil,1980-1982
+6125460,Monterrey,Mexico,1980-1982
+6161465,Bergen,United States,1980-1982
+6181006,Distrito Federal,Mexico,1980-1982
+6275199,Lucknow,India,1980-1982
+6344012,Fort Saskatchewan,Canada,1980-1982
+6357285,Harris,United States,1980-1982
+6392319,Ekurhuleni,South Africa,1980-1982
+6434677,Ribeirao Preto,Brazil,1980-1982
+6503707,Ekurhuleni,South Africa,1980-1982
+6525153,Metsimaholo,South Africa,1980-1982
+7118243,Monterrey,Mexico,1980-1982
+7134317,Monterey,United States,1980-1982
+7134318,Marion,United States,1980-1982
+7134319,Torreón,Mexico,1980-1982
+7140309,Tultitlán,Mexico,1980-1982
+6810911,Fort Saskatchewan,Canada,1980-1982
+6833677,Santa Bárbara d'Oeste,Brazil,1980-1982
+6964584,Nkonkobe,South Africa,1980-1982
+6981572,City of Johannesburg,South Africa,1980-1982
+6981573,City of Johannesburg,South Africa,1980-1982
+6997673,Hyderabad,India,1980-1982
+6999578,Fort Tondiarpet,India,1980-1982
+7002856,Ahmadabad,India,1980-1982
+7002857,Ahmadabad,India,1980-1982
+7222346,João Amaro,Brazil,1980-1982
+7224334,Arapahoe,United States,1980-1982
+7224335,City of Johannesburg,South Africa,1980-1982
+7229349,Corinto,Brazil,1980-1982
+7032858,San Pedro Garza García,Mexico,1980-1982
+7032859,San Pedro Garza García,Mexico,1980-1982
+7033797,City of Johannesburg,South Africa,1980-1982
+7052961,Monterrey,Mexico,1980-1982
+7088977,Mecklenburg,United States,1980-1982
+7107096,City of Johannesburg,South Africa,1980-1982
+7326643,Fairfield,United States,1980-1982
+7326644,Orange,United States,1980-1982
+7326645,Westchester,United States,1980-1982
+7326646,Orange,United States,1980-1982
+7326647,Fairfield,United States,1980-1982
+7140310,Tultitlán,Mexico,1980-1982
+7188687,Nkonkobe,South Africa,1980-1982
+7199380,Ensenada,Mexico,1980-1982
+7207124,Mogale City,South Africa,1980-1982
+7215717,Monterrey,Mexico,1980-1982
+7218659,Nkandla,South Africa,1980-1982
+7218674,Ethekwini,South Africa,1980-1982
+7219015,Ekurhuleni,South Africa,1980-1982
+7221792,City of Johannesburg,South Africa,1980-1982
+7221793,City of Johannesburg,South Africa,1980-1982
+7376201,Monterrey,Mexico,1980-1982
+7388302,Colima,Mexico,1980-1982
+7423013,City of Cape Town,South Africa,1980-1982
+7439270,City of Johannesburg,South Africa,1980-1982
+7439271,City of Johannesburg,South Africa,1980-1982
+7238623,Waterloo,Canada,1980-1982
+7238624,Waterloo,Canada,1980-1982
+7238625,Cuernavaca,Mexico,1980-1982
+7245040,Tepotzotlán,Mexico,1980-1982
+7248868,Se,Brazil,1980-1982
+7269990,Mumbai,India,1980-1982
+7269991,Passaic,United States,1980-1982
+7281483,Nkonkobe,South Africa,1980-1982
+7307760,City of Johannesburg,South Africa,1980-1982
+7313789,City of Cape Town,South Africa,1980-1982
+7326642,Mumbai,India,1980-1982
+7506723,Atizapán de Zaragoza,Mexico,1980-1982
+7510394,Se,Brazil,1980-1982
+7511820,City of Cape Town,South Africa,1980-1982
+7514379,Monterrey,Mexico,1980-1982
+7326648,Fairfield,United States,1980-1982
+7326649,Rockland,United States,1980-1982
+7326650,Norfolk,United States,1980-1982
+7326651,Fairfield,United States,1980-1982
+7332590,Guadalajara,Mexico,1980-1982
+7336193,City of Matlosana,South Africa,1980-1982
+7340386,Monterrey,Mexico,1980-1982
+7368320,Nkonkobe,South Africa,1980-1982
+7376195,Monterrey,Mexico,1980-1982
+7376200,Monterrey,Mexico,1980-1982
+7566530,Ekurhuleni,South Africa,1980-1982
+7569612,Centro,Brazil,1980-1982
+7572871,Monterrey,Mexico,1980-1982
+7572872,Monterrey,Mexico,1980-1982
+7572873,Monterrey,Mexico,1980-1982
+7440707,Weihai,China,1980-1982
+7450323,Campinas,Brazil,1980-1982
+7450705,Nkonkobe,South Africa,1980-1982
+7452039,Alipur,India,1980-1982
+7452296,Ethekwini,South Africa,1980-1982
+7452975,Mumbai,India,1980-1982
+7454785,City of Tshwane,South Africa,1980-1982
+7456563,Lucknow,India,1980-1982
+7456564,Lucknow,India,1980-1982
+7456565,Lucknow,India,1980-1982
+7463881,Bombay,India,1980-1982
+7582932,Newcastle,South Africa,1980-1982
+7595326,Monterrey,Mexico,1980-1982
+7595558,Monterrey,Mexico,1980-1982
+7595559,Monterrey,Mexico,1980-1982
+7514380,Monterrey,Mexico,1980-1982
+7527741,Ethekwini,South Africa,1980-1982
+7529082,Sandila,India,1980-1982
+7529083,Sandila,India,1980-1982
+7529084,Sandila,India,1980-1982
+7530191,Tijuana,Mexico,1980-1982
+7534846,Mumbai,India,1980-1982
+7534847,Passaic,United States,1980-1982
+7563007,Jocotepec,Mexico,1980-1982
+7566528,Ekurhuleni,South Africa,1980-1982
+7566529,Ekurhuleni,South Africa,1980-1982
+7733246,Centro,Brazil,1980-1982
+7733247,Centro,Brazil,1980-1982
+7809220,Campinas,Brazil,1980-1982
+7809221,Campinas,Brazil,1980-1982
+7809222,Campinas,Brazil,1980-1982
+7573085,Jaipur,India,1980-1982
+7573086,Okazaki,Japan,1980-1982
+7573087,Okazaki,Japan,1980-1982
+7573088,Kadoma,Japan,1980-1982
+7573089,Okazaki,Japan,1980-1982
+7578365,Los Angeles,United States,1980-1982
+7578366,Los Angeles,United States,1980-1982
+7578367,Tlaltizapán,Mexico,1980-1982
+7579760,Los Angeles,United States,1980-1982
+8007107,Centro,Brazil,1980-1982
+8077827,Santa Bárbara d'Oeste,Brazil,1980-1982
+8086424,Monterrey,Mexico,1980-1982
+8086425,Monterrey,Mexico,1980-1982
+8086426,Guadalupe,Mexico,1980-1982
+7603550,Dannhauser,South Africa,1980-1982
+7608120,Monterrey,Mexico,1980-1982
+7608121,Monterrey,Mexico,1980-1982
+7619210,City of Johannesburg,South Africa,1980-1982
+7638106,Tepotzotlán,Mexico,1980-1982
+7640984,Porto Alegre,Brazil,1980-1982
+7659005,City of Johannesburg,South Africa,1980-1982
+7666229,Mazatlán,Mexico,1980-1982
+7686423,Se,Brazil,1980-1982
+7689070,City of Johannesburg,South Africa,1980-1982
+7724245,Ensenada,Mexico,1980-1982
+8794777,Portuaria,Brazil,1980-1982
+8794778,Águas Formosas,Brazil,1980-1982
+9216953,Ethekwini,South Africa,1980-1982
+15591711,Centro,Brazil,1980-1982
+15591718,Itaperuna,Brazil,1980-1982
+7843199,Tijuana,Mexico,1980-1982
+7843200,Atizapán de Zaragoza,Mexico,1980-1982
+7843201,Atizapán de Zaragoza,Mexico,1980-1982
+7843202,Tultitlán,Mexico,1980-1982
+7909999,Rustenburg,South Africa,1980-1982
+7931269,City of Tshwane,South Africa,1980-1982
+7944880,São Jerônimo,Brazil,1980-1982
+7961444,Ipatinga,Brazil,1980-1982
+8007105,Centro,Brazil,1980-1982
+8007106,Centro,Brazil,1980-1982
+2343161,City of Johannesburg,South Africa,1980-1982
+2347925,Tlokwe City Council,South Africa,1980-1982
+2357305,Araxá,Brazil,1980-1982
+2357306,Santana,Brazil,1980-1982
+2358213,Araraquara,Brazil,1980-1982
+8126303,Hingoli,India,1980-1982
+8138051,Artemis,Brazil,1980-1982
+8159163,Se,Brazil,1980-1982
+8187313,Mazatlán,Mexico,1980-1982
+8187314,Braunschweig,Germany,1980-1982
+8210758,Se,Brazil,1980-1982
+8547050,Alto de Pinheiros,Brazil,1980-1982
+8565912,Dietzenbach,Germany,1980-1982
+8730785,Hofheim am Taunus,Germany,1980-1982
+2320210,Moema,Brazil,1980-1982
+2320897,Sandhausen,Germany,1980-1982
+2320898,Qingdao,China,1980-1982
+2326547,Mumbai,India,1980-1982
+46987418,Pune,India,1980-1982
+2326548,Mumbai,India,1980-1982
+2326550,Mumbai,India,1980-1982
+2326551,Kelkheim (Taunus),Germany,1980-1982
+2329757,Mumbai,India,1980-1982
+2329758,Bombay,India,1980-1982
+2329759,Bombay,India,1980-1982
+2329760,Mumbai,India,1980-1982
+2334369,Beijing,China,1980-1982
+2335817,Distrito Federal,Mexico,1980-1982
+2339367,Ekurhuleni,South Africa,1980-1982
+2305687,Bombay,India,1980-1982
+2305715,Mumbai,India,1980-1982
+2306163,South Ayrshire,United Kingdom,1980-1982
+2306164,North Ayrshire,United Kingdom,1980-1982
+2306165,Ekurhuleni,South Africa,1980-1982
+2306433,The Msunduzi,South Africa,1980-1982
+2311296,Pirque,Chile,1980-1982
+2311297,Pirque,Chile,1980-1982
+2311937,Delhi,India,1980-1982
+2311938,Landskrona,Sweden,1980-1982
+2315788,San Francisco,United States,1980-1982
+2315789,Marin,United States,1980-1982
+2315790,Patna,India,1980-1982
+2315868,Naucalpan de Juárez,Mexico,1980-1982
+2315991,Oeste,Brazil,1980-1982
+2316521,Porto Alegre,Brazil,1980-1982
+2301914,Thaba Chweu,South Africa,1980-1982
+2301997,Lancaster,United States,1980-1982
+2301999,Hyderabad,India,1980-1982
+2302335,City of Johannesburg,South Africa,1980-1982
+2302336,City of Johannesburg,South Africa,1980-1982
+2302337,Mogale City,South Africa,1980-1982
+2302436,Hyderabad,India,1980-1982
+2302437,Hyderabad,India,1980-1982
+2302453,Nanjing,China,1980-1982
+2303031,Ethekwini,South Africa,1980-1982
+2303841,Ekurhuleni,South Africa,1980-1982
+2304209,Ngwathe,South Africa,1980-1982
+2304569,City of Cape Town,South Africa,1980-1982
+2304795,City of Tshwane,South Africa,1980-1982
+2304899,City of Johannesburg,South Africa,1980-1982
+2305100,City of Johannesburg,South Africa,1980-1982
+5492178,Morris,United States,1980-1982
+2266217,Ekurhuleni,South Africa,1980-1982
+2272917,Helsingborg,Sweden,1980-1982
+2273111,Helsingborg,Sweden,1980-1982
+2277484,Douglas,United States,1980-1982
+2277485,Delhi,India,1980-1982
+2281073,City of Cape Town,South Africa,1980-1982
+2281074,Drakenstein,South Africa,1980-1982
+2283207,Distrito Federal,Mexico,1980-1982
+2283322,Monterrey,Mexico,1980-1982
+2288054,Butanta,Brazil,1980-1982
+2288055,Baden-Baden,Germany,1980-1982
+2288056,Baden-Baden,Germany,1980-1982
+2288057,Kehl,Germany,1980-1982
+2288058,Baden-Baden,Germany,1980-1982
+2290337,Ethekwini,South Africa,1980-1982
+6023590,Elkhart,United States,1980-1982
+6085820,Kay,United States,1980-1982
+6094614,Franklin,United States,1980-1982
+6094615,Franklin,United States,1980-1982
+6094617,Franklin,United States,1980-1982
+2358475,Itaim Bibi,Brazil,1980-1982
+2359078,Matriz,Brazil,1980-1982
+2359408,Pinheiros,Brazil,1980-1982
+2405812,Jardim Paulista,Brazil,1980-1982
+5469555,Monterrey,Mexico,1980-1982
+2248509,Marl,Germany,1980-1982
+2248510,Reken,Germany,1980-1982
+2248511,Vila Mariana,Brazil,1980-1982
+2248512,Bochum,Germany,1980-1982
+2251896,City of Tshwane,South Africa,1980-1982
+2252332,Temuco,Chile,1980-1982
+2252333,Nueva Imperial,Chile,1980-1982
+2257295,Mecklenburg,United States,1980-1982
+2257296,Botafogo,Brazil,1980-1982
+2258153,Ethekwini,South Africa,1980-1982
+2258154,Ethekwini,South Africa,1980-1982
+2260281,City of Johannesburg,South Africa,1980-1982
+2260312,City of Cape Town,South Africa,1980-1982
+2260396,Mumbai,India,1980-1982
+2261363,Perambur Purasavakam,India,1980-1982
+2261364,Rajahmundry,India,1980-1982
+7595542,Monterrey,Mexico,1980-1982
+7595543,Monterrey,Mexico,1980-1982
+8752984,Aachen,Germany,1980-1982
+8752985,Köln,Germany,1980-1982
+8752986,Köln,Germany,1980-1982
+8752987,Distrito Federal,Mexico,1980-1982
+9246574,Monterrey,Mexico,1980-1982
+9246575,Monterrey,Mexico,1980-1982
+9246576,Monterrey,Mexico,1980-1982
+10547919,Se,Brazil,1980-1982
+10547920,Se,Brazil,1980-1982
+47031870,Mumbai,India,1980-1982
+7348792,Diadema,Brazil,1980-1982
+7348793,Campo Belo,Brazil,1980-1982
+7397969,São José dos Campos,Brazil,1980-1982
+7411778,São Caetano do Sul,Brazil,1980-1982
+7414763,Centro,Brazil,1980-1982
+7414764,Centro,Brazil,1980-1982
+7414765,Centro,Brazil,1980-1982
+7417264,Monterrey,Mexico,1980-1982
+7437104,Baden-Baden,Germany,1980-1982
+7437105,Kehl,Germany,1980-1982
+7491038,Monterrey,Mexico,1980-1982
+7491039,Monterrey,Mexico,1980-1982
+7511991,Monterrey,Mexico,1980-1982
+7511992,Monterrey,Mexico,1980-1982
+7543210,Rustenburg,South Africa,1980-1982
+7577410,Lagoa,Brazil,1980-1982
+7038240,Haifa,Israel,1980-1982
+7038241,Ethekwini,South Africa,1980-1982
+7055926,Monterrey,Mexico,1980-1982
+7079008,San Agustín Tlaxiaca,Mexico,1980-1982
+7107543,Guadalajara,Mexico,1980-1982
+7170442,São Mateus do Sul,Brazil,1980-1982
+7170443,São Mateus do Sul,Brazil,1980-1982
+7170444,São Mateus do Sul,Brazil,1980-1982
+7170445,São Mateus do Sul,Brazil,1980-1982
+7184567,Huixquilucan,Mexico,1980-1982
+7215730,San Pedro Garza García,Mexico,1980-1982
+7215731,Monterrey,Mexico,1980-1982
+7221321,Guadalajara,Mexico,1980-1982
+7221322,Guadalajara,Mexico,1980-1982
+7243311,Tepotzotlán,Mexico,1980-1982
+6879343,City of Cape Town,South Africa,1980-1982
+6879344,City of Cape Town,South Africa,1980-1982
+6879426,Guadalajara,Mexico,1980-1982
+6893132,Mumbai,India,1980-1982
+6893133,Delaware,United States,1980-1982
+6895026,City of Cape Town,South Africa,1980-1982
+6901050,Distrito Federal,Mexico,1980-1982
+6917499,Cananea,Mexico,1980-1982
+6924862,Centro,Brazil,1980-1982
+6924863,Cuyahoga,United States,1980-1982
+6925050,City of Johannesburg,South Africa,1980-1982
+6927982,Charlottesville,United States,1980-1982
+6927983,Charlottesville,United States,1980-1982
+6927984,City of Johannesburg,South Africa,1980-1982
+6937715,Distrito Federal,Mexico,1980-1982
+6797993,Tepotzotlán,Mexico,1980-1982
+6808900,Distrito Federal,Mexico,1980-1982
+6812428,Jiménez,Mexico,1980-1982
+6841384,City of Johannesburg,South Africa,1980-1982
+6849039,Matão,Brazil,1980-1982
+6850653,Centro,Brazil,1980-1982
+6850654,Los Angeles,United States,1980-1982
+6852102,Mississauga,Canada,1980-1982
+6852103,Nkonkobe,South Africa,1980-1982
+6853455,Distrito Federal,Mexico,1980-1982
+6858452,García,Mexico,1980-1982
+6859158,Jundiaí,Brazil,1980-1982
+6666218,Mogale City,South Africa,1980-1982
+6669181,City of Johannesburg,South Africa,1980-1982
+6675644,City of Johannesburg,South Africa,1980-1982
+6707267,Indianópolis,Brazil,1980-1982
+6718570,Nkonkobe,South Africa,1980-1982
+6721998,Querétaro,Mexico,1980-1982
+6751084,City of Cape Town,South Africa,1980-1982
+6751085,City of Cape Town,South Africa,1980-1982
+6751086,City of Cape Town,South Africa,1980-1982
+6751087,Stellenbosch,South Africa,1980-1982
+6756330,Zapopan,Mexico,1980-1982
+6762894,Yiyang,China,1980-1982
+6783769,Requinao,Chile,1980-1982
+6517981,Monterrey,Mexico,1980-1982
+6520822,Lianyuan,China,1980-1982
+6521488,Iretama,Brazil,1980-1982
+6524219,San Luis Potosí,Mexico,1980-1982
+6538081,Distrito Federal,Mexico,1980-1982
+6538090,Distrito Federal,Mexico,1980-1982
+6538705,Cravinhos,Brazil,1980-1982
+6541274,Monterrey,Mexico,1980-1982
+6543002,City of Cape Town,South Africa,1980-1982
+6553790,City of Tshwane,South Africa,1980-1982
+6570568,Distrito Federal,Mexico,1980-1982
+6571586,Nkonkobe,South Africa,1980-1982
+6599840,Ekurhuleni,South Africa,1980-1982
+6619103,Araraquara,Brazil,1980-1982
+6644854,City of Johannesburg,South Africa,1980-1982
+6404383,Allegheny,United States,1980-1982
+6419511,City of Johannesburg,South Africa,1980-1982
+6437870,Mumbai,India,1980-1982
+6437871,Alipur,India,1980-1982
+6451370,Tepotzotlán,Mexico,1980-1982
+6461052,City of Johannesburg,South Africa,1980-1982
+6464429,Rustenburg,South Africa,1980-1982
+6464430,City of Johannesburg,South Africa,1980-1982
+6464431,Emfuleni,South Africa,1980-1982
+6476897,Monterrey,Mexico,1980-1982
+6483816,Talcahuano,Chile,1980-1982
+6505262,Tepotzotlán,Mexico,1980-1982
+6334400,Allegheny,United States,1980-1982
+6336172,Distrito Federal,Mexico,1980-1982
+6348010,Champaign,United States,1980-1982
+6348011,Distrito Federal,Mexico,1980-1982
+6353201,City of Johannesburg,South Africa,1980-1982
+6353202,City of Johannesburg,South Africa,1980-1982
+6362572,Tijuana,Mexico,1980-1982
+6374398,Newcastle,South Africa,1980-1982
+6378614,Distrito Federal,Mexico,1980-1982
+6378615,Atizapán de Zaragoza,Mexico,1980-1982
+6378616,Tepotzotlán,Mexico,1980-1982
+6383153,City of Tshwane,South Africa,1980-1982
+6383154,City of Tshwane,South Africa,1980-1982
+6389987,São Mateus do Sul,Brazil,1980-1982
+6404381,Ranchi,India,1980-1982
+6404382,Allegheny,United States,1980-1982
+6243182,Lucknow,India,1980-1982
+6243183,Lucknow,India,1980-1982
+6249225,City of Johannesburg,South Africa,1980-1982
+6261708,Zapopan,Mexico,1980-1982
+6277658,Mumbai,India,1980-1982
+6278752,Nkonkobe,South Africa,1980-1982
+6294443,Tlokwe City Council,South Africa,1980-1982
+6307148,Oakland,United States,1980-1982
+6311579,Ethekwini,South Africa,1980-1982
+6324054,City of Johannesburg,South Africa,1980-1982
+6324055,City of Johannesburg,South Africa,1980-1982
+6333398,Madero,Mexico,1980-1982
+6334090,Nkonkobe,South Africa,1980-1982
+5242516,Victoria,Canada,1980-1982
+5380357,Santa Clara,United States,1980-1982
+5736512,Mississauga,Canada,1980-1982
+5821071,Ekurhuleni,South Africa,1980-1982
+5936797,Se,Brazil,1980-1982
+5991012,Baden-Baden,Germany,1980-1982
+5991014,Se,Brazil,1980-1982
+2303909,Vitoria,Brazil,1980-1982
+2303910,Oakville,Canada,1980-1982
+2303911,Oakville,Canada,1980-1982
+2303912,Mississauga,Canada,1980-1982
+2313390,Santo André,Brazil,1980-1982
+2314739,Kay,United States,1980-1982
+2314740,Fairfax,United States,1980-1982
+2314741,City of Cape Town,South Africa,1980-1982
+2314742,Harris,United States,1980-1982
+2315167,Perdizes,Brazil,1980-1982
+2315168,Perdizes,Brazil,1980-1982
+2315642,Portao,Brazil,1980-1982
+2316657,Centro-Sul,Brazil,1980-1982
+2317436,Niterói,Brazil,1980-1982
+2317437,Republica,Brazil,1980-1982
+2272479,City of Johannesburg,South Africa,1980-1982
+2276571,São José do Rio Preto,Brazil,1980-1982
+2283070,San Dimas,Mexico,1980-1982
+2283071,San Dimas,Mexico,1980-1982
+2288988,München,Germany,1980-1982
+2289293,Marktoberdorf,Germany,1980-1982
+2289294,Monheim am Rhein,Germany,1980-1982
+2289295,Barueri,Brazil,1980-1982
+2289296,München,Germany,1980-1982
+2289297,Unterhaching,Germany,1980-1982
+2291633,Cristalina,Brazil,1980-1982
+2291634,São Caetano do Sul,Brazil,1980-1982
+2302422,City of Tshwane,South Africa,1980-1982
+2261365,Hyderabad,India,1980-1982
+2261441,Alipur,India,1980-1982
+2263498,City of Johannesburg,South Africa,1980-1982
+2263619,Nassau,United States,1980-1982
+2263620,Bombay,India,1980-1982
+2264790,Datça,Turkey,1980-1982
+2265965,City of Johannesburg,South Africa,1980-1982
+2266499,City of Johannesburg,South Africa,1980-1982
+2266500,City of Johannesburg,South Africa,1980-1982
+2267391,City of Cape Town,South Africa,1980-1982
+2268557,City of Tshwane,South Africa,1980-1982
+2268914,Allegheny,United States,1980-1982
+2269173,Ranchi,India,1980-1982
+2269174,Allegheny,United States,1980-1982
+2269175,Allegheny,United States,1980-1982
+268256,Naucalpan de Juárez,Mexico,1980-1982
+268255,Champaign,United States,1980-1982

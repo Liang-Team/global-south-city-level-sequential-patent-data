@@ -1,0 +1,705 @@
+year,city,country_code,country_name
+2012,Administracao Regional Centro-Leste,BR,Brazil
+2012,Agartala,IN,India
+2012,Agra,IN,India
+2012,Ahmadabad,IN,India
+2012,Alameda,US,United States
+2012,Albany,US,United States
+2012,Alexandria,US,United States
+2012,Alipur,IN,India
+2012,Allahabad,IN,India
+2012,Allegheny,US,United States
+2012,Allerød,DK,Denmark
+2012,Amaralina,BR,Brazil
+2012,Ambad,IN,India
+2012,Amsterdam,NL,Netherlands
+2012,Anantapur,IN,India
+2012,Anekal,IN,India
+2012,Ankara,TR,Turkey
+2012,Anne Arundel,US,United States
+2012,Anshan,CN,China
+2012,Anugul,IN,India
+2012,Anyang,KR,South Korea
+2012,Apaseo el Grande,MX,Mexico
+2012,Apodaca,MX,Mexico
+2012,Araraquara,BR,Brazil
+2012,Araras,BR,Brazil
+2012,Arica,CL,Chile
+2012,Arlington,US,United States
+2012,Assis Chateaubriand,BR,Brazil
+2012,Attnang-Puchheim,AT,Austria
+2012,Aubervilliers,FR,France
+2012,Auckland,NZ,New Zealand
+2012,Ba,CN,China
+2012,Bad Ditzenbach,DE,Germany
+2012,Baden,AT,Austria
+2012,Baden,CH,Switzerland
+2012,Baltimore,US,United States
+2012,Bangalore,IN,India
+2012,Banki,IN,India
+2012,Baoding,CN,China
+2012,Barakpur,IN,India
+2012,Barao de Geraldo,BR,Brazil
+2012,Barasat,IN,India
+2012,Barueri,BR,Brazil
+2012,Basel,CH,Switzerland
+2012,Basingstoke and Deane,GB,United Kingdom
+2012,Bathinda,IN,India
+2012,Beaufort West,ZA,South Africa
+2012,Bega Valley,AU,Australia
+2012,Beihai,CN,China
+2012,Beijing,CN,China
+2012,Bela,IN,India
+2012,Bela Vista,BR,Brazil
+2012,Bela Vista São-Carlense,BR,Brazil
+2012,Belcodène,FR,France
+2012,Belfast,GB,United Kingdom
+2012,Belém,BR,Brazil
+2012,Bennington,US,United States
+2012,Benton,US,United States
+2012,Berlin,DE,Germany
+2012,Bexar,US,United States
+2012,Bhavnagar,IN,India
+2012,Bhiwandi,IN,India
+2012,Bhopal,IN,India
+2012,Biasca,CH,Switzerland
+2012,Bietigheim-Bissingen,DE,Germany
+2012,Binzen,DE,Germany
+2012,Bochum,DE,Germany
+2012,Bombay,IN,India
+2012,Boqueirão,BR,Brazil
+2012,Botafogo,BR,Brazil
+2012,Bottmingen,CH,Switzerland
+2012,Boulder,US,United States
+2012,Bozüyük,TR,Turkey
+2012,Brazilia,BR,Brazil
+2012,Brazoria,US,United States
+2012,Brisbane,AU,Australia
+2012,Brotas,BR,Brazil
+2012,Bucks,US,United States
+2012,Buin,CL,Chile
+2012,Bulkley-Nechako G,CA,Canada
+2012,Buncombe,US,United States
+2012,Burlington,CA,Canada
+2012,Burnaby,CA,Canada
+2012,Butanta,BR,Brazil
+2012,Butler,US,United States
+2012,Cabarrus,US,United States
+2012,Cabedelo,BR,Brazil
+2012,Cadereyta Jiménez,MX,Mexico
+2012,Cajuri,BR,Brazil
+2012,Campinas,BR,Brazil
+2012,Campo Bom,BR,Brazil
+2012,Campo Grande,BR,Brazil
+2012,Cangzhou,CN,China
+2012,Cape May,US,United States
+2012,Cassinetta Di Lugagnano,IT,Italy
+2012,Centro,BR,Brazil
+2012,Centro-Sul,BR,Brazil
+2012,Challex,FR,France
+2012,Chandigarh,IN,India
+2012,Changchun,CN,China
+2012,Changsha,CN,China
+2012,Changshu,CN,China
+2012,Changzhi,CN,China
+2012,Changzhou,CN,China
+2012,Chaohu,CN,China
+2012,Chaozhou,CN,China
+2012,Chatrapur,IN,India
+2012,Chelan,US,United States
+2012,Chengalpattu,IN,India
+2012,Chengdu,CN,China
+2012,Chenzhou,CN,China
+2012,Chiba,JP,Japan
+2012,Chintamani,IN,India
+2012,Chongqing,CN,China
+2012,City of Cape Town,ZA,South Africa
+2012,City of Johannesburg,ZA,South Africa
+2012,City of Tshwane,ZA,South Africa
+2012,Cixi,CN,China
+2012,Clarke,US,United States
+2012,Clatsop,US,United States
+2012,Cleveland,US,United States
+2012,Coatzacoalcos,MX,Mexico
+2012,Cobb,US,United States
+2012,Colima,MX,Mexico
+2012,Collin,US,United States
+2012,Contagem,BR,Brazil
+2012,Contra Costa,US,United States
+2012,Cook,US,United States
+2012,Copacabana,BR,Brazil
+2012,Corinto,BR,Brazil
+2012,Corumbá,BR,Brazil
+2012,Cotia,BR,Brazil
+2012,Criciúma,BR,Brazil
+2012,Crooked Lake Park,IN,India
+2012,Cruzeiro,BR,Brazil
+2012,Cuernavaca,MX,Mexico
+2012,Cuneo,IT,Italy
+2012,Cursino,BR,Brazil
+2012,Dadri,IN,India
+2012,Daejeon,KR,South Korea
+2012,Dalian,CN,China
+2012,Dallas,US,United States
+2012,Dane,US,United States
+2012,Daqina,CN,China
+2012,De Kalb,US,United States
+2012,DeKalb,US,United States
+2012,Dehra Dun,IN,India
+2012,Delhi,IN,India
+2012,Deyang,CN,China
+2012,Dezhou,CN,China
+2012,Dharapuram,IN,India
+2012,Dholka,IN,India
+2012,Diadema,BR,Brazil
+2012,Dindori,IN,India
+2012,Distrito Federal,MX,Mexico
+2012,Divinópolis,BR,Brazil
+2012,Dongguan,CN,China
+2012,Dongyang,CN,China
+2012,Drakenstein,ZA,South Africa
+2012,Dresden,DE,Germany
+2012,Duisburg,DE,Germany
+2012,Dupage,US,United States
+2012,Dutchess,US,United States
+2012,Dwarka,IN,India
+2012,East Staffordshire,GB,United Kingdom
+2012,Eberndorf,AT,Austria
+2012,Edmonton,CA,Canada
+2012,Effingham,US,United States
+2012,Eindhoven,NL,Netherlands
+2012,Ekurhuleni,ZA,South Africa
+2012,Eldorado do Sul,BR,Brazil
+2012,Ellhofen,DE,Germany
+2012,Emfuleni,ZA,South Africa
+2012,Erie,US,United States
+2012,Erkrath,DE,Germany
+2012,Ernakulam,IN,India
+2012,Erode,IN,India
+2012,Espoo,FI,Finland
+2012,Espírito Santo do Pinhal,BR,Brazil
+2012,Essenheim,DE,Germany
+2012,Essex,US,United States
+2012,Fairfax,US,United States
+2012,Fairfield,US,United States
+2012,Faridabad,IN,India
+2012,Fayette,US,United States
+2012,Firenze,IT,Italy
+2012,Florence,US,United States
+2012,Florianopolis,BR,Brazil
+2012,Forsyth,US,United States
+2012,Fort Bend,US,United States
+2012,Fort Tondiarpet,IN,India
+2012,Foshan,CN,China
+2012,Frankfurt am Main,DE,Germany
+2012,Franklin,US,United States
+2012,Frederikssund,DK,Denmark
+2012,Fresno,US,United States
+2012,Fukuoka,JP,Japan
+2012,Fulton,US,United States
+2012,Fuyang,CN,China
+2012,Fuzhou,CN,China
+2012,Garching b. München,DE,Germany
+2012,Gebze,TR,Turkey
+2012,Gerede,TR,Turkey
+2012,Ghaziabad,IN,India
+2012,Gipf-Oberfrick,CH,Switzerland
+2012,Gloucester,US,United States
+2012,Gmund a. Tegernsee,DE,Germany
+2012,Goheung,KR,South Korea
+2012,Gordola,CH,Switzerland
+2012,Greensville,US,United States
+2012,Greenville,US,United States
+2012,Guadalajara,MX,Mexico
+2012,Guangzhou,CN,China
+2012,Guarulhos,BR,Brazil
+2012,Gudiyattam,IN,India
+2012,Guilford,US,United States
+2012,Guilin,CN,China
+2012,Guiyang,CN,China
+2012,Gurgaon,IN,India
+2012,Gwangju,KR,South Korea
+2012,Gwinnett,US,United States
+2012,HaMerkaz,IL,Israel
+2012,Hafnarfjörður,IS,Iceland
+2012,Haifa,IL,Israel
+2012,Hamilton,US,United States
+2012,Hangzhou,CN,China
+2012,Hanmakonda,IN,India
+2012,Harbin,CN,China
+2012,Harris,US,United States
+2012,Hefei,CN,China
+2012,Heidelberg,DE,Germany
+2012,Helfrantzkirch,FR,France
+2012,Hellendoorn,NL,Netherlands
+2012,Helong,CN,China
+2012,Helsinki,FI,Finland
+2012,Hengyang,CN,China
+2012,Herent,BE,Belgium
+2012,Heshan,CN,China
+2012,Heyuan,CN,China
+2012,Hidalgo,US,United States
+2012,Hillsborough,US,United States
+2012,Hochheim am Main,DE,Germany
+2012,Hohhot,CN,China
+2012,Hongcheon,KR,South Korea
+2012,Honolulu,US,United States
+2012,Hospet,IN,India
+2012,Hosur,IN,India
+2012,Huaibei,CN,China
+2012,Huixquilucan,MX,Mexico
+2012,Huizhou,CN,China
+2012,Hunchun,CN,China
+2012,Hunterdon,US,United States
+2012,Huzhou,CN,China
+2012,Hyderabad,IN,India
+2012,Ikast-Brande,DK,Denmark
+2012,Ilha do Governador,BR,Brazil
+2012,Illingen,DE,Germany
+2012,Indaiatuba,BR,Brazil
+2012,Ingham,US,United States
+2012,Inhomirim,BR,Brazil
+2012,Iraja,BR,Brazil
+2012,Isesaki,JP,Japan
+2012,Istanbul,TR,Turkey
+2012,Itaipu,BR,Brazil
+2012,Itu,BR,Brazil
+2012,Jabaquara,BR,Brazil
+2012,Jaboatão dos Guararapes,BR,Brazil
+2012,Jackson,US,United States
+2012,Jagarepagua,BR,Brazil
+2012,Jagdalpur,IN,India
+2012,Jaguariúna,BR,Brazil
+2012,Jaipur,IN,India
+2012,Jajapur,IN,India
+2012,Jalgaon,IN,India
+2012,Jamshedpur,IN,India
+2012,Jardim Paulista,BR,Brazil
+2012,Jefferson,US,United States
+2012,Jiangmen,CN,China
+2012,Jiangyan,CN,China
+2012,Jiangyin,CN,China
+2012,Jiaozuo,CN,China
+2012,Jiaxing,CN,China
+2012,Jinan,CN,China
+2012,Jindo,KR,South Korea
+2012,Jingmen,CN,China
+2012,Jinhua,CN,China
+2012,Jining,CN,China
+2012,Jo Daviess,US,United States
+2012,Johnson,US,United States
+2012,Joinville,BR,Brazil
+2012,Jundiaí,BR,Brazil
+2012,Kakinada,IN,India
+2012,Kalka,IN,India
+2012,Kalmar,SE,Sweden
+2012,Kanpur,IN,India
+2012,Kanthi,IN,India
+2012,Kapadvanj,IN,India
+2012,Kashipur,IN,India
+2012,Kendall,US,United States
+2012,King,US,United States
+2012,Knox,US,United States
+2012,Koblenz,CH,Switzerland
+2012,Kocaeli Merkezi,TR,Turkey
+2012,Kolkata,IN,India
+2012,Kornwestheim,DE,Germany
+2012,Kotagiri,IN,India
+2012,Kottayam,IN,India
+2012,Kullu,IN,India
+2012,Kunming,CN,China
+2012,Kunshan,CN,China
+2012,Kyoto,JP,Japan
+2012,La Chaux-de-Fonds,CH,Switzerland
+2012,La Prairie,CA,Canada
+2012,La Unión,CL,Chile
+2012,Lagarto,BR,Brazil
+2012,Lagoa,BR,Brazil
+2012,Laizhou,CN,China
+2012,Lake,US,United States
+2012,Lancaster,US,United States
+2012,Langemark-Poelkapelle,BE,Belgium
+2012,Langley,CA,Canada
+2012,Lanzhou,CN,China
+2012,Lapa,BR,Brazil
+2012,Larimer,US,United States
+2012,Leavenworth,US,United States
+2012,Lehigh,US,United States
+2012,Leste,BR,Brazil
+2012,Leuggern,CH,Switzerland
+2012,Lianyuan,CN,China
+2012,Lianyungang,CN,China
+2012,Liaocheng,CN,China
+2012,Linfen,CN,China
+2012,Linhai,CN,China
+2012,Linköping,SE,Sweden
+2012,Linyi,CN,China
+2012,London,GB,United Kingdom
+2012,Longfang,CN,China
+2012,Los Angeles,US,United States
+2012,Losone,CH,Switzerland
+2012,Lower Gadigarh,IN,India
+2012,Lu An,CN,China
+2012,Lucknow,IN,India
+2012,Ludvika,SE,Sweden
+2012,Ludwigsburg,DE,Germany
+2012,Ludwigshafen am Rhein,DE,Germany
+2012,Luleå,SE,Sweden
+2012,Lunavada,IN,India
+2012,Luoyang,CN,China
+2012,Lörrach,DE,Germany
+2012,Macedon Ranges,AU,Australia
+2012,Madrid,ES,Spain
+2012,Magadi,IN,India
+2012,Maharashtra,IN,India
+2012,Mainz,DE,Germany
+2012,Mannheim,DE,Germany
+2012,Maricopa,US,United States
+2012,Martins,BR,Brazil
+2012,Mathura,IN,India
+2012,Matozinhos,BR,Brazil
+2012,Matriz,BR,Brazil
+2012,Mc Kean,US,United States
+2012,Mecklenburg,US,United States
+2012,Medak,IN,India
+2012,Medchal,IN,India
+2012,Medina,US,United States
+2012,Meier,BR,Brazil
+2012,Melbourne,AU,Australia
+2012,Mianyang,CN,China
+2012,Middlesex,US,United States
+2012,Midland,US,United States
+2012,Milwaukee,US,United States
+2012,Mirim doce,BR,Brazil
+2012,Moema,BR,Brazil
+2012,Monroe,US,United States
+2012,Monterrey,MX,Mexico
+2012,Montgomery,US,United States
+2012,Moos,DE,Germany
+2012,Morris,US,United States
+2012,Moscow City,RU,Russia
+2012,Muan,KR,South Korea
+2012,Mucuripe,BR,Brazil
+2012,Multnomah,US,United States
+2012,Mumbai,IN,India
+2012,Murcia,ES,Spain
+2012,Mylapore Tiruvallikk,IN,India
+2012,Mysore,IN,India
+2012,Méaudre,FR,France
+2012,Mérida,MX,Mexico
+2012,Möglingen,DE,Germany
+2012,Möhlin,CH,Switzerland
+2012,Müllheim,DE,Germany
+2012,München,DE,Germany
+2012,N. 7,BR,Brazil
+2012,N. 8,BR,Brazil
+2012,Nagoya,JP,Japan
+2012,Nagpur,IN,India
+2012,Namakkal,IN,India
+2012,Nanchang,CN,China
+2012,Nanjing,CN,China
+2012,Nanning,CN,China
+2012,Nantes,FR,France
+2012,Nantong,CN,China
+2012,Nara,JP,Japan
+2012,Narsapur,IN,India
+2012,Nashik,IN,India
+2012,Nassau,US,United States
+2012,Natrona,US,United States
+2012,Nauheim,DE,Germany
+2012,Neuenburg am Rhein,DE,Germany
+2012,Neuss,DE,Germany
+2012,Neustadt a.d. Waldnaab,DE,Germany
+2012,Nevada,US,United States
+2012,New Castle,US,United States
+2012,New London,US,United States
+2012,New York,US,United States
+2012,Neyyattinkara,IN,India
+2012,Ningbo,CN,China
+2012,Ningde,CN,China
+2012,Ninghe,CN,China
+2012,Niterói,BR,Brazil
+2012,Nizhniy Novgorod gorsovet,RU,Russia
+2012,Nkonkobe,ZA,South Africa
+2012,Nonsan,KR,South Korea
+2012,Noroeste,BR,Brazil
+2012,Northampton,US,United States
+2012,Nova Almeida,BR,Brazil
+2012,Nye,US,United States
+2012,Nürnberg,DE,Germany
+2012,Oakland,US,United States
+2012,Oakville,CA,Canada
+2012,Ocotlán,MX,Mexico
+2012,Oeste,BR,Brazil
+2012,Ogawa,JP,Japan
+2012,Orange,US,United States
+2012,Ordos,CN,China
+2012,Osaka,JP,Japan
+2012,Oskarshamn,SE,Sweden
+2012,Ostfildern,DE,Germany
+2012,Ottawa,CA,Canada
+2012,Ottawa,US,United States
+2012,Ozaukee,US,United States
+2012,Pachuca de Soto,MX,Mexico
+2012,Palampur,IN,India
+2012,Palayankottai,IN,India
+2012,Palm Beach,US,United States
+2012,Pampulha,BR,Brazil
+2012,Papendorf,DE,Germany
+2012,Passo Fundo,BR,Brazil
+2012,Pathanamthitta,IN,India
+2012,Pattensen,DE,Germany
+2012,Paud,IN,India
+2012,Paulínia,BR,Brazil
+2012,Pavuna,BR,Brazil
+2012,Pavão,BR,Brazil
+2012,Peixe,BR,Brazil
+2012,Penedo,BR,Brazil
+2012,Peoria,US,United States
+2012,Perdizes,BR,Brazil
+2012,Perg,AT,Austria
+2012,Perry,US,United States
+2012,Petrópolis,BR,Brazil
+2012,Philadelphia,US,United States
+2012,Pierce,US,United States
+2012,Pima,US,United States
+2012,Pinal,US,United States
+2012,Pinellas,US,United States
+2012,Piracicaba,BR,Brazil
+2012,Pleidelsheim,DE,Germany
+2012,Ponneri,IN,India
+2012,Portao,BR,Brazil
+2012,Porto,BR,Brazil
+2012,Porto Alegre,BR,Brazil
+2012,Portuaria,BR,Brazil
+2012,Posey,US,United States
+2012,Presidente Jânio Quadros,BR,Brazil
+2012,Puente Alto,CL,Chile
+2012,Puerto Montt,CL,Chile
+2012,Pune,IN,India
+2012,Qingdao,CN,China
+2012,Qingjiang,CN,China
+2012,Qingyuan,CN,China
+2012,Qinhuangdao,CN,China
+2012,Qinyang,CN,China
+2012,Qixia,CN,China
+2012,Quanzhou,CN,China
+2012,Querétaro,MX,Mexico
+2012,Raichur,IN,India
+2012,Ramsey,US,United States
+2012,Regensburg,DE,Germany
+2012,Regiao Administrativa-Centro,BR,Brazil
+2012,Reynosa,MX,Mexico
+2012,Rheine,DE,Germany
+2012,Richmond,US,United States
+2012,Riehen,CH,Switzerland
+2012,Rio Pequeno,BR,Brazil
+2012,Riverside,US,United States
+2012,Roanoke City,US,United States
+2012,Roorkee,IN,India
+2012,Sacramento,US,United States
+2012,Saga,JP,Japan
+2012,Saginaw,US,United States
+2012,Saint Charles,US,United States
+2012,Saint Clair,US,United States
+2012,Saint Louis,US,United States
+2012,Saint-Cloud,FR,France
+2012,Salem,US,United States
+2012,Saltillo,MX,Mexico
+2012,Salumbar,IN,India
+2012,Salvador,BR,Brazil
+2012,San Bernardino,US,United States
+2012,San Diego,US,United States
+2012,San Francisco,US,United States
+2012,San Jode de Maipo,CL,Chile
+2012,San Mateo,US,United States
+2012,San Pedro Garza García,MX,Mexico
+2012,Sanming,CN,China
+2012,Santa Clara,US,United States
+2012,Santa Cruz,BR,Brazil
+2012,Santa Cruz,US,United States
+2012,Santa Fé do Sul,BR,Brazil
+2012,Santa Teresa,BR,Brazil
+2012,Santana de Parnaíba,BR,Brazil
+2012,Santiago,CL,Chile
+2012,Santiago,MX,Mexico
+2012,Santo Amaro,BR,Brazil
+2012,Saratoga,US,United States
+2012,Satara,IN,India
+2012,Saúde,BR,Brazil
+2012,Schenectady,US,United States
+2012,Se,BR,Brazil
+2012,Segundo Subdistrito,BR,Brazil
+2012,Seongnam,KR,South Korea
+2012,Seoul,KR,South Korea
+2012,Seyssins,FR,France
+2012,Shanghai,CN,China
+2012,Shaoguan,CN,China
+2012,Shaoxing,CN,China
+2012,Sharp,US,United States
+2012,Shenyang,CN,China
+2012,Shenzhen,CN,China
+2012,Shijiazhuang,CN,China
+2012,Shuangbai,CN,China
+2012,Sikandarabad,IN,India
+2012,Sivaganga,IN,India
+2012,Solapur,IN,India
+2012,Sonoma,US,United States
+2012,Sorocaba,BR,Brazil
+2012,South Gloucestershire,GB,United Kingdom
+2012,Spelthorne,GB,United Kingdom
+2012,Srinagar,IN,India
+2012,Stafford,GB,United Kingdom
+2012,Steinheim an der Murr,DE,Germany
+2012,Stellenbosch,ZA,South Africa
+2012,Stenungsund,SE,Sweden
+2012,Stevens,US,United States
+2012,Steyr,AT,Austria
+2012,Stockholm,SE,Sweden
+2012,Story,US,United States
+2012,Stuttgart,DE,Germany
+2012,Suffolk,US,United States
+2012,Sullivan,US,United States
+2012,Suncheon,KR,South Korea
+2012,Surrey,CA,Canada
+2012,Suwon,KR,South Korea
+2012,Suzhou,CN,China
+2012,Swindon,GB,United Kingdom
+2012,São Bernardo do Campo,BR,Brazil
+2012,São Caetano,BR,Brazil
+2012,São Caetano do Sul,BR,Brazil
+2012,São Gabriel do Oeste,BR,Brazil
+2012,São José,BR,Brazil
+2012,São José dos Campos,BR,Brazil
+2012,São Leopoldo,BR,Brazil
+2012,São Paulo,BR,Brazil
+2012,Taguatinga,BR,Brazil
+2012,Tai An,CN,China
+2012,Tai'an,CN,China
+2012,Taixing,CN,China
+2012,Taiyuan,CN,China
+2012,Taizhou,CN,China
+2012,Takeo,JP,Japan
+2012,Talcher,IN,India
+2012,Tampere,FI,Finland
+2012,Tangshan,CN,China
+2012,Tarrant,US,United States
+2012,Tatuí,BR,Brazil
+2012,Taubaté,BR,Brazil
+2012,Tegernheim,DE,Germany
+2012,Tel Aviv,IL,Israel
+2012,Thane,IN,India
+2012,Tianjin,CN,China
+2012,Timon,BR,Brazil
+2012,Tittmoning,DE,Germany
+2012,Tokyo,JP,Japan
+2012,Tolland,US,United States
+2012,Toluca,MX,Mexico
+2012,Tompkins,US,United States
+2012,Toronto,CA,Canada
+2012,Tournefeuille,FR,France
+2012,Travis,US,United States
+2012,Tumkur,IN,India
+2012,Turaiyur,IN,India
+2012,Uberlândia,BR,Brazil
+2012,Udupi,IN,India
+2012,Ulaan Chab,CN,China
+2012,Ulsan,CN,China
+2012,Ulsan,KR,South Korea
+2012,Ulster,US,United States
+2012,Untersiggenthal,CH,Switzerland
+2012,Urdorf,CH,Switzerland
+2012,Vadippatti,IN,India
+2012,Valencia,ES,Spain
+2012,Valinhos,BR,Brazil
+2012,Vancouver,CA,Canada
+2012,Vanderburgh,US,United States
+2012,Vantaa,FI,Finland
+2012,Varanasi,IN,India
+2012,Varzea do Caldas,BR,Brazil
+2012,Ventura,US,United States
+2012,Venâncio Aires,BR,Brazil
+2012,Viana,BR,Brazil
+2012,Viborg,DK,Denmark
+2012,Vijapur,IN,India
+2012,Vila São Paulo,BR,Brazil
+2012,Vila Velha,BR,Brazil
+2012,Villa de Reyes,MX,Mexico
+2012,Vinhedo,BR,Brazil
+2012,Vinukonda,IN,India
+2012,Vitoria,BR,Brazil
+2012,Viçosa,BR,Brazil
+2012,Volodarskiy rayon,RU,Russia
+2012,Västerås,SE,Sweden
+2012,Wake,US,United States
+2012,Walldorf,DE,Germany
+2012,Warren,US,United States
+2012,Warszawa,PL,Poland
+2012,Washington,US,United States
+2012,Washtenaw,US,United States
+2012,Waukesha,US,United States
+2012,Wayne,US,United States
+2012,Weifang,CN,China
+2012,Weihai,CN,China
+2012,Weinstadt,DE,Germany
+2012,Wenzhou,CN,China
+2012,Westchester,US,United States
+2012,Whatcom,US,United States
+2012,White Rock,CA,Canada
+2012,Will,US,United States
+2012,Williamsburg,US,United States
+2012,Williamson,US,United States
+2012,Wolfsberg,AT,Austria
+2012,Wollongong,AU,Australia
+2012,Woodford,US,United States
+2012,Worcester,US,United States
+2012,Wuhan,CN,China
+2012,Wuhu,CN,China
+2012,Wuxi,CN,China
+2012,Würenlingen,CH,Switzerland
+2012,Xi'an,CN,China
+2012,Xiamen,CN,China
+2012,Xiangfan,CN,China
+2012,Xiangtan,CN,China
+2012,Xianyang,CN,China
+2012,Xinghua,CN,China
+2012,Xingtai shì,CN,China
+2012,Xinxiang,CN,China
+2012,Xinyang Shì,CN,China
+2012,Xuancheng,CN,China
+2012,Xuchang,CN,China
+2012,Xuzhou,CN,China
+2012,Ya'an,CN,China
+2012,Yancheng,CN,China
+2012,Yangpyeong,KR,South Korea
+2012,Yangzhou,CN,China
+2012,Yanji,CN,China
+2012,Yantai,CN,China
+2012,Yellowstone,US,United States
+2012,Yichang,CN,China
+2012,Yichun,CN,China
+2012,Yiwu,CN,China
+2012,Yiyang,CN,China
+2012,Yokohama,JP,Japan
+2012,Yolo,US,United States
+2012,York,US,United States
+2012,Yuncheng,CN,China
+2012,Zapopan,MX,Mexico
+2012,Zengcheng,CN,China
+2012,Zhangjiakou,CN,China
+2012,Zhangzhou,CN,China
+2012,Zhengzhou,CN,China
+2012,Zhenjiang,CN,China
+2012,Zhongshan,CN,China
+2012,Zhoukou,CN,China
+2012,Zhoushan,CN,China
+2012,Zhuhai,CN,China
+2012,Zibo,CN,China
+2012,Zigong,CN,China
+2012,Zwevegem,BE,Belgium
+2012,Zwolle,NL,Netherlands
+2012,Zürich,CH,Switzerland
+2012,uMhlathuze,ZA,South Africa
+2012,Çorum,TR,Turkey
+2012,Ürümqi,CN,China
+2012,Ōbu,JP,Japan

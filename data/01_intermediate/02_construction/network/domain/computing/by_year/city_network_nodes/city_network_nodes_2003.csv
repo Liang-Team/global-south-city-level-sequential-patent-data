@@ -1,0 +1,401 @@
+year,city,country_code,country_name
+2003,Agra,IN,India
+2003,Ahmadabad,IN,India
+2003,Alachua,US,United States
+2003,Alameda,US,United States
+2003,Albany,US,United States
+2003,Alipur,IN,India
+2003,Allahabad,IN,India
+2003,Allegheny,US,United States
+2003,Ambad,IN,India
+2003,Anantapur,IN,India
+2003,Anekal,IN,India
+2003,Ankang,CN,China
+2003,Ankara,TR,Turkey
+2003,Archuleta,US,United States
+2003,Ashoknagar,IN,India
+2003,Audubon,US,United States
+2003,Bangalore,IN,India
+2003,Baoding,CN,China
+2003,Barao de Geraldo,BR,Brazil
+2003,Barasat,IN,India
+2003,Barnstable,US,United States
+2003,Barra da Tijuca,BR,Brazil
+2003,Beijing,CN,China
+2003,Benton,US,United States
+2003,Bergen,US,United States
+2003,Berkshire,US,United States
+2003,Berloz,BE,Belgium
+2003,Bettiah,IN,India
+2003,Bexar,US,United States
+2003,Bombay,IN,India
+2003,Boulder,US,United States
+2003,Boulogne-Billancourt,FR,France
+2003,Bovenden,DE,Germany
+2003,Brazilia,BR,Brazil
+2003,Brazos,US,United States
+2003,Brevard,US,United States
+2003,Briec,FR,France
+2003,Broward,US,United States
+2003,Bulandshahr,IN,India
+2003,Burlington,US,United States
+2003,Burnaby,CA,Canada
+2003,Cabell,US,United States
+2003,Camden,US,United States
+2003,Canterbury,AU,Australia
+2003,Cascatinha,BR,Brazil
+2003,Cass,US,United States
+2003,Centro,BR,Brazil
+2003,Centro-Sul,BR,Brazil
+2003,Champaign,US,United States
+2003,Chandigarh,IN,India
+2003,Changsha,CN,China
+2003,Chaves,US,United States
+2003,Chelan,US,United States
+2003,Chengalpattu,IN,India
+2003,Chengdu,CN,China
+2003,Cherry,US,United States
+2003,Chester,US,United States
+2003,Chittenden,US,United States
+2003,Christchurch,NZ,New Zealand
+2003,Châtillon,CH,Switzerland
+2003,City of Cape Town,ZA,South Africa
+2003,City of Johannesburg,ZA,South Africa
+2003,City of Tshwane,ZA,South Africa
+2003,Clark,US,United States
+2003,Cobb,US,United States
+2003,Coimbatore,IN,India
+2003,Collin,US,United States
+2003,Columbia,US,United States
+2003,Comal,US,United States
+2003,Contra Costa,US,United States
+2003,Cook,US,United States
+2003,Copacabana,BR,Brazil
+2003,Cumberland,CA,Canada
+2003,Cursino,BR,Brazil
+2003,Dadri,IN,India
+2003,Daegu,KR,South Korea
+2003,Daejeon,KR,South Korea
+2003,Dalian,CN,China
+2003,Dallas,US,United States
+2003,Danderyd,SE,Sweden
+2003,Danyang,CN,China
+2003,Dehra Dun,IN,India
+2003,Delaware,US,United States
+2003,Delhi,IN,India
+2003,Denver,US,United States
+2003,Dholka,IN,India
+2003,Dindigul,IN,India
+2003,District of Columbia,US,United States
+2003,Distrito Federal,MX,Mexico
+2003,Dongguan,CN,China
+2003,Dongtai,CN,China
+2003,Douglas,US,United States
+2003,Dupage,US,United States
+2003,Durham,US,United States
+2003,Dutchess,US,United States
+2003,Egmore Nungabakkam,IN,India
+2003,Eindhoven,NL,Netherlands
+2003,Ekurhuleni,ZA,South Africa
+2003,El Paso,US,United States
+2003,Ernakulam,IN,India
+2003,Essen,DE,Germany
+2003,Essex,US,United States
+2003,Ethekwini,ZA,South Africa
+2003,Fahrenzhausen,DE,Germany
+2003,Fairfax,US,United States
+2003,Fairfield,US,United States
+2003,Fayette,US,United States
+2003,Florianopolis,BR,Brazil
+2003,Fort Tondiarpet,IN,India
+2003,Franklin,US,United States
+2003,Fulton,US,United States
+2003,Fuzhou,CN,China
+2003,Ghaziabad,IN,India
+2003,Gloucester,GB,United Kingdom
+2003,Gloucester,US,United States
+2003,Greene,US,United States
+2003,Grobbendonk,BE,Belgium
+2003,Groesbeek,NL,Netherlands
+2003,Gröbenzell,DE,Germany
+2003,Guadalajara,MX,Mexico
+2003,Guangzhou,CN,China
+2003,Gubbi,IN,India
+2003,Guilin,CN,China
+2003,Gulbarga,IN,India
+2003,Gumi,KR,South Korea
+2003,Gurgaon,IN,India
+2003,Gwinnett,US,United States
+2003,Göttingen,DE,Germany
+2003,HaMerkaz,IL,Israel
+2003,Haifa,IL,Israel
+2003,Hamilton,US,United States
+2003,Hangzhou,CN,China
+2003,Hannover,DE,Germany
+2003,Haralson,US,United States
+2003,Harbin,CN,China
+2003,Harris,US,United States
+2003,Hefei,CN,China
+2003,Hegang,CN,China
+2003,Heidelberg,DE,Germany
+2003,Hennepin,US,United States
+2003,Hisar,IN,India
+2003,Honolulu,US,United States
+2003,Howard,US,United States
+2003,Huai'an,CN,China
+2003,Hubli,IN,India
+2003,Huddinge,SE,Sweden
+2003,Huili,CN,China
+2003,Hurstville,AU,Australia
+2003,Hyderabad,IN,India
+2003,Indore,IN,India
+2003,Irinjalakuda,IN,India
+2003,Istanbul,TR,Turkey
+2003,Itaim Bibi,BR,Brazil
+2003,Izmir,TR,Turkey
+2003,Jackson,US,United States
+2003,Jaipur,IN,India
+2003,Jamshedpur,IN,India
+2003,Jasper,US,United States
+2003,Jefferson,US,United States
+2003,Ji An,CN,China
+2003,Jinan,CN,China
+2003,Jindo,KR,South Korea
+2003,Jingmen,CN,China
+2003,Jinhua,CN,China
+2003,Joinville,BR,Brazil
+2003,Kaiserslautern,DE,Germany
+2003,Kanchipuram,IN,India
+2003,Kane,US,United States
+2003,Kankauli,IN,India
+2003,Kanpur,IN,India
+2003,Karnal,IN,India
+2003,Kasaragod,IN,India
+2003,Kawasaki,JP,Japan
+2003,Kenosha,US,United States
+2003,Kent,US,United States
+2003,King,US,United States
+2003,Kings,US,United States
+2003,Kottayam,IN,India
+2003,Krailling,DE,Germany
+2003,Kullu,IN,India
+2003,Kulmbach,DE,Germany
+2003,Kungsbacka,SE,Sweden
+2003,Ladnun,IN,India
+2003,Lafayette,US,United States
+2003,Lago di Lugano,CH,Switzerland
+2003,Lagoa,BR,Brazil
+2003,Lake,US,United States
+2003,Lancaster,US,United States
+2003,Lansdowne,IN,India
+2003,Larimer,US,United States
+2003,Lausanne,CH,Switzerland
+2003,Lautertal (Odenwald),DE,Germany
+2003,Lee,US,United States
+2003,Leimen,DE,Germany
+2003,Lessolo,IT,Italy
+2003,Leuven,BE,Belgium
+2003,Lhozhag,CN,China
+2003,Liaoyuan,CN,China
+2003,Licking,US,United States
+2003,Lincoln,US,United States
+2003,Logan,US,United States
+2003,Los Angeles,US,United States
+2003,Lubbeek,BE,Belgium
+2003,Lucas,US,United States
+2003,Lucknow,IN,India
+2003,Ludwigshafen am Rhein,DE,Germany
+2003,Lund,SE,Sweden
+2003,Luzhou,CN,China
+2003,Macomb,US,United States
+2003,Macon,US,United States
+2003,Madhubani,IN,India
+2003,Madison,US,United States
+2003,Madurai,IN,India
+2003,Maluti a Phofung,ZA,South Africa
+2003,Mambalam Gundy,IN,India
+2003,Mannheim,DE,Germany
+2003,Maoming,CN,China
+2003,Maricopa,US,United States
+2003,Marion,AU,Australia
+2003,Marktoberdorf,DE,Germany
+2003,Matriz,BR,Brazil
+2003,McHenry,US,United States
+2003,Mechelen,BE,Belgium
+2003,Medchal,IN,India
+2003,Medinipur,IN,India
+2003,Meerut,IN,India
+2003,Mercer,US,United States
+2003,Miami-Dade,US,United States
+2003,Middlesex,US,United States
+2003,Milwaukee,US,United States
+2003,Mississauga,CA,Canada
+2003,Mongaguá,BR,Brazil
+2003,Monmouth,US,United States
+2003,Monroe,US,United States
+2003,Monterrey,MX,Mexico
+2003,Montgomery,US,United States
+2003,Morris,US,United States
+2003,Multnomah,US,United States
+2003,Mumbai,IN,India
+2003,Mundargi,IN,India
+2003,Málaga,ES,Spain
+2003,Mölndal,SE,Sweden
+2003,München,DE,Germany
+2003,Nagpur,IN,India
+2003,Nalgonda,IN,India
+2003,Namyangju,KR,South Korea
+2003,Nanguneri,IN,India
+2003,Nanjangud,IN,India
+2003,Nanjing,CN,China
+2003,Nanning,CN,China
+2003,Nanyang,CN,China
+2003,Natrona,US,United States
+2003,Naucalpan de Juárez,MX,Mexico
+2003,Nelamangala,IN,India
+2003,New Castle,US,United States
+2003,New London,US,United States
+2003,New York,US,United States
+2003,Ninghe,CN,China
+2003,Niterói,BR,Brazil
+2003,Nkonkobe,ZA,South Africa
+2003,Norfolk,US,United States
+2003,Nova Almeida,BR,Brazil
+2003,Novo Hamburgo,BR,Brazil
+2003,Oakland,US,United States
+2003,Ocean,US,United States
+2003,Oneida,US,United States
+2003,Orange,US,United States
+2003,Ottawa,CA,Canada
+2003,Ottawa,US,United States
+2003,Ottobrunn,DE,Germany
+2003,Oulu,FI,Finland
+2003,Palm Beach,US,United States
+2003,Panjin,CN,China
+2003,Paris,FR,France
+2003,Passaic,US,United States
+2003,Pauri,IN,India
+2003,Perambur Purasavakam,IN,India
+2003,Pesquisar,BR,Brazil
+2003,Philadelphia,US,United States
+2003,Pierce,US,United States
+2003,Pima,US,United States
+2003,Placer,US,United States
+2003,Plymouth,US,United States
+2003,Poing,DE,Germany
+2003,Poonch,IN,India
+2003,Portage,US,United States
+2003,Portao,BR,Brazil
+2003,Porter,US,United States
+2003,Porto,BR,Brazil
+2003,Primeira R.A,BR,Brazil
+2003,Prince George's,US,United States
+2003,Pune,IN,India
+2003,Puruliya,IN,India
+2003,Qingdao,CN,China
+2003,Qinhuangdao,CN,China
+2003,Queens,US,United States
+2003,Querétaro,MX,Mexico
+2003,Raichur,IN,India
+2003,Rajahmundry,IN,India
+2003,Ramanagaram,IN,India
+2003,Ranchi,IN,India
+2003,Renhuai,CN,China
+2003,Rho,IT,Italy
+2003,Ribeirao Preto,BR,Brazil
+2003,Richmond Hill,CA,Canada
+2003,Riverside,US,United States
+2003,Roanoke City,US,United States
+2003,Rockland,US,United States
+2003,Rockwall,US,United States
+2003,Rogers,US,United States
+2003,Rongshui Miao,CN,China
+2003,Rosales,MX,Mexico
+2003,Roskilde,DK,Denmark
+2003,Rpa 3,BR,Brazil
+2003,Saint Louis,US,United States
+2003,San Diego,US,United States
+2003,San Francisco,US,United States
+2003,San Mateo,US,United States
+2003,Sandhausen,DE,Germany
+2003,Sanming,CN,China
+2003,Santa Clara,US,United States
+2003,Santa Rita do Sapucaí,BR,Brazil
+2003,Santo André,BR,Brazil
+2003,Saratoga,US,United States
+2003,Schenectady,US,United States
+2003,Schriesheim,DE,Germany
+2003,Scott,US,United States
+2003,Se,BR,Brazil
+2003,Seminole,US,United States
+2003,Seongnam,KR,South Korea
+2003,Seoul,KR,South Korea
+2003,Sequedin,FR,France
+2003,Sertaozinho,BR,Brazil
+2003,Shanghai,CN,China
+2003,Shantou,CN,China
+2003,Shenyang,CN,China
+2003,Shenzhen,CN,China
+2003,Shijiazhuang,CN,China
+2003,Skarsterlân,NL,Netherlands
+2003,Snohomish,US,United States
+2003,Somerset,US,United States
+2003,Sonoma,US,United States
+2003,Speyer,DE,Germany
+2003,Stark,US,United States
+2003,Stellenbosch,ZA,South Africa
+2003,Stockholm,SE,Sweden
+2003,Stone,US,United States
+2003,Stuttgart,DE,Germany
+2003,Summit,US,United States
+2003,Sussex,US,United States
+2003,Suwon,KR,South Korea
+2003,Suzhou,CN,China
+2003,Sydney,AU,Australia
+2003,São José,BR,Brazil
+2003,São José dos Pinhais,BR,Brazil
+2003,Talcher,IN,India
+2003,Tanuku,IN,India
+2003,Tarrant,US,United States
+2003,Thurston,US,United States
+2003,Tianjin,CN,China
+2003,Tijuca,BR,Brazil
+2003,Tiruvidaimarudur,IN,India
+2003,Tokyo,JP,Japan
+2003,Toronto,CA,Canada
+2003,Travis,US,United States
+2003,Trivandrum,IN,India
+2003,Tultitlán,MX,Mexico
+2003,Turaiyur,IN,India
+2003,Ulsan,CN,China
+2003,Union,US,United States
+2003,Valinhos,BR,Brazil
+2003,Vancouver,CA,Canada
+2003,Vanderburgh,US,United States
+2003,Varanasi,IN,India
+2003,Ventura,US,United States
+2003,Vijayawada,IN,India
+2003,Vila Isabel,BR,Brazil
+2003,Vinukonda,IN,India
+2003,Wabasha,US,United States
+2003,Wake,US,United States
+2003,Walldorf,DE,Germany
+2003,Washington,US,United States
+2003,Washtenaw,US,United States
+2003,Wayne,US,United States
+2003,Wenzhou,CN,China
+2003,Westchester,US,United States
+2003,Westmoreland,US,United States
+2003,Wiesloch,DE,Germany
+2003,Williamson,US,United States
+2003,Wuhan,CN,China
+2003,Wycombe,GB,United Kingdom
+2003,Xi'an,CN,China
+2003,Xinghua,CN,China
+2003,Xinhuang Dong Dongzu,CN,China
+2003,Yiwu,CN,China
+2003,Yokohama,JP,Japan
+2003,Yongin,KR,South Korea
+2003,Zengcheng,CN,China
+2003,Zhongshan,CN,China
+2003,Zürich,CH,Switzerland

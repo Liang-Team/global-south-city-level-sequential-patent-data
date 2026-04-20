@@ -1,0 +1,110 @@
+year,city_1,country_1,city_2,country_2,weight
+2002,Alameda,United States,Bangalore,India,1
+2002,Alameda,United States,Centro-Sul,Brazil,1
+2002,Alameda,United States,Montgomery,United States,1
+2002,Alameda,United States,Orange,United States,1
+2002,Alameda,United States,San Mateo,United States,1
+2002,Alameda,United States,Santa Clara,United States,4
+2002,Ankara,Turkey,Indian River,United States,2
+2002,Ankara,Turkey,Santa Barbara,United States,8
+2002,Anqing,China,Indian River,United States,1
+2002,Anqing,China,Santa Barbara,United States,1
+2002,Arapahoe,United States,Centro,Brazil,1
+2002,Arapahoe,United States,Larimer,United States,1
+2002,Arapahoe,United States,Niterói,Brazil,1
+2002,Arapahoe,United States,Petrópolis,Brazil,1
+2002,Aruja,Brazil,Jardim Paulista,Brazil,2
+2002,Aruja,Brazil,Rapperswil-Jona,Switzerland,1
+2002,Aruja,Brazil,Wohlen,Switzerland,1
+2002,Aruja,Brazil,Zürich,Switzerland,1
+2002,Ashland,United States,Bangalore,India,2
+2002,Bangalore,India,Orange,United States,1
+2002,Bangalore,India,San Mateo,United States,1
+2002,Bangalore,India,Santa Clara,United States,9
+2002,Bangalore,India,Saratoga,United States,2
+2002,Bangalore,India,Schenectady,United States,1
+2002,Bangalore,India,Vanderburgh,United States,8
+2002,Beijing,China,Cixi,China,3
+2002,Beijing,China,Seongnam,South Korea,2
+2002,Beijing,China,Shanghai,China,6
+2002,Beijing,China,Shenzhen,China,3
+2002,Beijing,China,Wuhan,China,1
+2002,Campinas,Brazil,Middlesex,United States,1
+2002,Centro,Brazil,Florianopolis,Brazil,2
+2002,Centro,Brazil,Jardim Paulista,Brazil,2
+2002,Centro,Brazil,Larimer,United States,1
+2002,Centro,Brazil,Niterói,Brazil,1
+2002,Centro,Brazil,Petrópolis,Brazil,1
+2002,Centro,Brazil,São Carlos,Brazil,2
+2002,Centro-Sul,Brazil,Montgomery,United States,1
+2002,Changsha,China,Indian River,United States,1
+2002,Changsha,China,Placer,United States,1
+2002,Changsha,China,Santa Barbara,United States,3
+2002,Chengalpattu,India,Gopichettipalaiyam,India,1
+2002,Chengalpattu,India,Mylapore Tiruvallikk,India,1
+2002,Chester,United States,Delaware,United States,1
+2002,Chester,United States,New Castle,United States,2
+2002,Chester,United States,Shanghai,China,4
+2002,Chiba,Japan,Qingdao,China,2
+2002,Chiba,Japan,Sakura,Japan,1
+2002,Chiba,Japan,Shanghai,China,1
+2002,Chiba,Japan,Zhuhai,China,1
+2002,City of Johannesburg,South Africa,City of Tshwane,South Africa,11
+2002,City of Johannesburg,South Africa,Gila,United States,1
+2002,City of Tshwane,South Africa,Gila,United States,1
+2002,Cixi,China,Shanghai,China,1
+2002,Delaware,United States,New Castle,United States,4
+2002,Delaware,United States,Saint Louis,United States,1
+2002,Delaware,United States,Shanghai,China,8
+2002,Delhi,India,Faridabad,India,8
+2002,Delhi,India,Montgomery,United States,5
+2002,Delhi,India,Solano,United States,2
+2002,Ekurhuleni,South Africa,Saldanha Bay,South Africa,2
+2002,Florianopolis,Brazil,Jardim Paulista,Brazil,1
+2002,Florianopolis,Brazil,São Carlos,Brazil,1
+2002,Foshan,China,Santa Clara,United States,5
+2002,Franca,Brazil,São Carlos,Brazil,2
+2002,Gopichettipalaiyam,India,Mylapore Tiruvallikk,India,1
+2002,Guadalupe,Mexico,Miami-Dade,United States,2
+2002,Hamilton,United States,Pima,United States,1
+2002,Hamilton,United States,Santiago,Chile,1
+2002,Hangzhou,China,Middlesex,United States,1
+2002,Hangzhou,China,Tianjin,China,2
+2002,Indian River,United States,Placer,United States,1
+2002,Indian River,United States,Santa Barbara,United States,8
+2002,Jardim Paulista,Brazil,Rapperswil-Jona,Switzerland,2
+2002,Jardim Paulista,Brazil,São Carlos,Brazil,1
+2002,Jardim Paulista,Brazil,Vila Mariana,Brazil,1
+2002,Jardim Paulista,Brazil,Wohlen,Switzerland,2
+2002,Jardim Paulista,Brazil,Zürich,Switzerland,2
+2002,Larimer,United States,Niterói,Brazil,1
+2002,Larimer,United States,Petrópolis,Brazil,1
+2002,Monterrey,Mexico,Montgomery,United States,1
+2002,Monterrey,Mexico,Saratoga,United States,1
+2002,Monterrey,Mexico,Schenectady,United States,2
+2002,Montgomery,United States,Saratoga,United States,1
+2002,Montgomery,United States,Schenectady,United States,2
+2002,Montgomery,United States,Solano,United States,1
+2002,New Castle,United States,Saint Louis,United States,2
+2002,New Castle,United States,Shanghai,China,16
+2002,Niterói,Brazil,Petrópolis,Brazil,1
+2002,Orange,United States,San Mateo,United States,1
+2002,Orange,United States,Santa Clara,United States,4
+2002,Pima,United States,Santiago,Chile,1
+2002,Placer,United States,Santa Barbara,United States,3
+2002,Qingdao,China,Sakura,Japan,2
+2002,Qingdao,China,Shanghai,China,2
+2002,Qingdao,China,Zhuhai,China,2
+2002,Rapperswil-Jona,Switzerland,Wohlen,Switzerland,1
+2002,Rapperswil-Jona,Switzerland,Zürich,Switzerland,1
+2002,Ribeirao Preto,Brazil,Sertaozinho,Brazil,2
+2002,Saint Louis,United States,Shanghai,China,4
+2002,Sakura,Japan,Shanghai,China,1
+2002,Sakura,Japan,Zhuhai,China,1
+2002,San Bernardino,United States,Zengcheng,China,1
+2002,San Mateo,United States,Santa Clara,United States,4
+2002,Saratoga,United States,Schenectady,United States,2
+2002,Shanghai,China,Shenzhen,China,3
+2002,Shanghai,China,Zhuhai,China,1
+2002,Wise,United States,Zengcheng,China,3
+2002,Wohlen,Switzerland,Zürich,Switzerland,1

@@ -1,0 +1,38 @@
+year,city_1,country_1,city_2,country_2,weight
+1993,Alameda,United States,Distrito Federal,Mexico,16
+1993,Alameda,United States,Montgomery,United States,7
+1993,Alameda,United States,Naucalpan de Juárez,Mexico,2
+1993,Alameda,United States,Philadelphia,United States,7
+1993,Alameda,United States,Santa Clara,United States,18
+1993,Arluno,Italy,Bellano,Italy,1
+1993,Arluno,Italy,Campobasso,Italy,1
+1993,Arluno,Italy,Milano,Italy,1
+1993,Arluno,Italy,Porto Alegre,Brazil,1
+1993,Bangalore,India,Collin,United States,1
+1993,Bangalore,India,San Francisco,United States,5
+1993,Bellano,Italy,Campobasso,Italy,1
+1993,Bellano,Italy,Milano,Italy,1
+1993,Bellano,Italy,Porto Alegre,Brazil,1
+1993,Campobasso,Italy,Milano,Italy,1
+1993,Campobasso,Italy,Porto Alegre,Brazil,1
+1993,City of Johannesburg,South Africa,City of Tshwane,South Africa,19
+1993,City of Tshwane,South Africa,Matjhabeng,South Africa,10
+1993,Distrito Federal,Mexico,Montgomery,United States,2
+1993,Distrito Federal,Mexico,Naucalpan de Juárez,Mexico,1
+1993,Distrito Federal,Mexico,Philadelphia,United States,2
+1993,Distrito Federal,Mexico,Santa Clara,United States,6
+1993,Essex,United States,Hyderabad,India,1
+1993,Essex,United States,Middlesex,United States,1
+1993,Fort Bend,United States,Harris,United States,17
+1993,Fort Bend,United States,Nalgonda,India,9
+1993,Harris,United States,Nalgonda,India,9
+1993,Hyderabad,India,Middlesex,United States,1
+1993,Milano,Italy,Porto Alegre,Brazil,1
+1993,Montgomery,United States,Philadelphia,United States,1
+1993,Montgomery,United States,Santa Clara,United States,2
+1993,Naucalpan de Juárez,Mexico,Santa Clara,United States,2
+1993,Philadelphia,United States,Santa Clara,United States,2
+1993,Puducherry,India,Santa Clara,United States,1
+1993,Puducherry,India,Travis,United States,1
+1993,Santa Clara,United States,Travis,United States,1
+1993,Santa Clara,United States,Xi'an,China,2

@@ -1,0 +1,110 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1989,Alachua,US,United States,Ambad,IN,India,3
+1989,Alachua,US,United States,Los Angeles,US,United States,3
+1989,Alachua,US,United States,Middlesex,US,United States,3
+1989,Alachua,US,United States,Saint Louis,US,United States,3
+1989,Alachua,US,United States,Sheridan,US,United States,3
+1989,Alling,DE,Germany,Gauting,DE,Germany,1
+1989,Alling,DE,Germany,Mazatlán,MX,Mexico,1
+1989,Alling,DE,Germany,München,DE,Germany,1
+1989,Alling,DE,Germany,New York,US,United States,1
+1989,Ambad,IN,India,Los Angeles,US,United States,1
+1989,Ambad,IN,India,Middlesex,US,United States,1
+1989,Ambad,IN,India,Saint Louis,US,United States,1
+1989,Ambad,IN,India,Sheridan,US,United States,1
+1989,Bangalore,IN,India,Perambur Purasavakam,IN,India,3
+1989,Barao de Geraldo,BR,Brazil,Birigui,BR,Brazil,1
+1989,Beijing,CN,China,Dakota,US,United States,1
+1989,Beijing,CN,China,Hennepin,US,United States,1
+1989,Berlin,DE,Germany,Cuernavaca,MX,Mexico,2
+1989,Bhiwandi,IN,India,Bombay,IN,India,1
+1989,Bhiwandi,IN,India,Mumbai,IN,India,2
+1989,Bombay,IN,India,Eschborn,DE,Germany,1
+1989,Bombay,IN,India,Frankfurt am Main,DE,Germany,2
+1989,Bombay,IN,India,Hofheim am Taunus,DE,Germany,1
+1989,Bombay,IN,India,Holzappel,DE,Germany,1
+1989,Bombay,IN,India,Kriftel,DE,Germany,1
+1989,Bombay,IN,India,Mumbai,IN,India,4
+1989,Bombay,IN,India,Westheide,DE,Germany,1
+1989,Bonfim Paulista,BR,Brazil,London,GB,United Kingdom,1
+1989,Bonfim Paulista,BR,Brazil,Saint Albans,GB,United Kingdom,1
+1989,Brazilia,BR,Brazil,Brussel,BE,Belgium,1
+1989,Brazilia,BR,Brazil,Harelbeke,BE,Belgium,1
+1989,Brazilia,BR,Brazil,Lago Norte,BR,Brazil,1
+1989,Brazilia,BR,Brazil,Los Angeles,US,United States,1
+1989,Brazilia,BR,Brazil,Zedelgem,BE,Belgium,1
+1989,Bronx,US,United States,Cuernavaca,MX,Mexico,1
+1989,Brussel,BE,Belgium,Harelbeke,BE,Belgium,1
+1989,Brussel,BE,Belgium,Lago Norte,BR,Brazil,1
+1989,Brussel,BE,Belgium,Los Angeles,US,United States,1
+1989,Brussel,BE,Belgium,Zedelgem,BE,Belgium,1
+1989,Cuernavaca,MX,Mexico,Johnson,US,United States,1
+1989,Cuernavaca,MX,Mexico,New York,US,United States,1
+1989,Dallas,US,United States,Hyderabad,IN,India,4
+1989,Dallas,US,United States,Travis,US,United States,8
+1989,Distrito Federal,MX,Mexico,Ikeda,JP,Japan,1
+1989,Distrito Federal,MX,Mexico,Kyoto,JP,Japan,1
+1989,Distrito Federal,MX,Mexico,Madrid,ES,Spain,1
+1989,Distrito Federal,MX,Mexico,Suita,JP,Japan,1
+1989,Eschborn,DE,Germany,Frankfurt am Main,DE,Germany,2
+1989,Eschborn,DE,Germany,Hofheim am Taunus,DE,Germany,1
+1989,Eschborn,DE,Germany,Holzappel,DE,Germany,1
+1989,Eschborn,DE,Germany,Kriftel,DE,Germany,1
+1989,Eschborn,DE,Germany,Westheide,DE,Germany,1
+1989,Ethekwini,ZA,South Africa,Weidenbach,DE,Germany,2
+1989,Frankfurt am Main,DE,Germany,Hofheim am Taunus,DE,Germany,2
+1989,Frankfurt am Main,DE,Germany,Holzappel,DE,Germany,2
+1989,Frankfurt am Main,DE,Germany,Kriftel,DE,Germany,2
+1989,Frankfurt am Main,DE,Germany,Westheide,DE,Germany,2
+1989,Gauting,DE,Germany,Mazatlán,MX,Mexico,1
+1989,Gauting,DE,Germany,München,DE,Germany,1
+1989,Gauting,DE,Germany,New York,US,United States,1
+1989,Gujō,JP,Japan,Kitamoto,JP,Japan,1
+1989,Gujō,JP,Japan,Nagaoka,JP,Japan,1
+1989,Gujō,JP,Japan,Saitama,JP,Japan,1
+1989,Gujō,JP,Japan,Shizuoka,JP,Japan,1
+1989,Gujō,JP,Japan,Zhoukou,CN,China,5
+1989,Harelbeke,BE,Belgium,Lago Norte,BR,Brazil,1
+1989,Harelbeke,BE,Belgium,Los Angeles,US,United States,1
+1989,Harelbeke,BE,Belgium,Zedelgem,BE,Belgium,1
+1989,Hingoli,IN,India,Sollentuna,SE,Sweden,1
+1989,Hofheim am Taunus,DE,Germany,Holzappel,DE,Germany,1
+1989,Hofheim am Taunus,DE,Germany,Kriftel,DE,Germany,1
+1989,Hofheim am Taunus,DE,Germany,Westheide,DE,Germany,1
+1989,Holzappel,DE,Germany,Kriftel,DE,Germany,1
+1989,Holzappel,DE,Germany,Westheide,DE,Germany,1
+1989,Hyderabad,IN,India,Travis,US,United States,4
+1989,Ikeda,JP,Japan,Kyoto,JP,Japan,1
+1989,Ikeda,JP,Japan,Suita,JP,Japan,1
+1989,Istanbul,TR,Turkey,London,GB,United Kingdom,2
+1989,Kitamoto,JP,Japan,Nagaoka,JP,Japan,1
+1989,Kitamoto,JP,Japan,Saitama,JP,Japan,1
+1989,Kitamoto,JP,Japan,Shizuoka,JP,Japan,1
+1989,Kitamoto,JP,Japan,Zhoukou,CN,China,5
+1989,Kriftel,DE,Germany,Westheide,DE,Germany,1
+1989,Kyoto,JP,Japan,Suita,JP,Japan,1
+1989,Königstein,DE,Germany,Mumbai,IN,India,1
+1989,Lafayette,US,United States,New London,US,United States,1
+1989,Lafayette,US,United States,Thane,IN,India,1
+1989,Lago Norte,BR,Brazil,Los Angeles,US,United States,1
+1989,Lago Norte,BR,Brazil,Zedelgem,BE,Belgium,1
+1989,London,GB,United Kingdom,Saint Albans,GB,United Kingdom,1
+1989,Los Angeles,US,United States,Middlesex,US,United States,1
+1989,Los Angeles,US,United States,Saint Louis,US,United States,1
+1989,Los Angeles,US,United States,Sheridan,US,United States,1
+1989,Los Angeles,US,United States,Zedelgem,BE,Belgium,1
+1989,Mazatlán,MX,Mexico,München,DE,Germany,1
+1989,Mazatlán,MX,Mexico,New York,US,United States,1
+1989,Middlesex,US,United States,Saint Louis,US,United States,1
+1989,Middlesex,US,United States,Sheridan,US,United States,1
+1989,München,DE,Germany,New York,US,United States,1
+1989,Nagaoka,JP,Japan,Saitama,JP,Japan,1
+1989,Nagaoka,JP,Japan,Shizuoka,JP,Japan,1
+1989,Nagaoka,JP,Japan,Zhoukou,CN,China,5
+1989,New London,US,United States,Thane,IN,India,1
+1989,Ra 01,BR,Brazil,Ra 04,BR,Brazil,4
+1989,Saint Louis,US,United States,Sheridan,US,United States,1
+1989,Saitama,JP,Japan,Shizuoka,JP,Japan,1
+1989,Saitama,JP,Japan,Zhoukou,CN,China,5
+1989,Se,BR,Brazil,São José dos Campos,BR,Brazil,1
+1989,Shizuoka,JP,Japan,Zhoukou,CN,China,5

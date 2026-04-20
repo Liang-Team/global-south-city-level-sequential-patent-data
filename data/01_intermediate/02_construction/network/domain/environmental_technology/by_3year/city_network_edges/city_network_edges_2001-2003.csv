@@ -1,0 +1,500 @@
+city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight,period
+Alameda,US,United States,Bangalore,IN,India,1,2001-2003
+Alameda,US,United States,Centro-Sul,BR,Brazil,2,2001-2003
+Alameda,US,United States,Montgomery,US,United States,3,2001-2003
+Alameda,US,United States,Orange,US,United States,1,2001-2003
+Alameda,US,United States,San Mateo,US,United States,1,2001-2003
+Alameda,US,United States,Santa Clara,US,United States,4,2001-2003
+Alameda,US,United States,Shanghai,CN,China,1,2001-2003
+Albany,US,United States,Bangalore,IN,India,1,2001-2003
+Albany,US,United States,Erie,US,United States,1,2001-2003
+Albany,US,United States,Hamilton,US,United States,1,2001-2003
+Albany,US,United States,Rensselaer,US,United States,1,2001-2003
+Albany,US,United States,Schenectady,US,United States,2,2001-2003
+Alipur,IN,India,Chunchura,IN,India,1,2001-2003
+Alipur,IN,India,Lafayette,US,United States,1,2001-2003
+Allegheny,US,United States,Bangalore,IN,India,3,2001-2003
+Allegheny,US,United States,Orange,US,United States,3,2001-2003
+Allegheny,US,United States,Shanghai,CN,China,1,2001-2003
+Allegheny,US,United States,Westmoreland,US,United States,1,2001-2003
+Alwar,IN,India,Mumbai,IN,India,1,2001-2003
+Alwar,IN,India,Vinukonda,IN,India,1,2001-2003
+Ambad,IN,India,Delhi,IN,India,2,2001-2003
+Ambad,IN,India,Mercer,US,United States,1,2001-2003
+Ambad,IN,India,Mumbai,IN,India,3,2001-2003
+Amöneburg,DE,Germany,Dülmen,DE,Germany,1,2001-2003
+Amöneburg,DE,Germany,Gelsenkirchen,DE,Germany,1,2001-2003
+Amöneburg,DE,Germany,Kunming,CN,China,1,2001-2003
+Amöneburg,DE,Germany,Marburg,DE,Germany,1,2001-2003
+Anekal,IN,India,Bangalore,IN,India,4,2001-2003
+Ankara,TR,Turkey,Indian River,US,United States,4,2001-2003
+Ankara,TR,Turkey,Mecklenburg,US,United States,2,2001-2003
+Ankara,TR,Turkey,Merrimack,US,United States,1,2001-2003
+Ankara,TR,Turkey,Midland,US,United States,1,2001-2003
+Ankara,TR,Turkey,Santa Barbara,US,United States,16,2001-2003
+Anqing,CN,China,Indian River,US,United States,1,2001-2003
+Anqing,CN,China,Santa Barbara,US,United States,1,2001-2003
+Arapahoe,US,United States,Centro,BR,Brazil,1,2001-2003
+Arapahoe,US,United States,Larimer,US,United States,1,2001-2003
+Arapahoe,US,United States,Niterói,BR,Brazil,1,2001-2003
+Arapahoe,US,United States,Petrópolis,BR,Brazil,1,2001-2003
+Aruja,BR,Brazil,Jardim Paulista,BR,Brazil,2,2001-2003
+Aruja,BR,Brazil,Rapperswil-Jona,CH,Switzerland,1,2001-2003
+Aruja,BR,Brazil,Wohlen,CH,Switzerland,1,2001-2003
+Aruja,BR,Brazil,Zürich,CH,Switzerland,1,2001-2003
+Ashland,US,United States,Bangalore,IN,India,2,2001-2003
+Atizapán de Zaragoza,MX,Mexico,Harris,US,United States,1,2001-2003
+Aubière,FR,France,Hyderabad,IN,India,4,2001-2003
+Baden,CH,Switzerland,Mumbai,IN,India,1,2001-2003
+Baltimore,US,United States,Chatham-Kent,CA,Canada,3,2001-2003
+Baltimore,US,United States,Nkonkobe,ZA,South Africa,1,2001-2003
+Bangalore,IN,India,Beijing,CN,China,2,2001-2003
+Bangalore,IN,India,Bergen op Zoom,NL,Netherlands,1,2001-2003
+Bangalore,IN,India,Erie,US,United States,1,2001-2003
+Bangalore,IN,India,Floreffe,BE,Belgium,1,2001-2003
+Bangalore,IN,India,Hamilton,US,United States,1,2001-2003
+Bangalore,IN,India,Las Rozas de Madrid,ES,Spain,3,2001-2003
+Bangalore,IN,India,Los Angeles,US,United States,8,2001-2003
+Bangalore,IN,India,Medinipur,IN,India,1,2001-2003
+Bangalore,IN,India,Middlesex,US,United States,7,2001-2003
+Bangalore,IN,India,Namur,BE,Belgium,1,2001-2003
+Bangalore,IN,India,Oakland,US,United States,1,2001-2003
+Bangalore,IN,India,Orange,US,United States,2,2001-2003
+Bangalore,IN,India,Ottignies-Louvain-la-Neuve,BE,Belgium,1,2001-2003
+Bangalore,IN,India,Rensselaer,US,United States,1,2001-2003
+Bangalore,IN,India,Rockland,US,United States,1,2001-2003
+Bangalore,IN,India,Saint Louis,US,United States,1,2001-2003
+Bangalore,IN,India,San Mateo,US,United States,1,2001-2003
+Bangalore,IN,India,Santa Clara,US,United States,11,2001-2003
+Bangalore,IN,India,Saratoga,US,United States,2,2001-2003
+Bangalore,IN,India,Schenectady,US,United States,7,2001-2003
+Bangalore,IN,India,Sonoma,US,United States,1,2001-2003
+Bangalore,IN,India,Travis,US,United States,2,2001-2003
+Bangalore,IN,India,Vanderburgh,US,United States,9,2001-2003
+Bangalore,IN,India,Westchester,US,United States,2,2001-2003
+Bangu,BR,Brazil,Meier,BR,Brazil,1,2001-2003
+Barao de Geraldo,BR,Brazil,Campinas,BR,Brazil,3,2001-2003
+Barossa,AU,Australia,Ekurhuleni,ZA,South Africa,1,2001-2003
+Barossa,AU,Australia,Perth,AU,Australia,1,2001-2003
+Barra da Tijuca,BR,Brazil,Duque de Caxias,BR,Brazil,1,2001-2003
+Barra da Tijuca,BR,Brazil,Middlesex,US,United States,1,2001-2003
+Barueri,BR,Brazil,Santana de Parnaíba,BR,Brazil,1,2001-2003
+Beijing,CN,China,Cixi,CN,China,6,2001-2003
+Beijing,CN,China,Goheung,KR,South Korea,1,2001-2003
+Beijing,CN,China,Jindo,KR,South Korea,1,2001-2003
+Beijing,CN,China,Middlesex,US,United States,4,2001-2003
+Beijing,CN,China,Monmouth,US,United States,2,2001-2003
+Beijing,CN,China,Schenectady,US,United States,1,2001-2003
+Beijing,CN,China,Seongnam,KR,South Korea,2,2001-2003
+Beijing,CN,China,Seoul,KR,South Korea,1,2001-2003
+Beijing,CN,China,Shanghai,CN,China,9,2001-2003
+Beijing,CN,China,Shenzhen,CN,China,3,2001-2003
+Beijing,CN,China,Sonoma,US,United States,1,2001-2003
+Beijing,CN,China,Suwon,KR,South Korea,1,2001-2003
+Beijing,CN,China,Wuhan,CN,China,1,2001-2003
+Berlin,DE,Germany,Saidapet,IN,India,2,2001-2003
+Bhavnagar,IN,India,Devikolam,IN,India,1,2001-2003
+Bilbao,ES,Spain,Vitoria,BR,Brazil,1,2001-2003
+Bombay,IN,India,Kalyan,IN,India,2,2001-2003
+Bombay,IN,India,Mumbai,IN,India,2,2001-2003
+Bonn,DE,Germany,Juazeirinho,BR,Brazil,1,2001-2003
+Bonn,DE,Germany,Köln,DE,Germany,1,2001-2003
+Bradford,GB,United Kingdom,City of Tshwane,ZA,South Africa,1,2001-2003
+Brazoria,US,United States,Hangzhou,CN,China,1,2001-2003
+Butler,US,United States,Zengcheng,CN,China,1,2001-2003
+Cadereyta Jiménez,MX,Mexico,Rosales,MX,Mexico,2,2001-2003
+Campinas,BR,Brazil,Helsingborg,SE,Sweden,1,2001-2003
+Campinas,BR,Brazil,Höganäs,SE,Sweden,1,2001-2003
+Campinas,BR,Brazil,Jundiaí,BR,Brazil,1,2001-2003
+Campinas,BR,Brazil,Lejre,DK,Denmark,1,2001-2003
+Campinas,BR,Brazil,Middlesex,US,United States,1,2001-2003
+Campinas,BR,Brazil,Pinheiros,BR,Brazil,1,2001-2003
+Centro,BR,Brazil,Florianopolis,BR,Brazil,2,2001-2003
+Centro,BR,Brazil,Jardim Paulista,BR,Brazil,2,2001-2003
+Centro,BR,Brazil,Joinville,BR,Brazil,1,2001-2003
+Centro,BR,Brazil,Larimer,US,United States,1,2001-2003
+Centro,BR,Brazil,Mirim doce,BR,Brazil,4,2001-2003
+Centro,BR,Brazil,Niterói,BR,Brazil,1,2001-2003
+Centro,BR,Brazil,Petrópolis,BR,Brazil,1,2001-2003
+Centro,BR,Brazil,São Carlos,BR,Brazil,2,2001-2003
+Centro-Sul,BR,Brazil,Montgomery,US,United States,7,2001-2003
+Centro-Sul,BR,Brazil,Nassau,US,United States,1,2001-2003
+Centro-Sul,BR,Brazil,Santa Clara,US,United States,1,2001-2003
+Centro-Sul,BR,Brazil,Toronto,CA,Canada,1,2001-2003
+Changchun,CN,China,Langweid a. Lech,DE,Germany,1,2001-2003
+Changde,CN,China,Edmonton,CA,Canada,1,2001-2003
+Changsha,CN,China,Indian River,US,United States,1,2001-2003
+Changsha,CN,China,Placer,US,United States,1,2001-2003
+Changsha,CN,China,Santa Barbara,US,United States,3,2001-2003
+Chantilly,FR,France,Paris,FR,France,2,2001-2003
+Chantilly,FR,France,Se,BR,Brazil,1,2001-2003
+Chatham-Kent,CA,Canada,Nkonkobe,ZA,South Africa,8,2001-2003
+Chelan,US,United States,Poonch,IN,India,1,2001-2003
+Chelan,US,United States,Pune,IN,India,2,2001-2003
+Chelan,US,United States,Washington,US,United States,2,2001-2003
+Chengalpattu,IN,India,Gopichettipalaiyam,IN,India,1,2001-2003
+Chengalpattu,IN,India,Mylapore Tiruvallikk,IN,India,1,2001-2003
+Chester,US,United States,Delaware,US,United States,2,2001-2003
+Chester,US,United States,New Castle,US,United States,4,2001-2003
+Chester,US,United States,Shanghai,CN,China,8,2001-2003
+Chiba,JP,Japan,Qingdao,CN,China,2,2001-2003
+Chiba,JP,Japan,Sakura,JP,Japan,1,2001-2003
+Chiba,JP,Japan,Shanghai,CN,China,1,2001-2003
+Chiba,JP,Japan,Zhuhai,CN,China,1,2001-2003
+Chunchura,IN,India,Lafayette,US,United States,1,2001-2003
+City of Johannesburg,ZA,South Africa,City of Tshwane,ZA,South Africa,11,2001-2003
+City of Johannesburg,ZA,South Africa,Emfuleni,ZA,South Africa,2,2001-2003
+City of Johannesburg,ZA,South Africa,Gila,US,United States,1,2001-2003
+City of Johannesburg,ZA,South Africa,Metsimaholo,ZA,South Africa,2,2001-2003
+City of Tshwane,ZA,South Africa,Gila,US,United States,1,2001-2003
+Cixi,CN,China,Shanghai,CN,China,2,2001-2003
+Contra Costa,US,United States,Frederick,US,United States,1,2001-2003
+Contra Costa,US,United States,Hunterdon,US,United States,1,2001-2003
+Contra Costa,US,United States,La Roche-sur-Foron,FR,France,1,2001-2003
+Contra Costa,US,United States,Lancy,CH,Switzerland,1,2001-2003
+Contra Costa,US,United States,Mercer,US,United States,2,2001-2003
+Contra Costa,US,United States,Middlesex,US,United States,4,2001-2003
+Contra Costa,US,United States,Pima,US,United States,1,2001-2003
+Contra Costa,US,United States,Plymouth,US,United States,1,2001-2003
+Contra Costa,US,United States,Shanghai,CN,China,1,2001-2003
+Contra Costa,US,United States,Somerset,US,United States,2,2001-2003
+Contra Costa,US,United States,Troinex,CH,Switzerland,1,2001-2003
+Contra Costa,US,United States,Viuz-en-Sallaz,FR,France,1,2001-2003
+Coventry,GB,United Kingdom,Dakota,US,United States,1,2001-2003
+Coventry,GB,United Kingdom,Gurgaon,IN,India,1,2001-2003
+Coventry,GB,United Kingdom,Maricopa,US,United States,1,2001-2003
+Cuernavaca,MX,Mexico,Distrito Federal,MX,Mexico,6,2001-2003
+Cuttack,IN,India,Mumbai,IN,India,1,2001-2003
+Cuttack,IN,India,Pune,IN,India,1,2001-2003
+Daejeon,KR,South Korea,Ulsan,CN,China,1,2001-2003
+Dakota,US,United States,Gurgaon,IN,India,1,2001-2003
+Dakota,US,United States,Maricopa,US,United States,1,2001-2003
+Delaware,US,United States,New Castle,US,United States,6,2001-2003
+Delaware,US,United States,Saint Louis,US,United States,1,2001-2003
+Delaware,US,United States,Shanghai,CN,China,12,2001-2003
+Delhi,IN,India,Fairfield,US,United States,1,2001-2003
+Delhi,IN,India,Faridabad,IN,India,8,2001-2003
+Delhi,IN,India,Mercer,US,United States,2,2001-2003
+Delhi,IN,India,Middlesex,US,United States,1,2001-2003
+Delhi,IN,India,Montgomery,US,United States,5,2001-2003
+Delhi,IN,India,Rockland,US,United States,1,2001-2003
+Delhi,IN,India,Solano,US,United States,2,2001-2003
+Delhi,IN,India,Westchester,US,United States,3,2001-2003
+Devikolam,IN,India,Thane,IN,India,1,2001-2003
+Dhanbad,IN,India,Kolkata,IN,India,3,2001-2003
+Dhanbad,IN,India,Nagpur,IN,India,3,2001-2003
+Distrito Federal,MX,Mexico,Fossambault-sur-le-Lac,CA,Canada,2,2001-2003
+Distrito Federal,MX,Mexico,Milwaukee,US,United States,1,2001-2003
+Distrito Federal,MX,Mexico,Santa Clara,US,United States,1,2001-2003
+Distrito Federal,MX,Mexico,Waukesha,US,United States,1,2001-2003
+Dupage,US,United States,Mumbai,IN,India,1,2001-2003
+Duque de Caxias,BR,Brazil,Middlesex,US,United States,1,2001-2003
+Dülmen,DE,Germany,Gelsenkirchen,DE,Germany,1,2001-2003
+Dülmen,DE,Germany,Kunming,CN,China,1,2001-2003
+Dülmen,DE,Germany,Marburg,DE,Germany,1,2001-2003
+Düsseldorf,DE,Germany,Höhr-Grenzhausen,DE,Germany,1,2001-2003
+Düsseldorf,DE,Germany,Jacareí,BR,Brazil,2,2001-2003
+Düsseldorf,DE,Germany,Mönchengladbach,DE,Germany,1,2001-2003
+Düsseldorf,DE,Germany,Neuss,DE,Germany,1,2001-2003
+Ekurhuleni,ZA,South Africa,Perth,AU,Australia,1,2001-2003
+Ekurhuleni,ZA,South Africa,Saldanha Bay,ZA,South Africa,4,2001-2003
+Emfuleni,ZA,South Africa,Metsimaholo,ZA,South Africa,2,2001-2003
+Erie,US,United States,Hamilton,US,United States,1,2001-2003
+Erie,US,United States,Rensselaer,US,United States,1,2001-2003
+Erie,US,United States,Schenectady,US,United States,2,2001-2003
+Essex,US,United States,Hartford,US,United States,6,2001-2003
+Essex,US,United States,La Boisse,FR,France,2,2001-2003
+Essex,US,United States,Maricopa,US,United States,1,2001-2003
+Essex,US,United States,Middlesex,US,United States,2,2001-2003
+Essex,US,United States,Monterrey,MX,Mexico,4,2001-2003
+Essex,US,United States,Nkonkobe,ZA,South Africa,1,2001-2003
+Essex,US,United States,Onondaga,US,United States,4,2001-2003
+Essex,US,United States,San Pedro Garza García,MX,Mexico,2,2001-2003
+Essex,US,United States,Shanghai,CN,China,3,2001-2003
+Fairfield,US,United States,Middlesex,US,United States,1,2001-2003
+Fairfield,US,United States,Rockland,US,United States,1,2001-2003
+Fairfield,US,United States,Westchester,US,United States,3,2001-2003
+Fayette,US,United States,Saratoga,US,United States,1,2001-2003
+Fayette,US,United States,Schenectady,US,United States,2,2001-2003
+Fayette,US,United States,Shanghai,CN,China,3,2001-2003
+Floreffe,BE,Belgium,Namur,BE,Belgium,1,2001-2003
+Floreffe,BE,Belgium,Ottignies-Louvain-la-Neuve,BE,Belgium,1,2001-2003
+Florianopolis,BR,Brazil,Jardim Paulista,BR,Brazil,1,2001-2003
+Florianopolis,BR,Brazil,Montgomery,US,United States,3,2001-2003
+Florianopolis,BR,Brazil,New Castle,US,United States,1,2001-2003
+Florianopolis,BR,Brazil,São Carlos,BR,Brazil,1,2001-2003
+Foshan,CN,China,Santa Clara,US,United States,5,2001-2003
+Franca,BR,Brazil,São Carlos,BR,Brazil,2,2001-2003
+Frankfurt am Main,DE,Germany,Gelnhausen,DE,Germany,2,2001-2003
+Frankfurt am Main,DE,Germany,Gründau,DE,Germany,2,2001-2003
+Frankfurt am Main,DE,Germany,Hanau,DE,Germany,2,2001-2003
+Frankfurt am Main,DE,Germany,Karlsruhe,DE,Germany,1,2001-2003
+Frankfurt am Main,DE,Germany,München,DE,Germany,1,2001-2003
+Frankfurt am Main,DE,Germany,Münchsteinach,DE,Germany,2,2001-2003
+Frankfurt am Main,DE,Germany,Nanjing,CN,China,1,2001-2003
+Frankfurt am Main,DE,Germany,Xiamen,CN,China,20,2001-2003
+Frederick,US,United States,Hunterdon,US,United States,1,2001-2003
+Frederick,US,United States,La Roche-sur-Foron,FR,France,1,2001-2003
+Frederick,US,United States,Lancy,CH,Switzerland,1,2001-2003
+Frederick,US,United States,Mercer,US,United States,2,2001-2003
+Frederick,US,United States,Middlesex,US,United States,4,2001-2003
+Frederick,US,United States,Pima,US,United States,1,2001-2003
+Frederick,US,United States,Plymouth,US,United States,1,2001-2003
+Frederick,US,United States,Shanghai,CN,China,1,2001-2003
+Frederick,US,United States,Somerset,US,United States,2,2001-2003
+Frederick,US,United States,Troinex,CH,Switzerland,1,2001-2003
+Frederick,US,United States,Viuz-en-Sallaz,FR,France,1,2001-2003
+Gelnhausen,DE,Germany,Gründau,DE,Germany,2,2001-2003
+Gelnhausen,DE,Germany,Hanau,DE,Germany,2,2001-2003
+Gelnhausen,DE,Germany,Münchsteinach,DE,Germany,2,2001-2003
+Gelnhausen,DE,Germany,Xiamen,CN,China,20,2001-2003
+Gelsenkirchen,DE,Germany,Kunming,CN,China,1,2001-2003
+Gelsenkirchen,DE,Germany,Marburg,DE,Germany,1,2001-2003
+Goheung,KR,South Korea,Seoul,KR,South Korea,1,2001-2003
+Goheung,KR,South Korea,Suwon,KR,South Korea,1,2001-2003
+Gopichettipalaiyam,IN,India,Mylapore Tiruvallikk,IN,India,1,2001-2003
+Gründau,DE,Germany,Hanau,DE,Germany,2,2001-2003
+Gründau,DE,Germany,Münchsteinach,DE,Germany,2,2001-2003
+Gründau,DE,Germany,Xiamen,CN,China,20,2001-2003
+Guadalajara,MX,Mexico,Gwinnett,US,United States,1,2001-2003
+Guadalajara,MX,Mexico,Saint Louis,US,United States,1,2001-2003
+Guadalupe,MX,Mexico,Miami-Dade,US,United States,2,2001-2003
+Guadalupe,MX,Mexico,Monterrey,MX,Mexico,5,2001-2003
+Guadalupe,MX,Mexico,San Pedro Garza García,MX,Mexico,1,2001-2003
+Guangzhou,CN,China,Guelph,CA,Canada,2,2001-2003
+Guarulhos,BR,Brazil,Pampulha,BR,Brazil,1,2001-2003
+Guarulhos,BR,Brazil,Pinheiros,BR,Brazil,1,2001-2003
+Guarulhos,BR,Brazil,Santana de Parnaíba,BR,Brazil,1,2001-2003
+Gurgaon,IN,India,Hochdorf-Assenheim,DE,Germany,1,2001-2003
+Gurgaon,IN,India,Maricopa,US,United States,1,2001-2003
+Gurgaon,IN,India,Nürnberg,DE,Germany,1,2001-2003
+Gwinnett,US,United States,Saint Louis,US,United States,1,2001-2003
+Haifa,IL,Israel,Jerusalem,IL,Israel,1,2001-2003
+Haifa,IL,Israel,Maharashtra,IN,India,1,2001-2003
+Hamilton,US,United States,Pima,US,United States,2,2001-2003
+Hamilton,US,United States,Rensselaer,US,United States,1,2001-2003
+Hamilton,US,United States,Santiago,CL,Chile,2,2001-2003
+Hamilton,US,United States,Schenectady,US,United States,2,2001-2003
+Hanau,DE,Germany,Münchsteinach,DE,Germany,2,2001-2003
+Hanau,DE,Germany,Xiamen,CN,China,20,2001-2003
+Hangzhou,CN,China,Middlesex,US,United States,1,2001-2003
+Hangzhou,CN,China,Tianjin,CN,China,2,2001-2003
+Haora,IN,India,Tel Aviv,IL,Israel,6,2001-2003
+Harbin,CN,China,Keerbergen,BE,Belgium,2,2001-2003
+Harbin,CN,China,Washtenaw,US,United States,1,2001-2003
+Hartford,US,United States,La Boisse,FR,France,3,2001-2003
+Hartford,US,United States,Middlesex,US,United States,3,2001-2003
+Hartford,US,United States,Onondaga,US,United States,6,2001-2003
+Hartford,US,United States,Shanghai,CN,China,3,2001-2003
+Hefei,CN,China,Los Angeles,US,United States,1,2001-2003
+Helsingborg,SE,Sweden,Höganäs,SE,Sweden,1,2001-2003
+Helsingborg,SE,Sweden,Lejre,DK,Denmark,1,2001-2003
+Higashimatsuyama,JP,Japan,Kawagoe,JP,Japan,1,2001-2003
+Higashimatsuyama,JP,Japan,Ninghe,CN,China,1,2001-2003
+Hitachi,JP,Japan,Hitachinaka,JP,Japan,2,2001-2003
+Hitachi,JP,Japan,Nasrullahganj,IN,India,1,2001-2003
+Hitachi,JP,Japan,Tsuchiura,JP,Japan,1,2001-2003
+Hitachinaka,JP,Japan,Nasrullahganj,IN,India,2,2001-2003
+Hitachinaka,JP,Japan,Tsuchiura,JP,Japan,2,2001-2003
+Hochdorf-Assenheim,DE,Germany,Nürnberg,DE,Germany,1,2001-2003
+Hunterdon,US,United States,La Roche-sur-Foron,FR,France,1,2001-2003
+Hunterdon,US,United States,Lancy,CH,Switzerland,1,2001-2003
+Hunterdon,US,United States,Mercer,US,United States,2,2001-2003
+Hunterdon,US,United States,Middlesex,US,United States,4,2001-2003
+Hunterdon,US,United States,Pima,US,United States,1,2001-2003
+Hunterdon,US,United States,Plymouth,US,United States,1,2001-2003
+Hunterdon,US,United States,Shanghai,CN,China,1,2001-2003
+Hunterdon,US,United States,Somerset,US,United States,2,2001-2003
+Hunterdon,US,United States,Troinex,CH,Switzerland,1,2001-2003
+Hunterdon,US,United States,Viuz-en-Sallaz,FR,France,1,2001-2003
+Hyderabad,IN,India,Ku-ring-gai,AU,Australia,4,2001-2003
+Hyderabad,IN,India,Sagar,IN,India,4,2001-2003
+Höganäs,SE,Sweden,Lejre,DK,Denmark,1,2001-2003
+Höhr-Grenzhausen,DE,Germany,Jacareí,BR,Brazil,2,2001-2003
+Höhr-Grenzhausen,DE,Germany,Mönchengladbach,DE,Germany,1,2001-2003
+Höhr-Grenzhausen,DE,Germany,Neuss,DE,Germany,1,2001-2003
+Ibes,BR,Brazil,Nova Almeida,BR,Brazil,1,2001-2003
+Ibes,BR,Brazil,Pesquisar,BR,Brazil,1,2001-2003
+Ibes,BR,Brazil,Vila Velha,BR,Brazil,3,2001-2003
+Ilha do Governador,BR,Brazil,Vila Isabel,BR,Brazil,1,2001-2003
+Indian River,US,United States,Placer,US,United States,1,2001-2003
+Indian River,US,United States,Santa Barbara,US,United States,12,2001-2003
+Itaitinga,BR,Brazil,Middlesex,US,United States,1,2001-2003
+Itaitinga,BR,Brazil,Monroe,US,United States,1,2001-2003
+Jacareí,BR,Brazil,Mönchengladbach,DE,Germany,2,2001-2003
+Jacareí,BR,Brazil,Neuss,DE,Germany,2,2001-2003
+Jamshedpur,IN,India,Randwick,AU,Australia,3,2001-2003
+Jardim Paulista,BR,Brazil,Nova Almeida,BR,Brazil,2,2001-2003
+Jardim Paulista,BR,Brazil,Rapperswil-Jona,CH,Switzerland,2,2001-2003
+Jardim Paulista,BR,Brazil,São Carlos,BR,Brazil,1,2001-2003
+Jardim Paulista,BR,Brazil,Vila Mariana,BR,Brazil,1,2001-2003
+Jardim Paulista,BR,Brazil,Wohlen,CH,Switzerland,2,2001-2003
+Jardim Paulista,BR,Brazil,Zürich,CH,Switzerland,2,2001-2003
+Jerusalem,IL,Israel,Maharashtra,IN,India,1,2001-2003
+Jorhat,IN,India,Mylapore Tiruvallikk,IN,India,2,2001-2003
+Juazeirinho,BR,Brazil,Köln,DE,Germany,1,2001-2003
+Jundiaí,BR,Brazil,Pinheiros,BR,Brazil,1,2001-2003
+Kalyan,IN,India,Mumbai,IN,India,4,2001-2003
+Karlsruhe,DE,Germany,München,DE,Germany,1,2001-2003
+Karlsruhe,DE,Germany,Nanjing,CN,China,1,2001-2003
+Kawagoe,JP,Japan,Ninghe,CN,China,1,2001-2003
+Kernen im Remstal,DE,Germany,Porto Alegre,BR,Brazil,1,2001-2003
+Kernen im Remstal,DE,Germany,Prüm,DE,Germany,1,2001-2003
+Kolkata,IN,India,Nagpur,IN,India,1,2001-2003
+Ku-ring-gai,AU,Australia,Sagar,IN,India,1,2001-2003
+Kunming,CN,China,Marburg,DE,Germany,1,2001-2003
+La Boisse,FR,France,Middlesex,US,United States,1,2001-2003
+La Boisse,FR,France,Onondaga,US,United States,2,2001-2003
+La Boisse,FR,France,Shanghai,CN,China,1,2001-2003
+La Roche-sur-Foron,FR,France,Lancy,CH,Switzerland,1,2001-2003
+La Roche-sur-Foron,FR,France,Mercer,US,United States,2,2001-2003
+La Roche-sur-Foron,FR,France,Middlesex,US,United States,4,2001-2003
+La Roche-sur-Foron,FR,France,Pima,US,United States,1,2001-2003
+La Roche-sur-Foron,FR,France,Plymouth,US,United States,1,2001-2003
+La Roche-sur-Foron,FR,France,Shanghai,CN,China,1,2001-2003
+La Roche-sur-Foron,FR,France,Somerset,US,United States,2,2001-2003
+La Roche-sur-Foron,FR,France,Troinex,CH,Switzerland,1,2001-2003
+La Roche-sur-Foron,FR,France,Viuz-en-Sallaz,FR,France,1,2001-2003
+Lancy,CH,Switzerland,Mercer,US,United States,2,2001-2003
+Lancy,CH,Switzerland,Middlesex,US,United States,4,2001-2003
+Lancy,CH,Switzerland,Pima,US,United States,1,2001-2003
+Lancy,CH,Switzerland,Plymouth,US,United States,1,2001-2003
+Lancy,CH,Switzerland,Shanghai,CN,China,1,2001-2003
+Lancy,CH,Switzerland,Somerset,US,United States,2,2001-2003
+Lancy,CH,Switzerland,Troinex,CH,Switzerland,1,2001-2003
+Lancy,CH,Switzerland,Viuz-en-Sallaz,FR,France,1,2001-2003
+Larimer,US,United States,Niterói,BR,Brazil,1,2001-2003
+Larimer,US,United States,Petrópolis,BR,Brazil,1,2001-2003
+Las Rozas de Madrid,ES,Spain,Schenectady,US,United States,1,2001-2003
+Las Rozas de Madrid,ES,Spain,Vanderburgh,US,United States,1,2001-2003
+Limburgerhof,DE,Germany,Shanghai,CN,China,1,2001-2003
+Los Angeles,US,United States,Nkonkobe,ZA,South Africa,2,2001-2003
+Los Angeles,US,United States,Washtenaw,US,United States,4,2001-2003
+Los Angeles,US,United States,Wayne,US,United States,4,2001-2003
+Maricopa,US,United States,Shanghai,CN,China,1,2001-2003
+Mecklenburg,US,United States,Merrimack,US,United States,2,2001-2003
+Mecklenburg,US,United States,Midland,US,United States,2,2001-2003
+Mercer,US,United States,Middlesex,US,United States,8,2001-2003
+Mercer,US,United States,Pima,US,United States,2,2001-2003
+Mercer,US,United States,Plymouth,US,United States,2,2001-2003
+Mercer,US,United States,Shanghai,CN,China,2,2001-2003
+Mercer,US,United States,Somerset,US,United States,4,2001-2003
+Mercer,US,United States,Troinex,CH,Switzerland,2,2001-2003
+Mercer,US,United States,Viuz-en-Sallaz,FR,France,2,2001-2003
+Merrimack,US,United States,Midland,US,United States,1,2001-2003
+Middlesex,US,United States,Monmouth,US,United States,2,2001-2003
+Middlesex,US,United States,Monroe,US,United States,1,2001-2003
+Middlesex,US,United States,Onondaga,US,United States,2,2001-2003
+Middlesex,US,United States,Pima,US,United States,4,2001-2003
+Middlesex,US,United States,Plymouth,US,United States,4,2001-2003
+Middlesex,US,United States,Rockland,US,United States,1,2001-2003
+Middlesex,US,United States,Schenectady,US,United States,2,2001-2003
+Middlesex,US,United States,Shanghai,CN,China,5,2001-2003
+Middlesex,US,United States,Somerset,US,United States,8,2001-2003
+Middlesex,US,United States,Troinex,CH,Switzerland,4,2001-2003
+Middlesex,US,United States,Viuz-en-Sallaz,FR,France,4,2001-2003
+Middlesex,US,United States,Westchester,US,United States,3,2001-2003
+Milwaukee,US,United States,Ozaukee,US,United States,2,2001-2003
+Milwaukee,US,United States,Santa Clara,US,United States,1,2001-2003
+Milwaukee,US,United States,Shanghai,CN,China,2,2001-2003
+Milwaukee,US,United States,Waukesha,US,United States,1,2001-2003
+Monterrey,MX,Mexico,Montgomery,US,United States,1,2001-2003
+Monterrey,MX,Mexico,San Pedro Garza García,MX,Mexico,18,2001-2003
+Monterrey,MX,Mexico,Saratoga,US,United States,1,2001-2003
+Monterrey,MX,Mexico,Schenectady,US,United States,2,2001-2003
+Montgomery,US,United States,Nassau,US,United States,2,2001-2003
+Montgomery,US,United States,New Castle,US,United States,3,2001-2003
+Montgomery,US,United States,Santa Clara,US,United States,2,2001-2003
+Montgomery,US,United States,Saratoga,US,United States,1,2001-2003
+Montgomery,US,United States,Schenectady,US,United States,2,2001-2003
+Montgomery,US,United States,Solano,US,United States,1,2001-2003
+Montgomery,US,United States,Toronto,CA,Canada,2,2001-2003
+Mumbai,IN,India,Pune,IN,India,1,2001-2003
+Mumbai,IN,India,Vinukonda,IN,India,1,2001-2003
+Mönchengladbach,DE,Germany,Neuss,DE,Germany,1,2001-2003
+München,DE,Germany,Nanjing,CN,China,1,2001-2003
+Münchsteinach,DE,Germany,Xiamen,CN,China,20,2001-2003
+Namur,BE,Belgium,Ottignies-Louvain-la-Neuve,BE,Belgium,1,2001-2003
+Nasrullahganj,IN,India,Tsuchiura,JP,Japan,1,2001-2003
+Naucalpan de Juárez,MX,Mexico,Nicolás Romero,MX,Mexico,1,2001-2003
+Naucalpan de Juárez,MX,Mexico,San Pedro Cholula,MX,Mexico,1,2001-2003
+Naucalpan de Juárez,MX,Mexico,Temixco,MX,Mexico,1,2001-2003
+New Castle,US,United States,Saint Louis,US,United States,2,2001-2003
+New Castle,US,United States,Shanghai,CN,China,24,2001-2003
+Nicolás Romero,MX,Mexico,Temixco,MX,Mexico,1,2001-2003
+Niterói,BR,Brazil,Petrópolis,BR,Brazil,1,2001-2003
+Niterói,BR,Brazil,Ramos,BR,Brazil,1,2001-2003
+Niterói,BR,Brazil,São Carlos,BR,Brazil,1,2001-2003
+Nkonkobe,ZA,South Africa,Oakland,US,United States,1,2001-2003
+Nkonkobe,ZA,South Africa,Washtenaw,US,United States,3,2001-2003
+Nkonkobe,ZA,South Africa,Wayne,US,United States,2,2001-2003
+Noroeste,BR,Brazil,Vancouver,CA,Canada,1,2001-2003
+Nova Almeida,BR,Brazil,Pesquisar,BR,Brazil,1,2001-2003
+Nova Almeida,BR,Brazil,Vila Velha,BR,Brazil,3,2001-2003
+Oakland,US,United States,Saint Louis,US,United States,1,2001-2003
+Oakland,US,United States,Washtenaw,US,United States,1,2001-2003
+Onondaga,US,United States,Shanghai,CN,China,2,2001-2003
+Orange,US,United States,San Mateo,US,United States,1,2001-2003
+Orange,US,United States,Santa Clara,US,United States,4,2001-2003
+Orange,US,United States,Wuzhong,CN,China,1,2001-2003
+Ozaukee,US,United States,Shanghai,CN,China,4,2001-2003
+Paris,FR,France,Se,BR,Brazil,2,2001-2003
+Pesquisar,BR,Brazil,Vila Velha,BR,Brazil,3,2001-2003
+Pima,US,United States,Plymouth,US,United States,1,2001-2003
+Pima,US,United States,Santiago,CL,Chile,3,2001-2003
+Pima,US,United States,Shanghai,CN,China,1,2001-2003
+Pima,US,United States,Somerset,US,United States,2,2001-2003
+Pima,US,United States,Troinex,CH,Switzerland,1,2001-2003
+Pima,US,United States,Viuz-en-Sallaz,FR,France,1,2001-2003
+Pinellas,US,United States,Santa Clara,US,United States,1,2001-2003
+Pinellas,US,United States,Shanghai,CN,China,1,2001-2003
+Pinheiros,BR,Brazil,Santana de Parnaíba,BR,Brazil,1,2001-2003
+Placer,US,United States,Santa Barbara,US,United States,3,2001-2003
+Plymouth,US,United States,Shanghai,CN,China,1,2001-2003
+Plymouth,US,United States,Somerset,US,United States,2,2001-2003
+Plymouth,US,United States,Troinex,CH,Switzerland,1,2001-2003
+Plymouth,US,United States,Viuz-en-Sallaz,FR,France,1,2001-2003
+Poonch,IN,India,Pune,IN,India,1,2001-2003
+Poonch,IN,India,Washington,US,United States,1,2001-2003
+Porto Alegre,BR,Brazil,Prüm,DE,Germany,1,2001-2003
+Porto Alegre,BR,Brazil,Vila Leopoldina,BR,Brazil,3,2001-2003
+Pune,IN,India,Washington,US,United States,2,2001-2003
+Qingdao,CN,China,Sakura,JP,Japan,2,2001-2003
+Qingdao,CN,China,Shanghai,CN,China,2,2001-2003
+Qingdao,CN,China,Zhuhai,CN,China,2,2001-2003
+Ramos,BR,Brazil,São Carlos,BR,Brazil,1,2001-2003
+Rapperswil-Jona,CH,Switzerland,Wohlen,CH,Switzerland,1,2001-2003
+Rapperswil-Jona,CH,Switzerland,Zürich,CH,Switzerland,1,2001-2003
+Rensselaer,US,United States,Schenectady,US,United States,2,2001-2003
+Ribeirao Preto,BR,Brazil,Sertaozinho,BR,Brazil,2,2001-2003
+Rockland,US,United States,Westchester,US,United States,5,2001-2003
+Saint Louis,US,United States,Shanghai,CN,China,4,2001-2003
+Sakura,JP,Japan,Shanghai,CN,China,1,2001-2003
+Sakura,JP,Japan,Zhuhai,CN,China,1,2001-2003
+San Bernardino,US,United States,Zengcheng,CN,China,1,2001-2003
+San Mateo,US,United States,Santa Clara,US,United States,4,2001-2003
+Santa Clara,US,United States,Shanghai,CN,China,1,2001-2003
+Santa Clara,US,United States,Toronto,CA,Canada,1,2001-2003
+Santa Clara,US,United States,Waukesha,US,United States,1,2001-2003
+Saratoga,US,United States,Schenectady,US,United States,19,2001-2003
+Saratoga,US,United States,Shanghai,CN,China,9,2001-2003
+Saratoga,US,United States,Washington,US,United States,3,2001-2003
+Schenectady,US,United States,Shanghai,CN,China,16,2001-2003
+Schenectady,US,United States,Vanderburgh,US,United States,1,2001-2003
+Schenectady,US,United States,Washington,US,United States,5,2001-2003
+Se,BR,Brazil,Strasbourg,FR,France,2,2001-2003
+Se,BR,Brazil,Valinhos,BR,Brazil,4,2001-2003
+Seoul,KR,South Korea,Suwon,KR,South Korea,1,2001-2003
+Shanghai,CN,China,Shenzhen,CN,China,3,2001-2003
+Shanghai,CN,China,Somerset,US,United States,2,2001-2003
+Shanghai,CN,China,Troinex,CH,Switzerland,1,2001-2003
+Shanghai,CN,China,Viuz-en-Sallaz,FR,France,1,2001-2003
+Shanghai,CN,China,Washington,US,United States,2,2001-2003
+Shanghai,CN,China,Westmoreland,US,United States,1,2001-2003
+Shanghai,CN,China,Zhuhai,CN,China,1,2001-2003
+Somerset,US,United States,Troinex,CH,Switzerland,2,2001-2003
+Somerset,US,United States,Viuz-en-Sallaz,FR,France,2,2001-2003
+Troinex,CH,Switzerland,Viuz-en-Sallaz,FR,France,1,2001-2003
+Washtenaw,US,United States,Wayne,US,United States,4,2001-2003
+Wise,US,United States,Zengcheng,CN,China,3,2001-2003
+Wohlen,CH,Switzerland,Zürich,CH,Switzerland,1,2001-2003

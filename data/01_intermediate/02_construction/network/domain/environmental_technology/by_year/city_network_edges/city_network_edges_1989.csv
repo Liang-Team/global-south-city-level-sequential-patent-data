@@ -1,0 +1,22 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1989,Atizapán de Zaragoza,MX,Mexico,Dallas,US,United States,1
+1989,Atizapán de Zaragoza,MX,Mexico,Distrito Federal,MX,Mexico,1
+1989,Atizapán de Zaragoza,MX,Mexico,Tepotzotlán,MX,Mexico,1
+1989,Bhiwandi,IN,India,Bombay,IN,India,1
+1989,Bhiwandi,IN,India,Mumbai,IN,India,2
+1989,Bombay,IN,India,Mumbai,IN,India,2
+1989,Chengalpattu,IN,India,Karlsruhe,DE,Germany,1
+1989,Chengalpattu,IN,India,Stutensee,DE,Germany,1
+1989,City of Johannesburg,ZA,South Africa,City of Tshwane,ZA,South Africa,1
+1989,Dallas,US,United States,Distrito Federal,MX,Mexico,1
+1989,Dallas,US,United States,Tepotzotlán,MX,Mexico,1
+1989,Delhi,IN,India,Essex,US,United States,1
+1989,Delhi,IN,India,Hanau,DE,Germany,1
+1989,Delhi,IN,India,Summit,US,United States,1
+1989,Distrito Federal,MX,Mexico,Tepotzotlán,MX,Mexico,1
+1989,Essex,US,United States,Summit,US,United States,1
+1989,Karlsruhe,DE,Germany,Stutensee,DE,Germany,1
+1989,Midland,US,United States,Santiago,CL,Chile,1
+1989,Orange,US,United States,Pima,US,United States,2
+1989,Orange,US,United States,Zapopan,MX,Mexico,1
+1989,Pima,US,United States,Zapopan,MX,Mexico,2

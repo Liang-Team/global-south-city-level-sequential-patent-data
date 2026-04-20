@@ -1,0 +1,42 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1983,Atizapán de Zaragoza,MX,Mexico,Westchester,US,United States,1
+1983,Aurangabad,IN,India,Idstein,DE,Germany,1
+1983,Aurangabad,IN,India,Kelkheim (Taunus),DE,Germany,2
+1983,Aurangabad,IN,India,Marburg,DE,Germany,2
+1983,Aurangabad,IN,India,Mumbai,IN,India,3
+1983,Aurangabad,IN,India,Schwalbach am Taunus,DE,Germany,1
+1983,Bernalillo,US,United States,Shanghai,CN,China,2
+1983,Bombay,IN,India,Gotha,DE,Germany,1
+1983,Bombay,IN,India,Marburg,DE,Germany,5
+1983,Bombay,IN,India,Mittenwalde,DE,Germany,1
+1983,Bombay,IN,India,Mumbai,IN,India,2
+1983,Bombay,IN,India,Thane,IN,India,1
+1983,City of Johannesburg,ZA,South Africa,The Msunduzi,ZA,South Africa,1
+1983,Coatzacoalcos,MX,Mexico,Santa Clara,US,United States,1
+1983,Cuernavaca,MX,Mexico,Miami-Dade,US,United States,1
+1983,Cuernavaca,MX,Mexico,Putnam,US,United States,1
+1983,Distrito Federal,MX,Mexico,Santa Clara,US,United States,5
+1983,Gotha,DE,Germany,Marburg,DE,Germany,2
+1983,Gotha,DE,Germany,Mittenwalde,DE,Germany,1
+1983,Gotha,DE,Germany,Mumbai,IN,India,2
+1983,Gotha,DE,Germany,Thane,IN,India,1
+1983,Idstein,DE,Germany,Kelkheim (Taunus),DE,Germany,2
+1983,Idstein,DE,Germany,Marburg,DE,Germany,2
+1983,Idstein,DE,Germany,Mumbai,IN,India,3
+1983,Idstein,DE,Germany,Schwalbach am Taunus,DE,Germany,1
+1983,Kelkheim (Taunus),DE,Germany,Marburg,DE,Germany,4
+1983,Kelkheim (Taunus),DE,Germany,Mumbai,IN,India,6
+1983,Kelkheim (Taunus),DE,Germany,Schwalbach am Taunus,DE,Germany,2
+1983,Marburg,DE,Germany,Mittenwalde,DE,Germany,2
+1983,Marburg,DE,Germany,Mumbai,IN,India,10
+1983,Marburg,DE,Germany,Schwalbach am Taunus,DE,Germany,2
+1983,Marburg,DE,Germany,Thane,IN,India,2
+1983,Miami-Dade,US,United States,Putnam,US,United States,1
+1983,Mittenwalde,DE,Germany,Mumbai,IN,India,2
+1983,Mittenwalde,DE,Germany,Thane,IN,India,1
+1983,Mumbai,IN,India,Schwalbach am Taunus,DE,Germany,3
+1983,Mumbai,IN,India,Thane,IN,India,2
+1983,Nkonkobe,ZA,South Africa,Oakland,US,United States,1
+1983,Nkonkobe,ZA,South Africa,Wayne,US,United States,1
+1983,Oakland,US,United States,Wayne,US,United States,1
+1983,Shanghai,CN,China,Travis,US,United States,1

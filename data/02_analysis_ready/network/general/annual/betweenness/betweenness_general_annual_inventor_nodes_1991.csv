@@ -1,0 +1,754 @@
+year,person_id,city,country
+1991,0,Beijing,China
+1991,2577307,Ekurhuleni,South Africa
+1991,2577308,City of Tshwane,South Africa
+1991,2909738,Köln,Germany
+1991,2987191,Chengdu Shì,China
+1991,2999153,Beijing,China
+1991,2999154,Beijing,China
+1991,3008303,Barao de Geraldo,Brazil
+1991,3008530,Wurmlingen,Germany
+1991,3008531,Tuttlingen,Germany
+1991,3008532,Artur Nogueira,Brazil
+1991,3009514,Ekurhuleni,South Africa
+1991,3009515,City of Johannesburg,South Africa
+1991,3010702,Veitshöchheim,Germany
+1991,3017858,Dalian,China
+1991,3017859,Dalian,China
+1991,3017860,Dalian,China
+1991,3017861,Dalian,China
+1991,3023202,City of Johannesburg,South Africa
+1991,3023203,Concepcion,Chile
+1991,3032527,Botafogo,Brazil
+1991,3032726,City of Tshwane,South Africa
+1991,3032727,City of Tshwane,South Africa
+1991,3035722,Hangzhou,China
+1991,3035723,Santa Clara,United States
+1991,3035724,Hangzhou,China
+1991,3035725,Hangzhou,China
+1991,3035726,Hangzhou,China
+1991,3041724,Apodaca,Mexico
+1991,3041725,San Pedro Garza García,Mexico
+1991,3041726,Monterrey,Mexico
+1991,3041727,Monterrey,Mexico
+1991,3041745,Delhi,India
+1991,3042888,Vadodara,India
+1991,3046253,City of Johannesburg,South Africa
+1991,3048337,Bangalore,India
+1991,3048338,Bangalore,India
+1991,3048339,Bangalore,India
+1991,3048348,Ashti,India
+1991,3049122,Victor Khanye,South Africa
+1991,3049123,City of Johannesburg,South Africa
+1991,3049124,City of Johannesburg,South Africa
+1991,3050579,Pune,India
+1991,3050580,Pune,India
+1991,3050581,Pune,India
+1991,3054895,Monterrey,Mexico
+1991,3063125,Istanbul,Turkey
+1991,3063126,Istanbul,Turkey
+1991,3063127,Ankara,Turkey
+1991,3063128,Istanbul,Turkey
+1991,3063129,Istanbul,Turkey
+1991,3074576,Rio Comprido,Brazil
+1991,3074577,Bærum,Norway
+1991,3081924,Gwinnett,United States
+1991,3081925,Gwinnett,United States
+1991,3081926,Dongying,China
+1991,3082785,Bangalore,India
+1991,3082786,Bangalore,India
+1991,3082799,Puente Alto,Chile
+1991,3087744,Santo Amaro,Brazil
+1991,3087745,New Haven,United States
+1991,3088698,Middlesex,United States
+1991,3088700,Saint Louis,United States
+1991,3088701,San Diego,United States
+1991,3088702,Los Angeles,United States
+1991,3088704,Alachua,United States
+1991,3090673,Alachua,United States
+1991,3090674,Thane,India
+1991,3090675,Alachua,United States
+1991,3094991,Dalian,China
+1991,3094992,Dalian,China
+1991,3095535,Berlin,Germany
+1991,3095536,Istanbul,Turkey
+1991,3095537,Berlin,Germany
+1991,3095538,Ludwigshafen am Rhein,Germany
+1991,3104073,Şehitkamil,Turkey
+1991,3107169,Ahlen,Germany
+1991,3107170,City of Johannesburg,South Africa
+1991,3107672,Weihai,China
+1991,3109423,Santo Amaro,Brazil
+1991,3109424,Freguesia do Ó,Brazil
+1991,3111331,Antalya,Turkey
+1991,3111332,Würzburg,Germany
+1991,3111333,Alsfeld,Germany
+1991,3111530,Moema,Brazil
+1991,3111531,Mauá,Brazil
+1991,3111532,Ninheira,Brazil
+1991,3113353,Wenzhou,China
+1991,3116323,KwaDukuza,South Africa
+1991,3116324,Hürth,Germany
+1991,3116325,Bergisch Gladbach,Germany
+1991,3116326,Leverkusen,Germany
+1991,3117971,Tianjin,China
+1991,3120470,Butler,United States
+1991,3120471,Namakkal,India
+1991,3125082,Nanjing,China
+1991,3125083,Nanjing,China
+1991,3125084,Nanjing,China
+1991,3125085,Nanjing,China
+1991,3125086,Nanjing,China
+1991,3125087,Nanjing,China
+1991,3125088,Nanjing,China
+1991,3132230,Beijing,China
+1991,3132231,Beijing,China
+1991,3132232,Beijing,China
+1991,3132233,Beijing,China
+1991,3132234,Beijing,China
+1991,3132235,Beijing,China
+1991,3132716,São Bernardo do Campo,Brazil
+1991,3132717,Santo André,Brazil
+1991,3136447,Ninheira,Brazil
+1991,3136448,Cursino,Brazil
+1991,3136449,Ninheira,Brazil
+1991,3136537,Ninheira,Brazil
+1991,3136538,Ninheira,Brazil
+1991,3136539,São Caetano do Sul,Brazil
+1991,3140323,Changchun,China
+1991,3140324,Changchun,China
+1991,3140325,Changchun,China
+1991,3143911,Guangzhou,China
+1991,3143912,Guangzhou,China
+1991,3143913,Guangzhou,China
+1991,3143915,Guangzhou,China
+1991,3143916,Guangzhou,China
+1991,3143917,Guangzhou,China
+1991,3146648,Ashti,India
+1991,3150873,Mogale City,South Africa
+1991,3151853,Matriz,Brazil
+1991,3151854,Matriz,Brazil
+1991,3151855,Matriz,Brazil
+1991,3153223,Victor Khanye,South Africa
+1991,3157014,Botafogo,Brazil
+1991,3157015,Barra da Tijuca,Brazil
+1991,3157016,Botafogo,Brazil
+1991,3157017,Lagoa,Brazil
+1991,3159989,Tianjin,China
+1991,3159990,Tianjin,China
+1991,3159991,Tianjin,China
+1991,3159992,Tianjin,China
+1991,3159993,Tianjin,China
+1991,3159994,Tianjin,China
+1991,3159995,Tianjin,China
+1991,3159996,Tianjin,China
+1991,3159997,Tianjin,China
+1991,3159998,Tianjin,China
+1991,3164206,Distrito Federal,Mexico
+1991,3164207,Naucalpan de Juárez,Mexico
+1991,3164479,Kunming,China
+1991,3168029,Viçosa,Brazil
+1991,3168030,Consolação,Brazil
+1991,3192114,Hudiksvall,Sweden
+1991,3192115,Mandeni,South Africa
+1991,3192116,Mandeni,South Africa
+1991,3581493,Westchester,United States
+1991,3581494,Santiago,Chile
+1991,5231051,Wycombe,United Kingdom
+1991,5237798,Ethekwini,South Africa
+1991,5243537,Ramsey,United States
+1991,5275095,Se,Brazil
+1991,5284751,Nkonkobe,South Africa
+1991,5286574,Santa Clara,United States
+1991,5297241,Montgomery,United States
+1991,5340262,Hennepin,United States
+1991,5347357,Wood,United States
+1991,5367683,Centro,Brazil
+1991,5378182,Ekurhuleni,South Africa
+1991,5385466,Hambleton,United Kingdom
+1991,5401501,Nkonkobe,South Africa
+1991,5401502,Nkonkobe,South Africa
+1991,5401505,Nkonkobe,South Africa
+1991,5405653,City of Tshwane,South Africa
+1991,5406821,Clarke,United States
+1991,5435674,Lucknow,India
+1991,5439181,Delhi,India
+1991,5439182,Delhi,India
+1991,5446438,Montgomery,United States
+1991,5473745,Se,Brazil
+1991,5473746,Se,Brazil
+1991,5499046,Montgomery,United States
+1991,5532841,Bergen,United States
+1991,5535339,Essex,United States
+1991,5539529,Aachen,Germany
+1991,5559914,Reading,United Kingdom
+1991,5559916,Windsor and Maidenhead,United Kingdom
+1991,5581885,Nkonkobe,South Africa
+1991,5585164,Nkonkobe,South Africa
+1991,5585165,Nkonkobe,South Africa
+1991,5585166,Nkonkobe,South Africa
+1991,5596452,Se,Brazil
+1991,5623232,Yokohama,Japan
+1991,5624699,New Haven,United States
+1991,5628463,Montgomery,United States
+1991,5657792,Allen,United States
+1991,5708175,Verviers,Belgium
+1991,5723238,Yokohama,Japan
+1991,5723239,Jaipur,India
+1991,5759591,Santa Clara,United States
+1991,5791557,Porto Alegre,Brazil
+1991,5791558,Porto Alegre,Brazil
+1991,5810903,Ekurhuleni,South Africa
+1991,5828710,Hinds,United States
+1991,5828712,Hinds,United States
+1991,5833242,Naucalpan de Juárez,Mexico
+1991,5836344,Nkonkobe,South Africa
+1991,5870485,Tecumseh,Canada
+1991,5870486,Nkonkobe,South Africa
+1991,5875604,Nkonkobe,South Africa
+1991,5884307,City of Johannesburg,South Africa
+1991,5887743,Beijing,China
+1991,5887744,Beijing,China
+1991,5887745,Beijing,China
+1991,5887746,Beijing,China
+1991,5899109,Santa Clara,United States
+1991,5908828,Santa Clara,United States
+1991,5943724,Mumbai,India
+1991,5993163,Saltillo,Mexico
+1991,5994795,Köln,Germany
+1991,6014588,Atizapán de Zaragoza,Mexico
+1991,6017500,Campinas,Brazil
+1991,6020720,San Mateo,United States
+1991,6030284,Beijing,China
+1991,6052798,San Pedro Garza García,Mexico
+1991,6071129,Gwinnett,United States
+1991,6071130,Gwinnett,United States
+1991,6202724,City of Tshwane,South Africa
+1991,6205773,Troup,United States
+1991,6218001,City of Johannesburg,South Africa
+1991,6228232,Pincourt,Canada
+1991,6233915,Epalinges,Switzerland
+1991,6233917,Montgomery,United States
+1991,6233920,Montgomery,United States
+1991,6233921,Douglas,United States
+1991,6306482,Centro,Brazil
+1991,6317510,Mumbai,India
+1991,6317839,Galveston,United States
+1991,6373681,Nkonkobe,South Africa
+1991,6434113,Howard,United States
+1991,6471750,Dane,United States
+1991,6474008,Victor Khanye,South Africa
+1991,6474009,City of Johannesburg,South Africa
+1991,6474010,City of Johannesburg,South Africa
+1991,6528223,Los Angeles,United States
+1991,6528224,Los Angeles,United States
+1991,6541181,Odenthal,Germany
+1991,6549232,Gerpinnes,Belgium
+1991,6550203,Rösrath,Germany
+1991,6593250,Se,Brazil
+1991,6593912,Campinas,Brazil
+1991,6614126,Delhi,India
+1991,6633316,Nicolás Romero,Mexico
+1991,6661768,Se,Brazil
+1991,6736388,São Caetano do Sul,Brazil
+1991,6770638,Shanghai,China
+1991,6770639,Shanghai,China
+1991,6770640,Shanghai,China
+1991,6808900,Distrito Federal,Mexico
+1991,6852103,Nkonkobe,South Africa
+1991,6975799,Joinville,Brazil
+1991,7039148,Dupage,United States
+1991,7063020,Joinville,Brazil
+1991,7088200,City of Johannesburg,South Africa
+1991,7094134,Distrito Federal,Mexico
+1991,7094135,Distrito Federal,Mexico
+1991,7094136,Distrito Federal,Mexico
+1991,7105304,Se,Brazil
+1991,7170033,Patiala,India
+1991,7174534,Se,Brazil
+1991,7183857,Aachen,Germany
+1991,7210359,Eschwege,Germany
+1991,7227807,Porto Alegre,Brazil
+1991,7258468,Camden,United States
+1991,7310863,Beijing,China
+1991,7337296,Pierce,United States
+1991,7414171,Nkonkobe,South Africa
+1991,7414172,Nkonkobe,South Africa
+1991,7520079,Lake,United States
+1991,7651636,West Berkshire,United Kingdom
+1991,7693924,Saltillo,Mexico
+1991,7697308,Königstein im Taunus,Germany
+1991,7711316,Prince George's,United States
+1991,7877459,City of Johannesburg,South Africa
+1991,7879933,Montgomery,United States
+1991,7901248,Monterrey,Mexico
+1991,7950893,Centro,Brazil
+1991,7962820,Hangzhou,China
+1991,7962821,Hangzhou,China
+1991,7962822,Hangzhou,China
+1991,7962823,Hangzhou,China
+1991,7972060,Centro,Brazil
+1991,8043339,Montgomery,United States
+1991,8069914,Rpa 5,Brazil
+1991,8171786,Hunterdon,United States
+1991,8199564,Centro,Brazil
+1991,8697405,San Pedro Garza García,Mexico
+1991,8713871,City of Johannesburg,South Africa
+1991,8733335,Se,Brazil
+1991,8757569,Se,Brazil
+1991,8757570,Se,Brazil
+1991,8761371,Cumberland,United States
+1991,8855115,McHenry,United States
+1991,8860508,Nkonkobe,South Africa
+1991,8884485,Thane,India
+1991,9179102,City of Johannesburg,South Africa
+1991,9233433,Dauphin,United States
+1991,9238572,Chester,United States
+1991,9246584,Distrito Federal,Mexico
+1991,9246585,Santa Clara,United States
+1991,9272698,Beijing,China
+1991,9272699,Sydney,Australia
+1991,9272700,New Haven,United States
+1991,9272701,Montgomery,United States
+1991,9272736,Distrito Federal,Mexico
+1991,9272799,San Andrés Cholula,Mexico
+1991,9276546,Mbombela,South Africa
+1991,9276547,City of Johannesburg,South Africa
+1991,9281065,Areia Branca,Brazil
+1991,9281066,Guilford,United States
+1991,9286267,Nkonkobe,South Africa
+1991,9287379,Ekurhuleni,South Africa
+1991,9289609,Bangalore,India
+1991,9289610,Collin,United States
+1991,9289611,Placer,United States
+1991,9291030,Ekurhuleni,South Africa
+1991,9291031,Ekurhuleni,South Africa
+1991,9292292,Nkonkobe,South Africa
+1991,9293032,Monterrey,Mexico
+1991,9293033,San Pedro Garza García,Mexico
+1991,9293034,Monterrey,Mexico
+1991,9315750,Tlaltizapán,Mexico
+1991,9323511,Fort Tondiarpet,India
+1991,9337709,Ahmadabad,India
+1991,9337710,Honolulu,United States
+1991,9341473,Mexicali,Mexico
+1991,9343563,Nadadores,Mexico
+1991,9343564,Nadadores,Mexico
+1991,9343565,Nadadores,Mexico
+1991,9343566,Nadadores,Mexico
+1991,9356974,Cuernavaca,Mexico
+1991,9361505,Reading,United Kingdom
+1991,9361803,Se,Brazil
+1991,9362046,Hofheim am Taunus,Germany
+1991,9362047,Atlantic,United States
+1991,9372974,Jaipur,India
+1991,9372975,Yokohama,Japan
+1991,9388536,Ethekwini,South Africa
+1991,9392912,Jiangmen,China
+1991,9392913,Jiangmen,China
+1991,9410500,Shanghai,China
+1991,9410501,Shanghai,China
+1991,9410502,Shanghai,China
+1991,9410503,Shanghai,China
+1991,9410504,Prince George's,United States
+1991,9410505,Prince George's,United States
+1991,9410506,Howard,United States
+1991,9411862,Shanghai,China
+1991,9414530,Wuhan,China
+1991,9414531,Wuhan,China
+1991,9425463,Ankara,Turkey
+1991,9425464,Chelan,United States
+1991,9428171,Umdoni,South Africa
+1991,9444972,Naucalpan de Juárez,Mexico
+1991,9451908,City of Johannesburg,South Africa
+1991,9455291,City of Johannesburg,South Africa
+1991,9455292,City of Johannesburg,South Africa
+1991,9458140,City of Johannesburg,South Africa
+1991,9470909,Nkonkobe,South Africa
+1991,9490963,Tultitlán,Mexico
+1991,9492213,Centro,Brazil
+1991,9495822,Monterrey,Mexico
+1991,9517644,Se,Brazil
+1991,9531453,Rustenburg,South Africa
+1991,9531454,Rustenburg,South Africa
+1991,9536756,San Pedro Garza García,Mexico
+1991,9539663,Dalian,China
+1991,9539664,Dalian,China
+1991,9539665,Dalian,China
+1991,9539666,Dalian,China
+1991,9549425,Thane,India
+1991,9558019,Delhi,India
+1991,9565876,Pen,India
+1991,9572409,Ekurhuleni,South Africa
+1991,9572410,Ekurhuleni,South Africa
+1991,9572495,Guadalajara,Mexico
+1991,9584495,City of Tshwane,South Africa
+1991,9584751,City of Johannesburg,South Africa
+1991,9584752,City of Johannesburg,South Africa
+1991,9609667,Hamilton,United States
+1991,9612807,Montréal,Canada
+1991,9612808,Santiago,Chile
+1991,9612895,Se,Brazil
+1991,9613232,Se,Brazil
+1991,9613233,Se,Brazil
+1991,9617380,Monterrey,Mexico
+1991,9638206,Shanghai,China
+1991,9640669,Nkonkobe,South Africa
+1991,9640695,Xiangfan,China
+1991,9640696,Lewes,United Kingdom
+1991,9658364,Se,Brazil
+1991,9660400,Joinville,Brazil
+1991,9669373,Ethekwini,South Africa
+1991,9675836,Ekurhuleni,South Africa
+1991,9675837,City of Johannesburg,South Africa
+1991,9675838,Mogale City,South Africa
+1991,9677933,City of Johannesburg,South Africa
+1991,9683484,Nkonkobe,South Africa
+1991,9683485,Nkonkobe,South Africa
+1991,9685029,Nkonkobe,South Africa
+1991,9697716,Nanning,China
+1991,9699824,Ethekwini,South Africa
+1991,9706891,Santiago,Chile
+1991,9707421,Chengdu,China
+1991,9715108,Se,Brazil
+1991,9715550,Se,Brazil
+1991,9715551,Se,Brazil
+1991,9725586,Ninghe,China
+1991,9727009,Santiago,Chile
+1991,9729732,Monterrey,Mexico
+1991,9730205,Saltillo,Mexico
+1991,9730206,Saltillo,Mexico
+1991,9736294,Nicolás Romero,Mexico
+1991,9738850,Istanbul,Turkey
+1991,9738951,City of Johannesburg,South Africa
+1991,9739340,San Pedro Garza García,Mexico
+1991,9739341,San Pedro Garza García,Mexico
+1991,9739342,Worcester,United States
+1991,9739982,San Pedro Garza García,Mexico
+1991,9739983,San Pedro Garza García,Mexico
+1991,9739984,Los Angeles,United States
+1991,9740757,Distrito Federal,Mexico
+1991,9743409,Istanbul,Turkey
+1991,9745260,City of Johannesburg,South Africa
+1991,9745579,Kudal,India
+1991,9745580,Thane,India
+1991,9748362,City of Johannesburg,South Africa
+1991,9752776,City of Johannesburg,South Africa
+1991,9768901,Beijing,China
+1991,9774689,Jinghai,China
+1991,9774690,Jinghai,China
+1991,9785049,Centro,Brazil
+1991,9785050,Centro,Brazil
+1991,9785051,Centro,Brazil
+1991,9785052,Centro,Brazil
+1991,9788158,Se,Brazil
+1991,9792854,Nadadores,Mexico
+1991,9792855,Nadadores,Mexico
+1991,9794181,Dane,United States
+1991,9794182,Dane,United States
+1991,9794183,Ethekwini,South Africa
+1991,9799020,Shanghai,China
+1991,9799021,Shanghai,China
+1991,9804668,Seevetal,Germany
+1991,9804669,City of Johannesburg,South Africa
+1991,9807834,City of Tshwane,South Africa
+1991,9807890,Guangzhou,China
+1991,9812468,Bangalore,India
+1991,9815701,Amherstburg,Canada
+1991,9815702,Nkonkobe,South Africa
+1991,9815703,Maidstone,Canada
+1991,9815743,Bangalore,India
+1991,9815744,Dauphin,United States
+1991,9822926,Hyderabad,India
+1991,9825453,Guangzhou,China
+1991,9825454,Guangzhou,China
+1991,9825455,Guangzhou,China
+1991,9825456,Guangzhou,China
+1991,9825457,Guangzhou,China
+1991,9825988,Fort Tondiarpet,India
+1991,9835416,Saltillo,Mexico
+1991,9838298,Se,Brazil
+1991,9848235,Chengdu,China
+1991,9849457,Erlangen,Germany
+1991,9849458,City of Johannesburg,South Africa
+1991,9849459,Ekurhuleni,South Africa
+1991,9872046,Se,Brazil
+1991,9872047,Se,Brazil
+1991,9874617,City of Johannesburg,South Africa
+1991,9884710,Rustenburg,South Africa
+1991,9897335,Rustenburg,South Africa
+1991,9902624,Beijing,China
+1991,9902625,Beijing,China
+1991,9902626,Beijing,China
+1991,9902627,Beijing,China
+1991,9903463,Pune,India
+1991,9903464,Middlesex,United States
+1991,9906227,Rosales,Mexico
+1991,9906240,Centro,Brazil
+1991,9908181,Centro,Brazil
+1991,9916756,Se,Brazil
+1991,9916757,Se,Brazil
+1991,9920045,Santiago,Chile
+1991,9924214,Distrito Federal,Mexico
+1991,9928739,Tijuana,Mexico
+1991,9938906,Lucknow,India
+1991,9938907,Lucknow,India
+1991,9938908,Lucknow,India
+1991,9938909,Lucknow,India
+1991,9938910,Lucknow,India
+1991,9938911,Lucknow,India
+1991,9938912,Lucknow,India
+1991,9938913,Lucknow,India
+1991,9938914,Lucknow,India
+1991,9938915,Lucknow,India
+1991,9938916,Lucknow,India
+1991,9938917,Lucknow,India
+1991,9938918,Lucknow,India
+1991,9938919,Lucknow,India
+1991,9938920,Lucknow,India
+1991,9938921,Lucknow,India
+1991,9938922,Lucknow,India
+1991,9945799,Se,Brazil
+1991,9947891,Mbombela,South Africa
+1991,9947892,City of Johannesburg,South Africa
+1991,9952545,Bangalore,India
+1991,9959986,Nkonkobe,South Africa
+1991,9959987,Nkonkobe,South Africa
+1991,9960327,City of Johannesburg,South Africa
+1991,9966505,Se,Brazil
+1991,9969479,Se,Brazil
+1991,9971219,City of Johannesburg,South Africa
+1991,9974803,Mumbai,India
+1991,9979425,Se,Brazil
+1991,9979426,Se,Brazil
+1991,9987540,City of Johannesburg,South Africa
+1991,9991452,Ribeirao Preto,Brazil
+1991,9995089,Distrito Federal,Mexico
+1991,10006759,Naucalpan de Juárez,Mexico
+1991,10007408,Mumbai,India
+1991,10007409,Thane,India
+1991,10007410,Champaign,United States
+1991,10011826,Sorocaba,Brazil
+1991,10012600,Rpa 3,Brazil
+1991,10017164,Distrito Federal,Mexico
+1991,10022917,Guadalajara,Mexico
+1991,10022918,Guadalajara,Mexico
+1991,10023853,Hyderabad,India
+1991,10023854,Hyderabad,India
+1991,10029361,Centro,Brazil
+1991,10030444,Hyderabad,India
+1991,10031835,Ethekwini,South Africa
+1991,10031985,Se,Brazil
+1991,10032515,Pune,India
+1991,10032742,City of Johannesburg,South Africa
+1991,10036826,Cadereyta Jiménez,Mexico
+1991,10036974,Beijing,China
+1991,10040013,Distrito Federal,Mexico
+1991,10040014,Distrito Federal,Mexico
+1991,10043015,City of Cape Town,South Africa
+1991,10043084,Wuhan,China
+1991,10050933,Santiago,Chile
+1991,10053921,London,United Kingdom
+1991,10053922,City of Tshwane,South Africa
+1991,10054194,Santiago,Chile
+1991,10055785,Ethekwini,South Africa
+1991,10055786,City of Cape Town,South Africa
+1991,10064019,Tai'an,China
+1991,10072708,Distrito Federal,Mexico
+1991,10073033,Beijing,China
+1991,10073034,Burlington,United States
+1991,10073035,Burlington,United States
+1991,10073036,Oakland,United States
+1991,10076367,City of Johannesburg,South Africa
+1991,10077706,Distrito Federal,Mexico
+1991,10078898,Ürümqi,China
+1991,10078899,Ürümqi,China
+1991,10095290,Centro,Brazil
+1991,10099185,Suzhou,China
+1991,10175152,Beijing,China
+1991,10175153,Beijing,China
+1991,10180394,Se,Brazil
+1991,10180395,Se,Brazil
+1991,10212345,City of Tshwane,South Africa
+1991,10212346,City of Tshwane,South Africa
+1991,10230626,Rizhao,China
+1991,10286819,Distrito Federal,Mexico
+1991,10305783,San Agustín Tlaxiaca,Mexico
+1991,10331289,Vale of Glamorgan,United Kingdom
+1991,10331290,City of Johannesburg,South Africa
+1991,10331291,City of Johannesburg,South Africa
+1991,10347510,Beijing,China
+1991,10369216,Se,Brazil
+1991,10373817,Se,Brazil
+1991,10375540,Centro,Brazil
+1991,10432741,Kunming,China
+1991,10457527,Yiyang,China
+1991,10479031,Porto Alegre,Brazil
+1991,10509991,Centro,Brazil
+1991,10511026,Chengdu,China
+1991,10511027,Chengdu,China
+1991,10511028,Chengdu,China
+1991,10511029,Chengdu,China
+1991,10511030,Chengdu,China
+1991,10518779,Centro,Brazil
+1991,10518780,Centro,Brazil
+1991,10558940,Centro,Brazil
+1991,10558941,Centro,Brazil
+1991,10593474,Santa Bárbara d'Oeste,Brazil
+1991,10605606,Joinville,Brazil
+1991,10663275,Hengyang,China
+1991,10663276,Westchester,United States
+1991,10682190,Beijing,China
+1991,10697131,Talcahuano,Chile
+1991,10697132,Talcahuano,Chile
+1991,10697133,City of Johannesburg,South Africa
+1991,10711952,Monterrey,Mexico
+1991,10756688,Donggang,China
+1991,10756689,Donggang,China
+1991,12471447,Berlin,Germany
+1991,12486044,Tübingen,Germany
+1991,12520971,Maxdorf,Germany
+1991,12532265,Joinville,Brazil
+1991,12542476,Gurgaon,India
+1991,12559428,Römerberg,Germany
+1991,12613026,Quedlinburg,Germany
+1991,12970273,City of Cape Town,South Africa
+1991,12988120,Bangalore,India
+1991,12990017,City of Cape Town,South Africa
+1991,13000597,Saúde,Brazil
+1991,13029778,Frankfurt am Main,Germany
+1991,13375742,Böhl-Iggelheim,Germany
+1991,13392014,Mumbai,India
+1991,13399406,Kalyan,India
+1991,13413060,Santa Cruz,Brazil
+1991,13416811,Saffig,Germany
+1991,13417072,City of Cape Town,South Africa
+1991,13417073,City of Cape Town,South Africa
+1991,13430511,Fuzhou,China
+1991,15667060,Vila Isabel,Brazil
+1991,15667061,Niterói,Brazil
+1991,15667062,Jagarepagua,Brazil
+1991,15667082,Lagoa,Brazil
+1991,15667086,Vila Mariana,Brazil
+1991,15667089,Mauá,Brazil
+1991,15667098,Campo Belo,Brazil
+1991,15667108,Petrópolis,Brazil
+1991,15667111,Mariana,Brazil
+1991,15672682,Consolação,Brazil
+1991,15672687,Lagoa,Brazil
+1991,15672691,Barao de Geraldo,Brazil
+1991,15672698,Morumbi,Brazil
+1991,15672699,Lagoa,Brazil
+1991,15672700,Lagoa,Brazil
+1991,15672703,Campo Belo,Brazil
+1991,15672704,Bela Vista,Brazil
+1991,15672705,Santana,Brazil
+1991,15672706,Centro-Sul,Brazil
+1991,15672707,Consolação,Brazil
+1991,15672708,Francisco Morato,Brazil
+1991,15672710,Medina,Brazil
+1991,15672711,Centro-Sul,Brazil
+1991,15672712,Consolação,Brazil
+1991,15672717,São Bernardo do Campo,Brazil
+1991,15672721,Campinas,Brazil
+1991,15672722,Campinas,Brazil
+1991,15672723,Vila Mariana,Brazil
+1991,15672724,Campinas,Brazil
+1991,15672725,Campinas,Brazil
+1991,15672731,Joinville,Brazil
+1991,15672732,Joinville,Brazil
+1991,15672733,Matriz,Brazil
+1991,15672735,Paulínia,Brazil
+1991,15672736,Paulínia,Brazil
+1991,15678797,Cruz Alta,Brazil
+1991,15741811,Joinville,Brazil
+1991,16203389,Gurgaon,India
+1991,16279576,City of Cape Town,South Africa
+1991,16339116,Ekurhuleni,South Africa
+1991,16352267,Shanghai,China
+1991,16352270,Hangzhou,China
+1991,16388235,Guangzhou,China
+1991,16396529,Zhuhai,China
+1991,17985982,Shenyang Shì,China
+1991,17992867,Zigong,China
+1991,18018625,Beijing,China
+1991,18053806,Fuzhou,China
+1991,23435736,Ravensburg,Germany
+1991,23435737,Ravensburg,Germany
+1991,23435738,Puerto Montt,Chile
+1991,23435739,Feldberg (Schwarzwald),Germany
+1991,23435740,Berg,Germany
+1991,23443981,Döbeln,Germany
+1991,25617517,Mumbai,India
+1991,25617754,Beijing,China
+1991,25617755,Beijing,China
+1991,25617756,Beijing,China
+1991,25617757,Beijing,China
+1991,25617758,Beijing,China
+1991,25617759,Beijing,China
+1991,25617760,Beijing,China
+1991,25617889,Atizapán de Zaragoza,Mexico
+1991,25617892,Tlalnepantla,Mexico
+1991,25618143,San Jode de Maipo,Chile
+1991,25618144,Santiago,Chile
+1991,25618145,San Jode de Maipo,Chile
+1991,25618168,Berlin,Germany
+1991,25619011,Santo Amaro,Brazil
+1991,25619012,New Haven,United States
+1991,25619743,Tianjin,China
+1991,25620434,Berlin,Germany
+1991,25620578,Bangalore,India
+1991,25620579,Greifswald,Germany
+1991,25620580,Bad Langensalza,Germany
+1991,25620581,Berlin,Germany
+1991,25620582,Bad Saarow,Germany
+1991,25620583,Berlin,Germany
+1991,25620766,City of Tshwane,South Africa
+1991,25620767,Berlin,Germany
+1991,25622801,Riegelsberg,Germany
+1991,25624481,East Devon,United Kingdom
+1991,25624854,Campo Belo,Brazil
+1991,25624855,Osasco,Brazil
+1991,25624856,Perdizes,Brazil
+1991,25624944,Antalya,Turkey
+1991,25624945,Saarbrücken,Germany
+1991,25625301,Botafogo,Brazil
+1991,25760940,Madrid,Spain
+1991,25760941,Madrid,Spain
+1991,25760942,Madrid,Spain
+1991,25760943,Madrid,Spain
+1991,25760944,Santiago,Chile
+1991,25760945,Santiago,Chile
+1991,26386855,Beijing,China
+1991,26394004,Ekurhuleni,South Africa
+1991,26394005,City of Johannesburg,South Africa
+1991,26401221,City of Johannesburg,South Africa
+1991,26401222,Concepcion,Chile
+1991,26401223,Talcahuano,Chile
+1991,26423785,Lagoa,Brazil
+1991,26423786,Botafogo,Brazil
+1991,27550323,Paris,France
+1991,27550324,Centro,Brazil
+1991,27550325,Paris,France
+1991,27550326,Paris,France
+1991,27550327,Paris,France
+1991,28856451,City of Johannesburg,South Africa
+1991,31242483,Liberdade,Brazil
+1991,33839740,Rio Comprido,Brazil
+1991,33839741,Bærum,Norway
+1991,37605286,Westchester,United States
+1991,37605287,Puente Alto,Chile
+1991,37605288,Santiago,Chile
+1991,37608498,Vila Sonia,Brazil
+1991,37611371,Alachua,United States
+1991,37611372,Middlesex,United States
+1991,37611373,Thane,India
+1991,37611374,Saint Louis,United States
+1991,37611375,San Diego,United States
+1991,37611376,Los Angeles,United States
+1991,37611377,Alachua,United States
+1991,37611378,Alachua,United States
+1991,46959421,Guangzhou,China
+1991,47057328,Xuancheng,China
+1991,48256879,Bangalore,India
+1991,49111489,Talcahuano,Chile

@@ -1,0 +1,2201 @@
+year,person_id,city,country
+1998,0,Beijing,China
+1998,79394,Beaconsfield,Canada
+1998,79395,Shanghai,China
+1998,79396,Montréal,Canada
+1998,79397,Pointe-Claire,Canada
+1998,79398,Beaconsfield,Canada
+1998,79399,Matriz,Brazil
+1998,137092,Fairfax,United States
+1998,137093,Montgomery,United States
+1998,137096,Montgomery,United States
+1998,137097,Fairfax,United States
+1998,137099,Montgomery,United States
+1998,137102,Steuben,United States
+1998,137103,Montgomery,United States
+1998,137107,Santa Clara,United States
+1998,137108,Montgomery,United States
+1998,137109,Washington,United States
+1998,137110,Montgomery,United States
+1998,214476,Ankara,Turkey
+1998,214811,Bangalore,India
+1998,214812,Bangalore,India
+1998,214813,Bangalore,India
+1998,285398,Haarlem,Netherlands
+1998,377999,Vlaardingen,Netherlands
+1998,378000,Valinhos,Brazil
+1998,380823,Beijing,China
+1998,380824,Beijing,China
+1998,380825,Beijing,China
+1998,380826,Beijing,China
+1998,380827,Beijing,China
+1998,380828,Beijing,China
+1998,380829,Beijing,China
+1998,380830,Beijing,China
+1998,380831,Beijing,China
+1998,380833,Beijing,China
+1998,425923,Metsimaholo,South Africa
+1998,425924,Metsimaholo,South Africa
+1998,425925,City of Johannesburg,South Africa
+1998,584080,Hamburg,Germany
+1998,584081,Metsimaholo,South Africa
+1998,584082,Knysna,South Africa
+1998,585744,Beijing,China
+1998,586147,Mianyang,China
+1998,586148,Mianyang,China
+1998,586149,Mianyang,China
+1998,586150,Mianyang,China
+1998,604453,Santa Clara,United States
+1998,617748,Mumbai,India
+1998,617750,Thane,India
+1998,617751,Mumbai,India
+1998,617752,Mumbai,India
+1998,617844,Fairfax,United States
+1998,618243,Montgomery,United States
+1998,645091,Yangjiang,China
+1998,709761,Sasvad,India
+1998,807848,Schenectady,United States
+1998,815137,Tokyo,Japan
+1998,815138,Yokohama,Japan
+1998,815139,Yokohama,Japan
+1998,815140,Yokohama,Japan
+1998,815141,Dalian,China
+1998,815142,Yokohama,Japan
+1998,815143,Yokohama,Japan
+1998,829843,Dormagen,Germany
+1998,839183,Hyderabad,India
+1998,839184,Hyderabad,India
+1998,839185,Hyderabad,India
+1998,839187,Hyderabad,India
+1998,1231180,City of Tshwane,South Africa
+1998,1231181,City of Tshwane,South Africa
+1998,1231182,City of Tshwane,South Africa
+1998,1234789,City of Tshwane,South Africa
+1998,1234790,City of Tshwane,South Africa
+1998,1370745,Centro-Sul,Brazil
+1998,1370746,Alameda,United States
+1998,1560000,Shanghai,China
+1998,1560001,Philadelphia,United States
+1998,1560002,Middlesex,United States
+1998,1788654,Istanbul,Turkey
+1998,1788655,Santa Clara,United States
+1998,1788656,Boulogne-Billancourt,France
+1998,1897142,Geesthacht,Germany
+1998,1960591,Lauenburg/Elbe,Germany
+1998,2168367,Quimami,Brazil
+1998,3265486,Schenectady,United States
+1998,3712931,Mumbai,India
+1998,3722012,City of Cape Town,South Africa
+1998,3755514,Joinville,Brazil
+1998,3775769,Huai'an,China
+1998,3784821,Bombay,India
+1998,3787797,Delhi,India
+1998,3787798,Delhi,India
+1998,3789812,Kelkheim (Taunus),Germany
+1998,3789813,Kriftel,Germany
+1998,3789814,Frankfurt am Main,Germany
+1998,3789815,Hacılar,Turkey
+1998,3789816,Köln,Germany
+1998,3790020,Trivandrum,India
+1998,3790257,Shenzhen,China
+1998,3790258,Shenzhen,China
+1998,3790259,Shenzhen,China
+1998,3790260,Shenzhen,China
+1998,3790261,Shenzhen,China
+1998,3790262,Shenzhen,China
+1998,3790263,Shenzhen,China
+1998,3790264,Shenzhen,China
+1998,3790265,Shenzhen,China
+1998,3797495,Hamburg,Germany
+1998,3797496,Geesthacht,Germany
+1998,3797497,Vila Isabel,Brazil
+1998,3799255,Pune,India
+1998,3805383,Pune,India
+1998,3805384,Pune,India
+1998,3805385,Pune,India
+1998,3805386,Pune,India
+1998,3805387,Pune,India
+1998,3807207,Karlsruhe,Germany
+1998,3807210,Köln,Germany
+1998,3807211,Köln,Germany
+1998,3809609,Tokyo,Japan
+1998,3809610,Yokohama,Japan
+1998,3809611,Yokohama,Japan
+1998,3809612,Yokohama,Japan
+1998,3809613,Yokohama,Japan
+1998,3809614,Yokohama,Japan
+1998,3809615,Dalian,China
+1998,3809616,Yokohama,Japan
+1998,3813682,Iraja,Brazil
+1998,3814246,Egmore Nungabakkam,India
+1998,3814247,Mylapore Tiruvallikk,India
+1998,3814248,Mylapore Tiruvallikk,India
+1998,3818362,Dormagen,Germany
+1998,3818363,Odenthal,Germany
+1998,3818364,Nicolás Romero,Mexico
+1998,3818365,Oftersheim,Germany
+1998,3818571,City of Johannesburg,South Africa
+1998,3820826,Alipur,India
+1998,3820827,Riom,France
+1998,3821395,Ekurhuleni,South Africa
+1998,3821396,Ekurhuleni,South Africa
+1998,3822016,Huitzilac,Mexico
+1998,3822017,Leuven,Belgium
+1998,3822018,Scherpenheuvel-Zichem,Belgium
+1998,3822019,Cuernavaca,Mexico
+1998,3822020,Haacht,Belgium
+1998,3823454,Kolkata,India
+1998,3823455,Kolkata,India
+1998,3823456,Kolkata,India
+1998,3824237,Delhi,India
+1998,3824238,Delhi,India
+1998,3824552,Lhozhag,China
+1998,3824682,Delhi,India
+1998,3824683,Delhi,India
+1998,3824865,Ranchi,India
+1998,3824866,Ranchi,India
+1998,3824867,Ranchi,India
+1998,3824868,Ranchi,India
+1998,3824869,Ranchi,India
+1998,3825670,City of Cape Town,South Africa
+1998,3825817,Posey,United States
+1998,3825962,Mylapore Tiruvallikk,India
+1998,3825963,Mylapore Tiruvallikk,India
+1998,3826074,Kolkata,India
+1998,3826075,Kolkata,India
+1998,3826076,Kolkata,India
+1998,3826113,Monroe,United States
+1998,3826114,San Diego,United States
+1998,3826115,Saint Louis,United States
+1998,3826116,Guarulhos,Brazil
+1998,3827413,Hyderabad,India
+1998,3827414,Hyderabad,India
+1998,3827415,Hyderabad,India
+1998,3827416,Hyderabad,India
+1998,3827417,Hyderabad,India
+1998,3827464,Lucknow,India
+1998,3827465,Lucknow,India
+1998,3827466,Lucknow,India
+1998,3827799,Delhi,India
+1998,3827800,Delhi,India
+1998,3827801,Delhi,India
+1998,3827802,Delhi,India
+1998,3827803,Delhi,India
+1998,3827804,Delhi,India
+1998,3827861,Shanghai,China
+1998,3828232,Schenectady,United States
+1998,3828233,Pune,India
+1998,3828234,Sasvad,India
+1998,3828235,Pune,India
+1998,3828236,Schenectady,United States
+1998,3829141,City of Johannesburg,South Africa
+1998,3829305,Mumbai,India
+1998,3829623,Kullu,India
+1998,3829628,Perambur Purasavakam,India
+1998,3829721,Faridabad,India
+1998,3829722,Delhi,India
+1998,3829724,Faridabad,India
+1998,3829725,Delhi,India
+1998,3829726,Faridabad,India
+1998,3829727,Faridabad,India
+1998,3829728,Faridabad,India
+1998,3830399,Ashti,India
+1998,3832066,Montgomery,United States
+1998,3834457,Delhi,India
+1998,3834458,Delhi,India
+1998,3834903,City of Johannesburg,South Africa
+1998,3835017,Pune,India
+1998,3835018,Pune,India
+1998,3835070,City of Johannesburg,South Africa
+1998,3835085,Pune,India
+1998,3835086,Pune,India
+1998,3835087,Pune,India
+1998,3835088,Pune,India
+1998,3835089,Pune,India
+1998,3835090,Pune,India
+1998,3836091,Beijing,China
+1998,3836092,Beijing,China
+1998,3836093,Beijing,China
+1998,3836094,Beijing,China
+1998,3836518,Mile,China
+1998,3836819,Bangalore,India
+1998,3836820,Bangalore,India
+1998,3836821,Bangalore,India
+1998,3836822,Bangalore,India
+1998,3836823,Bangalore,India
+1998,3836824,Bangalore,India
+1998,3837793,Faridabad,India
+1998,3837794,Faridabad,India
+1998,3837795,Faridabad,India
+1998,3837796,Faridabad,India
+1998,3837797,Faridabad,India
+1998,3837821,Santa Bárbara d'Oeste,Brazil
+1998,3838204,Delhi,India
+1998,3838205,Delhi,India
+1998,3839356,Hyderabad,India
+1998,3839357,Hyderabad,India
+1998,3839358,Hyderabad,India
+1998,3839558,Hyderabad,India
+1998,3839559,Hyderabad,India
+1998,3839560,Hyderabad,India
+1998,3839670,Hyderabad,India
+1998,3839671,Hyderabad,India
+1998,3839736,Mysore,India
+1998,3839737,Nanjangud,India
+1998,3839738,Mysore,India
+1998,3839739,Mysore,India
+1998,3840233,Delhi,India
+1998,3840234,Delhi,India
+1998,3840246,Pune,India
+1998,3840247,Pune,India
+1998,3840282,Kolkata,India
+1998,3840283,Kolkata,India
+1998,3847790,Delhi,India
+1998,3847791,Delhi,India
+1998,3847792,Sunam,India
+1998,3848459,Mumbai,India
+1998,3848460,Mumbai,India
+1998,3848461,Mumbai,India
+1998,3848462,Bombay,India
+1998,3848463,Mumbai,India
+1998,3850545,Campo Belo,Brazil
+1998,3851491,Lucknow,India
+1998,3851492,Lucknow,India
+1998,3851493,Lucknow,India
+1998,3851494,Mohanlalganj,India
+1998,3851541,Hyderabad,India
+1998,3851542,Hyderabad,India
+1998,3851543,Hyderabad,India
+1998,3851544,Hyderabad,India
+1998,3866181,Mumbai,India
+1998,3866182,Thane,India
+1998,3866183,Mumbai,India
+1998,3867451,Mumbai,India
+1998,3867452,Mumbai,India
+1998,3868972,Patiala,India
+1998,3868973,Patiala,India
+1998,3868974,Dane,United States
+1998,3869327,Ekurhuleni,South Africa
+1998,3872082,Irapuato,Mexico
+1998,3878395,Irapuato,Mexico
+1998,3886046,Aguascalientes,Mexico
+1998,3901968,Joinville,Brazil
+1998,3901976,City of Cape Town,South Africa
+1998,3911028,Istanbul,Turkey
+1998,3920948,Ortaköy,Turkey
+1998,3928843,Moema,Brazil
+1998,3940142,Istanbul,Turkey
+1998,3940143,Mainz,Germany
+1998,3948382,City of Cape Town,South Africa
+1998,3952551,Salto,Brazil
+1998,3959419,Dongguan,China
+1998,3963721,Istanbul,Turkey
+1998,3970063,Shenyang,China
+1998,3970064,Shenyang,China
+1998,3970065,Shenyang,China
+1998,3970066,Shenyang,China
+1998,3970067,Shenyang,China
+1998,3970068,Shenyang,China
+1998,3970904,City of Tshwane,South Africa
+1998,3971488,Lucknow,India
+1998,3971489,Lucknow,India
+1998,3971490,Lucknow,India
+1998,3971491,Lucknow,India
+1998,3971492,City of Johannesburg,South Africa
+1998,3973771,Timóteo,Brazil
+1998,3973772,Timóteo,Brazil
+1998,3973773,Timóteo,Brazil
+1998,3973774,Timóteo,Brazil
+1998,3986414,Chandigarh,India
+1998,3986415,Chandigarh,India
+1998,3986416,Chandigarh,India
+1998,3986417,Chandigarh,India
+1998,3986418,Chandigarh,India
+1998,3986419,Chandigarh,India
+1998,3986420,Chandigarh,India
+1998,4006743,Beijing,China
+1998,4006744,Beijing,China
+1998,4006745,Beijing,China
+1998,4006746,Beijing,China
+1998,4006747,Beijing,China
+1998,4006748,Beijing,China
+1998,4010722,Beijing,China
+1998,4010890,Istanbul,Turkey
+1998,4024456,City of Johannesburg,South Africa
+1998,4024457,City of Cape Town,South Africa
+1998,4024458,Ethekwini,South Africa
+1998,4024459,Nkomazi,South Africa
+1998,4028313,Bangalore,India
+1998,4028314,Bangalore,India
+1998,4030244,Uberaba,Brazil
+1998,4032290,Mylapore Tiruvallikk,India
+1998,4032291,Fairfax,United States
+1998,4033327,Tepeapulco,Mexico
+1998,4036166,Joinville,Brazil
+1998,4045445,Guilin,China
+1998,4050681,Istanbul,Turkey
+1998,4056107,Copacabana,Brazil
+1998,4060331,Liberdade,Brazil
+1998,4060332,Liberdade,Brazil
+1998,4060333,Liberdade,Brazil
+1998,4060601,Ra 03,Brazil
+1998,4060843,Bangalore,India
+1998,4060844,Mumbai,India
+1998,4060845,Mumbai,India
+1998,4066449,Centro-Sul,Brazil
+1998,4070674,Campinas,Brazil
+1998,4763389,Monterrey,Mexico
+1998,4763390,San Pedro Garza García,Mexico
+1998,5219409,Beijing,China
+1998,5219536,Delhi,India
+1998,5230846,Hyderabad,India
+1998,5230847,Hyderabad,India
+1998,5230848,Hyderabad,India
+1998,5230849,Hyderabad,India
+1998,5230850,Hyderabad,India
+1998,5232056,Harris,United States
+1998,5232771,Midland,United States
+1998,5234077,Erie,United States
+1998,5240125,Mercer,United States
+1998,5240678,Dallas,United States
+1998,5243537,Ramsey,United States
+1998,5250478,Alameda,United States
+1998,5250479,Santa Clara,United States
+1998,5250480,Santa Clara,United States
+1998,5261017,Mumbai,India
+1998,5261018,Mumbai,India
+1998,5261019,Multnomah,United States
+1998,5261020,Franklin,United States
+1998,5261021,Union,United States
+1998,5261022,Harris,United States
+1998,5265174,Litchfield,United States
+1998,5268028,Beijing,China
+1998,5268030,Beijing,China
+1998,5268470,Bergen,United States
+1998,5284399,Vina del Mar,Chile
+1998,5288445,Cook,United States
+1998,5288620,Santo André,Brazil
+1998,5289587,Ingham,United States
+1998,5294366,Middlesex,United States
+1998,5294367,Middlesex,United States
+1998,5299862,King,United States
+1998,5299863,City of Johannesburg,South Africa
+1998,5306230,Beijing,China
+1998,5306231,Beijing,China
+1998,5306232,Contra Costa,United States
+1998,5306610,Ninghe,China
+1998,5306611,Cleveland,United States
+1998,5306612,Cleveland,United States
+1998,5307144,Sullivan,United States
+1998,5314602,Shanghai,China
+1998,5318779,Delhi,India
+1998,5318780,Delhi,India
+1998,5328002,Bangalore,India
+1998,5341331,Foshan,China
+1998,5341752,São Leopoldo,Brazil
+1998,5343180,Karaikkudi,India
+1998,5343181,Karaikkudi,India
+1998,5343182,Karaikkudi,India
+1998,5343183,Karaikkudi,India
+1998,5343184,Karaikkudi,India
+1998,5343185,Karaikkudi,India
+1998,5343186,Karaikkudi,India
+1998,5349310,São José dos Campos,Brazil
+1998,5349311,Delaware,United States
+1998,5349312,Fairfield,United States
+1998,5358861,Hangzhou,China
+1998,5360757,Uhingen,Germany
+1998,5365495,San Mateo,United States
+1998,5365496,Ekurhuleni,South Africa
+1998,5367789,Centro,Brazil
+1998,5367790,Orange,United States
+1998,5367791,Essex,United States
+1998,5370296,Hyderabad,India
+1998,5370297,Hyderabad,India
+1998,5370298,Hyderabad,India
+1998,5370299,Hyderabad,India
+1998,5370300,Hyderabad,India
+1998,5370301,Hyderabad,India
+1998,5372597,Union,United States
+1998,5400760,Bath and North East Somerset,United Kingdom
+1998,5408139,Monterrey,Mexico
+1998,5411408,Santa Clara,United States
+1998,5413898,Karlsruhe,Germany
+1998,5413899,Köln,Germany
+1998,5414798,Bangalore,India
+1998,5418688,Middlesex,United States
+1998,5419393,Delhi,India
+1998,5419394,Middlesex,United States
+1998,5419395,Bucks,United States
+1998,5419396,Monmouth,United States
+1998,5427405,Trivandrum,India
+1998,5427407,Trivandrum,India
+1998,5431322,Bangalore,India
+1998,5436744,Guangzhou,China
+1998,5441976,Lyngby-Taarbæk,Denmark
+1998,5441977,Jhansi,India
+1998,5444387,Centro-Sul,Brazil
+1998,5448095,Pune,India
+1998,5448096,Pune,India
+1998,5448097,Pune,India
+1998,5448098,Pune,India
+1998,5450283,Xinmin,China
+1998,5450284,Xinmin,China
+1998,5450285,Xinmin,China
+1998,5455083,Middlesex,United States
+1998,5457802,Nkandla,South Africa
+1998,5462209,Guadalajara,Mexico
+1998,5462478,Hingoli,India
+1998,5462479,Umeå,Sweden
+1998,5462480,Hingoli,India
+1998,5462481,Stockholm,Sweden
+1998,5464350,City of Johannesburg,South Africa
+1998,5470925,Nkonkobe,South Africa
+1998,5470926,Toronto,Canada
+1998,5470927,Kingston,Canada
+1998,5473149,Guangzhou,China
+1998,5473150,Pike,United States
+1998,5477809,Zhuzhou,China
+1998,5477810,Zhuzhou,China
+1998,5477811,Zhuzhou,China
+1998,5477812,Zhuzhou,China
+1998,5477813,Zhuzhou,China
+1998,5478596,Thane,India
+1998,5482168,Hamilton,United States
+1998,5491293,León,Mexico
+1998,5491294,León,Mexico
+1998,5491295,León,Mexico
+1998,5491296,Middlesex,United States
+1998,5502312,Ingham,United States
+1998,5502349,Naucalpan de Juárez,Mexico
+1998,5504704,Collin,United States
+1998,5506439,Monmouth,United States
+1998,5511765,Oakland,United States
+1998,5515536,Essex,United States
+1998,5515537,Monmouth,United States
+1998,5515538,Middlesex,United States
+1998,5515539,City of Johannesburg,South Africa
+1998,5515540,Ethekwini,South Africa
+1998,5520870,Santa Clara,United States
+1998,5522613,Xi'an,China
+1998,5525595,Bangalore,India
+1998,5525596,Snohomish,United States
+1998,5525597,King,United States
+1998,5525598,Pocahontas,United States
+1998,5525599,King,United States
+1998,5525600,King,United States
+1998,5525601,King,United States
+1998,5525602,King,United States
+1998,5525603,King,United States
+1998,5526592,Araraquara,Brazil
+1998,5536271,Marion,United States
+1998,5536304,Marion,United States
+1998,5536313,Marion,United States
+1998,5536314,Marion,United States
+1998,5536315,Chandragiri,India
+1998,5536316,Boone,United States
+1998,5536317,Honolulu,United States
+1998,5536318,Marion,United States
+1998,5536319,Marion,United States
+1998,5536320,Monterey,United States
+1998,5536321,Marion,United States
+1998,5536322,Monterey,United States
+1998,5536323,Marion,United States
+1998,5548243,Nezahualcóyotl,Mexico
+1998,5548244,Distrito Federal,Mexico
+1998,5548245,Nezahualcóyotl,Mexico
+1998,5548246,Distrito Federal,Mexico
+1998,5550484,Istanbul,Turkey
+1998,5551015,Fulton,United States
+1998,5551762,East Baton Rouge,United States
+1998,5552072,Ethekwini,South Africa
+1998,5555082,Joinville,Brazil
+1998,5555202,Hartford,United States
+1998,5555203,Hampden,United States
+1998,5561583,Mumbai,India
+1998,5562803,Hingoli,India
+1998,5563793,Santiago,Chile
+1998,5563794,Santiago,Chile
+1998,5563795,Santiago,Chile
+1998,5567332,Vinukonda,India
+1998,5567333,Vinukonda,India
+1998,5567336,Vinukonda,India
+1998,5571578,Hyderabad,India
+1998,5571586,Rongshui Miao,China
+1998,5584148,Xinghua,China
+1998,5584149,York,United States
+1998,5598674,Nkonkobe,South Africa
+1998,5599646,Matsumoto,Japan
+1998,5599647,Ekurhuleni,South Africa
+1998,5600191,Centro,Brazil
+1998,5602509,Querétaro,Mexico
+1998,5602510,Querétaro,Mexico
+1998,5602511,McHenry,United States
+1998,5602512,Muskegon,United States
+1998,5602513,Muskegon,United States
+1998,5607800,Monroe,United States
+1998,5608426,Nkonkobe,South Africa
+1998,5608427,Oakland,United States
+1998,5611925,Ekurhuleni,South Africa
+1998,5614049,Alipur,India
+1998,5614050,Alipur,India
+1998,5614051,Alipur,India
+1998,5619403,Westchester,United States
+1998,5622731,Odenthal,Germany
+1998,5626302,Cuernavaca,Mexico
+1998,5630850,Beijing,China
+1998,5630851,Beijing,China
+1998,5632884,Brazilia,Brazil
+1998,5637446,Fujieda,Japan
+1998,5643742,Beijing,China
+1998,5645142,Bangalore,India
+1998,5645143,Fort Bend,United States
+1998,5646010,Gurgaon,India
+1998,5646011,Delhi,India
+1998,5646012,Ghaziabad,India
+1998,5646726,Bangalore,India
+1998,5646727,Bangalore,India
+1998,5648580,Nkonkobe,South Africa
+1998,5648896,City of Cape Town,South Africa
+1998,5653154,Centro,Brazil
+1998,5653870,Pune,India
+1998,5654290,Nkandla,South Africa
+1998,5658088,Chandigarh,India
+1998,5658089,Santa Clara,United States
+1998,5658090,Santa Clara,United States
+1998,5658091,Alameda,United States
+1998,5658092,Alameda,United States
+1998,5665440,Darmstadt,Germany
+1998,5666736,Tompkins,United States
+1998,5675565,Somerset,United States
+1998,5680092,Shanghai,China
+1998,5680093,Shanghai,China
+1998,5680094,Shanghai,China
+1998,5680095,Shanghai,China
+1998,5680096,Shanghai,China
+1998,5680097,Shanghai,China
+1998,5680098,Shanghai,China
+1998,5680244,Beijing,China
+1998,5680245,Beijing,China
+1998,5685429,Beijing,China
+1998,5685430,Beijing,China
+1998,5685601,Shenyang Shì,China
+1998,5691841,Ahmadabad,India
+1998,5691842,Ahmadabad,India
+1998,5691843,Ahmadabad,India
+1998,5695601,Nara,Japan
+1998,5695605,Nara,Japan
+1998,5695606,Nara,Japan
+1998,5697094,Los Angeles,United States
+1998,5699445,Pune,India
+1998,5699446,Pune,India
+1998,5699447,Pune,India
+1998,5699448,Pune,India
+1998,5699449,Pune,India
+1998,5699450,Pune,India
+1998,5699610,Alipur,India
+1998,5699611,Alipur,India
+1998,5699612,Alipur,India
+1998,5703487,Seminole,United States
+1998,5706936,New Haven,United States
+1998,5708145,Hyderabad,India
+1998,5708146,Hyderabad,India
+1998,5708147,Hyderabad,India
+1998,5708203,Vinukonda,India
+1998,5708204,Vinukonda,India
+1998,5708661,Maricopa,United States
+1998,5712245,Wake,United States
+1998,5712496,City of Tshwane,South Africa
+1998,5719245,Fort Tondiarpet,India
+1998,5719246,Fort Tondiarpet,India
+1998,5719247,King,United States
+1998,5719248,King,United States
+1998,5719249,King,United States
+1998,5724397,Nantong,China
+1998,5724398,New Haven,United States
+1998,5731767,Distrito Federal,Mexico
+1998,5731768,Midland,United States
+1998,5732311,City of Cape Town,South Africa
+1998,5732312,City of Cape Town,South Africa
+1998,5733839,Bangalore,India
+1998,5733935,Bexar,United States
+1998,5734133,Huixquilucan,Mexico
+1998,5735630,Worcester,United States
+1998,5749484,Dhanbad,India
+1998,5749485,Dhanbad,India
+1998,5749486,Dhanbad,India
+1998,5750751,Pune,India
+1998,5750752,Pune,India
+1998,5750753,Pune,India
+1998,5753549,Bangalore,India
+1998,5753551,Dehra Dun,India
+1998,5755405,Tlaltizapán,Mexico
+1998,5755406,Tlaltizapán,Mexico
+1998,5755407,Tlaltizapán,Mexico
+1998,5755408,Tlaltizapán,Mexico
+1998,5755409,Tlaltizapán,Mexico
+1998,5755410,Tlaltizapán,Mexico
+1998,5757240,Corinto,Brazil
+1998,5757241,Corinto,Brazil
+1998,5760529,Santa Clara,United States
+1998,5760530,Alameda,United States
+1998,5764590,Chester,United States
+1998,5765964,City of Cape Town,South Africa
+1998,5766869,Beijing,China
+1998,5766870,Beijing,China
+1998,5767888,Montréal,Canada
+1998,5767889,Montréal,Canada
+1998,5767890,Montréal,Canada
+1998,5767891,Montréal,Canada
+1998,5767892,Montréal,Canada
+1998,5767893,Verdun,Canada
+1998,5767894,Longueil,Canada
+1998,5767895,Distrito Federal,Mexico
+1998,5769994,Nkonkobe,South Africa
+1998,5769995,Oakland,United States
+1998,5769996,Whatcom,United States
+1998,5769997,Placer,United States
+1998,5769998,Chelan,United States
+1998,5769999,Los Angeles,United States
+1998,5774440,Faridabad,India
+1998,5774441,Faridabad,India
+1998,5774442,Faridabad,India
+1998,5774443,Faridabad,India
+1998,5774444,Faridabad,India
+1998,5774445,Faridabad,India
+1998,5774446,Faridabad,India
+1998,5777410,Delhi,India
+1998,5778609,Hyderabad,India
+1998,5779727,Beijing,China
+1998,5779728,Beijing,China
+1998,5784350,Beijing,China
+1998,5784351,Beijing,China
+1998,5785033,Beijing,China
+1998,5785053,Montgomery,United States
+1998,5785054,Montgomery,United States
+1998,5786780,Nkonkobe,South Africa
+1998,5789621,Bangalore,India
+1998,5789622,Santa Clara,United States
+1998,5797066,Bangalore,India
+1998,5797067,Delhi,India
+1998,5799789,Lucknow,India
+1998,5800007,New Haven,United States
+1998,5801403,Niterói,Brazil
+1998,5801404,Niterói,Brazil
+1998,5803121,Rensselaer,United States
+1998,5804301,Chizhou,China
+1998,5804302,Washtenaw,United States
+1998,5809237,Bangalore,India
+1998,5809238,Bangalore,India
+1998,5809239,Bangalore,India
+1998,5809240,Bangalore,India
+1998,5811906,Turaiyur,India
+1998,5811907,Oxford,United Kingdom
+1998,5811908,Benton,United States
+1998,5812161,Se,Brazil
+1998,5812162,Se,Brazil
+1998,5812163,Richmond,United States
+1998,5814431,Centro,Brazil
+1998,5814432,Centro,Brazil
+1998,5814433,Centro,Brazil
+1998,5814434,Centro,Brazil
+1998,5816233,Mumbai,India
+1998,5816234,Pune,India
+1998,5816235,Santa Clara,United States
+1998,5816236,Santa Clara,United States
+1998,5816237,Santa Clara,United States
+1998,5816546,Shanghai,China
+1998,5816547,Santa Clara,United States
+1998,5816548,Essex,United States
+1998,5816861,Fort Bend,United States
+1998,5816898,City of Tshwane,South Africa
+1998,5818272,Ahmadabad,India
+1998,5822082,Wycombe,United Kingdom
+1998,5822084,London,United Kingdom
+1998,5830083,Santa Clara,United States
+1998,5830084,Santa Clara,United States
+1998,5830086,Wake,United States
+1998,5830087,Travis,United States
+1998,5831064,Delhi,India
+1998,5832231,Mumbai,India
+1998,5832232,Wake,United States
+1998,5832233,Travis,United States
+1998,5832234,Wake,United States
+1998,5832235,Wake,United States
+1998,5832236,Wake,United States
+1998,5832237,Wake,United States
+1998,5832785,Mumbai,India
+1998,5832786,Santa Clara,United States
+1998,5832787,Santa Clara,United States
+1998,5836344,Nkonkobe,South Africa
+1998,5836797,City of Tshwane,South Africa
+1998,5845244,Shanghai,China
+1998,5847478,Faridabad,India
+1998,5847479,Pune,India
+1998,5847480,Faridabad,India
+1998,5847481,Pune,India
+1998,5847482,Faridabad,India
+1998,5847483,Delhi,India
+1998,5847484,Faridabad,India
+1998,5847485,Pune,India
+1998,5847486,Faridabad,India
+1998,5847487,Pune,India
+1998,5847499,Faridabad,India
+1998,5847500,Delhi,India
+1998,5847501,Pune,India
+1998,5847502,Faridabad,India
+1998,5847503,Pune,India
+1998,5847886,Pune,India
+1998,5847887,Pune,India
+1998,5847888,Delhi,India
+1998,5847889,Pune,India
+1998,5849869,Hingoli,India
+1998,5852641,Monterrey,Mexico
+1998,5852642,Monterrey,Mexico
+1998,5854645,Bangalore,India
+1998,5858194,Westchester,United States
+1998,5867943,Se,Brazil
+1998,5867944,Cotia,Brazil
+1998,5867945,Se,Brazil
+1998,5868292,Gebze,Turkey
+1998,5868293,Philadelphia,United States
+1998,5868294,Florence,United States
+1998,5869274,Lucknow,India
+1998,5869275,Lucknow,India
+1998,5869276,Lucknow,India
+1998,5869277,Lucknow,India
+1998,5873409,Saratoga,United States
+1998,5874141,New York,United States
+1998,5874819,Santa Clara,United States
+1998,5876562,Istanbul,Turkey
+1998,5876563,Essex,United States
+1998,5876564,New Castle,United States
+1998,5876565,Essex,United States
+1998,5876566,Essex,United States
+1998,5878200,Ekurhuleni,South Africa
+1998,5888103,Delhi,India
+1998,5888136,Ekurhuleni,South Africa
+1998,5892488,Dalian,China
+1998,5892489,Dalian,China
+1998,5892490,Dalian,China
+1998,5892491,Dalian,China
+1998,5892940,Guangzhou,China
+1998,5892941,Guangzhou,China
+1998,5893510,Yokohama,Japan
+1998,5898189,Taiyuan,China
+1998,5898678,Zapopan,Mexico
+1998,5899109,Santa Clara,United States
+1998,5901905,Winnipeg,Canada
+1998,5901906,Mercer,United States
+1998,5901907,Middlesex,United States
+1998,5901908,Chester,United States
+1998,5901909,Monmouth,United States
+1998,5901910,Ethekwini,South Africa
+1998,5905823,Guangzhou,China
+1998,5905824,Hamilton,United States
+1998,5905825,Montgomery,United States
+1998,5905826,Hamilton,United States
+1998,5911539,Cadereyta Jiménez,Mexico
+1998,5913331,Mumbai,India
+1998,5917376,Monterrey,Mexico
+1998,5917377,Monterrey,Mexico
+1998,5917378,Monterrey,Mexico
+1998,5917379,Monterrey,Mexico
+1998,5925817,Alipur,India
+1998,5926362,Centro,Brazil
+1998,5926363,Ramsey,United States
+1998,5926364,Multnomah,United States
+1998,5926438,Ramsey,United States
+1998,5928304,Hangzhou,China
+1998,5928305,Santa Clara,United States
+1998,5928306,Santa Clara,United States
+1998,5930574,City of Cape Town,South Africa
+1998,5932506,Beijing,China
+1998,5933316,Kunshan,China
+1998,5936392,Coimbatore,India
+1998,5936393,Coimbatore,India
+1998,5941264,Varanasi,India
+1998,5941265,Varanasi,India
+1998,5941937,Hartford,United States
+1998,5946814,Centro,Brazil
+1998,5948507,Mumbai,India
+1998,5950806,Ningbo,China
+1998,5951724,Ekurhuleni,South Africa
+1998,5951725,City of Johannesburg,South Africa
+1998,5951726,City of Johannesburg,South Africa
+1998,5952096,Essex,United States
+1998,5953870,Bangalore,India
+1998,5953871,Bangalore,India
+1998,5964861,Nantong,China
+1998,5972077,Zhoukou,China
+1998,5972078,Cook,United States
+1998,5972642,Mumbai,India
+1998,5974366,Shanghai,China
+1998,5974367,Montgomery,United States
+1998,5974368,Montgomery,United States
+1998,5979138,Shanghai,China
+1998,5979139,Shanghai,China
+1998,5981282,Faridabad,India
+1998,5981283,Faridabad,India
+1998,5981284,Faridabad,India
+1998,5981285,Delhi,India
+1998,5981286,Delhi,India
+1998,5981287,Faridabad,India
+1998,5981288,Faridabad,India
+1998,5985785,Rosales,Mexico
+1998,5985786,Wayne,United States
+1998,5985787,Richmond,United States
+1998,5990410,Jaumave,Mexico
+1998,5990411,Dallas,United States
+1998,5993155,Saltillo,Mexico
+1998,5993156,Saltillo,Mexico
+1998,5993157,Monterrey,Mexico
+1998,5993162,Monterrey,Mexico
+1998,5993163,Saltillo,Mexico
+1998,5994136,Se,Brazil
+1998,5994137,Se,Brazil
+1998,5994138,Kenton,United States
+1998,5994139,Hamilton,United States
+1998,5994216,Hilden,Germany
+1998,5994217,Se,Brazil
+1998,5994218,Se,Brazil
+1998,5994219,Kankakee,United States
+1998,5994220,Polk,United States
+1998,5995986,Hilchenbach,Germany
+1998,5995987,Hilchenbach,Germany
+1998,5995988,Cadereyta Jiménez,Mexico
+1998,6003425,Bangalore,India
+1998,6003448,Guangzhou,China
+1998,6009558,Nkonkobe,South Africa
+1998,6009559,Wayne,United States
+1998,6009560,Ouachita,United States
+1998,6009561,Livingston,United States
+1998,6009562,Wayne,United States
+1998,6009563,Wayne,United States
+1998,6009564,Oakland,United States
+1998,6009565,Jefferson,United States
+1998,6010223,Se,Brazil
+1998,6010224,Se,Brazil
+1998,6010225,Se,Brazil
+1998,6012755,Centro,Brazil
+1998,6030384,Bangalore,India
+1998,6032946,Hennepin,United States
+1998,6033565,Livingston,United States
+1998,6033566,City of Cape Town,South Africa
+1998,6033567,City of Cape Town,South Africa
+1998,6033736,Santa Clara,United States
+1998,6033737,Westchester,United States
+1998,6033738,Westchester,United States
+1998,6038862,Pune,India
+1998,6038863,Pune,India
+1998,6038864,Los Angeles,United States
+1998,6038865,Northampton,United States
+1998,6038882,Pune,India
+1998,6038883,Pune,India
+1998,6038884,Pune,India
+1998,6038885,Pune,India
+1998,6038886,Pune,India
+1998,6046563,Montréal,Canada
+1998,6046564,Nadadores,Mexico
+1998,6051509,Bangalore,India
+1998,6051740,Nkonkobe,South Africa
+1998,6051741,Oakland,United States
+1998,6051742,Macomb,United States
+1998,6051743,Macomb,United States
+1998,6051744,Cortland,United States
+1998,6052797,San Pedro Garza García,Mexico
+1998,6052798,San Pedro Garza García,Mexico
+1998,6054858,Beijing,China
+1998,6054859,Delaware,United States
+1998,6059827,Seminole,United States
+1998,6059828,Seminole,United States
+1998,6059830,Wake,United States
+1998,6059831,Tarrant,United States
+1998,6059832,Dallas,United States
+1998,6070912,Cook,United States
+1998,6071952,Monterrey,Mexico
+1998,6071953,Seminole,United States
+1998,6071954,Seminole,United States
+1998,6071955,Dallas,United States
+1998,6072228,Seminole,United States
+1998,6075982,Wake,United States
+1998,6076683,Pune,India
+1998,6081377,Lorena,Brazil
+1998,6085074,Santiago,Chile
+1998,6085075,Santiago,Chile
+1998,6085517,Edmonton,Canada
+1998,6087218,Jamshedpur,India
+1998,6087219,Jamshedpur,India
+1998,6087220,Jamshedpur,India
+1998,6087221,Bucks,United States
+1998,6087547,Se,Brazil
+1998,6087548,Hunterdon,United States
+1998,6087549,Bucks,United States
+1998,6087550,Mercer,United States
+1998,6087551,Los Angeles,United States
+1998,6087552,Essex,United States
+1998,6087553,Middlesex,United States
+1998,6087554,Bucks,United States
+1998,6090309,Harbin,China
+1998,6093402,Antalya,Turkey
+1998,6093403,Lee,United States
+1998,6106309,Bangalore,India
+1998,6106310,King,United States
+1998,6106311,King,United States
+1998,6106312,King,United States
+1998,6106960,Shanghai,China
+1998,6106961,Shanghai,China
+1998,6106962,Shanghai,China
+1998,6106963,Shanghai,China
+1998,6106964,Shanghai,China
+1998,6106965,Shanghai,China
+1998,6106966,Shanghai,China
+1998,6111833,Santa Clara,United States
+1998,6116115,Istanbul,Turkey
+1998,6116116,Istanbul,Turkey
+1998,6116117,Istanbul,Turkey
+1998,6116118,Philadelphia,United States
+1998,6117625,Faridabad,India
+1998,6117626,Gurgaon,India
+1998,6117627,Delhi,India
+1998,6121407,Distrito Federal,Mexico
+1998,6127017,Nkonkobe,South Africa
+1998,6127018,Macomb,United States
+1998,6129291,Nkonkobe,South Africa
+1998,6129292,Amherstburg,Canada
+1998,6133362,Se,Brazil
+1998,6133363,Warren,United States
+1998,6133364,Rensselaer,United States
+1998,6135069,Langerwehe,Germany
+1998,6135070,Aachen,Germany
+1998,6135071,Aachen,Germany
+1998,6135072,Asten,Netherlands
+1998,6135073,San Pedro Garza García,Mexico
+1998,6146195,Shanghai,China
+1998,6146196,Beijing,China
+1998,6147290,Nkonkobe,South Africa
+1998,6147291,West Hants,Canada
+1998,6156289,Zacatecas,Mexico
+1998,6165423,Beijing,China
+1998,6167679,Beijing,China
+1998,6167680,Beijing,China
+1998,6167681,Beijing,China
+1998,6170233,Yokohama,Japan
+1998,6171607,Lucknow,India
+1998,6173796,Wiesbaden,Germany
+1998,6173797,Hofheim am Taunus,Germany
+1998,6173798,Mumbai,India
+1998,6173799,Mumbai,India
+1998,6173800,Thane,India
+1998,6173801,Mumbai,India
+1998,6173802,Thane,India
+1998,6173803,Ankleshwar,India
+1998,6173804,Hyderabad,India
+1998,6173805,Mumbai,India
+1998,6176980,City of Cape Town,South Africa
+1998,6176981,City of Cape Town,South Africa
+1998,6192201,San Pedro Garza García,Mexico
+1998,6192202,Columbia,United States
+1998,6192235,Santa Clara,United States
+1998,6192395,Butler,United States
+1998,6192396,Chester,United States
+1998,6192397,Larimer,United States
+1998,6192398,Natrona,United States
+1998,6195203,Yokohama,Japan
+1998,6196432,Ankara,Turkey
+1998,6196433,Dunn,United States
+1998,6202749,Delhi,India
+1998,6204429,Beijing,China
+1998,6204919,Santiago,Chile
+1998,6212999,Nkonkobe,South Africa
+1998,6216932,Lucknow,India
+1998,6220908,Bhopal,India
+1998,6222884,Beijing,China
+1998,6235487,Temuco,Chile
+1998,6239593,Campinas,Brazil
+1998,6239594,Cook,United States
+1998,6244025,Ninghe,China
+1998,6244026,Ninghe,China
+1998,6250040,Dalian,China
+1998,6250041,Dalian,China
+1998,6261765,Porto Alegre,Brazil
+1998,6261766,Porto Alegre,Brazil
+1998,6261767,Porto Alegre,Brazil
+1998,6263086,Beijing,China
+1998,6263087,Williamson,United States
+1998,6263088,Travis,United States
+1998,6265936,Nkonkobe,South Africa
+1998,6270322,São José dos Campos,Brazil
+1998,6270323,Jacareí,Brazil
+1998,6270324,Jacareí,Brazil
+1998,6270333,São José dos Campos,Brazil
+1998,6275199,Lucknow,India
+1998,6275200,Delhi,India
+1998,6275202,Gurgaon,India
+1998,6279598,Naucalpan de Juárez,Mexico
+1998,6280609,Leizhou,China
+1998,6280610,King,United States
+1998,6280611,King,United States
+1998,6280628,Tijuana,Mexico
+1998,6280629,San Diego,United States
+1998,6286750,Okazaki,Japan
+1998,6286751,Tijuana,Mexico
+1998,6288093,Karnal,India
+1998,6288094,Delhi,India
+1998,6298888,Belém,Brazil
+1998,6298889,Barcarena,Brazil
+1998,6298890,Barcarena,Brazil
+1998,6319289,Beijing,China
+1998,6321095,Naucalpan de Juárez,Mexico
+1998,6322954,Taubaté,Brazil
+1998,6324036,Nkonkobe,South Africa
+1998,6324037,Washtenaw,United States
+1998,6324038,Oakland,United States
+1998,6328855,Querétaro,Mexico
+1998,6328856,Querétaro,Mexico
+1998,6328857,Querétaro,Mexico
+1998,6328858,Querétaro,Mexico
+1998,6328859,Querétaro,Mexico
+1998,6328860,Querétaro,Mexico
+1998,6328861,Querétaro,Mexico
+1998,6329023,Trivandrum,India
+1998,6329024,Trivandrum,India
+1998,6329025,Trivandrum,India
+1998,6336004,Beijing,China
+1998,6336005,Essex,United States
+1998,6336006,Morris,United States
+1998,6336007,Hudson,United States
+1998,6336273,City of Tshwane,South Africa
+1998,6338601,Se,Brazil
+1998,6341133,Nkonkobe,South Africa
+1998,6341134,Oakland,United States
+1998,6348361,Mumbai,India
+1998,6348362,Mumbai,India
+1998,6348363,Mumbai,India
+1998,6348364,Mumbai,India
+1998,6348365,Thane,India
+1998,6352246,Beijing,China
+1998,6352247,Beijing,China
+1998,6352248,Beijing,China
+1998,6352249,Beijing,China
+1998,6352998,Delhi,India
+1998,6352999,Chesterfield,United States
+1998,6353000,Dallas,United States
+1998,6355187,Se,Brazil
+1998,6361373,Wayne,United States
+1998,6361712,Pune,India
+1998,6361713,Pune,India
+1998,6361714,Pune,India
+1998,6361715,Pune,India
+1998,6361716,Pune,India
+1998,6363022,Distrito Federal,Mexico
+1998,6363023,Distrito Federal,Mexico
+1998,6366870,Kunming,China
+1998,6366871,Vancouver,Canada
+1998,6366872,Conecuh,United States
+1998,6368374,Delhi,India
+1998,6368375,Delhi,India
+1998,6368376,Delhi,India
+1998,6368377,Faridabad,India
+1998,6369381,Nadadores,Mexico
+1998,6373727,Santiago,Chile
+1998,6373728,Middlesex,United States
+1998,6373729,Martinsville,United States
+1998,6373730,Union,United States
+1998,6373731,New York,United States
+1998,6375899,Winnipeg,Canada
+1998,6375900,Aramberri,Mexico
+1998,6376061,Beijing,China
+1998,6376062,King,United States
+1998,6376063,King,United States
+1998,6376064,Santa Clara,United States
+1998,6382595,Beijing,China
+1998,6382596,Beijing,China
+1998,6382597,King,United States
+1998,6382598,King,United States
+1998,6382599,King,United States
+1998,6383815,Delhi,India
+1998,6386834,Nkonkobe,South Africa
+1998,6403382,Heiligenhaus,Germany
+1998,6403383,Cheshire East,United Kingdom
+1998,6403384,Alipur,India
+1998,6403385,Lehigh,United States
+1998,6403446,Norfolk,United States
+1998,6406030,Guadalajara,Mexico
+1998,6406031,Shelby,United States
+1998,6408685,Tijuana,Mexico
+1998,6408686,Tijuana,Mexico
+1998,6408687,Orange,United States
+1998,6408688,Orange,United States
+1998,6408689,Los Angeles,United States
+1998,6412681,Cadereyta Jiménez,Mexico
+1998,6412682,Cadereyta Jiménez,Mexico
+1998,6412683,Monterrey,Mexico
+1998,6412684,Cadereyta Jiménez,Mexico
+1998,6412685,Cadereyta Jiménez,Mexico
+1998,6412800,Summit,United States
+1998,6415554,Faridabad,India
+1998,6416232,Santiago,Mexico
+1998,6416233,Monterrey,Mexico
+1998,6416234,Monterrey,Mexico
+1998,6416235,Santa Catarina,Mexico
+1998,6425736,Maricopa,United States
+1998,6425737,Maricopa,United States
+1998,6425738,Drakenstein,South Africa
+1998,6426245,San Luis Potosí,Mexico
+1998,6426246,San Luis Potosí,Mexico
+1998,6433660,Pune,India
+1998,6433661,Pune,India
+1998,6435094,Pune,India
+1998,6438074,Distrito Federal,Mexico
+1998,6444563,Mumbai,India
+1998,6444564,Linn,United States
+1998,6444565,Washington,United States
+1998,6444566,Linn,United States
+1998,6447604,Beijing,China
+1998,6456269,Ettlingen,Germany
+1998,6456270,Lahr/Schwarzwald,Germany
+1998,6459577,Los Angeles,United States
+1998,6467878,San Pedro Garza García,Mexico
+1998,6467879,Summit,United States
+1998,6476369,Nkonkobe,South Africa
+1998,6476547,Nagpur,India
+1998,6476548,Nagpur,India
+1998,6476549,Nagpur,India
+1998,6481767,Nelson Mandela Bay,South Africa
+1998,6481824,Laibin,China
+1998,6482001,Hamburg,Germany
+1998,6482002,Bangalore,India
+1998,6498926,Copacabana,Brazil
+1998,6498927,Meier,Brazil
+1998,6500375,Delhi,India
+1998,6503207,Delhi,India
+1998,6503208,Coimbatore,India
+1998,6503546,Ankara,Turkey
+1998,6503547,Istanbul,Turkey
+1998,6503548,San Mateo,United States
+1998,6503549,Norfolk,United States
+1998,6503710,Hingoli,India
+1998,6505741,Nkonkobe,South Africa
+1998,6507466,Distrito Federal,Mexico
+1998,6507467,Distrito Federal,Mexico
+1998,6508813,Chengalpattu,India
+1998,6521034,Distrito Federal,Mexico
+1998,6523022,Allende,Mexico
+1998,6526224,Lucknow,India
+1998,6526225,Lucknow,India
+1998,6526226,Lucknow,India
+1998,6527846,Geesthacht,Germany
+1998,6529958,Shanghai,China
+1998,6529959,Jinhua,China
+1998,6530709,Porto Alegre,Brazil
+1998,6534091,Nadadores,Mexico
+1998,6538000,Pune,India
+1998,6538001,Pune,India
+1998,6538002,Pune,India
+1998,6538003,Pune,India
+1998,6539166,Faridabad,India
+1998,6539167,Faridabad,India
+1998,6539168,Faridabad,India
+1998,6539169,Faridabad,India
+1998,6539170,Delhi,India
+1998,6539171,Faridabad,India
+1998,6539172,Faridabad,India
+1998,6542880,City of Cape Town,South Africa
+1998,6547805,Bangalore,India
+1998,6556392,Beijing,China
+1998,6556393,Beijing,China
+1998,6556394,Beijing,China
+1998,6556395,Beijing,China
+1998,6561053,Delhi,India
+1998,6561055,Delhi,India
+1998,6561056,Orange,United States
+1998,6561962,Colmar,France
+1998,6561963,Nanjing,China
+1998,6561964,Hawaii,United States
+1998,6561965,Benton,United States
+1998,6561966,Pinellas,United States
+1998,6563301,Mysore,India
+1998,6563302,Mysore,India
+1998,6567712,San Jode de Maipo,Chile
+1998,6569094,City of Tshwane,South Africa
+1998,6569459,Ramsey,United States
+1998,6576681,Rosales,Mexico
+1998,6576682,Rosales,Mexico
+1998,6576683,Rosales,Mexico
+1998,6579364,Dalian,China
+1998,6579365,Yokohama,Japan
+1998,6579366,Yokohama,Japan
+1998,6579367,Tokyo,Japan
+1998,6579368,Yokohama,Japan
+1998,6586113,Monterrey,Mexico
+1998,6587741,Sydney,Australia
+1998,6587742,Campinas,Brazil
+1998,6587743,Duval,United States
+1998,6587744,Tolland,United States
+1998,6590466,Guadalupe,Mexico
+1998,6596759,Tai'an,China
+1998,6596760,Tai'an,China
+1998,6596761,Tai'an,China
+1998,6596762,Tai'an,China
+1998,6596763,Tai'an,China
+1998,6596764,Tai'an,China
+1998,6598121,Ankara,Turkey
+1998,6598122,Middlesex,United States
+1998,6609262,Se,Brazil
+1998,6609263,Se,Brazil
+1998,6609813,Hamburg,Germany
+1998,6609818,Centro,Brazil
+1998,6609828,Querétaro,Mexico
+1998,6609829,Querétaro,Mexico
+1998,6609830,Querétaro,Mexico
+1998,6609831,Querétaro,Mexico
+1998,6610652,Westchester,United States
+1998,6611763,Taizhou,China
+1998,6611771,Zaozhuang,China
+1998,6617403,uMhlathuze,South Africa
+1998,6621887,Saúde,Brazil
+1998,6622913,Shanghai,China
+1998,6623478,San Francisco,United States
+1998,6623479,Santa Clara,United States
+1998,6623483,Pune,India
+1998,6623484,Santa Clara,United States
+1998,6623485,Santa Clara,United States
+1998,6623486,San Francisco,United States
+1998,6623487,Santa Clara,United States
+1998,6630314,Tianjin,China
+1998,6633192,Ankara,Turkey
+1998,6633193,Union,United States
+1998,6633194,Allegheny,United States
+1998,6633195,Fairfax,United States
+1998,6637357,Delhi,India
+1998,6637358,Delhi,India
+1998,6637359,Delhi,India
+1998,6638811,Monterrey,Mexico
+1998,6640390,Jingmen,China
+1998,6640391,Jingmen,China
+1998,6640392,Jingmen,China
+1998,6640393,Jingmen,China
+1998,6642563,Hyderabad,India
+1998,6642564,Hyderabad,India
+1998,6642565,Hyderabad,India
+1998,6642566,Vinukonda,India
+1998,6642567,Norfolk,United States
+1998,6645308,Se,Brazil
+1998,6645309,Se,Brazil
+1998,6645907,Beijing,China
+1998,6647315,Saltillo,Mexico
+1998,6649634,Hyderabad,India
+1998,6649635,Hyderabad,India
+1998,6649636,Hyderabad,India
+1998,6651639,San Pedro Garza García,Mexico
+1998,6651640,Monterrey,Mexico
+1998,6651641,San Pedro Garza García,Mexico
+1998,6651642,San Pedro Garza García,Mexico
+1998,6653081,Elkhart,United States
+1998,6658705,Lee,United States
+1998,6658706,Ekurhuleni,South Africa
+1998,6662796,Centro,Brazil
+1998,6663318,Shanghai,China
+1998,6663319,Guilford,United States
+1998,6663320,Alamance,United States
+1998,6671638,Faridabad,India
+1998,6671639,Faridabad,India
+1998,6671640,Faridabad,India
+1998,6671641,Faridabad,India
+1998,6671642,Faridabad,India
+1998,6671643,Faridabad,India
+1998,6674094,Butler,United States
+1998,6674996,Caçador,Brazil
+1998,6675516,Lucknow,India
+1998,6675517,Lucknow,India
+1998,6675518,Lucknow,India
+1998,6679498,Jerusalem,Israel
+1998,6679499,Jerusalem,Israel
+1998,6679500,Iasi,Romania
+1998,6679501,Bombay,India
+1998,6679502,Iasi,Romania
+1998,6684282,Joinville,Brazil
+1998,6692610,City of Johannesburg,South Africa
+1998,6692611,Ekurhuleni,South Africa
+1998,6699442,Guadalajara,Mexico
+1998,6700816,Metsimaholo,South Africa
+1998,6700817,City of Johannesburg,South Africa
+1998,6700818,Emfuleni,South Africa
+1998,6700819,Ekurhuleni,South Africa
+1998,6700820,Metsimaholo,South Africa
+1998,6702211,Beijing,China
+1998,6703122,Hyderabad,India
+1998,6703123,Westchester,United States
+1998,6712995,Lucknow,India
+1998,6712996,Lucknow,India
+1998,6712997,Delhi,India
+1998,6712998,Delhi,India
+1998,6712999,Delhi,India
+1998,6714556,Hyderabad,India
+1998,6716135,Nanjing,China
+1998,6716136,Nanjing,China
+1998,6716803,Delhi,India
+1998,6716804,Dallas,United States
+1998,6720117,Pune,India
+1998,6720118,Pune,India
+1998,6720119,Pune,India
+1998,6720120,Pune,India
+1998,6722555,Niterói,Brazil
+1998,6722556,Centro,Brazil
+1998,6722557,Centro,Brazil
+1998,6725660,Ekurhuleni,South Africa
+1998,6728580,Zapopan,Mexico
+1998,6728581,Scott,United States
+1998,6728582,Santa Clara,United States
+1998,6731135,Wenzhou,China
+1998,6731136,Guangzhou,China
+1998,6732801,Hangzhou,China
+1998,6734294,Faridabad,India
+1998,6734295,Faridabad,India
+1998,6734296,Faridabad,India
+1998,6734297,Faridabad,India
+1998,6739764,Hyderabad,India
+1998,6741815,Stuttgart,Germany
+1998,6741816,Nanjing,China
+1998,6741817,Middlesex,United States
+1998,6741818,Middlesex,United States
+1998,6741819,Middlesex,United States
+1998,6741820,Norfolk,United States
+1998,6741821,King,United States
+1998,6741822,Middlesex,United States
+1998,6741823,Suffolk,United States
+1998,6741824,Arlington,United States
+1998,6741825,Suffolk,United States
+1998,6743379,Londrina,Brazil
+1998,6746368,Middlesex,United States
+1998,6746370,Collin,United States
+1998,6746380,Thane,India
+1998,6746381,Bartow,United States
+1998,6746382,Middlesex,United States
+1998,6748850,City of Cape Town,South Africa
+1998,6756683,Beijing,China
+1998,6756684,Middlesex,United States
+1998,6756685,San Mateo,United States
+1998,6756686,Santa Clara,United States
+1998,6758259,Mumbai,India
+1998,6758260,Dehra Dun,India
+1998,6758261,Bangalore,India
+1998,6758262,Bangalore,India
+1998,6767392,Bangalore,India
+1998,6767393,Bangalore,India
+1998,6779483,Fort Tondiarpet,India
+1998,6779484,Delhi,India
+1998,6786698,Querétaro,Mexico
+1998,6786699,Querétaro,Mexico
+1998,6786700,Querétaro,Mexico
+1998,6787164,Se,Brazil
+1998,6787165,San Diego,United States
+1998,6788496,Mumbai,India
+1998,6788497,Hartford,United States
+1998,6790245,Hyderabad,India
+1998,6790246,Hyderabad,India
+1998,6790247,Arapahoe,United States
+1998,6794796,Nkonkobe,South Africa
+1998,6802641,Beijing,China
+1998,6802642,Beijing,China
+1998,6802643,Beijing,China
+1998,6804385,Foshan,China
+1998,6804386,Suffolk,United States
+1998,6804387,Suffolk,United States
+1998,6807462,Hyderabad,India
+1998,6807463,Hyderabad,India
+1998,6807464,Hyderabad,India
+1998,6807465,Hyderabad,India
+1998,6808169,Beijing,China
+1998,6810222,Wuhan,China
+1998,6810780,Se,Brazil
+1998,6810781,Se,Brazil
+1998,6810782,Se,Brazil
+1998,6812554,Tongchuan,China
+1998,6812555,Tongchuan,China
+1998,6817494,Fuzhou,China
+1998,6819768,Wuhan,China
+1998,6819769,Wuhan,China
+1998,6819770,Wuhan,China
+1998,6819771,Wuhan,China
+1998,6822183,Faridabad,India
+1998,6822185,Faridabad,India
+1998,6822186,Faridabad,India
+1998,6822187,Faridabad,India
+1998,6829744,Ward,United States
+1998,6829745,Se,Brazil
+1998,6829746,Hall,United States
+1998,6829747,Fairfield,United States
+1998,6829748,Orange,United States
+1998,6834184,Lhasa,China
+1998,6834260,San Diego,United States
+1998,6836435,Fushun,China
+1998,6836436,Fushun,China
+1998,6836437,Fushun,China
+1998,6836438,Fushun,China
+1998,6836439,Fushun,China
+1998,6836440,Fushun,China
+1998,6836441,Fushun,China
+1998,6836442,Fushun,China
+1998,6836622,Beijing,China
+1998,6842732,City of Johannesburg,South Africa
+1998,6842733,City of Johannesburg,South Africa
+1998,6845409,Shanghai,China
+1998,6845410,Miami-Dade,United States
+1998,6850144,Apodaca,Mexico
+1998,6856269,Vinukonda,India
+1998,6856270,Vinukonda,India
+1998,6856271,Vinukonda,India
+1998,6857656,Allegheny,United States
+1998,6857657,Orange,United States
+1998,6857658,Allegheny,United States
+1998,6857659,Allegheny,United States
+1998,6867553,Mumbai,India
+1998,6867554,Coos,United States
+1998,6867555,Essex,United States
+1998,6867556,Arlington,United States
+1998,6867557,Essex,United States
+1998,6870229,São José dos Campos,Brazil
+1998,6873138,Bangalore,India
+1998,6874374,Shanghai,China
+1998,6874375,Wayne,United States
+1998,6874376,Oakland,United States
+1998,6887070,Ankara,Turkey
+1998,6890671,Delhi,India
+1998,6891360,Cadereyta Jiménez,Mexico
+1998,6891361,Cadereyta Jiménez,Mexico
+1998,6891362,Cadereyta Jiménez,Mexico
+1998,6894657,Rosales,Mexico
+1998,6894658,Cook,United States
+1998,6894659,Cook,United States
+1998,6912363,Yenişehir,Turkey
+1998,6912364,Cook,United States
+1998,6914582,Victor Khanye,South Africa
+1998,6916197,Bühl,Germany
+1998,6916198,Bühl,Germany
+1998,6916199,Bühl,Germany
+1998,6916200,Ludwigsburg,Germany
+1998,6916201,Inzlingen,Germany
+1998,6916202,Baden-Baden,Germany
+1998,6916203,Bangalore,India
+1998,6917593,Delhi,India
+1998,6923085,Nanjing,China
+1998,6923086,Nanjing,China
+1998,6923106,Shanghai,China
+1998,6923728,Guangzhou,China
+1998,6923729,Bexar,United States
+1998,6923730,Bexar,United States
+1998,6927108,Wuhan,China
+1998,6933937,Distrito Federal,Mexico
+1998,6936949,Faridabad,India
+1998,6945851,Brotas,Brazil
+1998,6945852,Brotas,Brazil
+1998,6947049,Ekurhuleni,South Africa
+1998,6947050,Mogale City,South Africa
+1998,6948432,Brotas,Brazil
+1998,6948433,Brotas,Brazil
+1998,6949877,Zapopan,Mexico
+1998,6949878,Guadalajara,Mexico
+1998,6949879,Zapopan,Mexico
+1998,6949880,Zapopan,Mexico
+1998,6949881,Guadalajara,Mexico
+1998,6949882,Zapopan,Mexico
+1998,6949883,Guadalajara,Mexico
+1998,6949884,Zapopan,Mexico
+1998,6950655,Shenzhen,China
+1998,6959972,Ekurhuleni,South Africa
+1998,6959973,Ekurhuleni,South Africa
+1998,6963952,Distrito Federal,Mexico
+1998,6964321,Nellore,India
+1998,6964322,Bangalore,India
+1998,6966820,Mbombela,South Africa
+1998,6969271,Santa Clara,United States
+1998,6969272,Alameda,United States
+1998,6969273,Hyderabad,India
+1998,6969881,Se,Brazil
+1998,6969882,Se,Brazil
+1998,6969883,Se,Brazil
+1998,6979404,Dormagen,Germany
+1998,6979406,Dormagen,Germany
+1998,6979407,Köln,Germany
+1998,6979408,Nicolás Romero,Mexico
+1998,7038519,Beijing,China
+1998,7038520,Beijing,China
+1998,7038521,Beijing,China
+1998,7038522,Beijing,China
+1998,7038523,Beijing,China
+1998,7038524,Beijing,China
+1998,7038525,Beijing,China
+1998,7038526,Beijing,China
+1998,7038527,Beijing,China
+1998,7051510,Santa Clara,United States
+1998,7078576,Copacabana,Brazil
+1998,7091754,Parobé,Brazil
+1998,7114637,Parobé,Brazil
+1998,7148273,Joinville,Brazil
+1998,7208582,Se,Brazil
+1998,7223342,Centro,Brazil
+1998,7223343,Centro,Brazil
+1998,7227837,Delhi,India
+1998,7227838,Delhi,India
+1998,7227839,Gurgaon,India
+1998,7241279,Beijing,China
+1998,7270074,Alipur,India
+1998,7285604,Drakenstein,South Africa
+1998,7351358,Centro,Brazil
+1998,7438185,Hefei,China
+1998,7438186,Hefei,China
+1998,7438187,Hefei,China
+1998,7438188,Hefei,China
+1998,7438189,Hefei,China
+1998,7449442,Xi'an,China
+1998,7456071,Delhi,India
+1998,7471399,Beijing,China
+1998,7471400,Beijing,China
+1998,7471401,Beijing,China
+1998,7471402,Beijing,China
+1998,7471403,Beijing,China
+1998,7483827,Harbin,China
+1998,7504581,Centro,Brazil
+1998,7504582,Centro,Brazil
+1998,7504583,Centro,Brazil
+1998,7537084,Joinville,Brazil
+1998,7541340,Campinas,Brazil
+1998,7545954,Delhi,India
+1998,7545955,Delhi,India
+1998,7545956,Delhi,India
+1998,7547808,Guangzhou,China
+1998,7547809,Guangzhou,China
+1998,7547810,Guangzhou,China
+1998,7547811,Guangzhou,China
+1998,7548294,Hyderabad,India
+1998,7548295,Hyderabad,India
+1998,7548296,Montgomery,United States
+1998,7557376,Mumbai,India
+1998,7557377,Thane,India
+1998,7586731,Niterói,Brazil
+1998,7672459,Distrito Federal,Mexico
+1998,7672460,Distrito Federal,Mexico
+1998,7672461,Tultitlán,Mexico
+1998,7672462,Nezahualcóyotl,Mexico
+1998,7672463,Distrito Federal,Mexico
+1998,7672844,Distrito Federal,Mexico
+1998,7679767,Jandaia do Sul,Brazil
+1998,7679777,Jandaia do Sul,Brazil
+1998,7682420,Dunhua,China
+1998,7711669,Beijing,China
+1998,7774611,Kottayam,India
+1998,7774612,Kottayam,India
+1998,7774613,Kottayam,India
+1998,7774614,Kottayam,India
+1998,7774622,Kottayam,India
+1998,7774623,Kottayam,India
+1998,7795685,Ningbo,China
+1998,7795686,Ningbo,China
+1998,7813541,Centro,Brazil
+1998,7842264,City of Tshwane,South Africa
+1998,7842265,City of Tshwane,South Africa
+1998,7851196,Se,Brazil
+1998,7861015,Chengdu,China
+1998,7867632,Centro,Brazil
+1998,7893278,Centro,Brazil
+1998,7893279,Petrópolis,Brazil
+1998,7957433,Hyderabad,India
+1998,7957434,Hyderabad,India
+1998,7993360,Barueri,Brazil
+1998,8008241,Gurgaon,India
+1998,8008242,Gurgaon,India
+1998,8008243,Delhi,India
+1998,8008244,Thanesar,India
+1998,8070067,Ninghe,China
+1998,8070068,Ninghe,China
+1998,8082774,Wuhan,China
+1998,8082775,Wuhan,China
+1998,8082776,Wuhan,China
+1998,8082777,Wuhan,China
+1998,8082778,Wuhan,China
+1998,8103988,Centro-Sul,Brazil
+1998,8116561,Se,Brazil
+1998,8150248,Bangalore,India
+1998,8150249,Karlsfeld,Germany
+1998,8203492,Beijing,China
+1998,8203493,Beijing,China
+1998,8218924,Beijing,China
+1998,8218925,Beijing,China
+1998,8218926,Beijing,China
+1998,8249459,Beijing,China
+1998,8249460,Beijing,China
+1998,8249461,Beijing,China
+1998,8249462,Beijing,China
+1998,8249463,Beijing,China
+1998,8249464,Beijing,China
+1998,8249465,Beijing,China
+1998,8249466,Beijing,China
+1998,8249467,Beijing,China
+1998,8323187,Porto Alegre,Brazil
+1998,8324963,Chengdu,China
+1998,8324964,Chengdu,China
+1998,8324965,Chengdu,China
+1998,8324966,Chengdu,China
+1998,8324967,Chengdu,China
+1998,8324968,Chengdu,China
+1998,8334959,Tumen,China
+1998,8384212,Porto Alegre,Brazil
+1998,8384261,Canoas,Brazil
+1998,8514424,Beijing,China
+1998,9321757,Hingoli,India
+1998,9323860,Sundsvall,Sweden
+1998,9852300,Monterrey,Mexico
+1998,9985336,City of Cape Town,South Africa
+1998,10136927,City of Johannesburg,South Africa
+1998,10171967,Moema,Brazil
+1998,10171968,Moema,Brazil
+1998,10565084,Zhengzhou,China
+1998,12470107,Langenfeld (Rhld.),Germany
+1998,12470555,Neustadt an der Weinstraße,Germany
+1998,12470934,Canoas,Brazil
+1998,12477580,Kleinmachnow,Germany
+1998,12478294,Changsha,China
+1998,12479681,Seoul,South Korea
+1998,12481384,Changchun,China
+1998,12485239,Stuttgart,Germany
+1998,12496666,Santa Cruz,United States
+1998,12505739,Castrop-Rauxel,Germany
+1998,12508215,City of Cape Town,South Africa
+1998,12518092,Vinhedo,Brazil
+1998,12519057,Braunschweig,Germany
+1998,12519166,Langenfeld (Rhld.),Germany
+1998,12519508,Monheim am Rhein,Germany
+1998,12519510,Langenfeld (Rhld.),Germany
+1998,12521414,Langenfeld (Rhld.),Germany
+1998,12521686,Markgröningen,Germany
+1998,12523857,Ludwigshafen am Rhein,Germany
+1998,12524341,Vadodara,India
+1998,12529410,Joinville,Brazil
+1998,12533915,Lanzhou,China
+1998,12539415,Vadodara,India
+1998,12546695,Beijing,China
+1998,12561889,Nanchang,China
+1998,12562462,Bombay,India
+1998,12563889,Beijing,China
+1998,12566856,Dannstadt-Schauernheim,Germany
+1998,12566981,Joinville,Brazil
+1998,12570079,Leverkusen,Germany
+1998,12577665,Wiernsheim,Germany
+1998,12586044,Netphen,Germany
+1998,12588494,Bristol,United States
+1998,12589976,Beijing,China
+1998,12599093,Mumbai,India
+1998,12599518,Weinheim,Germany
+1998,12602739,Jindo,South Korea
+1998,12614077,Shenzhen,China
+1998,12637656,Seoul,South Korea
+1998,12687885,São Bernardo do Campo,Brazil
+1998,12689979,Le Chesnay,France
+1998,12693331,Rio Comprido,Brazil
+1998,12694691,Campo Grande,Brazil
+1998,12704017,Centro,Brazil
+1998,12972004,Buxtehude,Germany
+1998,12974785,Jardim Belval,Brazil
+1998,12976155,Börnsen,Germany
+1998,12987094,Mannheim,Germany
+1998,12990017,City of Cape Town,South Africa
+1998,12990401,Bangalore,India
+1998,12990402,Bangalore,India
+1998,12990950,Vinhedo,Brazil
+1998,12992747,Stuttgart,Germany
+1998,12992748,Arnsberg,Germany
+1998,12997104,Selters (Westerwald),Germany
+1998,12997105,Monheim am Rhein,Germany
+1998,13000597,Saúde,Brazil
+1998,13000780,Oyama,Japan
+1998,13001332,Leverkusen,Germany
+1998,13002042,Leverkusen,Germany
+1998,13002043,Langenfeld (Rhld.),Germany
+1998,13005373,Tatuape,Brazil
+1998,13005374,Se,Brazil
+1998,13006092,Langenfeld (Rhld.),Germany
+1998,13006155,Lörrach,Germany
+1998,13017683,Wuppertal,Germany
+1998,13023621,Leverkusen,Germany
+1998,13029460,Hamburg,Germany
+1998,13034791,Dholka,India
+1998,13046690,Marburg,Germany
+1998,13048450,Joinville,Brazil
+1998,13048451,Joinville,Brazil
+1998,13053186,Langenfeld (Rhld.),Germany
+1998,13053188,Shimotsuke,Japan
+1998,13058977,Köln,Germany
+1998,13060060,Chongqing,China
+1998,13060935,Darmstadt,Germany
+1998,13067046,Bangalore,India
+1998,13070866,Gurgaon,India
+1998,13077225,Reinheim,Germany
+1998,13099287,Willich,Germany
+1998,13106067,Ekurhuleni,South Africa
+1998,13106279,Joinville,Brazil
+1998,13119896,Istanbul,Turkey
+1998,13120801,Tamm,Germany
+1998,13130726,Guilin,China
+1998,13139066,Beijing,China
+1998,13155474,Chongqing,China
+1998,13156463,Neustadt an der Weinstraße,Germany
+1998,13163658,Beijing,China
+1998,13174975,Lorena,Brazil
+1998,13179868,Allahabad,India
+1998,13410601,Paris,France
+1998,13433548,San Benito,United States
+1998,13459133,Köln,Germany
+1998,13464642,Oyama,Japan
+1998,13485729,Hyderabad,India
+1998,13515291,Monterrey,Mexico
+1998,13519335,Metsimaholo,South Africa
+1998,13519556,Engelbrechtsche Wildnis,Germany
+1998,13522063,Hyderabad,India
+1998,13522067,Hyderabad,India
+1998,13525507,Beijing,China
+1998,13532716,Mumbai,India
+1998,13537355,Mumbai,India
+1998,13541330,Emfuleni,South Africa
+1998,13542135,Beijing,China
+1998,13543493,Porto Alegre,Brazil
+1998,13547711,San Agustín Tlaxiaca,Mexico
+1998,13548242,Shenzhen,China
+1998,13548658,Leverkusen,Germany
+1998,13548659,Düsseldorf,Germany
+1998,13549601,Jardim Paulista,Brazil
+1998,13550823,Monheim am Rhein,Germany
+1998,13551105,Hamur,Turkey
+1998,13560241,City of Tshwane,South Africa
+1998,13562184,Spiesen-Elversberg,Germany
+1998,13562185,Zacapu,Mexico
+1998,13565898,City of Cape Town,South Africa
+1998,13566021,City of Tshwane,South Africa
+1998,13566023,Oberding,Germany
+1998,13566705,Taubaté,Brazil
+1998,13566990,Passo Fundo,Brazil
+1998,13566992,Joinville,Brazil
+1998,13570254,Hyderabad,India
+1998,13570257,Hyderabad,India
+1998,13570259,Hyderabad,India
+1998,13572233,Changchun,China
+1998,13572234,Changchun,China
+1998,13572235,Changchun,China
+1998,13572236,Changchun,China
+1998,13572237,Changchun,China
+1998,13572238,Changchun,China
+1998,13572239,Changchun,China
+1998,13572240,Changchun,China
+1998,13572241,Changchun,China
+1998,13572242,Changchun,China
+1998,13572243,Changchun,China
+1998,13572244,Changchun,China
+1998,13572245,Changchun,China
+1998,13572246,Changchun,China
+1998,13572247,Changchun,China
+1998,13572249,Changchun,China
+1998,13572696,Porto Alegre,Brazil
+1998,13572697,Porto Alegre,Brazil
+1998,13573279,Changchun,China
+1998,13573280,Changchun,China
+1998,13573281,Changchun,China
+1998,13573282,Changchun,China
+1998,13573283,Changchun,China
+1998,13573284,Changchun,China
+1998,13574906,Langenfeld (Rhld.),Germany
+1998,13575260,Bangalore,India
+1998,13575266,Bangalore,India
+1998,13577639,Bangalore,India
+1998,13577640,Bangalore,India
+1998,13578475,Shanghai,China
+1998,13578476,Shanghai,China
+1998,13578477,Shanghai,China
+1998,13578478,Shanghai,China
+1998,13578479,Beijing,China
+1998,15389480,Portao,Brazil
+1998,15389649,Rio Verde,Brazil
+1998,15389650,Vargem,Brazil
+1998,15389691,Joinville,Brazil
+1998,15389756,Portao,Brazil
+1998,15389757,Santa Felicidade,Brazil
+1998,15389761,Campo Bom,Brazil
+1998,15389825,Canoas,Brazil
+1998,15389826,Porto Alegre,Brazil
+1998,15389831,Porto Alegre,Brazil
+1998,15405366,Botafogo,Brazil
+1998,15405431,Paranaguá,Brazil
+1998,15405432,Paranaguá,Brazil
+1998,15405433,Paranaguá,Brazil
+1998,15405541,Barra Funda,Brazil
+1998,15405605,Joinville,Brazil
+1998,15405607,Joinville,Brazil
+1998,15420004,Niterói,Brazil
+1998,15420267,Vila Mariana,Brazil
+1998,15435822,Jardim Paulista,Brazil
+1998,15435934,Campina Grande,Brazil
+1998,15678813,Turmalina,Brazil
+1998,15706025,Canoas,Brazil
+1998,15729663,Santa Felicidade,Brazil
+1998,15729665,Jundiaí,Brazil
+1998,15729677,Porto Alegre,Brazil
+1998,15729682,Canoas,Brazil
+1998,15729686,Canoas,Brazil
+1998,15729698,Paranapanema,Brazil
+1998,15729809,Campinas,Brazil
+1998,15729816,Vila Mariana,Brazil
+1998,15729819,Aruja,Brazil
+1998,15741748,Niterói,Brazil
+1998,15741749,Centro,Brazil
+1998,15741754,Joinville,Brazil
+1998,15741756,Joinville,Brazil
+1998,15741760,Copacabana,Brazil
+1998,15741764,Santa Rita do Sapucaí,Brazil
+1998,15741770,Joinville,Brazil
+1998,15741806,Vitoria,Brazil
+1998,15741807,Vitoria,Brazil
+1998,15741808,Aldeia de Carapicuiba,Brazil
+1998,15741810,Joinville,Brazil
+1998,15741811,Joinville,Brazil
+1998,15741826,São Carlos,Brazil
+1998,15741831,Perdizes,Brazil
+1998,15741845,Se,Brazil
+1998,15741848,Barao de Geraldo,Brazil
+1998,15741851,Itu,Brazil
+1998,15741865,Vila Maria,Brazil
+1998,15741914,Centro,Brazil
+1998,15741915,Centro,Brazil
+1998,15741916,Centro,Brazil
+1998,15741929,Centro-Sul,Brazil
+1998,15741953,Valparaíso de Goiás,Brazil
+1998,16203389,Gurgaon,India
+1998,16212089,Jagarepagua,Brazil
+1998,16274527,Neustadt an der Weinstraße,Germany
+1998,16280887,Fuzhou,China
+1998,16485766,Johnson,United States
+1998,16512946,Shenzhen,China
+1998,16512972,Seneca,United States
+1998,16512973,Norfolk,United States
+1998,16513339,Suzhou,China
+1998,16555089,Beijing,China
+1998,16560162,Faridabad,India
+1998,16564711,Jingmen,China
+1998,16564712,Kunming,China
+1998,16564713,Vancouver,Canada
+1998,16584179,Bonn,Germany
+1998,16588623,Thane,India
+1998,16589981,Dongguan,China
+1998,16589982,Shanghai,China
+1998,16589983,Siping,China
+1998,16593458,Beijing,China
+1998,16595311,Santa Clara,United States
+1998,16599950,Mannheim,Germany
+1998,16600615,Santos,Brazil
+1998,16603842,Nicolás Romero,Mexico
+1998,16603843,Nicolás Romero,Mexico
+1998,16603844,Distrito Federal,Mexico
+1998,16605005,Changchun,China
+1998,16605006,Changchun,China
+1998,16610159,Limeira,Brazil
+1998,16618811,Beijing,China
+1998,16618814,Beijing,China
+1998,16631697,Nanjing,China
+1998,16633106,Hyderabad,India
+1998,16633586,Middlesex,United States
+1998,16633587,Norfolk,United States
+1998,16635687,Ribeirao Preto,Brazil
+1998,16639736,Beijing,China
+1998,16643133,Beijing,China
+1998,16643755,Norfolk,United States
+1998,16644041,Chenzhou,China
+1998,16644042,Chenzhou,China
+1998,16644043,Chenzhou,China
+1998,16644044,Chenzhou,China
+1998,16644045,Chenzhou,China
+1998,16644046,Chenzhou,China
+1998,16644047,Chenzhou,China
+1998,16644048,Chenzhou,China
+1998,16644049,Chenzhou,China
+1998,16644050,Chenzhou,China
+1998,16644051,Chenzhou,China
+1998,16644052,Chenzhou,China
+1998,16644053,Chenzhou,China
+1998,16644054,Chenzhou,China
+1998,16644055,Chenzhou,China
+1998,16646359,Bangalore,India
+1998,16650026,Tonghua,China
+1998,16651908,Guaratinguetá,Brazil
+1998,16652308,Chongqing,China
+1998,16652309,Chongqing,China
+1998,16652310,Chongqing,China
+1998,16652919,Bangalore,India
+1998,16653334,Daqina,China
+1998,16657189,Beijing,China
+1998,16657583,Shanghai,China
+1998,16666390,Wuhan,China
+1998,16667875,Shanghai,China
+1998,16667876,Alameda,United States
+1998,16667877,Shanghai,China
+1998,16667879,Shanghai,China
+1998,16667880,Shanghai,China
+1998,16671202,Shanghai,China
+1998,16671203,Shanghai,China
+1998,16671760,Beijing,China
+1998,16671761,Beijing,China
+1998,16672698,Ekurhuleni,South Africa
+1998,16679063,Shenzhen,China
+1998,16679064,Shenzhen,China
+1998,16679065,Shenzhen,China
+1998,16679066,Shenzhen,China
+1998,16679067,Shenzhen,China
+1998,16706887,Xuzhou,China
+1998,16706888,Xuzhou,China
+1998,16706889,Xuzhou,China
+1998,16767554,Beijing,China
+1998,16778506,Beijing,China
+1998,16799966,Beijing,China
+1998,16799967,Beijing,China
+1998,16903275,Shenzhen,China
+1998,16939465,Beijing,China
+1998,17938963,Beijing,China
+1998,17938997,Shanghai,China
+1998,17938998,Shanghai,China
+1998,17939001,Cangzhou,China
+1998,17939002,Cangzhou,China
+1998,17939003,Cangzhou,China
+1998,17939004,Cangzhou,China
+1998,17939027,Shenzhen,China
+1998,17939104,Beijing,China
+1998,17939106,Foshan,China
+1998,17939116,Nanjing,China
+1998,17939219,Ürümqi,China
+1998,17939287,Nanchang,China
+1998,17939306,Beijing,China
+1998,17939404,Beijing,China
+1998,17939542,Shenzhen,China
+1998,17939543,Shenzhen,China
+1998,17939544,Shenzhen,China
+1998,17939706,Zhuhai,China
+1998,17939834,Shanghai,China
+1998,17940100,Anshan,China
+1998,17940265,Shanghai,China
+1998,17940754,Shanghai,China
+1998,17940833,Chengdu,China
+1998,17940867,Beijing,China
+1998,17940994,Beijing,China
+1998,17940995,Beijing,China
+1998,17940996,Beijing,China
+1998,17941134,Donggang,China
+1998,17941474,Chengdu,China
+1998,17941911,Chengdu,China
+1998,17941985,Zhuzhou,China
+1998,17942221,Beijing,China
+1998,17942487,Changsha,China
+1998,17943256,Guilin,China
+1998,17943257,Guilin,China
+1998,17943411,Ürümqi,China
+1998,17943602,Tianjin,China
+1998,17943707,Beijing,China
+1998,17943970,Hohhot,China
+1998,17943998,Beijing,China
+1998,17944376,Shanghai,China
+1998,17944377,Shanghai,China
+1998,17944407,Cangzhou,China
+1998,17944413,Beijing,China
+1998,17944414,Beijing,China
+1998,17944469,Yantai,China
+1998,17944470,Harbin,China
+1998,17944487,Hangzhou,China
+1998,17944506,Shenzhen,China
+1998,17944517,Beijing,China
+1998,17944524,Shanghai,China
+1998,17944525,Shanghai,China
+1998,17944528,Beijing,China
+1998,17944536,Shanghai,China
+1998,17944538,Zhengzhou,China
+1998,17944540,Anshan,China
+1998,17944547,Shanghai,China
+1998,17944548,Shanghai,China
+1998,17944553,Chenzhou,China
+1998,17944554,Chenzhou,China
+1998,17944555,Chenzhou,China
+1998,17944568,Deyang,China
+1998,17944570,Chengdu,China
+1998,17944571,Chengdu,China
+1998,17944572,Beijing,China
+1998,17944577,Beijing,China
+1998,17944604,Foshan,China
+1998,17944624,Wuhan,China
+1998,17944627,Jinzhou,China
+1998,17944630,Jinan,China
+1998,17944631,Jinan,China
+1998,17944638,Nanjing,China
+1998,17944639,Nanjing,China
+1998,17944641,Shenzhen,China
+1998,17944642,Pingdingshan,China
+1998,17944643,Beijing,China
+1998,17944644,Beijing,China
+1998,17944648,Changchun,China
+1998,17944649,Beijing,China
+1998,17944650,Zhengzhou,China
+1998,17944651,Daqina,China
+1998,17944657,Shenzhen,China
+1998,17944669,Nantong,China
+1998,17944670,Shijiazhuang,China
+1998,17944671,Shijiazhuang,China
+1998,17944672,Shijiazhuang,China
+1998,17944676,Xiangtan,China
+1998,17944677,Xiangtan,China
+1998,17944678,Yantai,China
+1998,17944679,Shanghai,China
+1998,17944683,Chengdu,China
+1998,17944694,Changsha,China
+1998,17944695,Changsha,China
+1998,17944707,Lhasa,China
+1998,17944713,Chengdu,China
+1998,17944714,Chengdu,China
+1998,17944715,Chengdu,China
+1998,17944721,Beijing,China
+1998,17944722,Zhuhai,China
+1998,17944723,Zhuhai,China
+1998,17944724,Zhuhai,China
+1998,17944730,Shenzhen,China
+1998,17944734,Guangzhou,China
+1998,17944738,Harbin,China
+1998,17944769,Beijing,China
+1998,17944779,Fuzhou,China
+1998,17944783,Beijing,China
+1998,17944784,Beijing,China
+1998,17944785,Beijing,China
+1998,17944800,Shanghai,China
+1998,17944801,Nanjing,China
+1998,17944805,Beijing,China
+1998,17944806,Beijing,China
+1998,17944807,Beijing,China
+1998,17944808,Beijing,China
+1998,17944809,Beijing,China
+1998,17944816,Nanning,China
+1998,17944819,Beijing,China
+1998,17944820,Beijing,China
+1998,17944821,Beijing,China
+1998,17944842,Shanghai,China
+1998,17944843,Shanghai,China
+1998,17946690,Beijing,China
+1998,17956501,Kunming,China
+1998,18010008,Xianyang,China
+1998,19453229,Beijing,China
+1998,19453393,Changsha,China
+1998,19454558,Chengdu,China
+1998,19454575,Beijing,China
+1998,19455469,Zhenjiang,China
+1998,19457534,Beijing,China
+1998,19461670,Beijing,China
+1998,21051972,Brackenheim,Germany
+1998,21052804,Remseck am Neckar,Germany
+1998,21055745,Campinas,Brazil
+1998,21055810,Bursa,Turkey
+1998,21057516,Korntal-Münchingen,Germany
+1998,21059400,Tamm,Germany
+1998,23264428,Ulsan,China
+1998,23471596,Gronau (Westf.),Germany
+1998,23471597,Schöppingen,Germany
+1998,23476128,Zhuhai,China
+1998,23476560,Bursa,Turkey
+1998,23476685,Bursa,Turkey
+1998,24241903,Istanbul,Turkey
+1998,24241904,Istanbul,Turkey
+1998,24304848,Lenggries,Germany
+1998,24327176,Beijing,China
+1998,24331110,City of Johannesburg,South Africa
+1998,24331738,München,Germany
+1998,24333603,Distrito Federal,Mexico
+1998,24336776,Campinas,Brazil
+1998,24339913,Beijing,China
+1998,24343569,Chandigarh,India
+1998,24345684,Barra da Tijuca,Brazil
+1998,24347617,Ngwathe,South Africa
+1998,24347618,Ngwathe,South Africa
+1998,24361909,Pfungstadt,Germany
+1998,24366312,Chengdu,China
+1998,24369066,Shanghai,China
+1998,24540845,Suzhou,China
+1998,24542812,Lagoa,Brazil
+1998,25010729,Goheung,South Korea
+1998,25010730,Daejeon,South Korea
+1998,25082100,Pune,India
+1998,25088003,Vitoria,Brazil
+1998,25088004,Vitoria-Gasteiz,Spain
+1998,25539295,Nashik,India
+1998,25539296,Pune,India
+1998,25539297,Pune,India
+1998,25553578,Mumbai,India
+1998,25642202,City of Tshwane,South Africa
+1998,25644393,Jardim Paulista,Brazil
+1998,25644473,City of Tshwane,South Africa
+1998,25644474,City of Tshwane,South Africa
+1998,25644475,Mangaung,South Africa
+1998,25647289,Mumbai,India
+1998,26063116,Thane,India
+1998,26483542,Antalya,Turkey
+1998,26726565,Paris,France
+1998,27650951,Paris,France
+1998,27650952,Paris,France
+1998,27650953,Eğil,Turkey
+1998,29050971,City of Johannesburg,South Africa
+1998,29078232,Ekurhuleni,South Africa
+1998,29564003,City of Johannesburg,South Africa
+1998,29582561,City of Tshwane,South Africa
+1998,29588211,Mumbai,India
+1998,29725908,Vadodara,India
+1998,29725909,Vadodara,India
+1998,29725910,Vadodara,India
+1998,29725913,Delhi,India
+1998,32606753,Changchun,China
+1998,32606754,Goheung,South Korea
+1998,32606755,Goheung,South Korea
+1998,32844709,Ulsan,China
+1998,32878303,Seoul,South Korea
+1998,32878304,Daejeon,South Korea
+1998,32966576,Pohang,South Korea
+1998,32976392,Suwon,South Korea
+1998,33003066,Ulsan,China
+1998,33007016,Goheung,South Korea
+1998,33009038,Goheung,South Korea
+1998,33018815,Ulsan,China
+1998,33019084,Wonju,South Korea
+1998,33019087,Seoul,South Korea
+1998,33514241,Hermosillo,Mexico
+1998,33514248,Manzanillo,Mexico
+1998,33514257,Monterrey,Mexico
+1998,33514264,Monterrey,Mexico
+1998,33514266,Monterrey,Mexico
+1998,33514267,Monterrey,Mexico
+1998,33514291,Naucalpan de Juárez,Mexico
+1998,33514295,Huitzilac,Mexico
+1998,33894997,Ethekwini,South Africa
+1998,36673455,Aksaray,Turkey
+1998,36717562,Faridabad,India
+1998,37031332,Worcester,United States
+1998,37155205,Nanjing,China
+1998,37774675,Hyderabad,India
+1998,37820197,Norfolk,United States
+1998,40028240,City of Tshwane,South Africa
+1998,41036082,Botafogo,Brazil
+1998,44749862,Beijing,China
+1998,46956795,Beijing,China
+1998,46987314,Pune,India
+1998,46989795,Pune,India
+1998,47016062,Pune,India
+1998,47057177,Beijing,China
+1998,47103234,Istanbul,Turkey
+1998,47122777,Pune,India
+1998,48002193,Mumbai,India
+1998,48030510,Yokohama,Japan
+1998,49106546,Tijuca,Brazil
+1998,49155596,Dongguan,China
+1998,51769014,Campinas,Brazil
+1998,51931037,Barao de Geraldo,Brazil
+1998,52000564,Alipur,India
+1998,52129189,Barao de Geraldo,Brazil
+1998,52864980,Porto Alegre,Brazil
+1998,53073968,Copacabana,Brazil

@@ -1,0 +1,437 @@
+year,city_1,country_1,city_2,country_2,weight
+2006,'s-Gravenhage,Netherlands,Barra da Tijuca,Brazil,1
+2006,Achtkarspelen,Netherlands,Bangalore,India,2
+2006,Achtkarspelen,Netherlands,Lago Maggiore ( Langensee),Switzerland,1
+2006,Achtkarspelen,Netherlands,Smallingerland,Netherlands,1
+2006,Administracao Regional Centro-Leste,Brazil,Florianopolis,Brazil,2
+2006,Ahmadabad,India,Collin,United States,1
+2006,Ahmadabad,India,Dallas,United States,1
+2006,Ahmadabad,India,Mercer,United States,2
+2006,Ahmadabad,India,Mumbai,India,1
+2006,Alameda,United States,Dane,United States,2
+2006,Alameda,United States,Jiaxing,China,1
+2006,Alameda,United States,Los Angeles,United States,6
+2006,Alameda,United States,Shanghai,China,4
+2006,Alameda,United States,Varzea do Caldas,Brazil,8
+2006,Albany,United States,Bangalore,India,2
+2006,Albany,United States,Saratoga,United States,6
+2006,Albany,United States,Schenectady,United States,4
+2006,Albany,United States,Shanghai,China,9
+2006,Albany,United States,Travis,United States,2
+2006,Albany,United States,Turaiyur,India,2
+2006,Allen,United States,Essex,United States,1
+2006,Allen,United States,Limeira,Brazil,1
+2006,Allen,United States,Monroe,United States,3
+2006,Allen,United States,Ontario,United States,1
+2006,Allen,United States,Santa Bárbara,Brazil,1
+2006,Altos,Brazil,Düsseldorf,Germany,1
+2006,Altos,Brazil,Haan,Germany,1
+2006,Altos,Brazil,Jacareí,Brazil,1
+2006,Altos,Brazil,Mönchengladbach,Germany,1
+2006,Altos,Brazil,São José dos Campos,Brazil,2
+2006,Andradas,Brazil,Barao de Geraldo,Brazil,2
+2006,Andradas,Brazil,Cosmópolis,Brazil,1
+2006,Ankara,Turkey,Barcelona,Spain,4
+2006,Anqing,China,Champaign,United States,1
+2006,Anqing,China,Erie,United States,1
+2006,Araxá,Brazil,Centro,Brazil,9
+2006,Baar,Switzerland,Baden,Switzerland,1
+2006,Baar,Switzerland,Beijing,China,1
+2006,Baden,Switzerland,Beijing,China,1
+2006,Bangalore,India,Butler,United States,1
+2006,Bangalore,India,Chittenden,United States,1
+2006,Bangalore,India,Clackamas,United States,1
+2006,Bangalore,India,Cobb,United States,3
+2006,Bangalore,India,District of Columbia,United States,1
+2006,Bangalore,India,Escambia,United States,2
+2006,Bangalore,India,Hamilton,United States,13
+2006,Bangalore,India,Lago Maggiore ( Langensee),Switzerland,2
+2006,Bangalore,India,Larimer,United States,3
+2006,Bangalore,India,Los Angeles,United States,1
+2006,Bangalore,India,Montgomery,United States,5
+2006,Bangalore,India,Oakland,United States,1
+2006,Bangalore,India,Panaji,India,2
+2006,Bangalore,India,Sacramento,United States,1
+2006,Bangalore,India,Saint Louis,United States,1
+2006,Bangalore,India,San Diego,United States,6
+2006,Bangalore,India,Saratoga,United States,2
+2006,Bangalore,India,Schenectady,United States,6
+2006,Bangalore,India,Smallingerland,Netherlands,2
+2006,Bangalore,India,Warren,United States,5
+2006,Bangalore,India,Yongin,South Korea,2
+2006,Barao de Geraldo,Brazil,Campinas,Brazil,1
+2006,Barao de Geraldo,Brazil,Cosmópolis,Brazil,2
+2006,Barao de Geraldo,Brazil,Quarta R.A,Brazil,1
+2006,Barra da Tijuca,Brazil,Botafogo,Brazil,2
+2006,Barra da Tijuca,Brazil,Ilha do Governador,Brazil,1
+2006,Barra da Tijuca,Brazil,Ipiiba,Brazil,1
+2006,Barra da Tijuca,Brazil,Niterói,Brazil,1
+2006,Barra da Tijuca,Brazil,Posse,Brazil,1
+2006,Barra da Tijuca,Brazil,Tijuca,Brazil,1
+2006,Beijing,China,Changchun,China,3
+2006,Beijing,China,Cheongwon,South Korea,1
+2006,Beijing,China,Chifeng,China,1
+2006,Beijing,China,Cook,United States,1
+2006,Beijing,China,Cuarte de Huerva,Spain,1
+2006,Beijing,China,Daejeon,South Korea,1
+2006,Beijing,China,Dalian,China,5
+2006,Beijing,China,Dane,United States,1
+2006,Beijing,China,Dorsten,Germany,2
+2006,Beijing,China,Düsseldorf,Germany,2
+2006,Beijing,China,Erlangen,Germany,2
+2006,Beijing,China,Ethekwini,South Africa,1
+2006,Beijing,China,Fürth,Germany,2
+2006,Beijing,China,Galveston,United States,1
+2006,Beijing,China,Gelsenkirchen,Germany,1
+2006,Beijing,China,Goheung,South Korea,1
+2006,Beijing,China,Guangzhou,China,1
+2006,Beijing,China,Gäufelden,Germany,1
+2006,Beijing,China,Hangzhou,China,2
+2006,Beijing,China,Harris,United States,1
+2006,Beijing,China,Hefei,China,2
+2006,Beijing,China,Incheon,South Korea,1
+2006,Beijing,China,Johnson,United States,2
+2006,Beijing,China,Kernen im Remstal,Germany,1
+2006,Beijing,China,Leonding,Austria,2
+2006,Beijing,China,Leverkusen,Germany,1
+2006,Beijing,China,Linz,Austria,3
+2006,Beijing,China,Lyon,France,1
+2006,Beijing,China,Markgröningen,Germany,1
+2006,Beijing,China,Monroe,United States,1
+2006,Beijing,China,Nanjing,China,2
+2006,Beijing,China,Neudenau,Germany,1
+2006,Beijing,China,Nürnberg,Germany,1
+2006,Beijing,China,Pirque,Chile,1
+2006,Beijing,China,Plymouth,United States,1
+2006,Beijing,China,Prien a. Chiemsee,Germany,1
+2006,Beijing,China,Rosenheim,Germany,3
+2006,Beijing,China,Saitama,Japan,1
+2006,Beijing,China,San Diego,United States,1
+2006,Beijing,China,San Jode de Maipo,Chile,1
+2006,Beijing,China,San Mateo,United States,2
+2006,Beijing,China,Santa Clara,United States,3
+2006,Beijing,China,Schwertberg,Austria,2
+2006,Beijing,China,Seongnam,South Korea,2
+2006,Beijing,China,Shanghai,China,3
+2006,Beijing,China,Shenzhen,China,1
+2006,Beijing,China,Sjöbo,Sweden,2
+2006,Beijing,China,Steinheim an der Murr,Germany,1
+2006,Beijing,China,Stuttgart,Germany,1
+2006,Beijing,China,Suwon,South Korea,1
+2006,Beijing,China,Tokyo,Japan,7
+2006,Beijing,China,Toronto,Canada,1
+2006,Beijing,China,Waldenbuch,Germany,1
+2006,Beijing,China,Zaragoza,Spain,5
+2006,Beijing,China,uMhlathuze,South Africa,1
+2006,Berrien,United States,Joinville,Brazil,5
+2006,Berrien,United States,Ottawa,United States,10
+2006,Berrien,United States,Saint Joseph,United States,5
+2006,Berrien,United States,Van Buren,United States,5
+2006,Berrien,United States,Vanderburgh,United States,5
+2006,Berrien,United States,Warren,United States,5
+2006,Bombay,India,Mumbai,India,5
+2006,Botafogo,Brazil,Ilha do Governador,Brazil,3
+2006,Botafogo,Brazil,Ipiiba,Brazil,1
+2006,Botafogo,Brazil,Niterói,Brazil,1
+2006,Botafogo,Brazil,Pampulha,Brazil,1
+2006,Botafogo,Brazil,Posse,Brazil,1
+2006,Botafogo,Brazil,Tijuca,Brazil,2
+2006,Bremen,Germany,Shanghai,China,2
+2006,Butler,United States,Schenectady,United States,2
+2006,Campinas,Brazil,Moji-Mirim,Brazil,2
+2006,Campinas,Brazil,Quarta R.A,Brazil,1
+2006,Campinas,Brazil,Santo André,Brazil,4
+2006,Carapina,Brazil,Itaquari,Brazil,2
+2006,Carapina,Brazil,Nova Almeida,Brazil,1
+2006,Carapina,Brazil,Penha,Brazil,1
+2006,Carapina,Brazil,Pesquisar,Brazil,4
+2006,Carapina,Brazil,Rondonópolis,Brazil,1
+2006,Carapina,Brazil,Viana,Brazil,1
+2006,Cecil,United States,Distrito Federal,Mexico,1
+2006,Cecil,United States,Essex,United States,2
+2006,Centre Wellington,Canada,Guelph,Canada,1
+2006,Centre Wellington,Canada,Kharar,India,1
+2006,Centre Wellington,Canada,Middlesex,United States,1
+2006,Centre Wellington,Canada,New York,United States,1
+2006,Centre Wellington,Canada,Oakville,Canada,2
+2006,Centre Wellington,Canada,Suffolk,United States,1
+2006,Centro,Brazil,Niterói,Brazil,3
+2006,Centro,Brazil,Santa Bárbara d'Oeste,Brazil,1
+2006,Centro-Sul,Brazil,Leste,Brazil,4
+2006,Centro-Sul,Brazil,Nordeste,Brazil,2
+2006,Centro-Sul,Brazil,Oeste,Brazil,4
+2006,Champaign,United States,Erie,United States,1
+2006,Changsha,China,Dongguan,China,1
+2006,Chengalpattu,India,Peoria,United States,4
+2006,Chengalpattu,India,Ross,United States,1
+2006,Chengalpattu,India,Saint-Ismier,France,1
+2006,Cheongwon,South Korea,Goheung,South Korea,1
+2006,Chifeng,China,Hefei,China,2
+2006,Chifeng,China,San Diego,United States,1
+2006,Chifeng,China,Shenzhen,China,1
+2006,Chittenden,United States,District of Columbia,United States,1
+2006,City of Cape Town,South Africa,Stellenbosch,South Africa,2
+2006,City of Johannesburg,South Africa,City of Tshwane,South Africa,1
+2006,City of Johannesburg,South Africa,Ekurhuleni,South Africa,6
+2006,City of Johannesburg,South Africa,Lions Bay,Canada,2
+2006,City of Tshwane,South Africa,Ekurhuleni,South Africa,4
+2006,Clackamas,United States,Guadalajara,Mexico,1
+2006,Cobb,United States,Warren,United States,1
+2006,Colina,Chile,Hitachi,Japan,2
+2006,Collin,United States,Dallas,United States,1
+2006,Cook,United States,Dupage,United States,2
+2006,Cook,United States,Guangzhou,China,2
+2006,Cook,United States,Johnson,United States,2
+2006,Cook,United States,Nanyang,China,1
+2006,Cook,United States,Ranchi,India,1
+2006,Cook,United States,Shenzhen,China,2
+2006,Coxipo da Ponte,Brazil,Florianopolis,Brazil,2
+2006,Cuarte de Huerva,Spain,Zaragoza,Spain,2
+2006,Dalian,China,Nanjing,China,1
+2006,Dalian,China,Seoul,South Korea,6
+2006,Dalian,China,Shanghai,China,1
+2006,Dalian,China,Yongin,South Korea,6
+2006,Dallas,United States,Fort Tondiarpet,India,1
+2006,Dane,United States,Plymouth,United States,1
+2006,Dane,United States,Shanghai,China,4
+2006,Delhi,India,Gurgaon,India,1
+2006,Delhi,India,HaMerkaz,Israel,1
+2006,Delhi,India,Montgomery,United States,1
+2006,Delhi,India,Pauri,India,1
+2006,Distrito Federal,Mexico,Essex,United States,2
+2006,Dorsten,Germany,Pirque,Chile,1
+2006,Dorsten,Germany,San Jode de Maipo,Chile,1
+2006,Dorsten,Germany,Toronto,Canada,1
+2006,Dupage,United States,Guangzhou,China,2
+2006,Dupage,United States,Nanyang,China,1
+2006,Dupage,United States,Shenzhen,China,2
+2006,Düsseldorf,Germany,Haan,Germany,1
+2006,Düsseldorf,Germany,Jacareí,Brazil,1
+2006,Düsseldorf,Germany,Linz,Austria,3
+2006,Düsseldorf,Germany,Mönchengladbach,Germany,1
+2006,Düsseldorf,Germany,Schwertberg,Austria,2
+2006,Düsseldorf,Germany,São José dos Campos,Brazil,2
+2006,El Paso,United States,Guadalajara,Mexico,2
+2006,El Paso,United States,Juárez,Mexico,1
+2006,Emfuleni,South Africa,Metsimaholo,South Africa,1
+2006,Erlangen,Germany,Fürth,Germany,2
+2006,Eskişehir Merkez Merkez,Turkey,Manly,Australia,1
+2006,Eskişehir Merkez Merkez,Turkey,Waverley,United Kingdom,1
+2006,Essex,United States,Limeira,Brazil,1
+2006,Essex,United States,Maricopa,United States,1
+2006,Essex,United States,Monroe,United States,3
+2006,Essex,United States,Ontario,United States,1
+2006,Essex,United States,Roanoke City,United States,2
+2006,Essex,United States,Santa Bárbara,Brazil,1
+2006,Essex,United States,Saratoga,United States,1
+2006,Essex,United States,Shanghai,China,4
+2006,Ethekwini,South Africa,Prien a. Chiemsee,Germany,1
+2006,Ethekwini,South Africa,Rosenheim,Germany,2
+2006,Ethekwini,South Africa,uMhlathuze,South Africa,1
+2006,Fresno,United States,Shanghai,China,2
+2006,Fresno,United States,Washtenaw,United States,1
+2006,Galveston,United States,Gelsenkirchen,Germany,1
+2006,Galveston,United States,Harris,United States,1
+2006,Galveston,United States,Leverkusen,Germany,1
+2006,Gelsenkirchen,Germany,Harris,United States,1
+2006,Gelsenkirchen,Germany,Leverkusen,Germany,1
+2006,Ghazipur,India,Jamshedpur,India,1
+2006,Guadalajara,Mexico,Juárez,Mexico,2
+2006,Guadalajara,Mexico,Multnomah,United States,1
+2006,Guangzhou,China,Monroe,United States,1
+2006,Guangzhou,China,Nanyang,China,1
+2006,Guangzhou,China,Shanghai,China,2
+2006,Guangzhou,China,Shenzhen,China,2
+2006,Guangzhou,China,Toronto,Canada,7
+2006,Guangzhou,China,Wuhan,China,2
+2006,Guelph,Canada,Kharar,India,1
+2006,Guelph,Canada,Middlesex,United States,1
+2006,Guelph,Canada,New York,United States,1
+2006,Guelph,Canada,Oakville,Canada,2
+2006,Guelph,Canada,Suffolk,United States,1
+2006,Gäufelden,Germany,Steinheim an der Murr,Germany,1
+2006,Gäufelden,Germany,Stuttgart,Germany,1
+2006,Gäufelden,Germany,Waldenbuch,Germany,1
+2006,HaMerkaz,Israel,Lucknow,India,1
+2006,HaMerkaz,Israel,Pauri,India,1
+2006,Haan,Germany,Jacareí,Brazil,1
+2006,Haan,Germany,Mönchengladbach,Germany,1
+2006,Haan,Germany,São José dos Campos,Brazil,2
+2006,Hamilton,United States,Larimer,United States,13
+2006,Hamilton,United States,Warren,United States,8
+2006,Harris,United States,Leverkusen,Germany,1
+2006,Harris,United States,Qingjiang,China,2
+2006,Hartford,United States,Hillsborough,United States,8
+2006,Hartford,United States,Los Angeles,United States,8
+2006,Hartford,United States,Shanghai,China,4
+2006,Hefei,China,San Diego,United States,2
+2006,Hefei,China,Shenzhen,China,2
+2006,Hillsborough,United States,Los Angeles,United States,4
+2006,Hillsborough,United States,Shanghai,China,2
+2006,Hohhot,China,Payne,United States,1
+2006,Huaibei,China,San Diego,United States,18
+2006,Hyderabad,India,San Diego,United States,2
+2006,Hyderabad,India,Vijayawada,India,3
+2006,Ilha do Governador,Brazil,Ipiiba,Brazil,1
+2006,Ilha do Governador,Brazil,Pampulha,Brazil,1
+2006,Ilha do Governador,Brazil,Tijuca,Brazil,2
+2006,Ipiiba,Brazil,Tijuca,Brazil,1
+2006,Ipsach,Switzerland,Monterrey,Mexico,1
+2006,Ipsach,Switzerland,Orpund,Switzerland,1
+2006,Istanbul,Turkey,Peoria,United States,1
+2006,Itaquari,Brazil,Nova Almeida,Brazil,2
+2006,Itaquari,Brazil,Penha,Brazil,2
+2006,Itaquari,Brazil,Pesquisar,Brazil,8
+2006,Itaquari,Brazil,Rondonópolis,Brazil,2
+2006,Itaquari,Brazil,Viana,Brazil,2
+2006,Jacareí,Brazil,Mönchengladbach,Germany,1
+2006,Jacareí,Brazil,São José dos Campos,Brazil,2
+2006,Joinville,Brazil,Ottawa,United States,2
+2006,Joinville,Brazil,Saint Joseph,United States,1
+2006,Joinville,Brazil,Van Buren,United States,1
+2006,Joinville,Brazil,Vanderburgh,United States,1
+2006,Joinville,Brazil,Warren,United States,1
+2006,Kernen im Remstal,Germany,Markgröningen,Germany,1
+2006,Kernen im Remstal,Germany,Neudenau,Germany,1
+2006,Kharar,India,Middlesex,United States,1
+2006,Kharar,India,New York,United States,1
+2006,Kharar,India,Oakville,Canada,2
+2006,Kharar,India,Suffolk,United States,1
+2006,Knox,United States,Se,Brazil,1
+2006,La Paz,Mexico,Querétaro,Mexico,2
+2006,Lago Maggiore ( Langensee),Switzerland,Smallingerland,Netherlands,1
+2006,Larimer,United States,Warren,United States,2
+2006,Lee,United States,Nkonkobe,South Africa,2
+2006,Lee,United States,Oakland,United States,2
+2006,Lee,United States,Onondaga,United States,2
+2006,Lee,United States,Thionville,France,2
+2006,Lee,United States,Wayne,United States,2
+2006,Leste,Brazil,Oeste,Brazil,2
+2006,Liaocheng,China,Shenzhen,China,1
+2006,Limeira,Brazil,Monroe,United States,3
+2006,Limeira,Brazil,Ontario,United States,1
+2006,Limeira,Brazil,Santa Bárbara,Brazil,1
+2006,Linz,Austria,Schwertberg,Austria,3
+2006,Los Angeles,United States,Shanghai,China,2
+2006,Los Angeles,United States,Varzea do Caldas,Brazil,12
+2006,Macomb,United States,Monroe,United States,2
+2006,Macomb,United States,Nkonkobe,South Africa,1
+2006,Macomb,United States,Oakland,United States,1
+2006,Macomb,United States,Wayne,United States,1
+2006,Maharashtra,India,Thane,India,2
+2006,Manly,Australia,Waverley,United Kingdom,1
+2006,Maricopa,United States,Shanghai,China,1
+2006,Markgröningen,Germany,Neudenau,Germany,1
+2006,Marlboro,United States,Scotland,United States,1
+2006,Marlboro,United States,Shanghai,China,1
+2006,Middlesex,United States,New York,United States,1
+2006,Middlesex,United States,Oakville,Canada,2
+2006,Middlesex,United States,Suffolk,United States,1
+2006,Monroe,United States,Nkonkobe,South Africa,2
+2006,Monroe,United States,Oakland,United States,2
+2006,Monroe,United States,Ontario,United States,3
+2006,Monroe,United States,Santa Bárbara,Brazil,3
+2006,Monroe,United States,Wayne,United States,2
+2006,Monterrey,Mexico,Orpund,Switzerland,1
+2006,Monterrey,Mexico,San Pedro Garza García,Mexico,6
+2006,Mönchengladbach,Germany,São José dos Campos,Brazil,2
+2006,Namhae,South Korea,Suwon,South Korea,1
+2006,Namhae,South Korea,Tumen,China,1
+2006,Nanjing,China,Schenectady,United States,1
+2006,Nanjing,China,Shanghai,China,5
+2006,Nanyang,China,Shenzhen,China,1
+2006,New York,United States,Oakville,Canada,2
+2006,New York,United States,Suffolk,United States,1
+2006,Niterói,Brazil,Posse,Brazil,1
+2006,Nkonkobe,South Africa,Oakland,United States,3
+2006,Nkonkobe,South Africa,Onondaga,United States,1
+2006,Nkonkobe,South Africa,Tecumseh,Canada,2
+2006,Nkonkobe,South Africa,Thionville,France,1
+2006,Nkonkobe,South Africa,Wayne,United States,2
+2006,Nova Almeida,Brazil,Penha,Brazil,1
+2006,Nova Almeida,Brazil,Pesquisar,Brazil,4
+2006,Nova Almeida,Brazil,Rondonópolis,Brazil,1
+2006,Nova Almeida,Brazil,Viana,Brazil,1
+2006,Oakland,United States,Onondaga,United States,1
+2006,Oakland,United States,Saint Louis,United States,1
+2006,Oakland,United States,Thionville,France,1
+2006,Oakland,United States,Wayne,United States,2
+2006,Oakville,Canada,Suffolk,United States,2
+2006,Oeste,Brazil,Pampulha,Brazil,3
+2006,Onondaga,United States,Thionville,France,1
+2006,Onondaga,United States,Wayne,United States,1
+2006,Ontario,United States,Santa Bárbara,Brazil,1
+2006,Orange,United States,Shanghai,China,3
+2006,Orange,United States,Westchester,United States,2
+2006,Ottawa,United States,Saint Joseph,United States,2
+2006,Ottawa,United States,Van Buren,United States,2
+2006,Ottawa,United States,Vanderburgh,United States,2
+2006,Ottawa,United States,Warren,United States,2
+2006,Panaji,India,San Diego,United States,3
+2006,Pen,India,Somerset,United States,1
+2006,Pen,India,Thane,India,3
+2006,Penha,Brazil,Pesquisar,Brazil,4
+2006,Penha,Brazil,Rondonópolis,Brazil,1
+2006,Penha,Brazil,Viana,Brazil,1
+2006,Peoria,United States,Ross,United States,4
+2006,Peoria,United States,Saint-Ismier,France,4
+2006,Pesquisar,Brazil,Rondonópolis,Brazil,4
+2006,Pesquisar,Brazil,Viana,Brazil,4
+2006,Philadelphia,United States,Shanghai,China,6
+2006,Pinellas,United States,Zhongshan,China,1
+2006,Pirque,Chile,San Jode de Maipo,Chile,4
+2006,Pirque,Chile,Santiago,Chile,2
+2006,Plymouth,United States,Shanghai,China,1
+2006,Prien a. Chiemsee,Germany,Rosenheim,Germany,2
+2006,Prien a. Chiemsee,Germany,uMhlathuze,South Africa,1
+2006,Périgny,France,Rueil-Malmaison,France,2
+2006,Périgny,France,Sainte-Soulle,France,2
+2006,Périgny,France,Shanghai,China,2
+2006,Razole,India,Toronto,Canada,1
+2006,Razole,India,Vaughan,Canada,1
+2006,Roanoke City,United States,Saratoga,United States,2
+2006,Roanoke City,United States,Shanghai,China,6
+2006,Rondonópolis,Brazil,Viana,Brazil,1
+2006,Rosenheim,Germany,uMhlathuze,South Africa,2
+2006,Ross,United States,Saint-Ismier,France,1
+2006,Rueil-Malmaison,France,Sainte-Soulle,France,2
+2006,Rueil-Malmaison,France,Shanghai,China,2
+2006,Saint Joseph,United States,Van Buren,United States,1
+2006,Saint Joseph,United States,Vanderburgh,United States,1
+2006,Saint Joseph,United States,Warren,United States,1
+2006,Sainte-Soulle,France,Shanghai,China,2
+2006,Saitama,Japan,Tokyo,Japan,1
+2006,San Diego,United States,Shenzhen,China,2
+2006,San Jode de Maipo,Chile,Santiago,Chile,8
+2006,San Jode de Maipo,Chile,Toronto,Canada,1
+2006,San Mateo,United States,Santa Clara,United States,3
+2006,Santa Clara,United States,Shanghai,China,1
+2006,Saratoga,United States,Schenectady,United States,6
+2006,Saratoga,United States,Shanghai,China,4
+2006,Saratoga,United States,Travis,United States,1
+2006,Saratoga,United States,Turaiyur,India,1
+2006,Schenectady,United States,Shanghai,China,53
+2006,Scotland,United States,Shanghai,China,1
+2006,Se,Brazil,Valinhos,Brazil,2
+2006,Seongnam,South Korea,Suwon,South Korea,2
+2006,Seoul,South Korea,Yongin,South Korea,4
+2006,Shanghai,China,Travis,United States,1
+2006,Shanghai,China,Uppsala,Sweden,3
+2006,Shanghai,China,Västerås,Sweden,3
+2006,Shanghai,China,Washtenaw,United States,2
+2006,Shanghai,China,Westchester,United States,6
+2006,Shanghai,China,Wien,Austria,2
+2006,Shanghai,China,Wuhan,China,1
+2006,Shenzhen,China,Xi'an,China,3
+2006,Somerset,United States,Thane,India,3
+2006,Steinheim an der Murr,Germany,Stuttgart,Germany,1
+2006,Steinheim an der Murr,Germany,Waldenbuch,Germany,1
+2006,Stuttgart,Germany,Waldenbuch,Germany,1
+2006,Suwon,South Korea,Tumen,China,1
+2006,Thionville,France,Wayne,United States,1
+2006,Tonalá,Mexico,Zapopan,Mexico,2
+2006,Toronto,Canada,Vaughan,Canada,1
+2006,Uppsala,Sweden,Västerås,Sweden,1
+2006,Van Buren,United States,Vanderburgh,United States,1
+2006,Van Buren,United States,Warren,United States,1
+2006,Vanderburgh,United States,Warren,United States,1

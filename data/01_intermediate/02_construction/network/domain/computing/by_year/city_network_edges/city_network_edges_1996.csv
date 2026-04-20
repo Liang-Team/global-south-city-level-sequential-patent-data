@@ -1,0 +1,93 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1996,Alameda,US,United States,Bangalore,IN,India,2
+1996,Alameda,US,United States,Santa Clara,US,United States,6
+1996,Ankara,TR,Turkey,Kawasaki,JP,Japan,1
+1996,Bangalore,IN,India,Chittoor,IN,India,3
+1996,Bangalore,IN,India,Collin,US,United States,10
+1996,Bangalore,IN,India,Cook,US,United States,2
+1996,Bangalore,IN,India,Dallas,US,United States,9
+1996,Bangalore,IN,India,Fairfax,US,United States,1
+1996,Bangalore,IN,India,Fayette,US,United States,1
+1996,Bangalore,IN,India,Frederick,US,United States,1
+1996,Bangalore,IN,India,Hyderabad,IN,India,3
+1996,Bangalore,IN,India,Lake,US,United States,2
+1996,Bangalore,IN,India,Morris,US,United States,3
+1996,Bangalore,IN,India,Multnomah,US,United States,1
+1996,Bangalore,IN,India,Oktibbeha,US,United States,1
+1996,Bangalore,IN,India,Passaic,US,United States,1
+1996,Bangalore,IN,India,Santa Clara,US,United States,3
+1996,Bath and North East Somerset,GB,United Kingdom,Delhi,IN,India,1
+1996,Beijing,CN,China,Lucknow,IN,India,2
+1996,Beijing,CN,China,Palm Beach,US,United States,1
+1996,Bhopal,IN,India,Harris,US,United States,1
+1996,Bhopal,IN,India,Montgomery,US,United States,1
+1996,Bhopal,IN,India,Pinellas,US,United States,1
+1996,Broward,US,United States,Shanghai,CN,China,2
+1996,Butler,US,United States,City of Johannesburg,ZA,South Africa,1
+1996,Campinas,BR,Brazil,Hunterdon,US,United States,1
+1996,Campinas,BR,Brazil,Monmouth,US,United States,1
+1996,Campinas,BR,Brazil,Queens,US,United States,1
+1996,Campinas,BR,Brazil,Somerset,US,United States,1
+1996,Campinas,BR,Brazil,Union,US,United States,1
+1996,Chengdu,CN,China,Qingdao,CN,China,1
+1996,Chittoor,IN,India,Collin,US,United States,3
+1996,Chittoor,IN,India,Dallas,US,United States,2
+1996,Chittoor,IN,India,Hyderabad,IN,India,1
+1996,Chittoor,IN,India,Morris,US,United States,1
+1996,Collin,US,United States,Dallas,US,United States,9
+1996,Collin,US,United States,Hyderabad,IN,India,3
+1996,Collin,US,United States,Morris,US,United States,3
+1996,Cook,US,United States,Lake,US,United States,1
+1996,Dallas,US,United States,Hyderabad,IN,India,2
+1996,Dallas,US,United States,Morris,US,United States,2
+1996,Delhi,IN,India,Fairfield,US,United States,2
+1996,Delhi,IN,India,Gurgaon,IN,India,1
+1996,Delhi,IN,India,Los Angeles,US,United States,1
+1996,Delhi,IN,India,Oakland,US,United States,1
+1996,Delhi,IN,India,Santa Clara,US,United States,1
+1996,Dharwad,IN,India,Sundhoffen,FR,France,1
+1996,Dharwad,IN,India,Tirthalli,IN,India,1
+1996,Fairfax,US,United States,Fayette,US,United States,1
+1996,Fairfax,US,United States,Frederick,US,United States,1
+1996,Fairfax,US,United States,Passaic,US,United States,1
+1996,Fairfield,US,United States,Gurgaon,IN,India,2
+1996,Fairfield,US,United States,Los Angeles,US,United States,2
+1996,Fairfield,US,United States,Oakland,US,United States,2
+1996,Fairfield,US,United States,Santa Clara,US,United States,2
+1996,Fayette,US,United States,Frederick,US,United States,1
+1996,Fayette,US,United States,Passaic,US,United States,1
+1996,Fort Tondiarpet,IN,India,Montgomery,US,United States,4
+1996,Frederick,US,United States,Passaic,US,United States,1
+1996,Fremont,US,United States,Harris,US,United States,1
+1996,Fremont,US,United States,Mumbai,IN,India,1
+1996,Fremont,US,United States,Union,US,United States,1
+1996,Gurgaon,IN,India,Los Angeles,US,United States,1
+1996,Gurgaon,IN,India,Oakland,US,United States,1
+1996,Gurgaon,IN,India,Santa Clara,US,United States,1
+1996,Harris,US,United States,Montgomery,US,United States,1
+1996,Harris,US,United States,Mumbai,IN,India,1
+1996,Harris,US,United States,Pinellas,US,United States,1
+1996,Harris,US,United States,Union,US,United States,1
+1996,Hudson,US,United States,Mumbai,IN,India,1
+1996,Hudson,US,United States,Tinsukia,IN,India,1
+1996,Hudson,US,United States,Union,US,United States,2
+1996,Hunterdon,US,United States,Monmouth,US,United States,1
+1996,Hunterdon,US,United States,Queens,US,United States,1
+1996,Hunterdon,US,United States,Somerset,US,United States,1
+1996,Hunterdon,US,United States,Union,US,United States,1
+1996,Hyderabad,IN,India,Morris,US,United States,1
+1996,King,US,United States,Matriz,BR,Brazil,2
+1996,Los Angeles,US,United States,Oakland,US,United States,1
+1996,Los Angeles,US,United States,Santa Clara,US,United States,1
+1996,Monmouth,US,United States,Queens,US,United States,1
+1996,Monmouth,US,United States,Somerset,US,United States,1
+1996,Monmouth,US,United States,Union,US,United States,1
+1996,Montgomery,US,United States,Pinellas,US,United States,1
+1996,Mumbai,IN,India,Union,US,United States,2
+1996,Nkandla,ZA,South Africa,The Msunduzi,ZA,South Africa,1
+1996,Oakland,US,United States,Santa Clara,US,United States,1
+1996,Queens,US,United States,Somerset,US,United States,1
+1996,Queens,US,United States,Union,US,United States,1
+1996,Somerset,US,United States,Union,US,United States,1
+1996,Sundhoffen,FR,France,Tirthalli,IN,India,1
+1996,Tinsukia,IN,India,Union,US,United States,1

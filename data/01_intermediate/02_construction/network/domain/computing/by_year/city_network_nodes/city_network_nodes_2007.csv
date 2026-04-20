@@ -1,0 +1,773 @@
+year,city,country_code,country_name
+2007,Acerra,IT,Italy
+2007,Ada,US,United States
+2007,Adams,US,United States
+2007,Agartala,IN,India
+2007,Agra,IN,India
+2007,Ahmadabad,IN,India
+2007,Ahmadnagar,IN,India
+2007,Aidlingen,DE,Germany
+2007,Alachua,US,United States
+2007,Alameda,US,United States
+2007,Albany,US,United States
+2007,Aldeia de Carapicuiba,BR,Brazil
+2007,Aldenhoven,DE,Germany
+2007,Alipur,IN,India
+2007,Allahabad,IN,India
+2007,Allegheny,US,United States
+2007,Allmersbach im Tal,DE,Germany
+2007,Altlußheim,DE,Germany
+2007,Ambad,IN,India
+2007,Ambala,IN,India
+2007,Amersfoort,NL,Netherlands
+2007,Anantapur,IN,India
+2007,Anda,CN,China
+2007,Angelbachtal,DE,Germany
+2007,Ankara,TR,Turkey
+2007,Anne Arundel,US,United States
+2007,Anoka,US,United States
+2007,Anshun,CN,China
+2007,Antalya,TR,Turkey
+2007,Antibes,FR,France
+2007,Anyang,KR,South Korea
+2007,Anyang Shì,CN,China
+2007,Arapahoe,US,United States
+2007,Archuleta,US,United States
+2007,Arlington,US,United States
+2007,Atibaia,BR,Brazil
+2007,Aurangabad,IN,India
+2007,Aylesbury Vale,GB,United Kingdom
+2007,Aßlar,DE,Germany
+2007,Baar,CH,Switzerland
+2007,Bad Rappenau,DE,Germany
+2007,Bad Schönborn,DE,Germany
+2007,Bad Waldsee,DE,Germany
+2007,Baden,CH,Switzerland
+2007,Baltimore,US,United States
+2007,Bangalore,IN,India
+2007,Bangarapet,IN,India
+2007,Bankura,IN,India
+2007,Bantval,IN,India
+2007,Barao de Geraldo,BR,Brazil
+2007,Barasat,IN,India
+2007,Barcelona,ES,Spain
+2007,Barddhaman,IN,India
+2007,Bareilly,IN,India
+2007,Barnstable,US,United States
+2007,Barra da Tijuca,BR,Brazil
+2007,Barueri,BR,Brazil
+2007,Basel,CH,Switzerland
+2007,Bastrop,US,United States
+2007,Bath and North East Somerset,GB,United Kingdom
+2007,Beawar,IN,India
+2007,Beijing,CN,China
+2007,Bela,IN,India
+2007,Belgaum,IN,India
+2007,Belém,BR,Brazil
+2007,Bensheim,DE,Germany
+2007,Bergen,US,United States
+2007,Berglern,DE,Germany
+2007,Berks,US,United States
+2007,Berlin,DE,Germany
+2007,Bexar,US,United States
+2007,Bhopal,IN,India
+2007,Bhubaneshwar,IN,India
+2007,Bijapur,IN,India
+2007,Birkenau,DE,Germany
+2007,Bokaro Steel City,IN,India
+2007,Bombay,IN,India
+2007,Botafogo,BR,Brazil
+2007,Boulder,US,United States
+2007,Brampton,CA,Canada
+2007,Brazilia,BR,Brazil
+2007,Brazos,US,United States
+2007,Briec,FR,France
+2007,Bristol,GB,United Kingdom
+2007,Broome,US,United States
+2007,Broomfield,US,United States
+2007,Broward,US,United States
+2007,Brumadinho,BR,Brazil
+2007,Bucks,US,United States
+2007,Buffalo City,ZA,South Africa
+2007,Bulandshahr,IN,India
+2007,Bulkley-Nechako G,CA,Canada
+2007,Buncombe,US,United States
+2007,Burlington,US,United States
+2007,Butler,US,United States
+2007,Cache,US,United States
+2007,Cadolzburg,DE,Germany
+2007,Caille,FR,France
+2007,Camden,US,United States
+2007,Campbell,US,United States
+2007,Campinas,BR,Brazil
+2007,Caraguatatuba,BR,Brazil
+2007,Carqueiranne,FR,France
+2007,Carter,US,United States
+2007,Castello Di Cisterna,IT,Italy
+2007,Centro,BR,Brazil
+2007,Centro-Sul,BR,Brazil
+2007,Cesson-Sévigné,FR,France
+2007,Chakradharpur,IN,India
+2007,Champaign,US,United States
+2007,Champawat,IN,India
+2007,Chandigarh,IN,India
+2007,Chandragiri,IN,India
+2007,Changsha,CN,China
+2007,Changshu,CN,China
+2007,Charlottesville,US,United States
+2007,Charnwood,GB,United Kingdom
+2007,Chatrapur,IN,India
+2007,Chelan,US,United States
+2007,Chengalpattu,IN,India
+2007,Chengannur,IN,India
+2007,Chengdu,CN,China
+2007,Cherwell,GB,United Kingdom
+2007,Chesapeake,US,United States
+2007,Chiba,JP,Japan
+2007,Chittenden,US,United States
+2007,Chittoor,IN,India
+2007,Chizhou,CN,China
+2007,Choctaw,US,United States
+2007,Chongqing,CN,China
+2007,Chorasi,IN,India
+2007,Chotila,IN,India
+2007,City of Cape Town,ZA,South Africa
+2007,City of Johannesburg,ZA,South Africa
+2007,City of St. Petersburg,RU,Russia
+2007,City of Tshwane,ZA,South Africa
+2007,Clackamas,US,United States
+2007,Clark,US,United States
+2007,Clayton,US,United States
+2007,Clermont,US,United States
+2007,Clinton,US,United States
+2007,Cobb,US,United States
+2007,Cochin,IN,India
+2007,"Cochrane, Unorganized, North Part",CA,Canada
+2007,Coimbatore,IN,India
+2007,Collin,US,United States
+2007,Columbia,US,United States
+2007,Contra Costa,US,United States
+2007,Cook,US,United States
+2007,Copacabana,BR,Brazil
+2007,Corinto,BR,Brazil
+2007,Cork,IE,Ireland
+2007,Cumberland,US,United States
+2007,Cuyahoga,US,United States
+2007,Dadri,IN,India
+2007,Daejeon,KR,South Korea
+2007,Dakota,US,United States
+2007,Dalian,CN,China
+2007,Dallas,US,United States
+2007,Dane,US,United States
+2007,Davangere,IN,India
+2007,Davidson,US,United States
+2007,DeKalb,US,United States
+2007,Degana,IN,India
+2007,Dehra Dun,IN,India
+2007,Delft,NL,Netherlands
+2007,Delhi,IN,India
+2007,Denton,US,United States
+2007,Denver,US,United States
+2007,Deschutes,US,United States
+2007,Desio,IT,Italy
+2007,Deyang,CN,China
+2007,Dharmavaram,IN,India
+2007,Dieburg,DE,Germany
+2007,Dielheim,DE,Germany
+2007,Dindigul,IN,India
+2007,District of Columbia,US,United States
+2007,Distrito Federal,MX,Mexico
+2007,Dongguan,CN,China
+2007,Dorset,AU,Australia
+2007,Douglas,US,United States
+2007,Drakenstein,ZA,South Africa
+2007,Dublin,IE,Ireland
+2007,Dupage,US,United States
+2007,Durg,IN,India
+2007,Durgapur,IN,India
+2007,Durham,US,United States
+2007,Dutchess,US,United States
+2007,Egmore Nungabakkam,IN,India
+2007,Eindhoven,NL,Netherlands
+2007,Eisfeld,DE,Germany
+2007,Ekurhuleni,ZA,South Africa
+2007,El Dorado,US,United States
+2007,Emskirchen,DE,Germany
+2007,Enköping,SE,Sweden
+2007,Eppelheim,DE,Germany
+2007,Epping Forest,GB,United Kingdom
+2007,Erie,US,United States
+2007,Erlangen,DE,Germany
+2007,Ernakulam,IN,India
+2007,Erode,IN,India
+2007,Essex,US,United States
+2007,Etah,IN,India
+2007,Ethekwini,ZA,South Africa
+2007,Fairfax,US,United States
+2007,Fairfield,US,United States
+2007,Faridabad,IN,India
+2007,Fatehabad,IN,India
+2007,Fatehgarh,IN,India
+2007,Fauquier,US,United States
+2007,Fayette,US,United States
+2007,Feldkirchen-Westerham,DE,Germany
+2007,Fife,GB,United Kingdom
+2007,Flein,DE,Germany
+2007,Florianopolis,BR,Brazil
+2007,Fontainebleau,FR,France
+2007,Fort Bend,US,United States
+2007,Fort Tondiarpet,IN,India
+2007,Foshan,CN,China
+2007,Franklin,US,United States
+2007,Freguesia do Ó,BR,Brazil
+2007,Freiburg im Breisgau,DE,Germany
+2007,Friedberg,DE,Germany
+2007,Fulton,US,United States
+2007,Fuquan,CN,China
+2007,Fuzhou,CN,China
+2007,Gadag,IN,India
+2007,Gajapatinagaram,IN,India
+2007,Gaocheng,CN,China
+2007,Gatineau,CA,Canada
+2007,Gebze,TR,Turkey
+2007,Gent,BE,Belgium
+2007,Gerolsbach,DE,Germany
+2007,Ghatal,IN,India
+2007,Ghaziabad,IN,India
+2007,Ghazipur,IN,India
+2007,Gilching,DE,Germany
+2007,Glasgow,GB,United Kingdom
+2007,Gloucester,US,United States
+2007,Godda,IN,India
+2007,Goheung,KR,South Korea
+2007,Gorxheimertal,DE,Germany
+2007,Grafton,US,United States
+2007,Greenville,US,United States
+2007,Gräfenberg,DE,Germany
+2007,Grünwald,DE,Germany
+2007,Guadalajara,MX,Mexico
+2007,Guanajuato,MX,Mexico
+2007,Guangzhou,CN,China
+2007,Guilin,CN,China
+2007,Gulbarga,IN,India
+2007,Gumi,KR,South Korea
+2007,Guntur,IN,India
+2007,Gurgaon,IN,India
+2007,Guwahati,IN,India
+2007,Gwalior,IN,India
+2007,Gwangju,KR,South Korea
+2007,Gwinnett,US,United States
+2007,HaDarom,IL,Israel
+2007,HaMerkaz,IL,Israel
+2007,Haag a.d. Amper,DE,Germany
+2007,Hachiōji,JP,Japan
+2007,Haifa,IL,Israel
+2007,Hamburg,DE,Germany
+2007,Hamilton,US,United States
+2007,Hampshire,US,United States
+2007,Hangzhou,CN,China
+2007,Haora,IN,India
+2007,Haraiya,IN,India
+2007,Harbin,CN,China
+2007,Harderwijk,NL,Netherlands
+2007,Hardoi,IN,India
+2007,Harris,US,United States
+2007,Hartford,US,United States
+2007,Hays,US,United States
+2007,Hefei,CN,China
+2007,Heidelberg,DE,Germany
+2007,Helsingør,DK,Denmark
+2007,Helsinki,FI,Finland
+2007,Hengyang Shì,CN,China
+2007,Hennepin,US,United States
+2007,Hertsmere,GB,United Kingdom
+2007,Hibiscus Coast,ZA,South Africa
+2007,Hillerød,DK,Denmark
+2007,Hillsborough,US,United States
+2007,Hinds,US,United States
+2007,Hino,JP,Japan
+2007,Hockenheim,DE,Germany
+2007,Holzgerlingen,DE,Germany
+2007,Hoshangabad,IN,India
+2007,Houten,NL,Netherlands
+2007,Howard,US,United States
+2007,Hubli,IN,India
+2007,Hudson,US,United States
+2007,Huixquilucan,MX,Mexico
+2007,Huizhou,CN,China
+2007,Hwaseong,KR,South Korea
+2007,Hyderabad,IN,India
+2007,Ilhabela,BR,Brazil
+2007,Imphal,IN,India
+2007,Incheon,KR,South Korea
+2007,Indaiatuba,BR,Brazil
+2007,Indore,IN,India
+2007,Ingham,US,United States
+2007,Iperó,BR,Brazil
+2007,Iredell,US,United States
+2007,Isla Mujeres,MX,Mexico
+2007,Issy-les-Moulineaux,FR,France
+2007,Istanbul,TR,Turkey
+2007,Itajubá,BR,Brazil
+2007,Izmir,TR,Turkey
+2007,Jabaquara,BR,Brazil
+2007,Jaipur,IN,India
+2007,Jajapur,IN,India
+2007,Jalandhar,IN,India
+2007,Jalgaon,IN,India
+2007,Jalna,IN,India
+2007,Jamshedpur,IN,India
+2007,Jardim,BR,Brazil
+2007,Jardim Paulista,BR,Brazil
+2007,Jefferson,US,United States
+2007,Jeonju,KR,South Korea
+2007,Jerusalem,IL,Israel
+2007,Jharsuguda,IN,India
+2007,Jiangmen,CN,China
+2007,Jiangyan,CN,China
+2007,Jilin,CN,China
+2007,Jinan,CN,China
+2007,Jincheng,CN,China
+2007,Jindo,KR,South Korea
+2007,Jingjiang,CN,China
+2007,Jingmen,CN,China
+2007,Jinhua,CN,China
+2007,Joinville,BR,Brazil
+2007,Jundiaí,BR,Brazil
+2007,Järvenpää,FI,Finland
+2007,Kakinada,IN,India
+2007,Kalka,IN,India
+2007,Kalyan,IN,India
+2007,Kanasín,MX,Mexico
+2007,Kanazawa,JP,Japan
+2007,Kane,US,United States
+2007,Kangasala,FI,Finland
+2007,Karaikal,IN,India
+2007,Karimnagar,IN,India
+2007,Karkal,IN,India
+2007,Karlsdorf-Neuthard,DE,Germany
+2007,Karlsruhe,DE,Germany
+2007,Karnal,IN,India
+2007,Kashipur,IN,India
+2007,Kasugai,JP,Japan
+2007,Kawasaki,JP,Japan
+2007,Kenosha,US,United States
+2007,Kent,US,United States
+2007,Khatima,IN,India
+2007,King,US,United States
+2007,Kings,US,United States
+2007,Kingston,CA,Canada
+2007,Kokubunji,JP,Japan
+2007,Kolkata,IN,India
+2007,Kollegal,IN,India
+2007,Kornwestheim,DE,Germany
+2007,Kota,IN,India
+2007,Kottayam,IN,India
+2007,Kozhikode,IN,India
+2007,Krishnanagar,IN,India
+2007,Kullu,IN,India
+2007,Kundapura,IN,India
+2007,Kunshan,CN,China
+2007,Kurnool,IN,India
+2007,Kyoto,JP,Japan
+2007,Königs Wusterhausen,DE,Germany
+2007,København,DK,Denmark
+2007,Lafayette,US,United States
+2007,Lagoa,BR,Brazil
+2007,Laibin,CN,China
+2007,Laixi,CN,China
+2007,Lake,US,United States
+2007,Lane,US,United States
+2007,Lanzhou,CN,China
+2007,Larimer,US,United States
+2007,Lausanne,CH,Switzerland
+2007,Laval,CA,Canada
+2007,Lee,US,United States
+2007,Leeds,GB,United Kingdom
+2007,Lehigh,US,United States
+2007,Leimen,DE,Germany
+2007,Leuven,BE,Belgium
+2007,Lexington,US,United States
+2007,Lianyungang,CN,China
+2007,Liaocheng,CN,China
+2007,Licking,US,United States
+2007,Limeira,BR,Brazil
+2007,Linkenheim-Hochstetten,DE,Germany
+2007,Linz,AT,Austria
+2007,Livingston,US,United States
+2007,London,GB,United Kingdom
+2007,Longkou,CN,China
+2007,Lorsch,DE,Germany
+2007,Los Angeles,US,United States
+2007,Loudoun,US,United States
+2007,Louisa,US,United States
+2007,Lucknow,IN,India
+2007,Ludhiana,IN,India
+2007,Lufeng,CN,China
+2007,Luzhou,CN,China
+2007,Macomb,US,United States
+2007,Madesimo,IT,Italy
+2007,Madgaon,IN,India
+2007,Madrid,ES,Spain
+2007,Madurai,IN,India
+2007,Makana,ZA,South Africa
+2007,Malappuram,IN,India
+2007,Mandaqui,BR,Brazil
+2007,Mangalore,IN,India
+2007,Manisa Merkezi Merkezi,TR,Turkey
+2007,Mannheim,DE,Germany
+2007,Mapuca,IN,India
+2007,Maricopa,US,United States
+2007,Marion,US,United States
+2007,Markham,CA,Canada
+2007,Marseille,FR,France
+2007,Marsilac,BR,Brazil
+2007,Martigny-Combe,CH,Switzerland
+2007,Matriz,BR,Brazil
+2007,Maxdorf,DE,Germany
+2007,McHenry,US,United States
+2007,Mecklenburg,US,United States
+2007,Medchal,IN,India
+2007,Medinipur,IN,India
+2007,Meerut,IN,India
+2007,Meinier,CH,Switzerland
+2007,Melbourne,AU,Australia
+2007,Mercer,US,United States
+2007,Merrimack,US,United States
+2007,Mettuppalaiyam,IN,India
+2007,Meudon,FR,France
+2007,Miami-Dade,US,United States
+2007,Mianyang,CN,China
+2007,Middlesex,US,United States
+2007,Milton Keynes,GB,United Kingdom
+2007,Minden,DE,Germany
+2007,Mississauga,CA,Canada
+2007,Monmouth,US,United States
+2007,Monroe,US,United States
+2007,Monterey,US,United States
+2007,Monterrey,MX,Mexico
+2007,Montgomery,US,United States
+2007,Monza,IT,Italy
+2007,Moradabad,IN,India
+2007,Morena,IN,India
+2007,Morris,US,United States
+2007,Moscow City,RU,Russia
+2007,Mouans-Sartoux,FR,France
+2007,Multnomah,US,United States
+2007,Mumbai,IN,India
+2007,Mundargi,IN,India
+2007,Muzaffarnagar,IN,India
+2007,Muzaffarpur,IN,India
+2007,Mylapore Tiruvallikk,IN,India
+2007,Mysore,IN,India
+2007,Mühlhausen/Thüringen,DE,Germany
+2007,München,DE,Germany
+2007,Nagaon,IN,India
+2007,Nagpur,IN,India
+2007,Nanjing,CN,China
+2007,Nanning,CN,China
+2007,Nantong,CN,China
+2007,Napa,US,United States
+2007,Nashik,IN,India
+2007,Nassau,US,United States
+2007,Natrona,US,United States
+2007,Naucalpan de Juárez,MX,Mexico
+2007,Neckargemünd,DE,Germany
+2007,Nellore,IN,India
+2007,New Castle,US,United States
+2007,New Haven,US,United States
+2007,New London,US,United States
+2007,New York,US,United States
+2007,Nice,FR,France
+2007,Ninghe,CN,China
+2007,Niterói,BR,Brazil
+2007,Nkonkobe,ZA,South Africa
+2007,Nonsan,KR,South Korea
+2007,Norfolk,US,United States
+2007,North Lanarkshire,GB,United Kingdom
+2007,Northumberland,US,United States
+2007,Nurmijärvi,FI,Finland
+2007,Nuzvid,IN,India
+2007,Nußloch,DE,Germany
+2007,Nye,US,United States
+2007,Nürnberg,DE,Germany
+2007,Oakland,US,United States
+2007,Obermichelbach,DE,Germany
+2007,Oberursel (Taunus),DE,Germany
+2007,Ocean,US,United States
+2007,Oeste,BR,Brazil
+2007,Okfuskee,US,United States
+2007,Olmsted,US,United States
+2007,Onondaga,US,United States
+2007,Ontario,US,United States
+2007,Orange,US,United States
+2007,Osaka,JP,Japan
+2007,Oslo,NO,Norway
+2007,Ottappalam,IN,India
+2007,Ottawa,CA,Canada
+2007,Ottawa,US,United States
+2007,Otterberg,DE,Germany
+2007,Oulu,FI,Finland
+2007,Oxford,GB,United Kingdom
+2007,Palayankottai,IN,India
+2007,Palghat,IN,India
+2007,Palm Beach,US,United States
+2007,Panaji,IN,India
+2007,Panshi,CN,China
+2007,Pardi,IN,India
+2007,Paris,FR,France
+2007,Pasco,US,United States
+2007,Passaic,US,United States
+2007,Patiala,IN,India
+2007,Patna,IN,India
+2007,Paud,IN,India
+2007,Pedreira,BR,Brazil
+2007,Perambur Purasavakam,IN,India
+2007,Phagwara,IN,India
+2007,Philadelphia,US,United States
+2007,Piikkiö,FI,Finland
+2007,Pima,US,United States
+2007,Pinellas,US,United States
+2007,Piracicaba,BR,Brazil
+2007,Placer,US,United States
+2007,Plymouth,US,United States
+2007,Ponda,IN,India
+2007,Porto Alegre,BR,Brazil
+2007,Prague,CZ,Czech Republic
+2007,Prince George's,US,United States
+2007,Proddatur,IN,India
+2007,Puducherry,IN,India
+2007,Pune,IN,India
+2007,Puteaux,FR,France
+2007,Putnam,US,United States
+2007,Qingdao,CN,China
+2007,Qingjiang,CN,China
+2007,Qiqihar,CN,China
+2007,Quanzhou,CN,China
+2007,Querétaro,MX,Mexico
+2007,Quilon,IN,India
+2007,Quzhou,CN,China
+2007,Ra 01,BR,Brazil
+2007,Rae Bareli,IN,India
+2007,Rajkot,IN,India
+2007,Ramanagaram,IN,India
+2007,Ramsey,US,United States
+2007,Ranchi,IN,India
+2007,Ranikhet,IN,India
+2007,Ratnagiri,IN,India
+2007,Rauenberg,DE,Germany
+2007,Reading,GB,United Kingdom
+2007,Reigate and Banstead,GB,United Kingdom
+2007,Reilingen,DE,Germany
+2007,Remseck am Neckar,DE,Germany
+2007,Richmond,US,United States
+2007,Riverside,US,United States
+2007,Roanoke City,US,United States
+2007,Rocinha,BR,Brazil
+2007,Rockingham,US,United States
+2007,Rockland,US,United States
+2007,Rockwall,US,United States
+2007,Rogers,US,United States
+2007,Roscommon,IE,Ireland
+2007,Röhrmoos,DE,Germany
+2007,Sacramenta,BR,Brazil
+2007,Sacramento,US,United States
+2007,Sadabad,IN,India
+2007,Saharanpur,IN,India
+2007,Saidapet,IN,India
+2007,Saint Joseph,US,United States
+2007,Saint Louis,US,United States
+2007,Salem,IN,India
+2007,Salt Lake,US,United States
+2007,Salzkotten,DE,Germany
+2007,San Andrés Cholula,MX,Mexico
+2007,San Bernardino,US,United States
+2007,San Diego,US,United States
+2007,San Francisco,US,United States
+2007,San Joaquin,US,United States
+2007,San Luis Potosí,MX,Mexico
+2007,San Mateo,US,United States
+2007,San Pedro Garza García,MX,Mexico
+2007,Santa Clara,US,United States
+2007,Santa Cruz,US,United States
+2007,Santana,BR,Brazil
+2007,Santiago,CL,Chile
+2007,Santo André,BR,Brazil
+2007,Saratoga,US,United States
+2007,Satyavedu,IN,India
+2007,Schenectady,US,United States
+2007,Schriesheim,DE,Germany
+2007,Schwabmünchen,DE,Germany
+2007,Schwetzingen,DE,Germany
+2007,Se,BR,Brazil
+2007,Seligenstadt,DE,Germany
+2007,Semily,CZ,Czech Republic
+2007,Seminole,US,United States
+2007,Seongju,KR,South Korea
+2007,Seongnam,KR,South Korea
+2007,Seoul,KR,South Korea
+2007,Shanghai,CN,China
+2007,Shangluo,CN,China
+2007,Shanwei,CN,China
+2007,Shenyang,CN,China
+2007,Shenyang Shì,CN,China
+2007,Shenzhen,CN,China
+2007,Shijiazhuang,CN,China
+2007,Shivpuri,IN,India
+2007,Shizuishan Shì,CN,China
+2007,Siddipet,IN,India
+2007,Sihui,CN,China
+2007,Sikandarabad,IN,India
+2007,Sinsheim,DE,Germany
+2007,Snohomish,US,United States
+2007,Solano,US,United States
+2007,Solapur,IN,India
+2007,Sollentuna,SE,Sweden
+2007,Somerset,US,United States
+2007,South Cambridgeshire,GB,United Kingdom
+2007,Speyer,DE,Germany
+2007,Srikakulam,IN,India
+2007,St. Catharines,CA,Canada
+2007,St. Wendel,DE,Germany
+2007,Stadtbergen,DE,Germany
+2007,Steinen,DE,Germany
+2007,Stellenbosch,ZA,South Africa
+2007,Stockholm,SE,Sweden
+2007,Stolichna,BG,Bulgaria
+2007,Stutensee,DE,Germany
+2007,Stuttgart,DE,Germany
+2007,Suffolk,US,United States
+2007,Suluru,IN,India
+2007,Suriapet,IN,India
+2007,Sussex,US,United States
+2007,Suwon,KR,South Korea
+2007,Suzhou,CN,China
+2007,São Domingos,BR,Brazil
+2007,São Joaquim da Barra,BR,Brazil
+2007,São José dos Campos,BR,Brazil
+2007,São Lucas,BR,Brazil
+2007,Tai An,CN,China
+2007,Tai'an,CN,China
+2007,Taixing,CN,China
+2007,Taiyuan,CN,China
+2007,Takkalai,IN,India
+2007,Talcher,IN,India
+2007,Tampere,FI,Finland
+2007,Tarragona,ES,Spain
+2007,Tarrant,US,United States
+2007,Tel Aviv,IL,Israel
+2007,Tenali,IN,India
+2007,Tendring,GB,United Kingdom
+2007,Tepotzotlán,MX,Mexico
+2007,Thane,IN,India
+2007,Thurston,US,United States
+2007,Tianjin,CN,China
+2007,Tiefenbach,DE,Germany
+2007,Tijuana,MX,Mexico
+2007,Tippecanoe,US,United States
+2007,Tiruchchirappalli,IN,India
+2007,Tiruvalla,IN,India
+2007,Tokyo,JP,Japan
+2007,Tolland,US,United States
+2007,Toluca,MX,Mexico
+2007,Tompkins,US,United States
+2007,Tonbridge and Malling,GB,United Kingdom
+2007,Tongchuan,CN,China
+2007,Tongliang,CN,China
+2007,Tongyeong,KR,South Korea
+2007,Torino,IT,Italy
+2007,Toronto,CA,Canada
+2007,Tourrettes-sur-Loup,FR,France
+2007,Travis,US,United States
+2007,Trichur,IN,India
+2007,Trivandrum,IN,India
+2007,Trumbull,US,United States
+2007,Turaiyur,IN,India
+2007,Tuxtla Gutiérrez,MX,Mexico
+2007,Udumbanchola,IN,India
+2007,Udupi,IN,India
+2007,Ujjain,IN,India
+2007,Ulsan,CN,China
+2007,Ulsan,KR,South Korea
+2007,Umeå,SE,Sweden
+2007,Unidade Territorial V,BR,Brazil
+2007,Union,US,United States
+2007,Unnao,IN,India
+2007,Upplands-Bro,SE,Sweden
+2007,Uster,CH,Switzerland
+2007,Utah,US,United States
+2007,Vadodara,IN,India
+2007,Valbonne,FR,France
+2007,Valenton,FR,France
+2007,Valinhos,BR,Brazil
+2007,Vancouver,CA,Canada
+2007,Varanasi,IN,India
+2007,Vaughan,CA,Canada
+2007,Vellore,IN,India
+2007,Vermilion,US,United States
+2007,Vijayawada,IN,India
+2007,Villa de Alvarez,MX,Mexico
+2007,Villach,AT,Austria
+2007,Villefranche-sur-Mer,FR,France
+2007,Villeneuve-Loubet,FR,France
+2007,Vinukonda,IN,India
+2007,Vishakhapatnam,IN,India
+2007,Volusia,US,United States
+2007,Waghäusel,DE,Germany
+2007,Wake,US,United States
+2007,Walldorf,DE,Germany
+2007,Warren,US,United States
+2007,Washington,US,United States
+2007,Washtenaw,US,United States
+2007,Waukesha,US,United States
+2007,Wayne,US,United States
+2007,Weihai,CN,China
+2007,Weingarten (Baden),DE,Germany
+2007,Weinheim,DE,Germany
+2007,Wenzhou,CN,China
+2007,West Berkshire,GB,United Kingdom
+2007,Westchester,US,United States
+2007,Whatcom,US,United States
+2007,Wien,AT,Austria
+2007,Wiesloch,DE,Germany
+2007,Wilkes,US,United States
+2007,Will,US,United States
+2007,Williamson,US,United States
+2007,Winnenden,DE,Germany
+2007,Worcester,US,United States
+2007,Wołów,PL,Poland
+2007,Wright,US,United States
+2007,Wuhan,CN,China
+2007,Wujiang,CN,China
+2007,Wuzhou,CN,China
+2007,Wädenswil,CH,Switzerland
+2007,Xi'an,CN,China
+2007,Xiamen,CN,China
+2007,Xianyang,CN,China
+2007,Xinghua,CN,China
+2007,Xingtai,CN,China
+2007,Xinhuang Dong Dongzu,CN,China
+2007,Ya'an,CN,China
+2007,Yancheng,CN,China
+2007,Yangzhong,CN,China
+2007,Yangzhou,CN,China
+2007,Yanji,CN,China
+2007,Yecheng,CN,China
+2007,Yeoju,KR,South Korea
+2007,Yichang,CN,China
+2007,Yokohama,JP,Japan
+2007,Yongin,KR,South Korea
+2007,York,US,United States
+2007,Yunfu,CN,China
+2007,Yuyao,CN,China
+2007,Yüreğir,TR,Turkey
+2007,Zapopan,MX,Mexico
+2007,Zengcheng,CN,China
+2007,Zhangjiakou,CN,China
+2007,Zhongshan,CN,China
+2007,Zhucheng,CN,China
+2007,Zhuhai,CN,China
+2007,Zona 5,BR,Brazil
+2007,Zurichsee,CH,Switzerland
+2007,Zweibrücken,DE,Germany
+2007,Zürich,CH,Switzerland

@@ -1,0 +1,170 @@
+year,city_1,country_1,city_2,country_2,weight
+1986,Aachen,Germany,Brecht,Germany,1
+1986,Aachen,Germany,Dortmund,Germany,1
+1986,Aachen,Germany,Jülich,Germany,1
+1986,Aachen,Germany,Lagoa,Brazil,1
+1986,Apodaca,Mexico,Monterrey,Mexico,2
+1986,Apodaca,Mexico,San Pedro Garza García,Mexico,1
+1986,Auzeville-Tolosane,France,Jaboatão dos Guararapes,Brazil,1
+1986,Auzeville-Tolosane,France,Toulouse,France,1
+1986,Bad Soden am Taunus,Germany,City of Cape Town,South Africa,1
+1986,Bad Soden am Taunus,Germany,Erkrath,Germany,3
+1986,Baltimore,United States,Chengdu,China,1
+1986,Baltimore,United States,Lafayette,United States,1
+1986,Baltimore,United States,Norfolk,United States,1
+1986,Baltimore,United States,Onondaga,United States,1
+1986,Baltimore,United States,Suffolk,United States,1
+1986,Banera,India,San Mateo,United States,1
+1986,Banera,India,Santa Clara,United States,1
+1986,Bangalore,India,Montgomery,United States,4
+1986,Beijing,China,Essex,United States,2
+1986,Beijing,China,Placer,United States,1
+1986,Beijing,China,Qinhuangdao,China,4
+1986,Beijing,China,Ramsey,United States,3
+1986,Berlin,Germany,City of Tshwane,South Africa,6
+1986,Bharuch,India,Valsad,India,3
+1986,Bhopal,India,Orange,United States,2
+1986,Bombay,India,Idstein,Germany,2
+1986,Bombay,India,Marburg,Germany,2
+1986,Bombay,India,Mumbai,India,40
+1986,Botafogo,Brazil,Gagny,France,1
+1986,Botafogo,Brazil,Krefeld,Germany,1
+1986,Botafogo,Brazil,Odenthal,Germany,1
+1986,Botafogo,Brazil,Paris,France,1
+1986,Brantford,Canada,Nkonkobe,South Africa,1
+1986,Brecht,Germany,Dortmund,Germany,1
+1986,Brecht,Germany,Jülich,Germany,1
+1986,Brecht,Germany,Lagoa,Brazil,1
+1986,Breuillet,France,Naucalpan de Juárez,Mexico,1
+1986,Brussel,Belgium,Gent,Belgium,8
+1986,Brussel,Belgium,León,Mexico,4
+1986,Brussel,Belgium,Zemst,Belgium,4
+1986,Campinas,Brazil,Centro,Brazil,2
+1986,Campinas,Brazil,Chittenden,United States,1
+1986,Campinas,Brazil,Lyon,France,1
+1986,Campinas,Brazil,Matriz,Brazil,3
+1986,Campinas,Brazil,Mornant,France,1
+1986,Campinas,Brazil,Stuttgart,Germany,2
+1986,Campinas,Brazil,São José dos Campos,Brazil,1
+1986,Campinas,Brazil,São Mateus do Sul,Brazil,5
+1986,Campinas,Brazil,Villeurbanne,France,1
+1986,Centro,Brazil,Copacabana,Brazil,2
+1986,Centro,Brazil,Joinville,Brazil,8
+1986,Centro,Brazil,Matriz,Brazil,7
+1986,Centro,Brazil,Paraíso,Brazil,2
+1986,Centro,Brazil,Paris,France,2
+1986,Centro,Brazil,Saulx-les-Chartreux,France,2
+1986,Centro,Brazil,São José dos Campos,Brazil,2
+1986,Centro,Brazil,São Mateus do Sul,Brazil,10
+1986,Chandigarh,India,Middlesex,United States,1
+1986,Chandigarh,India,Morris,United States,1
+1986,Charnwood,United Kingdom,Rustenburg,South Africa,1
+1986,Chengdu,China,Lafayette,United States,1
+1986,Chengdu,China,Norfolk,United States,1
+1986,Chengdu,China,Onondaga,United States,1
+1986,Chengdu,China,Stanislaus,United States,1
+1986,Chengdu,China,Suffolk,United States,1
+1986,City of Cape Town,South Africa,City of Johannesburg,South Africa,2
+1986,City of Cape Town,South Africa,Erkrath,Germany,3
+1986,City of Cape Town,South Africa,Parker,United States,2
+1986,City of Cape Town,South Africa,Sainte-Anne-des-Lacs,Canada,1
+1986,City of Johannesburg,South Africa,City of Tshwane,South Africa,3
+1986,City of Johannesburg,South Africa,George,South Africa,1
+1986,City of Johannesburg,South Africa,Nxuba,South Africa,1
+1986,City of Johannesburg,South Africa,Rustenburg,South Africa,1
+1986,City of Tshwane,South Africa,Ethekwini,South Africa,1
+1986,City of Tshwane,South Africa,The Msunduzi,South Africa,1
+1986,Clausthal-Zellerfeld,Germany,Tome,Chile,1
+1986,Comondú,Mexico,Winnebago,United States,1
+1986,Copacabana,Brazil,Joinville,Brazil,13
+1986,Copacabana,Brazil,Paraíso,Brazil,2
+1986,Copacabana,Brazil,Tijuca,Brazil,1
+1986,Copacabana,Brazil,Vila Mariana,Brazil,1
+1986,Corinto,Brazil,Santa Rita do Sapucaí,Brazil,1
+1986,Cuernavaca,Mexico,New York,United States,1
+1986,Cuernavaca,Mexico,San Diego,United States,2
+1986,Culiacán,Mexico,Louannec,France,1
+1986,Culiacán,Mexico,Plestin-les-Grèves,France,1
+1986,Davidson,United States,Davison,United States,1
+1986,Davidson,United States,Montgomery,United States,1
+1986,Davidson,United States,Varanasi,India,1
+1986,Davison,United States,Montgomery,United States,1
+1986,Davison,United States,Varanasi,India,1
+1986,Distrito Federal,Mexico,Morelia,Mexico,3
+1986,Distrito Federal,Mexico,Santa Clara,United States,5
+1986,Dortmund,Germany,Jülich,Germany,1
+1986,Dortmund,Germany,Lagoa,Brazil,1
+1986,Ekurhuleni,South Africa,Ephraim Mogale,South Africa,1
+1986,El Paso,United States,Middlesex,United States,1
+1986,El Paso,United States,Rosales,Mexico,1
+1986,Essex,United States,Ramsey,United States,1
+1986,Ethekwini,South Africa,The Msunduzi,South Africa,1
+1986,Fairfield,United States,Mossel Bay,South Africa,1
+1986,Fairfield,United States,Nama Khoi,South Africa,1
+1986,Gagny,France,Paris,France,1
+1986,Gent,Belgium,León,Mexico,4
+1986,Gent,Belgium,Zemst,Belgium,4
+1986,Guadalupe,Mexico,San Pedro Garza García,Mexico,2
+1986,Haifa,Israel,Hennepin,United States,2
+1986,Haifa,Israel,Mumbai,India,1
+1986,Halifax,Canada,Xinmin,China,2
+1986,Hangzhou,China,Zengcheng,China,2
+1986,Hennepin,United States,Mumbai,India,2
+1986,Hinds,United States,Nkonkobe,South Africa,1
+1986,Hinds,United States,Wayne,United States,1
+1986,Hofheim am Taunus,Germany,Königstein,Germany,2
+1986,Hofheim am Taunus,Germany,Suzano,Brazil,2
+1986,Idstein,Germany,Mumbai,India,6
+1986,Ingham,United States,Nkonkobe,South Africa,1
+1986,Ingham,United States,Oakland,United States,1
+1986,Jaboatão dos Guararapes,Brazil,Toulouse,France,1
+1986,Jefferson,United States,Nkonkobe,South Africa,2
+1986,Jefferson,United States,Wayne,United States,2
+1986,Joinville,Brazil,Paraíso,Brazil,8
+1986,Joinville,Brazil,Tijuca,Brazil,5
+1986,Joinville,Brazil,Vila Mariana,Brazil,5
+1986,Jülich,Germany,Lagoa,Brazil,1
+1986,Karlskoga,Sweden,Shanghai,China,1
+1986,Krefeld,Germany,Odenthal,Germany,1
+1986,Königstein,Germany,Suzano,Brazil,1
+1986,Lafayette,United States,Norfolk,United States,1
+1986,Lafayette,United States,Onondaga,United States,1
+1986,Lafayette,United States,Suffolk,United States,1
+1986,León,Mexico,Zemst,Belgium,2
+1986,Louannec,France,Plestin-les-Grèves,France,1
+1986,Lyon,France,Mornant,France,1
+1986,Lyon,France,Stuttgart,Germany,2
+1986,Lyon,France,Villeurbanne,France,1
+1986,Marburg,Germany,Mumbai,India,8
+1986,Matriz,Brazil,São José dos Campos,Brazil,3
+1986,Matriz,Brazil,São Mateus do Sul,Brazil,15
+1986,Middlesex,United States,Morris,United States,1
+1986,Middlesex,United States,Rosales,Mexico,1
+1986,Monterrey,Mexico,San Pedro Garza García,Mexico,3
+1986,Montgomery,United States,Varanasi,India,1
+1986,Mornant,France,Stuttgart,Germany,2
+1986,Mornant,France,Villeurbanne,France,1
+1986,Morris,United States,Shanghai,China,1
+1986,Mossel Bay,South Africa,Nama Khoi,South Africa,1
+1986,Mumbai,India,Poquoson,United States,2
+1986,New York,United States,San Diego,United States,2
+1986,New York,United States,Santiago,Chile,1
+1986,Nkonkobe,South Africa,Oakland,United States,6
+1986,Nkonkobe,South Africa,Plymouth,United States,1
+1986,Nkonkobe,South Africa,Saint Louis,United States,2
+1986,Nkonkobe,South Africa,Tecumseh,Canada,2
+1986,Nkonkobe,South Africa,Wayne,United States,2
+1986,Norfolk,United States,Onondaga,United States,1
+1986,Norfolk,United States,Suffolk,United States,1
+1986,Oakland,United States,Saint Louis,United States,2
+1986,Onondaga,United States,Suffolk,United States,1
+1986,Paris,France,Saulx-les-Chartreux,France,1
+1986,Pirque,Chile,Santiago,Chile,1
+1986,Pirque,Chile,Vina del Mar,Chile,1
+1986,Placer,United States,Ramsey,United States,1
+1986,Plymouth,United States,Saint Louis,United States,1
+1986,San Mateo,United States,Santa Clara,United States,1
+1986,Santiago,Chile,Vina del Mar,Chile,1
+1986,Stuttgart,Germany,Villeurbanne,France,2
+1986,São José dos Campos,Brazil,São Mateus do Sul,Brazil,5
+1986,Tijuca,Brazil,Vila Mariana,Brazil,1

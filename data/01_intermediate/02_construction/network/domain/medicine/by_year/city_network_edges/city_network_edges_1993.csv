@@ -1,0 +1,140 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1993,Alameda,US,United States,Bronx,US,United States,2
+1993,Alameda,US,United States,Cuttack,IN,India,1
+1993,Alameda,US,United States,New York,US,United States,1
+1993,Alameda,US,United States,Queens,US,United States,1
+1993,Alexandria,US,United States,Fort Tondiarpet,IN,India,1
+1993,Alexandria,US,United States,Montgomery,US,United States,5
+1993,Arapahoe,US,United States,Lianyuan,CN,China,2
+1993,Arapahoe,US,United States,Orange,US,United States,2
+1993,Bangalore,IN,India,Montgomery,US,United States,2
+1993,Beijing,CN,China,Bulkley-Nechako G,CA,Canada,1
+1993,Beijing,CN,China,Fairfield,US,United States,2
+1993,Beijing,CN,China,Fayette,US,United States,1
+1993,Beijing,CN,China,Lindlar,DE,Germany,4
+1993,Beijing,CN,China,Lohmar,DE,Germany,5
+1993,Beijing,CN,China,Overath,DE,Germany,4
+1993,Beijing,CN,China,Oyabe,JP,Japan,3
+1993,Beijing,CN,China,Wermelskirchen,DE,Germany,1
+1993,Beijing,CN,China,Wuppertal,DE,Germany,8
+1993,Berlin,DE,Germany,Cuernavaca,MX,Mexico,27
+1993,Bombay,IN,India,Eschborn,DE,Germany,1
+1993,Bombay,IN,India,Hofheim am Taunus,DE,Germany,2
+1993,Bombay,IN,India,Kullu,IN,India,1
+1993,Bombay,IN,India,Mumbai,IN,India,3
+1993,Bronx,US,United States,Cuttack,IN,India,2
+1993,Bronx,US,United States,New York,US,United States,2
+1993,Bronx,US,United States,Queens,US,United States,2
+1993,Brotas,BR,Brazil,Charenton-le-Pont,FR,France,1
+1993,Brotas,BR,Brazil,La Trinité,FR,France,1
+1993,Brotas,BR,Brazil,Nice,FR,France,1
+1993,Brussel,BE,Belgium,Chilpancingo de los Bravo,MX,Mexico,2
+1993,Brussel,BE,Belgium,Destelbergen,BE,Belgium,2
+1993,Brussel,BE,Belgium,Gent,BE,Belgium,4
+1993,Brussel,BE,Belgium,Zemst,BE,Belgium,2
+1993,Bulkley-Nechako G,CA,Canada,Fayette,US,United States,1
+1993,Campinas,BR,Brazil,Livorno,IT,Italy,2
+1993,Campinas,BR,Brazil,Se,BR,Brazil,2
+1993,Campinas,BR,Brazil,Vila Mariana,BR,Brazil,2
+1993,Campinas,BR,Brazil,Águas de São Pedro,BR,Brazil,2
+1993,Charenton-le-Pont,FR,France,La Trinité,FR,France,1
+1993,Charenton-le-Pont,FR,France,Nice,FR,France,1
+1993,Chilpancingo de los Bravo,MX,Mexico,Destelbergen,BE,Belgium,1
+1993,Chilpancingo de los Bravo,MX,Mexico,Gent,BE,Belgium,2
+1993,Chilpancingo de los Bravo,MX,Mexico,Zemst,BE,Belgium,1
+1993,City of Cape Town,ZA,South Africa,City of Tshwane,ZA,South Africa,1
+1993,City of Cape Town,ZA,South Africa,Prince George's,US,United States,2
+1993,Cuttack,IN,India,New York,US,United States,1
+1993,Cuttack,IN,India,Queens,US,United States,1
+1993,Davidson,US,United States,Mumbai,IN,India,2
+1993,Delhi,IN,India,London,GB,United Kingdom,4
+1993,Delhi,IN,India,Los Angeles,US,United States,2
+1993,Delhi,IN,India,Montgomery,US,United States,8
+1993,Destelbergen,BE,Belgium,Gent,BE,Belgium,2
+1993,Destelbergen,BE,Belgium,Zemst,BE,Belgium,1
+1993,Distrito Federal,MX,Mexico,Shelby,US,United States,1
+1993,Distrito Federal,MX,Mexico,Van Buren,US,United States,1
+1993,Eppstein,DE,Germany,Idstein,DE,Germany,1
+1993,Eppstein,DE,Germany,Königstein im Taunus,DE,Germany,1
+1993,Eppstein,DE,Germany,Mumbai,IN,India,1
+1993,Eschborn,DE,Germany,Hofheim am Taunus,DE,Germany,2
+1993,Eschborn,DE,Germany,Kullu,IN,India,1
+1993,Eschborn,DE,Germany,Mumbai,IN,India,3
+1993,Essex,US,United States,Plymouth,US,United States,1
+1993,Essex,US,United States,San Mateo,US,United States,2
+1993,Essex,US,United States,Santiago,CL,Chile,1
+1993,Essex,US,United States,Shanghai,CN,China,2
+1993,Eumseong,KR,South Korea,Suwon,KR,South Korea,1
+1993,Eumseong,KR,South Korea,Ulsan,CN,China,1
+1993,Fairfield,US,United States,Lindlar,DE,Germany,2
+1993,Fairfield,US,United States,Lohmar,DE,Germany,3
+1993,Fairfield,US,United States,Overath,DE,Germany,2
+1993,Fairfield,US,United States,Oyabe,JP,Japan,2
+1993,Fairfield,US,United States,Wermelskirchen,DE,Germany,1
+1993,Fairfield,US,United States,Wuppertal,DE,Germany,4
+1993,Fort Tondiarpet,IN,India,Montgomery,US,United States,5
+1993,Gent,BE,Belgium,Zemst,BE,Belgium,2
+1993,Guilford,US,United States,Houghton,US,United States,2
+1993,Guilford,US,United States,Maribyrnong,AU,Australia,2
+1993,Guilford,US,United States,Marquette,US,United States,2
+1993,Guilford,US,United States,Nkonkobe,ZA,South Africa,4
+1993,Göteborg,SE,Sweden,Hingoli,IN,India,8
+1993,Göteborg,SE,Sweden,Mölndal,SE,Sweden,8
+1993,Göteborg,SE,Sweden,Partille,SE,Sweden,8
+1993,Hingoli,IN,India,Lomma,SE,Sweden,1
+1993,Hingoli,IN,India,Lund,SE,Sweden,1
+1993,Hingoli,IN,India,Mölndal,SE,Sweden,2
+1993,Hingoli,IN,India,Partille,SE,Sweden,2
+1993,Hofheim am Taunus,DE,Germany,Kullu,IN,India,2
+1993,Hofheim am Taunus,DE,Germany,Mumbai,IN,India,6
+1993,Houghton,US,United States,Maribyrnong,AU,Australia,1
+1993,Houghton,US,United States,Marquette,US,United States,1
+1993,Houghton,US,United States,Nkonkobe,ZA,South Africa,2
+1993,Idstein,DE,Germany,Königstein im Taunus,DE,Germany,1
+1993,Idstein,DE,Germany,Mumbai,IN,India,1
+1993,Istanbul,TR,Turkey,Norfolk,US,United States,1
+1993,Istanbul,TR,Turkey,Suffolk,US,United States,1
+1993,Jacareí,BR,Brazil,Park,US,United States,1
+1993,Jacareí,BR,Brazil,São José dos Campos,BR,Brazil,1
+1993,Kullu,IN,India,Mumbai,IN,India,3
+1993,Königstein im Taunus,DE,Germany,Mumbai,IN,India,1
+1993,La Trinité,FR,France,Nice,FR,France,1
+1993,Lagoa,BR,Brazil,Rpa 3,BR,Brazil,1
+1993,Lianyuan,CN,China,Orange,US,United States,1
+1993,Lindlar,DE,Germany,Lohmar,DE,Germany,5
+1993,Lindlar,DE,Germany,Overath,DE,Germany,4
+1993,Lindlar,DE,Germany,Oyabe,JP,Japan,3
+1993,Lindlar,DE,Germany,Wermelskirchen,DE,Germany,1
+1993,Lindlar,DE,Germany,Wuppertal,DE,Germany,8
+1993,Livorno,IT,Italy,Vila Mariana,BR,Brazil,1
+1993,Livorno,IT,Italy,Águas de São Pedro,BR,Brazil,1
+1993,Lohmar,DE,Germany,Overath,DE,Germany,5
+1993,Lohmar,DE,Germany,Oyabe,JP,Japan,4
+1993,Lohmar,DE,Germany,Wermelskirchen,DE,Germany,1
+1993,Lohmar,DE,Germany,Wuppertal,DE,Germany,10
+1993,Lomma,SE,Sweden,Lund,SE,Sweden,1
+1993,London,GB,United Kingdom,Montgomery,US,United States,4
+1993,Maribyrnong,AU,Australia,Marquette,US,United States,1
+1993,Maribyrnong,AU,Australia,Nkonkobe,ZA,South Africa,2
+1993,Marquette,US,United States,Nkonkobe,ZA,South Africa,2
+1993,Mölndal,SE,Sweden,Partille,SE,Sweden,2
+1993,New York,US,United States,Queens,US,United States,1
+1993,Norfolk,US,United States,Suffolk,US,United States,1
+1993,Overath,DE,Germany,Oyabe,JP,Japan,3
+1993,Overath,DE,Germany,Wermelskirchen,DE,Germany,1
+1993,Overath,DE,Germany,Wuppertal,DE,Germany,8
+1993,Oyabe,JP,Japan,Wermelskirchen,DE,Germany,1
+1993,Oyabe,JP,Japan,Wuppertal,DE,Germany,4
+1993,Park,US,United States,São José dos Campos,BR,Brazil,1
+1993,Plymouth,US,United States,San Mateo,US,United States,2
+1993,Plymouth,US,United States,Santiago,CL,Chile,1
+1993,Ra 01,BR,Brazil,Ra 04,BR,Brazil,4
+1993,San Diego,US,United States,Se,BR,Brazil,3
+1993,San Mateo,US,United States,Santiago,CL,Chile,2
+1993,Seevetal,DE,Germany,Shanghai,CN,China,1
+1993,Shanghai,CN,China,Westchester,US,United States,2
+1993,Shelby,US,United States,Van Buren,US,United States,1
+1993,Suwon,KR,South Korea,Ulsan,CN,China,1
+1993,São José dos Campos,BR,Brazil,São João d'Aliança,BR,Brazil,1
+1993,Vila Mariana,BR,Brazil,Águas de São Pedro,BR,Brazil,1
+1993,Wermelskirchen,DE,Germany,Wuppertal,DE,Germany,2

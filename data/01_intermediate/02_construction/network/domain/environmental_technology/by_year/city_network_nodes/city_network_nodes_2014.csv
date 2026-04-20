@@ -1,0 +1,756 @@
+year,city,country_code,country_name
+2014,Abrantes,BR,Brazil
+2014,Adamantina,BR,Brazil
+2014,Ahmadabad,IN,India
+2014,Ahmadnagar,IN,India
+2014,Alameda,US,United States
+2014,Albany,US,United States
+2014,Albemarle,US,United States
+2014,Albertos,BR,Brazil
+2014,Alipur,IN,India
+2014,Allegheny,US,United States
+2014,Alleppey,IN,India
+2014,Allerød,DK,Denmark
+2014,Amaralina,BR,Brazil
+2014,Americana,BR,Brazil
+2014,Amsterdam,NL,Netherlands
+2014,Anand,IN,India
+2014,Anantapur,IN,India
+2014,Anekal,IN,India
+2014,Anhanguera,BR,Brazil
+2014,Anjar,IN,India
+2014,Ankara,TR,Turkey
+2014,Anne Arundel,US,United States
+2014,Anshan,CN,China
+2014,Apodaca,MX,Mexico
+2014,Aracaju,BR,Brazil
+2014,Arapahoe,US,United States
+2014,Araranguá,BR,Brazil
+2014,Araraquara,BR,Brazil
+2014,Araras,BR,Brazil
+2014,Araucária,BR,Brazil
+2014,Areia,BR,Brazil
+2014,Arlington,US,United States
+2014,Ashti,IN,India
+2014,Avare,BR,Brazil
+2014,Babra,IN,India
+2014,Bad Soden am Taunus,DE,Germany
+2014,Bagé,BR,Brazil
+2014,Baie-James,CA,Canada
+2014,Baixo Guandu,BR,Brazil
+2014,Balneário Camboriú,BR,Brazil
+2014,Bangalore,IN,India
+2014,Baoding,CN,China
+2014,Bapatla,IN,India
+2014,Barakpur,IN,India
+2014,Barao de Geraldo,BR,Brazil
+2014,Barasat,IN,India
+2014,Bareilly,IN,India
+2014,Barra Alegre,BR,Brazil
+2014,Barra Nova,BR,Brazil
+2014,Barra da Tijuca,BR,Brazil
+2014,Barra do Bugres,BR,Brazil
+2014,Bauru,BR,Brazil
+2014,Beawar,IN,India
+2014,Beijing,CN,China
+2014,Bela Vista,BR,Brazil
+2014,Bela Vista São-Carlense,BR,Brazil
+2014,Berlin,DE,Germany
+2014,Bettiah,IN,India
+2014,Betul,IN,India
+2014,Bexar,US,United States
+2014,Bhadravati,IN,India
+2014,Bharatpur,IN,India
+2014,Bhavnagar,IN,India
+2014,Bhimunipatnam,IN,India
+2014,Bhopal,IN,India
+2014,Bhubaneshwar,IN,India
+2014,Bihar Sharif,IN,India
+2014,Bijie,CN,China
+2014,Blumenau,BR,Brazil
+2014,Bombay,IN,India
+2014,Boqueirão,BR,Brazil
+2014,Bossier,US,United States
+2014,Botafogo,BR,Brazil
+2014,Boulder,US,United States
+2014,Bragança Paulista,BR,Brazil
+2014,Braço do Norte,BR,Brazil
+2014,Brevard,US,United States
+2014,Bristol,GB,United Kingdom
+2014,Brno,CZ,Czech Republic
+2014,Brookings,US,United States
+2014,Broomfield,US,United States
+2014,Brotas,BR,Brazil
+2014,Broward,US,United States
+2014,Buch a. Erlbach,DE,Germany
+2014,Buchanan,US,United States
+2014,Bucks,US,United States
+2014,Burnaby,CA,Canada
+2014,Burnside,AU,Australia
+2014,Bursa,TR,Turkey
+2014,Bussigny-près-Lausanne,CH,Switzerland
+2014,Butanta,BR,Brazil
+2014,Butler,US,United States
+2014,Cabarrus,US,United States
+2014,Cachoeiro de Itapemirim,BR,Brazil
+2014,Cadereyta Jiménez,MX,Mexico
+2014,Calhoun,US,United States
+2014,Camargo,BR,Brazil
+2014,Camaçari,BR,Brazil
+2014,Campinas,BR,Brazil
+2014,Cananéia,BR,Brazil
+2014,Canela,BR,Brazil
+2014,Capao Redondo,BR,Brazil
+2014,Cape May,US,United States
+2014,Carlos Barbosa,BR,Brazil
+2014,Catawba,US,United States
+2014,Celaya,MX,Mexico
+2014,Centre,US,United States
+2014,Centro,BR,Brazil
+2014,Centro-Sul,BR,Brazil
+2014,Cham,CH,Switzerland
+2014,Champaign,US,United States
+2014,Chandannagar,IN,India
+2014,Chandigarh,IN,India
+2014,Changchun,CN,China
+2014,Changsha,CN,China
+2014,Changshu,CN,China
+2014,Changzhou,CN,China
+2014,Channi Rama,IN,India
+2014,Chapecó,BR,Brazil
+2014,Charleston,US,United States
+2014,Chengalpattu,IN,India
+2014,Chengdu,CN,China
+2014,Chengdu Shì,CN,China
+2014,Chester,US,United States
+2014,Chiba,JP,Japan
+2014,Chifeng,CN,China
+2014,Chittenden,US,United States
+2014,Chongqing,CN,China
+2014,Chácara,BR,Brazil
+2014,Cidade Dutra,BR,Brazil
+2014,City of Cape Town,ZA,South Africa
+2014,City of Johannesburg,ZA,South Africa
+2014,City of Tshwane,ZA,South Africa
+2014,Clallam,US,United States
+2014,Cleveland,US,United States
+2014,Cobb,US,United States
+2014,Cochin,IN,India
+2014,"Cochrane, Unorganized, North Part",CA,Canada
+2014,Coimbatore,IN,India
+2014,Colatina,BR,Brazil
+2014,Collier,US,United States
+2014,Collin,US,United States
+2014,Colombo,BR,Brazil
+2014,Columbia,US,United States
+2014,Concórdia,BR,Brazil
+2014,Contagem,BR,Brazil
+2014,Contra Costa,US,United States
+2014,Cook,US,United States
+2014,Copacabana,BR,Brazil
+2014,Corinto,BR,Brazil
+2014,Corregidora,MX,Mexico
+2014,Coublevie,FR,France
+2014,Criciúma,BR,Brazil
+2014,Cruz,BR,Brazil
+2014,Cruz das Almas,BR,Brazil
+2014,Cuddalore,IN,India
+2014,Cuddapah,IN,India
+2014,Cuernavaca,MX,Mexico
+2014,Cuyahoga,US,United States
+2014,Dadri,IN,India
+2014,Daejeon,KR,South Korea
+2014,Dafeng,CN,China
+2014,Dale,US,United States
+2014,Dalian,CN,China
+2014,Dallas,US,United States
+2014,Dane,US,United States
+2014,Dausa,IN,India
+2014,Dehra Dun,IN,India
+2014,Delaware,US,United States
+2014,Delhi,IN,India
+2014,Dholka,IN,India
+2014,Dingxi,CN,China
+2014,District of Columbia,US,United States
+2014,Distrito Federal,MX,Mexico
+2014,Dongguan,CN,China
+2014,Dongying,CN,China
+2014,Drakenstein,ZA,South Africa
+2014,Dupage,US,United States
+2014,Durg,IN,India
+2014,Durham,GB,United Kingdom
+2014,Durham,US,United States
+2014,Dutchess,US,United States
+2014,Dwarka,IN,India
+2014,Eagle,US,United States
+2014,Egmore Nungabakkam,IN,India
+2014,Eindhoven,NL,Netherlands
+2014,Ekurhuleni,ZA,South Africa
+2014,Elias Fausto,BR,Brazil
+2014,Eluru,IN,India
+2014,Enkhuizen,NL,Netherlands
+2014,Ensenada,MX,Mexico
+2014,Erandol,IN,India
+2014,Erath,US,United States
+2014,Erie,US,United States
+2014,Erlangen,DE,Germany
+2014,Ernakulam,IN,India
+2014,Eschborn,DE,Germany
+2014,Espoo,FI,Finland
+2014,Espírito Santo do Pinhal,BR,Brazil
+2014,Essen,DE,Germany
+2014,Essex,US,United States
+2014,Fairfax City,US,United States
+2014,Faridabad,IN,India
+2014,Fatehabad,IN,India
+2014,Fayette,US,United States
+2014,Felipe Carrillo Puerto,MX,Mexico
+2014,Fenghua,CN,China
+2014,Florence,US,United States
+2014,Florianopolis,BR,Brazil
+2014,Flórida Paulista,BR,Brazil
+2014,Forest,US,United States
+2014,Forquilhinha,BR,Brazil
+2014,Forsyth,US,United States
+2014,Fort Bend,US,United States
+2014,Fort Tondiarpet,IN,India
+2014,Foshan,CN,China
+2014,Frankfurt am Main,DE,Germany
+2014,Franklin,US,United States
+2014,Frederick,US,United States
+2014,Fredericton,CA,Canada
+2014,Frederikssund,DK,Denmark
+2014,Fresno,US,United States
+2014,Fujieda,JP,Japan
+2014,Fukuoka,JP,Japan
+2014,Fulton,US,United States
+2014,Garching b. München,DE,Germany
+2014,Gebze,TR,Turkey
+2014,Genesee,US,United States
+2014,Ghaziabad,IN,India
+2014,Gimcheon,KR,South Korea
+2014,Glasgow,GB,United Kingdom
+2014,Grant,US,United States
+2014,Greenlee,US,United States
+2014,Greenville,US,United States
+2014,Greenwood,US,United States
+2014,Großmehring,DE,Germany
+2014,Grünwald,DE,Germany
+2014,Guadalajara,MX,Mexico
+2014,Guadalupe,MX,Mexico
+2014,Guangzhou,CN,China
+2014,Guarapuava,BR,Brazil
+2014,Guaratinguetá,BR,Brazil
+2014,Guarulhos,BR,Brazil
+2014,Guildford,GB,United Kingdom
+2014,Guntur,IN,India
+2014,Gunupur,IN,India
+2014,Gurgaon,IN,India
+2014,Guruzala,IN,India
+2014,Gwangju,KR,South Korea
+2014,Gwinnett,US,United States
+2014,Gyeongsan,KR,South Korea
+2014,Gölcük,TR,Turkey
+2014,Göttingen,DE,Germany
+2014,HaMerkaz,IL,Israel
+2014,Haifa,IL,Israel
+2014,Hallbergmoos,DE,Germany
+2014,Halle (Saale),DE,Germany
+2014,Hamamatsu,JP,Japan
+2014,Hamirpur,IN,India
+2014,Hampshire,US,United States
+2014,Hangzhou,CN,China
+2014,Harbin,CN,China
+2014,Harris,US,United States
+2014,Harrison,US,United States
+2014,Hartford,US,United States
+2014,Hatkalangda,IN,India
+2014,Hefei,CN,China
+2014,Heidelberg,DE,Germany
+2014,Helong,CN,China
+2014,Henderson,US,United States
+2014,Hendricks,US,United States
+2014,Hengyang,CN,China
+2014,Hengyang Shì,CN,China
+2014,Hennepin,US,United States
+2014,Herent,BE,Belgium
+2014,Herten,DE,Germany
+2014,Hidalgo,US,United States
+2014,Hillsborough,US,United States
+2014,Hingana,IN,India
+2014,Hirschberg an der Bergstraße,DE,Germany
+2014,Hitachi,JP,Japan
+2014,Holsbeek,BE,Belgium
+2014,Hoskote,IN,India
+2014,Hosur,IN,India
+2014,Huanggang,CN,China
+2014,Huangshan,CN,China
+2014,Hubli,IN,India
+2014,Huixquilucan,MX,Mexico
+2014,Huizhou,CN,China
+2014,Hunchun,CN,China
+2014,Hunterdon,US,United States
+2014,Huzhou,CN,China
+2014,Hwaseong,KR,South Korea
+2014,Hyderabad,IN,India
+2014,Ibirité,BR,Brazil
+2014,Ilha do Governador,BR,Brazil
+2014,Imperatriz,BR,Brazil
+2014,Indaiatuba,BR,Brazil
+2014,Indore,IN,India
+2014,Inúbia Paulista,BR,Brazil
+2014,Ipatinga,BR,Brazil
+2014,Ipeúna,BR,Brazil
+2014,Ipiranga,BR,Brazil
+2014,Iraja,BR,Brazil
+2014,Istanbul,TR,Turkey
+2014,Itaim Bibi,BR,Brazil
+2014,Itapecerica da Serra,BR,Brazil
+2014,Itu,BR,Brazil
+2014,Izmir,TR,Turkey
+2014,Jabalpur,IN,India
+2014,Jaboticabal,BR,Brazil
+2014,Jamshedpur,IN,India
+2014,Jarrie,FR,France
+2014,Jath,IN,India
+2014,Jefferson,US,United States
+2014,Jiangmen,CN,China
+2014,Jiaxing,CN,China
+2014,Jinan,CN,China
+2014,Jingmen,CN,China
+2014,Jinhua,CN,China
+2014,Joaçaba,BR,Brazil
+2014,Jodhpur,IN,India
+2014,Johnson,US,United States
+2014,Joinville,BR,Brazil
+2014,Jorhat,IN,India
+2014,Junagadh,IN,India
+2014,Jundiaí,BR,Brazil
+2014,Kalka,IN,India
+2014,Kalyan,IN,India
+2014,Kalyani,IN,India
+2014,Kandukur,IN,India
+2014,Kane,US,United States
+2014,Kannad,IN,India
+2014,Kanpur,IN,India
+2014,Kapadvanj,IN,India
+2014,Kariya,JP,Japan
+2014,Karlsruhe,DE,Germany
+2014,Karur,IN,India
+2014,Kauai,US,United States
+2014,Kazan,TR,Turkey
+2014,Kelkheim (Taunus),DE,Germany
+2014,Kent,US,United States
+2014,Kobe,JP,Japan
+2014,Kocaeli Merkezi,TR,Turkey
+2014,Kolding,DK,Denmark
+2014,Kolkata,IN,India
+2014,Kstovskiy rayon,RU,Russia
+2014,Kudal,IN,India
+2014,Kullu,IN,India
+2014,Kungsör,SE,Sweden
+2014,Kunming,CN,China
+2014,Kunshan,CN,China
+2014,Köln,DE,Germany
+2014,L'Isle-sur-la-Sorgue,FR,France
+2014,La Chaux-de-Fonds,CH,Switzerland
+2014,La Colle-sur-Loup,FR,France
+2014,La Crosse,US,United States
+2014,La Salle,US,United States
+2014,La Unión,CL,Chile
+2014,Lachine,CA,Canada
+2014,Lagoa,BR,Brazil
+2014,Lagoa Santa,BR,Brazil
+2014,Laixi,CN,China
+2014,Lake,US,United States
+2014,Lancaster,US,United States
+2014,Landshut,DE,Germany
+2014,Langley,CA,Canada
+2014,Lanzhou,CN,China
+2014,Laxettipet,IN,India
+2014,Leavenworth,US,United States
+2014,Lehigh,US,United States
+2014,Leipzig,DE,Germany
+2014,Lexington,US,United States
+2014,Lianyuan,CN,China
+2014,Lincoln,US,United States
+2014,Linden,DE,Germany
+2014,Linköping,SE,Sweden
+2014,Liuzhou,CN,China
+2014,Livingston,US,United States
+2014,Londrina,BR,Brazil
+2014,Los Angeles,US,United States
+2014,Lota,CL,Chile
+2014,Lucas,US,United States
+2014,Lucknow,IN,India
+2014,Lucélia,BR,Brazil
+2014,Ludwigsburg,DE,Germany
+2014,Ludwigshafen am Rhein,DE,Germany
+2014,Machado,BR,Brazil
+2014,Macomb,US,United States
+2014,Madurai,IN,India
+2014,Maharashtra,IN,India
+2014,Malihabad,IN,India
+2014,Mambalam Gundy,IN,India
+2014,Manisa Merkezi Merkezi,TR,Turkey
+2014,Mannheim,DE,Germany
+2014,Manningham,AU,Australia
+2014,Maricopa,US,United States
+2014,Marilândia,BR,Brazil
+2014,Marin,US,United States
+2014,Marion,US,United States
+2014,Mariápolis,BR,Brazil
+2014,Markham,CA,Canada
+2014,Martin,US,United States
+2014,Martins,BR,Brazil
+2014,Matamoros,MX,Mexico
+2014,Matriz,BR,Brazil
+2014,McHenry,US,United States
+2014,Mecklenburg,US,United States
+2014,Medak,IN,India
+2014,Medellín,MX,Mexico
+2014,Medina,US,United States
+2014,Medinipur,IN,India
+2014,Mercer,US,United States
+2014,Merrimack,US,United States
+2014,Mexicali,MX,Mexico
+2014,Miami-Dade,US,United States
+2014,Mianyang,CN,China
+2014,Middlesex,US,United States
+2014,Midvaal,ZA,South Africa
+2014,Milwaukee,US,United States
+2014,Minoo,JP,Japan
+2014,Mirim doce,BR,Brazil
+2014,Mitcham,AU,Australia
+2014,Moema,BR,Brazil
+2014,Moji-Mirim,BR,Brazil
+2014,Monmouth,US,United States
+2014,Monroe,US,United States
+2014,Monterrey,MX,Mexico
+2014,Montgomery,US,United States
+2014,Morbi,IN,India
+2014,Morris,US,United States
+2014,Morro Grande,BR,Brazil
+2014,Mouans-Sartoux,FR,France
+2014,Multnomah,US,United States
+2014,Mumbai,IN,India
+2014,Mundargi,IN,India
+2014,Mylapore Tiruvallikk,IN,India
+2014,Mysore,IN,India
+2014,München,DE,Germany
+2014,Münster,DE,Germany
+2014,N. 10,BR,Brazil
+2014,N. 11,BR,Brazil
+2014,N. 8,BR,Brazil
+2014,Nagoya,JP,Japan
+2014,Nagpur,IN,India
+2014,Nanchang,CN,China
+2014,Nandgaon,IN,India
+2014,Nanjing,CN,China
+2014,Nantong,CN,China
+2014,Nanyang,CN,China
+2014,Nashik,IN,India
+2014,Naucalpan de Juárez,MX,Mexico
+2014,Nellore,IN,India
+2014,Neuss,DE,Germany
+2014,New Castle,US,United States
+2014,New Haven,US,United States
+2014,New London,US,United States
+2014,New York,US,United States
+2014,Niagara,US,United States
+2014,Nieder-Hilbersheim,DE,Germany
+2014,Ningbo,CN,China
+2014,Ningde,CN,China
+2014,Ninghe,CN,China
+2014,Nisshin,JP,Japan
+2014,Niterói,BR,Brazil
+2014,Nizhniy Novgorod gorsovet,RU,Russia
+2014,Nkonkobe,ZA,South Africa
+2014,Nogi,JP,Japan
+2014,Nonoichi,JP,Japan
+2014,Nordeste,BR,Brazil
+2014,Norfolk,US,United States
+2014,North Dumfries,CA,Canada
+2014,Northampton,US,United States
+2014,Norwich,GB,United Kingdom
+2014,Nova Almeida,BR,Brazil
+2014,Nova Lima,BR,Brazil
+2014,Oakland,US,United States
+2014,Ocoyucan,MX,Mexico
+2014,Oeste,BR,Brazil
+2014,Orange,US,United States
+2014,Osaka,JP,Japan
+2014,Osasco,BR,Brazil
+2014,Osceola,US,United States
+2014,Ottawa,CA,Canada
+2014,Ouachita,US,United States
+2014,Ouro,BR,Brazil
+2014,Oyama,JP,Japan
+2014,Pacaembu,BR,Brazil
+2014,Palakkodu,IN,India
+2014,Palotina,BR,Brazil
+2014,Pampulha,BR,Brazil
+2014,Panposh,IN,India
+2014,Pantano do Sul,BR,Brazil
+2014,Panzhihua,CN,China
+2014,Paray Colony,IN,India
+2014,Paripe,BR,Brazil
+2014,Passaic,US,United States
+2014,Pathankot,IN,India
+2014,Patiala,IN,India
+2014,Patoda,IN,India
+2014,Paud,IN,India
+2014,Pedro Leopoldo,BR,Brazil
+2014,Peoria,US,United States
+2014,Perth,AU,Australia
+2014,Pesquisar,BR,Brazil
+2014,Phaltan,IN,India
+2014,Philadelphia,US,United States
+2014,Piatã,BR,Brazil
+2014,Pima,US,United States
+2014,Pinhais,BR,Brazil
+2014,Piçarras,BR,Brazil
+2014,Plymouth,US,United States
+2014,Polk,US,United States
+2014,Portao,BR,Brazil
+2014,Porto Alegre,BR,Brazil
+2014,Porto União,BR,Brazil
+2014,Prague,CZ,Czech Republic
+2014,Prince Albert,ZA,South Africa
+2014,Promissão,BR,Brazil
+2014,Providence,US,United States
+2014,Puducherry,IN,India
+2014,Puebla,MX,Mexico
+2014,Puente Alto,CL,Chile
+2014,Puerto Montt,CL,Chile
+2014,Pulwama,IN,India
+2014,Pune,IN,India
+2014,Putnam,US,United States
+2014,QV27+GV2,IN,India
+2014,Qingdao,CN,China
+2014,Qingjiang,CN,China
+2014,Qinhuangdao,CN,China
+2014,Quatro Barras,BR,Brazil
+2014,Queens,US,United States
+2014,Querétaro,MX,Mexico
+2014,Quilon,IN,India
+2014,Quzhou,CN,China
+2014,Ra 01,BR,Brazil
+2014,Ra 02,BR,Brazil
+2014,Ra 03,BR,Brazil
+2014,Racine,US,United States
+2014,Raguhn-Jeßnitz,DE,Germany
+2014,Rajpura,IN,India
+2014,Ramanathapuram,IN,India
+2014,Randers,DK,Denmark
+2014,Raposo Tavares,BR,Brazil
+2014,Regensburg,DE,Germany
+2014,Regiao Urbana do Centro,BR,Brazil
+2014,Remscheid,DE,Germany
+2014,Renfrewshire,GB,United Kingdom
+2014,Reynosa,MX,Mexico
+2014,Rheine,DE,Germany
+2014,Ribeirao Preto,BR,Brazil
+2014,Rice,US,United States
+2014,Richmond,US,United States
+2014,Richmond Hill,CA,Canada
+2014,Rio Claro,BR,Brazil
+2014,Risod,IN,India
+2014,Rizhao,CN,China
+2014,Roanoke City,US,United States
+2014,Roskilde,DK,Denmark
+2014,Rountzenheim,FR,France
+2014,Rpa 3,BR,Brazil
+2014,Rpa 4,BR,Brazil
+2014,Rushmoor,GB,United Kingdom
+2014,Sachsenheim,DE,Germany
+2014,Sacramento,US,United States
+2014,Saidapet,IN,India
+2014,Saint Louis,US,United States
+2014,Saint-Martin-d'Uriage,FR,France
+2014,Saint-Sulpice,CH,Switzerland
+2014,Salgado,BR,Brazil
+2014,Saline,US,United States
+2014,Salzgitter,DE,Germany
+2014,San Bernardino,US,United States
+2014,San Diego,US,United States
+2014,San Francisco,US,United States
+2014,San Mateo,US,United States
+2014,Sandila,IN,India
+2014,Sandur,IN,India
+2014,Santa Barbara,US,United States
+2014,Santa Bárbara d'Oeste,BR,Brazil
+2014,Santa Clara,US,United States
+2014,Santa Cruz,US,United States
+2014,Santa Felicidade,BR,Brazil
+2014,Santana,BR,Brazil
+2014,Santiago,CL,Chile
+2014,Santiago,MX,Mexico
+2014,Santo André,BR,Brazil
+2014,Sapanca,TR,Turkey
+2014,Sapiranga,BR,Brazil
+2014,Saratoga,US,United States
+2014,Sattankulam,IN,India
+2014,Schenectady,US,United States
+2014,Scott,US,United States
+2014,Se,BR,Brazil
+2014,Seminole,US,United States
+2014,Seoul,KR,South Korea
+2014,Settsu,JP,Japan
+2014,Shahapur,IN,India
+2014,Shahjahanpur,IN,India
+2014,Shanghai,CN,China
+2014,Shangqiu,CN,China
+2014,Shantou,CN,China
+2014,Shaoxing,CN,China
+2014,Shaoyang,CN,China
+2014,Shenyang,CN,China
+2014,Shenyang Shì,CN,China
+2014,Shenzhen,CN,China
+2014,Shirur,IN,India
+2014,Shouguang,CN,China
+2014,Shuangbai,CN,China
+2014,Sikandarabad,IN,India
+2014,Sindkhed Raja,IN,India
+2014,Slough,GB,United Kingdom
+2014,Snohomish,US,United States
+2014,Sollentuna,SE,Sweden
+2014,Somerset,US,United States
+2014,South Cambridgeshire,GB,United Kingdom
+2014,South Tyneside,GB,United Kingdom
+2014,Southampton,GB,United Kingdom
+2014,Sprockhövel,DE,Germany
+2014,Srinagar,IN,India
+2014,Stadtlohn,DE,Germany
+2014,Stalowa Wola,PL,Poland
+2014,Stellenbosch,ZA,South Africa
+2014,Steuben,US,United States
+2014,Stockholm,SE,Sweden
+2014,Stuttgart,DE,Germany
+2014,Sulejówek,PL,Poland
+2014,Sumaré,BR,Brazil
+2014,Summit,US,United States
+2014,Suqian,CN,China
+2014,Surrey,CA,Canada
+2014,Sussex,US,United States
+2014,Suzhou,CN,China
+2014,São Benedito,BR,Brazil
+2014,São José,BR,Brazil
+2014,São José do Rio Preto,BR,Brazil
+2014,São João d'Aliança,BR,Brazil
+2014,São Marcos,BR,Brazil
+2014,São Roque,BR,Brazil
+2014,Tai'an,CN,China
+2014,Taicang,CN,China
+2014,Taizhou,CN,China
+2014,Talcahuano,CL,Chile
+2014,Tangshan,CN,China
+2014,Taufkirchen (Vils),DE,Germany
+2014,Tel Aviv,IL,Israel
+2014,Terceira Regiao,BR,Brazil
+2014,Tezpur,IN,India
+2014,Thane,IN,India
+2014,Theewaterskloof,ZA,South Africa
+2014,Thurston,US,United States
+2014,Tianjin,CN,China
+2014,Tieling,CN,China
+2014,Timbó,BR,Brazil
+2014,Tippecanoe,US,United States
+2014,Tiruchchendur,IN,India
+2014,Tiruchchirappalli,IN,India
+2014,Tiruchengodu,IN,India
+2014,Tiruvuru,IN,India
+2014,Tokyo,CN,China
+2014,Tokyo,JP,Japan
+2014,Toluca,MX,Mexico
+2014,Tongchuan,CN,China
+2014,Toronto,CA,Canada
+2014,Townsville,AU,Australia
+2014,Travis,US,United States
+2014,Tultitlán,MX,Mexico
+2014,Turaiyur,IN,India
+2014,Turgutlu,TR,Turkey
+2014,Ubstadt-Weiher,DE,Germany
+2014,Ulsan,CN,China
+2014,Ulsan,KR,South Korea
+2014,Unterpleichfeld,DE,Germany
+2014,Urla,TR,Turkey
+2014,Urussanga,BR,Brazil
+2014,Vadodara,IN,India
+2014,Vancouver,CA,Canada
+2014,Vanderburgh,US,United States
+2014,Varanasi,IN,India
+2014,Vaughan,CA,Canada
+2014,Vence,FR,France
+2014,Ventura,US,United States
+2014,Vespasiano,BR,Brazil
+2014,Vikarabad,IN,India
+2014,Vila Andrade,BR,Brazil
+2014,Vila Isabel,BR,Brazil
+2014,Vila Matilde,BR,Brazil
+2014,Vila Medeiros,BR,Brazil
+2014,Vila Nery,BR,Brazil
+2014,Vinukonda,IN,India
+2014,Vishakhapatnam,IN,India
+2014,Vite,IN,India
+2014,Vitoria,BR,Brazil
+2014,Viçosa,BR,Brazil
+2014,Volodarskiy rayon,RU,Russia
+2014,Västerås,SE,Sweden
+2014,Växjö,SE,Sweden
+2014,Waghäusel,DE,Germany
+2014,Wake,US,United States
+2014,Walajapet,IN,India
+2014,Warszawa,PL,Poland
+2014,Warwick,GB,United Kingdom
+2014,Washington,US,United States
+2014,Washtenaw,US,United States
+2014,Waukesha,US,United States
+2014,Wayne,US,United States
+2014,Weifang,CN,China
+2014,Wenling,CN,China
+2014,Westchester,US,United States
+2014,Whatcom,US,United States
+2014,White Rock,CA,Canada
+2014,Wiesloch,DE,Germany
+2014,Wigan,GB,United Kingdom
+2014,Will,US,United States
+2014,Williamson,US,United States
+2014,Worcester,US,United States
+2014,Wuhan,CN,China
+2014,Wuhu,CN,China
+2014,Wuxi,CN,China
+2014,Xi'an,CN,China
+2014,Xiamen,CN,China
+2014,Xinghua,CN,China
+2014,Xining,CN,China
+2014,Xinyi,CN,China
+2014,Xuancheng,CN,China
+2014,Xuchang,CN,China
+2014,Xuchang Shì,CN,China
+2014,Xuzhou,CN,China
+2014,Yangpyeong,KR,South Korea
+2014,Yangzhong,CN,China
+2014,Yantai,CN,China
+2014,Yiwu,CN,China
+2014,Yixing,CN,China
+2014,Yokohama,JP,Japan
+2014,Yolo,US,United States
+2014,York,US,United States
+2014,Yueqing,CN,China
+2014,Yulin,CN,China
+2014,Yūki,JP,Japan
+2014,Zapopan,MX,Mexico
+2014,Zengcheng,CN,China
+2014,Zhangjiakou,CN,China
+2014,Zhanjiang,CN,China
+2014,Zhengzhou,CN,China
+2014,Zhongshan,CN,China
+2014,Zhoukou,CN,China
+2014,Zhuhai,CN,China
+2014,Zhuzhou,CN,China
+2014,Zibo,CN,China
+2014,Zona 19,BR,Brazil
+2014,Zona 20,BR,Brazil
+2014,Ürümqi,CN,China
+2014,Şehitkamil,TR,Turkey

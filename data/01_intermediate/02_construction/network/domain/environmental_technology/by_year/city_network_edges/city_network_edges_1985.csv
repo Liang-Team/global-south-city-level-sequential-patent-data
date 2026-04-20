@@ -1,0 +1,51 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1985,Aalen,DE,Germany,Campinas,BR,Brazil,2
+1985,Aalen,DE,Germany,Ditzingen,DE,Germany,2
+1985,Aalen,DE,Germany,Gerlingen,DE,Germany,2
+1985,Aalen,DE,Germany,Heimsheim,DE,Germany,2
+1985,Aalen,DE,Germany,Remseck am Neckar,DE,Germany,2
+1985,Aalen,DE,Germany,Stuttgart,DE,Germany,4
+1985,Aalen,DE,Germany,Villeurbanne,FR,France,2
+1985,Allegheny,US,United States,Nanjing,CN,China,2
+1985,Antony,FR,France,Beijing,CN,China,1
+1985,Antony,FR,France,Mennecy,FR,France,1
+1985,Apodaca,MX,Mexico,Monterrey,MX,Mexico,2
+1985,Apodaca,MX,Mexico,San Pedro Garza García,MX,Mexico,1
+1985,Barra da Tijuca,BR,Brazil,Madureira,BR,Brazil,1
+1985,Beijing,CN,China,Mennecy,FR,France,1
+1985,Campinas,BR,Brazil,Ditzingen,DE,Germany,2
+1985,Campinas,BR,Brazil,Gerlingen,DE,Germany,2
+1985,Campinas,BR,Brazil,Heimsheim,DE,Germany,2
+1985,Campinas,BR,Brazil,Lyon,FR,France,1
+1985,Campinas,BR,Brazil,Mornant,FR,France,1
+1985,Campinas,BR,Brazil,Remseck am Neckar,DE,Germany,2
+1985,Campinas,BR,Brazil,Stuttgart,DE,Germany,6
+1985,Campinas,BR,Brazil,Villeurbanne,FR,France,3
+1985,Chittenden,US,United States,City of Cape Town,ZA,South Africa,2
+1985,Distrito Federal,MX,Mexico,New London,US,United States,1
+1985,Ditzingen,DE,Germany,Gerlingen,DE,Germany,2
+1985,Ditzingen,DE,Germany,Heimsheim,DE,Germany,2
+1985,Ditzingen,DE,Germany,Remseck am Neckar,DE,Germany,2
+1985,Ditzingen,DE,Germany,Stuttgart,DE,Germany,4
+1985,Ditzingen,DE,Germany,Villeurbanne,FR,France,2
+1985,Gerlingen,DE,Germany,Heimsheim,DE,Germany,2
+1985,Gerlingen,DE,Germany,Remseck am Neckar,DE,Germany,2
+1985,Gerlingen,DE,Germany,Stuttgart,DE,Germany,4
+1985,Gerlingen,DE,Germany,Villeurbanne,FR,France,2
+1985,Hamburg,DE,Germany,Khunti,IN,India,1
+1985,Heimsheim,DE,Germany,Remseck am Neckar,DE,Germany,2
+1985,Heimsheim,DE,Germany,Stuttgart,DE,Germany,4
+1985,Heimsheim,DE,Germany,Villeurbanne,FR,France,2
+1985,Hyderabad,IN,India,Weissach,DE,Germany,1
+1985,Hyderabad,IN,India,Zepelin,DE,Germany,1
+1985,Karlsruhe,DE,Germany,Pune,IN,India,12
+1985,Lyon,FR,France,Mornant,FR,France,1
+1985,Lyon,FR,France,Stuttgart,DE,Germany,2
+1985,Lyon,FR,France,Villeurbanne,FR,France,1
+1985,Monterrey,MX,Mexico,San Pedro Garza García,MX,Mexico,2
+1985,Mornant,FR,France,Stuttgart,DE,Germany,2
+1985,Mornant,FR,France,Villeurbanne,FR,France,1
+1985,Remseck am Neckar,DE,Germany,Stuttgart,DE,Germany,4
+1985,Remseck am Neckar,DE,Germany,Villeurbanne,FR,France,2
+1985,Stuttgart,DE,Germany,Villeurbanne,FR,France,6
+1985,Weissach,DE,Germany,Zepelin,DE,Germany,1

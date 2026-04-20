@@ -1,0 +1,233 @@
+year,city_1,country_1,city_2,country_2,weight
+2001,Alameda,United States,Ba,China,2
+2001,Alameda,United States,Bangalore,India,3
+2001,Alameda,United States,Dane,United States,1
+2001,Alameda,United States,Fort Tondiarpet,India,1
+2001,Alameda,United States,Hangzhou,China,4
+2001,Alameda,United States,Pune,India,1
+2001,Alameda,United States,San Francisco,United States,1
+2001,Alameda,United States,San Mateo,United States,8
+2001,Alameda,United States,Santa Clara,United States,4
+2001,Albany,United States,Bangalore,India,1
+2001,Albany,United States,Cook,United States,1
+2001,Albany,United States,Houten,Netherlands,1
+2001,Albany,United States,Waukesha,United States,1
+2001,Alipur,India,Archuleta,United States,1
+2001,Alipur,India,Delhi,India,2
+2001,Alipur,India,Durgapur,India,10
+2001,Alipur,India,Hyderabad,India,30
+2001,Alipur,India,King,United States,3
+2001,Alipur,India,Maricopa,United States,14
+2001,Alipur,India,Morris,United States,1
+2001,Alipur,India,Se,Brazil,1
+2001,Alipur,India,Snohomish,United States,1
+2001,Ambad,India,Bangalore,India,3
+2001,Ambad,India,Santa Clara,United States,2
+2001,Archuleta,United States,Hyderabad,India,44
+2001,Archuleta,United States,Morris,United States,1
+2001,Archuleta,United States,Se,Brazil,1
+2001,Ba,China,Hangzhou,China,2
+2001,Bangalore,India,Chengalpattu,India,1
+2001,Bangalore,India,Collin,United States,14
+2001,Bangalore,India,Cook,United States,1
+2001,Bangalore,India,Dallas,United States,3
+2001,Bangalore,India,Delhi,India,2
+2001,Bangalore,India,Dutchess,United States,2
+2001,Bangalore,India,Fort Tondiarpet,India,1
+2001,Bangalore,India,Harrogate,United Kingdom,1
+2001,Bangalore,India,Houten,Netherlands,1
+2001,Bangalore,India,Huntingdonshire,United Kingdom,1
+2001,Bangalore,India,Hyderabad,India,1
+2001,Bangalore,India,King,United States,1
+2001,Bangalore,India,Orange,United States,13
+2001,Bangalore,India,Pune,India,1
+2001,Bangalore,India,San Diego,United States,4
+2001,Bangalore,India,San Francisco,United States,1
+2001,Bangalore,India,San Luis Obispo,United States,1
+2001,Bangalore,India,San Mateo,United States,9
+2001,Bangalore,India,Santa Clara,United States,9
+2001,Bangalore,India,Shrirangapattana,India,3
+2001,Bangalore,India,Tompkins,United States,1
+2001,Bangalore,India,Travis,United States,2
+2001,Bangalore,India,Union,United States,3
+2001,Bangalore,India,Wake,United States,4
+2001,Bangalore,India,Waukesha,United States,1
+2001,Barao de Geraldo,Brazil,Campinas,Brazil,1
+2001,Beijing,China,Burnaby,Canada,2
+2001,Beijing,China,Espoo,Finland,2
+2001,Beijing,China,Fujisawa,Japan,1
+2001,Beijing,China,Fulton,United States,1
+2001,Beijing,China,Gwinnett,United States,2
+2001,Beijing,China,Harbin,China,2
+2001,Beijing,China,Helsinki,Finland,1
+2001,Beijing,China,Jindo,South Korea,1
+2001,Beijing,China,King,United States,8
+2001,Beijing,China,Montgomery,United States,3
+2001,Beijing,China,Nanjing,China,4
+2001,Beijing,China,San Diego,United States,22
+2001,Beijing,China,Santa Clara,United States,6
+2001,Beijing,China,Shanghai,China,4
+2001,Beijing,China,Shenyang Shì,China,1
+2001,Beijing,China,Shenzhen,China,4
+2001,Beijing,China,South Cambridgeshire,United Kingdom,1
+2001,Beijing,China,Tai'an,China,3
+2001,Beijing,China,Tampere,Finland,2
+2001,Beijing,China,Yokohama,Japan,1
+2001,Beijing,China,Zengcheng,China,1
+2001,Berlin,Germany,Medinipur,India,2
+2001,Brazilia,Brazil,Santa Clara,United States,2
+2001,Broward,United States,Maricopa,United States,4
+2001,Broward,United States,Palm Beach,United States,2
+2001,Broward,United States,Peoria,United States,2
+2001,Broward,United States,Pune,India,2
+2001,Broward,United States,Shanghai,China,2
+2001,Broward,United States,Wetzel,United States,2
+2001,Campeche,Brazil,Florianopolis,Brazil,1
+2001,Centro,Brazil,King,United States,11
+2001,Centro,Brazil,Middlesex,United States,1
+2001,Centro,Brazil,Vilniaus,Lithuania,1
+2001,Chengalpattu,India,New York,United States,1
+2001,Chesterfield,United States,Delhi,India,2
+2001,Chesterfield,United States,Forest,United States,2
+2001,Chesterfield,United States,Henrico,United States,2
+2001,Chesterfield,United States,Richmond,United States,6
+2001,City of Johannesburg,South Africa,Ekurhuleni,South Africa,2
+2001,City of Johannesburg,South Africa,Johnson,United States,1
+2001,Cochin,India,King,United States,2
+2001,Collin,United States,Union,United States,3
+2001,Cook,United States,Houten,Netherlands,1
+2001,Cook,United States,Waukesha,United States,1
+2001,Dadri,India,Delhi,India,1
+2001,Dadri,India,Howard,United States,1
+2001,Dadri,India,Santa Clara,United States,3
+2001,Dallas,United States,Orange,United States,3
+2001,Dallas,United States,San Luis Obispo,United States,1
+2001,Dallas,United States,Tompkins,United States,1
+2001,Dallas,United States,Wake,United States,4
+2001,Dane,United States,Pune,India,1
+2001,Dane,United States,San Francisco,United States,1
+2001,Delhi,India,Fairfield,United States,1
+2001,Delhi,India,Forest,United States,2
+2001,Delhi,India,Ghaziabad,India,2
+2001,Delhi,India,Grafton,United States,1
+2001,Delhi,India,Henrico,United States,2
+2001,Delhi,India,Howard,United States,1
+2001,Delhi,India,Hyderabad,India,4
+2001,Delhi,India,Kharar,India,1
+2001,Delhi,India,King,United States,53
+2001,Delhi,India,Medina,United States,1
+2001,Delhi,India,Montgomery,United States,1
+2001,Delhi,India,Morris,United States,1
+2001,Delhi,India,Mumbai,India,2
+2001,Delhi,India,Richmond,United States,6
+2001,Delhi,India,San Diego,United States,2
+2001,Delhi,India,Snohomish,United States,2
+2001,Delhi,India,Westchester,United States,16
+2001,Distrito Federal,Mexico,Marktoberdorf,Germany,1
+2001,Distrito Federal,Mexico,München,Germany,1
+2001,Dongguan,China,Fuzhou,China,1
+2001,Dongguan,China,Orange,United States,3
+2001,Durgapur,India,Maricopa,United States,2
+2001,Egmore Nungabakkam,India,Fairfax,United States,3
+2001,Egmore Nungabakkam,India,Montgomery,United States,3
+2001,Espoo,Finland,Helsinki,Finland,2
+2001,Espoo,Finland,San Diego,United States,2
+2001,Espoo,Finland,Tampere,Finland,2
+2001,Fairfax,United States,Montgomery,United States,9
+2001,Fairfield,United States,Hyderabad,India,1
+2001,Fairfield,United States,Morris,United States,1
+2001,Fairfield,United States,Seoul,South Korea,1
+2001,Forest,United States,Henrico,United States,2
+2001,Forest,United States,Richmond,United States,6
+2001,Fort Bend,United States,Trivandrum,India,1
+2001,Fort Tondiarpet,India,Mylapore Tiruvallikk,India,1
+2001,Fort Tondiarpet,India,San Mateo,United States,4
+2001,Fort Tondiarpet,India,Santa Clara,United States,4
+2001,Fujisawa,Japan,Nanjing,China,1
+2001,Fujisawa,Japan,Yokohama,Japan,1
+2001,Fulton,United States,Gwinnett,United States,2
+2001,Ghaziabad,India,Westchester,United States,1
+2001,Grafton,United States,King,United States,46
+2001,Grafton,United States,Medina,United States,1
+2001,Grafton,United States,Montgomery,United States,1
+2001,Grafton,United States,Snohomish,United States,1
+2001,Gwalior,India,Nagpur,India,1
+2001,Gwalior,India,Pune,India,3
+2001,Gwalior,India,Utah,United States,1
+2001,Harbin,China,Shanghai,China,2
+2001,Harbin,China,Shenyang Shì,China,1
+2001,Harrogate,United Kingdom,Huntingdonshire,United Kingdom,1
+2001,Helsinki,Finland,San Diego,United States,1
+2001,Helsinki,Finland,Tampere,Finland,1
+2001,Henrico,United States,Richmond,United States,6
+2001,Houten,Netherlands,Waukesha,United States,1
+2001,Hyderabad,India,King,United States,6
+2001,Hyderabad,India,Morris,United States,24
+2001,Hyderabad,India,Se,Brazil,24
+2001,Hyderabad,India,Seoul,South Korea,1
+2001,Hyderabad,India,Snohomish,United States,2
+2001,Kemalpaşa,Turkey,Tampere,Finland,4
+2001,King,United States,Medina,United States,46
+2001,King,United States,Middlesex,United States,11
+2001,King,United States,Montgomery,United States,46
+2001,King,United States,Snohomish,United States,48
+2001,King,United States,Vilniaus,Lithuania,11
+2001,King,United States,Westchester,United States,3
+2001,Los Angeles,United States,San Diego,United States,2
+2001,Los Angeles,United States,Vinukonda,India,1
+2001,Macomb,United States,Nkonkobe,South Africa,2
+2001,Macomb,United States,Saint Clair,United States,2
+2001,Macomb,United States,Wayne,United States,2
+2001,Malmö,Sweden,San Diego,United States,1
+2001,Malmö,Sweden,Shanghai,China,5
+2001,Maricopa,United States,Palm Beach,United States,2
+2001,Maricopa,United States,Peoria,United States,2
+2001,Maricopa,United States,Pune,India,2
+2001,Maricopa,United States,Wetzel,United States,2
+2001,Marktoberdorf,Germany,Naucalpan de Juárez,Mexico,1
+2001,Medina,United States,Montgomery,United States,1
+2001,Medina,United States,Snohomish,United States,1
+2001,Middlesex,United States,Vilniaus,Lithuania,1
+2001,Montgomery,United States,Snohomish,United States,1
+2001,Morris,United States,Se,Brazil,1
+2001,Mumbai,India,San Mateo,United States,1
+2001,Nagpur,India,Pune,India,3
+2001,Nagpur,India,Utah,United States,1
+2001,Nanjing,China,San Diego,United States,7
+2001,Nanjing,China,Tai'an,China,1
+2001,Nanjing,China,Yokohama,Japan,1
+2001,Nkonkobe,South Africa,Saint Clair,United States,1
+2001,Nkonkobe,South Africa,Washtenaw,United States,1
+2001,Nkonkobe,South Africa,Wayne,United States,1
+2001,Orange,United States,San Diego,United States,3
+2001,Orange,United States,San Luis Obispo,United States,2
+2001,Orange,United States,Shrirangapattana,India,3
+2001,Orange,United States,Tompkins,United States,2
+2001,Orange,United States,Wake,United States,8
+2001,Palm Beach,United States,Peoria,United States,1
+2001,Palm Beach,United States,Pune,India,1
+2001,Palm Beach,United States,Wetzel,United States,1
+2001,Peoria,United States,Pune,India,1
+2001,Peoria,United States,Wetzel,United States,1
+2001,Pune,India,San Francisco,United States,1
+2001,Pune,India,Utah,United States,3
+2001,Pune,India,Wetzel,United States,1
+2001,Raichur,India,Santa Clara,United States,1
+2001,Ribeirao Preto,Brazil,Suffolk,United States,2
+2001,Ribeirao Preto,Brazil,Westchester,United States,1
+2001,Saint Clair,United States,Wayne,United States,1
+2001,Samsun Merkezi Merkezi,Turkey,Tampere,Finland,4
+2001,San Diego,United States,Shanghai,China,5
+2001,San Diego,United States,Shrirangapattana,India,1
+2001,San Diego,United States,Tai'an,China,7
+2001,San Diego,United States,Tampere,Finland,1
+2001,San Diego,United States,Vinukonda,India,5
+2001,San Diego,United States,Westchester,United States,1
+2001,San Francisco,United States,Santa Clara,United States,1
+2001,San Luis Obispo,United States,Tompkins,United States,1
+2001,San Luis Obispo,United States,Wake,United States,4
+2001,San Mateo,United States,Santa Clara,United States,8
+2001,Santa Clara,United States,Se,Brazil,3
+2001,Se,Brazil,Valinhos,Brazil,2
+2001,Suffolk,United States,Westchester,United States,2
+2001,Tompkins,United States,Wake,United States,4

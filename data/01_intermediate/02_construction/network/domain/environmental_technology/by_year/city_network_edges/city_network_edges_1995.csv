@@ -1,0 +1,65 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1995,Allegheny,US,United States,Bangalore,IN,India,6
+1995,Allegheny,US,United States,Orange,US,United States,6
+1995,Bad Dürkheim,DE,Germany,Fußgönheim,DE,Germany,1
+1995,Bad Dürkheim,DE,Germany,Itaquaquecetuba,BR,Brazil,1
+1995,Bad Dürkheim,DE,Germany,Kirrweiler (Pfalz),DE,Germany,1
+1995,Bad Dürkheim,DE,Germany,Ludwigshafen am Rhein,DE,Germany,1
+1995,Bad Dürkheim,DE,Germany,Neuhofen,DE,Germany,1
+1995,Bangalore,IN,India,Orange,US,United States,2
+1995,Beijing,CN,China,Shizuishan Shì,CN,China,5
+1995,Berlin,DE,Germany,Ninhue,CL,Chile,1
+1995,Botafogo,BR,Brazil,Ilha do Governador,BR,Brazil,1
+1995,Botafogo,BR,Brazil,Jagarepagua,BR,Brazil,1
+1995,Botafogo,BR,Brazil,Mendes,BR,Brazil,1
+1995,Brussel,BE,Belgium,Chilpancingo de los Bravo,MX,Mexico,2
+1995,Brussel,BE,Belgium,Destelbergen,BE,Belgium,4
+1995,Brussel,BE,Belgium,Gent,BE,Belgium,8
+1995,Brussel,BE,Belgium,Iguala de la Independencia,MX,Mexico,2
+1995,Brussel,BE,Belgium,Zemst,BE,Belgium,4
+1995,Centro-Sul,BR,Brazil,Montgomery,US,United States,2
+1995,Chilpancingo de los Bravo,MX,Mexico,Destelbergen,BE,Belgium,1
+1995,Chilpancingo de los Bravo,MX,Mexico,Gent,BE,Belgium,2
+1995,Chilpancingo de los Bravo,MX,Mexico,Zemst,BE,Belgium,1
+1995,City of Cape Town,ZA,South Africa,Göttingen,DE,Germany,1
+1995,City of Cape Town,ZA,South Africa,Quedlinburg,DE,Germany,1
+1995,Dachau,DE,Germany,Passo do Sabao,BR,Brazil,1
+1995,Dallas,US,United States,Nkonkobe,ZA,South Africa,1
+1995,Destelbergen,BE,Belgium,Gent,BE,Belgium,4
+1995,Destelbergen,BE,Belgium,Iguala de la Independencia,MX,Mexico,1
+1995,Destelbergen,BE,Belgium,Zemst,BE,Belgium,2
+1995,Fußgönheim,DE,Germany,Itaquaquecetuba,BR,Brazil,1
+1995,Fußgönheim,DE,Germany,Kirrweiler (Pfalz),DE,Germany,1
+1995,Fußgönheim,DE,Germany,Ludwigshafen am Rhein,DE,Germany,1
+1995,Fußgönheim,DE,Germany,Neuhofen,DE,Germany,1
+1995,Gent,BE,Belgium,Iguala de la Independencia,MX,Mexico,2
+1995,Gent,BE,Belgium,Zemst,BE,Belgium,4
+1995,Guadalupe,MX,Mexico,San Pedro Garza García,MX,Mexico,1
+1995,Göttingen,DE,Germany,Quedlinburg,DE,Germany,1
+1995,Hampshire,US,United States,Mississauga,CA,Canada,1
+1995,Hampshire,US,United States,Niterói,BR,Brazil,1
+1995,Hangzhou,CN,China,Montigny-le-Bretonneux,FR,France,1
+1995,Hangzhou,CN,China,Sartrouville,FR,France,1
+1995,Harris,US,United States,San Pedro Garza García,MX,Mexico,1
+1995,Hermosillo,MX,Mexico,Middlesex,US,United States,4
+1995,Hermosillo,MX,Mexico,Montgomery,US,United States,1
+1995,Hermosillo,MX,Mexico,Radford,US,United States,1
+1995,Iguala de la Independencia,MX,Mexico,Zemst,BE,Belgium,1
+1995,Ilha do Governador,BR,Brazil,Jagarepagua,BR,Brazil,1
+1995,Ilha do Governador,BR,Brazil,Mendes,BR,Brazil,1
+1995,Itaquaquecetuba,BR,Brazil,Kirrweiler (Pfalz),DE,Germany,1
+1995,Itaquaquecetuba,BR,Brazil,Ludwigshafen am Rhein,DE,Germany,1
+1995,Itaquaquecetuba,BR,Brazil,Neuhofen,DE,Germany,1
+1995,Jagarepagua,BR,Brazil,Mendes,BR,Brazil,1
+1995,Juárez,MX,Mexico,Wayne,US,United States,2
+1995,Kirrweiler (Pfalz),DE,Germany,Ludwigshafen am Rhein,DE,Germany,1
+1995,Kirrweiler (Pfalz),DE,Germany,Neuhofen,DE,Germany,1
+1995,Ludwigshafen am Rhein,DE,Germany,Neuhofen,DE,Germany,1
+1995,Middlesex,US,United States,Montgomery,US,United States,4
+1995,Middlesex,US,United States,Radford,US,United States,4
+1995,Mississauga,CA,Canada,Niterói,BR,Brazil,1
+1995,Montgomery,US,United States,Radford,US,United States,1
+1995,Montigny-le-Bretonneux,FR,France,Sartrouville,FR,France,1
+1995,Oakland,US,United States,Se,BR,Brazil,2
+1995,Pima,US,United States,Shanghai,CN,China,1
+1995,Stuttgart,DE,Germany,Wuhan,CN,China,1

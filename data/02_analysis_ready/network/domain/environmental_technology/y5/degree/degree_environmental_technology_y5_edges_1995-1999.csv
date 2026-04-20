@@ -1,0 +1,288 @@
+city_1,country_1,city_2,country_2,weight,period
+Alameda,United States,Beijing,China,1,1995-1999
+Alameda,United States,Pima,United States,1,1995-1999
+Alameda,United States,Polk,United States,1,1995-1999
+Alginet,Spain,Kingston,Canada,2,1995-1999
+Alginet,Spain,Piracicaba,Brazil,1,1995-1999
+Alipur,India,Cheshire East,United Kingdom,1,1995-1999
+Alipur,India,Heiligenhaus,Germany,1,1995-1999
+Alipur,India,Lehigh,United States,2,1995-1999
+Alipur,India,London,United Kingdom,1,1995-1999
+Alipur,India,Norfolk,United States,1,1995-1999
+Alipur,India,Wycombe,United Kingdom,1,1995-1999
+Allegheny,United States,Bangalore,India,9,1995-1999
+Allegheny,United States,Beijing,China,1,1995-1999
+Allegheny,United States,Dane,United States,1,1995-1999
+Allegheny,United States,Orange,United States,9,1995-1999
+Antwerpen,Belgium,Bracknell Forest,United Kingdom,1,1995-1999
+Antwerpen,Belgium,Ekurhuleni,South Africa,1,1995-1999
+Antwerpen,Belgium,Frederick,United States,1,1995-1999
+Antwerpen,Belgium,Oostende,Belgium,1,1995-1999
+Antwerpen,Belgium,Würzburg,Germany,2,1995-1999
+Araraquara,Brazil,Itaim Bibi,Brazil,1,1995-1999
+Araraquara,Brazil,Moema,Brazil,1,1995-1999
+Araraquara,Brazil,Saúde,Brazil,3,1995-1999
+Ba,China,Orange,United States,1,1995-1999
+Bad Dürkheim,Germany,Fußgönheim,Germany,1,1995-1999
+Bad Dürkheim,Germany,Itaquaquecetuba,Brazil,1,1995-1999
+Bad Dürkheim,Germany,Kirrweiler (Pfalz),Germany,1,1995-1999
+Bad Dürkheim,Germany,Ludwigshafen am Rhein,Germany,1,1995-1999
+Bad Dürkheim,Germany,Neuhofen,Germany,1,1995-1999
+Bangalore,India,Lucknow,India,3,1995-1999
+Bangalore,India,Orange,United States,3,1995-1999
+Beijing,China,Changchun,China,1,1995-1999
+Beijing,China,Changsha,China,2,1995-1999
+Beijing,China,Daejeon,South Korea,2,1995-1999
+Beijing,China,Dane,United States,1,1995-1999
+Beijing,China,Goheung,South Korea,2,1995-1999
+Beijing,China,Lee,United States,6,1995-1999
+Beijing,China,Palm Beach,United States,1,1995-1999
+Beijing,China,Pima,United States,1,1995-1999
+Beijing,China,Polk,United States,1,1995-1999
+Beijing,China,Seoul,South Korea,3,1995-1999
+Beijing,China,Shanghai,China,4,1995-1999
+Beijing,China,Shizuishan Shì,China,5,1995-1999
+Beijing,China,Suwon,South Korea,1,1995-1999
+Beijing,China,Wonju,South Korea,1,1995-1999
+Beijing,China,Zhenjiang,China,2,1995-1999
+Benton,United States,Stellenbosch,South Africa,2,1995-1999
+Berlin,Germany,Ninhue,Chile,1,1995-1999
+Berlin,Germany,Santiago,Chile,1,1995-1999
+Bhopal,India,Nara,Japan,3,1995-1999
+Birmenstorf,Switzerland,Hausen,Switzerland,1,1995-1999
+Birmenstorf,Switzerland,Tianjin,China,1,1995-1999
+Boone,United States,Chandragiri,India,1,1995-1999
+Boone,United States,Hamilton,United States,3,1995-1999
+Boone,United States,Honolulu,United States,1,1995-1999
+Boone,United States,Marion,United States,7,1995-1999
+Bracknell Forest,United Kingdom,Ekurhuleni,South Africa,1,1995-1999
+Bracknell Forest,United Kingdom,Frederick,United States,1,1995-1999
+Bracknell Forest,United Kingdom,Oostende,Belgium,1,1995-1999
+Bracknell Forest,United Kingdom,Würzburg,Germany,2,1995-1999
+Broward,United States,New Haven,United States,1,1995-1999
+Broward,United States,Nkonkobe,South Africa,1,1995-1999
+Broward,United States,Oakland,United States,2,1995-1999
+Broward,United States,Wayne,United States,1,1995-1999
+Brussel,Belgium,Chilpancingo de los Bravo,Mexico,2,1995-1999
+Brussel,Belgium,Destelbergen,Belgium,4,1995-1999
+Brussel,Belgium,Gent,Belgium,8,1995-1999
+Brussel,Belgium,Iguala de la Independencia,Mexico,2,1995-1999
+Brussel,Belgium,Zemst,Belgium,4,1995-1999
+Bucks,United States,Santiago,Chile,2,1995-1999
+Centro,Brazil,Varzea do Caldas,Brazil,36,1995-1999
+Centro-Sul,Brazil,Lauro de Freitas,Brazil,1,1995-1999
+Centro-Sul,Brazil,Montgomery,United States,2,1995-1999
+Centro-Sul,Brazil,Noroeste,Brazil,1,1995-1999
+Centro-Sul,Brazil,Pampulha,Brazil,1,1995-1999
+Chandannagar,India,Chandigarh,India,12,1995-1999
+Chandannagar,India,Haora,India,3,1995-1999
+Chandigarh,India,Haora,India,4,1995-1999
+Chandragiri,India,Hamilton,United States,3,1995-1999
+Chandragiri,India,Honolulu,United States,1,1995-1999
+Chandragiri,India,Marion,United States,7,1995-1999
+Changchun,China,Daejeon,South Korea,2,1995-1999
+Changchun,China,Goheung,South Korea,4,1995-1999
+Changchun,China,Seoul,South Korea,1,1995-1999
+Changsha,China,Zhenjiang,China,1,1995-1999
+Cheshire East,United Kingdom,Heiligenhaus,Germany,1,1995-1999
+Cheshire East,United Kingdom,Lehigh,United States,1,1995-1999
+Cheshire East,United Kingdom,London,United Kingdom,1,1995-1999
+Cheshire East,United Kingdom,Wycombe,United Kingdom,1,1995-1999
+Chilpancingo de los Bravo,Mexico,Destelbergen,Belgium,1,1995-1999
+Chilpancingo de los Bravo,Mexico,Gent,Belgium,2,1995-1999
+Chilpancingo de los Bravo,Mexico,Zemst,Belgium,1,1995-1999
+Chirawa,India,Ilmenau,Germany,4,1995-1999
+Chirawa,India,München,Germany,4,1995-1999
+City of Cape Town,South Africa,Göttingen,Germany,1,1995-1999
+City of Cape Town,South Africa,Quedlinburg,Germany,1,1995-1999
+City of Johannesburg,South Africa,City of Tshwane,South Africa,1,1995-1999
+City of Johannesburg,South Africa,Ekurhuleni,South Africa,1,1995-1999
+City of Johannesburg,South Africa,Emfuleni,South Africa,1,1995-1999
+City of Johannesburg,South Africa,Lander,United States,2,1995-1999
+City of Johannesburg,South Africa,Metsimaholo,South Africa,2,1995-1999
+Contra Costa,United States,Mumbai,India,1,1995-1999
+Cook,United States,Rosales,Mexico,2,1995-1999
+Daejeon,South Korea,Goheung,South Korea,5,1995-1999
+Daejeon,South Korea,Seoul,South Korea,2,1995-1999
+Dalian,China,Tokyo,Japan,4,1995-1999
+Dalian,China,Yokohama,Japan,24,1995-1999
+Dallas,United States,Nkonkobe,South Africa,1,1995-1999
+Delhi,India,Faridabad,India,31,1995-1999
+Delhi,India,Lalpur,India,1,1995-1999
+Delhi,India,Montgomery,United States,6,1995-1999
+Delhi,India,Saint Louis,United States,1,1995-1999
+Delhi,India,San Diego,United States,1,1995-1999
+Destelbergen,Belgium,Gent,Belgium,4,1995-1999
+Destelbergen,Belgium,Iguala de la Independencia,Mexico,1,1995-1999
+Destelbergen,Belgium,Zemst,Belgium,2,1995-1999
+Dona Ana,United States,El Paso,United States,2,1995-1999
+Dona Ana,United States,Franklin,United States,1,1995-1999
+Dona Ana,United States,Juárez,Mexico,1,1995-1999
+Dülmen,Germany,Shanghai,China,1,1995-1999
+Ekurhuleni,South Africa,Emfuleni,South Africa,1,1995-1999
+Ekurhuleni,South Africa,Frederick,United States,1,1995-1999
+Ekurhuleni,South Africa,Metsimaholo,South Africa,2,1995-1999
+Ekurhuleni,South Africa,Mogale City,South Africa,2,1995-1999
+Ekurhuleni,South Africa,Oostende,Belgium,1,1995-1999
+Ekurhuleni,South Africa,Würzburg,Germany,2,1995-1999
+El Paso,United States,Franklin,United States,2,1995-1999
+El Paso,United States,Juárez,Mexico,2,1995-1999
+El Paso,United States,Rosales,Mexico,1,1995-1999
+Emfuleni,South Africa,Metsimaholo,South Africa,2,1995-1999
+Erie,United States,Essex,United States,1,1995-1999
+Erie,United States,Fairfield,United States,1,1995-1999
+Erie,United States,Hall,United States,1,1995-1999
+Erie,United States,Orange,United States,1,1995-1999
+Erie,United States,Se,Brazil,1,1995-1999
+Erie,United States,Ward,United States,1,1995-1999
+Erie,United States,Westchester,United States,1,1995-1999
+Espoo,Finland,Pori,Finland,4,1995-1999
+Espoo,Finland,Santiago,Chile,2,1995-1999
+Espoo,Finland,Ulvila,Finland,2,1995-1999
+Espoo,Finland,Vantaa,Finland,2,1995-1999
+Essex,United States,Fairfield,United States,1,1995-1999
+Essex,United States,Hall,United States,1,1995-1999
+Essex,United States,Orange,United States,1,1995-1999
+Essex,United States,Se,Brazil,1,1995-1999
+Essex,United States,Ward,United States,1,1995-1999
+Essex,United States,Westchester,United States,1,1995-1999
+Fairfield,United States,Hall,United States,1,1995-1999
+Fairfield,United States,Orange,United States,1,1995-1999
+Fairfield,United States,Se,Brazil,1,1995-1999
+Fairfield,United States,Ward,United States,1,1995-1999
+Fairfield,United States,Westchester,United States,1,1995-1999
+Faridabad,India,Lalpur,India,4,1995-1999
+Fort Tondiarpet,India,King,United States,2,1995-1999
+Fort Tondiarpet,India,Story,United States,1,1995-1999
+Franklin,United States,Juárez,Mexico,1,1995-1999
+Frederick,United States,Oostende,Belgium,1,1995-1999
+Frederick,United States,Würzburg,Germany,2,1995-1999
+Freguesia do Ó,Brazil,Tucuruvi,Brazil,1,1995-1999
+Fußgönheim,Germany,Itaquaquecetuba,Brazil,1,1995-1999
+Fußgönheim,Germany,Kirrweiler (Pfalz),Germany,1,1995-1999
+Fußgönheim,Germany,Ludwigshafen am Rhein,Germany,1,1995-1999
+Fußgönheim,Germany,Neuhofen,Germany,1,1995-1999
+Gent,Belgium,Iguala de la Independencia,Mexico,2,1995-1999
+Gent,Belgium,Zemst,Belgium,4,1995-1999
+Goheung,South Korea,Seoul,South Korea,2,1995-1999
+Guadalupe,Mexico,Huichapan,Mexico,1,1995-1999
+Guadalupe,Mexico,Monterrey,Mexico,4,1995-1999
+Guadalupe,Mexico,San Pedro Garza García,Mexico,6,1995-1999
+Gurgaon,India,Kirchheim b. München,Germany,1,1995-1999
+Göttingen,Germany,Quedlinburg,Germany,1,1995-1999
+Hall,United States,Orange,United States,1,1995-1999
+Hall,United States,Se,Brazil,1,1995-1999
+Hall,United States,Ward,United States,1,1995-1999
+Hall,United States,Westchester,United States,1,1995-1999
+Hamilton,United States,Honolulu,United States,3,1995-1999
+Hamilton,United States,Marion,United States,21,1995-1999
+Hangzhou,China,Montgomery,United States,2,1995-1999
+Hangzhou,China,Santa Clara,United States,1,1995-1999
+Harris,United States,San Pedro Garza García,Mexico,1,1995-1999
+Hausen,Switzerland,Tianjin,China,1,1995-1999
+Heiligenhaus,Germany,Lehigh,United States,1,1995-1999
+Heiligenhaus,Germany,London,United Kingdom,1,1995-1999
+Heiligenhaus,Germany,Wycombe,United Kingdom,1,1995-1999
+Hermosillo,Mexico,Middlesex,United States,4,1995-1999
+Hermosillo,Mexico,Montgomery,United States,1,1995-1999
+Hermosillo,Mexico,Radford,United States,1,1995-1999
+Hillerse,Germany,Leuven,Belgium,1,1995-1999
+Hillerse,Germany,Santa Isabel Cholula,Mexico,1,1995-1999
+Honolulu,United States,Marion,United States,7,1995-1999
+Huddinge,Sweden,Johnson,United States,1,1995-1999
+Huddinge,Sweden,Mumbai,India,1,1995-1999
+Huddinge,Sweden,Stockholm,Sweden,2,1995-1999
+Huichapan,Mexico,Monterrey,Mexico,2,1995-1999
+Huichapan,Mexico,San Pedro Garza García,Mexico,2,1995-1999
+Iguala de la Independencia,Mexico,Zemst,Belgium,1,1995-1999
+Ilmenau,Germany,München,Germany,2,1995-1999
+Itaim Bibi,Brazil,Moema,Brazil,1,1995-1999
+Itaim Bibi,Brazil,Saúde,Brazil,3,1995-1999
+Itaquaquecetuba,Brazil,Kirrweiler (Pfalz),Germany,1,1995-1999
+Itaquaquecetuba,Brazil,Ludwigshafen am Rhein,Germany,1,1995-1999
+Itaquaquecetuba,Brazil,Neuhofen,Germany,1,1995-1999
+Johnson,United States,Mumbai,India,1,1995-1999
+Johnson,United States,Stockholm,Sweden,2,1995-1999
+King,United States,Story,United States,2,1995-1999
+Kingston,Canada,Piracicaba,Brazil,2,1995-1999
+Kirrweiler (Pfalz),Germany,Ludwigshafen am Rhein,Germany,1,1995-1999
+Kirrweiler (Pfalz),Germany,Neuhofen,Germany,1,1995-1999
+Kunming,China,Wayne,United States,1,1995-1999
+Lausanne,Switzerland,Santa Teresa,Brazil,1,1995-1999
+Lehigh,United States,London,United Kingdom,1,1995-1999
+Lehigh,United States,Norfolk,United States,1,1995-1999
+Lehigh,United States,Wycombe,United Kingdom,1,1995-1999
+Leuven,Belgium,Santa Isabel Cholula,Mexico,1,1995-1999
+London,United Kingdom,Wycombe,United Kingdom,1,1995-1999
+Lorena,Brazil,Moji-Mirim,Brazil,1,1995-1999
+Los Angeles,United States,Nkonkobe,South Africa,1,1995-1999
+Los Angeles,United States,Oakland,United States,1,1995-1999
+Lucknow,India,Mohanlalganj,India,3,1995-1999
+Ludwigshafen am Rhein,Germany,Neuhofen,Germany,1,1995-1999
+Middlesex,United States,Montgomery,United States,4,1995-1999
+Middlesex,United States,Radford,United States,4,1995-1999
+Middlesex,United States,Suffolk,United States,1,1995-1999
+Middlesex,United States,Thane,India,1,1995-1999
+Milwaukee,United States,Santa Cecília,Brazil,2,1995-1999
+Milwaukee,United States,Waukesha,United States,2,1995-1999
+Moema,Brazil,Saúde,Brazil,4,1995-1999
+Moema,Brazil,Se,Brazil,1,1995-1999
+Moema,Brazil,São Caetano do Sul,Brazil,1,1995-1999
+Monterrey,Mexico,San Pedro Garza García,Mexico,19,1995-1999
+Montgomery,United States,Pima,United States,1,1995-1999
+Montgomery,United States,Radford,United States,1,1995-1999
+Montgomery,United States,Saint Louis,United States,3,1995-1999
+Montgomery,United States,San Diego,United States,3,1995-1999
+Montgomery,United States,Santa Clara,United States,2,1995-1999
+Montgomery,United States,Santiago,Chile,1,1995-1999
+Montgomery,United States,Shanghai,China,1,1995-1999
+Mumbai,India,Stockholm,Sweden,2,1995-1999
+New Haven,United States,Nkonkobe,South Africa,1,1995-1999
+New Haven,United States,Oakland,United States,2,1995-1999
+New Haven,United States,Se,Brazil,1,1995-1999
+New Haven,United States,Wayne,United States,1,1995-1999
+Nkonkobe,South Africa,Oakland,United States,3,1995-1999
+Nkonkobe,South Africa,Wayne,United States,1,1995-1999
+Noroeste,Brazil,Pampulha,Brazil,1,1995-1999
+Oakland,United States,Se,Brazil,2,1995-1999
+Oakland,United States,Wayne,United States,2,1995-1999
+Oostende,Belgium,Würzburg,Germany,2,1995-1999
+Orange,United States,Se,Brazil,1,1995-1999
+Orange,United States,Ward,United States,1,1995-1999
+Orange,United States,Westchester,United States,1,1995-1999
+Pima,United States,Polk,United States,1,1995-1999
+Pima,United States,Santiago,Chile,1,1995-1999
+Pima,United States,Shanghai,China,2,1995-1999
+Pohang,South Korea,Seoul,South Korea,1,1995-1999
+Pohang,South Korea,Ulsan,China,1,1995-1999
+Pori,Finland,Santiago,Chile,2,1995-1999
+Pori,Finland,Ulvila,Finland,2,1995-1999
+Pori,Finland,Vantaa,Finland,2,1995-1999
+Pune,India,Sasvad,India,2,1995-1999
+Pune,India,Schenectady,United States,8,1995-1999
+Pune,India,Vanderburgh,United States,1,1995-1999
+Ribeirao Preto,Brazil,Se,Brazil,2,1995-1999
+Ribeirao Preto,Brazil,Suffolk,United States,1,1995-1999
+San Diego,United States,Shanghai,China,3,1995-1999
+Santa Cecília,Brazil,Waukesha,United States,1,1995-1999
+Santiago,Chile,Ulvila,Finland,1,1995-1999
+Santiago,Chile,Vantaa,Finland,1,1995-1999
+Sasvad,India,Schenectady,United States,4,1995-1999
+Saúde,Brazil,Se,Brazil,1,1995-1999
+Saúde,Brazil,São Caetano do Sul,Brazil,1,1995-1999
+Se,Brazil,São Caetano do Sul,Brazil,1,1995-1999
+Se,Brazil,Ward,United States,1,1995-1999
+Se,Brazil,Westchester,United States,1,1995-1999
+Seoul,South Korea,Suwon,South Korea,1,1995-1999
+Seoul,South Korea,Ulsan,China,1,1995-1999
+Seoul,South Korea,Wonju,South Korea,1,1995-1999
+Shanghai,China,Shenzhen,China,1,1995-1999
+Shanghai,China,Walldorf,Germany,1,1995-1999
+Shanghai,China,Westchester,United States,1,1995-1999
+Stuttgart,Germany,Wuhan,China,2,1995-1999
+Suffolk,United States,Thane,India,1,1995-1999
+Suwon,South Korea,Wonju,South Korea,1,1995-1999
+Tokyo,Japan,Yokohama,Japan,24,1995-1999
+Ulvila,Finland,Vantaa,Finland,1,1995-1999
+Ward,United States,Westchester,United States,1,1995-1999
+Xinghua,China,York,United States,1,1995-1999

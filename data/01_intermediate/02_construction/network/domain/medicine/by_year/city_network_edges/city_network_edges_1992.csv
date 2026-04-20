@@ -1,0 +1,140 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1992,Ajmer,IN,India,Cook,US,United States,1
+1992,Ajmer,IN,India,Erie,US,United States,1
+1992,Alachua,US,United States,Miyazaki,JP,Japan,5
+1992,Alachua,US,United States,Mumbai,IN,India,2
+1992,Alachua,US,United States,Viçosa,BR,Brazil,5
+1992,Allegheny,US,United States,Shenyang Shì,CN,China,2
+1992,Arapahoe,US,United States,Cuernavaca,MX,Mexico,1
+1992,Arapahoe,US,United States,New York,US,United States,2
+1992,Aurangabad,IN,India,Idstein,DE,Germany,1
+1992,Aurangabad,IN,India,Kalyan,IN,India,1
+1992,Aurangabad,IN,India,Kelkheim (Taunus),DE,Germany,1
+1992,Aurangabad,IN,India,Mumbai,IN,India,2
+1992,Aurangabad,IN,India,Niedernhausen,DE,Germany,1
+1992,Bangalore,IN,India,Montgomery,US,United States,2
+1992,Bangalore,IN,India,Worcester,US,United States,2
+1992,Beijing,CN,China,Cataguases,BR,Brazil,1
+1992,Beijing,CN,China,Dane,US,United States,1
+1992,Beijing,CN,China,Gif-sur-Yvette,FR,France,3
+1992,Beijing,CN,China,Gometz-la-Ville,FR,France,2
+1992,Beijing,CN,China,Hilden,DE,Germany,2
+1992,Beijing,CN,China,Juvisy-sur-Orge,FR,France,1
+1992,Beijing,CN,China,Les Ulis,FR,France,4
+1992,Beijing,CN,China,Milano,IT,Italy,2
+1992,Beijing,CN,China,Morsang-sur-Orge,FR,France,1
+1992,Beijing,CN,China,Palaiseau,FR,France,2
+1992,Beijing,CN,China,Rajahmundry,IN,India,1
+1992,Beijing,CN,China,San Mateo,US,United States,3
+1992,Beijing,CN,China,Wuppertal,DE,Germany,4
+1992,Berlin,DE,Germany,Cuernavaca,MX,Mexico,13
+1992,Bombay,IN,India,Mumbai,IN,India,1
+1992,Cambridge,IN,India,Montgomery,US,United States,1
+1992,Cataguases,BR,Brazil,Gif-sur-Yvette,FR,France,1
+1992,Cataguases,BR,Brazil,Gometz-la-Ville,FR,France,1
+1992,Cataguases,BR,Brazil,Hilden,DE,Germany,1
+1992,Cataguases,BR,Brazil,Juvisy-sur-Orge,FR,France,1
+1992,Cataguases,BR,Brazil,Les Ulis,FR,France,2
+1992,Cataguases,BR,Brazil,Palaiseau,FR,France,1
+1992,Cataguases,BR,Brazil,Wuppertal,DE,Germany,2
+1992,Champaign,US,United States,Nkonkobe,ZA,South Africa,1
+1992,Champaign,US,United States,Oakland,US,United States,1
+1992,Chizhou,CN,China,King,US,United States,1
+1992,Chizhou,CN,China,Pierce,US,United States,1
+1992,Chongqing,CN,China,Kamen,DE,Germany,1
+1992,Chongqing,CN,China,Lindlar,DE,Germany,1
+1992,Chongqing,CN,China,Wuppertal,DE,Germany,1
+1992,City of Johannesburg,ZA,South Africa,King,US,United States,1
+1992,City of Tshwane,ZA,South Africa,Queens,US,United States,1
+1992,Cook,US,United States,Erie,US,United States,1
+1992,Cuernavaca,MX,Mexico,Göteborg,SE,Sweden,1
+1992,Cuernavaca,MX,Mexico,New York,US,United States,2
+1992,Dane,US,United States,Milano,IT,Italy,4
+1992,Dane,US,United States,Rajahmundry,IN,India,1
+1992,Dane,US,United States,Vinukonda,IN,India,1
+1992,Distrito Federal,MX,Mexico,San Diego,US,United States,2
+1992,Eugenio de Melo,BR,Brazil,São José dos Campos,BR,Brazil,1
+1992,Fulton,US,United States,Tijuana,MX,Mexico,1
+1992,Gif-sur-Yvette,FR,France,Gometz-la-Ville,FR,France,3
+1992,Gif-sur-Yvette,FR,France,Hilden,DE,Germany,3
+1992,Gif-sur-Yvette,FR,France,Juvisy-sur-Orge,FR,France,1
+1992,Gif-sur-Yvette,FR,France,Les Ulis,FR,France,6
+1992,Gif-sur-Yvette,FR,France,Morsang-sur-Orge,FR,France,2
+1992,Gif-sur-Yvette,FR,France,Palaiseau,FR,France,3
+1992,Gif-sur-Yvette,FR,France,Wuppertal,DE,Germany,6
+1992,Gometz-la-Ville,FR,France,Hilden,DE,Germany,2
+1992,Gometz-la-Ville,FR,France,Juvisy-sur-Orge,FR,France,1
+1992,Gometz-la-Ville,FR,France,Les Ulis,FR,France,4
+1992,Gometz-la-Ville,FR,France,Morsang-sur-Orge,FR,France,1
+1992,Gometz-la-Ville,FR,France,Palaiseau,FR,France,2
+1992,Gometz-la-Ville,FR,France,Wuppertal,DE,Germany,4
+1992,Göteborg,SE,Sweden,Hingoli,IN,India,12
+1992,Göteborg,SE,Sweden,Mölndal,SE,Sweden,12
+1992,Göteborg,SE,Sweden,Partille,SE,Sweden,12
+1992,Hamilton,US,United States,Larimer,US,United States,1
+1992,Hamilton,US,United States,Nicolás Romero,MX,Mexico,1
+1992,Hamilton,US,United States,Worcester,US,United States,1
+1992,Hilden,DE,Germany,Juvisy-sur-Orge,FR,France,1
+1992,Hilden,DE,Germany,Les Ulis,FR,France,4
+1992,Hilden,DE,Germany,Morsang-sur-Orge,FR,France,1
+1992,Hilden,DE,Germany,Palaiseau,FR,France,2
+1992,Hilden,DE,Germany,Wuppertal,DE,Germany,4
+1992,Hillsborough,US,United States,Maribyrnong,AU,Australia,1
+1992,Hillsborough,US,United States,Nkonkobe,ZA,South Africa,2
+1992,Hillsborough,US,United States,Pinellas,US,United States,1
+1992,Hingoli,IN,India,Mölndal,SE,Sweden,3
+1992,Hingoli,IN,India,Partille,SE,Sweden,3
+1992,Idstein,DE,Germany,Kalyan,IN,India,1
+1992,Idstein,DE,Germany,Kelkheim (Taunus),DE,Germany,5
+1992,Idstein,DE,Germany,Mainz,DE,Germany,1
+1992,Idstein,DE,Germany,Mumbai,IN,India,15
+1992,Idstein,DE,Germany,Niedernhausen,DE,Germany,4
+1992,Jinhua,CN,China,Middlesex,US,United States,1
+1992,Jinhua,CN,China,Somerset,US,United States,1
+1992,Juvisy-sur-Orge,FR,France,Les Ulis,FR,France,2
+1992,Juvisy-sur-Orge,FR,France,Palaiseau,FR,France,1
+1992,Juvisy-sur-Orge,FR,France,Wuppertal,DE,Germany,2
+1992,Kalyan,IN,India,Kelkheim (Taunus),DE,Germany,1
+1992,Kalyan,IN,India,Mumbai,IN,India,2
+1992,Kalyan,IN,India,Niedernhausen,DE,Germany,1
+1992,Kamen,DE,Germany,Lindlar,DE,Germany,1
+1992,Kamen,DE,Germany,Wuppertal,DE,Germany,1
+1992,Kelkheim (Taunus),DE,Germany,Mainz,DE,Germany,2
+1992,Kelkheim (Taunus),DE,Germany,Mumbai,IN,India,19
+1992,Kelkheim (Taunus),DE,Germany,Niedernhausen,DE,Germany,5
+1992,King,US,United States,Pierce,US,United States,1
+1992,Königstein im Taunus,DE,Germany,Mumbai,IN,India,7
+1992,La Salle,US,United States,New London,US,United States,2
+1992,La Salle,US,United States,Thane,IN,India,1
+1992,Larimer,US,United States,Nicolás Romero,MX,Mexico,1
+1992,Larimer,US,United States,Worcester,US,United States,1
+1992,Les Ulis,FR,France,Morsang-sur-Orge,FR,France,2
+1992,Les Ulis,FR,France,Palaiseau,FR,France,4
+1992,Les Ulis,FR,France,Wuppertal,DE,Germany,8
+1992,Lindlar,DE,Germany,Wuppertal,DE,Germany,1
+1992,London,CA,Canada,Mumbai,IN,India,2
+1992,Lugano,CH,Switzerland,Se,BR,Brazil,1
+1992,Mainz,DE,Germany,Mumbai,IN,India,4
+1992,Mainz,DE,Germany,Niedernhausen,DE,Germany,1
+1992,Maribyrnong,AU,Australia,Nkonkobe,ZA,South Africa,2
+1992,Maribyrnong,AU,Australia,Pinellas,US,United States,1
+1992,Middlesex,US,United States,Somerset,US,United States,1
+1992,Milano,IT,Italy,Rajahmundry,IN,India,2
+1992,Milano,IT,Italy,Vinukonda,IN,India,2
+1992,Miyazaki,JP,Japan,Viçosa,BR,Brazil,1
+1992,Montgomery,US,United States,Worcester,US,United States,1
+1992,Morsang-sur-Orge,FR,France,Palaiseau,FR,France,1
+1992,Morsang-sur-Orge,FR,France,Wuppertal,DE,Germany,2
+1992,Mumbai,IN,India,Niedernhausen,DE,Germany,15
+1992,Mölndal,SE,Sweden,Partille,SE,Sweden,3
+1992,New London,US,United States,Thane,IN,India,2
+1992,Nicolás Romero,MX,Mexico,Worcester,US,United States,1
+1992,Nkonkobe,ZA,South Africa,Oakland,US,United States,1
+1992,Nkonkobe,ZA,South Africa,Pinellas,US,United States,2
+1992,Orange,US,United States,Somerset,US,United States,1
+1992,Orange,US,United States,Wuhan,CN,China,1
+1992,Palaiseau,FR,France,Wuppertal,DE,Germany,4
+1992,San Diego,US,United States,Se,BR,Brazil,1
+1992,Scurry,US,United States,Se,BR,Brazil,1
+1992,Se,BR,Brazil,São José dos Campos,BR,Brazil,3
+1992,Somerset,US,United States,Wuhan,CN,China,1

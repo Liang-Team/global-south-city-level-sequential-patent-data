@@ -1,0 +1,105 @@
+city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight,period
+Adams,US,United States,Distrito Federal,MX,Mexico,1,1980-1984
+Aesch,CH,Switzerland,Alipur,IN,India,1,1980-1984
+Atizapán de Zaragoza,MX,Mexico,Westchester,US,United States,2,1980-1984
+Aurangabad,IN,India,Idstein,DE,Germany,2,1980-1984
+Aurangabad,IN,India,Kelkheim (Taunus),DE,Germany,4,1980-1984
+Aurangabad,IN,India,Marburg,DE,Germany,4,1980-1984
+Aurangabad,IN,India,Mumbai,IN,India,6,1980-1984
+Aurangabad,IN,India,Schwalbach am Taunus,DE,Germany,2,1980-1984
+Beijing,CN,China,Fairfield,US,United States,1,1980-1984
+Beijing,CN,China,Salt Lake,US,United States,1,1980-1984
+Bergen,US,United States,Mumbai,IN,India,1,1980-1984
+Bergen,US,United States,Passaic,US,United States,1,1980-1984
+Berlin,DE,Germany,City of Johannesburg,ZA,South Africa,2,1980-1984
+Bernalillo,US,United States,Shanghai,CN,China,2,1980-1984
+Bombay,IN,India,Gotha,DE,Germany,1,1980-1984
+Bombay,IN,India,Idstein,DE,Germany,1,1980-1984
+Bombay,IN,India,Kelkheim (Taunus),DE,Germany,2,1980-1984
+Bombay,IN,India,Marburg,DE,Germany,9,1980-1984
+Bombay,IN,India,Mittenwalde,DE,Germany,1,1980-1984
+Bombay,IN,India,Mumbai,IN,India,13,1980-1984
+Bombay,IN,India,Nassau,US,United States,1,1980-1984
+Bombay,IN,India,Thane,IN,India,1,1980-1984
+Boroondara,AU,Australia,Port Phillip,AU,Australia,1,1980-1984
+Boroondara,AU,Australia,Shanghai,CN,China,1,1980-1984
+Bronx,US,United States,Fairfield,US,United States,1,1980-1984
+Bronx,US,United States,Mainz,DE,Germany,1,1980-1984
+Bronx,US,United States,New York,US,United States,1,1980-1984
+Bronx,US,United States,Queens,US,United States,1,1980-1984
+Bronx,US,United States,Se,BR,Brazil,1,1980-1984
+Bry-sur-Marne,FR,France,Orcet,FR,France,1,1980-1984
+Bry-sur-Marne,FR,France,Reynosa,MX,Mexico,1,1980-1984
+Cass,US,United States,Distrito Federal,MX,Mexico,1,1980-1984
+Cass,US,United States,Elkhart,US,United States,1,1980-1984
+Centro,BR,Brazil,Cuyahoga,US,United States,1,1980-1984
+Centro,BR,Brazil,Los Angeles,US,United States,1,1980-1984
+Champaign,US,United States,Distrito Federal,MX,Mexico,1,1980-1984
+Champaign,US,United States,Naucalpan de Juárez,MX,Mexico,1,1980-1984
+Charlottesville,US,United States,City of Johannesburg,ZA,South Africa,2,1980-1984
+City of Johannesburg,ZA,South Africa,The Msunduzi,ZA,South Africa,2,1980-1984
+City of Tshwane,ZA,South Africa,Tlokwe City Council,ZA,South Africa,15,1980-1984
+Coatzacoalcos,MX,Mexico,Santa Clara,US,United States,1,1980-1984
+Cona,CN,China,Heidelberg,DE,Germany,1,1980-1984
+Cona,CN,China,Sandhausen,DE,Germany,1,1980-1984
+Cuernavaca,MX,Mexico,Miami-Dade,US,United States,2,1980-1984
+Cuernavaca,MX,Mexico,Putnam,US,United States,3,1980-1984
+Cuernavaca,MX,Mexico,Seminole,US,United States,1,1980-1984
+Delhi,IN,India,Douglas,US,United States,1,1980-1984
+Distrito Federal,MX,Mexico,Dupage,US,United States,4,1980-1984
+Distrito Federal,MX,Mexico,Elkhart,US,United States,1,1980-1984
+Distrito Federal,MX,Mexico,Orange,US,United States,1,1980-1984
+Distrito Federal,MX,Mexico,Santa Clara,US,United States,6,1980-1984
+Ethekwini,ZA,South Africa,Weidenbach,DE,Germany,2,1980-1984
+Fairfield,US,United States,Mainz,DE,Germany,1,1980-1984
+Fairfield,US,United States,New York,US,United States,1,1980-1984
+Fairfield,US,United States,Queens,US,United States,1,1980-1984
+Fairfield,US,United States,Salt Lake,US,United States,1,1980-1984
+Fairfield,US,United States,Se,BR,Brazil,1,1980-1984
+Gotha,DE,Germany,Marburg,DE,Germany,2,1980-1984
+Gotha,DE,Germany,Mittenwalde,DE,Germany,1,1980-1984
+Gotha,DE,Germany,Mumbai,IN,India,2,1980-1984
+Gotha,DE,Germany,Thane,IN,India,1,1980-1984
+Heidelberg,DE,Germany,Sandhausen,DE,Germany,1,1980-1984
+Hingoli,IN,India,Nacka,SE,Sweden,1,1980-1984
+Hingoli,IN,India,Stockholm,SE,Sweden,1,1980-1984
+Hingoli,IN,India,Umeå,SE,Sweden,2,1980-1984
+Hingoli,IN,India,Vallentuna,SE,Sweden,1,1980-1984
+Ibiúna,BR,Brazil,Perdizes,BR,Brazil,1,1980-1984
+Idstein,DE,Germany,Kelkheim (Taunus),DE,Germany,4,1980-1984
+Idstein,DE,Germany,Marburg,DE,Germany,5,1980-1984
+Idstein,DE,Germany,Mumbai,IN,India,9,1980-1984
+Idstein,DE,Germany,Schwalbach am Taunus,DE,Germany,2,1980-1984
+Kelkheim (Taunus),DE,Germany,Marburg,DE,Germany,8,1980-1984
+Kelkheim (Taunus),DE,Germany,Mumbai,IN,India,18,1980-1984
+Kelkheim (Taunus),DE,Germany,Schwalbach am Taunus,DE,Germany,4,1980-1984
+Mainz,DE,Germany,New York,US,United States,1,1980-1984
+Mainz,DE,Germany,Queens,US,United States,1,1980-1984
+Mainz,DE,Germany,Se,BR,Brazil,1,1980-1984
+Marburg,DE,Germany,Mittenwalde,DE,Germany,2,1980-1984
+Marburg,DE,Germany,Mumbai,IN,India,19,1980-1984
+Marburg,DE,Germany,Schwalbach am Taunus,DE,Germany,4,1980-1984
+Marburg,DE,Germany,Thane,IN,India,2,1980-1984
+Marin,US,United States,Patna,IN,India,1,1980-1984
+Marin,US,United States,San Francisco,US,United States,1,1980-1984
+Miami-Dade,US,United States,Putnam,US,United States,2,1980-1984
+Mittenwalde,DE,Germany,Mumbai,IN,India,2,1980-1984
+Mittenwalde,DE,Germany,Thane,IN,India,1,1980-1984
+Mumbai,IN,India,Passaic,US,United States,1,1980-1984
+Mumbai,IN,India,Schwalbach am Taunus,DE,Germany,6,1980-1984
+Mumbai,IN,India,Thane,IN,India,2,1980-1984
+Nacka,SE,Sweden,Stockholm,SE,Sweden,1,1980-1984
+Nacka,SE,Sweden,Vallentuna,SE,Sweden,1,1980-1984
+New York,US,United States,Queens,US,United States,1,1980-1984
+New York,US,United States,Se,BR,Brazil,1,1980-1984
+Nkonkobe,ZA,South Africa,Oakland,US,United States,1,1980-1984
+Nkonkobe,ZA,South Africa,Wayne,US,United States,1,1980-1984
+Oakland,US,United States,Wayne,US,United States,1,1980-1984
+Orcet,FR,France,Reynosa,MX,Mexico,1,1980-1984
+Patna,IN,India,San Francisco,US,United States,1,1980-1984
+Port Phillip,AU,Australia,Shanghai,CN,China,1,1980-1984
+Putnam,US,United States,Seminole,US,United States,1,1980-1984
+Qingdao,CN,China,Sandhausen,DE,Germany,1,1980-1984
+Queens,US,United States,Se,BR,Brazil,1,1980-1984
+Shanghai,CN,China,Travis,US,United States,1,1980-1984
+Stockholm,SE,Sweden,Vallentuna,SE,Sweden,1,1980-1984

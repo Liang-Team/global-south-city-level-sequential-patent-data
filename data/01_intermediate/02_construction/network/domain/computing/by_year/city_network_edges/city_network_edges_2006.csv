@@ -1,0 +1,3014 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+2006,Aachen,DE,Germany,Bangalore,IN,India,1
+2006,Aachen,DE,Germany,Duisburg,DE,Germany,1
+2006,Aachen,DE,Germany,Essen,DE,Germany,1
+2006,Aachen,DE,Germany,Shanghai,CN,China,1
+2006,Aachen,DE,Germany,Shenzhen,CN,China,1
+2006,Aachen,DE,Germany,Velbert,DE,Germany,1
+2006,Aalen,DE,Germany,Shenzhen,CN,China,1
+2006,Abbeville,US,United States,Shijiazhuang,CN,China,1
+2006,Addanki,IN,India,Bhopal,IN,India,2
+2006,Addanki,IN,India,Delhi,IN,India,2
+2006,Addanki,IN,India,Saharanpur,IN,India,2
+2006,Agra,IN,India,Delhi,IN,India,1
+2006,Agra,IN,India,Hyderabad,IN,India,1
+2006,Agra,IN,India,King,US,United States,1
+2006,Agra,IN,India,Mumbai,IN,India,1
+2006,Ahmadabad,IN,India,Bangalore,IN,India,1
+2006,Ahmadabad,IN,India,Chester,US,United States,2
+2006,Ahmadabad,IN,India,Collin,US,United States,1
+2006,Ahmadabad,IN,India,Cook,US,United States,1
+2006,Ahmadabad,IN,India,Dallas,US,United States,1
+2006,Ahmadabad,IN,India,Hamilton,US,United States,2
+2006,Ahmadabad,IN,India,Mumbai,IN,India,4
+2006,Ahmadabad,IN,India,Thane,IN,India,1
+2006,Alachua,US,United States,Beijing,CN,China,1
+2006,Alachua,US,United States,Shenzhen,CN,China,1
+2006,Alamance,US,United States,Beijing,CN,China,1
+2006,Alamance,US,United States,Forsyth,US,United States,1
+2006,Alameda,US,United States,Anyang,CN,China,2
+2006,Alameda,US,United States,Bangalore,IN,India,57
+2006,Alameda,US,United States,Beijing,CN,China,6
+2006,Alameda,US,United States,Chaves,US,United States,1
+2006,Alameda,US,United States,Chengdu,CN,China,2
+2006,Alameda,US,United States,Chester,US,United States,1
+2006,Alameda,US,United States,Coimbatore,IN,India,2
+2006,Alameda,US,United States,Contra Costa,US,United States,5
+2006,Alameda,US,United States,Crawford,US,United States,1
+2006,Alameda,US,United States,Dadri,IN,India,1
+2006,Alameda,US,United States,Dallas,US,United States,1
+2006,Alameda,US,United States,Dane,US,United States,1
+2006,Alameda,US,United States,Delhi,IN,India,4
+2006,Alameda,US,United States,Essex,US,United States,4
+2006,Alameda,US,United States,Fairfield,US,United States,1
+2006,Alameda,US,United States,Fort Tondiarpet,IN,India,13
+2006,Alameda,US,United States,Hangzhou,CN,China,2
+2006,Alameda,US,United States,Hefei,CN,China,1
+2006,Alameda,US,United States,Hyderabad,IN,India,3
+2006,Alameda,US,United States,Jiangbei,CN,China,1
+2006,Alameda,US,United States,Johnson,US,United States,2
+2006,Alameda,US,United States,King,US,United States,2
+2006,Alameda,US,United States,Knox,US,United States,1
+2006,Alameda,US,United States,Lafayette,US,United States,1
+2006,Alameda,US,United States,Miami-Dade,US,United States,1
+2006,Alameda,US,United States,Middlesex,US,United States,1
+2006,Alameda,US,United States,Monmouth,US,United States,1
+2006,Alameda,US,United States,Montgomery,US,United States,2
+2006,Alameda,US,United States,Moscow City,RU,Russia,8
+2006,Alameda,US,United States,Nanjing,CN,China,1
+2006,Alameda,US,United States,New London,US,United States,4
+2006,Alameda,US,United States,Orange,US,United States,2
+2006,Alameda,US,United States,Placer,US,United States,1
+2006,Alameda,US,United States,Pune,IN,India,8
+2006,Alameda,US,United States,San Diego,US,United States,1
+2006,Alameda,US,United States,San Francisco,US,United States,11
+2006,Alameda,US,United States,San Mateo,US,United States,3
+2006,Alameda,US,United States,Santa Barbara,US,United States,1
+2006,Alameda,US,United States,Santa Clara,US,United States,75
+2006,Alameda,US,United States,Santa Cruz,US,United States,1
+2006,Alameda,US,United States,Seminole,US,United States,1
+2006,Alameda,US,United States,Shanghai,CN,China,20
+2006,Alameda,US,United States,Shenzhen,CN,China,2
+2006,Alameda,US,United States,Travis,US,United States,16
+2006,Alameda,US,United States,Turaiyur,IN,India,1
+2006,Alameda,US,United States,Vadodara,IN,India,1
+2006,Alameda,US,United States,Vinukonda,IN,India,1
+2006,Alameda,US,United States,Washington,US,United States,1
+2006,Alameda,US,United States,Whatcom,US,United States,5
+2006,Alameda,US,United States,Williamson,US,United States,6
+2006,Alameda,US,United States,Worcester,US,United States,1
+2006,Alameda,US,United States,Zhangjiakou,CN,China,1
+2006,Albany,US,United States,Saratoga,US,United States,2
+2006,Albany,US,United States,Turaiyur,IN,India,2
+2006,Alexandria,US,United States,Beijing,CN,China,4
+2006,Alexandria,US,United States,Santa Clara,US,United States,7
+2006,Alheim,DE,Germany,Alpnach,CH,Switzerland,1
+2006,Alheim,DE,Germany,Angelbachtal,DE,Germany,2
+2006,Alheim,DE,Germany,Bad Schönborn,DE,Germany,1
+2006,Alheim,DE,Germany,Bangalore,IN,India,2
+2006,Alheim,DE,Germany,Budapesti,HU,Hungary,1
+2006,Alheim,DE,Germany,Dielheim,DE,Germany,1
+2006,Alheim,DE,Germany,Gaiberg,DE,Germany,1
+2006,Alheim,DE,Germany,Goslar,DE,Germany,1
+2006,Alheim,DE,Germany,Heidelberg,DE,Germany,9
+2006,Alheim,DE,Germany,Karlsruhe,DE,Germany,1
+2006,Alheim,DE,Germany,Landau in der Pfalz,DE,Germany,1
+2006,Alheim,DE,Germany,Leimen,DE,Germany,1
+2006,Alheim,DE,Germany,Mannheim,DE,Germany,2
+2006,Alheim,DE,Germany,Mühlhausen,DE,Germany,1
+2006,Alheim,DE,Germany,Nußloch,DE,Germany,1
+2006,Alheim,DE,Germany,Nürtingen,DE,Germany,1
+2006,Alheim,DE,Germany,Offenbach am Main,DE,Germany,1
+2006,Alheim,DE,Germany,Philippsburg,DE,Germany,1
+2006,Alheim,DE,Germany,Saarbrücken,DE,Germany,1
+2006,Alheim,DE,Germany,Sandhausen,DE,Germany,1
+2006,Alheim,DE,Germany,Schwetzingen,DE,Germany,1
+2006,Alheim,DE,Germany,Sinsheim,DE,Germany,1
+2006,Alheim,DE,Germany,Walldorf,DE,Germany,7
+2006,Alheim,DE,Germany,Weinheim,DE,Germany,1
+2006,Alheim,DE,Germany,Wiesloch,DE,Germany,3
+2006,Alheim,DE,Germany,Worms,DE,Germany,1
+2006,Aligarh,IN,India,Cook,US,United States,1
+2006,Aligarh,IN,India,Hosdurg,IN,India,1
+2006,Aligarh,IN,India,Middlesex,US,United States,1
+2006,Aligarh,IN,India,Wake,US,United States,1
+2006,Alipur,IN,India,Alwaye,IN,India,1
+2006,Alipur,IN,India,Bangalore,IN,India,9
+2006,Alipur,IN,India,Berks,US,United States,2
+2006,Alipur,IN,India,Chunchura,IN,India,1
+2006,Alipur,IN,India,Delhi,IN,India,8
+2006,Alipur,IN,India,Dudhi,IN,India,1
+2006,Alipur,IN,India,Essex,US,United States,12
+2006,Alipur,IN,India,Fayette,US,United States,2
+2006,Alipur,IN,India,Hartford,US,United States,2
+2006,Alipur,IN,India,Hyderabad,IN,India,13
+2006,Alipur,IN,India,Jodhpur,IN,India,1
+2006,Alipur,IN,India,Los Angeles,US,United States,11
+2006,Alipur,IN,India,Maricopa,US,United States,11
+2006,Alipur,IN,India,Monmouth,US,United States,11
+2006,Alipur,IN,India,Montréal,CA,Canada,2
+2006,Alipur,IN,India,Morris,US,United States,11
+2006,Alipur,IN,India,Multnomah,US,United States,2
+2006,Alipur,IN,India,Mysore,IN,India,1
+2006,Alipur,IN,India,New York,US,United States,10
+2006,Alipur,IN,India,Perambur Purasavakam,IN,India,1
+2006,Alipur,IN,India,Pune,IN,India,1
+2006,Alipur,IN,India,Richmond,US,United States,11
+2006,Alipur,IN,India,Santa Clara,US,United States,2
+2006,Alipur,IN,India,Travis,US,United States,2
+2006,Alipur,IN,India,Washington,US,United States,1
+2006,Alipur,IN,India,Washoe,US,United States,2
+2006,Allegheny,US,United States,Beijing,CN,China,2
+2006,Alpnach,CH,Switzerland,Angelbachtal,DE,Germany,3
+2006,Alpnach,CH,Switzerland,Bad Schönborn,DE,Germany,2
+2006,Alpnach,CH,Switzerland,Bangalore,IN,India,2
+2006,Alpnach,CH,Switzerland,Bensheim,DE,Germany,1
+2006,Alpnach,CH,Switzerland,Budapesti,HU,Hungary,1
+2006,Alpnach,CH,Switzerland,Delhi,IN,India,1
+2006,Alpnach,CH,Switzerland,Dielheim,DE,Germany,2
+2006,Alpnach,CH,Switzerland,Dossenheim,DE,Germany,1
+2006,Alpnach,CH,Switzerland,Gaiberg,DE,Germany,1
+2006,Alpnach,CH,Switzerland,Goslar,DE,Germany,1
+2006,Alpnach,CH,Switzerland,Hannover,DE,Germany,1
+2006,Alpnach,CH,Switzerland,Heidelberg,DE,Germany,13
+2006,Alpnach,CH,Switzerland,Karlsruhe,DE,Germany,2
+2006,Alpnach,CH,Switzerland,Landau in der Pfalz,DE,Germany,1
+2006,Alpnach,CH,Switzerland,Leimen,DE,Germany,1
+2006,Alpnach,CH,Switzerland,Mannheim,DE,Germany,4
+2006,Alpnach,CH,Switzerland,Mühlhausen,DE,Germany,1
+2006,Alpnach,CH,Switzerland,Nußloch,DE,Germany,1
+2006,Alpnach,CH,Switzerland,Nürtingen,DE,Germany,1
+2006,Alpnach,CH,Switzerland,Offenbach am Main,DE,Germany,2
+2006,Alpnach,CH,Switzerland,Philippsburg,DE,Germany,1
+2006,Alpnach,CH,Switzerland,Rauenberg,DE,Germany,1
+2006,Alpnach,CH,Switzerland,Reichartshausen,DE,Germany,1
+2006,Alpnach,CH,Switzerland,Rellingen,DE,Germany,1
+2006,Alpnach,CH,Switzerland,Saarbrücken,DE,Germany,1
+2006,Alpnach,CH,Switzerland,Sandhausen,DE,Germany,2
+2006,Alpnach,CH,Switzerland,Schwetzingen,DE,Germany,1
+2006,Alpnach,CH,Switzerland,Sinsheim,DE,Germany,3
+2006,Alpnach,CH,Switzerland,St. Leon-Rot,DE,Germany,1
+2006,Alpnach,CH,Switzerland,Walldorf,DE,Germany,9
+2006,Alpnach,CH,Switzerland,Weinheim,DE,Germany,1
+2006,Alpnach,CH,Switzerland,Wiesloch,DE,Germany,7
+2006,Alpnach,CH,Switzerland,Worms,DE,Germany,1
+2006,Altlußheim,DE,Germany,Bad Schönborn,DE,Germany,2
+2006,Altlußheim,DE,Germany,Bellheim,DE,Germany,1
+2006,Altlußheim,DE,Germany,Berlin,DE,Germany,1
+2006,Altlußheim,DE,Germany,Buxtehude,DE,Germany,1
+2006,Altlußheim,DE,Germany,Darmstadt,DE,Germany,1
+2006,Altlußheim,DE,Germany,Gaiberg,DE,Germany,1
+2006,Altlußheim,DE,Germany,Heidelberg,DE,Germany,8
+2006,Altlußheim,DE,Germany,Holving,FR,France,1
+2006,Altlußheim,DE,Germany,Ketsch,DE,Germany,2
+2006,Altlußheim,DE,Germany,Mannheim,DE,Germany,2
+2006,Altlußheim,DE,Germany,Mühlhausen/Thüringen,DE,Germany,3
+2006,Altlußheim,DE,Germany,Nußloch,DE,Germany,3
+2006,Altlußheim,DE,Germany,Osterburken,DE,Germany,1
+2006,Altlußheim,DE,Germany,Philippsburg,DE,Germany,1
+2006,Altlußheim,DE,Germany,Quierschied,DE,Germany,1
+2006,Altlußheim,DE,Germany,Reichartshausen,DE,Germany,1
+2006,Altlußheim,DE,Germany,Saarbrücken,DE,Germany,1
+2006,Altlußheim,DE,Germany,Sandhausen,DE,Germany,1
+2006,Altlußheim,DE,Germany,Santa Clara,US,United States,1
+2006,Altlußheim,DE,Germany,Schwetzingen,DE,Germany,1
+2006,Altlußheim,DE,Germany,Sonipat,IN,India,1
+2006,Altlußheim,DE,Germany,Walldorf,DE,Germany,3
+2006,Altlußheim,DE,Germany,Weinheim,DE,Germany,1
+2006,Altlußheim,DE,Germany,Wiesloch,DE,Germany,2
+2006,Altlußheim,DE,Germany,Überherrn,DE,Germany,1
+2006,Alwar,IN,India,Delhi,IN,India,1
+2006,Alwar,IN,India,Mumbai,IN,India,1
+2006,Alwar,IN,India,San Diego,US,United States,1
+2006,Alwar,IN,India,Santa Clara,US,United States,1
+2006,Alwar,IN,India,Shivpuri,IN,India,1
+2006,Alwar,IN,India,Tuolumne,US,United States,1
+2006,Alwaye,IN,India,Hyderabad,IN,India,3
+2006,Amaralina,BR,Brazil,King,US,United States,4
+2006,Ambad,IN,India,Duval,US,United States,1
+2006,Ambad,IN,India,Fairfield,US,United States,1
+2006,Ambad,IN,India,Hyderabad,IN,India,2
+2006,Ambad,IN,India,Lake,US,United States,1
+2006,Ambad,IN,India,Pune,IN,India,2
+2006,Ambad,IN,India,San Mateo,US,United States,1
+2006,Ambad,IN,India,Santa Clara,US,United States,1
+2006,Ambad,IN,India,Suffolk,US,United States,1
+2006,Ambad,IN,India,Travis,US,United States,1
+2006,Angelbachtal,DE,Germany,Bad Schönborn,DE,Germany,3
+2006,Angelbachtal,DE,Germany,Bangalore,IN,India,4
+2006,Angelbachtal,DE,Germany,Bensheim,DE,Germany,1
+2006,Angelbachtal,DE,Germany,Budapesti,HU,Hungary,2
+2006,Angelbachtal,DE,Germany,Delhi,IN,India,1
+2006,Angelbachtal,DE,Germany,Dielheim,DE,Germany,3
+2006,Angelbachtal,DE,Germany,Dossenheim,DE,Germany,1
+2006,Angelbachtal,DE,Germany,Gaiberg,DE,Germany,2
+2006,Angelbachtal,DE,Germany,Goslar,DE,Germany,2
+2006,Angelbachtal,DE,Germany,Hannover,DE,Germany,1
+2006,Angelbachtal,DE,Germany,Heidelberg,DE,Germany,22
+2006,Angelbachtal,DE,Germany,Karlsruhe,DE,Germany,3
+2006,Angelbachtal,DE,Germany,Landau in der Pfalz,DE,Germany,2
+2006,Angelbachtal,DE,Germany,Leimen,DE,Germany,2
+2006,Angelbachtal,DE,Germany,Mannheim,DE,Germany,6
+2006,Angelbachtal,DE,Germany,Mühlhausen,DE,Germany,2
+2006,Angelbachtal,DE,Germany,Nußloch,DE,Germany,2
+2006,Angelbachtal,DE,Germany,Nürtingen,DE,Germany,2
+2006,Angelbachtal,DE,Germany,Offenbach am Main,DE,Germany,3
+2006,Angelbachtal,DE,Germany,Philippsburg,DE,Germany,2
+2006,Angelbachtal,DE,Germany,Rauenberg,DE,Germany,1
+2006,Angelbachtal,DE,Germany,Reichartshausen,DE,Germany,1
+2006,Angelbachtal,DE,Germany,Rellingen,DE,Germany,1
+2006,Angelbachtal,DE,Germany,Saarbrücken,DE,Germany,2
+2006,Angelbachtal,DE,Germany,Sandhausen,DE,Germany,3
+2006,Angelbachtal,DE,Germany,Schwetzingen,DE,Germany,2
+2006,Angelbachtal,DE,Germany,Sinsheim,DE,Germany,4
+2006,Angelbachtal,DE,Germany,St. Leon-Rot,DE,Germany,1
+2006,Angelbachtal,DE,Germany,Walldorf,DE,Germany,16
+2006,Angelbachtal,DE,Germany,Weinheim,DE,Germany,2
+2006,Angelbachtal,DE,Germany,Wiesloch,DE,Germany,10
+2006,Angelbachtal,DE,Germany,Worms,DE,Germany,2
+2006,Ankara,TR,Turkey,Asker,NO,Norway,1
+2006,Ankara,TR,Turkey,Barcelona,ES,Spain,4
+2006,Ankara,TR,Turkey,Clark,US,United States,1
+2006,Ankara,TR,Turkey,Mercer,US,United States,1
+2006,Ankara,TR,Turkey,Notodden,NO,Norway,1
+2006,Ankara,TR,Turkey,Oslo,NO,Norway,1
+2006,Anne Arundel,US,United States,Bangalore,IN,India,1
+2006,Anoka,US,United States,Bangalore,IN,India,2
+2006,Anshan,CN,China,Shanghai,CN,China,2
+2006,Anyang,CN,China,Contra Costa,US,United States,1
+2006,Anyang,CN,China,Shanghai,CN,China,1
+2006,Anyang,KR,South Korea,Shenzhen,CN,China,1
+2006,Arapahoe,US,United States,Bangalore,IN,India,1
+2006,Arapahoe,US,United States,Cook,US,United States,1
+2006,Arbing,AT,Austria,Shenzhen,CN,China,3
+2006,Arlington,US,United States,Beijing,CN,China,2
+2006,Arlington,US,United States,Dallas,US,United States,1
+2006,Arlington,US,United States,Essex,US,United States,1
+2006,Arlington,US,United States,Hyderabad,IN,India,1
+2006,Arlington,US,United States,Lake,US,United States,1
+2006,Arlington,US,United States,Middlesex,US,United States,1
+2006,Arlington,US,United States,San Diego,US,United States,1
+2006,Arlington,US,United States,Santa Clara,US,United States,1
+2006,Arlington,US,United States,Tarrant,US,United States,1
+2006,Aruppukottai,IN,India,Bangalore,IN,India,1
+2006,Aruppukottai,IN,India,Madurai,IN,India,1
+2006,Aruppukottai,IN,India,Maricopa,US,United States,2
+2006,Aschheim,DE,Germany,Erlangen,DE,Germany,1
+2006,Aschheim,DE,Germany,Shenzhen,CN,China,1
+2006,Ashti,IN,India,Pune,IN,India,1
+2006,Asker,NO,Norway,Notodden,NO,Norway,1
+2006,Asker,NO,Norway,Oslo,NO,Norway,1
+2006,Atchison,US,United States,Hyderabad,IN,India,2
+2006,Aywaille,BE,Belgium,Bangalore,IN,India,1
+2006,Aywaille,BE,Belgium,Santa Clara,US,United States,1
+2006,Ba,CN,China,Beijing,CN,China,5
+2006,Ba,CN,China,King,US,United States,1
+2006,Ba,CN,China,Stockholm,SE,Sweden,1
+2006,Ba,CN,China,Täby,SE,Sweden,1
+2006,Baba Bakala,IN,India,Bangalore,IN,India,1
+2006,Bad Schönborn,DE,Germany,Bangalore,IN,India,2
+2006,Bad Schönborn,DE,Germany,Bellheim,DE,Germany,2
+2006,Bad Schönborn,DE,Germany,Bensheim,DE,Germany,1
+2006,Bad Schönborn,DE,Germany,Berlin,DE,Germany,2
+2006,Bad Schönborn,DE,Germany,Budapesti,HU,Hungary,1
+2006,Bad Schönborn,DE,Germany,Buxtehude,DE,Germany,2
+2006,Bad Schönborn,DE,Germany,Darmstadt,DE,Germany,2
+2006,Bad Schönborn,DE,Germany,Delhi,IN,India,1
+2006,Bad Schönborn,DE,Germany,Dielheim,DE,Germany,2
+2006,Bad Schönborn,DE,Germany,Dossenheim,DE,Germany,1
+2006,Bad Schönborn,DE,Germany,Gaiberg,DE,Germany,3
+2006,Bad Schönborn,DE,Germany,Goslar,DE,Germany,1
+2006,Bad Schönborn,DE,Germany,Hannover,DE,Germany,1
+2006,Bad Schönborn,DE,Germany,Heidelberg,DE,Germany,29
+2006,Bad Schönborn,DE,Germany,Holving,FR,France,2
+2006,Bad Schönborn,DE,Germany,Karlsruhe,DE,Germany,2
+2006,Bad Schönborn,DE,Germany,Ketsch,DE,Germany,4
+2006,Bad Schönborn,DE,Germany,Landau in der Pfalz,DE,Germany,1
+2006,Bad Schönborn,DE,Germany,Leimen,DE,Germany,1
+2006,Bad Schönborn,DE,Germany,Mannheim,DE,Germany,8
+2006,Bad Schönborn,DE,Germany,Mühlhausen,DE,Germany,1
+2006,Bad Schönborn,DE,Germany,Mühlhausen/Thüringen,DE,Germany,6
+2006,Bad Schönborn,DE,Germany,Nußloch,DE,Germany,7
+2006,Bad Schönborn,DE,Germany,Nürtingen,DE,Germany,1
+2006,Bad Schönborn,DE,Germany,Offenbach am Main,DE,Germany,2
+2006,Bad Schönborn,DE,Germany,Osterburken,DE,Germany,2
+2006,Bad Schönborn,DE,Germany,Philippsburg,DE,Germany,3
+2006,Bad Schönborn,DE,Germany,Quierschied,DE,Germany,2
+2006,Bad Schönborn,DE,Germany,Rauenberg,DE,Germany,1
+2006,Bad Schönborn,DE,Germany,Reichartshausen,DE,Germany,3
+2006,Bad Schönborn,DE,Germany,Rellingen,DE,Germany,1
+2006,Bad Schönborn,DE,Germany,Saarbrücken,DE,Germany,3
+2006,Bad Schönborn,DE,Germany,Sandhausen,DE,Germany,4
+2006,Bad Schönborn,DE,Germany,Santa Clara,US,United States,2
+2006,Bad Schönborn,DE,Germany,Schwetzingen,DE,Germany,3
+2006,Bad Schönborn,DE,Germany,Sinsheim,DE,Germany,3
+2006,Bad Schönborn,DE,Germany,Sonipat,IN,India,2
+2006,Bad Schönborn,DE,Germany,St. Leon-Rot,DE,Germany,1
+2006,Bad Schönborn,DE,Germany,Walldorf,DE,Germany,15
+2006,Bad Schönborn,DE,Germany,Weinheim,DE,Germany,3
+2006,Bad Schönborn,DE,Germany,Wiesloch,DE,Germany,11
+2006,Bad Schönborn,DE,Germany,Worms,DE,Germany,1
+2006,Bad Schönborn,DE,Germany,Überherrn,DE,Germany,2
+2006,Baden,CH,Switzerland,Shenzhen,CN,China,1
+2006,Baltimore,US,United States,Fayette,US,United States,1
+2006,Baltimore,US,United States,Hyderabad,IN,India,1
+2006,Bangalore,IN,India,Barcelona,ES,Spain,10
+2006,Bangalore,IN,India,Beijing,CN,China,2
+2006,Bangalore,IN,India,Berks,US,United States,4
+2006,Bangalore,IN,India,Blieskastel,DE,Germany,3
+2006,Bangalore,IN,India,Bonn,DE,Germany,1
+2006,Bangalore,IN,India,Broward,US,United States,8
+2006,Bangalore,IN,India,Brühl,DE,Germany,3
+2006,Bangalore,IN,India,Budapesti,HU,Hungary,2
+2006,Bangalore,IN,India,Butler,US,United States,3
+2006,Bangalore,IN,India,Böhl-Iggelheim,DE,Germany,3
+2006,Bangalore,IN,India,Chandauli,IN,India,4
+2006,Bangalore,IN,India,Chandragiri,IN,India,2
+2006,Bangalore,IN,India,Chelan,US,United States,2
+2006,Bangalore,IN,India,Chelyabinsk gorsovet,RU,Russia,2
+2006,Bangalore,IN,India,Chester,US,United States,4
+2006,Bangalore,IN,India,Chirala,IN,India,1
+2006,Bangalore,IN,India,Chorasi,IN,India,4
+2006,Bangalore,IN,India,Clackamas,US,United States,1
+2006,Bangalore,IN,India,Cobb,US,United States,3
+2006,Bangalore,IN,India,Coimbatore,IN,India,5
+2006,Bangalore,IN,India,Collin,US,United States,6
+2006,Bangalore,IN,India,Conecuh,US,United States,1
+2006,Bangalore,IN,India,Contra Costa,US,United States,1
+2006,Bangalore,IN,India,Cook,US,United States,13
+2006,Bangalore,IN,India,Crawford,US,United States,2
+2006,Bangalore,IN,India,Cumberland,US,United States,4
+2006,Bangalore,IN,India,Dadri,IN,India,8
+2006,Bangalore,IN,India,Dallas,US,United States,14
+2006,Bangalore,IN,India,Delaware,US,United States,1
+2006,Bangalore,IN,India,Delhi,IN,India,25
+2006,Bangalore,IN,India,Dielheim,DE,Germany,2
+2006,Bangalore,IN,India,Dossenheim,DE,Germany,7
+2006,Bangalore,IN,India,Dudhi,IN,India,6
+2006,Bangalore,IN,India,Duisburg,DE,Germany,1
+2006,Bangalore,IN,India,Durham,US,United States,1
+2006,Bangalore,IN,India,Edenkoben,DE,Germany,1
+2006,Bangalore,IN,India,Edingen-Neckarhausen,DE,Germany,1
+2006,Bangalore,IN,India,El Paso,US,United States,1
+2006,Bangalore,IN,India,Elmstein,DE,Germany,3
+2006,Bangalore,IN,India,Escambia,US,United States,5
+2006,Bangalore,IN,India,Essen,DE,Germany,1
+2006,Bangalore,IN,India,Essex,US,United States,1
+2006,Bangalore,IN,India,Fairfield,US,United States,7
+2006,Bangalore,IN,India,Fayette,US,United States,3
+2006,Bangalore,IN,India,Fort Tondiarpet,IN,India,12
+2006,Bangalore,IN,India,Frederick,US,United States,1
+2006,Bangalore,IN,India,Gaiberg,DE,Germany,2
+2006,Bangalore,IN,India,Gavà,ES,Spain,5
+2006,Bangalore,IN,India,Gerlingen,DE,Germany,1
+2006,Bangalore,IN,India,Ghaziabad,IN,India,1
+2006,Bangalore,IN,India,Gila,US,United States,1
+2006,Bangalore,IN,India,Gorxheimertal,DE,Germany,1
+2006,Bangalore,IN,India,Goslar,DE,Germany,2
+2006,Bangalore,IN,India,Grünstadt,DE,Germany,1
+2006,Bangalore,IN,India,Guntur,IN,India,9
+2006,Bangalore,IN,India,Guwahati,IN,India,1
+2006,Bangalore,IN,India,Gärtringen,DE,Germany,1
+2006,Bangalore,IN,India,HaMerkaz,IL,Israel,5
+2006,Bangalore,IN,India,Haifa,IL,Israel,2
+2006,Bangalore,IN,India,Hamilton,US,United States,3
+2006,Bangalore,IN,India,Haora,IN,India,2
+2006,Bangalore,IN,India,Harris,US,United States,5
+2006,Bangalore,IN,India,Heidelberg,DE,Germany,55
+2006,Bangalore,IN,India,Heiligkreuzsteinach,DE,Germany,3
+2006,Bangalore,IN,India,Hennepin,US,United States,4
+2006,Bangalore,IN,India,Hillsborough,US,United States,13
+2006,Bangalore,IN,India,Hockenheim,DE,Germany,5
+2006,Bangalore,IN,India,Holzkirchen,DE,Germany,2
+2006,Bangalore,IN,India,Hubli,IN,India,6
+2006,Bangalore,IN,India,Hunters Hill,AU,Australia,1
+2006,Bangalore,IN,India,Hyderabad,IN,India,21
+2006,Bangalore,IN,India,Inyo,US,United States,1
+2006,Bangalore,IN,India,Jodhpur,IN,India,6
+2006,Bangalore,IN,India,Kaiserslautern,DE,Germany,2
+2006,Bangalore,IN,India,Kanpur,IN,India,2
+2006,Bangalore,IN,India,Kapadvanj,IN,India,1
+2006,Bangalore,IN,India,Karlsruhe,DE,Germany,11
+2006,Bangalore,IN,India,King,US,United States,48
+2006,Bangalore,IN,India,Kodungallur,IN,India,5
+2006,Bangalore,IN,India,Kornwestheim,DE,Germany,2
+2006,Bangalore,IN,India,Kundapura,IN,India,1
+2006,Bangalore,IN,India,Lafayette,US,United States,1
+2006,Bangalore,IN,India,Lake,US,United States,1
+2006,Bangalore,IN,India,Landau in der Pfalz,DE,Germany,3
+2006,Bangalore,IN,India,Lebanon,US,United States,1
+2006,Bangalore,IN,India,Lehigh,US,United States,6
+2006,Bangalore,IN,India,Leimen,DE,Germany,6
+2006,Bangalore,IN,India,Leingarten,DE,Germany,1
+2006,Bangalore,IN,India,Livingston,US,United States,2
+2006,Bangalore,IN,India,Los Angeles,US,United States,8
+2006,Bangalore,IN,India,Lucknow,IN,India,3
+2006,Bangalore,IN,India,Ludwigshafen am Rhein,DE,Germany,3
+2006,Bangalore,IN,India,Madurai,IN,India,2
+2006,Bangalore,IN,India,Malappuram,IN,India,2
+2006,Bangalore,IN,India,Malsch,DE,Germany,2
+2006,Bangalore,IN,India,Mangalore,IN,India,6
+2006,Bangalore,IN,India,Mannheim,DE,Germany,12
+2006,Bangalore,IN,India,Maricopa,US,United States,12
+2006,Bangalore,IN,India,Mercer,US,United States,6
+2006,Bangalore,IN,India,Middlesex,US,United States,10
+2006,Bangalore,IN,India,Milwaukee,US,United States,3
+2006,Bangalore,IN,India,Monmouth,US,United States,1
+2006,Bangalore,IN,India,Monroe,US,United States,1
+2006,Bangalore,IN,India,Monterey,US,United States,4
+2006,Bangalore,IN,India,Montgomery,US,United States,18
+2006,Bangalore,IN,India,Montréal,CA,Canada,3
+2006,Bangalore,IN,India,Moscow City,RU,Russia,14
+2006,Bangalore,IN,India,Multnomah,US,United States,10
+2006,Bangalore,IN,India,Mumbai,IN,India,22
+2006,Bangalore,IN,India,Mundargi,IN,India,1
+2006,Bangalore,IN,India,Muzaffarpur,IN,India,1
+2006,Bangalore,IN,India,Mysore,IN,India,6
+2006,Bangalore,IN,India,Mühlhausen,DE,Germany,2
+2006,Bangalore,IN,India,Mühlhausen/Thüringen,DE,Germany,7
+2006,Bangalore,IN,India,München,DE,Germany,3
+2006,Bangalore,IN,India,Nagpur,IN,India,1
+2006,Bangalore,IN,India,Neckarsteinach,DE,Germany,1
+2006,Bangalore,IN,India,Nelamangala,IN,India,1
+2006,Bangalore,IN,India,Nellore,IN,India,2
+2006,Bangalore,IN,India,Neulußheim,DE,Germany,1
+2006,Bangalore,IN,India,Neustadt a.d. Waldnaab,DE,Germany,1
+2006,Bangalore,IN,India,New London,US,United States,4
+2006,Bangalore,IN,India,Nonnweiler,DE,Germany,3
+2006,Bangalore,IN,India,Northampton,US,United States,1
+2006,Bangalore,IN,India,Nußloch,DE,Germany,3
+2006,Bangalore,IN,India,Nürtingen,DE,Germany,2
+2006,Bangalore,IN,India,Ocean,US,United States,2
+2006,Bangalore,IN,India,Offenbach am Main,DE,Germany,2
+2006,Bangalore,IN,India,Offenburg,DE,Germany,3
+2006,Bangalore,IN,India,Orange,US,United States,1
+2006,Bangalore,IN,India,Osage,US,United States,3
+2006,Bangalore,IN,India,Ozaukee,US,United States,1
+2006,Bangalore,IN,India,Panaji,IN,India,3
+2006,Bangalore,IN,India,Patiala,IN,India,1
+2006,Bangalore,IN,India,Patna,IN,India,2
+2006,Bangalore,IN,India,Patnagarh,IN,India,1
+2006,Bangalore,IN,India,Peoria,US,United States,1
+2006,Bangalore,IN,India,Perambur Purasavakam,IN,India,6
+2006,Bangalore,IN,India,Pfedelbach,DE,Germany,3
+2006,Bangalore,IN,India,Philippsburg,DE,Germany,2
+2006,Bangalore,IN,India,Pinellas,US,United States,2
+2006,Bangalore,IN,India,Placer,US,United States,2
+2006,Bangalore,IN,India,Pleven,BG,Bulgaria,2
+2006,Bangalore,IN,India,Portage,US,United States,1
+2006,Bangalore,IN,India,Proddatur,IN,India,1
+2006,Bangalore,IN,India,Puducherry,IN,India,1
+2006,Bangalore,IN,India,Pune,IN,India,4
+2006,Bangalore,IN,India,Püttlingen,DE,Germany,3
+2006,Bangalore,IN,India,Rajpur,IN,India,3
+2006,Bangalore,IN,India,Ramanagaram,IN,India,3
+2006,Bangalore,IN,India,Rastatt,DE,Germany,1
+2006,Bangalore,IN,India,Rauenberg,DE,Germany,4
+2006,Bangalore,IN,India,Saarbrücken,DE,Germany,2
+2006,Bangalore,IN,India,Sacramento,US,United States,8
+2006,Bangalore,IN,India,Sambalpur,IN,India,1
+2006,Bangalore,IN,India,San Bernardino,US,United States,2
+2006,Bangalore,IN,India,San Diego,US,United States,20
+2006,Bangalore,IN,India,San Francisco,US,United States,9
+2006,Bangalore,IN,India,San Mateo,US,United States,4
+2006,Bangalore,IN,India,Sandhausen,DE,Germany,5
+2006,Bangalore,IN,India,Santa Barbara,US,United States,4
+2006,Bangalore,IN,India,Santa Clara,US,United States,229
+2006,Bangalore,IN,India,Santa Cruz,US,United States,1
+2006,Bangalore,IN,India,Satyavedu,IN,India,2
+2006,Bangalore,IN,India,Schenectady,US,United States,3
+2006,Bangalore,IN,India,Schwetzingen,DE,Germany,2
+2006,Bangalore,IN,India,Schönborn,DE,Germany,1
+2006,Bangalore,IN,India,Schönbrunn,DE,Germany,3
+2006,Bangalore,IN,India,Scott,US,United States,1
+2006,Bangalore,IN,India,Sedgemoor,GB,United Kingdom,1
+2006,Bangalore,IN,India,Shanghai,CN,China,4
+2006,Bangalore,IN,India,Shenzhen,CN,China,4
+2006,Bangalore,IN,India,Shimoga,IN,India,1
+2006,Bangalore,IN,India,Shrirampur,IN,India,4
+2006,Bangalore,IN,India,Sikar,IN,India,4
+2006,Bangalore,IN,India,Sinsheim,DE,Germany,3
+2006,Bangalore,IN,India,Sivaganga,IN,India,2
+2006,Bangalore,IN,India,Spechbach,DE,Germany,3
+2006,Bangalore,IN,India,Spiesen-Elversberg,DE,Germany,3
+2006,Bangalore,IN,India,St. Leon-Rot,DE,Germany,1
+2006,Bangalore,IN,India,Stutensee,DE,Germany,1
+2006,Bangalore,IN,India,Stuttgart,DE,Germany,2
+2006,Bangalore,IN,India,Talcher,IN,India,5
+2006,Bangalore,IN,India,Thane,IN,India,2
+2006,Bangalore,IN,India,Thurston,US,United States,1
+2006,Bangalore,IN,India,Tippecanoe,US,United States,4
+2006,Bangalore,IN,India,Tiruchchendur,IN,India,1
+2006,Bangalore,IN,India,Travis,US,United States,18
+2006,Bangalore,IN,India,Trichur,IN,India,1
+2006,Bangalore,IN,India,Trippstadt,DE,Germany,3
+2006,Bangalore,IN,India,Turaiyur,IN,India,2
+2006,Bangalore,IN,India,Udgir,IN,India,1
+2006,Bangalore,IN,India,Ujjain,IN,India,6
+2006,Bangalore,IN,India,Utah,US,United States,3
+2006,Bangalore,IN,India,Vadakkancheri,IN,India,1
+2006,Bangalore,IN,India,Valsad,IN,India,1
+2006,Bangalore,IN,India,Vanderburgh,US,United States,2
+2006,Bangalore,IN,India,Velbert,DE,Germany,1
+2006,Bangalore,IN,India,Vellore,IN,India,1
+2006,Bangalore,IN,India,Ventura,US,United States,1
+2006,Bangalore,IN,India,Villach,AT,Austria,1
+2006,Bangalore,IN,India,Vinukonda,IN,India,2
+2006,Bangalore,IN,India,Vishakhapatnam,IN,India,2
+2006,Bangalore,IN,India,Waghäusel,DE,Germany,1
+2006,Bangalore,IN,India,Wake,US,United States,6
+2006,Bangalore,IN,India,Waldsee,DE,Germany,1
+2006,Bangalore,IN,India,Walldorf,DE,Germany,18
+2006,Bangalore,IN,India,Warren,US,United States,4
+2006,Bangalore,IN,India,Washington,US,United States,16
+2006,Bangalore,IN,India,Washtenaw,US,United States,2
+2006,Bangalore,IN,India,Waukesha,US,United States,7
+2006,Bangalore,IN,India,Weinheim,DE,Germany,3
+2006,Bangalore,IN,India,Westchester,US,United States,6
+2006,Bangalore,IN,India,Whatcom,US,United States,5
+2006,Bangalore,IN,India,Wiesbaden,DE,Germany,1
+2006,Bangalore,IN,India,Wiesloch,DE,Germany,17
+2006,Bangalore,IN,India,Worms,DE,Germany,2
+2006,Bangalore,IN,India,Yolo,US,United States,1
+2006,Bangalore,IN,India,Yongin,KR,South Korea,2
+2006,Bangalore,IN,India,Östringen,DE,Germany,3
+2006,Banswada,IN,India,Gajapatinagaram,IN,India,1
+2006,Banswada,IN,India,Lucknow,IN,India,1
+2006,Banswada,IN,India,Srikakulam,IN,India,1
+2006,Barcelona,ES,Spain,Gavà,ES,Spain,2
+2006,Barddhaman,IN,India,Santa Clara,US,United States,1
+2006,Barnstable,US,United States,Dadri,IN,India,1
+2006,Barnstable,US,United States,São Mamede De Infesta,PT,Portugal,1
+2006,Barra da Tijuca,BR,Brazil,Botafogo,BR,Brazil,1
+2006,Barrie,CA,Canada,Delhi,IN,India,3
+2006,Barrie,CA,Canada,Santa Clara,US,United States,2
+2006,Basel,CH,Switzerland,Botafogo,BR,Brazil,1
+2006,Basel,CH,Switzerland,Centro,BR,Brazil,5
+2006,Basel,CH,Switzerland,Viloria,ES,Spain,1
+2006,Beawar,IN,India,King,US,United States,2
+2006,Beijing,CN,China,Bengbu,CN,China,4
+2006,Beijing,CN,China,Bergen,US,United States,1
+2006,Beijing,CN,China,Bradford West Gwillimbury,CA,Canada,1
+2006,Beijing,CN,China,Brevard,US,United States,1
+2006,Beijing,CN,China,Bucks,US,United States,2
+2006,Beijing,CN,China,Burlington,CA,Canada,3
+2006,Beijing,CN,China,Charenton-le-Pont,FR,France,1
+2006,Beijing,CN,China,Chengdu,CN,China,1
+2006,Beijing,CN,China,Chester,US,United States,1
+2006,Beijing,CN,China,Chizhou,CN,China,6
+2006,Beijing,CN,China,Clackamas,US,United States,4
+2006,Beijing,CN,China,Clark,US,United States,6
+2006,Beijing,CN,China,"Cochrane, Unorganized, North Part",CA,Canada,4
+2006,Beijing,CN,China,Collin,US,United States,1
+2006,Beijing,CN,China,Cook,US,United States,3
+2006,Beijing,CN,China,Dalian,CN,China,4
+2006,Beijing,CN,China,Dallas,US,United States,5
+2006,Beijing,CN,China,Dongguan,CN,China,6
+2006,Beijing,CN,China,Dupage,US,United States,55
+2006,Beijing,CN,China,Durham,US,United States,4
+2006,Beijing,CN,China,Dutchess,US,United States,4
+2006,Beijing,CN,China,Eindhoven,NL,Netherlands,1
+2006,Beijing,CN,China,Erding,DE,Germany,2
+2006,Beijing,CN,China,Espoo,FI,Finland,1
+2006,Beijing,CN,China,Essex,US,United States,2
+2006,Beijing,CN,China,Forsyth,US,United States,1
+2006,Beijing,CN,China,Foshan,CN,China,1
+2006,Beijing,CN,China,Franklin,US,United States,2
+2006,Beijing,CN,China,Frederiksberg,DK,Denmark,2
+2006,Beijing,CN,China,Fulton,US,United States,1
+2006,Beijing,CN,China,Guangzhou,CN,China,8
+2006,Beijing,CN,China,Gurgaon,IN,India,1
+2006,Beijing,CN,China,HaZafon,IL,Israel,2
+2006,Beijing,CN,China,Hachiōji,JP,Japan,4
+2006,Beijing,CN,China,Haifa,IL,Israel,7
+2006,Beijing,CN,China,Hangzhou,CN,China,25
+2006,Beijing,CN,China,Harbin,CN,China,10
+2006,Beijing,CN,China,Harris,US,United States,1
+2006,Beijing,CN,China,Hefei,CN,China,17
+2006,Beijing,CN,China,Helsinki,FI,Finland,18
+2006,Beijing,CN,China,Hennepin,US,United States,4
+2006,Beijing,CN,China,Jiangbei,CN,China,1
+2006,Beijing,CN,China,Jinan,CN,China,18
+2006,Beijing,CN,China,Jingjiang,CN,China,2
+2006,Beijing,CN,China,Kauniainen,FI,Finland,3
+2006,Beijing,CN,China,Kawasaki,JP,Japan,6
+2006,Beijing,CN,China,King,US,United States,297
+2006,Beijing,CN,China,Kitsap,US,United States,1
+2006,Beijing,CN,China,Kyoto,JP,Japan,5
+2006,Beijing,CN,China,Lake,US,United States,5
+2006,Beijing,CN,China,Larimer,US,United States,1
+2006,Beijing,CN,China,Lempäälä,FI,Finland,2
+2006,Beijing,CN,China,Liaocheng,CN,China,1
+2006,Beijing,CN,China,Linköping,SE,Sweden,2
+2006,Beijing,CN,China,Los Angeles,US,United States,8
+2006,Beijing,CN,China,Lyngby-Taarbæk,DK,Denmark,2
+2006,Beijing,CN,China,Macomb,US,United States,4
+2006,Beijing,CN,China,Maricopa,US,United States,2
+2006,Beijing,CN,China,McHenry,US,United States,1
+2006,Beijing,CN,China,Mercer,US,United States,3
+2006,Beijing,CN,China,Middlesex,US,United States,13
+2006,Beijing,CN,China,Montgomery,US,United States,28
+2006,Beijing,CN,China,Mumbai,IN,India,2
+2006,Beijing,CN,China,München,DE,Germany,8
+2006,Beijing,CN,China,Nanjing,CN,China,7
+2006,Beijing,CN,China,Neu-Isenburg,DE,Germany,1
+2006,Beijing,CN,China,New Castle,US,United States,1
+2006,Beijing,CN,China,New York,US,United States,4
+2006,Beijing,CN,China,Ninghe,CN,China,6
+2006,Beijing,CN,China,Norfolk,US,United States,1
+2006,Beijing,CN,China,Nottingham,GB,United Kingdom,4
+2006,Beijing,CN,China,Nurmijärvi,FI,Finland,1
+2006,Beijing,CN,China,Nye,US,United States,2
+2006,Beijing,CN,China,Orange,US,United States,6
+2006,Beijing,CN,China,Osaka,JP,Japan,6
+2006,Beijing,CN,China,Otterberg,DE,Germany,2
+2006,Beijing,CN,China,Paris,FR,France,2
+2006,Beijing,CN,China,Piatt,US,United States,4
+2006,Beijing,CN,China,Pima,US,United States,2
+2006,Beijing,CN,China,Qingdao,CN,China,2
+2006,Beijing,CN,China,Qionglai,CN,China,3
+2006,Beijing,CN,China,Qiqihar,CN,China,4
+2006,Beijing,CN,China,Renhuai,CN,China,2
+2006,Beijing,CN,China,Rennes,FR,France,2
+2006,Beijing,CN,China,Richterswil-Samstagern,CH,Switzerland,5
+2006,Beijing,CN,China,San Diego,US,United States,16
+2006,Beijing,CN,China,San Francisco,US,United States,1
+2006,Beijing,CN,China,San Mateo,US,United States,20
+2006,Beijing,CN,China,Santa Clara,US,United States,90
+2006,Beijing,CN,China,Saskatoon,CA,Canada,4
+2006,Beijing,CN,China,Seoul,KR,South Korea,9
+2006,Beijing,CN,China,Shanghai,CN,China,122
+2006,Beijing,CN,China,Shenandoah,US,United States,1
+2006,Beijing,CN,China,Shenzhen,CN,China,158
+2006,Beijing,CN,China,Sjöbo,SE,Sweden,1
+2006,Beijing,CN,China,Snohomish,US,United States,4
+2006,Beijing,CN,China,Sollentuna,SE,Sweden,3
+2006,Beijing,CN,China,Solna,SE,Sweden,2
+2006,Beijing,CN,China,Somerset,US,United States,1
+2006,Beijing,CN,China,Stockholm,SE,Sweden,1
+2006,Beijing,CN,China,Suffolk,US,United States,1
+2006,Beijing,CN,China,Suwon,KR,South Korea,15
+2006,Beijing,CN,China,Tampere,FI,Finland,7
+2006,Beijing,CN,China,Tarrant,US,United States,1
+2006,Beijing,CN,China,Tianjin,CN,China,2
+2006,Beijing,CN,China,Tippecanoe,US,United States,1
+2006,Beijing,CN,China,Tokyo,JP,Japan,2
+2006,Beijing,CN,China,Tongchuan,CN,China,2
+2006,Beijing,CN,China,Toronto,CA,Canada,3
+2006,Beijing,CN,China,Travis,US,United States,17
+2006,Beijing,CN,China,Vantaa,FI,Finland,2
+2006,Beijing,CN,China,Vaughan,CA,Canada,4
+2006,Beijing,CN,China,Vigo,US,United States,1
+2006,Beijing,CN,China,Wake,US,United States,13
+2006,Beijing,CN,China,Westchester,US,United States,35
+2006,Beijing,CN,China,Wien,AT,Austria,2
+2006,Beijing,CN,China,Williamson,US,United States,1
+2006,Beijing,CN,China,Wuhan,CN,China,15
+2006,Beijing,CN,China,Wuxi,CN,China,2
+2006,Beijing,CN,China,Xi'an,CN,China,9
+2006,Beijing,CN,China,Xianyang,CN,China,2
+2006,Beijing,CN,China,Yantai,CN,China,3
+2006,Beijing,CN,China,Yongin,KR,South Korea,5
+2006,Beijing,CN,China,Zhangjiakou,CN,China,1
+2006,Bellheim,DE,Germany,Berlin,DE,Germany,1
+2006,Bellheim,DE,Germany,Buxtehude,DE,Germany,1
+2006,Bellheim,DE,Germany,Darmstadt,DE,Germany,1
+2006,Bellheim,DE,Germany,Gaiberg,DE,Germany,1
+2006,Bellheim,DE,Germany,Heidelberg,DE,Germany,8
+2006,Bellheim,DE,Germany,Holving,FR,France,1
+2006,Bellheim,DE,Germany,Ketsch,DE,Germany,2
+2006,Bellheim,DE,Germany,Mannheim,DE,Germany,2
+2006,Bellheim,DE,Germany,Mühlhausen/Thüringen,DE,Germany,3
+2006,Bellheim,DE,Germany,Nußloch,DE,Germany,3
+2006,Bellheim,DE,Germany,Osterburken,DE,Germany,1
+2006,Bellheim,DE,Germany,Philippsburg,DE,Germany,1
+2006,Bellheim,DE,Germany,Quierschied,DE,Germany,1
+2006,Bellheim,DE,Germany,Reichartshausen,DE,Germany,1
+2006,Bellheim,DE,Germany,Saarbrücken,DE,Germany,1
+2006,Bellheim,DE,Germany,Sandhausen,DE,Germany,1
+2006,Bellheim,DE,Germany,Santa Clara,US,United States,1
+2006,Bellheim,DE,Germany,Schwetzingen,DE,Germany,1
+2006,Bellheim,DE,Germany,Sonipat,IN,India,1
+2006,Bellheim,DE,Germany,Walldorf,DE,Germany,3
+2006,Bellheim,DE,Germany,Weinheim,DE,Germany,1
+2006,Bellheim,DE,Germany,Wiesloch,DE,Germany,2
+2006,Bellheim,DE,Germany,Überherrn,DE,Germany,1
+2006,Belém,BR,Brazil,Sacramenta,BR,Brazil,2
+2006,Belém,BR,Brazil,Salinópolis,BR,Brazil,1
+2006,Belém,BR,Brazil,Stockholm,SE,Sweden,6
+2006,Bengbu,CN,China,Shanghai,CN,China,1
+2006,Bensheim,DE,Germany,Delhi,IN,India,1
+2006,Bensheim,DE,Germany,Dielheim,DE,Germany,1
+2006,Bensheim,DE,Germany,Dossenheim,DE,Germany,1
+2006,Bensheim,DE,Germany,Hannover,DE,Germany,1
+2006,Bensheim,DE,Germany,Heidelberg,DE,Germany,4
+2006,Bensheim,DE,Germany,Karlsruhe,DE,Germany,1
+2006,Bensheim,DE,Germany,Mannheim,DE,Germany,2
+2006,Bensheim,DE,Germany,Offenbach am Main,DE,Germany,1
+2006,Bensheim,DE,Germany,Rauenberg,DE,Germany,1
+2006,Bensheim,DE,Germany,Reichartshausen,DE,Germany,1
+2006,Bensheim,DE,Germany,Rellingen,DE,Germany,1
+2006,Bensheim,DE,Germany,Sandhausen,DE,Germany,1
+2006,Bensheim,DE,Germany,Sinsheim,DE,Germany,2
+2006,Bensheim,DE,Germany,St. Leon-Rot,DE,Germany,1
+2006,Bensheim,DE,Germany,Walldorf,DE,Germany,2
+2006,Bensheim,DE,Germany,Wiesloch,DE,Germany,4
+2006,Bergen,US,United States,Cecil,US,United States,1
+2006,Bergen,US,United States,Essex,US,United States,2
+2006,Bergen,US,United States,Fairfield,US,United States,1
+2006,Bergen,US,United States,Fort Tondiarpet,IN,India,1
+2006,Bergen,US,United States,Hudson,US,United States,4
+2006,Bergen,US,United States,Istanbul,TR,Turkey,9
+2006,Bergen,US,United States,Jefferson,US,United States,1
+2006,Bergen,US,United States,Los Angeles,US,United States,1
+2006,Bergen,US,United States,Middlesex,US,United States,3
+2006,Bergen,US,United States,Mumbai,IN,India,1
+2006,Bergen,US,United States,New York,US,United States,4
+2006,Bergen,US,United States,Rockland,US,United States,3
+2006,Bergen,US,United States,Vishakhapatnam,IN,India,1
+2006,Bergen,US,United States,Westchester,US,United States,6
+2006,Berks,US,United States,Delaware,US,United States,1
+2006,Berks,US,United States,Delhi,IN,India,1
+2006,Berks,US,United States,Fairfield,US,United States,1
+2006,Berks,US,United States,Montgomery,US,United States,2
+2006,Berks,US,United States,Montréal,CA,Canada,1
+2006,Berlin,DE,Germany,Buxtehude,DE,Germany,1
+2006,Berlin,DE,Germany,Chandigarh,IN,India,2
+2006,Berlin,DE,Germany,Darmstadt,DE,Germany,1
+2006,Berlin,DE,Germany,Gaiberg,DE,Germany,1
+2006,Berlin,DE,Germany,Heidelberg,DE,Germany,8
+2006,Berlin,DE,Germany,Holving,FR,France,1
+2006,Berlin,DE,Germany,Ketsch,DE,Germany,2
+2006,Berlin,DE,Germany,Mannheim,DE,Germany,2
+2006,Berlin,DE,Germany,Mühlhausen/Thüringen,DE,Germany,3
+2006,Berlin,DE,Germany,Nußloch,DE,Germany,3
+2006,Berlin,DE,Germany,Osterburken,DE,Germany,1
+2006,Berlin,DE,Germany,Philippsburg,DE,Germany,1
+2006,Berlin,DE,Germany,Quierschied,DE,Germany,1
+2006,Berlin,DE,Germany,Reichartshausen,DE,Germany,1
+2006,Berlin,DE,Germany,Saarbrücken,DE,Germany,1
+2006,Berlin,DE,Germany,Sandhausen,DE,Germany,1
+2006,Berlin,DE,Germany,Santa Clara,US,United States,1
+2006,Berlin,DE,Germany,Schwetzingen,DE,Germany,1
+2006,Berlin,DE,Germany,Shenzhen,CN,China,2
+2006,Berlin,DE,Germany,Sonipat,IN,India,1
+2006,Berlin,DE,Germany,Walldorf,DE,Germany,3
+2006,Berlin,DE,Germany,Weinheim,DE,Germany,1
+2006,Berlin,DE,Germany,Wiesloch,DE,Germany,2
+2006,Berlin,DE,Germany,Überherrn,DE,Germany,1
+2006,Berrien,US,United States,Joinville,BR,Brazil,6
+2006,Berrien,US,United States,Ottawa,US,United States,11
+2006,Berrien,US,United States,Saint Joseph,US,United States,5
+2006,Berrien,US,United States,Van Buren,US,United States,5
+2006,Berrien,US,United States,Vanderburgh,US,United States,6
+2006,Berrien,US,United States,Warren,US,United States,5
+2006,Bhilwara,IN,India,Fort Tondiarpet,IN,India,1
+2006,Bhopal,IN,India,Dadri,IN,India,1
+2006,Bhopal,IN,India,Delhi,IN,India,6
+2006,Bhopal,IN,India,Saharanpur,IN,India,2
+2006,Bhubaneshwar,IN,India,Fairfield,US,United States,4
+2006,Bhubaneshwar,IN,India,Harris,US,United States,2
+2006,Bhubaneshwar,IN,India,Hartford,US,United States,2
+2006,Bhubaneshwar,IN,India,New Haven,US,United States,1
+2006,Bhubaneshwar,IN,India,Prince George's,US,United States,1
+2006,Blieskastel,DE,Germany,Brühl,DE,Germany,1
+2006,Blieskastel,DE,Germany,Böhl-Iggelheim,DE,Germany,1
+2006,Blieskastel,DE,Germany,Dossenheim,DE,Germany,2
+2006,Blieskastel,DE,Germany,Elmstein,DE,Germany,1
+2006,Blieskastel,DE,Germany,Heidelberg,DE,Germany,9
+2006,Blieskastel,DE,Germany,Heiligkreuzsteinach,DE,Germany,1
+2006,Blieskastel,DE,Germany,Hockenheim,DE,Germany,1
+2006,Blieskastel,DE,Germany,Leimen,DE,Germany,1
+2006,Blieskastel,DE,Germany,Ludwigshafen am Rhein,DE,Germany,1
+2006,Blieskastel,DE,Germany,Mannheim,DE,Germany,2
+2006,Blieskastel,DE,Germany,Montréal,CA,Canada,1
+2006,Blieskastel,DE,Germany,Mühlhausen/Thüringen,DE,Germany,1
+2006,Blieskastel,DE,Germany,Nonnweiler,DE,Germany,1
+2006,Blieskastel,DE,Germany,Offenburg,DE,Germany,1
+2006,Blieskastel,DE,Germany,Pfedelbach,DE,Germany,1
+2006,Blieskastel,DE,Germany,Püttlingen,DE,Germany,1
+2006,Blieskastel,DE,Germany,Rauenberg,DE,Germany,1
+2006,Blieskastel,DE,Germany,Santa Clara,US,United States,1
+2006,Blieskastel,DE,Germany,Schönbrunn,DE,Germany,1
+2006,Blieskastel,DE,Germany,Shrirampur,IN,India,1
+2006,Blieskastel,DE,Germany,Spechbach,DE,Germany,1
+2006,Blieskastel,DE,Germany,Spiesen-Elversberg,DE,Germany,1
+2006,Blieskastel,DE,Germany,Trippstadt,DE,Germany,1
+2006,Blieskastel,DE,Germany,Wiesloch,DE,Germany,2
+2006,Blieskastel,DE,Germany,Östringen,DE,Germany,1
+2006,Bombay,IN,India,Mölndal,SE,Sweden,1
+2006,Bonn,DE,Germany,Edenkoben,DE,Germany,1
+2006,Bonn,DE,Germany,Edingen-Neckarhausen,DE,Germany,1
+2006,Bonn,DE,Germany,Heidelberg,DE,Germany,2
+2006,Bonn,DE,Germany,Landau in der Pfalz,DE,Germany,1
+2006,Bonn,DE,Germany,Leingarten,DE,Germany,1
+2006,Bonn,DE,Germany,Mannheim,DE,Germany,2
+2006,Bonn,DE,Germany,Mühlhausen/Thüringen,DE,Germany,1
+2006,Bonn,DE,Germany,Nußloch,DE,Germany,1
+2006,Bonn,DE,Germany,Rastatt,DE,Germany,1
+2006,Bonn,DE,Germany,Rauenberg,DE,Germany,1
+2006,Bonn,DE,Germany,Sinsheim,DE,Germany,1
+2006,Bonn,DE,Germany,Stutensee,DE,Germany,1
+2006,Bonn,DE,Germany,Waghäusel,DE,Germany,1
+2006,Bonn,DE,Germany,Waldsee,DE,Germany,1
+2006,Bonn,DE,Germany,Walldorf,DE,Germany,1
+2006,Bonn,DE,Germany,Weinheim,DE,Germany,1
+2006,Bonn,DE,Germany,Wiesbaden,DE,Germany,1
+2006,Bonn,DE,Germany,Wiesloch,DE,Germany,1
+2006,Boone,US,United States,Larimer,US,United States,1
+2006,Boone,US,United States,Pune,IN,India,1
+2006,Bornholm,DK,Denmark,Frederikssund,DK,Denmark,1
+2006,Bornholm,DK,Denmark,Hillerød,DK,Denmark,1
+2006,Bornholm,DK,Denmark,Hyderabad,IN,India,1
+2006,Bornholm,DK,Denmark,King,US,United States,2
+2006,Botafogo,BR,Brazil,Centro,BR,Brazil,5
+2006,Botafogo,BR,Brazil,São José da Lapa,BR,Brazil,1
+2006,Botafogo,BR,Brazil,Viloria,ES,Spain,1
+2006,Boulder,US,United States,Broomfield,US,United States,4
+2006,Boulder,US,United States,Erie,US,United States,2
+2006,Boulder,US,United States,Hyderabad,IN,India,2
+2006,Boulder,US,United States,Jefferson,US,United States,2
+2006,Boulder,US,United States,Orange,US,United States,2
+2006,Boulder,US,United States,Pune,IN,India,1
+2006,Bradford West Gwillimbury,CA,Canada,Vaughan,CA,Canada,1
+2006,Brantford,CA,Canada,Briec,FR,France,2
+2006,Brantford,CA,Canada,Khandar,IN,India,1
+2006,Brantford,CA,Canada,Mumbai,IN,India,1
+2006,Braunschweig,DE,Germany,Shanghai,CN,China,1
+2006,Braunschweig,DE,Germany,Shenzhen,CN,China,1
+2006,Brazilia,BR,Brazil,Harris,US,United States,2
+2006,Brazilia,BR,Brazil,Monroe,US,United States,1
+2006,Brevard,US,United States,Hefei,CN,China,1
+2006,Brevard,US,United States,Hennepin,US,United States,1
+2006,Brevard,US,United States,King,US,United States,9
+2006,Brevard,US,United States,Suzhou,CN,China,1
+2006,Briec,FR,France,Khandar,IN,India,2
+2006,Briec,FR,France,Mumbai,IN,India,2
+2006,Broome,US,United States,Delhi,IN,India,1
+2006,Broome,US,United States,Dutchess,US,United States,1
+2006,Broome,US,United States,Oakland,US,United States,1
+2006,Broomfield,US,United States,Erie,US,United States,2
+2006,Broomfield,US,United States,Hyderabad,IN,India,2
+2006,Broomfield,US,United States,Jefferson,US,United States,2
+2006,Broomfield,US,United States,Orange,US,United States,2
+2006,Brotas,BR,Brazil,São Caetano,BR,Brazil,2
+2006,Broward,US,United States,Changshu,CN,China,1
+2006,Broward,US,United States,Delhi,IN,India,1
+2006,Broward,US,United States,Hyderabad,IN,India,1
+2006,Broward,US,United States,Miami-Dade,US,United States,2
+2006,Broward,US,United States,Nanjing,CN,China,5
+2006,Broward,US,United States,Nellore,IN,India,1
+2006,Broward,US,United States,Palm Beach,US,United States,3
+2006,Broward,US,United States,Sambalpur,IN,India,2
+2006,Broward,US,United States,Xinghua,CN,China,2
+2006,Brunswick,US,United States,Fairfield,US,United States,1
+2006,Brunswick,US,United States,Istanbul,TR,Turkey,2
+2006,Brühl,DE,Germany,Böhl-Iggelheim,DE,Germany,1
+2006,Brühl,DE,Germany,Dossenheim,DE,Germany,2
+2006,Brühl,DE,Germany,Elmstein,DE,Germany,1
+2006,Brühl,DE,Germany,Heidelberg,DE,Germany,9
+2006,Brühl,DE,Germany,Heiligkreuzsteinach,DE,Germany,1
+2006,Brühl,DE,Germany,Hockenheim,DE,Germany,1
+2006,Brühl,DE,Germany,Leimen,DE,Germany,1
+2006,Brühl,DE,Germany,Ludwigshafen am Rhein,DE,Germany,1
+2006,Brühl,DE,Germany,Mannheim,DE,Germany,2
+2006,Brühl,DE,Germany,Montréal,CA,Canada,1
+2006,Brühl,DE,Germany,Mühlhausen/Thüringen,DE,Germany,1
+2006,Brühl,DE,Germany,Nonnweiler,DE,Germany,1
+2006,Brühl,DE,Germany,Offenburg,DE,Germany,1
+2006,Brühl,DE,Germany,Pfedelbach,DE,Germany,1
+2006,Brühl,DE,Germany,Püttlingen,DE,Germany,1
+2006,Brühl,DE,Germany,Rauenberg,DE,Germany,1
+2006,Brühl,DE,Germany,Santa Clara,US,United States,1
+2006,Brühl,DE,Germany,Schönbrunn,DE,Germany,1
+2006,Brühl,DE,Germany,Shrirampur,IN,India,1
+2006,Brühl,DE,Germany,Spechbach,DE,Germany,1
+2006,Brühl,DE,Germany,Spiesen-Elversberg,DE,Germany,1
+2006,Brühl,DE,Germany,Trippstadt,DE,Germany,1
+2006,Brühl,DE,Germany,Wiesloch,DE,Germany,2
+2006,Brühl,DE,Germany,Östringen,DE,Germany,1
+2006,Bucks,US,United States,Santiago,CL,Chile,1
+2006,Budapesti,HU,Hungary,Dielheim,DE,Germany,1
+2006,Budapesti,HU,Hungary,Gaiberg,DE,Germany,1
+2006,Budapesti,HU,Hungary,Goslar,DE,Germany,1
+2006,Budapesti,HU,Hungary,Heidelberg,DE,Germany,9
+2006,Budapesti,HU,Hungary,Karlsruhe,DE,Germany,1
+2006,Budapesti,HU,Hungary,Landau in der Pfalz,DE,Germany,1
+2006,Budapesti,HU,Hungary,Leimen,DE,Germany,1
+2006,Budapesti,HU,Hungary,Mannheim,DE,Germany,2
+2006,Budapesti,HU,Hungary,Mühlhausen,DE,Germany,1
+2006,Budapesti,HU,Hungary,Nußloch,DE,Germany,1
+2006,Budapesti,HU,Hungary,Nürtingen,DE,Germany,1
+2006,Budapesti,HU,Hungary,Offenbach am Main,DE,Germany,1
+2006,Budapesti,HU,Hungary,Philippsburg,DE,Germany,1
+2006,Budapesti,HU,Hungary,Saarbrücken,DE,Germany,1
+2006,Budapesti,HU,Hungary,Sandhausen,DE,Germany,1
+2006,Budapesti,HU,Hungary,Schwetzingen,DE,Germany,1
+2006,Budapesti,HU,Hungary,Sinsheim,DE,Germany,1
+2006,Budapesti,HU,Hungary,Walldorf,DE,Germany,7
+2006,Budapesti,HU,Hungary,Weinheim,DE,Germany,1
+2006,Budapesti,HU,Hungary,Wiesloch,DE,Germany,3
+2006,Budapesti,HU,Hungary,Worms,DE,Germany,1
+2006,Burlington,US,United States,Camden,US,United States,3
+2006,Burlington,US,United States,Ottawa,US,United States,3
+2006,Burlington,US,United States,Philadelphia,US,United States,3
+2006,Burlington,US,United States,Suzhou,CN,China,5
+2006,Burlington,US,United States,Washington,US,United States,3
+2006,Burlington,US,United States,Xinghua,CN,China,1
+2006,Butler,US,United States,Chester,US,United States,1
+2006,Butler,US,United States,Hamilton,US,United States,1
+2006,Butler,US,United States,Schenectady,US,United States,1
+2006,Buxtehude,DE,Germany,Darmstadt,DE,Germany,1
+2006,Buxtehude,DE,Germany,Gaiberg,DE,Germany,1
+2006,Buxtehude,DE,Germany,Heidelberg,DE,Germany,8
+2006,Buxtehude,DE,Germany,Holving,FR,France,1
+2006,Buxtehude,DE,Germany,Ketsch,DE,Germany,2
+2006,Buxtehude,DE,Germany,Mannheim,DE,Germany,2
+2006,Buxtehude,DE,Germany,Mühlhausen/Thüringen,DE,Germany,3
+2006,Buxtehude,DE,Germany,Nußloch,DE,Germany,3
+2006,Buxtehude,DE,Germany,Osterburken,DE,Germany,1
+2006,Buxtehude,DE,Germany,Philippsburg,DE,Germany,1
+2006,Buxtehude,DE,Germany,Quierschied,DE,Germany,1
+2006,Buxtehude,DE,Germany,Reichartshausen,DE,Germany,1
+2006,Buxtehude,DE,Germany,Saarbrücken,DE,Germany,1
+2006,Buxtehude,DE,Germany,Sandhausen,DE,Germany,1
+2006,Buxtehude,DE,Germany,Santa Clara,US,United States,1
+2006,Buxtehude,DE,Germany,Schwetzingen,DE,Germany,1
+2006,Buxtehude,DE,Germany,Sonipat,IN,India,1
+2006,Buxtehude,DE,Germany,Walldorf,DE,Germany,3
+2006,Buxtehude,DE,Germany,Weinheim,DE,Germany,1
+2006,Buxtehude,DE,Germany,Wiesloch,DE,Germany,2
+2006,Buxtehude,DE,Germany,Überherrn,DE,Germany,1
+2006,Böhl-Iggelheim,DE,Germany,Dossenheim,DE,Germany,2
+2006,Böhl-Iggelheim,DE,Germany,Elmstein,DE,Germany,1
+2006,Böhl-Iggelheim,DE,Germany,Heidelberg,DE,Germany,9
+2006,Böhl-Iggelheim,DE,Germany,Heiligkreuzsteinach,DE,Germany,1
+2006,Böhl-Iggelheim,DE,Germany,Hockenheim,DE,Germany,1
+2006,Böhl-Iggelheim,DE,Germany,Leimen,DE,Germany,1
+2006,Böhl-Iggelheim,DE,Germany,Ludwigshafen am Rhein,DE,Germany,1
+2006,Böhl-Iggelheim,DE,Germany,Mannheim,DE,Germany,2
+2006,Böhl-Iggelheim,DE,Germany,Montréal,CA,Canada,1
+2006,Böhl-Iggelheim,DE,Germany,Mühlhausen/Thüringen,DE,Germany,1
+2006,Böhl-Iggelheim,DE,Germany,Nonnweiler,DE,Germany,1
+2006,Böhl-Iggelheim,DE,Germany,Offenburg,DE,Germany,1
+2006,Böhl-Iggelheim,DE,Germany,Pfedelbach,DE,Germany,1
+2006,Böhl-Iggelheim,DE,Germany,Püttlingen,DE,Germany,1
+2006,Böhl-Iggelheim,DE,Germany,Rauenberg,DE,Germany,1
+2006,Böhl-Iggelheim,DE,Germany,Santa Clara,US,United States,1
+2006,Böhl-Iggelheim,DE,Germany,Schönbrunn,DE,Germany,1
+2006,Böhl-Iggelheim,DE,Germany,Shrirampur,IN,India,1
+2006,Böhl-Iggelheim,DE,Germany,Spechbach,DE,Germany,1
+2006,Böhl-Iggelheim,DE,Germany,Spiesen-Elversberg,DE,Germany,1
+2006,Böhl-Iggelheim,DE,Germany,Trippstadt,DE,Germany,1
+2006,Böhl-Iggelheim,DE,Germany,Wiesloch,DE,Germany,2
+2006,Böhl-Iggelheim,DE,Germany,Östringen,DE,Germany,1
+2006,Calgary,CA,Canada,Essex,US,United States,1
+2006,Calgary,CA,Canada,Porto Alegre,BR,Brazil,1
+2006,Calgary,CA,Canada,San Mateo,US,United States,1
+2006,Cambridge,CA,Canada,Horb am Neckar,DE,Germany,1
+2006,Cambridge,CA,Canada,Schönaich,DE,Germany,1
+2006,Cambridge,CA,Canada,Shanghai,CN,China,2
+2006,Camden,US,United States,Ottawa,US,United States,2
+2006,Camden,US,United States,Philadelphia,US,United States,2
+2006,Camden,US,United States,Suzhou,CN,China,3
+2006,Camden,US,United States,Washington,US,United States,2
+2006,Camden,US,United States,Xinghua,CN,China,1
+2006,Campinas,BR,Brazil,Jundiaí,BR,Brazil,3
+2006,Campinas,BR,Brazil,Madison,US,United States,1
+2006,Campinas,BR,Brazil,Moji-Mirim,BR,Brazil,2
+2006,Campinas,BR,Brazil,Santana de Parnaíba,BR,Brazil,4
+2006,Campinas,BR,Brazil,Stockholm,SE,Sweden,3
+2006,Campinas,BR,Brazil,Valinhos,BR,Brazil,4
+2006,Campinas,BR,Brazil,Vinhedo,BR,Brazil,3
+2006,Cascade,US,United States,Weihai,CN,China,1
+2006,Cascade,US,United States,Zhaoqing,CN,China,1
+2006,Cecil,US,United States,Fairfield,US,United States,1
+2006,Cecil,US,United States,Fort Tondiarpet,IN,India,1
+2006,Cecil,US,United States,Jefferson,US,United States,1
+2006,Centro,BR,Brazil,Orange,US,United States,1
+2006,Centro,BR,Brazil,San Mateo,US,United States,1
+2006,Centro,BR,Brazil,Viloria,ES,Spain,5
+2006,Centro,BR,Brazil,Westchester,US,United States,2
+2006,Champaign,US,United States,King,US,United States,1
+2006,Champaign,US,United States,Mumbai,IN,India,1
+2006,Chandauli,IN,India,Guntur,IN,India,1
+2006,Chandigarh,IN,India,Shenzhen,CN,China,1
+2006,Chandragiri,IN,India,Fort Tondiarpet,IN,India,1
+2006,Chandragiri,IN,India,Washington,US,United States,1
+2006,Changsha,CN,China,Hangzhou,CN,China,1
+2006,Changsha,CN,China,Shenzhen,CN,China,4
+2006,Changshu,CN,China,Nanjing,CN,China,1
+2006,Changwon,KR,South Korea,Daejeon,KR,South Korea,2
+2006,Changwon,KR,South Korea,Nanjing,CN,China,6
+2006,Chaohu,CN,China,Huai'an,CN,China,1
+2006,Charenton-le-Pont,FR,France,Cook,US,United States,1
+2006,Charenton-le-Pont,FR,France,Tippecanoe,US,United States,1
+2006,Chavakkad,IN,India,Lake,US,United States,1
+2006,Chavakkad,IN,India,Wake,US,United States,1
+2006,Chaves,US,United States,San Mateo,US,United States,1
+2006,Chaves,US,United States,Santa Clara,US,United States,1
+2006,Chaves,US,United States,Vinukonda,IN,India,1
+2006,Chelan,US,United States,Peoria,US,United States,2
+2006,Chelan,US,United States,Santa Clara,US,United States,2
+2006,Chelan,US,United States,Shanghai,CN,China,1
+2006,Chelan,US,United States,Tazewell,US,United States,3
+2006,Chelan,US,United States,Woodford,US,United States,2
+2006,Chelyabinsk gorsovet,RU,Russia,HaMerkaz,IL,Israel,1
+2006,Chelyabinsk gorsovet,RU,Russia,Kaiserslautern,DE,Germany,1
+2006,Chelyabinsk gorsovet,RU,Russia,Mühlhausen/Thüringen,DE,Germany,1
+2006,Chelyabinsk gorsovet,RU,Russia,Wiesloch,DE,Germany,1
+2006,Chengdu,CN,China,Contra Costa,US,United States,1
+2006,Chengdu,CN,China,Middlesex,US,United States,5
+2006,Chengdu,CN,China,Monmouth,US,United States,1
+2006,Chengdu,CN,China,Montgomery,US,United States,2
+2006,Chengdu,CN,China,Santa Clara,US,United States,1
+2006,Chengdu,CN,China,Shanghai,CN,China,3
+2006,Chengdu Shì,CN,China,Shenzhen,CN,China,1
+2006,Chester,US,United States,Cook,US,United States,4
+2006,Chester,US,United States,Dane,US,United States,2
+2006,Chester,US,United States,Hamilton,US,United States,1
+2006,Chester,US,United States,Jiangbei,CN,China,1
+2006,Chester,US,United States,Melikgazi,TR,Turkey,2
+2006,Chester,US,United States,Montgomery,US,United States,2
+2006,Chester,US,United States,Mumbai,IN,India,1
+2006,Chester,US,United States,Orange,US,United States,2
+2006,Chester,US,United States,Schenectady,US,United States,1
+2006,Chester,US,United States,Shenzhen,CN,China,1
+2006,Chester,US,United States,Thane,IN,India,1
+2006,Chester,US,United States,Valsad,IN,India,1
+2006,Chester,US,United States,Vanderburgh,US,United States,2
+2006,Chester,US,United States,Zhangjiakou,CN,China,1
+2006,Chirala,IN,India,Gärtringen,DE,Germany,1
+2006,Chirala,IN,India,Travis,US,United States,2
+2006,Chizhou,CN,China,Santa Clara,US,United States,1
+2006,Chizhou,CN,China,Shanghai,CN,China,2
+2006,Choctaw,US,United States,Shanghai,CN,China,5
+2006,Chorasi,IN,India,Santa Clara,US,United States,2
+2006,Chorasi,IN,India,Satyavedu,IN,India,1
+2006,Chunchura,IN,India,Hyderabad,IN,India,6
+2006,City of Cape Town,ZA,South Africa,City of Johannesburg,ZA,South Africa,1
+2006,City of Johannesburg,ZA,South Africa,City of Tshwane,ZA,South Africa,40
+2006,City of Johannesburg,ZA,South Africa,Ekurhuleni,ZA,South Africa,8
+2006,City of Johannesburg,ZA,South Africa,Emfuleni,ZA,South Africa,40
+2006,City of Johannesburg,ZA,South Africa,King,US,United States,40
+2006,City of St. Petersburg,RU,Russia,Pulaski,US,United States,3
+2006,City of St. Petersburg,RU,Russia,Shanghai,CN,China,3
+2006,City of Tshwane,ZA,South Africa,Emfuleni,ZA,South Africa,8
+2006,City of Tshwane,ZA,South Africa,King,US,United States,8
+2006,Clackamas,US,United States,"Cochrane, Unorganized, North Part",CA,Canada,1
+2006,Clackamas,US,United States,Guadalajara,MX,Mexico,1
+2006,Clackamas,US,United States,Wake,US,United States,1
+2006,Clackamas,US,United States,Westchester,US,United States,3
+2006,Clark,US,United States,Gurgaon,IN,India,1
+2006,Clark,US,United States,Se,BR,Brazil,2
+2006,Cobb,US,United States,Collin,US,United States,1
+2006,Cobb,US,United States,San Diego,US,United States,1
+2006,Cobb,US,United States,Shenzhen,CN,China,1
+2006,Cobb,US,United States,Warren,US,United States,1
+2006,Cochin,IN,India,Dutchess,US,United States,3
+2006,"Cochrane, Unorganized, North Part",CA,Canada,Guangzhou,CN,China,1
+2006,"Cochrane, Unorganized, North Part",CA,Canada,Wake,US,United States,1
+2006,"Cochrane, Unorganized, North Part",CA,Canada,Westchester,US,United States,3
+2006,"Cochrane, Unorganized, North Part",CA,Canada,Xi'an,CN,China,2
+2006,Coimbatore,IN,India,Dadri,IN,India,2
+2006,Coimbatore,IN,India,Fort Tondiarpet,IN,India,1
+2006,Coimbatore,IN,India,Hyderabad,IN,India,18
+2006,Coimbatore,IN,India,King,US,United States,11
+2006,Coimbatore,IN,India,Mumbai,IN,India,1
+2006,Coimbatore,IN,India,Santa Clara,US,United States,8
+2006,Coimbatore,IN,India,Sivaganga,IN,India,1
+2006,Coimbatore,IN,India,Thanjavur,IN,India,1
+2006,Coimbatore,IN,India,Vadakkancheri,IN,India,1
+2006,Collin,US,United States,Dallas,US,United States,3
+2006,Collin,US,United States,Delhi,IN,India,10
+2006,Collin,US,United States,Denton,US,United States,2
+2006,Collin,US,United States,Hyderabad,IN,India,3
+2006,Collin,US,United States,Jingjiang,CN,China,1
+2006,Collin,US,United States,Manatee,US,United States,3
+2006,Collin,US,United States,Nanjing,CN,China,1
+2006,Collin,US,United States,Pasco,US,United States,1
+2006,Collin,US,United States,Pune,IN,India,2
+2006,Collin,US,United States,San Diego,US,United States,4
+2006,Collin,US,United States,San Mateo,US,United States,1
+2006,Collin,US,United States,Santa Clara,US,United States,3
+2006,Collin,US,United States,Shenzhen,CN,China,1
+2006,Collin,US,United States,Tarrant,US,United States,3
+2006,Collin,US,United States,Washington,US,United States,1
+2006,Collin,US,United States,Xi'an,CN,China,1
+2006,Conecuh,US,United States,Mercer,US,United States,1
+2006,Conecuh,US,United States,Middlesex,US,United States,1
+2006,Contra Costa,US,United States,Delhi,IN,India,1
+2006,Contra Costa,US,United States,Fort Tondiarpet,IN,India,2
+2006,Contra Costa,US,United States,Knox,US,United States,2
+2006,Contra Costa,US,United States,Miami-Dade,US,United States,2
+2006,Contra Costa,US,United States,Monmouth,US,United States,1
+2006,Contra Costa,US,United States,Montgomery,US,United States,2
+2006,Contra Costa,US,United States,Santa Clara,US,United States,6
+2006,Contra Costa,US,United States,Shanghai,CN,China,6
+2006,Cook,US,United States,Dane,US,United States,1
+2006,Cook,US,United States,Dupage,US,United States,2
+2006,Cook,US,United States,Franklin,US,United States,2
+2006,Cook,US,United States,Hyderabad,IN,India,4
+2006,Cook,US,United States,Lake,US,United States,2
+2006,Cook,US,United States,Linqing,CN,China,2
+2006,Cook,US,United States,Livingston,US,United States,3
+2006,Cook,US,United States,Melikgazi,TR,Turkey,1
+2006,Cook,US,United States,Miami-Dade,US,United States,1
+2006,Cook,US,United States,Middlesex,US,United States,1
+2006,Cook,US,United States,Montgomery,US,United States,1
+2006,Cook,US,United States,Mumbai,IN,India,2
+2006,Cook,US,United States,Mundargi,IN,India,1
+2006,Cook,US,United States,Palm Beach,US,United States,2
+2006,Cook,US,United States,Pune,IN,India,2
+2006,Cook,US,United States,Qingdao,CN,China,2
+2006,Cook,US,United States,Ranchi,IN,India,1
+2006,Cook,US,United States,Shanghai,CN,China,2
+2006,Cook,US,United States,Tippecanoe,US,United States,1
+2006,Cook,US,United States,Toluca,MX,Mexico,1
+2006,Cook,US,United States,Turaiyur,IN,India,1
+2006,Cook,US,United States,Wake,US,United States,6
+2006,Cook,US,United States,Washtenaw,US,United States,3
+2006,Cork,IE,Ireland,Ekurhuleni,ZA,South Africa,1
+2006,Crawford,US,United States,Fairfield,US,United States,1
+2006,Crawford,US,United States,Placer,US,United States,1
+2006,Crawford,US,United States,Santa Clara,US,United States,1
+2006,Crawford,US,United States,Washington,US,United States,1
+2006,Crooked Lake Park,IN,India,Delhi,IN,India,2
+2006,Crooked Lake Park,IN,India,Harris,US,United States,2
+2006,Cuauhtémoc,MX,Mexico,El Paso,US,United States,2
+2006,Cumberland,US,United States,Fort Tondiarpet,IN,India,1
+2006,Cumberland,US,United States,Ghaziabad,IN,India,3
+2006,Cumberland,US,United States,Mercer,US,United States,5
+2006,Cumberland,US,United States,Middlesex,US,United States,2
+2006,Dadri,IN,India,Delhi,IN,India,14
+2006,Dadri,IN,India,Dutchess,US,United States,1
+2006,Dadri,IN,India,Essex,US,United States,2
+2006,Dadri,IN,India,Faridabad,IN,India,1
+2006,Dadri,IN,India,Firozabad,IN,India,1
+2006,Dadri,IN,India,Fulton,US,United States,1
+2006,Dadri,IN,India,Ghaziabad,IN,India,1
+2006,Dadri,IN,India,Gorakhpur,IN,India,2
+2006,Dadri,IN,India,Hyderabad,IN,India,4
+2006,Dadri,IN,India,Mason,US,United States,1
+2006,Dadri,IN,India,Middlesex,US,United States,1
+2006,Dadri,IN,India,Milano,IT,Italy,1
+2006,Dadri,IN,India,New York,US,United States,2
+2006,Dadri,IN,India,San Francisco,US,United States,2
+2006,Dadri,IN,India,San Mateo,US,United States,2
+2006,Dadri,IN,India,Santa Clara,US,United States,12
+2006,Dadri,IN,India,Sikandarabad,IN,India,1
+2006,Dadri,IN,India,São Mamede De Infesta,PT,Portugal,1
+2006,Dadri,IN,India,Travis,US,United States,3
+2006,Dadri,IN,India,Ulster,US,United States,2
+2006,Dadri,IN,India,Westchester,US,United States,6
+2006,Daejeon,KR,South Korea,Goheung,KR,South Korea,3
+2006,Daejeon,KR,South Korea,Huadian,CN,China,7
+2006,Daejeon,KR,South Korea,Jindo,KR,South Korea,1
+2006,Daejeon,KR,South Korea,Nanjing,CN,China,6
+2006,Daejeon,KR,South Korea,Nonsan,KR,South Korea,1
+2006,Daejeon,KR,South Korea,Seosan,KR,South Korea,1
+2006,Daejeon,KR,South Korea,Seoul,KR,South Korea,3
+2006,Daejeon,KR,South Korea,Shenzhen,CN,China,5
+2006,Daejeon,KR,South Korea,Suncheon,KR,South Korea,1
+2006,Daejeon,KR,South Korea,Ulsan,CN,China,1
+2006,Dalian,CN,China,München,DE,Germany,4
+2006,Dalian,CN,China,Nanjing,CN,China,1
+2006,Dalian,CN,China,Shanghai,CN,China,4
+2006,Dalian,CN,China,Shenzhen,CN,China,9
+2006,Dallas,US,United States,Durham,US,United States,1
+2006,Dallas,US,United States,Essex,US,United States,1
+2006,Dallas,US,United States,Fayette,US,United States,1
+2006,Dallas,US,United States,Fort Tondiarpet,IN,India,9
+2006,Dallas,US,United States,Ghaziabad,IN,India,1
+2006,Dallas,US,United States,Harris,US,United States,1
+2006,Dallas,US,United States,Hefei,CN,China,1
+2006,Dallas,US,United States,Helsinki,FI,Finland,3
+2006,Dallas,US,United States,Hyderabad,IN,India,8
+2006,Dallas,US,United States,Jingjiang,CN,China,1
+2006,Dallas,US,United States,Lake,US,United States,1
+2006,Dallas,US,United States,Madurai,IN,India,1
+2006,Dallas,US,United States,Montgomery,US,United States,4
+2006,Dallas,US,United States,Pune,IN,India,3
+2006,Dallas,US,United States,Santa Clara,US,United States,2
+2006,Dallas,US,United States,Shanghai,CN,China,1
+2006,Dallas,US,United States,Suffolk,US,United States,1
+2006,Dallas,US,United States,Tarrant,US,United States,1
+2006,Dallas,US,United States,Udgir,IN,India,1
+2006,Dallas,US,United States,Vantaa,FI,Finland,1
+2006,Dallas,US,United States,Wake,US,United States,3
+2006,Dallas,US,United States,Xi'an,CN,China,1
+2006,Dane,US,United States,Hyderabad,IN,India,2
+2006,Dane,US,United States,Melikgazi,TR,Turkey,1
+2006,Dane,US,United States,Montgomery,US,United States,1
+2006,Dane,US,United States,Mumbai,IN,India,1
+2006,Dane,US,United States,Santa Clara,US,United States,2
+2006,Dane,US,United States,Shenzhen,CN,China,1
+2006,Darmstadt,DE,Germany,Gaiberg,DE,Germany,1
+2006,Darmstadt,DE,Germany,Heidelberg,DE,Germany,8
+2006,Darmstadt,DE,Germany,Holving,FR,France,1
+2006,Darmstadt,DE,Germany,Ketsch,DE,Germany,2
+2006,Darmstadt,DE,Germany,Mannheim,DE,Germany,2
+2006,Darmstadt,DE,Germany,Mühlhausen/Thüringen,DE,Germany,3
+2006,Darmstadt,DE,Germany,München,DE,Germany,2
+2006,Darmstadt,DE,Germany,Nußloch,DE,Germany,3
+2006,Darmstadt,DE,Germany,Osterburken,DE,Germany,1
+2006,Darmstadt,DE,Germany,Philippsburg,DE,Germany,1
+2006,Darmstadt,DE,Germany,Putzbrunn,DE,Germany,4
+2006,Darmstadt,DE,Germany,Quierschied,DE,Germany,1
+2006,Darmstadt,DE,Germany,Reichartshausen,DE,Germany,1
+2006,Darmstadt,DE,Germany,Saarbrücken,DE,Germany,1
+2006,Darmstadt,DE,Germany,Sandhausen,DE,Germany,1
+2006,Darmstadt,DE,Germany,Santa Clara,US,United States,1
+2006,Darmstadt,DE,Germany,Schwetzingen,DE,Germany,1
+2006,Darmstadt,DE,Germany,Shenzhen,CN,China,4
+2006,Darmstadt,DE,Germany,Sonipat,IN,India,1
+2006,Darmstadt,DE,Germany,Walldorf,DE,Germany,3
+2006,Darmstadt,DE,Germany,Weinheim,DE,Germany,1
+2006,Darmstadt,DE,Germany,Wiesloch,DE,Germany,2
+2006,Darmstadt,DE,Germany,Überherrn,DE,Germany,1
+2006,DeKalb,US,United States,Fort Tondiarpet,IN,India,1
+2006,DeKalb,US,United States,Saint Louis,US,United States,1
+2006,Del Centro,MX,Mexico,Distrito Federal,MX,Mexico,1
+2006,Del Centro,MX,Mexico,San Andrés Cholula,MX,Mexico,1
+2006,Del Centro,MX,Mexico,San Jerónimo Tecuanipan,MX,Mexico,1
+2006,Delaware,US,United States,Montgomery,US,United States,1
+2006,Delhi,IN,India,Dielheim,DE,Germany,1
+2006,Delhi,IN,India,Dossenheim,DE,Germany,1
+2006,Delhi,IN,India,Dutchess,US,United States,2
+2006,Delhi,IN,India,Essex,US,United States,5
+2006,Delhi,IN,India,Fairfield,US,United States,4
+2006,Delhi,IN,India,Faridabad,IN,India,2
+2006,Delhi,IN,India,Fayette,US,United States,2
+2006,Delhi,IN,India,Ghaziabad,IN,India,3
+2006,Delhi,IN,India,Goochland,US,United States,1
+2006,Delhi,IN,India,Gurgaon,IN,India,5
+2006,Delhi,IN,India,Guwahati,IN,India,1
+2006,Delhi,IN,India,Hannover,DE,Germany,1
+2006,Delhi,IN,India,Hartford,US,United States,2
+2006,Delhi,IN,India,Heidelberg,DE,Germany,4
+2006,Delhi,IN,India,Holzgerlingen,DE,Germany,3
+2006,Delhi,IN,India,Hyderabad,IN,India,6
+2006,Delhi,IN,India,Jalandhar,IN,India,1
+2006,Delhi,IN,India,Karchana,IN,India,1
+2006,Delhi,IN,India,Karlsruhe,DE,Germany,1
+2006,Delhi,IN,India,Karnal,IN,India,5
+2006,Delhi,IN,India,King,US,United States,2
+2006,Delhi,IN,India,Kodungallur,IN,India,1
+2006,Delhi,IN,India,Kolkata,IN,India,1
+2006,Delhi,IN,India,Leavenworth,US,United States,1
+2006,Delhi,IN,India,Los Angeles,US,United States,3
+2006,Delhi,IN,India,Lucknow,IN,India,1
+2006,Delhi,IN,India,Manatee,US,United States,3
+2006,Delhi,IN,India,Mannheim,DE,Germany,2
+2006,Delhi,IN,India,Maricopa,US,United States,8
+2006,Delhi,IN,India,Middlesex,US,United States,1
+2006,Delhi,IN,India,Monmouth,US,United States,5
+2006,Delhi,IN,India,Montgomery,US,United States,2
+2006,Delhi,IN,India,Montrose,US,United States,2
+2006,Delhi,IN,India,Morris,US,United States,4
+2006,Delhi,IN,India,Mumbai,IN,India,1
+2006,Delhi,IN,India,München,DE,Germany,1
+2006,Delhi,IN,India,Nashik,IN,India,1
+2006,Delhi,IN,India,New York,US,United States,8
+2006,Delhi,IN,India,Oakland,US,United States,5
+2006,Delhi,IN,India,Offenbach am Main,DE,Germany,1
+2006,Delhi,IN,India,Pasco,US,United States,1
+2006,Delhi,IN,India,Putnam,US,United States,1
+2006,Delhi,IN,India,Randwick,AU,Australia,1
+2006,Delhi,IN,India,Rauenberg,DE,Germany,1
+2006,Delhi,IN,India,Reichartshausen,DE,Germany,1
+2006,Delhi,IN,India,Rellingen,DE,Germany,1
+2006,Delhi,IN,India,Richmond,US,United States,4
+2006,Delhi,IN,India,Rockland,US,United States,2
+2006,Delhi,IN,India,Saarbrücken,DE,Germany,1
+2006,Delhi,IN,India,Saharanpur,IN,India,3
+2006,Delhi,IN,India,San Diego,US,United States,1
+2006,Delhi,IN,India,San Mateo,US,United States,3
+2006,Delhi,IN,India,Sandhausen,DE,Germany,1
+2006,Delhi,IN,India,Santa Clara,US,United States,35
+2006,Delhi,IN,India,Sardhana,IN,India,1
+2006,Delhi,IN,India,Sikandarabad,IN,India,2
+2006,Delhi,IN,India,Sinsheim,DE,Germany,2
+2006,Delhi,IN,India,St. Leon-Rot,DE,Germany,1
+2006,Delhi,IN,India,Travis,US,United States,1
+2006,Delhi,IN,India,Tuolumne,US,United States,2
+2006,Delhi,IN,India,Ulster,US,United States,1
+2006,Delhi,IN,India,Vanderburgh,US,United States,1
+2006,Delhi,IN,India,Walldorf,DE,Germany,2
+2006,Delhi,IN,India,Washoe,US,United States,2
+2006,Delhi,IN,India,Westchester,US,United States,13
+2006,Delhi,IN,India,Wiesloch,DE,Germany,4
+2006,Denton,US,United States,Pune,IN,India,2
+2006,Dielheim,DE,Germany,Dossenheim,DE,Germany,1
+2006,Dielheim,DE,Germany,Gaiberg,DE,Germany,1
+2006,Dielheim,DE,Germany,Goslar,DE,Germany,1
+2006,Dielheim,DE,Germany,Hannover,DE,Germany,1
+2006,Dielheim,DE,Germany,Heidelberg,DE,Germany,13
+2006,Dielheim,DE,Germany,Karlsruhe,DE,Germany,2
+2006,Dielheim,DE,Germany,Landau in der Pfalz,DE,Germany,1
+2006,Dielheim,DE,Germany,Leimen,DE,Germany,1
+2006,Dielheim,DE,Germany,Mannheim,DE,Germany,4
+2006,Dielheim,DE,Germany,Mühlhausen,DE,Germany,1
+2006,Dielheim,DE,Germany,Nußloch,DE,Germany,1
+2006,Dielheim,DE,Germany,Nürtingen,DE,Germany,1
+2006,Dielheim,DE,Germany,Offenbach am Main,DE,Germany,2
+2006,Dielheim,DE,Germany,Philippsburg,DE,Germany,1
+2006,Dielheim,DE,Germany,Rauenberg,DE,Germany,1
+2006,Dielheim,DE,Germany,Reichartshausen,DE,Germany,1
+2006,Dielheim,DE,Germany,Rellingen,DE,Germany,1
+2006,Dielheim,DE,Germany,Saarbrücken,DE,Germany,1
+2006,Dielheim,DE,Germany,Sandhausen,DE,Germany,2
+2006,Dielheim,DE,Germany,Schwetzingen,DE,Germany,1
+2006,Dielheim,DE,Germany,Sinsheim,DE,Germany,3
+2006,Dielheim,DE,Germany,St. Leon-Rot,DE,Germany,1
+2006,Dielheim,DE,Germany,Walldorf,DE,Germany,9
+2006,Dielheim,DE,Germany,Weinheim,DE,Germany,1
+2006,Dielheim,DE,Germany,Wiesloch,DE,Germany,7
+2006,Dielheim,DE,Germany,Worms,DE,Germany,1
+2006,District of Columbia,US,United States,Fahrenzhausen,DE,Germany,1
+2006,District of Columbia,US,United States,Monroe,US,United States,1
+2006,District of Columbia,US,United States,Sertaozinho,BR,Brazil,1
+2006,District of Columbia,US,United States,Travis,US,United States,1
+2006,Distrito Federal,MX,Mexico,Guadalajara,MX,Mexico,4
+2006,Distrito Federal,MX,Mexico,King,US,United States,1
+2006,Distrito Federal,MX,Mexico,Monterrey,MX,Mexico,1
+2006,Distrito Federal,MX,Mexico,San Andrés Cholula,MX,Mexico,1
+2006,Distrito Federal,MX,Mexico,San Jerónimo Tecuanipan,MX,Mexico,1
+2006,Distrito Federal,MX,Mexico,Tepotzotlán,MX,Mexico,2
+2006,Dongguan,CN,China,Santa Clara,US,United States,1
+2006,Dongguan,CN,China,Shanghai,CN,China,3
+2006,Dongguan,CN,China,Shenzhen,CN,China,3
+2006,Dongguan,CN,China,Tianjin,CN,China,3
+2006,Dongguan,CN,China,Yantai,CN,China,3
+2006,Dongtai,CN,China,Huai'an,CN,China,1
+2006,Dorset,AU,Australia,Ekurhuleni,ZA,South Africa,2
+2006,Dossenheim,DE,Germany,Elmstein,DE,Germany,2
+2006,Dossenheim,DE,Germany,Gorxheimertal,DE,Germany,1
+2006,Dossenheim,DE,Germany,Grünstadt,DE,Germany,1
+2006,Dossenheim,DE,Germany,Hannover,DE,Germany,1
+2006,Dossenheim,DE,Germany,Heidelberg,DE,Germany,22
+2006,Dossenheim,DE,Germany,Heiligkreuzsteinach,DE,Germany,2
+2006,Dossenheim,DE,Germany,Hockenheim,DE,Germany,2
+2006,Dossenheim,DE,Germany,Karlsruhe,DE,Germany,1
+2006,Dossenheim,DE,Germany,Leimen,DE,Germany,2
+2006,Dossenheim,DE,Germany,Ludwigshafen am Rhein,DE,Germany,2
+2006,Dossenheim,DE,Germany,Mannheim,DE,Germany,6
+2006,Dossenheim,DE,Germany,Montréal,CA,Canada,2
+2006,Dossenheim,DE,Germany,Mühlhausen/Thüringen,DE,Germany,2
+2006,Dossenheim,DE,Germany,Neckarsteinach,DE,Germany,1
+2006,Dossenheim,DE,Germany,Neustadt a.d. Waldnaab,DE,Germany,1
+2006,Dossenheim,DE,Germany,Nonnweiler,DE,Germany,2
+2006,Dossenheim,DE,Germany,Offenbach am Main,DE,Germany,1
+2006,Dossenheim,DE,Germany,Offenburg,DE,Germany,2
+2006,Dossenheim,DE,Germany,Pfedelbach,DE,Germany,2
+2006,Dossenheim,DE,Germany,Püttlingen,DE,Germany,2
+2006,Dossenheim,DE,Germany,Rauenberg,DE,Germany,3
+2006,Dossenheim,DE,Germany,Reichartshausen,DE,Germany,1
+2006,Dossenheim,DE,Germany,Rellingen,DE,Germany,1
+2006,Dossenheim,DE,Germany,Sandhausen,DE,Germany,1
+2006,Dossenheim,DE,Germany,Santa Clara,US,United States,2
+2006,Dossenheim,DE,Germany,Schönbrunn,DE,Germany,2
+2006,Dossenheim,DE,Germany,Shrirampur,IN,India,2
+2006,Dossenheim,DE,Germany,Sinsheim,DE,Germany,2
+2006,Dossenheim,DE,Germany,Spechbach,DE,Germany,2
+2006,Dossenheim,DE,Germany,Spiesen-Elversberg,DE,Germany,2
+2006,Dossenheim,DE,Germany,St. Leon-Rot,DE,Germany,1
+2006,Dossenheim,DE,Germany,Trippstadt,DE,Germany,2
+2006,Dossenheim,DE,Germany,Walldorf,DE,Germany,2
+2006,Dossenheim,DE,Germany,Wiesloch,DE,Germany,8
+2006,Dossenheim,DE,Germany,Östringen,DE,Germany,2
+2006,Dublin,IE,Ireland,Isparta,TR,Turkey,1
+2006,Dudhi,IN,India,Jodhpur,IN,India,1
+2006,Dudhi,IN,India,Mysore,IN,India,1
+2006,Dudhi,IN,India,Perambur Purasavakam,IN,India,1
+2006,Duisburg,DE,Germany,Essen,DE,Germany,1
+2006,Duisburg,DE,Germany,Velbert,DE,Germany,1
+2006,Dupage,US,United States,Franklin,US,United States,2
+2006,Dupage,US,United States,Hermosillo,MX,Mexico,1
+2006,Dupage,US,United States,Kane,US,United States,1
+2006,Dupage,US,United States,Lake,US,United States,2
+2006,Dupage,US,United States,Linqing,CN,China,2
+2006,Dupage,US,United States,Nanjing,CN,China,5
+2006,Dupage,US,United States,Qingdao,CN,China,8
+2006,Dupage,US,United States,Rogers,US,United States,1
+2006,Dupage,US,United States,Santa Clara,US,United States,1
+2006,Dupage,US,United States,Stanislaus,US,United States,1
+2006,Durham,US,United States,Shanghai,CN,China,1
+2006,Durham,US,United States,Wake,US,United States,5
+2006,Dutchess,US,United States,Fairfield,US,United States,1
+2006,Dutchess,US,United States,Middlesex,US,United States,2
+2006,Dutchess,US,United States,New York,US,United States,3
+2006,Dutchess,US,United States,Oakland,US,United States,1
+2006,Dutchess,US,United States,Travis,US,United States,2
+2006,Dutchess,US,United States,Ulster,US,United States,3
+2006,Dutchess,US,United States,Westchester,US,United States,2
+2006,Duval,US,United States,Hyderabad,IN,India,6
+2006,Duval,US,United States,Lake,US,United States,3
+2006,Duval,US,United States,Pune,IN,India,1
+2006,Duval,US,United States,Suffolk,US,United States,4
+2006,Duval,US,United States,Vishakhapatnam,IN,India,1
+2006,Edenkoben,DE,Germany,Edingen-Neckarhausen,DE,Germany,1
+2006,Edenkoben,DE,Germany,Heidelberg,DE,Germany,2
+2006,Edenkoben,DE,Germany,Landau in der Pfalz,DE,Germany,1
+2006,Edenkoben,DE,Germany,Leingarten,DE,Germany,1
+2006,Edenkoben,DE,Germany,Mannheim,DE,Germany,2
+2006,Edenkoben,DE,Germany,Mühlhausen/Thüringen,DE,Germany,1
+2006,Edenkoben,DE,Germany,Nußloch,DE,Germany,1
+2006,Edenkoben,DE,Germany,Rastatt,DE,Germany,1
+2006,Edenkoben,DE,Germany,Rauenberg,DE,Germany,1
+2006,Edenkoben,DE,Germany,Sinsheim,DE,Germany,1
+2006,Edenkoben,DE,Germany,Stutensee,DE,Germany,1
+2006,Edenkoben,DE,Germany,Waghäusel,DE,Germany,1
+2006,Edenkoben,DE,Germany,Waldsee,DE,Germany,1
+2006,Edenkoben,DE,Germany,Walldorf,DE,Germany,1
+2006,Edenkoben,DE,Germany,Weinheim,DE,Germany,1
+2006,Edenkoben,DE,Germany,Wiesbaden,DE,Germany,1
+2006,Edenkoben,DE,Germany,Wiesloch,DE,Germany,1
+2006,Edingen-Neckarhausen,DE,Germany,Heidelberg,DE,Germany,2
+2006,Edingen-Neckarhausen,DE,Germany,Landau in der Pfalz,DE,Germany,1
+2006,Edingen-Neckarhausen,DE,Germany,Leingarten,DE,Germany,1
+2006,Edingen-Neckarhausen,DE,Germany,Mannheim,DE,Germany,2
+2006,Edingen-Neckarhausen,DE,Germany,Mühlhausen/Thüringen,DE,Germany,1
+2006,Edingen-Neckarhausen,DE,Germany,Nußloch,DE,Germany,1
+2006,Edingen-Neckarhausen,DE,Germany,Rastatt,DE,Germany,1
+2006,Edingen-Neckarhausen,DE,Germany,Rauenberg,DE,Germany,1
+2006,Edingen-Neckarhausen,DE,Germany,Sinsheim,DE,Germany,1
+2006,Edingen-Neckarhausen,DE,Germany,Stutensee,DE,Germany,1
+2006,Edingen-Neckarhausen,DE,Germany,Waghäusel,DE,Germany,1
+2006,Edingen-Neckarhausen,DE,Germany,Waldsee,DE,Germany,1
+2006,Edingen-Neckarhausen,DE,Germany,Walldorf,DE,Germany,1
+2006,Edingen-Neckarhausen,DE,Germany,Weinheim,DE,Germany,1
+2006,Edingen-Neckarhausen,DE,Germany,Wiesbaden,DE,Germany,1
+2006,Edingen-Neckarhausen,DE,Germany,Wiesloch,DE,Germany,1
+2006,Eindhoven,NL,Netherlands,Shanghai,CN,China,13
+2006,Eindhoven,NL,Netherlands,Shenzhen,CN,China,11
+2006,Eindhoven,NL,Netherlands,Tai An,CN,China,4
+2006,Elmstein,DE,Germany,Heidelberg,DE,Germany,9
+2006,Elmstein,DE,Germany,Heiligkreuzsteinach,DE,Germany,1
+2006,Elmstein,DE,Germany,Hockenheim,DE,Germany,1
+2006,Elmstein,DE,Germany,Leimen,DE,Germany,1
+2006,Elmstein,DE,Germany,Ludwigshafen am Rhein,DE,Germany,1
+2006,Elmstein,DE,Germany,Mannheim,DE,Germany,2
+2006,Elmstein,DE,Germany,Montréal,CA,Canada,1
+2006,Elmstein,DE,Germany,Mühlhausen/Thüringen,DE,Germany,1
+2006,Elmstein,DE,Germany,Nonnweiler,DE,Germany,1
+2006,Elmstein,DE,Germany,Offenburg,DE,Germany,1
+2006,Elmstein,DE,Germany,Pfedelbach,DE,Germany,1
+2006,Elmstein,DE,Germany,Püttlingen,DE,Germany,1
+2006,Elmstein,DE,Germany,Rauenberg,DE,Germany,1
+2006,Elmstein,DE,Germany,Santa Clara,US,United States,1
+2006,Elmstein,DE,Germany,Schönbrunn,DE,Germany,1
+2006,Elmstein,DE,Germany,Shrirampur,IN,India,1
+2006,Elmstein,DE,Germany,Spechbach,DE,Germany,1
+2006,Elmstein,DE,Germany,Spiesen-Elversberg,DE,Germany,1
+2006,Elmstein,DE,Germany,Trippstadt,DE,Germany,1
+2006,Elmstein,DE,Germany,Wiesloch,DE,Germany,2
+2006,Elmstein,DE,Germany,Östringen,DE,Germany,1
+2006,Emfuleni,ZA,South Africa,King,US,United States,8
+2006,Erding,DE,Germany,München,DE,Germany,1
+2006,Erding,DE,Germany,Shenzhen,CN,China,1
+2006,Erie,US,United States,Hyderabad,IN,India,1
+2006,Erie,US,United States,Jefferson,US,United States,1
+2006,Erie,US,United States,Orange,US,United States,1
+2006,Erlangen,DE,Germany,Shenzhen,CN,China,1
+2006,Escambia,US,United States,Los Angeles,US,United States,3
+2006,Escambia,US,United States,Montgomery,US,United States,4
+2006,Eskişehir Merkez Merkez,TR,Turkey,Manly,AU,Australia,1
+2006,Eskişehir Merkez Merkez,TR,Turkey,Waverley,GB,United Kingdom,1
+2006,Essen,DE,Germany,Velbert,DE,Germany,1
+2006,Essex,US,United States,Goochland,US,United States,1
+2006,Essex,US,United States,Hudson,US,United States,1
+2006,Essex,US,United States,Hyderabad,IN,India,5
+2006,Essex,US,United States,Johnson,US,United States,4
+2006,Essex,US,United States,Kolkata,IN,India,1
+2006,Essex,US,United States,Los Angeles,US,United States,12
+2006,Essex,US,United States,Maricopa,US,United States,13
+2006,Essex,US,United States,Middlesex,US,United States,1
+2006,Essex,US,United States,Monmouth,US,United States,11
+2006,Essex,US,United States,Morris,US,United States,12
+2006,Essex,US,United States,Mumbai,IN,India,1
+2006,Essex,US,United States,New York,US,United States,11
+2006,Essex,US,United States,Porto Alegre,BR,Brazil,1
+2006,Essex,US,United States,Richmond,US,United States,12
+2006,Essex,US,United States,Roanoke City,US,United States,2
+2006,Essex,US,United States,San Francisco,US,United States,13
+2006,Essex,US,United States,San Mateo,US,United States,5
+2006,Essex,US,United States,Santa Clara,US,United States,1
+2006,Essex,US,United States,Saratoga,US,United States,1
+2006,Essex,US,United States,Shanghai,CN,China,11
+2006,Essex,US,United States,Suffolk,US,United States,1
+2006,Essex,US,United States,Travis,US,United States,33
+2006,Essex,US,United States,Wake,US,United States,2
+2006,Essex,US,United States,Westchester,US,United States,6
+2006,Essex,US,United States,Williamson,US,United States,12
+2006,Fahrenzhausen,DE,Germany,Monroe,US,United States,1
+2006,Fahrenzhausen,DE,Germany,Sertaozinho,BR,Brazil,1
+2006,Fahrenzhausen,DE,Germany,Travis,US,United States,1
+2006,Fairfield,US,United States,Fort Tondiarpet,IN,India,1
+2006,Fairfield,US,United States,Harris,US,United States,4
+2006,Fairfield,US,United States,Hartford,US,United States,4
+2006,Fairfield,US,United States,Istanbul,TR,Turkey,2
+2006,Fairfield,US,United States,Jefferson,US,United States,1
+2006,Fairfield,US,United States,Middlesex,US,United States,2
+2006,Fairfield,US,United States,Montgomery,US,United States,1
+2006,Fairfield,US,United States,New Haven,US,United States,2
+2006,Fairfield,US,United States,New York,US,United States,1
+2006,Fairfield,US,United States,Placer,US,United States,1
+2006,Fairfield,US,United States,Prince George's,US,United States,2
+2006,Fairfield,US,United States,Santa Clara,US,United States,1
+2006,Fairfield,US,United States,Travis,US,United States,1
+2006,Fairfield,US,United States,Ulster,US,United States,1
+2006,Fairfield,US,United States,Washington,US,United States,1
+2006,Fairfield,US,United States,Westchester,US,United States,5
+2006,Faridabad,IN,India,Firozabad,IN,India,1
+2006,Faridabad,IN,India,Gurgaon,IN,India,3
+2006,Faridabad,IN,India,Kalka,IN,India,1
+2006,Faridabad,IN,India,Sardhana,IN,India,1
+2006,Fayette,US,United States,Hyderabad,IN,India,1
+2006,Fayette,US,United States,Lafayette,US,United States,1
+2006,Fayette,US,United States,Middlesex,US,United States,1
+2006,Fayette,US,United States,Montgomery,US,United States,5
+2006,Fayette,US,United States,Montrose,US,United States,1
+2006,Fayette,US,United States,Namakkal,IN,India,1
+2006,Fayette,US,United States,Santa Clara,US,United States,1
+2006,Fayette,US,United States,Westchester,US,United States,1
+2006,Feldkirchen,DE,Germany,Shenzhen,CN,China,1
+2006,Florence,US,United States,Middlesex,US,United States,1
+2006,Florence,US,United States,Monmouth,US,United States,2
+2006,Florence,US,United States,Porto Alegre,BR,Brazil,2
+2006,Fontainebleau,FR,France,Shenzhen,CN,China,1
+2006,Fort Tondiarpet,IN,India,Harris,US,United States,1
+2006,Fort Tondiarpet,IN,India,Hyderabad,IN,India,4
+2006,Fort Tondiarpet,IN,India,Jefferson,US,United States,1
+2006,Fort Tondiarpet,IN,India,Kanchipuram,IN,India,3
+2006,Fort Tondiarpet,IN,India,Karlsruhe,DE,Germany,1
+2006,Fort Tondiarpet,IN,India,King,US,United States,8
+2006,Fort Tondiarpet,IN,India,Knox,US,United States,1
+2006,Fort Tondiarpet,IN,India,Madurai,IN,India,2
+2006,Fort Tondiarpet,IN,India,Miami-Dade,US,United States,1
+2006,Fort Tondiarpet,IN,India,Middlesex,US,United States,5
+2006,Fort Tondiarpet,IN,India,Monroe,US,United States,3
+2006,Fort Tondiarpet,IN,India,Nagpur,IN,India,1
+2006,Fort Tondiarpet,IN,India,New York,US,United States,3
+2006,Fort Tondiarpet,IN,India,Perambalur,IN,India,3
+2006,Fort Tondiarpet,IN,India,Rae Bareli,IN,India,2
+2006,Fort Tondiarpet,IN,India,Saint Louis,US,United States,1
+2006,Fort Tondiarpet,IN,India,Santa Clara,US,United States,12
+2006,Fort Tondiarpet,IN,India,Travis,US,United States,2
+2006,Fort Tondiarpet,IN,India,Trichur,IN,India,1
+2006,Fort Tondiarpet,IN,India,Washington,US,United States,1
+2006,Fort Tondiarpet,IN,India,Worcester,US,United States,1
+2006,Foshan,CN,China,San Diego,US,United States,5
+2006,Franklin,US,United States,Linqing,CN,China,2
+2006,Franklin,US,United States,Qingdao,CN,China,2
+2006,Franklin,US,United States,Shanghai,CN,China,2
+2006,Franklin,US,United States,Wake,US,United States,1
+2006,Fredensborg,DK,Denmark,Istanbul,TR,Turkey,1
+2006,Fredensborg,DK,Denmark,Lejre,DK,Denmark,1
+2006,Fredensborg,DK,Denmark,Nordfyns,DK,Denmark,1
+2006,Frederick,US,United States,Inyo,US,United States,1
+2006,Frederick,US,United States,San Bernardino,US,United States,1
+2006,Frederick,US,United States,Scott,US,United States,1
+2006,Frederiksberg,DK,Denmark,Lyngby-Taarbæk,DK,Denmark,1
+2006,Frederikssund,DK,Denmark,Hillerød,DK,Denmark,1
+2006,Frederikssund,DK,Denmark,Hyderabad,IN,India,1
+2006,Frederikssund,DK,Denmark,King,US,United States,2
+2006,Fulton,US,United States,Hyderabad,IN,India,1
+2006,Fulton,US,United States,King,US,United States,4
+2006,Gaiberg,DE,Germany,Goslar,DE,Germany,1
+2006,Gaiberg,DE,Germany,Heidelberg,DE,Germany,17
+2006,Gaiberg,DE,Germany,Holving,FR,France,1
+2006,Gaiberg,DE,Germany,Karlsruhe,DE,Germany,1
+2006,Gaiberg,DE,Germany,Ketsch,DE,Germany,2
+2006,Gaiberg,DE,Germany,Landau in der Pfalz,DE,Germany,1
+2006,Gaiberg,DE,Germany,Leimen,DE,Germany,1
+2006,Gaiberg,DE,Germany,Mannheim,DE,Germany,4
+2006,Gaiberg,DE,Germany,Mühlhausen,DE,Germany,1
+2006,Gaiberg,DE,Germany,Mühlhausen/Thüringen,DE,Germany,3
+2006,Gaiberg,DE,Germany,Nußloch,DE,Germany,4
+2006,Gaiberg,DE,Germany,Nürtingen,DE,Germany,1
+2006,Gaiberg,DE,Germany,Offenbach am Main,DE,Germany,1
+2006,Gaiberg,DE,Germany,Osterburken,DE,Germany,1
+2006,Gaiberg,DE,Germany,Philippsburg,DE,Germany,2
+2006,Gaiberg,DE,Germany,Quierschied,DE,Germany,1
+2006,Gaiberg,DE,Germany,Reichartshausen,DE,Germany,1
+2006,Gaiberg,DE,Germany,Saarbrücken,DE,Germany,2
+2006,Gaiberg,DE,Germany,Sandhausen,DE,Germany,2
+2006,Gaiberg,DE,Germany,Santa Clara,US,United States,1
+2006,Gaiberg,DE,Germany,Schwetzingen,DE,Germany,2
+2006,Gaiberg,DE,Germany,Sinsheim,DE,Germany,1
+2006,Gaiberg,DE,Germany,Sonipat,IN,India,1
+2006,Gaiberg,DE,Germany,Walldorf,DE,Germany,10
+2006,Gaiberg,DE,Germany,Weinheim,DE,Germany,2
+2006,Gaiberg,DE,Germany,Wiesloch,DE,Germany,5
+2006,Gaiberg,DE,Germany,Worms,DE,Germany,1
+2006,Gaiberg,DE,Germany,Überherrn,DE,Germany,1
+2006,Gajapatinagaram,IN,India,Lucknow,IN,India,1
+2006,Gajapatinagaram,IN,India,Srikakulam,IN,India,1
+2006,Galveston,US,United States,Hyderabad,IN,India,2
+2006,Galveston,US,United States,Pune,IN,India,2
+2006,George,ZA,South Africa,Mossel Bay,ZA,South Africa,1
+2006,Germering,DE,Germany,Shenzhen,CN,China,1
+2006,Germering,DE,Germany,Trossingen,DE,Germany,1
+2006,Ghaziabad,IN,India,Mason,US,United States,1
+2006,Ghaziabad,IN,India,Mercer,US,United States,1
+2006,Ghaziabad,IN,India,Milano,IT,Italy,1
+2006,Ghaziabad,IN,India,Sikandarabad,IN,India,1
+2006,Gila,US,United States,San Bernardino,US,United States,1
+2006,Gila,US,United States,Utah,US,United States,3
+2006,Goheung,KR,South Korea,Seoul,KR,South Korea,1
+2006,Goheung,KR,South Korea,Shenzhen,CN,China,1
+2006,Goochland,US,United States,Kolkata,IN,India,1
+2006,Goochland,US,United States,Maricopa,US,United States,2
+2006,Goochland,US,United States,Morris,US,United States,1
+2006,Goochland,US,United States,New York,US,United States,1
+2006,Goochland,US,United States,Richmond,US,United States,1
+2006,Gorxheimertal,DE,Germany,Grünstadt,DE,Germany,1
+2006,Gorxheimertal,DE,Germany,Neckarsteinach,DE,Germany,1
+2006,Gorxheimertal,DE,Germany,Neustadt a.d. Waldnaab,DE,Germany,1
+2006,Goslar,DE,Germany,Heidelberg,DE,Germany,9
+2006,Goslar,DE,Germany,Karlsruhe,DE,Germany,1
+2006,Goslar,DE,Germany,Landau in der Pfalz,DE,Germany,1
+2006,Goslar,DE,Germany,Leimen,DE,Germany,1
+2006,Goslar,DE,Germany,Mannheim,DE,Germany,2
+2006,Goslar,DE,Germany,Mühlhausen,DE,Germany,1
+2006,Goslar,DE,Germany,Nußloch,DE,Germany,1
+2006,Goslar,DE,Germany,Nürtingen,DE,Germany,1
+2006,Goslar,DE,Germany,Offenbach am Main,DE,Germany,1
+2006,Goslar,DE,Germany,Philippsburg,DE,Germany,1
+2006,Goslar,DE,Germany,Saarbrücken,DE,Germany,1
+2006,Goslar,DE,Germany,Sandhausen,DE,Germany,1
+2006,Goslar,DE,Germany,Schwetzingen,DE,Germany,1
+2006,Goslar,DE,Germany,Sinsheim,DE,Germany,1
+2006,Goslar,DE,Germany,Walldorf,DE,Germany,7
+2006,Goslar,DE,Germany,Weinheim,DE,Germany,1
+2006,Goslar,DE,Germany,Wiesloch,DE,Germany,3
+2006,Goslar,DE,Germany,Worms,DE,Germany,1
+2006,Großostheim,DE,Germany,Shanghai,CN,China,1
+2006,Großostheim,DE,Germany,St. Leon-Rot,DE,Germany,1
+2006,Großostheim,DE,Germany,Waghäusel,DE,Germany,1
+2006,Großostheim,DE,Germany,Wiesloch,DE,Germany,2
+2006,Grünstadt,DE,Germany,Neckarsteinach,DE,Germany,1
+2006,Grünstadt,DE,Germany,Neustadt a.d. Waldnaab,DE,Germany,1
+2006,Guadalajara,MX,Mexico,Tepotzotlán,MX,Mexico,2
+2006,Guadalajara,MX,Mexico,Tonalá,MX,Mexico,1
+2006,Guadalajara,MX,Mexico,Zapopan,MX,Mexico,1
+2006,Guangzhou,CN,China,Hangzhou,CN,China,9
+2006,Guangzhou,CN,China,Hennepin,US,United States,1
+2006,Guangzhou,CN,China,King,US,United States,1
+2006,Guangzhou,CN,China,Mianyang,CN,China,2
+2006,Guangzhou,CN,China,Monroe,US,United States,1
+2006,Guangzhou,CN,China,San Mateo,US,United States,1
+2006,Guangzhou,CN,China,Santa Clara,US,United States,4
+2006,Guangzhou,CN,China,Shenzhen,CN,China,12
+2006,Guangzhou,CN,China,Tai An,CN,China,1
+2006,Guangzhou,CN,China,Travis,US,United States,2
+2006,Guangzhou,CN,China,Xi'an,CN,China,2
+2006,Guangzhou,CN,China,Xiangtan Shì,CN,China,2
+2006,Gudur,IN,India,Pune,IN,India,2
+2006,Guntur,IN,India,Hubli,IN,India,1
+2006,Guntur,IN,India,Lehigh,US,United States,1
+2006,Guntur,IN,India,Washington,US,United States,1
+2006,Gurgaon,IN,India,Hudson,US,United States,2
+2006,Gurgaon,IN,India,Hyderabad,IN,India,1
+2006,Gurgaon,IN,India,Lake,US,United States,2
+2006,Gurgaon,IN,India,Leinfelden-Echterdingen,DE,Germany,1
+2006,Gurgaon,IN,India,Meerut,IN,India,1
+2006,Gurgaon,IN,India,Middlesex,US,United States,2
+2006,Gurgaon,IN,India,Sardhana,IN,India,1
+2006,Gärtringen,DE,Germany,Travis,US,United States,3
+2006,Gärtringen,DE,Germany,Vinukonda,IN,India,1
+2006,Gärtringen,DE,Germany,Weil im Schönbuch,DE,Germany,1
+2006,HaDarom,IL,Israel,Haifa,IL,Israel,1
+2006,HaDarom,IL,Israel,Zengcheng,CN,China,1
+2006,HaMerkaz,IL,Israel,Haifa,IL,Israel,4
+2006,HaMerkaz,IL,Israel,Hockenheim,DE,Germany,1
+2006,HaMerkaz,IL,Israel,Kaiserslautern,DE,Germany,2
+2006,HaMerkaz,IL,Israel,Leimen,DE,Germany,1
+2006,HaMerkaz,IL,Israel,Lucknow,IN,India,1
+2006,HaMerkaz,IL,Israel,Mühlhausen/Thüringen,DE,Germany,2
+2006,HaMerkaz,IL,Israel,Shanghai,CN,China,1
+2006,HaMerkaz,IL,Israel,Wiesloch,DE,Germany,3
+2006,HaZafon,IL,Israel,Haifa,IL,Israel,12
+2006,HaZafon,IL,Israel,Jerusalem,IL,Israel,1
+2006,HaZafon,IL,Israel,Pima,US,United States,4
+2006,HaZafon,IL,Israel,Shenzhen,CN,China,1
+2006,Haifa,IL,Israel,Pima,US,United States,12
+2006,Haifa,IL,Israel,Zengcheng,CN,China,1
+2006,Hamburg,DE,Germany,Ipswich,GB,United Kingdom,2
+2006,Hamburg,DE,Germany,Kiel,DE,Germany,2
+2006,Hamburg,DE,Germany,Shenzhen,CN,China,3
+2006,Hamburg,DE,Germany,Wien,AT,Austria,2
+2006,Hamilton,US,United States,Mumbai,IN,India,6
+2006,Hamilton,US,United States,Schenectady,US,United States,1
+2006,Hamilton,US,United States,Thane,IN,India,2
+2006,Hangzhou,CN,China,King,US,United States,6
+2006,Hangzhou,CN,China,Nanjing,CN,China,2
+2006,Hangzhou,CN,China,Nantong,CN,China,2
+2006,Hangzhou,CN,China,New York,US,United States,2
+2006,Hangzhou,CN,China,Santa Clara,US,United States,6
+2006,Hangzhou,CN,China,Shanghai,CN,China,4
+2006,Hangzhou,CN,China,Shenzhen,CN,China,82
+2006,Hangzhou,CN,China,Wuxi,CN,China,1
+2006,Hannover,DE,Germany,Heidelberg,DE,Germany,4
+2006,Hannover,DE,Germany,Karlsruhe,DE,Germany,1
+2006,Hannover,DE,Germany,Mannheim,DE,Germany,2
+2006,Hannover,DE,Germany,Offenbach am Main,DE,Germany,1
+2006,Hannover,DE,Germany,Rauenberg,DE,Germany,1
+2006,Hannover,DE,Germany,Reichartshausen,DE,Germany,1
+2006,Hannover,DE,Germany,Rellingen,DE,Germany,1
+2006,Hannover,DE,Germany,Sandhausen,DE,Germany,1
+2006,Hannover,DE,Germany,Sinsheim,DE,Germany,2
+2006,Hannover,DE,Germany,St. Leon-Rot,DE,Germany,1
+2006,Hannover,DE,Germany,Walldorf,DE,Germany,2
+2006,Hannover,DE,Germany,Wiesloch,DE,Germany,4
+2006,Harbin,CN,China,King,US,United States,2
+2006,Harris,US,United States,Hartford,US,United States,2
+2006,Harris,US,United States,Madurai,IN,India,1
+2006,Harris,US,United States,Monroe,US,United States,5
+2006,Harris,US,United States,New Haven,US,United States,1
+2006,Harris,US,United States,Nye,US,United States,1
+2006,Harris,US,United States,Orange,US,United States,4
+2006,Harris,US,United States,Prince George's,US,United States,1
+2006,Harris,US,United States,San Pedro Garza García,MX,Mexico,4
+2006,Harris,US,United States,Santa Clara,US,United States,2
+2006,Harris,US,United States,Shanghai,CN,China,2
+2006,Harris,US,United States,Yolo,US,United States,1
+2006,Hartford,US,United States,New Haven,US,United States,1
+2006,Hartford,US,United States,Prince George's,US,United States,1
+2006,Hartford,US,United States,Santa Clara,US,United States,2
+2006,Hartford,US,United States,Washoe,US,United States,2
+2006,Hefei,CN,China,King,US,United States,7
+2006,Hefei,CN,China,Shenzhen,CN,China,5
+2006,Heidelberg,DE,Germany,Heiligkreuzsteinach,DE,Germany,9
+2006,Heidelberg,DE,Germany,Hockenheim,DE,Germany,9
+2006,Heidelberg,DE,Germany,Holving,FR,France,8
+2006,Heidelberg,DE,Germany,Karlsruhe,DE,Germany,17
+2006,Heidelberg,DE,Germany,Ketsch,DE,Germany,16
+2006,Heidelberg,DE,Germany,Landau in der Pfalz,DE,Germany,11
+2006,Heidelberg,DE,Germany,Leimen,DE,Germany,18
+2006,Heidelberg,DE,Germany,Leingarten,DE,Germany,2
+2006,Heidelberg,DE,Germany,Ludwigshafen am Rhein,DE,Germany,9
+2006,Heidelberg,DE,Germany,Malsch,DE,Germany,2
+2006,Heidelberg,DE,Germany,Mannheim,DE,Germany,64
+2006,Heidelberg,DE,Germany,Montréal,CA,Canada,9
+2006,Heidelberg,DE,Germany,Mühlhausen,DE,Germany,9
+2006,Heidelberg,DE,Germany,Mühlhausen/Thüringen,DE,Germany,35
+2006,Heidelberg,DE,Germany,Neulußheim,DE,Germany,1
+2006,Heidelberg,DE,Germany,Nonnweiler,DE,Germany,9
+2006,Heidelberg,DE,Germany,Nußloch,DE,Germany,35
+2006,Heidelberg,DE,Germany,Nürtingen,DE,Germany,9
+2006,Heidelberg,DE,Germany,Offenbach am Main,DE,Germany,13
+2006,Heidelberg,DE,Germany,Offenburg,DE,Germany,9
+2006,Heidelberg,DE,Germany,Osterburken,DE,Germany,8
+2006,Heidelberg,DE,Germany,Pfedelbach,DE,Germany,9
+2006,Heidelberg,DE,Germany,Philippsburg,DE,Germany,17
+2006,Heidelberg,DE,Germany,Pleven,BG,Bulgaria,2
+2006,Heidelberg,DE,Germany,Püttlingen,DE,Germany,9
+2006,Heidelberg,DE,Germany,Quierschied,DE,Germany,8
+2006,Heidelberg,DE,Germany,Rastatt,DE,Germany,2
+2006,Heidelberg,DE,Germany,Rauenberg,DE,Germany,15
+2006,Heidelberg,DE,Germany,Reichartshausen,DE,Germany,12
+2006,Heidelberg,DE,Germany,Rellingen,DE,Germany,4
+2006,Heidelberg,DE,Germany,Saarbrücken,DE,Germany,17
+2006,Heidelberg,DE,Germany,Sandhausen,DE,Germany,23
+2006,Heidelberg,DE,Germany,Santa Clara,US,United States,17
+2006,Heidelberg,DE,Germany,Schwetzingen,DE,Germany,17
+2006,Heidelberg,DE,Germany,Schönbrunn,DE,Germany,9
+2006,Heidelberg,DE,Germany,Shrirampur,IN,India,9
+2006,Heidelberg,DE,Germany,Sinsheim,DE,Germany,19
+2006,Heidelberg,DE,Germany,Sonipat,IN,India,8
+2006,Heidelberg,DE,Germany,Spechbach,DE,Germany,9
+2006,Heidelberg,DE,Germany,Spiesen-Elversberg,DE,Germany,9
+2006,Heidelberg,DE,Germany,St. Leon-Rot,DE,Germany,5
+2006,Heidelberg,DE,Germany,Stutensee,DE,Germany,2
+2006,Heidelberg,DE,Germany,Trippstadt,DE,Germany,9
+2006,Heidelberg,DE,Germany,Waghäusel,DE,Germany,2
+2006,Heidelberg,DE,Germany,Waldsee,DE,Germany,2
+2006,Heidelberg,DE,Germany,Walldorf,DE,Germany,100
+2006,Heidelberg,DE,Germany,Weinheim,DE,Germany,19
+2006,Heidelberg,DE,Germany,Wiesbaden,DE,Germany,2
+2006,Heidelberg,DE,Germany,Wiesloch,DE,Germany,79
+2006,Heidelberg,DE,Germany,Worms,DE,Germany,9
+2006,Heidelberg,DE,Germany,Östringen,DE,Germany,9
+2006,Heidelberg,DE,Germany,Überherrn,DE,Germany,8
+2006,Heiligkreuzsteinach,DE,Germany,Hockenheim,DE,Germany,1
+2006,Heiligkreuzsteinach,DE,Germany,Leimen,DE,Germany,1
+2006,Heiligkreuzsteinach,DE,Germany,Ludwigshafen am Rhein,DE,Germany,1
+2006,Heiligkreuzsteinach,DE,Germany,Mannheim,DE,Germany,2
+2006,Heiligkreuzsteinach,DE,Germany,Montréal,CA,Canada,1
+2006,Heiligkreuzsteinach,DE,Germany,Mühlhausen/Thüringen,DE,Germany,1
+2006,Heiligkreuzsteinach,DE,Germany,Nonnweiler,DE,Germany,1
+2006,Heiligkreuzsteinach,DE,Germany,Offenburg,DE,Germany,1
+2006,Heiligkreuzsteinach,DE,Germany,Pfedelbach,DE,Germany,1
+2006,Heiligkreuzsteinach,DE,Germany,Püttlingen,DE,Germany,1
+2006,Heiligkreuzsteinach,DE,Germany,Rauenberg,DE,Germany,1
+2006,Heiligkreuzsteinach,DE,Germany,Santa Clara,US,United States,1
+2006,Heiligkreuzsteinach,DE,Germany,Schönbrunn,DE,Germany,1
+2006,Heiligkreuzsteinach,DE,Germany,Shrirampur,IN,India,1
+2006,Heiligkreuzsteinach,DE,Germany,Spechbach,DE,Germany,1
+2006,Heiligkreuzsteinach,DE,Germany,Spiesen-Elversberg,DE,Germany,1
+2006,Heiligkreuzsteinach,DE,Germany,Trippstadt,DE,Germany,1
+2006,Heiligkreuzsteinach,DE,Germany,Wiesloch,DE,Germany,2
+2006,Heiligkreuzsteinach,DE,Germany,Östringen,DE,Germany,1
+2006,Helsinki,FI,Finland,Lempäälä,FI,Finland,1
+2006,Helsinki,FI,Finland,Mumbai,IN,India,1
+2006,Helsinki,FI,Finland,Tampere,FI,Finland,2
+2006,Helsinki,FI,Finland,Vantaa,FI,Finland,3
+2006,Hennepin,US,United States,King,US,United States,3
+2006,Hennepin,US,United States,Ninghe,CN,China,1
+2006,Hennepin,US,United States,Piatt,US,United States,2
+2006,Hennepin,US,United States,Pune,IN,India,4
+2006,Hennepin,US,United States,Shanghai,CN,China,3
+2006,Hennepin,US,United States,Suzhou,CN,China,2
+2006,Hermosillo,MX,Mexico,Santa Clara,US,United States,1
+2006,Hermosillo,MX,Mexico,Stanislaus,US,United States,1
+2006,Hildesheim,DE,Germany,Santa Clara,US,United States,2
+2006,Hildesheim,DE,Germany,Shenzhen,CN,China,2
+2006,Hillerød,DK,Denmark,Hyderabad,IN,India,1
+2006,Hillerød,DK,Denmark,King,US,United States,2
+2006,Hillsborough,US,United States,Ramanagaram,IN,India,1
+2006,Hockenheim,DE,Germany,Leimen,DE,Germany,1
+2006,Hockenheim,DE,Germany,Ludwigshafen am Rhein,DE,Germany,1
+2006,Hockenheim,DE,Germany,Mannheim,DE,Germany,2
+2006,Hockenheim,DE,Germany,Montréal,CA,Canada,1
+2006,Hockenheim,DE,Germany,Mühlhausen/Thüringen,DE,Germany,2
+2006,Hockenheim,DE,Germany,Nonnweiler,DE,Germany,1
+2006,Hockenheim,DE,Germany,Offenburg,DE,Germany,1
+2006,Hockenheim,DE,Germany,Pfedelbach,DE,Germany,1
+2006,Hockenheim,DE,Germany,Püttlingen,DE,Germany,1
+2006,Hockenheim,DE,Germany,Rauenberg,DE,Germany,1
+2006,Hockenheim,DE,Germany,Santa Clara,US,United States,1
+2006,Hockenheim,DE,Germany,Schönborn,DE,Germany,1
+2006,Hockenheim,DE,Germany,Schönbrunn,DE,Germany,1
+2006,Hockenheim,DE,Germany,Shrirampur,IN,India,1
+2006,Hockenheim,DE,Germany,Spechbach,DE,Germany,1
+2006,Hockenheim,DE,Germany,Spiesen-Elversberg,DE,Germany,1
+2006,Hockenheim,DE,Germany,Trippstadt,DE,Germany,1
+2006,Hockenheim,DE,Germany,Wiesloch,DE,Germany,4
+2006,Hockenheim,DE,Germany,Östringen,DE,Germany,1
+2006,Holving,FR,France,Ketsch,DE,Germany,2
+2006,Holving,FR,France,Mannheim,DE,Germany,2
+2006,Holving,FR,France,Mühlhausen/Thüringen,DE,Germany,3
+2006,Holving,FR,France,Nußloch,DE,Germany,3
+2006,Holving,FR,France,Osterburken,DE,Germany,1
+2006,Holving,FR,France,Philippsburg,DE,Germany,1
+2006,Holving,FR,France,Quierschied,DE,Germany,1
+2006,Holving,FR,France,Reichartshausen,DE,Germany,1
+2006,Holving,FR,France,Saarbrücken,DE,Germany,1
+2006,Holving,FR,France,Sandhausen,DE,Germany,1
+2006,Holving,FR,France,Santa Clara,US,United States,1
+2006,Holving,FR,France,Schwetzingen,DE,Germany,1
+2006,Holving,FR,France,Sonipat,IN,India,1
+2006,Holving,FR,France,Walldorf,DE,Germany,3
+2006,Holving,FR,France,Weinheim,DE,Germany,1
+2006,Holving,FR,France,Wiesloch,DE,Germany,2
+2006,Holving,FR,France,Überherrn,DE,Germany,1
+2006,Holzkirchen,DE,Germany,Poing,DE,Germany,1
+2006,Holzkirchen,DE,Germany,Shenzhen,CN,China,1
+2006,Honavar,IN,India,Mysore,IN,India,1
+2006,Honavar,IN,India,Travis,US,United States,1
+2006,Horb am Neckar,DE,Germany,Schönaich,DE,Germany,1
+2006,Horb am Neckar,DE,Germany,Shanghai,CN,China,2
+2006,Hudson,US,United States,Istanbul,TR,Turkey,2
+2006,Hudson,US,United States,Middlesex,US,United States,3
+2006,Hudson,US,United States,Mumbai,IN,India,1
+2006,Hudson,US,United States,New York,US,United States,3
+2006,Hudson,US,United States,Rockland,US,United States,2
+2006,Hunters Hill,AU,Australia,Peoria,US,United States,1
+2006,Huzhou,CN,China,Shenzhen,CN,China,11
+2006,Hwaseong,KR,South Korea,Shenzhen,CN,China,1
+2006,Hyderabad,IN,India,Jefferson,US,United States,4
+2006,Hyderabad,IN,India,Johnson,US,United States,2
+2006,Hyderabad,IN,India,King,US,United States,140
+2006,Hyderabad,IN,India,Kurnool,IN,India,7
+2006,Hyderabad,IN,India,Lake,US,United States,6
+2006,Hyderabad,IN,India,Los Angeles,US,United States,10
+2006,Hyderabad,IN,India,Lucknow,IN,India,1
+2006,Hyderabad,IN,India,Miami-Dade,US,United States,2
+2006,Hyderabad,IN,India,Middlesex,US,United States,1
+2006,Hyderabad,IN,India,Mumbai,IN,India,4
+2006,Hyderabad,IN,India,München,DE,Germany,3
+2006,Hyderabad,IN,India,Orange,US,United States,3
+2006,Hyderabad,IN,India,Palm Beach,US,United States,1
+2006,Hyderabad,IN,India,Pune,IN,India,4
+2006,Hyderabad,IN,India,Riverside,US,United States,4
+2006,Hyderabad,IN,India,San Diego,US,United States,5
+2006,Hyderabad,IN,India,San Francisco,US,United States,6
+2006,Hyderabad,IN,India,San Mateo,US,United States,2
+2006,Hyderabad,IN,India,Santa Clara,US,United States,23
+2006,Hyderabad,IN,India,Seminole,US,United States,1
+2006,Hyderabad,IN,India,Suffolk,US,United States,16
+2006,Hyderabad,IN,India,Tarrant,US,United States,1
+2006,Hyderabad,IN,India,Tiruchchirappalli,IN,India,5
+2006,Hyderabad,IN,India,Travis,US,United States,18
+2006,Hyderabad,IN,India,Vijayawada,IN,India,5
+2006,Hyderabad,IN,India,Vinukonda,IN,India,16
+2006,Hyderabad,IN,India,Vishakhapatnam,IN,India,12
+2006,Hyderabad,IN,India,Westchester,US,United States,6
+2006,Hyderabad,IN,India,Williamson,US,United States,6
+2006,Igarite,BR,Brazil,Lagoa,BR,Brazil,1
+2006,Incheon,KR,South Korea,Seoul,KR,South Korea,2
+2006,Incheon,KR,South Korea,Shenzhen,CN,China,3
+2006,Incheon,KR,South Korea,Suwon,KR,South Korea,1
+2006,Indore,IN,India,Wake,US,United States,1
+2006,Inyo,US,United States,San Bernardino,US,United States,1
+2006,Inyo,US,United States,Scott,US,United States,1
+2006,Ipswich,GB,United Kingdom,Kiel,DE,Germany,1
+2006,Ipswich,GB,United Kingdom,Shenzhen,CN,China,1
+2006,Ipswich,GB,United Kingdom,Wien,AT,Austria,1
+2006,Istanbul,TR,Turkey,Lejre,DK,Denmark,1
+2006,Istanbul,TR,Turkey,Mercer,US,United States,2
+2006,Istanbul,TR,Turkey,Middlesex,US,United States,2
+2006,Istanbul,TR,Turkey,New York,US,United States,5
+2006,Istanbul,TR,Turkey,Nordfyns,DK,Denmark,1
+2006,Istanbul,TR,Turkey,Rockland,US,United States,2
+2006,Istanbul,TR,Turkey,Santa Clara,US,United States,5
+2006,Istanbul,TR,Turkey,Suwon,KR,South Korea,1
+2006,Istanbul,TR,Turkey,Yongin,KR,South Korea,1
+2006,Itaim Bibi,BR,Brazil,Tres Aliancas,BR,Brazil,1
+2006,Ivry-sur-Seine,FR,France,Shanghai,CN,China,1
+2006,Jabaquara,BR,Brazil,Shenzhen,CN,China,1
+2006,Jamnagar,IN,India,Los Angeles,US,United States,1
+2006,Jamnagar,IN,India,Santa Clara,US,United States,3
+2006,Jefferson,US,United States,Orange,US,United States,1
+2006,Jerusalem,IL,Israel,Shenzhen,CN,China,1
+2006,Jiangbei,CN,China,Orange,US,United States,2
+2006,Jiangbei,CN,China,Shenzhen,CN,China,1
+2006,Jiangbei,CN,China,Zhangjiakou,CN,China,1
+2006,Jindo,KR,South Korea,Nonsan,KR,South Korea,1
+2006,Jindo,KR,South Korea,Seosan,KR,South Korea,1
+2006,Jindo,KR,South Korea,Seoul,KR,South Korea,1
+2006,Jindo,KR,South Korea,Shenzhen,CN,China,3
+2006,Jindo,KR,South Korea,Suncheon,KR,South Korea,1
+2006,Jindo,KR,South Korea,Ulsan,CN,China,1
+2006,Jingjiang,CN,China,Middlesex,US,United States,1
+2006,Jingjiang,CN,China,Williamson,US,United States,1
+2006,Jingjiang,CN,China,Xi'an,CN,China,1
+2006,Jodhpur,IN,India,Mysore,IN,India,1
+2006,Jodhpur,IN,India,Perambur Purasavakam,IN,India,1
+2006,Johnson,US,United States,San Francisco,US,United States,6
+2006,Johnson,US,United States,San Mateo,US,United States,2
+2006,Johnson,US,United States,Travis,US,United States,16
+2006,Johnson,US,United States,Williamson,US,United States,6
+2006,Joinville,BR,Brazil,Ottawa,US,United States,3
+2006,Joinville,BR,Brazil,Saint Joseph,US,United States,1
+2006,Joinville,BR,Brazil,Van Buren,US,United States,1
+2006,Joinville,BR,Brazil,Vanderburgh,US,United States,2
+2006,Joinville,BR,Brazil,Warren,US,United States,1
+2006,Jundiaí,BR,Brazil,Stockholm,SE,Sweden,1
+2006,Jundiaí,BR,Brazil,Valinhos,BR,Brazil,1
+2006,Jundiaí,BR,Brazil,Vinhedo,BR,Brazil,1
+2006,Kaiserslautern,DE,Germany,Leimen,DE,Germany,1
+2006,Kaiserslautern,DE,Germany,Mühlhausen/Thüringen,DE,Germany,2
+2006,Kaiserslautern,DE,Germany,Wiesloch,DE,Germany,2
+2006,Kanchipuram,IN,India,Madurai,IN,India,1
+2006,Kane,US,United States,Nanjing,CN,China,1
+2006,Kapadvanj,IN,India,Patiala,IN,India,1
+2006,Karchana,IN,India,Nashik,IN,India,1
+2006,Karlsruhe,DE,Germany,Ladenburg,DE,Germany,3
+2006,Karlsruhe,DE,Germany,Landau in der Pfalz,DE,Germany,1
+2006,Karlsruhe,DE,Germany,Leimen,DE,Germany,1
+2006,Karlsruhe,DE,Germany,Mannheim,DE,Germany,4
+2006,Karlsruhe,DE,Germany,Mirim doce,BR,Brazil,3
+2006,Karlsruhe,DE,Germany,Mühlhausen,DE,Germany,1
+2006,Karlsruhe,DE,Germany,Nußloch,DE,Germany,1
+2006,Karlsruhe,DE,Germany,Nürtingen,DE,Germany,1
+2006,Karlsruhe,DE,Germany,Offenbach am Main,DE,Germany,2
+2006,Karlsruhe,DE,Germany,Philippsburg,DE,Germany,1
+2006,Karlsruhe,DE,Germany,Pleven,BG,Bulgaria,2
+2006,Karlsruhe,DE,Germany,Rauenberg,DE,Germany,1
+2006,Karlsruhe,DE,Germany,Reichartshausen,DE,Germany,1
+2006,Karlsruhe,DE,Germany,Rellingen,DE,Germany,1
+2006,Karlsruhe,DE,Germany,Saarbrücken,DE,Germany,1
+2006,Karlsruhe,DE,Germany,Sandhausen,DE,Germany,2
+2006,Karlsruhe,DE,Germany,Schriesheim,DE,Germany,3
+2006,Karlsruhe,DE,Germany,Schwetzingen,DE,Germany,1
+2006,Karlsruhe,DE,Germany,Shanghai,CN,China,3
+2006,Karlsruhe,DE,Germany,Sinsheim,DE,Germany,3
+2006,Karlsruhe,DE,Germany,St. Leon-Rot,DE,Germany,1
+2006,Karlsruhe,DE,Germany,Walldorf,DE,Germany,11
+2006,Karlsruhe,DE,Germany,Weinheim,DE,Germany,1
+2006,Karlsruhe,DE,Germany,Wiesloch,DE,Germany,7
+2006,Karlsruhe,DE,Germany,Worms,DE,Germany,1
+2006,Kauniainen,FI,Finland,Nurmijärvi,FI,Finland,1
+2006,Kauniainen,FI,Finland,San Diego,US,United States,1
+2006,Ketsch,DE,Germany,Mannheim,DE,Germany,4
+2006,Ketsch,DE,Germany,Mühlhausen/Thüringen,DE,Germany,6
+2006,Ketsch,DE,Germany,Nußloch,DE,Germany,6
+2006,Ketsch,DE,Germany,Osterburken,DE,Germany,2
+2006,Ketsch,DE,Germany,Philippsburg,DE,Germany,2
+2006,Ketsch,DE,Germany,Quierschied,DE,Germany,2
+2006,Ketsch,DE,Germany,Reichartshausen,DE,Germany,2
+2006,Ketsch,DE,Germany,Saarbrücken,DE,Germany,2
+2006,Ketsch,DE,Germany,Sandhausen,DE,Germany,2
+2006,Ketsch,DE,Germany,Santa Clara,US,United States,2
+2006,Ketsch,DE,Germany,Schwetzingen,DE,Germany,2
+2006,Ketsch,DE,Germany,Sonipat,IN,India,2
+2006,Ketsch,DE,Germany,Walldorf,DE,Germany,6
+2006,Ketsch,DE,Germany,Weinheim,DE,Germany,2
+2006,Ketsch,DE,Germany,Wiesloch,DE,Germany,4
+2006,Ketsch,DE,Germany,Überherrn,DE,Germany,2
+2006,Khandar,IN,India,Mumbai,IN,India,1
+2006,Kiel,DE,Germany,Shenzhen,CN,China,1
+2006,Kiel,DE,Germany,Wien,AT,Austria,1
+2006,King,US,United States,Kitsap,US,United States,1
+2006,King,US,United States,Kornwestheim,DE,Germany,1
+2006,King,US,United States,Mercer,US,United States,2
+2006,King,US,United States,Mumbai,IN,India,5
+2006,King,US,United States,New York,US,United States,8
+2006,King,US,United States,Portage,US,United States,7
+2006,King,US,United States,Pune,IN,India,1
+2006,King,US,United States,San Francisco,US,United States,1
+2006,King,US,United States,San Mateo,US,United States,3
+2006,King,US,United States,Santa Clara,US,United States,14
+2006,King,US,United States,Se,BR,Brazil,1
+2006,King,US,United States,Seminole,US,United States,1
+2006,King,US,United States,Shanghai,CN,China,10
+2006,King,US,United States,Snohomish,US,United States,8
+2006,King,US,United States,Suzhou,CN,China,2
+2006,King,US,United States,Tokyo,JP,Japan,1
+2006,King,US,United States,Vigo,US,United States,6
+2006,King,US,United States,Vinukonda,IN,India,5
+2006,Knox,US,United States,Miami-Dade,US,United States,1
+2006,Knox,US,United States,Santa Clara,US,United States,2
+2006,Knox,US,United States,Se,BR,Brazil,1
+2006,Kolkata,IN,India,Maricopa,US,United States,2
+2006,Kolkata,IN,India,Morris,US,United States,1
+2006,Kolkata,IN,India,New York,US,United States,1
+2006,Kolkata,IN,India,Richmond,US,United States,1
+2006,Kunming,CN,China,Santa Clara,US,United States,2
+2006,Kunshan,CN,China,Shanghai,CN,China,1
+2006,Kurnool,IN,India,Vishakhapatnam,IN,India,1
+2006,Kyoto,JP,Japan,Los Angeles,US,United States,2
+2006,Ladenburg,DE,Germany,Schriesheim,DE,Germany,3
+2006,Ladenburg,DE,Germany,Shanghai,CN,China,3
+2006,Lafayette,US,United States,Middlesex,US,United States,1
+2006,Lafayette,US,United States,Namakkal,IN,India,1
+2006,Lafayette,US,United States,Santa Clara,US,United States,1
+2006,Lake,US,United States,McHenry,US,United States,1
+2006,Lake,US,United States,Pune,IN,India,1
+2006,Lake,US,United States,Shanghai,CN,China,1
+2006,Lake,US,United States,Suffolk,US,United States,4
+2006,Lake,US,United States,Tarrant,US,United States,1
+2006,Lake,US,United States,Vishakhapatnam,IN,India,1
+2006,Lake,US,United States,Wake,US,United States,2
+2006,Lalitpur,IN,India,Raj Nandgaon,IN,India,1
+2006,Landau in der Pfalz,DE,Germany,Leimen,DE,Germany,1
+2006,Landau in der Pfalz,DE,Germany,Leingarten,DE,Germany,1
+2006,Landau in der Pfalz,DE,Germany,Mannheim,DE,Germany,4
+2006,Landau in der Pfalz,DE,Germany,Mühlhausen,DE,Germany,1
+2006,Landau in der Pfalz,DE,Germany,Mühlhausen/Thüringen,DE,Germany,1
+2006,Landau in der Pfalz,DE,Germany,Nußloch,DE,Germany,2
+2006,Landau in der Pfalz,DE,Germany,Nürtingen,DE,Germany,1
+2006,Landau in der Pfalz,DE,Germany,Offenbach am Main,DE,Germany,1
+2006,Landau in der Pfalz,DE,Germany,Philippsburg,DE,Germany,1
+2006,Landau in der Pfalz,DE,Germany,Rastatt,DE,Germany,1
+2006,Landau in der Pfalz,DE,Germany,Rauenberg,DE,Germany,1
+2006,Landau in der Pfalz,DE,Germany,Saarbrücken,DE,Germany,1
+2006,Landau in der Pfalz,DE,Germany,Sandhausen,DE,Germany,1
+2006,Landau in der Pfalz,DE,Germany,Schwetzingen,DE,Germany,1
+2006,Landau in der Pfalz,DE,Germany,Sinsheim,DE,Germany,2
+2006,Landau in der Pfalz,DE,Germany,Stutensee,DE,Germany,1
+2006,Landau in der Pfalz,DE,Germany,Waghäusel,DE,Germany,1
+2006,Landau in der Pfalz,DE,Germany,Waldsee,DE,Germany,1
+2006,Landau in der Pfalz,DE,Germany,Walldorf,DE,Germany,8
+2006,Landau in der Pfalz,DE,Germany,Weinheim,DE,Germany,2
+2006,Landau in der Pfalz,DE,Germany,Wiesbaden,DE,Germany,1
+2006,Landau in der Pfalz,DE,Germany,Wiesloch,DE,Germany,4
+2006,Landau in der Pfalz,DE,Germany,Worms,DE,Germany,1
+2006,Lapa,BR,Brazil,Perdizes,BR,Brazil,1
+2006,Larimer,US,United States,Magstadt,DE,Germany,1
+2006,Larimer,US,United States,New York,US,United States,1
+2006,Larimer,US,United States,Pune,IN,India,1
+2006,Larimer,US,United States,Santa Clara,US,United States,2
+2006,Larimer,US,United States,Shanghai,CN,China,2
+2006,Leavenworth,US,United States,Maricopa,US,United States,3
+2006,Lebanon,US,United States,Los Angeles,US,United States,1
+2006,Lehigh,US,United States,Northampton,US,United States,2
+2006,Lehigh,US,United States,San Mateo,US,United States,1
+2006,Lehigh,US,United States,Shanghai,CN,China,8
+2006,Lehigh,US,United States,Somerset,US,United States,1
+2006,Lehigh,US,United States,Washington,US,United States,1
+2006,Leimen,DE,Germany,Ludwigshafen am Rhein,DE,Germany,1
+2006,Leimen,DE,Germany,Mannheim,DE,Germany,4
+2006,Leimen,DE,Germany,Montréal,CA,Canada,1
+2006,Leimen,DE,Germany,Mühlhausen,DE,Germany,1
+2006,Leimen,DE,Germany,Mühlhausen/Thüringen,DE,Germany,2
+2006,Leimen,DE,Germany,Nonnweiler,DE,Germany,1
+2006,Leimen,DE,Germany,Nußloch,DE,Germany,1
+2006,Leimen,DE,Germany,Nürtingen,DE,Germany,1
+2006,Leimen,DE,Germany,Offenbach am Main,DE,Germany,1
+2006,Leimen,DE,Germany,Offenburg,DE,Germany,1
+2006,Leimen,DE,Germany,Pfedelbach,DE,Germany,1
+2006,Leimen,DE,Germany,Philippsburg,DE,Germany,1
+2006,Leimen,DE,Germany,Püttlingen,DE,Germany,1
+2006,Leimen,DE,Germany,Rauenberg,DE,Germany,1
+2006,Leimen,DE,Germany,Saarbrücken,DE,Germany,1
+2006,Leimen,DE,Germany,Sandhausen,DE,Germany,1
+2006,Leimen,DE,Germany,Santa Clara,US,United States,1
+2006,Leimen,DE,Germany,Schwetzingen,DE,Germany,1
+2006,Leimen,DE,Germany,Schönbrunn,DE,Germany,1
+2006,Leimen,DE,Germany,Shrirampur,IN,India,1
+2006,Leimen,DE,Germany,Sinsheim,DE,Germany,1
+2006,Leimen,DE,Germany,Spechbach,DE,Germany,1
+2006,Leimen,DE,Germany,Spiesen-Elversberg,DE,Germany,1
+2006,Leimen,DE,Germany,Trippstadt,DE,Germany,1
+2006,Leimen,DE,Germany,Walldorf,DE,Germany,7
+2006,Leimen,DE,Germany,Weinheim,DE,Germany,1
+2006,Leimen,DE,Germany,Wiesloch,DE,Germany,6
+2006,Leimen,DE,Germany,Worms,DE,Germany,1
+2006,Leimen,DE,Germany,Östringen,DE,Germany,1
+2006,Leingarten,DE,Germany,Mannheim,DE,Germany,2
+2006,Leingarten,DE,Germany,Mühlhausen/Thüringen,DE,Germany,1
+2006,Leingarten,DE,Germany,Nußloch,DE,Germany,1
+2006,Leingarten,DE,Germany,Rastatt,DE,Germany,1
+2006,Leingarten,DE,Germany,Rauenberg,DE,Germany,1
+2006,Leingarten,DE,Germany,Sinsheim,DE,Germany,1
+2006,Leingarten,DE,Germany,Stutensee,DE,Germany,1
+2006,Leingarten,DE,Germany,Waghäusel,DE,Germany,1
+2006,Leingarten,DE,Germany,Waldsee,DE,Germany,1
+2006,Leingarten,DE,Germany,Walldorf,DE,Germany,1
+2006,Leingarten,DE,Germany,Weinheim,DE,Germany,1
+2006,Leingarten,DE,Germany,Wiesbaden,DE,Germany,1
+2006,Leingarten,DE,Germany,Wiesloch,DE,Germany,1
+2006,Lejre,DK,Denmark,Nordfyns,DK,Denmark,1
+2006,Lempäälä,FI,Finland,Tampere,FI,Finland,1
+2006,Limburgerhof,DE,Germany,Reilingen,DE,Germany,1
+2006,Limburgerhof,DE,Germany,Santa Clara,US,United States,2
+2006,Limburgerhof,DE,Germany,Shanghai,CN,China,2
+2006,Linqing,CN,China,Qingdao,CN,China,2
+2006,Livingston,US,United States,Wake,US,United States,1
+2006,Livingston,US,United States,Washtenaw,US,United States,1
+2006,Los Angeles,US,United States,Maricopa,US,United States,11
+2006,Los Angeles,US,United States,Middlesex,US,United States,1
+2006,Los Angeles,US,United States,Monmouth,US,United States,11
+2006,Los Angeles,US,United States,Montgomery,US,United States,4
+2006,Los Angeles,US,United States,Morris,US,United States,11
+2006,Los Angeles,US,United States,New York,US,United States,10
+2006,Los Angeles,US,United States,Nkonkobe,ZA,South Africa,1
+2006,Los Angeles,US,United States,Oakland,US,United States,1
+2006,Los Angeles,US,United States,Orange,US,United States,2
+2006,Los Angeles,US,United States,Pauri,IN,India,1
+2006,Los Angeles,US,United States,Richmond,US,United States,11
+2006,Los Angeles,US,United States,San Mateo,US,United States,1
+2006,Los Angeles,US,United States,Santa Clara,US,United States,5
+2006,Los Angeles,US,United States,Shenzhen,CN,China,2
+2006,Los Angeles,US,United States,Tarrant,US,United States,1
+2006,Los Angeles,US,United States,Washtenaw,US,United States,2
+2006,Los Angeles,US,United States,Westchester,US,United States,11
+2006,Lucknow,IN,India,Srikakulam,IN,India,1
+2006,Lucknow,IN,India,Westchester,US,United States,1
+2006,Ludhiana,IN,India,Washtenaw,US,United States,1
+2006,Ludwigshafen am Rhein,DE,Germany,Mannheim,DE,Germany,2
+2006,Ludwigshafen am Rhein,DE,Germany,Montréal,CA,Canada,1
+2006,Ludwigshafen am Rhein,DE,Germany,Mühlhausen/Thüringen,DE,Germany,1
+2006,Ludwigshafen am Rhein,DE,Germany,Nonnweiler,DE,Germany,1
+2006,Ludwigshafen am Rhein,DE,Germany,Offenburg,DE,Germany,1
+2006,Ludwigshafen am Rhein,DE,Germany,Pfedelbach,DE,Germany,1
+2006,Ludwigshafen am Rhein,DE,Germany,Püttlingen,DE,Germany,1
+2006,Ludwigshafen am Rhein,DE,Germany,Rauenberg,DE,Germany,1
+2006,Ludwigshafen am Rhein,DE,Germany,Santa Clara,US,United States,1
+2006,Ludwigshafen am Rhein,DE,Germany,Schönbrunn,DE,Germany,1
+2006,Ludwigshafen am Rhein,DE,Germany,Shrirampur,IN,India,1
+2006,Ludwigshafen am Rhein,DE,Germany,Spechbach,DE,Germany,1
+2006,Ludwigshafen am Rhein,DE,Germany,Spiesen-Elversberg,DE,Germany,1
+2006,Ludwigshafen am Rhein,DE,Germany,Trippstadt,DE,Germany,1
+2006,Ludwigshafen am Rhein,DE,Germany,Wiesloch,DE,Germany,2
+2006,Ludwigshafen am Rhein,DE,Germany,Östringen,DE,Germany,1
+2006,Lörrach,DE,Germany,Riehen,CH,Switzerland,2
+2006,Lörrach,DE,Germany,Shenzhen,CN,China,1
+2006,Madison,US,United States,Santana de Parnaíba,BR,Brazil,4
+2006,Madurai,IN,India,Maricopa,US,United States,2
+2006,Magstadt,DE,Germany,Santa Clara,US,United States,2
+2006,Magstadt,DE,Germany,Shanghai,CN,China,1
+2006,Malappuram,IN,India,Patna,IN,India,1
+2006,Malappuram,IN,India,Waukesha,US,United States,1
+2006,Malsch,DE,Germany,Neulußheim,DE,Germany,1
+2006,Malsch,DE,Germany,Sandhausen,DE,Germany,1
+2006,Malsch,DE,Germany,St. Leon-Rot,DE,Germany,1
+2006,Malsch,DE,Germany,Walldorf,DE,Germany,1
+2006,Manatee,US,United States,Pasco,US,United States,1
+2006,Manatee,US,United States,San Mateo,US,United States,1
+2006,Manatee,US,United States,Santa Clara,US,United States,3
+2006,Mangalore,IN,India,Mannheim,DE,Germany,2
+2006,Manly,AU,Australia,Waverley,GB,United Kingdom,1
+2006,Mannheim,DE,Germany,Montréal,CA,Canada,2
+2006,Mannheim,DE,Germany,Mühlhausen,DE,Germany,2
+2006,Mannheim,DE,Germany,Mühlhausen/Thüringen,DE,Germany,10
+2006,Mannheim,DE,Germany,Nonnweiler,DE,Germany,2
+2006,Mannheim,DE,Germany,Nußloch,DE,Germany,10
+2006,Mannheim,DE,Germany,Nürtingen,DE,Germany,2
+2006,Mannheim,DE,Germany,Offenbach am Main,DE,Germany,4
+2006,Mannheim,DE,Germany,Offenburg,DE,Germany,2
+2006,Mannheim,DE,Germany,Osterburken,DE,Germany,2
+2006,Mannheim,DE,Germany,Pfedelbach,DE,Germany,2
+2006,Mannheim,DE,Germany,Philippsburg,DE,Germany,4
+2006,Mannheim,DE,Germany,Püttlingen,DE,Germany,2
+2006,Mannheim,DE,Germany,Quierschied,DE,Germany,2
+2006,Mannheim,DE,Germany,Rastatt,DE,Germany,2
+2006,Mannheim,DE,Germany,Rauenberg,DE,Germany,6
+2006,Mannheim,DE,Germany,Reichartshausen,DE,Germany,4
+2006,Mannheim,DE,Germany,Rellingen,DE,Germany,2
+2006,Mannheim,DE,Germany,Saarbrücken,DE,Germany,4
+2006,Mannheim,DE,Germany,Sandhausen,DE,Germany,6
+2006,Mannheim,DE,Germany,Santa Clara,US,United States,4
+2006,Mannheim,DE,Germany,Schwetzingen,DE,Germany,4
+2006,Mannheim,DE,Germany,Schönbrunn,DE,Germany,2
+2006,Mannheim,DE,Germany,Shrirampur,IN,India,2
+2006,Mannheim,DE,Germany,Sinsheim,DE,Germany,8
+2006,Mannheim,DE,Germany,Sonipat,IN,India,2
+2006,Mannheim,DE,Germany,Spechbach,DE,Germany,2
+2006,Mannheim,DE,Germany,Spiesen-Elversberg,DE,Germany,2
+2006,Mannheim,DE,Germany,St. Leon-Rot,DE,Germany,2
+2006,Mannheim,DE,Germany,Stutensee,DE,Germany,2
+2006,Mannheim,DE,Germany,Trippstadt,DE,Germany,2
+2006,Mannheim,DE,Germany,Waghäusel,DE,Germany,2
+2006,Mannheim,DE,Germany,Waldsee,DE,Germany,2
+2006,Mannheim,DE,Germany,Walldorf,DE,Germany,26
+2006,Mannheim,DE,Germany,Weinheim,DE,Germany,6
+2006,Mannheim,DE,Germany,Wiesbaden,DE,Germany,2
+2006,Mannheim,DE,Germany,Wiesloch,DE,Germany,24
+2006,Mannheim,DE,Germany,Worms,DE,Germany,2
+2006,Mannheim,DE,Germany,Östringen,DE,Germany,2
+2006,Mannheim,DE,Germany,Überherrn,DE,Germany,2
+2006,Maricopa,US,United States,Monmouth,US,United States,11
+2006,Maricopa,US,United States,Morris,US,United States,13
+2006,Maricopa,US,United States,New York,US,United States,12
+2006,Maricopa,US,United States,Richmond,US,United States,13
+2006,Maricopa,US,United States,Santa Clara,US,United States,1
+2006,Maricopa,US,United States,Shanghai,CN,China,2
+2006,Marion,US,United States,San Diego,US,United States,1
+2006,Marion,US,United States,Shenzhen,CN,China,1
+2006,Marktoberdorf,DE,Germany,Naucalpan de Juárez,MX,Mexico,1
+2006,Mason,US,United States,Milano,IT,Italy,1
+2006,Matriz,BR,Brazil,Santa Felicidade,BR,Brazil,1
+2006,Medinipur,IN,India,Tippecanoe,US,United States,3
+2006,Melikgazi,TR,Turkey,Montgomery,US,United States,1
+2006,Mercer,US,United States,Middlesex,US,United States,1
+2006,Mercer,US,United States,Rennes,FR,France,1
+2006,Miami-Dade,US,United States,Nanjing,CN,China,1
+2006,Miami-Dade,US,United States,Santa Clara,US,United States,2
+2006,Miami-Dade,US,United States,Santiago,CL,Chile,1
+2006,Mianyang,CN,China,Xiangtan Shì,CN,China,1
+2006,Middlesex,US,United States,Monmouth,US,United States,2
+2006,Middlesex,US,United States,München,DE,Germany,1
+2006,Middlesex,US,United States,Namakkal,IN,India,1
+2006,Middlesex,US,United States,New York,US,United States,6
+2006,Middlesex,US,United States,Norfolk,US,United States,2
+2006,Middlesex,US,United States,Odu Merkez,TR,Turkey,2
+2006,Middlesex,US,United States,Pauri,IN,India,1
+2006,Middlesex,US,United States,Perambalur,IN,India,1
+2006,Middlesex,US,United States,Porto Alegre,BR,Brazil,1
+2006,Middlesex,US,United States,Rockland,US,United States,2
+2006,Middlesex,US,United States,San Diego,US,United States,1
+2006,Middlesex,US,United States,San Francisco,US,United States,1
+2006,Middlesex,US,United States,San Mateo,US,United States,7
+2006,Middlesex,US,United States,Santa Barbara,US,United States,1
+2006,Middlesex,US,United States,Santa Clara,US,United States,5
+2006,Middlesex,US,United States,Shanghai,CN,China,5
+2006,Middlesex,US,United States,Shenzhen,CN,China,2
+2006,Middlesex,US,United States,Tarrant,US,United States,1
+2006,Middlesex,US,United States,Tongchuan,CN,China,1
+2006,Middlesex,US,United States,Travis,US,United States,2
+2006,Middlesex,US,United States,Turaiyur,IN,India,2
+2006,Middlesex,US,United States,Ulster,US,United States,3
+2006,Middlesex,US,United States,Vorchdorf,AT,Austria,1
+2006,Middlesex,US,United States,Wake,US,United States,1
+2006,Middlesex,US,United States,Westchester,US,United States,3
+2006,Middlesex,US,United States,Williamson,US,United States,1
+2006,Middlesex,US,United States,Wuxi,CN,China,1
+2006,Milwaukee,US,United States,Shanghai,CN,China,3
+2006,Milwaukee,US,United States,Waukesha,US,United States,3
+2006,Mississauga,CA,Canada,Nkonkobe,ZA,South Africa,3
+2006,Mississauga,CA,Canada,Toronto,CA,Canada,1
+2006,Mississauga,CA,Canada,Vermilion,US,United States,2
+2006,Monmouth,US,United States,Montgomery,US,United States,2
+2006,Monmouth,US,United States,Morris,US,United States,11
+2006,Monmouth,US,United States,New York,US,United States,10
+2006,Monmouth,US,United States,Porto Alegre,BR,Brazil,2
+2006,Monmouth,US,United States,Richmond,US,United States,11
+2006,Monroe,US,United States,Northampton,US,United States,1
+2006,Monroe,US,United States,San Mateo,US,United States,1
+2006,Monroe,US,United States,Santa Clara,US,United States,6
+2006,Monroe,US,United States,Sertaozinho,BR,Brazil,1
+2006,Monroe,US,United States,Shanghai,CN,China,4
+2006,Monroe,US,United States,Tiruchchendur,IN,India,1
+2006,Monroe,US,United States,Travis,US,United States,1
+2006,Monterey,US,United States,Shanghai,CN,China,1
+2006,Monterrey,MX,Mexico,San Pedro Garza García,MX,Mexico,5
+2006,Montgomery,US,United States,Neu-Isenburg,DE,Germany,2
+2006,Montgomery,US,United States,Nye,US,United States,1
+2006,Montgomery,US,United States,Shanghai,CN,China,4
+2006,Montgomery,US,United States,Wuxi,CN,China,2
+2006,Montrose,US,United States,Westchester,US,United States,1
+2006,Montréal,CA,Canada,Mühlhausen/Thüringen,DE,Germany,1
+2006,Montréal,CA,Canada,Nonnweiler,DE,Germany,1
+2006,Montréal,CA,Canada,Offenburg,DE,Germany,1
+2006,Montréal,CA,Canada,Pfedelbach,DE,Germany,1
+2006,Montréal,CA,Canada,Püttlingen,DE,Germany,1
+2006,Montréal,CA,Canada,Rauenberg,DE,Germany,1
+2006,Montréal,CA,Canada,Santa Clara,US,United States,1
+2006,Montréal,CA,Canada,Schönbrunn,DE,Germany,1
+2006,Montréal,CA,Canada,Shrirampur,IN,India,1
+2006,Montréal,CA,Canada,Spechbach,DE,Germany,1
+2006,Montréal,CA,Canada,Spiesen-Elversberg,DE,Germany,1
+2006,Montréal,CA,Canada,Trippstadt,DE,Germany,1
+2006,Montréal,CA,Canada,Wiesloch,DE,Germany,2
+2006,Montréal,CA,Canada,Östringen,DE,Germany,1
+2006,Morris,US,United States,New York,US,United States,11
+2006,Morris,US,United States,Northampton,US,United States,1
+2006,Morris,US,United States,Richmond,US,United States,12
+2006,Morris,US,United States,Shanghai,CN,China,1
+2006,Morris,US,United States,Somerset,US,United States,2
+2006,Moscow City,RU,Russia,Santa Clara,US,United States,14
+2006,Multnomah,US,United States,Shanghai,CN,China,5
+2006,Multnomah,US,United States,Washington,US,United States,5
+2006,Mumbai,IN,India,Mundargi,IN,India,2
+2006,Mumbai,IN,India,Nagpur,IN,India,1
+2006,Mumbai,IN,India,Poonch,IN,India,1
+2006,Mumbai,IN,India,Pune,IN,India,4
+2006,Mumbai,IN,India,San Diego,US,United States,1
+2006,Mumbai,IN,India,San Francisco,US,United States,16
+2006,Mumbai,IN,India,Santa Clara,US,United States,8
+2006,Mumbai,IN,India,Shivpuri,IN,India,1
+2006,Mumbai,IN,India,Tampere,FI,Finland,1
+2006,Mumbai,IN,India,Thane,IN,India,24
+2006,Mumbai,IN,India,Turaiyur,IN,India,2
+2006,Mumbai,IN,India,Valsad,IN,India,1
+2006,Mumbai,IN,India,Vanderburgh,US,United States,2
+2006,Mumbai,IN,India,Wake,US,United States,3
+2006,Mumbai,IN,India,Westchester,US,United States,2
+2006,Mundargi,IN,India,Pauri,IN,India,2
+2006,Mundargi,IN,India,Turaiyur,IN,India,2
+2006,Muzaffarpur,IN,India,Vishakhapatnam,IN,India,1
+2006,Mysore,IN,India,Perambur Purasavakam,IN,India,1
+2006,Mysore,IN,India,Travis,US,United States,1
+2006,Mühlhausen,DE,Germany,Nußloch,DE,Germany,1
+2006,Mühlhausen,DE,Germany,Nürtingen,DE,Germany,1
+2006,Mühlhausen,DE,Germany,Offenbach am Main,DE,Germany,1
+2006,Mühlhausen,DE,Germany,Philippsburg,DE,Germany,1
+2006,Mühlhausen,DE,Germany,Saarbrücken,DE,Germany,1
+2006,Mühlhausen,DE,Germany,Sandhausen,DE,Germany,1
+2006,Mühlhausen,DE,Germany,Schwetzingen,DE,Germany,1
+2006,Mühlhausen,DE,Germany,Sinsheim,DE,Germany,1
+2006,Mühlhausen,DE,Germany,Walldorf,DE,Germany,7
+2006,Mühlhausen,DE,Germany,Weinheim,DE,Germany,1
+2006,Mühlhausen,DE,Germany,Wiesloch,DE,Germany,3
+2006,Mühlhausen,DE,Germany,Worms,DE,Germany,1
+2006,Mühlhausen/Thüringen,DE,Germany,Nonnweiler,DE,Germany,1
+2006,Mühlhausen/Thüringen,DE,Germany,Nußloch,DE,Germany,10
+2006,Mühlhausen/Thüringen,DE,Germany,Offenburg,DE,Germany,1
+2006,Mühlhausen/Thüringen,DE,Germany,Osterburken,DE,Germany,3
+2006,Mühlhausen/Thüringen,DE,Germany,Pfedelbach,DE,Germany,1
+2006,Mühlhausen/Thüringen,DE,Germany,Philippsburg,DE,Germany,3
+2006,Mühlhausen/Thüringen,DE,Germany,Püttlingen,DE,Germany,1
+2006,Mühlhausen/Thüringen,DE,Germany,Quierschied,DE,Germany,3
+2006,Mühlhausen/Thüringen,DE,Germany,Rastatt,DE,Germany,1
+2006,Mühlhausen/Thüringen,DE,Germany,Rauenberg,DE,Germany,2
+2006,Mühlhausen/Thüringen,DE,Germany,Reichartshausen,DE,Germany,3
+2006,Mühlhausen/Thüringen,DE,Germany,Saarbrücken,DE,Germany,3
+2006,Mühlhausen/Thüringen,DE,Germany,Sandhausen,DE,Germany,3
+2006,Mühlhausen/Thüringen,DE,Germany,Santa Clara,US,United States,4
+2006,Mühlhausen/Thüringen,DE,Germany,Schwetzingen,DE,Germany,3
+2006,Mühlhausen/Thüringen,DE,Germany,Schönborn,DE,Germany,1
+2006,Mühlhausen/Thüringen,DE,Germany,Schönbrunn,DE,Germany,1
+2006,Mühlhausen/Thüringen,DE,Germany,Shrirampur,IN,India,1
+2006,Mühlhausen/Thüringen,DE,Germany,Sinsheim,DE,Germany,1
+2006,Mühlhausen/Thüringen,DE,Germany,Sonipat,IN,India,3
+2006,Mühlhausen/Thüringen,DE,Germany,Spechbach,DE,Germany,1
+2006,Mühlhausen/Thüringen,DE,Germany,Spiesen-Elversberg,DE,Germany,1
+2006,Mühlhausen/Thüringen,DE,Germany,Stutensee,DE,Germany,1
+2006,Mühlhausen/Thüringen,DE,Germany,Trippstadt,DE,Germany,1
+2006,Mühlhausen/Thüringen,DE,Germany,Waghäusel,DE,Germany,1
+2006,Mühlhausen/Thüringen,DE,Germany,Waldsee,DE,Germany,1
+2006,Mühlhausen/Thüringen,DE,Germany,Walldorf,DE,Germany,10
+2006,Mühlhausen/Thüringen,DE,Germany,Weinheim,DE,Germany,4
+2006,Mühlhausen/Thüringen,DE,Germany,Wiesbaden,DE,Germany,1
+2006,Mühlhausen/Thüringen,DE,Germany,Wiesloch,DE,Germany,12
+2006,Mühlhausen/Thüringen,DE,Germany,Östringen,DE,Germany,1
+2006,Mühlhausen/Thüringen,DE,Germany,Überherrn,DE,Germany,3
+2006,München,DE,Germany,Otterberg,DE,Germany,2
+2006,München,DE,Germany,Putzbrunn,DE,Germany,1
+2006,München,DE,Germany,Shanghai,CN,China,3
+2006,München,DE,Germany,Shenzhen,CN,China,11
+2006,München,DE,Germany,Villach,AT,Austria,1
+2006,München,DE,Germany,Vorchdorf,AT,Austria,1
+2006,München,DE,Germany,Wien,AT,Austria,2
+2006,Münchenstein,CH,Switzerland,Shenzhen,CN,China,1
+2006,Münchenstein,CH,Switzerland,Zurichsee,CH,Switzerland,1
+2006,Nagpur,IN,India,Poonch,IN,India,1
+2006,Nagpur,IN,India,Pune,IN,India,2
+2006,Namhae,KR,South Korea,Suwon,KR,South Korea,1
+2006,Namhae,KR,South Korea,Tumen,CN,China,1
+2006,Namyangju,KR,South Korea,Shenzhen,CN,China,3
+2006,Namyangju,KR,South Korea,Suwon,KR,South Korea,3
+2006,Nanjing,CN,China,Oulu,FI,Finland,1
+2006,Nanjing,CN,China,Palm Beach,US,United States,2
+2006,Nanjing,CN,China,Rogers,US,United States,1
+2006,Nanjing,CN,China,San Diego,US,United States,3
+2006,Nanjing,CN,China,Santa Clara,US,United States,6
+2006,Nanjing,CN,China,Shanghai,CN,China,1
+2006,Nanjing,CN,China,Shanming,CN,China,1
+2006,Nanjing,CN,China,Shenzhen,CN,China,4
+2006,Nanjing,CN,China,Xinghua,CN,China,2
+2006,Nantong,CN,China,Shenzhen,CN,China,1
+2006,Nassau,US,United States,New York,US,United States,1
+2006,Nassau,US,United States,Shanghai,CN,China,1
+2006,Natrona,US,United States,Pierce,US,United States,4
+2006,Natrona,US,United States,Santa Clara,US,United States,1
+2006,Natrona,US,United States,Shanghai,CN,China,9
+2006,Natrona,US,United States,Thurston,US,United States,1
+2006,Neckarsteinach,DE,Germany,Neustadt a.d. Waldnaab,DE,Germany,1
+2006,Neulußheim,DE,Germany,Sandhausen,DE,Germany,1
+2006,Neulußheim,DE,Germany,Walldorf,DE,Germany,1
+2006,New Castle,US,United States,Shanghai,CN,China,1
+2006,New London,US,United States,San Francisco,US,United States,2
+2006,New London,US,United States,Santa Clara,US,United States,4
+2006,New London,US,United States,Whatcom,US,United States,2
+2006,New York,US,United States,Pune,IN,India,3
+2006,New York,US,United States,Richmond,US,United States,11
+2006,New York,US,United States,Rockland,US,United States,5
+2006,New York,US,United States,Santa Clara,US,United States,6
+2006,New York,US,United States,Shanghai,CN,China,2
+2006,New York,US,United States,Travis,US,United States,3
+2006,New York,US,United States,Ulster,US,United States,5
+2006,New York,US,United States,Vanderburgh,US,United States,1
+2006,New York,US,United States,Westchester,US,United States,6
+2006,Newton,US,United States,Peoria,US,United States,1
+2006,Newton,US,United States,Ross,US,United States,1
+2006,Newton,US,United States,Tazewell,US,United States,1
+2006,Newton,US,United States,Vina del Mar,CL,Chile,1
+2006,Nkonkobe,ZA,South Africa,Oakland,US,United States,6
+2006,Nkonkobe,ZA,South Africa,Suffolk,US,United States,1
+2006,Nkonkobe,ZA,South Africa,Toronto,CA,Canada,1
+2006,Nkonkobe,ZA,South Africa,Vermilion,US,United States,2
+2006,Nkonkobe,ZA,South Africa,Washtenaw,US,United States,3
+2006,Nkonkobe,ZA,South Africa,Wayne,US,United States,5
+2006,Nonnweiler,DE,Germany,Offenburg,DE,Germany,1
+2006,Nonnweiler,DE,Germany,Pfedelbach,DE,Germany,1
+2006,Nonnweiler,DE,Germany,Püttlingen,DE,Germany,1
+2006,Nonnweiler,DE,Germany,Rauenberg,DE,Germany,1
+2006,Nonnweiler,DE,Germany,Santa Clara,US,United States,1
+2006,Nonnweiler,DE,Germany,Schönbrunn,DE,Germany,1
+2006,Nonnweiler,DE,Germany,Shrirampur,IN,India,1
+2006,Nonnweiler,DE,Germany,Spechbach,DE,Germany,1
+2006,Nonnweiler,DE,Germany,Spiesen-Elversberg,DE,Germany,1
+2006,Nonnweiler,DE,Germany,Trippstadt,DE,Germany,1
+2006,Nonnweiler,DE,Germany,Wiesloch,DE,Germany,2
+2006,Nonnweiler,DE,Germany,Östringen,DE,Germany,1
+2006,Nonsan,KR,South Korea,Seosan,KR,South Korea,1
+2006,Nonsan,KR,South Korea,Shenzhen,CN,China,1
+2006,Nonsan,KR,South Korea,Suncheon,KR,South Korea,1
+2006,Norfolk,US,United States,Somerset,US,United States,1
+2006,Norfolk,US,United States,Turaiyur,IN,India,1
+2006,Northampton,US,United States,San Mateo,US,United States,2
+2006,Northampton,US,United States,Shanghai,CN,China,5
+2006,Northampton,US,United States,Somerset,US,United States,3
+2006,Notodden,NO,Norway,Oslo,NO,Norway,1
+2006,Nußloch,DE,Germany,Nürtingen,DE,Germany,1
+2006,Nußloch,DE,Germany,Offenbach am Main,DE,Germany,1
+2006,Nußloch,DE,Germany,Osterburken,DE,Germany,3
+2006,Nußloch,DE,Germany,Philippsburg,DE,Germany,4
+2006,Nußloch,DE,Germany,Quierschied,DE,Germany,3
+2006,Nußloch,DE,Germany,Rastatt,DE,Germany,1
+2006,Nußloch,DE,Germany,Rauenberg,DE,Germany,1
+2006,Nußloch,DE,Germany,Reichartshausen,DE,Germany,3
+2006,Nußloch,DE,Germany,Saarbrücken,DE,Germany,4
+2006,Nußloch,DE,Germany,Sandhausen,DE,Germany,4
+2006,Nußloch,DE,Germany,Santa Clara,US,United States,3
+2006,Nußloch,DE,Germany,Schwetzingen,DE,Germany,4
+2006,Nußloch,DE,Germany,Sinsheim,DE,Germany,2
+2006,Nußloch,DE,Germany,Sonipat,IN,India,3
+2006,Nußloch,DE,Germany,Stutensee,DE,Germany,1
+2006,Nußloch,DE,Germany,Waghäusel,DE,Germany,1
+2006,Nußloch,DE,Germany,Waldsee,DE,Germany,1
+2006,Nußloch,DE,Germany,Walldorf,DE,Germany,17
+2006,Nußloch,DE,Germany,Weinheim,DE,Germany,5
+2006,Nußloch,DE,Germany,Wiesbaden,DE,Germany,1
+2006,Nußloch,DE,Germany,Wiesloch,DE,Germany,10
+2006,Nußloch,DE,Germany,Worms,DE,Germany,1
+2006,Nußloch,DE,Germany,Überherrn,DE,Germany,3
+2006,Nürtingen,DE,Germany,Offenbach am Main,DE,Germany,1
+2006,Nürtingen,DE,Germany,Philippsburg,DE,Germany,1
+2006,Nürtingen,DE,Germany,Saarbrücken,DE,Germany,1
+2006,Nürtingen,DE,Germany,Sandhausen,DE,Germany,1
+2006,Nürtingen,DE,Germany,Schwetzingen,DE,Germany,1
+2006,Nürtingen,DE,Germany,Sinsheim,DE,Germany,1
+2006,Nürtingen,DE,Germany,Walldorf,DE,Germany,7
+2006,Nürtingen,DE,Germany,Weinheim,DE,Germany,1
+2006,Nürtingen,DE,Germany,Wiesloch,DE,Germany,3
+2006,Nürtingen,DE,Germany,Worms,DE,Germany,1
+2006,Oakland,US,United States,Washtenaw,US,United States,2
+2006,Odu Merkez,TR,Turkey,San Mateo,US,United States,1
+2006,Offenbach am Main,DE,Germany,Philippsburg,DE,Germany,1
+2006,Offenbach am Main,DE,Germany,Rauenberg,DE,Germany,1
+2006,Offenbach am Main,DE,Germany,Reichartshausen,DE,Germany,1
+2006,Offenbach am Main,DE,Germany,Rellingen,DE,Germany,1
+2006,Offenbach am Main,DE,Germany,Saarbrücken,DE,Germany,1
+2006,Offenbach am Main,DE,Germany,Sandhausen,DE,Germany,2
+2006,Offenbach am Main,DE,Germany,Schwetzingen,DE,Germany,1
+2006,Offenbach am Main,DE,Germany,Sinsheim,DE,Germany,3
+2006,Offenbach am Main,DE,Germany,St. Leon-Rot,DE,Germany,1
+2006,Offenbach am Main,DE,Germany,Walldorf,DE,Germany,9
+2006,Offenbach am Main,DE,Germany,Weinheim,DE,Germany,1
+2006,Offenbach am Main,DE,Germany,Wiesloch,DE,Germany,7
+2006,Offenbach am Main,DE,Germany,Worms,DE,Germany,1
+2006,Offenburg,DE,Germany,Pfedelbach,DE,Germany,1
+2006,Offenburg,DE,Germany,Püttlingen,DE,Germany,1
+2006,Offenburg,DE,Germany,Rauenberg,DE,Germany,1
+2006,Offenburg,DE,Germany,Santa Clara,US,United States,1
+2006,Offenburg,DE,Germany,Schönbrunn,DE,Germany,1
+2006,Offenburg,DE,Germany,Shrirampur,IN,India,1
+2006,Offenburg,DE,Germany,Spechbach,DE,Germany,1
+2006,Offenburg,DE,Germany,Spiesen-Elversberg,DE,Germany,1
+2006,Offenburg,DE,Germany,Trippstadt,DE,Germany,1
+2006,Offenburg,DE,Germany,Wiesloch,DE,Germany,2
+2006,Offenburg,DE,Germany,Östringen,DE,Germany,1
+2006,Oktibbeha,US,United States,Shanghai,CN,China,1
+2006,Orange,US,United States,Pune,IN,India,2
+2006,Orange,US,United States,San Diego,US,United States,4
+2006,Orange,US,United States,Shanghai,CN,China,2
+2006,Orange,US,United States,Shenzhen,CN,China,2
+2006,Orange,US,United States,Zhangjiakou,CN,China,2
+2006,Osterburken,DE,Germany,Philippsburg,DE,Germany,1
+2006,Osterburken,DE,Germany,Quierschied,DE,Germany,1
+2006,Osterburken,DE,Germany,Reichartshausen,DE,Germany,1
+2006,Osterburken,DE,Germany,Saarbrücken,DE,Germany,1
+2006,Osterburken,DE,Germany,Sandhausen,DE,Germany,1
+2006,Osterburken,DE,Germany,Santa Clara,US,United States,1
+2006,Osterburken,DE,Germany,Schwetzingen,DE,Germany,1
+2006,Osterburken,DE,Germany,Sonipat,IN,India,1
+2006,Osterburken,DE,Germany,Walldorf,DE,Germany,3
+2006,Osterburken,DE,Germany,Weinheim,DE,Germany,1
+2006,Osterburken,DE,Germany,Wiesloch,DE,Germany,2
+2006,Osterburken,DE,Germany,Überherrn,DE,Germany,1
+2006,Ottawa,CA,Canada,Pune,IN,India,4
+2006,Ottawa,CA,Canada,Se,BR,Brazil,2
+2006,Ottawa,US,United States,Philadelphia,US,United States,2
+2006,Ottawa,US,United States,Saint Joseph,US,United States,2
+2006,Ottawa,US,United States,Suzhou,CN,China,3
+2006,Ottawa,US,United States,Van Buren,US,United States,2
+2006,Ottawa,US,United States,Vanderburgh,US,United States,3
+2006,Ottawa,US,United States,Warren,US,United States,2
+2006,Ottawa,US,United States,Washington,US,United States,2
+2006,Ottawa,US,United States,Xinghua,CN,China,1
+2006,Otterberg,DE,Germany,Wien,AT,Austria,1
+2006,Oulu,FI,Finland,Shanghai,CN,China,1
+2006,Oulu,FI,Finland,Xinghua,CN,China,2
+2006,Palm Beach,US,United States,Xinghua,CN,China,6
+2006,Panaji,IN,India,San Diego,US,United States,7
+2006,Paris,FR,France,Shanghai,CN,China,2
+2006,Pasco,US,United States,Santa Clara,US,United States,1
+2006,Pasco,US,United States,Shanghai,CN,China,5
+2006,Patna,IN,India,Waukesha,US,United States,1
+2006,Pauri,IN,India,San Mateo,US,United States,1
+2006,Pauri,IN,India,Santa Clara,US,United States,1
+2006,Pauri,IN,India,Tarrant,US,United States,1
+2006,Peoria,US,United States,Ross,US,United States,1
+2006,Peoria,US,United States,Shanghai,CN,China,3
+2006,Peoria,US,United States,Tazewell,US,United States,10
+2006,Peoria,US,United States,Vina del Mar,CL,Chile,1
+2006,Peoria,US,United States,Woodford,US,United States,6
+2006,Pfedelbach,DE,Germany,Püttlingen,DE,Germany,1
+2006,Pfedelbach,DE,Germany,Rauenberg,DE,Germany,1
+2006,Pfedelbach,DE,Germany,Santa Clara,US,United States,1
+2006,Pfedelbach,DE,Germany,Schönbrunn,DE,Germany,1
+2006,Pfedelbach,DE,Germany,Shrirampur,IN,India,1
+2006,Pfedelbach,DE,Germany,Spechbach,DE,Germany,1
+2006,Pfedelbach,DE,Germany,Spiesen-Elversberg,DE,Germany,1
+2006,Pfedelbach,DE,Germany,Trippstadt,DE,Germany,1
+2006,Pfedelbach,DE,Germany,Wiesloch,DE,Germany,2
+2006,Pfedelbach,DE,Germany,Östringen,DE,Germany,1
+2006,Philadelphia,US,United States,Shenzhen,CN,China,1
+2006,Philadelphia,US,United States,Suzhou,CN,China,3
+2006,Philadelphia,US,United States,Washington,US,United States,2
+2006,Philadelphia,US,United States,Xinghua,CN,China,1
+2006,Philippsburg,DE,Germany,Quierschied,DE,Germany,1
+2006,Philippsburg,DE,Germany,Reichartshausen,DE,Germany,1
+2006,Philippsburg,DE,Germany,Saarbrücken,DE,Germany,2
+2006,Philippsburg,DE,Germany,Sandhausen,DE,Germany,2
+2006,Philippsburg,DE,Germany,Santa Clara,US,United States,1
+2006,Philippsburg,DE,Germany,Schwetzingen,DE,Germany,2
+2006,Philippsburg,DE,Germany,Sinsheim,DE,Germany,1
+2006,Philippsburg,DE,Germany,Sonipat,IN,India,1
+2006,Philippsburg,DE,Germany,Walldorf,DE,Germany,10
+2006,Philippsburg,DE,Germany,Weinheim,DE,Germany,2
+2006,Philippsburg,DE,Germany,Wiesloch,DE,Germany,5
+2006,Philippsburg,DE,Germany,Worms,DE,Germany,1
+2006,Philippsburg,DE,Germany,Überherrn,DE,Germany,1
+2006,Pierce,US,United States,Santa Clara,US,United States,1
+2006,Pierce,US,United States,Shanghai,CN,China,12
+2006,Pierce,US,United States,Thurston,US,United States,1
+2006,Pirque,CL,Chile,San Jode de Maipo,CL,Chile,4
+2006,Pirque,CL,Chile,Santiago,CL,Chile,2
+2006,Placer,US,United States,Santa Clara,US,United States,1
+2006,Placer,US,United States,Washington,US,United States,1
+2006,Pleven,BG,Bulgaria,Walldorf,DE,Germany,1
+2006,Plymouth,US,United States,Ramsey,US,United States,1
+2006,Plymouth,US,United States,Scott,US,United States,1
+2006,Plymouth,US,United States,Tai'an,CN,China,1
+2006,Pohang,KR,South Korea,Seoul,KR,South Korea,2
+2006,Pohang,KR,South Korea,Shenzhen,CN,China,2
+2006,Poing,DE,Germany,Shenzhen,CN,China,1
+2006,Porto Alegre,BR,Brazil,San Mateo,US,United States,1
+2006,Porto Alegre,BR,Brazil,Westchester,US,United States,3
+2006,Pulaski,US,United States,Shanghai,CN,China,1
+2006,Pune,IN,India,San Diego,US,United States,2
+2006,Pune,IN,India,San Francisco,US,United States,3
+2006,Pune,IN,India,San Mateo,US,United States,6
+2006,Pune,IN,India,Santa Clara,US,United States,38
+2006,Pune,IN,India,Seminole,US,United States,3
+2006,Pune,IN,India,Suffolk,US,United States,2
+2006,Pune,IN,India,Thane,IN,India,11
+2006,Pune,IN,India,Travis,US,United States,4
+2006,Pune,IN,India,Vadodara,IN,India,2
+2006,Pune,IN,India,Vishakhapatnam,IN,India,1
+2006,Putzbrunn,DE,Germany,Shenzhen,CN,China,2
+2006,Püttlingen,DE,Germany,Rauenberg,DE,Germany,1
+2006,Püttlingen,DE,Germany,Santa Clara,US,United States,1
+2006,Püttlingen,DE,Germany,Schönbrunn,DE,Germany,1
+2006,Püttlingen,DE,Germany,Shrirampur,IN,India,1
+2006,Püttlingen,DE,Germany,Spechbach,DE,Germany,1
+2006,Püttlingen,DE,Germany,Spiesen-Elversberg,DE,Germany,1
+2006,Püttlingen,DE,Germany,Trippstadt,DE,Germany,1
+2006,Püttlingen,DE,Germany,Wiesloch,DE,Germany,2
+2006,Püttlingen,DE,Germany,Östringen,DE,Germany,1
+2006,Qingdao,CN,China,Weifang,CN,China,3
+2006,Qingjiang,CN,China,Travis,US,United States,1
+2006,Quierschied,DE,Germany,Reichartshausen,DE,Germany,1
+2006,Quierschied,DE,Germany,Saarbrücken,DE,Germany,1
+2006,Quierschied,DE,Germany,Sandhausen,DE,Germany,1
+2006,Quierschied,DE,Germany,Santa Clara,US,United States,1
+2006,Quierschied,DE,Germany,Schwetzingen,DE,Germany,1
+2006,Quierschied,DE,Germany,Sonipat,IN,India,1
+2006,Quierschied,DE,Germany,Walldorf,DE,Germany,3
+2006,Quierschied,DE,Germany,Weinheim,DE,Germany,1
+2006,Quierschied,DE,Germany,Wiesloch,DE,Germany,2
+2006,Quierschied,DE,Germany,Überherrn,DE,Germany,1
+2006,Quilandi,IN,India,Santa Clara,US,United States,1
+2006,Rajapalaiyam,IN,India,Santa Clara,US,United States,1
+2006,Ramsey,US,United States,Scott,US,United States,1
+2006,Ramsey,US,United States,Tai'an,CN,China,1
+2006,Randwick,AU,Australia,Westchester,US,United States,1
+2006,Rastatt,DE,Germany,Rauenberg,DE,Germany,1
+2006,Rastatt,DE,Germany,Sinsheim,DE,Germany,1
+2006,Rastatt,DE,Germany,Stutensee,DE,Germany,1
+2006,Rastatt,DE,Germany,Waghäusel,DE,Germany,1
+2006,Rastatt,DE,Germany,Waldsee,DE,Germany,1
+2006,Rastatt,DE,Germany,Walldorf,DE,Germany,1
+2006,Rastatt,DE,Germany,Weinheim,DE,Germany,1
+2006,Rastatt,DE,Germany,Wiesbaden,DE,Germany,1
+2006,Rastatt,DE,Germany,Wiesloch,DE,Germany,1
+2006,Rauenberg,DE,Germany,Reichartshausen,DE,Germany,1
+2006,Rauenberg,DE,Germany,Rellingen,DE,Germany,1
+2006,Rauenberg,DE,Germany,Sandhausen,DE,Germany,1
+2006,Rauenberg,DE,Germany,Santa Clara,US,United States,1
+2006,Rauenberg,DE,Germany,Schönbrunn,DE,Germany,1
+2006,Rauenberg,DE,Germany,Shrirampur,IN,India,1
+2006,Rauenberg,DE,Germany,Sinsheim,DE,Germany,3
+2006,Rauenberg,DE,Germany,Spechbach,DE,Germany,1
+2006,Rauenberg,DE,Germany,Spiesen-Elversberg,DE,Germany,1
+2006,Rauenberg,DE,Germany,St. Leon-Rot,DE,Germany,1
+2006,Rauenberg,DE,Germany,Stutensee,DE,Germany,1
+2006,Rauenberg,DE,Germany,Trippstadt,DE,Germany,1
+2006,Rauenberg,DE,Germany,Waghäusel,DE,Germany,1
+2006,Rauenberg,DE,Germany,Waldsee,DE,Germany,1
+2006,Rauenberg,DE,Germany,Walldorf,DE,Germany,3
+2006,Rauenberg,DE,Germany,Weinheim,DE,Germany,1
+2006,Rauenberg,DE,Germany,Wiesbaden,DE,Germany,1
+2006,Rauenberg,DE,Germany,Wiesloch,DE,Germany,7
+2006,Rauenberg,DE,Germany,Östringen,DE,Germany,1
+2006,Reichartshausen,DE,Germany,Rellingen,DE,Germany,1
+2006,Reichartshausen,DE,Germany,Saarbrücken,DE,Germany,1
+2006,Reichartshausen,DE,Germany,Sandhausen,DE,Germany,2
+2006,Reichartshausen,DE,Germany,Santa Clara,US,United States,1
+2006,Reichartshausen,DE,Germany,Schwetzingen,DE,Germany,1
+2006,Reichartshausen,DE,Germany,Sinsheim,DE,Germany,2
+2006,Reichartshausen,DE,Germany,Sonipat,IN,India,1
+2006,Reichartshausen,DE,Germany,St. Leon-Rot,DE,Germany,1
+2006,Reichartshausen,DE,Germany,Walldorf,DE,Germany,5
+2006,Reichartshausen,DE,Germany,Weinheim,DE,Germany,1
+2006,Reichartshausen,DE,Germany,Wiesloch,DE,Germany,6
+2006,Reichartshausen,DE,Germany,Überherrn,DE,Germany,1
+2006,Reilingen,DE,Germany,Santa Clara,US,United States,2
+2006,Reilingen,DE,Germany,Shanghai,CN,China,2
+2006,Rellingen,DE,Germany,Sandhausen,DE,Germany,1
+2006,Rellingen,DE,Germany,Sinsheim,DE,Germany,2
+2006,Rellingen,DE,Germany,St. Leon-Rot,DE,Germany,1
+2006,Rellingen,DE,Germany,Walldorf,DE,Germany,2
+2006,Rellingen,DE,Germany,Wiesloch,DE,Germany,4
+2006,Richterswil-Samstagern,CH,Switzerland,Westchester,US,United States,1
+2006,Riehen,CH,Switzerland,Shenzhen,CN,China,2
+2006,Riverside,US,United States,San Mateo,US,United States,1
+2006,Riverside,US,United States,Santa Clara,US,United States,3
+2006,Riverside,US,United States,Vinukonda,IN,India,2
+2006,Roanoke City,US,United States,Saratoga,US,United States,2
+2006,Roanoke City,US,United States,Shanghai,CN,China,6
+2006,Rockland,US,United States,Vanderburgh,US,United States,2
+2006,Rockland,US,United States,Westchester,US,United States,4
+2006,Rogers,US,United States,Vinukonda,IN,India,1
+2006,Ross,US,United States,Tazewell,US,United States,1
+2006,Ross,US,United States,Vina del Mar,CL,Chile,1
+2006,Ryde,AU,Australia,Shanghai,CN,China,2
+2006,Saarbrücken,DE,Germany,Sandhausen,DE,Germany,2
+2006,Saarbrücken,DE,Germany,Santa Clara,US,United States,1
+2006,Saarbrücken,DE,Germany,Schwetzingen,DE,Germany,2
+2006,Saarbrücken,DE,Germany,Sinsheim,DE,Germany,1
+2006,Saarbrücken,DE,Germany,Sonipat,IN,India,1
+2006,Saarbrücken,DE,Germany,Walldorf,DE,Germany,10
+2006,Saarbrücken,DE,Germany,Weinheim,DE,Germany,2
+2006,Saarbrücken,DE,Germany,Wiesloch,DE,Germany,5
+2006,Saarbrücken,DE,Germany,Worms,DE,Germany,1
+2006,Saarbrücken,DE,Germany,Überherrn,DE,Germany,1
+2006,Sacramenta,BR,Brazil,Stockholm,SE,Sweden,2
+2006,Sacramento,US,United States,San Francisco,US,United States,1
+2006,Sacramento,US,United States,Santa Clara,US,United States,4
+2006,Saint Joseph,US,United States,Van Buren,US,United States,1
+2006,Saint Joseph,US,United States,Vanderburgh,US,United States,1
+2006,Saint Joseph,US,United States,Warren,US,United States,1
+2006,Saint Louis,US,United States,Tenali,IN,India,3
+2006,Saint-Louis,FR,France,Shenzhen,CN,China,1
+2006,Salinópolis,BR,Brazil,Stockholm,SE,Sweden,2
+2006,San Andrés Cholula,MX,Mexico,San Jerónimo Tecuanipan,MX,Mexico,1
+2006,San Bernardino,US,United States,Scott,US,United States,1
+2006,San Bernardino,US,United States,Utah,US,United States,3
+2006,San Diego,US,United States,Santa Clara,US,United States,9
+2006,San Diego,US,United States,Shenzhen,CN,China,14
+2006,San Diego,US,United States,Tuolumne,US,United States,1
+2006,San Diego,US,United States,Zengcheng,CN,China,5
+2006,San Francisco,US,United States,San Mateo,US,United States,10
+2006,San Francisco,US,United States,Santa Clara,US,United States,10
+2006,San Francisco,US,United States,Se,BR,Brazil,1
+2006,San Francisco,US,United States,Thane,IN,India,4
+2006,San Francisco,US,United States,Travis,US,United States,49
+2006,San Francisco,US,United States,Vinukonda,IN,India,1
+2006,San Francisco,US,United States,Whatcom,US,United States,2
+2006,San Francisco,US,United States,Williamson,US,United States,18
+2006,San Jode de Maipo,CL,Chile,Santiago,CL,Chile,8
+2006,San Mateo,US,United States,Santa Clara,US,United States,32
+2006,San Mateo,US,United States,Shanghai,CN,China,9
+2006,San Mateo,US,United States,Shishi,CN,China,1
+2006,San Mateo,US,United States,Tarrant,US,United States,1
+2006,San Mateo,US,United States,Travis,US,United States,17
+2006,San Mateo,US,United States,Vinukonda,IN,India,3
+2006,San Mateo,US,United States,Williamson,US,United States,6
+2006,Sandhausen,DE,Germany,Santa Clara,US,United States,1
+2006,Sandhausen,DE,Germany,Schwetzingen,DE,Germany,2
+2006,Sandhausen,DE,Germany,Sinsheim,DE,Germany,3
+2006,Sandhausen,DE,Germany,Sonipat,IN,India,1
+2006,Sandhausen,DE,Germany,St. Leon-Rot,DE,Germany,1
+2006,Sandhausen,DE,Germany,Walldorf,DE,Germany,13
+2006,Sandhausen,DE,Germany,Weinheim,DE,Germany,2
+2006,Sandhausen,DE,Germany,Wiesloch,DE,Germany,9
+2006,Sandhausen,DE,Germany,Worms,DE,Germany,1
+2006,Sandhausen,DE,Germany,Überherrn,DE,Germany,1
+2006,Sanming,CN,China,Shanghai,CN,China,2
+2006,Santa Barbara,US,United States,Santa Clara,US,United States,3
+2006,Santa Barbara,US,United States,Turaiyur,IN,India,1
+2006,Santa Clara,US,United States,Santa Cruz,US,United States,1
+2006,Santa Clara,US,United States,Schwetzingen,DE,Germany,1
+2006,Santa Clara,US,United States,Schönbrunn,DE,Germany,1
+2006,Santa Clara,US,United States,Seminole,US,United States,1
+2006,Santa Clara,US,United States,Shanghai,CN,China,69
+2006,Santa Clara,US,United States,Shantou,CN,China,3
+2006,Santa Clara,US,United States,Shenzhen,CN,China,9
+2006,Santa Clara,US,United States,Shishi,CN,China,1
+2006,Santa Clara,US,United States,Shrirampur,IN,India,1
+2006,Santa Clara,US,United States,Sonipat,IN,India,1
+2006,Santa Clara,US,United States,Spechbach,DE,Germany,1
+2006,Santa Clara,US,United States,Spiesen-Elversberg,DE,Germany,1
+2006,Santa Clara,US,United States,Stanislaus,US,United States,1
+2006,Santa Clara,US,United States,Tai An,CN,China,2
+2006,Santa Clara,US,United States,Tarrant,US,United States,1
+2006,Santa Clara,US,United States,Thurston,US,United States,1
+2006,Santa Clara,US,United States,Travis,US,United States,5
+2006,Santa Clara,US,United States,Trichur,IN,India,1
+2006,Santa Clara,US,United States,Trippstadt,DE,Germany,1
+2006,Santa Clara,US,United States,Tuolumne,US,United States,1
+2006,Santa Clara,US,United States,Turaiyur,IN,India,2
+2006,Santa Clara,US,United States,Udgir,IN,India,2
+2006,Santa Clara,US,United States,Vadodara,IN,India,3
+2006,Santa Clara,US,United States,Venkatapuram,IN,India,1
+2006,Santa Clara,US,United States,Vigo,US,United States,1
+2006,Santa Clara,US,United States,Vinukonda,IN,India,7
+2006,Santa Clara,US,United States,Walldorf,DE,Germany,3
+2006,Santa Clara,US,United States,Washington,US,United States,1
+2006,Santa Clara,US,United States,Washoe,US,United States,2
+2006,Santa Clara,US,United States,Weinheim,DE,Germany,1
+2006,Santa Clara,US,United States,Westchester,US,United States,4
+2006,Santa Clara,US,United States,Whatcom,US,United States,4
+2006,Santa Clara,US,United States,Wiesloch,DE,Germany,4
+2006,Santa Clara,US,United States,Worcester,US,United States,1
+2006,Santa Clara,US,United States,Xinghua,CN,China,8
+2006,Santa Clara,US,United States,Ya'an,CN,China,2
+2006,Santa Clara,US,United States,Östringen,DE,Germany,1
+2006,Santa Clara,US,United States,Überherrn,DE,Germany,1
+2006,Saratoga,US,United States,Shanghai,CN,China,3
+2006,Saratoga,US,United States,Turaiyur,IN,India,1
+2006,Saúde,BR,Brazil,Shenzhen,CN,China,1
+2006,Schriesheim,DE,Germany,Shanghai,CN,China,3
+2006,Schwetzingen,DE,Germany,Sinsheim,DE,Germany,1
+2006,Schwetzingen,DE,Germany,Sonipat,IN,India,1
+2006,Schwetzingen,DE,Germany,Walldorf,DE,Germany,10
+2006,Schwetzingen,DE,Germany,Weinheim,DE,Germany,2
+2006,Schwetzingen,DE,Germany,Wiesloch,DE,Germany,5
+2006,Schwetzingen,DE,Germany,Worms,DE,Germany,1
+2006,Schwetzingen,DE,Germany,Überherrn,DE,Germany,1
+2006,Schönaich,DE,Germany,Shanghai,CN,China,2
+2006,Schönborn,DE,Germany,Wiesloch,DE,Germany,1
+2006,Schönbrunn,DE,Germany,Shrirampur,IN,India,1
+2006,Schönbrunn,DE,Germany,Spechbach,DE,Germany,1
+2006,Schönbrunn,DE,Germany,Spiesen-Elversberg,DE,Germany,1
+2006,Schönbrunn,DE,Germany,Trippstadt,DE,Germany,1
+2006,Schönbrunn,DE,Germany,Wiesloch,DE,Germany,2
+2006,Schönbrunn,DE,Germany,Östringen,DE,Germany,1
+2006,Scott,US,United States,Tai'an,CN,China,1
+2006,Se,BR,Brazil,Valinhos,BR,Brazil,2
+2006,Seongnam,KR,South Korea,Shenzhen,CN,China,2
+2006,Seongnam,KR,South Korea,Suwon,KR,South Korea,2
+2006,Seosan,KR,South Korea,Shenzhen,CN,China,1
+2006,Seosan,KR,South Korea,Suncheon,KR,South Korea,1
+2006,Seoul,KR,South Korea,Shenzhen,CN,China,17
+2006,Seoul,KR,South Korea,Suwon,KR,South Korea,6
+2006,Seoul,KR,South Korea,Ulsan,CN,China,24
+2006,Seoul,KR,South Korea,Yangpyeong,KR,South Korea,1
+2006,Seoul,KR,South Korea,Yongin,KR,South Korea,27
+2006,Sertaozinho,BR,Brazil,Travis,US,United States,1
+2006,Shanghai,CN,China,Shaoxing,CN,China,5
+2006,Shanghai,CN,China,Shenzhen,CN,China,61
+2006,Shanghai,CN,China,Somerset,US,United States,6
+2006,Shanghai,CN,China,St. Leon-Rot,DE,Germany,1
+2006,Shanghai,CN,China,Sunan Yugur,CN,China,2
+2006,Shanghai,CN,China,Tai An,CN,China,2
+2006,Shanghai,CN,China,Tangshan,CN,China,1
+2006,Shanghai,CN,China,Tazewell,US,United States,6
+2006,Shanghai,CN,China,Thurston,US,United States,2
+2006,Shanghai,CN,China,Tianjin,CN,China,1
+2006,Shanghai,CN,China,Tongchuan,CN,China,1
+2006,Shanghai,CN,China,Waghäusel,DE,Germany,1
+2006,Shanghai,CN,China,Wake,US,United States,6
+2006,Shanghai,CN,China,Washington,US,United States,7
+2006,Shanghai,CN,China,Wien,AT,Austria,2
+2006,Shanghai,CN,China,Wiesloch,DE,Germany,2
+2006,Shanghai,CN,China,Woodford,US,United States,4
+2006,Shanghai,CN,China,Wuhan,CN,China,6
+2006,Shanghai,CN,China,Wuxi,CN,China,1
+2006,Shanghai,CN,China,Xi'an,CN,China,2
+2006,Shanghai,CN,China,Yantai,CN,China,1
+2006,Shenzhen,CN,China,Sjöbo,SE,Sweden,1
+2006,Shenzhen,CN,China,Sollentuna,SE,Sweden,12
+2006,Shenzhen,CN,China,Summit,US,United States,2
+2006,Shenzhen,CN,China,Suncheon,KR,South Korea,1
+2006,Shenzhen,CN,China,Suwon,KR,South Korea,12
+2006,Shenzhen,CN,China,Suzhou,CN,China,3
+2006,Shenzhen,CN,China,Tai An,CN,China,1
+2006,Shenzhen,CN,China,Tangshan,CN,China,15
+2006,Shenzhen,CN,China,Tianjin,CN,China,1
+2006,Shenzhen,CN,China,Toronto,CA,Canada,2
+2006,Shenzhen,CN,China,Travis,US,United States,8
+2006,Shenzhen,CN,China,Trossingen,DE,Germany,1
+2006,Shenzhen,CN,China,Uhingen,DE,Germany,1
+2006,Shenzhen,CN,China,Ulm,DE,Germany,1
+2006,Shenzhen,CN,China,Ulsan,CN,China,9
+2006,Shenzhen,CN,China,Ulsan,KR,South Korea,2
+2006,Shenzhen,CN,China,Vorchdorf,AT,Austria,1
+2006,Shenzhen,CN,China,Wake,US,United States,1
+2006,Shenzhen,CN,China,Weinstadt,DE,Germany,1
+2006,Shenzhen,CN,China,Wien,AT,Austria,1
+2006,Shenzhen,CN,China,Wuhan,CN,China,5
+2006,Shenzhen,CN,China,Xi'an,CN,China,2
+2006,Shenzhen,CN,China,Xiamen,CN,China,7
+2006,Shenzhen,CN,China,Yangju,KR,South Korea,2
+2006,Shenzhen,CN,China,Yangpyeong,KR,South Korea,1
+2006,Shenzhen,CN,China,Yantai,CN,China,4
+2006,Shenzhen,CN,China,Yongin,KR,South Korea,7
+2006,Shenzhen,CN,China,Zengcheng,CN,China,4
+2006,Shenzhen,CN,China,Zhangjiakou,CN,China,1
+2006,Shenzhen,CN,China,Zurichsee,CH,Switzerland,1
+2006,Shenzhen,CN,China,Zürich,CH,Switzerland,1
+2006,Shizuishan Shì,CN,China,Xiamen,CN,China,1
+2006,Shrirampur,IN,India,Spechbach,DE,Germany,1
+2006,Shrirampur,IN,India,Spiesen-Elversberg,DE,Germany,1
+2006,Shrirampur,IN,India,Trippstadt,DE,Germany,1
+2006,Shrirampur,IN,India,Wiesloch,DE,Germany,2
+2006,Shrirampur,IN,India,Östringen,DE,Germany,1
+2006,Sinsheim,DE,Germany,St. Leon-Rot,DE,Germany,2
+2006,Sinsheim,DE,Germany,Stutensee,DE,Germany,1
+2006,Sinsheim,DE,Germany,Waghäusel,DE,Germany,1
+2006,Sinsheim,DE,Germany,Waldsee,DE,Germany,1
+2006,Sinsheim,DE,Germany,Walldorf,DE,Germany,12
+2006,Sinsheim,DE,Germany,Weinheim,DE,Germany,2
+2006,Sinsheim,DE,Germany,Wiesbaden,DE,Germany,1
+2006,Sinsheim,DE,Germany,Wiesloch,DE,Germany,12
+2006,Sinsheim,DE,Germany,Worms,DE,Germany,1
+2006,Sonipat,IN,India,Walldorf,DE,Germany,3
+2006,Sonipat,IN,India,Weinheim,DE,Germany,1
+2006,Sonipat,IN,India,Wiesloch,DE,Germany,2
+2006,Sonipat,IN,India,Überherrn,DE,Germany,1
+2006,Spechbach,DE,Germany,Spiesen-Elversberg,DE,Germany,1
+2006,Spechbach,DE,Germany,Trippstadt,DE,Germany,1
+2006,Spechbach,DE,Germany,Wiesloch,DE,Germany,2
+2006,Spechbach,DE,Germany,Östringen,DE,Germany,1
+2006,Spiesen-Elversberg,DE,Germany,Trippstadt,DE,Germany,1
+2006,Spiesen-Elversberg,DE,Germany,Wiesloch,DE,Germany,2
+2006,Spiesen-Elversberg,DE,Germany,Östringen,DE,Germany,1
+2006,St. Leon-Rot,DE,Germany,Waghäusel,DE,Germany,1
+2006,St. Leon-Rot,DE,Germany,Walldorf,DE,Germany,2
+2006,St. Leon-Rot,DE,Germany,Wiesloch,DE,Germany,6
+2006,Stockholm,SE,Sweden,Täby,SE,Sweden,1
+2006,Stockholm,SE,Sweden,Valinhos,BR,Brazil,1
+2006,Stockholm,SE,Sweden,Vinhedo,BR,Brazil,1
+2006,Stutensee,DE,Germany,Waghäusel,DE,Germany,1
+2006,Stutensee,DE,Germany,Waldsee,DE,Germany,1
+2006,Stutensee,DE,Germany,Walldorf,DE,Germany,1
+2006,Stutensee,DE,Germany,Weinheim,DE,Germany,1
+2006,Stutensee,DE,Germany,Wiesbaden,DE,Germany,1
+2006,Stutensee,DE,Germany,Wiesloch,DE,Germany,1
+2006,Suffolk,US,United States,Tiruchchirappalli,IN,India,1
+2006,Suffolk,US,United States,Vinukonda,IN,India,2
+2006,Suffolk,US,United States,Vishakhapatnam,IN,India,3
+2006,Suwon,KR,South Korea,Tumen,CN,China,1
+2006,Suwon,KR,South Korea,Yangju,KR,South Korea,2
+2006,Suwon,KR,South Korea,Yangpyeong,KR,South Korea,1
+2006,Suwon,KR,South Korea,Yongin,KR,South Korea,4
+2006,Suzhou,CN,China,Washington,US,United States,3
+2006,Suzhou,CN,China,Xinghua,CN,China,1
+2006,Sydney,AU,Australia,Yingjiang,CN,China,1
+2006,São Lucas,BR,Brazil,Vila Matilde,BR,Brazil,1
+2006,Tazewell,US,United States,Vina del Mar,CL,Chile,1
+2006,Tazewell,US,United States,Woodford,US,United States,12
+2006,Thane,IN,India,Valsad,IN,India,1
+2006,Thane,IN,India,Vanderburgh,US,United States,2
+2006,Tianjin,CN,China,Yantai,CN,China,1
+2006,Tippecanoe,US,United States,Xuchang,CN,China,3
+2006,Tonalá,MX,Mexico,Zapopan,MX,Mexico,1
+2006,Toronto,CA,Canada,Vaughan,CA,Canada,1
+2006,Toronto,CA,Canada,Vermilion,US,United States,1
+2006,Travis,US,United States,Ulster,US,United States,3
+2006,Travis,US,United States,Vinukonda,IN,India,1
+2006,Travis,US,United States,Weil im Schönbuch,DE,Germany,1
+2006,Travis,US,United States,Westchester,US,United States,2
+2006,Travis,US,United States,Williamson,US,United States,48
+2006,Trippstadt,DE,Germany,Wiesloch,DE,Germany,2
+2006,Trippstadt,DE,Germany,Östringen,DE,Germany,1
+2006,Uhingen,DE,Germany,Ulm,DE,Germany,1
+2006,Uhingen,DE,Germany,Weinstadt,DE,Germany,1
+2006,Ulm,DE,Germany,Weinstadt,DE,Germany,1
+2006,Ulsan,CN,China,Yongin,KR,South Korea,16
+2006,Ulster,US,United States,Westchester,US,United States,3
+2006,Valinhos,BR,Brazil,Vinhedo,BR,Brazil,1
+2006,Valsad,IN,India,Vanderburgh,US,United States,2
+2006,Van Buren,US,United States,Vanderburgh,US,United States,1
+2006,Van Buren,US,United States,Warren,US,United States,1
+2006,Vanderburgh,US,United States,Warren,US,United States,1
+2006,Vanderburgh,US,United States,Westchester,US,United States,2
+2006,Vinukonda,IN,India,Weil im Schönbuch,DE,Germany,1
+2006,Waghäusel,DE,Germany,Waldsee,DE,Germany,1
+2006,Waghäusel,DE,Germany,Walldorf,DE,Germany,1
+2006,Waghäusel,DE,Germany,Weinheim,DE,Germany,1
+2006,Waghäusel,DE,Germany,Wiesbaden,DE,Germany,1
+2006,Waghäusel,DE,Germany,Wiesloch,DE,Germany,3
+2006,Wake,US,United States,Washtenaw,US,United States,1
+2006,Wake,US,United States,Westchester,US,United States,5
+2006,Wake,US,United States,Xi'an,CN,China,1
+2006,Waldsee,DE,Germany,Walldorf,DE,Germany,1
+2006,Waldsee,DE,Germany,Weinheim,DE,Germany,1
+2006,Waldsee,DE,Germany,Wiesbaden,DE,Germany,1
+2006,Waldsee,DE,Germany,Wiesloch,DE,Germany,1
+2006,Walldorf,DE,Germany,Weinheim,DE,Germany,11
+2006,Walldorf,DE,Germany,Wiesbaden,DE,Germany,1
+2006,Walldorf,DE,Germany,Wiesloch,DE,Germany,36
+2006,Walldorf,DE,Germany,Worms,DE,Germany,7
+2006,Walldorf,DE,Germany,Überherrn,DE,Germany,3
+2006,Washington,US,United States,Xinghua,CN,China,1
+2006,Washtenaw,US,United States,Wayne,US,United States,2
+2006,Weihai,CN,China,Zhaoqing,CN,China,1
+2006,Weinheim,DE,Germany,Wiesbaden,DE,Germany,1
+2006,Weinheim,DE,Germany,Wiesloch,DE,Germany,6
+2006,Weinheim,DE,Germany,Worms,DE,Germany,1
+2006,Weinheim,DE,Germany,Überherrn,DE,Germany,1
+2006,Wiesbaden,DE,Germany,Wiesloch,DE,Germany,1
+2006,Wiesloch,DE,Germany,Worms,DE,Germany,3
+2006,Wiesloch,DE,Germany,Östringen,DE,Germany,2
+2006,Wiesloch,DE,Germany,Überherrn,DE,Germany,2

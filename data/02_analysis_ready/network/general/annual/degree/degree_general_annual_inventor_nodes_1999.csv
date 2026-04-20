@@ -1,0 +1,2970 @@
+year,person_id,city,country
+1999,0,Beijing,China
+1999,27404,Egmore Nungabakkam,India
+1999,27405,Egmore Nungabakkam,India
+1999,27406,Egmore Nungabakkam,India
+1999,77416,Vila Mariana,Brazil
+1999,77417,Saúde,Brazil
+1999,77418,Vila Mariana,Brazil
+1999,77419,Saúde,Brazil
+1999,98486,Meerbusch,Germany
+1999,218759,Shanghai,China
+1999,218760,Shanghai,China
+1999,273834,Birmenstorf,Switzerland
+1999,273835,Wettingen,Switzerland
+1999,273836,Hausen,Switzerland
+1999,274160,Delhi,India
+1999,274161,Delhi,India
+1999,274162,Dadri,India
+1999,274163,Delhi,India
+1999,278191,Hangzhou,China
+1999,278192,Hangzhou,China
+1999,278193,Hangzhou,China
+1999,278194,Hangzhou,China
+1999,278195,Hangzhou,China
+1999,310635,Beijing,China
+1999,310636,Beijing,China
+1999,310637,Beijing,China
+1999,310638,Beijing,China
+1999,310639,Beijing,China
+1999,310640,Beijing,China
+1999,310641,Beijing,China
+1999,310642,Beijing,China
+1999,310643,Beijing,China
+1999,310644,Beijing,China
+1999,310645,Beijing,China
+1999,310646,Beijing,China
+1999,328562,Beijing,China
+1999,328563,Beijing,China
+1999,328909,Gurgaon,India
+1999,328910,Gurgaon,India
+1999,328911,Delhi,India
+1999,328912,Delhi,India
+1999,328913,Gurgaon,India
+1999,397702,Gurgaon,India
+1999,397704,Delhi,India
+1999,436481,Campinas,Brazil
+1999,436534,Sorocaba,Brazil
+1999,437427,Butanta,Brazil
+1999,437429,São Lucas,Brazil
+1999,472534,Ghaziabad,India
+1999,473970,Drakenstein,South Africa
+1999,590669,Delhi,India
+1999,645460,Delhi,India
+1999,645461,Delhi,India
+1999,687449,Shenzhen,China
+1999,687450,Shenzhen,China
+1999,687451,Shenzhen,China
+1999,687669,Wetzlar,Germany
+1999,687670,León,Mexico
+1999,724605,Bochum,Germany
+1999,785099,Vila Prudente,Brazil
+1999,787522,Rheinberg,Germany
+1999,787523,Alipur,India
+1999,790068,Beijing,China
+1999,790069,Beijing,China
+1999,790070,Beijing,China
+1999,790071,Beijing,China
+1999,790072,Beijing,China
+1999,790073,Beijing,China
+1999,790074,Beijing,China
+1999,790075,Beijing,China
+1999,790076,Beijing,China
+1999,797181,Dalian,China
+1999,797182,Dalian,China
+1999,807609,Jaguaré,Brazil
+1999,813021,Santana de Parnaíba,Brazil
+1999,813291,Perdizes,Brazil
+1999,818937,Salto,Brazil
+1999,838640,Mumbai,India
+1999,838641,Mumbai,India
+1999,838642,Bangalore,India
+1999,839410,Guangzhou,China
+1999,842176,Rongshui Miao,China
+1999,847792,Triunfo,Brazil
+1999,847793,Montenegro,Brazil
+1999,847794,Triunfo,Brazil
+1999,847795,Montenegro,Brazil
+1999,850210,Taubaté,Brazil
+1999,850909,Wuhan,China
+1999,851201,Panzhihua,China
+1999,854941,São José dos Campos,Brazil
+1999,854942,São José dos Campos,Brazil
+1999,865160,Lapa,Brazil
+1999,865450,Jardim São Luis,Brazil
+1999,865546,Jardim São Luis,Brazil
+1999,866733,Matriz,Brazil
+1999,866734,Matriz,Brazil
+1999,866735,Matriz,Brazil
+1999,873760,Santos Dumont,Brazil
+1999,873762,Santos Dumont,Brazil
+1999,888940,Morumbi,Brazil
+1999,894554,Brazilia,Brazil
+1999,901919,Joinville,Brazil
+1999,906512,Wuhan,China
+1999,909237,Joinville,Brazil
+1999,910857,Gurgaon,India
+1999,910858,Gurgaon,India
+1999,910859,Gurgaon,India
+1999,912602,Cruzeiro,Brazil
+1999,913570,Falaise,France
+1999,916594,Istanbul,Turkey
+1999,916595,Istanbul,Turkey
+1999,916596,Istanbul,Turkey
+1999,920400,Portuaria,Brazil
+1999,925220,Vitoria,Brazil
+1999,925222,Botafogo,Brazil
+1999,930980,Delhi,India
+1999,930981,Delhi,India
+1999,930982,Dadri,India
+1999,932227,Guangzhou,China
+1999,935547,Passo Fundo,Brazil
+1999,935548,Passo Fundo,Brazil
+1999,944412,Kornwestheim,Germany
+1999,944413,Sarasota,United States
+1999,944414,Bergama,Turkey
+1999,945163,Itaim Bibi,Brazil
+1999,945165,Itaim Bibi,Brazil
+1999,958636,Moema,Brazil
+1999,958638,Barra da Tijuca,Brazil
+1999,965456,Centro-Sul,Brazil
+1999,965457,Centro-Sul,Brazil
+1999,967935,Delhi,India
+1999,967936,Delhi,India
+1999,967937,Gurgaon,India
+1999,967938,Delhi,India
+1999,979726,Delhi,India
+1999,979727,Delhi,India
+1999,989861,Centro-Sul,Brazil
+1999,1050805,Drakenstein,South Africa
+1999,1243507,Drakenstein,South Africa
+1999,1539283,Bergen,United States
+1999,1539284,Bergen,United States
+1999,1539285,Platte,United States
+1999,1539289,Platte,United States
+1999,1561097,Nanjing,China
+1999,1561098,Nanjing,China
+1999,1561099,Nanjing,China
+1999,1561100,Nanjing,China
+1999,1561101,Nanjing,China
+1999,1561102,Huai'an,China
+1999,1777801,Aylesbury Vale,United Kingdom
+1999,1777802,City of Johannesburg,South Africa
+1999,1954213,City of Cape Town,South Africa
+1999,1973286,Tlalnepantla,Mexico
+1999,1973287,Distrito Federal,Mexico
+1999,1973288,Jerez,Mexico
+1999,2148730,Polk,United States
+1999,2148731,Alameda,United States
+1999,2148732,Pima,United States
+1999,3818360,Köln,Germany
+1999,3818361,Leverkusen,Germany
+1999,3840282,Kolkata,India
+1999,3840283,Kolkata,India
+1999,3928789,Gurgaon,India
+1999,3928790,Kirchheim b. München,Germany
+1999,3928791,München,Germany
+1999,3932940,Huai'an,China
+1999,3932941,Huai'an,China
+1999,3936874,Leichlingen (Rhld.),Germany
+1999,3936875,Nicolás Romero,Mexico
+1999,3944285,Rostock,Germany
+1999,3944286,Tokyo,Japan
+1999,3944287,Oyabe,Japan
+1999,3944763,Distrito Federal,Mexico
+1999,3948364,Dortmund,Germany
+1999,3948365,Portao,Brazil
+1999,3948460,Portao,Brazil
+1999,3949274,Mylapore Tiruvallikk,India
+1999,3949276,Mylapore Tiruvallikk,India
+1999,3950375,Itaim Bibi,Brazil
+1999,3951876,Vila Mariana,Brazil
+1999,3954091,Köln,Germany
+1999,3954092,Senden,Germany
+1999,3954093,Shanghai,China
+1999,3954094,Senden,Germany
+1999,3954095,Senden,Germany
+1999,3954367,Santana de Parnaíba,Brazil
+1999,3962401,Harmonia,Brazil
+1999,3962402,Jardim Belval,Brazil
+1999,3963361,Bangalore,India
+1999,3963362,Bangalore,India
+1999,3963493,Mysore,India
+1999,3963494,Mysore,India
+1999,3965060,Kullu,India
+1999,3965061,Delhi,India
+1999,3966255,Rajpura,India
+1999,3966256,Rajpura,India
+1999,3966581,São Bernardo do Campo,Brazil
+1999,3969987,Ashti,India
+1999,3969988,Pune,India
+1999,3969989,Pune,India
+1999,3969990,Pune,India
+1999,3969991,Ahmadabad,India
+1999,3970904,City of Tshwane,South Africa
+1999,3971030,Thane,India
+1999,3971031,Tezpur,India
+1999,3971041,Ethekwini,South Africa
+1999,3971492,City of Johannesburg,South Africa
+1999,3972517,Ranchi,India
+1999,3972518,Ranchi,India
+1999,3972519,Ranchi,India
+1999,3972520,Ranchi,India
+1999,3972521,Ranchi,India
+1999,3972522,Ranchi,India
+1999,3972997,City of Johannesburg,South Africa
+1999,3972998,City of Cape Town,South Africa
+1999,3973127,Chandigarh,India
+1999,3973128,Chandigarh,India
+1999,3975342,Jagarepagua,Brazil
+1999,3975344,São João d'Aliança,Brazil
+1999,3977240,City of Johannesburg,South Africa
+1999,3979639,Lorena,Brazil
+1999,3981909,Hyderabad,India
+1999,3981910,Hyderabad,India
+1999,3981911,Hyderabad,India
+1999,3981912,Hyderabad,India
+1999,3981913,Hyderabad,India
+1999,3981914,Hyderabad,India
+1999,3981915,Hyderabad,India
+1999,3981916,Hyderabad,India
+1999,3981917,Hyderabad,India
+1999,3981918,Hyderabad,India
+1999,3981919,Hyderabad,India
+1999,3981920,Hyderabad,India
+1999,3982461,Mumbai,India
+1999,3982462,Mumbai,India
+1999,3982463,Bangalore,India
+1999,3984507,Bombay,India
+1999,3984508,Bombay,India
+1999,3984509,Bombay,India
+1999,3985050,Delhi,India
+1999,3985051,Delhi,India
+1999,3985052,Delhi,India
+1999,3985053,Lucknow,India
+1999,3985054,Lucknow,India
+1999,3985132,Bristol,United Kingdom
+1999,3985133,Beijing,China
+1999,3985134,Colchester,United Kingdom
+1999,3986316,Lorena,Brazil
+1999,3992538,Shanghai,China
+1999,3994054,Tianjin,China
+1999,3994296,Tianjin,China
+1999,3994436,Tianjin,China
+1999,3994750,San Andrés Cholula,Mexico
+1999,3994817,Birmenstorf,Switzerland
+1999,3994818,Tianjin,China
+1999,3999124,Puducherry,India
+1999,4002568,City of Johannesburg,South Africa
+1999,4002569,City of Johannesburg,South Africa
+1999,4002570,City of Johannesburg,South Africa
+1999,4004452,Ankara,Turkey
+1999,4004454,Ankara,Turkey
+1999,4007197,Dholka,India
+1999,4007198,Dholka,India
+1999,4007201,Bangalore,India
+1999,4007202,Bangalore,India
+1999,4007203,Bangalore,India
+1999,4007204,Bangalore,India
+1999,4008821,City of Johannesburg,South Africa
+1999,4010912,Distrito Federal,Mexico
+1999,4010913,Tepotzotlán,Mexico
+1999,4010914,Distrito Federal,Mexico
+1999,4010915,Lyon,France
+1999,4018703,City of Tshwane,South Africa
+1999,4024841,Distrito Federal,Mexico
+1999,4029503,Vanderburgh,United States
+1999,4029504,Vanderburgh,United States
+1999,4029505,Vanderburgh,United States
+1999,4029506,Naucalpan de Juárez,Mexico
+1999,4029507,Tulancingo de Bravo,Mexico
+1999,4029688,Istanbul,Turkey
+1999,4036810,Pune,India
+1999,4036811,Pune,India
+1999,4041953,Beijing,China
+1999,4041955,Qingdao,China
+1999,4041956,Qingdao,China
+1999,4042575,Pune,India
+1999,4042576,Pune,India
+1999,4042577,Delhi,India
+1999,4042578,Varanasi,India
+1999,4044867,Wuhan,China
+1999,4045902,Naucalpan de Juárez,Mexico
+1999,4051883,Delhi,India
+1999,4051884,Faridabad,India
+1999,4051885,Sonipat,India
+1999,4052459,Guangzhou,China
+1999,4052460,Guangzhou,China
+1999,4053764,Delhi,India
+1999,4056103,Joinville,Brazil
+1999,4056104,Joinville,Brazil
+1999,4064388,Dehra Dun,India
+1999,4065904,Kullu,India
+1999,4065905,Delhi,India
+1999,4065906,Delhi,India
+1999,4065907,Delhi,India
+1999,4065908,Delhi,India
+1999,4065909,Delhi,India
+1999,4065910,Delhi,India
+1999,4065911,Kullu,India
+1999,4065912,Delhi,India
+1999,4065913,Delhi,India
+1999,4065914,Delhi,India
+1999,4065915,Delhi,India
+1999,4065916,Delhi,India
+1999,4065918,Chandigarh,India
+1999,4066987,Pune,India
+1999,4066988,Chandigarh,India
+1999,4067837,Beijing,China
+1999,4067838,Beijing,China
+1999,4067839,Beijing,China
+1999,4069648,Guangzhou,China
+1999,4069649,Guangzhou,China
+1999,4069650,Guangzhou,China
+1999,4070091,Dehra Dun,India
+1999,4070092,Dehra Dun,India
+1999,4070093,Dehra Dun,India
+1999,4070094,Dehra Dun,India
+1999,4070095,Dehra Dun,India
+1999,4070096,Dehra Dun,India
+1999,4070097,Dehra Dun,India
+1999,4070098,Pune,India
+1999,4070099,Chorasi,India
+1999,4762522,Montgomery,United States
+1999,5215721,Briec,France
+1999,5217719,Bangalore,India
+1999,5218201,Beijing,China
+1999,5219409,Beijing,China
+1999,5219536,Delhi,India
+1999,5226300,Beijing,China
+1999,5230846,Hyderabad,India
+1999,5230847,Hyderabad,India
+1999,5230848,Hyderabad,India
+1999,5230849,Hyderabad,India
+1999,5230850,Hyderabad,India
+1999,5239582,Dupage,United States
+1999,5239691,Ankang,China
+1999,5240284,Williamsburg,United States
+1999,5241244,Montgomery,United States
+1999,5243537,Ramsey,United States
+1999,5252652,Ankang,China
+1999,5261021,Union,United States
+1999,5261022,Harris,United States
+1999,5263689,Yokohama,Japan
+1999,5263691,Santa Clara,United States
+1999,5263692,Santa Clara,United States
+1999,5265546,Middlesex,United States
+1999,5268028,Shanghai,China
+1999,5268029,Shanghai,China
+1999,5268030,Shanghai,China
+1999,5275531,Nkonkobe,South Africa
+1999,5276678,Whitman,United States
+1999,5280157,Harris,United States
+1999,5310125,Beijing,China
+1999,5310127,Mercer,United States
+1999,5319960,Newmarket,Canada
+1999,5322097,Clark,United States
+1999,5322922,Ulster,United States
+1999,5326111,Delhi,India
+1999,5326112,Ghaziabad,India
+1999,5332708,Vancouver,Canada
+1999,5350355,Rio Bananal,Brazil
+1999,5350356,Rio Bananal,Brazil
+1999,5350950,Santa Clara,United States
+1999,5352971,Montgomery,United States
+1999,5352972,Pima,United States
+1999,5358861,Hangzhou,China
+1999,5358988,Beijing,China
+1999,5365495,San Mateo,United States
+1999,5365496,Ekurhuleni,South Africa
+1999,5370296,Hyderabad,India
+1999,5370297,Hyderabad,India
+1999,5370298,Hyderabad,India
+1999,5370299,Hyderabad,India
+1999,5370300,Hyderabad,India
+1999,5370301,Hyderabad,India
+1999,5371171,Santa Clara,United States
+1999,5372602,Juárez,Mexico
+1999,5372603,El Paso,United States
+1999,5374654,Middlesex,United States
+1999,5376052,Hinds,United States
+1999,5378616,Ankang,China
+1999,5381521,Santiago,Chile
+1999,5398769,Hunchun,China
+1999,5398770,Seoul,South Korea
+1999,5398771,Hunchun,China
+1999,5398772,Hunchun,China
+1999,5411677,San Diego,United States
+1999,5413898,Karlsruhe,Germany
+1999,5413899,Köln,Germany
+1999,5415811,Santa Clara,United States
+1999,5415812,Santa Clara,United States
+1999,5419393,Delhi,India
+1999,5419394,Middlesex,United States
+1999,5419395,Bucks,United States
+1999,5419396,Monmouth,United States
+1999,5423033,Beijing,China
+1999,5430533,Nagano,Japan
+1999,5435669,Lucknow,India
+1999,5435674,Lucknow,India
+1999,5435677,Lucknow,India
+1999,5440443,Bergisch Gladbach,Germany
+1999,5444387,Centro-Sul,Brazil
+1999,5444421,District of Columbia,United States
+1999,5451655,Westchester,United States
+1999,5452105,Dallas,United States
+1999,5456497,Schenectady,United States
+1999,5462018,Baltimore,United States
+1999,5462019,Westchester,United States
+1999,5469717,Delhi,India
+1999,5469718,Delhi,India
+1999,5472000,Leavenworth,United States
+1999,5479788,Orange,United States
+1999,5483554,Los Angeles,United States
+1999,5484562,Leavenworth,United States
+1999,5486341,Pune,India
+1999,5494792,Pune,India
+1999,5494793,Pune,India
+1999,5495148,Leuven,Belgium
+1999,5500251,Lorena,Brazil
+1999,5504010,Briec,France
+1999,5511839,Nueces,United States
+1999,5513928,Johnson,United States
+1999,5518689,Los Angeles,United States
+1999,5520956,Lucknow,India
+1999,5522330,Santa Clara,United States
+1999,5540431,Santiago,Chile
+1999,5552842,Anantapur,India
+1999,5552843,Gulbarga,India
+1999,5552844,Bangalore,India
+1999,5554000,Se,Brazil
+1999,5554004,Se,Brazil
+1999,5556946,Delhi,India
+1999,5556965,Westchester,United States
+1999,5564371,Tsukuba,Japan
+1999,5565339,Alameda,United States
+1999,5567319,Contra Costa,United States
+1999,5571576,Hyderabad,India
+1999,5571577,Hyderabad,India
+1999,5571578,Hyderabad,India
+1999,5573745,Nagano,Japan
+1999,5587522,Se,Brazil
+1999,5587524,Santa Clara,United States
+1999,5587525,Santa Clara,United States
+1999,5591259,Vancouver,Canada
+1999,5591265,Vancouver,Canada
+1999,5594783,Beijing,China
+1999,5598674,Nkonkobe,South Africa
+1999,5602544,Cuyahoga,United States
+1999,5607356,Hofheim am Taunus,Germany
+1999,5607358,Darmstadt,Germany
+1999,5609000,Boucherville,Canada
+1999,5613161,Vadodara,India
+1999,5616685,Delhi,India
+1999,5621129,Oakland,United States
+1999,5621559,Bangalore,India
+1999,5622731,Odenthal,Germany
+1999,5629188,Harris,United States
+1999,5633056,Maricopa,United States
+1999,5637446,Fujieda,Japan
+1999,5640393,Rensselaer,United States
+1999,5643742,Beijing,China
+1999,5644035,Crawford,United States
+1999,5644455,Santa Clara,United States
+1999,5646011,Delhi,India
+1999,5646012,Ghaziabad,India
+1999,5649866,Blegny,Belgium
+1999,5653870,Pune,India
+1999,5654117,Los Angeles,United States
+1999,5658088,Chandigarh,India
+1999,5658090,Santa Clara,United States
+1999,5658092,Alameda,United States
+1999,5680244,Beijing,China
+1999,5685429,Beijing,China
+1999,5685430,Beijing,China
+1999,5687351,Dutchess,United States
+1999,5697094,Los Angeles,United States
+1999,5723153,Beijing,China
+1999,5725393,Santa Clara,United States
+1999,5739047,Corinto,Brazil
+1999,5739048,West Oxfordshire,United Kingdom
+1999,5739049,Travis,United States
+1999,5739050,Travis,United States
+1999,5741878,Seneffe,Belgium
+1999,5750751,Pune,India
+1999,5750752,Pune,India
+1999,5750753,Pune,India
+1999,5751660,Se,Brazil
+1999,5752005,Beijing,China
+1999,5753399,Santa Clara,United States
+1999,5758567,Dane,United States
+1999,5758568,Lake,United States
+1999,5764486,Delhi,India
+1999,5770088,Oakland,United States
+1999,5771316,Ada,United States
+1999,5776212,Santa Clara,United States
+1999,5784350,Beijing,China
+1999,5784351,Beijing,China
+1999,5791911,Oakland,United States
+1999,5796748,Macomb,United States
+1999,5799789,Lucknow,India
+1999,5806712,Santa Clara,United States
+1999,5810327,Westchester,United States
+1999,5812161,Se,Brazil
+1999,5812162,Se,Brazil
+1999,5812163,Richmond,United States
+1999,5813597,Montréal,Canada
+1999,5815414,Bergen,United States
+1999,5816860,Fort Bend,United States
+1999,5816861,Fort Bend,United States
+1999,5822918,Chelan,United States
+1999,5828322,Delhi,India
+1999,5830083,Santa Clara,United States
+1999,5830084,Santa Clara,United States
+1999,5830086,Wake,United States
+1999,5830087,Travis,United States
+1999,5831064,Delhi,India
+1999,5840217,Saratoga,United States
+1999,5841133,Fayette,United States
+1999,5842047,Hartford,United States
+1999,5842489,Fort Bend,United States
+1999,5847352,Arapahoe,United States
+1999,5847499,Faridabad,India
+1999,5849214,Bergen op Zoom,Netherlands
+1999,5852972,Pune,India
+1999,5853215,Shanghai,China
+1999,5860287,Saratoga,United States
+1999,5867943,Se,Brazil
+1999,5867944,Cotia,Brazil
+1999,5869270,Lucknow,India
+1999,5869275,Lucknow,India
+1999,5869277,Lucknow,India
+1999,5873623,San Mateo,United States
+1999,5879624,Oneida,United States
+1999,5880598,Santa Clara,United States
+1999,5880599,Santa Clara,United States
+1999,5888103,Delhi,India
+1999,5893510,Yokohama,Japan
+1999,5895615,City of Johannesburg,South Africa
+1999,5903986,Monroe,United States
+1999,5909604,Nkonkobe,South Africa
+1999,5913331,Mumbai,India
+1999,5917852,Monroe,United States
+1999,5921218,Tokyo,Japan
+1999,5922866,Montgomery,United States
+1999,5930825,London,United Kingdom
+1999,5930856,Wuppertal,Germany
+1999,5941937,Hartford,United States
+1999,5959236,Huntingdonshire,United Kingdom
+1999,5959238,Shanghai,China
+1999,5959239,Shanghai,China
+1999,5968528,Travis,United States
+1999,5969327,Harris,United States
+1999,5981284,Faridabad,India
+1999,5981285,Delhi,India
+1999,5983001,Oakland,United States
+1999,5998221,Harris,United States
+1999,6002311,District of Columbia,United States
+1999,6010673,Union,United States
+1999,6010674,Hunterdon,United States
+1999,6010675,Bergen,United States
+1999,6015887,Westchester,United States
+1999,6028160,Middlesex,United States
+1999,6029551,Saint Joseph,United States
+1999,6032025,King,United States
+1999,6038882,Pune,India
+1999,6038883,Pune,India
+1999,6038884,Pune,India
+1999,6049187,Santa Clara,United States
+1999,6049188,Santa Clara,United States
+1999,6049189,Santa Clara,United States
+1999,6078514,Pulaski,United States
+1999,6081377,Lorena,Brazil
+1999,6088727,Travis,United States
+1999,6096634,Vigo,United States
+1999,6106016,Bucks,United States
+1999,6108229,Oakland,United States
+1999,6117556,Lucknow,India
+1999,6136997,Chatham-Kent,Canada
+1999,6137332,Rustenburg,South Africa
+1999,6145500,Monterrey,Mexico
+1999,6145640,Santa Clara,United States
+1999,6148333,Beijing,China
+1999,6156465,Lewes,United Kingdom
+1999,6158851,Lucknow,India
+1999,6158852,Lucknow,India
+1999,6159941,Ottawa,United States
+1999,6162436,Bergen,United States
+1999,6162874,Saratoga,United States
+1999,6163155,Wake,United States
+1999,6163800,Santa Clara,United States
+1999,6164334,Los Angeles,United States
+1999,6165423,Beijing,China
+1999,6168513,Delhi,India
+1999,6168514,Delhi,India
+1999,6170233,Yokohama,Japan
+1999,6171605,Lucknow,India
+1999,6172794,Lucknow,India
+1999,6186989,Gwinnett,United States
+1999,6195203,Yokohama,Japan
+1999,6202749,Delhi,India
+1999,6203052,Monroe,United States
+1999,6210493,Shanghai,China
+1999,6216931,Lucknow,India
+1999,6216932,Lucknow,India
+1999,6222884,Beijing,China
+1999,6230251,Peoria,United States
+1999,6230626,Centro,Brazil
+1999,6230627,Centro,Brazil
+1999,6230694,Hyderabad,India
+1999,6230695,Hyderabad,India
+1999,6230696,Hyderabad,India
+1999,6230697,Hyderabad,India
+1999,6230699,Hyderabad,India
+1999,6230701,Hyderabad,India
+1999,6230702,Hyderabad,India
+1999,6230703,Hyderabad,India
+1999,6230704,Hyderabad,India
+1999,6230705,Hyderabad,India
+1999,6230706,Hyderabad,India
+1999,6230707,Hyderabad,India
+1999,6230708,Hyderabad,India
+1999,6230709,Hyderabad,India
+1999,6230710,Hyderabad,India
+1999,6230711,Hyderabad,India
+1999,6230712,Hyderabad,India
+1999,6230713,Archuleta,United States
+1999,6232886,Santa Clara,United States
+1999,6232887,Santa Clara,United States
+1999,6240429,Beijing,China
+1999,6250972,Fayette,United States
+1999,6253132,City of Johannesburg,South Africa
+1999,6253133,City of Johannesburg,South Africa
+1999,6253134,City of Johannesburg,South Africa
+1999,6253135,City of Johannesburg,South Africa
+1999,6253136,City of Johannesburg,South Africa
+1999,6254316,Centro,Brazil
+1999,6258006,El Paso,United States
+1999,6258876,San Diego,United States
+1999,6261038,Santa Clara,United States
+1999,6263725,Albany,United States
+1999,6275199,Lucknow,India
+1999,6299068,San Diego,United States
+1999,6299974,Schenectady,United States
+1999,6302519,Santa Clara,United States
+1999,6302520,Santa Clara,United States
+1999,6307423,Whitman,United States
+1999,6316082,Vigo,United States
+1999,6319289,Beijing,China
+1999,6326266,Mercer,United States
+1999,6343544,Bangalore,India
+1999,6343545,Bangalore,India
+1999,6343546,Bangalore,India
+1999,6343547,Bangalore,India
+1999,6346097,Lake,United States
+1999,6348361,Mumbai,India
+1999,6348363,Mumbai,India
+1999,6348364,Mumbai,India
+1999,6352246,Xinmin,China
+1999,6352247,Xinmin,China
+1999,6352248,Xinmin,China
+1999,6352249,Xinmin,China
+1999,6352998,Delhi,India
+1999,6352999,Chesterfield,United States
+1999,6353000,Dallas,United States
+1999,6354960,Schenectady,United States
+1999,6361712,Pune,India
+1999,6361713,Pune,India
+1999,6361714,Pune,India
+1999,6361715,Pune,India
+1999,6361716,Pune,India
+1999,6382595,Beijing,China
+1999,6386051,Scenic Rim,Australia
+1999,6390686,Bernalillo,United States
+1999,6394281,Beijing,China
+1999,6401820,Oakland,United States
+1999,6402323,Harris,United States
+1999,6403802,Ekurhuleni,South Africa
+1999,6408481,Harris,United States
+1999,6408685,Tijuana,Mexico
+1999,6408686,Tijuana,Mexico
+1999,6408687,Orange,United States
+1999,6408688,Orange,United States
+1999,6408689,Los Angeles,United States
+1999,6410417,Makana,South Africa
+1999,6410418,Makana,South Africa
+1999,6410419,Makana,South Africa
+1999,6410420,Makana,South Africa
+1999,6415554,Faridabad,India
+1999,6432206,Dupage,United States
+1999,6432677,Kürten,Germany
+1999,6433113,Stellenbosch,South Africa
+1999,6433114,City of Cape Town,South Africa
+1999,6433115,City of Cape Town,South Africa
+1999,6438360,Ekurhuleni,South Africa
+1999,6438520,Lee,United States
+1999,6440753,Seminole,United States
+1999,6442973,Chandigarh,India
+1999,6442974,Chandigarh,India
+1999,6450759,Shanghai,China
+1999,6450760,Santa Barbara,United States
+1999,6450761,Middlesex,United States
+1999,6450762,Santa Barbara,United States
+1999,6450763,Santa Barbara,United States
+1999,6450764,Santa Barbara,United States
+1999,6450765,Alameda,United States
+1999,6452773,Westchester,United States
+1999,6456269,Ettlingen,Germany
+1999,6462141,Coweta,United States
+1999,6465728,Westchester,United States
+1999,6471045,Westchester,United States
+1999,6471136,Istanbul,Turkey
+1999,6490404,Sanilac,United States
+1999,6494189,Nkonkobe,South Africa
+1999,6494197,Moscow City,Russia
+1999,6501125,Aberdeen,United Kingdom
+1999,6501128,Conchez-de-Béarn,France
+1999,6503798,Franklin,United States
+1999,6503799,Franklin,United States
+1999,6509858,Bangalore,India
+1999,6511270,Beijing,China
+1999,6516186,New York,United States
+1999,6518091,Rödermark,Germany
+1999,6519684,Köln,Germany
+1999,6520605,Beijing,China
+1999,6520609,Beijing,China
+1999,6538136,Clark,United States
+1999,6539168,Faridabad,India
+1999,6539169,Faridabad,India
+1999,6539171,Faridabad,India
+1999,6544834,Nkonkobe,South Africa
+1999,6545281,Stockholm,Sweden
+1999,6552804,Montgomery,United States
+1999,6557686,Cadereyta Jiménez,Mexico
+1999,6557688,Cadereyta Jiménez,Mexico
+1999,6558633,Cobb,United States
+1999,6558942,Nkonkobe,South Africa
+1999,6558943,Plymouth,United States
+1999,6572023,Durham,United States
+1999,6574162,Johnson,United States
+1999,6575514,Beijing,China
+1999,6578326,Santa Clara,United States
+1999,6578330,Santa Clara,United States
+1999,6579151,Alameda,United States
+1999,6579364,Dalian,China
+1999,6579365,Yokohama,Japan
+1999,6579366,Yokohama,Japan
+1999,6579367,Tokyo,Japan
+1999,6579368,Yokohama,Japan
+1999,6579563,Saint-Jean-de-Matha,Canada
+1999,6581353,Pinellas,United States
+1999,6590466,Guadalupe,Mexico
+1999,6598655,Pontault-Combault,France
+1999,6601078,Pune,India
+1999,6606994,Tenali,India
+1999,6610652,Westchester,United States
+1999,6613692,Lee,United States
+1999,6634386,Beijing,China
+1999,6640867,Bangalore,India
+1999,6642563,Hyderabad,India
+1999,6642564,Hyderabad,India
+1999,6645308,Se,Brazil
+1999,6645309,Se,Brazil
+1999,6651639,San Pedro Garza García,Mexico
+1999,6651640,Monterrey,Mexico
+1999,6651641,San Pedro Garza García,Mexico
+1999,6651642,San Pedro Garza García,Mexico
+1999,6653082,Sullivan,United States
+1999,6661768,Se,Brazil
+1999,6663318,Shanghai,China
+1999,6663319,Guilford,United States
+1999,6663320,Alamance,United States
+1999,6668425,Los Angeles,United States
+1999,6671642,Faridabad,India
+1999,6675517,Lucknow,India
+1999,6675518,Lucknow,India
+1999,6684395,Pune,India
+1999,6684396,Santa Clara,United States
+1999,6684397,Santa Clara,United States
+1999,6689530,Delhi,India
+1999,6692611,Ekurhuleni,South Africa
+1999,6696217,Allegheny,United States
+1999,6696594,Dutchess,United States
+1999,6697053,Beijing,China
+1999,6697554,Travis,United States
+1999,6703122,Hyderabad,India
+1999,6703123,Westchester,United States
+1999,6711486,Wayne,United States
+1999,6714544,Hyderabad,India
+1999,6714545,Hyderabad,India
+1999,6714546,Hyderabad,India
+1999,6714547,Hyderabad,India
+1999,6714548,Turaiyur,India
+1999,6714549,Hyderabad,India
+1999,6714550,Hanmakonda,India
+1999,6714551,Hyderabad,India
+1999,6714552,Nellore,India
+1999,6714554,Nagar Karnul,India
+1999,6714555,Gulbarga,India
+1999,6714556,Hyderabad,India
+1999,6714557,Nalgonda,India
+1999,6714558,Middlesex,United States
+1999,6714559,Santa Clara,United States
+1999,6714560,Middlesex,United States
+1999,6717535,Nkonkobe,South Africa
+1999,6721163,Ghaziabad,India
+1999,6721164,Ghaziabad,India
+1999,6721165,Ghaziabad,India
+1999,6721168,Ghaziabad,India
+1999,6728835,Ghaziabad,India
+1999,6730728,Bangalore,India
+1999,6758261,Bangalore,India
+1999,6760652,Dallas,United States
+1999,6767163,Seoul,South Korea
+1999,6767164,Seoul,South Korea
+1999,6767799,Cuyahoga,United States
+1999,6767800,City of Johannesburg,South Africa
+1999,6767801,Ekurhuleni,South Africa
+1999,6783340,Hartford,United States
+1999,6789588,Pune,India
+1999,6789589,Bangalore,India
+1999,6790186,Sydney,Australia
+1999,6802124,Fort Bend,United States
+1999,6804607,Gurgaon,India
+1999,6809128,Santa Clara,United States
+1999,6809129,Santa Clara,United States
+1999,6810534,Middlesex,United States
+1999,6817694,Los Angeles,United States
+1999,6817901,Delhi,India
+1999,6822183,Faridabad,India
+1999,6822747,Bangalore,India
+1999,6831960,Jaux,France
+1999,6845724,Hangzhou,China
+1999,6846495,Tuolumne,United States
+1999,6848968,Santiago,Chile
+1999,6848969,Santiago,Chile
+1999,6855321,Medinipur,India
+1999,6859240,Montgomery,United States
+1999,6859241,Galveston,United States
+1999,6859243,Fort Bend,United States
+1999,6859244,Montgomery,United States
+1999,6859437,Montgomery,United States
+1999,6861941,Mumbai,India
+1999,6861944,Somerset,United States
+1999,6867556,Arlington,United States
+1999,6875122,Multnomah,United States
+1999,6878726,Varanasi,India
+1999,6887070,Ankara,Turkey
+1999,6890671,Delhi,India
+1999,6897325,Schenectady,United States
+1999,6907634,Lucknow,India
+1999,6912363,Yenişehir,Turkey
+1999,6912364,Cook,United States
+1999,6914820,Beijing,China
+1999,6915619,Temixco,Mexico
+1999,6915620,Westchester,United States
+1999,6923106,Shanghai,China
+1999,6926068,Harris,United States
+1999,6936949,Faridabad,India
+1999,6937056,Ghaziabad,India
+1999,6947049,Ekurhuleni,South Africa
+1999,6947050,Mogale City,South Africa
+1999,6951630,Sonoma,United States
+1999,6971579,San Mateo,United States
+1999,6975174,Bangalore,India
+1999,6975588,Chengdu,China
+1999,6975589,Shenzhen,China
+1999,6978193,Alameda,United States
+1999,6979404,Dormagen,Germany
+1999,6979406,Dormagen,Germany
+1999,6979407,Köln,Germany
+1999,6979408,Nicolás Romero,Mexico
+1999,6981110,Mercer,United States
+1999,6981704,Mumbai,India
+1999,6981705,Mumbai,India
+1999,6981706,Mumbai,India
+1999,6981707,Mumbai,India
+1999,6981708,Mumbai,India
+1999,6981709,Mumbai,India
+1999,6981710,Mumbai,India
+1999,6981711,Mumbai,India
+1999,6981712,New York,United States
+1999,6981713,Middlesex,United States
+1999,6984699,Frankfurt am Main,Germany
+1999,6991875,Ernakulam,India
+1999,6991876,Cochin,India
+1999,6991877,Mylapore Tiruvallikk,India
+1999,6991878,Ernakulam,India
+1999,6991923,San Juan del Río,Mexico
+1999,6991924,San Juan del Río,Mexico
+1999,6991925,San Juan del Río,Mexico
+1999,6991926,San Juan del Río,Mexico
+1999,6991927,San Juan del Río,Mexico
+1999,6991928,San Juan del Río,Mexico
+1999,6991929,San Juan del Río,Mexico
+1999,6999252,East Riding of Yorkshire,United Kingdom
+1999,7000704,Oakland,United States
+1999,7003393,Hamilton,United States
+1999,7003554,Tel Aviv,Israel
+1999,7003555,Tel Aviv,Israel
+1999,7003556,HaMerkaz,Israel
+1999,7003557,Ara,India
+1999,7003558,HaMerkaz,Israel
+1999,7003913,Araraquara,Brazil
+1999,7004286,Se,Brazil
+1999,7008406,Goioxim,Brazil
+1999,7009801,Mossel Bay,South Africa
+1999,7016071,New York,United States
+1999,7017411,Hingoli,India
+1999,7017412,Hingoli,India
+1999,7017413,Hingoli,India
+1999,7020546,Shanghai,China
+1999,7020547,San Diego,United States
+1999,7022707,Shanghai,China
+1999,7023258,Foshan,China
+1999,7024433,Suzhou,China
+1999,7031706,Cook,United States
+1999,7032370,José Azueta,Mexico
+1999,7033739,Kottayam,India
+1999,7033740,Santa Clara,United States
+1999,7035975,San Juan del Río,Mexico
+1999,7035976,Cadereyta Jiménez,Mexico
+1999,7035977,Cadereyta Jiménez,Mexico
+1999,7038143,Bangalore,India
+1999,7038144,Cochin,India
+1999,7038145,Ramsey,United States
+1999,7038146,Monroe,United States
+1999,7038147,Hennepin,United States
+1999,7042358,San Diego,United States
+1999,7045998,Ninghe,China
+1999,7048108,Tiruchchendur,India
+1999,7050793,Tepotzotlán,Mexico
+1999,7050794,Toluca,Mexico
+1999,7050795,Toluca,Mexico
+1999,7052850,Macomb,United States
+1999,7052851,Livingston,United States
+1999,7053459,Naucalpan de Juárez,Mexico
+1999,7053460,Distrito Federal,Mexico
+1999,7055460,City of Cape Town,South Africa
+1999,7056572,Shenzhen,China
+1999,7056573,Shanghai,China
+1999,7059370,Saskatoon,Canada
+1999,7059371,Nkonkobe,South Africa
+1999,7064087,City of Cape Town,South Africa
+1999,7066845,Beijing,China
+1999,7066846,Alameda,United States
+1999,7066928,Stellenbosch,South Africa
+1999,7072797,Suffolk,United States
+1999,7074461,Bangalore,India
+1999,7074644,Ninghe,China
+1999,7074645,Ninghe,China
+1999,7074646,Ninghe,China
+1999,7079003,Beijing,China
+1999,7090615,Delhi,India
+1999,7090616,Delhi,India
+1999,7090617,Delhi,India
+1999,7090618,Delhi,India
+1999,7102956,Shanghai,China
+1999,7102957,Morris,United States
+1999,7103057,San Andrés Cholula,Mexico
+1999,7104989,Beijing,China
+1999,7105579,New Haven,United States
+1999,7111104,Suwon,South Korea
+1999,7111105,Beijing,China
+1999,7111178,Remscheid,Germany
+1999,7111272,Beijing,China
+1999,7111273,Beijing,China
+1999,7113967,Rongshui Miao,China
+1999,7118411,Qingdao,China
+1999,7120273,Tepic,Mexico
+1999,7123044,Ghaziabad,India
+1999,7123045,Delhi,India
+1999,7123046,Ghaziabad,India
+1999,7123538,Uberlândia,Brazil
+1999,7128439,Chester,United States
+1999,7130556,Tlaltizapán,Mexico
+1999,7130557,Montgomery,United States
+1999,7130558,San Francisco,United States
+1999,7130756,Bangalore,India
+1999,7130757,Fort Bend,United States
+1999,7130758,Fort Bend,United States
+1999,7135169,Ethekwini,South Africa
+1999,7139904,Delhi,India
+1999,7139905,Albany,United States
+1999,7139906,Albany,United States
+1999,7141890,Delhi,India
+1999,7141891,Delhi,India
+1999,7141892,Ghaziabad,India
+1999,7149928,Shenyang Shì,China
+1999,7154803,San Luis Potosí,Mexico
+1999,7154804,San Luis Potosí,Mexico
+1999,7154805,Mecklenburg,United States
+1999,7156777,Yingde,China
+1999,7156778,Los Angeles,United States
+1999,7156779,Los Angeles,United States
+1999,7157930,Sertaozinho,Brazil
+1999,7158057,Cannanore,India
+1999,7165439,Beijing,China
+1999,7165440,Montréal,Canada
+1999,7165441,Pointe-Claire,Canada
+1999,7165442,Montréal,Canada
+1999,7167024,Lander,United States
+1999,7167025,City of Johannesburg,South Africa
+1999,7168090,Pickens,United States
+1999,7168091,Charleston,United States
+1999,7168092,Ethekwini,South Africa
+1999,7169217,Bangalore,India
+1999,7169218,Ahmadabad,India
+1999,7169219,Bangalore,India
+1999,7169220,Bangalore,India
+1999,7172042,Guilin,China
+1999,7177328,Monterrey,Mexico
+1999,7178742,Hyderabad,India
+1999,7178743,Hyderabad,India
+1999,7178744,Hyderabad,India
+1999,7178745,Hyderabad,India
+1999,7178746,Hyderabad,India
+1999,7178747,Hyderabad,India
+1999,7178749,Salt Lake,United States
+1999,7178809,São José dos Campos,Brazil
+1999,7178810,Ingham,United States
+1999,7178811,Saginaw,United States
+1999,7179397,Santa Cruz,United States
+1999,7181690,Ninghe,China
+1999,7181691,Ramsey,United States
+1999,7181692,Hubbard,United States
+1999,7181693,Placer,United States
+1999,7181694,Ramsey,United States
+1999,7181695,Ramsey,United States
+1999,7181696,Cass,United States
+1999,7181697,Ramsey,United States
+1999,7183664,Dalian,China
+1999,7183666,Bexar,United States
+1999,7188364,Nkonkobe,South Africa
+1999,7188365,Wayne,United States
+1999,7189747,Nkonkobe,South Africa
+1999,7189748,Macomb,United States
+1999,7189749,Oakland,United States
+1999,7191229,Vancouver,Canada
+1999,7191230,Coquitlam,Canada
+1999,7191231,Franklin,United States
+1999,7191232,São Carlos,Brazil
+1999,7192459,Ninghe,China
+1999,7192460,Ninghe,China
+1999,7192461,Ninghe,China
+1999,7194800,São Carlos,Brazil
+1999,7194801,São Carlos,Brazil
+1999,7196212,Nkonkobe,South Africa
+1999,7196213,Oakland,United States
+1999,7196214,Wayne,United States
+1999,7196215,Wayne,United States
+1999,7196216,Oakland,United States
+1999,7198331,Harbin,China
+1999,7203470,Bangalore,India
+1999,7204233,Porto Alegre,Brazil
+1999,7205228,Schenectady,United States
+1999,7209589,Suffolk,United States
+1999,7210627,Shanghai,China
+1999,7212288,Bombay,India
+1999,7214056,Karaikkudi,India
+1999,7214057,Karaikkudi,India
+1999,7216635,Matriz,Brazil
+1999,7216990,Lucknow,India
+1999,7216991,Lucknow,India
+1999,7216992,Lucknow,India
+1999,7216993,Lucknow,India
+1999,7217748,Huai'an,China
+1999,7217749,Los Angeles,United States
+1999,7218684,Lucknow,India
+1999,7218685,Lucknow,India
+1999,7218895,Ethekwini,South Africa
+1999,7219963,Lucknow,India
+1999,7219964,Lucknow,India
+1999,7219965,Lucknow,India
+1999,7220596,Lucknow,India
+1999,7220597,Lucknow,India
+1999,7220598,Lucknow,India
+1999,7220599,Lucknow,India
+1999,7221520,Huixquilucan,Mexico
+1999,7222176,Cuernavaca,Mexico
+1999,7222428,Bangalore,India
+1999,7222429,Bangalore,India
+1999,7224103,Lucknow,India
+1999,7224307,Lucknow,India
+1999,7224615,Bangalore,India
+1999,7225375,Alto de Pinheiros,Brazil
+1999,7226542,Bangalore,India
+1999,7226547,Santa Clara,United States
+1999,7226548,Bangalore,India
+1999,7226706,Bangalore,India
+1999,7227807,Porto Alegre,Brazil
+1999,7227837,Delhi,India
+1999,7227838,Delhi,India
+1999,7227839,Gurgaon,India
+1999,7229804,Delhi,India
+1999,7233151,Ethekwini,South Africa
+1999,7239969,Tongchuan,China
+1999,7239971,Harris,United States
+1999,7239972,Story,United States
+1999,7239973,Harris,United States
+1999,7239974,Harris,United States
+1999,7239975,Harris,United States
+1999,7239976,Harris,United States
+1999,7239977,Harris,United States
+1999,7240186,Jinhua,China
+1999,7240187,Zhenjiang,China
+1999,7240840,La Buisse,France
+1999,7240841,Tultitlán,Mexico
+1999,7240842,Distrito Federal,Mexico
+1999,7240843,Franklin,United States
+1999,7240844,Franklin,United States
+1999,7240845,Bergen,United States
+1999,7241279,Beijing,China
+1999,7244751,Frederick,United States
+1999,7260357,Hangzhou,China
+1999,7260358,Santa Clara,United States
+1999,7260359,Santa Clara,United States
+1999,7260360,Santa Clara,United States
+1999,7261995,Rosales,Mexico
+1999,7262655,Delhi,India
+1999,7267442,Delhi,India
+1999,7267443,Middlesex,United States
+1999,7267444,Monmouth,United States
+1999,7267501,Mumbai,India
+1999,7269963,Middlesex,United States
+1999,7270466,Harris,United States
+1999,7271399,Schenectady,United States
+1999,7272778,Neyyattinkara,India
+1999,7272779,Trichur,India
+1999,7272780,Trivandrum,India
+1999,7272782,Faridabad,India
+1999,7275156,Nkonkobe,South Africa
+1999,7275157,Nkonkobe,South Africa
+1999,7275439,Monterrey,Mexico
+1999,7277116,Fort Bend,United States
+1999,7277228,Delhi,India
+1999,7277229,Delhi,India
+1999,7277230,Westchester,United States
+1999,7278064,Cuernavaca,Mexico
+1999,7279005,Bangalore,India
+1999,7279006,Bangalore,India
+1999,7279007,Bangalore,India
+1999,7281406,Hangzhou,China
+1999,7283157,Ahmadabad,India
+1999,7283158,Ahmadabad,India
+1999,7283159,Santa Clara,United States
+1999,7283228,Santa Clara,United States
+1999,7283229,Alameda,United States
+1999,7290788,Montgomery,United States
+1999,7290847,Guilin,China
+1999,7292182,Nkonkobe,South Africa
+1999,7297275,Macomb,United States
+1999,7297507,Gurgaon,India
+1999,7297508,Gurgaon,India
+1999,7297509,Delhi,India
+1999,7297510,Thanesar,India
+1999,7299666,Lucknow,India
+1999,7299667,Lucknow,India
+1999,7299668,Lucknow,India
+1999,7299669,Lucknow,India
+1999,7299670,Lucknow,India
+1999,7299671,Lucknow,India
+1999,7300612,Livingston,United States
+1999,7300613,Oakland,United States
+1999,7300614,Oakland,United States
+1999,7304614,Pune,India
+1999,7304615,Prentiss,United States
+1999,7304616,Johnson,United States
+1999,7305351,Nkonkobe,South Africa
+1999,7305352,Monroe,United States
+1999,7305378,Bucks,United States
+1999,7319591,Pune,India
+1999,7319592,Pune,India
+1999,7319593,Pune,India
+1999,7319594,Pune,India
+1999,7319595,Santa Clara,United States
+1999,7319596,Alameda,United States
+1999,7320756,Lucknow,India
+1999,7320757,Lucknow,India
+1999,7320758,Lucknow,India
+1999,7320759,Lucknow,India
+1999,7320760,Lucknow,India
+1999,7320761,Lucknow,India
+1999,7320762,Lucknow,India
+1999,7320763,Lucknow,India
+1999,7320764,Lucknow,India
+1999,7320765,Lucknow,India
+1999,7320924,Mundargi,India
+1999,7320925,Suffolk,United States
+1999,7323254,Ninghe,China
+1999,7323255,Ninghe,China
+1999,7323262,Ninghe,China
+1999,7323273,Ninghe,China
+1999,7323283,Ninghe,China
+1999,7323289,Ninghe,China
+1999,7323331,Nanning,China
+1999,7326780,Se,Brazil
+1999,7326781,Middlesex,United States
+1999,7326782,Somerset,United States
+1999,7329088,Wuxi,China
+1999,7329089,Wuxi,China
+1999,7329374,Delhi,India
+1999,7330872,Faridabad,India
+1999,7330873,Faridabad,India
+1999,7330874,Faridabad,India
+1999,7330875,Faridabad,India
+1999,7330876,Faridabad,India
+1999,7332230,Harrogate,United Kingdom
+1999,7332231,Leeds,United Kingdom
+1999,7332232,Tongchuan,China
+1999,7333397,Liverpool,United Kingdom
+1999,7337524,Amherstburg,Canada
+1999,7337525,Nkonkobe,South Africa
+1999,7348054,Pune,India
+1999,7349045,Rosales,Mexico
+1999,7349046,El Paso,United States
+1999,7358423,Waukesha,United States
+1999,7358763,Hangzhou,China
+1999,7364149,Collin,United States
+1999,7369204,Pune,India
+1999,7369205,San Diego,United States
+1999,7369590,Nkonkobe,South Africa
+1999,7369591,Tecumseh,Canada
+1999,7369592,McDonough,United States
+1999,7369593,Genesee,United States
+1999,7369594,Monmouth,United States
+1999,7369595,Macomb,United States
+1999,7373732,Shijiazhuang,China
+1999,7378038,Mumbai,India
+1999,7382549,San Diego,United States
+1999,7382708,Shanghai,China
+1999,7385731,Mumbai,India
+1999,7385732,Worcester,United States
+1999,7386203,City of Johannesburg,South Africa
+1999,7389777,Oakland,United States
+1999,7406527,Delhi,India
+1999,7406528,Santa Barbara,United States
+1999,7410806,Lucknow,India
+1999,7410807,Lucknow,India
+1999,7410808,Lucknow,India
+1999,7410809,Lucknow,India
+1999,7410810,Lucknow,India
+1999,7410811,Lucknow,India
+1999,7410812,Lucknow,India
+1999,7410813,Lucknow,India
+1999,7410814,Lucknow,India
+1999,7410815,Lucknow,India
+1999,7410816,Lucknow,India
+1999,7414345,Brazos,United States
+1999,7414346,Cook,United States
+1999,7418605,Monclova,Mexico
+1999,7421516,Changzhou,China
+1999,7422589,Juárez,Mexico
+1999,7422590,El Paso,United States
+1999,7422591,Dona Ana,United States
+1999,7422592,Franklin,United States
+1999,7422593,El Paso,United States
+1999,7424755,Guadalajara,Mexico
+1999,7424756,Guadalajara,Mexico
+1999,7424757,Guadalajara,Mexico
+1999,7425767,Ekurhuleni,South Africa
+1999,7425768,Ekurhuleni,South Africa
+1999,7428633,Ekurhuleni,South Africa
+1999,7431551,Tijuana,Mexico
+1999,7435995,Kingston,Canada
+1999,7442035,Kitchener,Canada
+1999,7444059,Bergen,United States
+1999,7444060,Ekurhuleni,South Africa
+1999,7444389,Beijing,China
+1999,7444390,Lee,United States
+1999,7449209,Alipur,India
+1999,7449210,Hamilton,United States
+1999,7450228,Brazos,United States
+1999,7451070,Fuzhou,China
+1999,7451071,Los Angeles,United States
+1999,7452813,Nadadores,Mexico
+1999,7453632,Distrito Federal,Mexico
+1999,7456071,Delhi,India
+1999,7458621,Akhisar,Turkey
+1999,7460771,Qingjiang,China
+1999,7462344,Mumbai,India
+1999,7462567,Beijing,China
+1999,7462568,Beijing,China
+1999,7466909,Toronto,Canada
+1999,7466910,Toronto,Canada
+1999,7466912,Saarbrücken,Germany
+1999,7466913,Konz,Germany
+1999,7466914,Brazilia,Brazil
+1999,7466915,Landscheid,Germany
+1999,7468052,Nantong,China
+1999,7468053,Whitman,United States
+1999,7469967,Brazilia,Brazil
+1999,7469968,Brazilia,Brazil
+1999,7469969,Montes Claros,Brazil
+1999,7469970,Montes Claros,Brazil
+1999,7469971,Montes Claros,Brazil
+1999,7471011,Multnomah,United States
+1999,7471012,Multnomah,United States
+1999,7471399,Beijing,China
+1999,7471400,Beijing,China
+1999,7471401,Beijing,China
+1999,7471402,Beijing,China
+1999,7471403,Beijing,China
+1999,7472386,Cadereyta Jiménez,Mexico
+1999,7472387,Cadereyta Jiménez,Mexico
+1999,7473611,San Andrés Cholula,Mexico
+1999,7473612,San Andrés Cholula,Mexico
+1999,7473613,McHenry,United States
+1999,7484845,Shenyang Shì,China
+1999,7490376,Conecuh,United States
+1999,7490377,Nkonkobe,South Africa
+1999,7490378,Regensburg,Germany
+1999,7491527,Delhi,India
+1999,7498646,Se,Brazil
+1999,7498647,Se,Brazil
+1999,7498648,Se,Brazil
+1999,7499207,Belém,Brazil
+1999,7502375,Shanghai,China
+1999,7502376,Shanghai,China
+1999,7502377,Shanghai,China
+1999,7502378,San Diego,United States
+1999,7508895,Kunming,China
+1999,7508897,Wayne,United States
+1999,7510269,Nkonkobe,South Africa
+1999,7511802,Bangalore,India
+1999,7511803,Dallas,United States
+1999,7511804,Rockwall,United States
+1999,7512315,Zapopan,Mexico
+1999,7516510,Ankang,China
+1999,7518190,Chengdu,China
+1999,7518191,Selby,United Kingdom
+1999,7518309,Ethekwini,South Africa
+1999,7522591,Mogale City,South Africa
+1999,7524301,Delhi,India
+1999,7525264,Centro,Brazil
+1999,7525265,Centro,Brazil
+1999,7526174,Travis,United States
+1999,7527573,Guadalajara,Mexico
+1999,7527574,Guadalajara,Mexico
+1999,7532509,Beijing,China
+1999,7532510,Beijing,China
+1999,7532511,Beijing,China
+1999,7532512,Lee,United States
+1999,7532513,Lee,United States
+1999,7533599,Zengcheng,China
+1999,7539374,Guadalajara,Mexico
+1999,7539765,Guadalajara,Mexico
+1999,7539766,Guadalajara,Mexico
+1999,7539767,Guadalajara,Mexico
+1999,7540244,Wake,United States
+1999,7540245,Wake,United States
+1999,7541026,Riverside,United States
+1999,7541340,Campinas,Brazil
+1999,7542163,Varzea do Caldas,Brazil
+1999,7545198,Muscatine,United States
+1999,7545199,Johnson,United States
+1999,7547063,Shanghai,China
+1999,7550368,Jinhua,China
+1999,7550783,Saltillo,Mexico
+1999,7550784,Wake,United States
+1999,7550785,Wake,United States
+1999,7563035,Guadalajara,Mexico
+1999,7564425,Se,Brazil
+1999,7569360,Saúde,Brazil
+1999,7571992,Stockholm,Sweden
+1999,7571993,Hingoli,India
+1999,7574442,Delhi,India
+1999,7574443,Mercer,United States
+1999,7575677,Beijing,China
+1999,7576237,Beijing,China
+1999,7576238,Beijing,China
+1999,7576239,Beijing,China
+1999,7576240,Beijing,China
+1999,7578830,Alipur,India
+1999,7581178,Kingston,Canada
+1999,7581179,Se,Brazil
+1999,7581180,Valencia,Spain
+1999,7585420,Delhi,India
+1999,7585421,Delhi,India
+1999,7585422,Bangalore,India
+1999,7585545,Knysna,South Africa
+1999,7589150,Chatham-Kent,Canada
+1999,7589621,Beijing,China
+1999,7589622,Beijing,China
+1999,7589672,City of Cape Town,South Africa
+1999,7592764,Montgomery,United States
+1999,7594983,San Luis Potosí,Mexico
+1999,7594984,Rockland,United States
+1999,7594985,Miami,United States
+1999,7595823,Centro,Brazil
+1999,7595827,Centro,Brazil
+1999,7600181,Ankara,Turkey
+1999,7607145,Atizapán de Zaragoza,Mexico
+1999,7607146,Ventura,United States
+1999,7608720,Ahmadabad,India
+1999,7608721,Lake,United States
+1999,7608722,Lake,United States
+1999,7608723,Cook,United States
+1999,7608724,Cook,United States
+1999,7610331,Cadereyta Jiménez,Mexico
+1999,7610345,San Pedro Garza García,Mexico
+1999,7611151,Bangalore,India
+1999,7611152,Bangalore,India
+1999,7612505,Broward,United States
+1999,7612506,Broward,United States
+1999,7612507,City of Johannesburg,South Africa
+1999,7614132,Nkonkobe,South Africa
+1999,7614133,Oakland,United States
+1999,7614134,Oakland,United States
+1999,7614135,Oakland,United States
+1999,7614136,Lafayette,United States
+1999,7614137,Los Angeles,United States
+1999,7614138,Wayne,United States
+1999,7614139,Oakland,United States
+1999,7617438,Thane,India
+1999,7620671,Nkonkobe,South Africa
+1999,7631561,Delhi,India
+1999,7631562,King,United States
+1999,7635172,Mumbai,India
+1999,7636065,Mumbai,India
+1999,7637232,Guadalajara,Mexico
+1999,7637233,Guadalajara,Mexico
+1999,7637234,Guadalajara,Mexico
+1999,7641613,Alamance,United States
+1999,7641616,Alamance,United States
+1999,7642117,Delhi,India
+1999,7646319,Uarini,Brazil
+1999,7646320,Monroe,United States
+1999,7647294,Ensenada,Mexico
+1999,7647295,Los Angeles,United States
+1999,7648052,Lee,United States
+1999,7649670,Bangalore,India
+1999,7649671,Bangalore,India
+1999,7656811,Bangalore,India
+1999,7656812,Bangalore,India
+1999,7656814,Bangalore,India
+1999,7656815,Multnomah,United States
+1999,7656816,Washington,United States
+1999,7656817,Washington,United States
+1999,7656818,Washington,United States
+1999,7656819,Multnomah,United States
+1999,7658682,Mundargi,India
+1999,7659007,Coatzacoalcos,Mexico
+1999,7660499,Heidelberg,Germany
+1999,7660500,Campinas,Brazil
+1999,7660501,Dallas,United States
+1999,7661867,Campinas,Brazil
+1999,7661868,Campinas,Brazil
+1999,7664088,Ambad,India
+1999,7668722,Se,Brazil
+1999,7669264,San Luis Potosí,Mexico
+1999,7669265,San Luis Potosí,Mexico
+1999,7669266,San Luis Potosí,Mexico
+1999,7672844,Distrito Federal,Mexico
+1999,7674137,Mumbai,India
+1999,7674138,Somerset,United States
+1999,7677052,Nelson Mandela Bay,South Africa
+1999,7678605,Atizapán de Zaragoza,Mexico
+1999,7679767,Jandaia do Sul,Brazil
+1999,7680799,Hyderabad,India
+1999,7680946,Hyderabad,India
+1999,7680947,Gulbarga,India
+1999,7682582,Holzgerlingen,Germany
+1999,7682583,Zapopan,Mexico
+1999,7682584,Guadalajara,Mexico
+1999,7687514,Ninghe,China
+1999,7688821,Centro-Sul,Brazil
+1999,7688822,Centro-Sul,Brazil
+1999,7689282,Guadalajara,Mexico
+1999,7690120,Shanghai,China
+1999,7703469,Nadiad,India
+1999,7703470,Queens,United States
+1999,7703673,Santa Catarina,Mexico
+1999,7706673,Beijing,China
+1999,7706674,Will,United States
+1999,7707150,Bangalore,India
+1999,7707584,Nkonkobe,South Africa
+1999,7708409,Mumbai,India
+1999,7711669,Shanghai,China
+1999,7712387,Düsseldorf,Germany
+1999,7715327,Chatham-Kent,Canada
+1999,7715328,Nkonkobe,South Africa
+1999,7715329,Nkonkobe,South Africa
+1999,7721111,Guadalajara,Mexico
+1999,7727678,San Andrés Cholula,Mexico
+1999,7730368,Ningbo,China
+1999,7732925,Salamanca,Mexico
+1999,7732926,Saint Joseph,United States
+1999,7732927,Saint Joseph,United States
+1999,7735198,Guangnan,China
+1999,7735199,Guangnan,China
+1999,7735200,Guangnan,China
+1999,7739261,Guadalajara,Mexico
+1999,7739262,Guadalajara,Mexico
+1999,7739263,Guadalajara,Mexico
+1999,7743174,Santo André,Brazil
+1999,7746485,Saltillo,Mexico
+1999,7746486,Saltillo,Mexico
+1999,7746487,Saltillo,Mexico
+1999,7746545,Biel-Benken,Switzerland
+1999,7746546,Of,Turkey
+1999,7748698,Nkonkobe,South Africa
+1999,7748699,Oakland,United States
+1999,7749190,Bangalore,India
+1999,7749191,Westchester,United States
+1999,7751643,Bangalore,India
+1999,7752191,Istanbul,Turkey
+1999,7752192,Santa Clara,United States
+1999,7752193,Santa Clara,United States
+1999,7752960,Beijing,China
+1999,7752961,Beijing,China
+1999,7752965,Beijing,China
+1999,7752966,Beijing,China
+1999,7753123,Centro,Brazil
+1999,7753124,Centro,Brazil
+1999,7753125,Centro,Brazil
+1999,7753326,Shangrao Shì,China
+1999,7755755,Vancouver,Canada
+1999,7755756,Fort Tondiarpet,India
+1999,7758589,Se,Brazil
+1999,7758590,Se,Brazil
+1999,7758591,Se,Brazil
+1999,7759362,Uttlesford,United Kingdom
+1999,7759363,North West Leicestershire,United Kingdom
+1999,7761114,Sorocaba,Brazil
+1999,7761115,Rock Island,United States
+1999,7764499,Changsha,China
+1999,7764768,Pune,India
+1999,7764769,Pune,India
+1999,7765710,Nang,China
+1999,7767587,Ninghe,China
+1999,7767588,Rostock,Germany
+1999,7767589,Hiroshima,Japan
+1999,7767590,Tokyo,Japan
+1999,7769345,City of Cape Town,South Africa
+1999,7770301,Ninghe,China
+1999,7770302,Morris,United States
+1999,7770664,Se,Brazil
+1999,7770665,Se,Brazil
+1999,7770666,Se,Brazil
+1999,7770667,Buchanan,United States
+1999,7771397,Makana,South Africa
+1999,7774202,Delhi,India
+1999,7775330,Lucknow,India
+1999,7775331,Ottappalam,India
+1999,7775332,Collin,United States
+1999,7775372,Zhuhai,China
+1999,7775373,Cook,United States
+1999,7778701,Tijuana,Mexico
+1999,7779369,Rosales,Mexico
+1999,7779370,Rosales,Mexico
+1999,7779371,Rosales,Mexico
+1999,7789272,Delhi,India
+1999,7789273,Delhi,India
+1999,7790566,Monterrey,Mexico
+1999,7792160,Bangalore,India
+1999,7792161,Bangalore,India
+1999,7792162,Williamson,United States
+1999,7796254,Nkonkobe,South Africa
+1999,7796255,Oakland,United States
+1999,7796265,Nkonkobe,South Africa
+1999,7798565,Broward,United States
+1999,7799861,Suzhou,China
+1999,7799862,San Diego,United States
+1999,7801149,Pune,India
+1999,7801150,Pune,India
+1999,7801427,Beijing,China
+1999,7801661,Distrito Federal,Mexico
+1999,7801662,Distrito Federal,Mexico
+1999,7807860,Taguatinga,Brazil
+1999,7807861,King,United States
+1999,7809565,Westchester,United States
+1999,7811954,Guangnan,China
+1999,7814353,Maribyrnong,Australia
+1999,7814354,Nkonkobe,South Africa
+1999,7814355,Hillsborough,United States
+1999,7816454,Bangalore,India
+1999,7816455,Bangalore,India
+1999,7816456,Bangalore,India
+1999,7818692,Westchester,United States
+1999,7820928,Zengcheng,China
+1999,7821151,Hangzhou,China
+1999,7822842,Delhi,India
+1999,7822843,Delhi,India
+1999,7823181,Ereğli,Turkey
+1999,7831644,Hangzhou,China
+1999,7831645,Montgomery,United States
+1999,7831646,Santa Clara,United States
+1999,7832460,City of Johannesburg,South Africa
+1999,7835991,Saúde,Brazil
+1999,7838819,Harris,United States
+1999,7838820,Harris,United States
+1999,7839252,Pune,India
+1999,7839253,Pune,India
+1999,7839254,Schenectady,United States
+1999,7839255,Schenectady,United States
+1999,7839731,Santa Clara,United States
+1999,7839732,Bangalore,India
+1999,7840182,Istanbul,Turkey
+1999,7842264,City of Tshwane,South Africa
+1999,7842265,City of Tshwane,South Africa
+1999,7844425,Changsha,China
+1999,7844934,Antwerpen,Belgium
+1999,7844935,Pune,India
+1999,7844936,Pune,India
+1999,7846762,Mogale City,South Africa
+1999,7855774,Beijing,China
+1999,7861015,Chengdu,China
+1999,7861497,Dechang,China
+1999,7861498,Suffolk,United States
+1999,7861499,Montgomery,United States
+1999,7861500,Montgomery,United States
+1999,7861501,Montgomery,United States
+1999,7861502,Chelan,United States
+1999,7861607,Denton,United States
+1999,7863998,Fort Tondiarpet,India
+1999,7863999,Fort Tondiarpet,India
+1999,7866539,City of Cape Town,South Africa
+1999,7869671,Shenyang Shì,China
+1999,7869682,Nanjing,China
+1999,7875177,Delhi,India
+1999,7875178,Delhi,India
+1999,7876967,Istanbul,Turkey
+1999,7877618,Alipur,India
+1999,7877619,Chester,United States
+1999,7877620,Tompkins,United States
+1999,7879426,Zapopan,Mexico
+1999,7879429,Guadalajara,Mexico
+1999,7882524,New York,United States
+1999,7882525,City of Cape Town,South Africa
+1999,7884010,Beijing,China
+1999,7884011,Franklin,United States
+1999,7884012,Knox,United States
+1999,7884013,Knox,United States
+1999,7885720,Guangzhou,China
+1999,7885721,Guangzhou,China
+1999,7885723,Guangzhou,China
+1999,7885724,Guangzhou,China
+1999,7888710,Xinghua,China
+1999,7888711,Xinghua,China
+1999,7889239,Ba,China
+1999,7890947,Nkonkobe,South Africa
+1999,7890948,Oakland,United States
+1999,7890949,Oakland,United States
+1999,7890950,Macomb,United States
+1999,7890951,Livingston,United States
+1999,7891413,Alipur,India
+1999,7891414,Dallas,United States
+1999,7891769,Vila Leopoldina,Brazil
+1999,7892072,Xinghua,China
+1999,7892073,Xinghua,China
+1999,7897670,Mumbai,India
+1999,7897671,Alameda,United States
+1999,7901642,Norfolk,United States
+1999,7901643,City of Tshwane,South Africa
+1999,7902256,Leeuwarden,Netherlands
+1999,7902257,Reynosa,Mexico
+1999,7902258,Ozaukee,United States
+1999,7902259,Milwaukee,United States
+1999,7902260,Milwaukee,United States
+1999,7902261,Hidalgo,United States
+1999,7903916,City of Cape Town,South Africa
+1999,7911648,Gentofte,Denmark
+1999,7911649,København,Denmark
+1999,7911650,Kanpur,India
+1999,7912355,Miami-Dade,United States
+1999,7912356,Gwinnett,United States
+1999,7912357,Nelson Mandela Bay,South Africa
+1999,7913190,Pune,India
+1999,7913987,Cuernavaca,Mexico
+1999,7913988,Cuernavaca,Mexico
+1999,7914722,Durg,India
+1999,7914723,Ranchi,India
+1999,7914724,Ranchi,India
+1999,7914725,Durg,India
+1999,7914726,Ranchi,India
+1999,7914727,Ranchi,India
+1999,7914728,Durg,India
+1999,7914729,Durg,India
+1999,7916888,Nanjing,China
+1999,7917129,Tijuana,Mexico
+1999,7917460,Nanjing,China
+1999,7917461,Nanjing,China
+1999,7917782,Shanghai,China
+1999,7917783,'s-Hertogenbosch,Netherlands
+1999,7917986,Eggenstein-Leopoldshafen,Germany
+1999,7917987,Rpa 3,Brazil
+1999,7917988,Alameda,United States
+1999,7918910,Guadalajara,Mexico
+1999,7919562,Nanjing,China
+1999,7919563,Nanjing,China
+1999,7919564,Toyama,Japan
+1999,7919565,Nanao,Japan
+1999,7921561,Bangalore,India
+1999,7921562,Bangalore,India
+1999,7926101,Saltillo,Mexico
+1999,7929100,Bucks,United States
+1999,7929101,Gwinnett,United States
+1999,7929102,Oktibbeha,United States
+1999,7929874,Hyderabad,India
+1999,7929875,Hyderabad,India
+1999,7929876,Hyderabad,India
+1999,7931433,Centro,Brazil
+1999,7931434,Centro,Brazil
+1999,7932517,Bangalore,India
+1999,7932518,Delhi,India
+1999,7932519,Bangalore,India
+1999,7932520,Bangalore,India
+1999,7932522,Fort Tondiarpet,India
+1999,7932523,Bangalore,India
+1999,7933769,Shenyang Shì,China
+1999,7933770,Shenyang Shì,China
+1999,7933771,Shenyang Shì,China
+1999,7933772,Beijing,China
+1999,7933773,Shenyang Shì,China
+1999,7933774,Shenyang Shì,China
+1999,7933876,City of Johannesburg,South Africa
+1999,7933962,Distrito Federal,Mexico
+1999,7936474,Bangalore,India
+1999,7936475,Bangalore,India
+1999,7936670,Bangalore,India
+1999,7936671,Bangalore,India
+1999,7936672,Collin,United States
+1999,7936714,Bangalore,India
+1999,7937611,Beijing,China
+1999,7937612,Beijing,China
+1999,7938160,Alameda,United States
+1999,7938161,Westchester,United States
+1999,7938162,Dukes,United States
+1999,7938163,Orange,United States
+1999,7938164,Palm Beach,United States
+1999,7938351,Trivandrum,India
+1999,7938354,Alameda,United States
+1999,7940798,Shanghai,China
+1999,7940883,Monterrey,Mexico
+1999,7940884,Guadalupe,Mexico
+1999,7940885,Union,United States
+1999,7940886,Floyd,United States
+1999,7941656,Delhi,India
+1999,7947578,Beijing,China
+1999,7947579,Luoyang,China
+1999,7947580,Xiamen,China
+1999,7947581,Beijing,China
+1999,7947582,Beijing,China
+1999,7947583,Beijing,China
+1999,7947584,Beijing,China
+1999,7947585,Harbin,China
+1999,7947586,Putian,China
+1999,7947587,Beijing,China
+1999,7947588,Dangyang,China
+1999,7949310,Delhi,India
+1999,7950514,Taiyuan,China
+1999,7950515,Taiyuan,China
+1999,7950516,Taiyuan,China
+1999,7950521,Fenyang,China
+1999,7950522,Fenyang,China
+1999,7950523,Fenyang,China
+1999,7950524,Fenyang,China
+1999,7950525,Fenyang,China
+1999,7950526,Fenyang,China
+1999,7956598,Bombay,India
+1999,7956605,Bombay,India
+1999,7957325,Ankara,Turkey
+1999,7960833,Delhi,India
+1999,7960834,Ghaziabad,India
+1999,7960835,Ghaziabad,India
+1999,7960836,Delhi,India
+1999,7966506,Centro,Brazil
+1999,7966507,Varzea do Caldas,Brazil
+1999,7966508,Varzea do Caldas,Brazil
+1999,7966509,Centro,Brazil
+1999,7966510,Centro,Brazil
+1999,7966511,Centro,Brazil
+1999,7966512,Centro,Brazil
+1999,7966513,Centro,Brazil
+1999,7979882,Marrickville,Australia
+1999,7979883,Ku-ring-gai,Australia
+1999,7979884,Holroyd,Australia
+1999,7979885,Blacktown,Australia
+1999,7979886,Bangalore,India
+1999,7979887,Santa Clara,United States
+1999,7980042,Delhi,India
+1999,7980043,Gurgaon,India
+1999,7980044,Gurgaon,India
+1999,7982041,Shanghai,China
+1999,7982042,Wake,United States
+1999,7982043,Somerset,United States
+1999,7983606,Porto Alegre,Brazil
+1999,7983607,Centro,Brazil
+1999,7983608,Centro,Brazil
+1999,7986948,Zengcheng,China
+1999,7987204,El Paso,United States
+1999,7989043,Westchester,United States
+1999,7989737,Saltillo,Mexico
+1999,7989976,Narsapur,India
+1999,7992580,Santa Clara,United States
+1999,7992581,Santa Clara,United States
+1999,7992582,Hyderabad,India
+1999,7992583,Santa Clara,United States
+1999,7992584,Santa Clara,United States
+1999,7993360,Barueri,Brazil
+1999,7993507,Dallas,United States
+1999,7993962,Mudanjiang,China
+1999,7994698,Nicolás Romero,Mexico
+1999,7994699,Tultitlán,Mexico
+1999,7994700,Tultitlán,Mexico
+1999,7998942,Şehitkamil,Turkey
+1999,8001702,Fayette,United States
+1999,8001703,Fayette,United States
+1999,8003592,Zengcheng,China
+1999,8003593,Dallas,United States
+1999,8003594,Dallas,United States
+1999,8003595,Montgomery,United States
+1999,8008241,Gurgaon,India
+1999,8008242,Gurgaon,India
+1999,8008243,Delhi,India
+1999,8008244,Thanesar,India
+1999,8011394,Lucknow,India
+1999,8011395,Lucknow,India
+1999,8011396,Lucknow,India
+1999,8011397,Lucknow,India
+1999,8013687,Gurgaon,India
+1999,8013688,Delhi,India
+1999,8013689,Gurgaon,India
+1999,8015131,Ethekwini,South Africa
+1999,8023614,Fuzhou,China
+1999,8027135,Tel Aviv,Israel
+1999,8027136,Delhi,India
+1999,8027137,Yokohama,Japan
+1999,8032893,San Pedro Garza García,Mexico
+1999,8036811,City of Johannesburg,South Africa
+1999,8037086,Santiago,Chile
+1999,8042291,Shanghai,China
+1999,8042296,Beijing,China
+1999,8042297,Fujisawa,Japan
+1999,8042298,DeKalb,United States
+1999,8044613,Hyderabad,India
+1999,8044614,Vinukonda,India
+1999,8044615,Vinukonda,India
+1999,8044616,Vinukonda,India
+1999,8044617,Middlesex,United States
+1999,8045925,Seoul,South Korea
+1999,8045926,Seoul,South Korea
+1999,8050448,Niterói,Brazil
+1999,8050449,Campinas,Brazil
+1999,8053469,Nanjing,China
+1999,8053470,Dallas,United States
+1999,8053471,San Diego,United States
+1999,8053472,Lucknow,India
+1999,8053473,Lucknow,India
+1999,8053474,Lucknow,India
+1999,8053602,Guangzhou,China
+1999,8054384,Shenzhen,China
+1999,8054385,Shenzhen,China
+1999,8054386,Shenzhen,China
+1999,8054387,Shenzhen,China
+1999,8054388,Shenzhen,China
+1999,8054389,Shenzhen,China
+1999,8055542,Warren,United States
+1999,8055931,Se,Brazil
+1999,8055932,Se,Brazil
+1999,8056555,Baba Bakala,India
+1999,8059797,Dupage,United States
+1999,8059798,Se,Brazil
+1999,8059799,Fairfield,United States
+1999,8060703,Beijing,China
+1999,8060932,Bangalore,India
+1999,8062883,Delhi,India
+1999,8062884,Delhi,India
+1999,8062885,Delhi,India
+1999,8062886,Delhi,India
+1999,8062887,Delhi,India
+1999,8066606,Hingoli,India
+1999,8085891,Hyderabad,India
+1999,8089349,Hyderabad,India
+1999,8089612,Santiago,Chile
+1999,8094567,Rosales,Mexico
+1999,8094568,El Paso,United States
+1999,8095657,Jinhua,China
+1999,8097113,Pune,India
+1999,8097114,Harris,United States
+1999,8098068,Ankang,China
+1999,8101356,Gurgaon,India
+1999,8104561,Beijing,China
+1999,8108100,Tecumseh,Canada
+1999,8108101,Nkonkobe,South Africa
+1999,8110879,Distrito Federal,Mexico
+1999,8110880,Distrito Federal,Mexico
+1999,8112638,Cumberland,United States
+1999,8113166,Tultitlán,Mexico
+1999,8113167,Cumberland,United States
+1999,8115504,Los Angeles,United States
+1999,8115505,Washtenaw,United States
+1999,8115506,Fort Tondiarpet,India
+1999,8119009,San Pedro Garza García,Mexico
+1999,8119010,Middlesex,United States
+1999,8119712,Mumbai,India
+1999,8123028,Se,Brazil
+1999,8125060,Matriz,Brazil
+1999,8126090,Delhi,India
+1999,8126091,Delhi,India
+1999,8128396,City of Tshwane,South Africa
+1999,8129425,Düsseldorf,Germany
+1999,8129426,Distrito Federal,Mexico
+1999,8131066,Lianyuan,China
+1999,8134158,Taiyuan,China
+1999,8134773,Zaragoza,Mexico
+1999,8136779,Mumbai,India
+1999,8136783,Mumbai,India
+1999,8138803,Nkonkobe,South Africa
+1999,8138804,Los Angeles,United States
+1999,8138805,Oakland,United States
+1999,8139960,Ya'an,China
+1999,8140903,Santa Clara,United States
+1999,8144568,Pune,India
+1999,8148532,Vinukonda,India
+1999,8148535,Santa Clara,United States
+1999,8149074,Seram,India
+1999,8149075,Bangalore,India
+1999,8151765,Atizapán de Zaragoza,Mexico
+1999,8154092,Delhi,India
+1999,8154500,Shanghai,China
+1999,8156910,Shanghai,China
+1999,8170775,Santiago,Chile
+1999,8171014,Santiago,Chile
+1999,8172484,Ada,United States
+1999,8172852,Chandigarh,India
+1999,8173844,Guadalajara,Mexico
+1999,8193820,Beijing,China
+1999,8195318,Juárez,Mexico
+1999,8199653,Cadereyta Jiménez,Mexico
+1999,8199654,Cadereyta Jiménez,Mexico
+1999,8199655,Cadereyta Jiménez,Mexico
+1999,8199656,Cadereyta Jiménez,Mexico
+1999,8201523,Centro,Brazil
+1999,8201524,Centro,Brazil
+1999,8201893,Shanghai,China
+1999,8201894,Köln,Germany
+1999,8201895,Senden,Germany
+1999,8201896,Senden,Germany
+1999,8201897,Senden,Germany
+1999,8203492,Beijing,China
+1999,8203493,Beijing,China
+1999,8205260,Aguascalientes,Mexico
+1999,8205261,Aguascalientes,Mexico
+1999,8205262,Aguascalientes,Mexico
+1999,8205263,Aguascalientes,Mexico
+1999,8207644,Cadereyta Jiménez,Mexico
+1999,8209943,Elmadağ,Turkey
+1999,8209944,Saint Francois,United States
+1999,8209945,Clayton,United States
+1999,8210396,Nkonkobe,South Africa
+1999,8210397,Macomb,United States
+1999,8210398,Orangeville,Canada
+1999,8210399,Oakland,United States
+1999,8210400,Oakland,United States
+1999,8210401,Wayne,United States
+1999,8210402,Oakland,United States
+1999,8210403,Cook,United States
+1999,8210404,Mumbai,India
+1999,8213655,Hyderabad,India
+1999,8217622,Delhi,India
+1999,8218112,Nanjing,China
+1999,8218116,Westchester,United States
+1999,8220998,Centro,Brazil
+1999,8221113,Kolkata,India
+1999,8221114,Kolkata,India
+1999,8221115,Kolkata,India
+1999,8222440,Beijing,China
+1999,8222441,Beijing,China
+1999,8222442,King,United States
+1999,8225726,Mercer,United States
+1999,8226393,Vitoria,Brazil
+1999,8226394,Vitoria,Brazil
+1999,8229782,Bangalore,India
+1999,8234688,Ninghe,China
+1999,8234689,Ninghe,China
+1999,8235813,Dehra Dun,India
+1999,8240072,Centro,Mexico
+1999,8244710,Cadereyta Jiménez,Mexico
+1999,8244711,Cadereyta Jiménez,Mexico
+1999,8244712,Nadadores,Mexico
+1999,8253675,Mumbai,India
+1999,8253676,Thane,India
+1999,8256318,Bangalore,India
+1999,8256319,Bangalore,India
+1999,8275107,Saltillo,Mexico
+1999,8275108,Saltillo,Mexico
+1999,8276081,Bangalore,India
+1999,8276082,Santa Clara,United States
+1999,8276083,Santa Clara,United States
+1999,8277667,San Diego,United States
+1999,8277799,Beijing,China
+1999,8280930,Ninghe,China
+1999,8280931,Dutchess,United States
+1999,8280932,Dutchess,United States
+1999,8280972,Ninghe,China
+1999,8288334,Beijing,China
+1999,8290294,Ankang,China
+1999,8290963,Gurgaon,India
+1999,8290964,Delhi,India
+1999,8291327,Istanbul,Turkey
+1999,8291328,Istanbul,Turkey
+1999,8291329,Montgomery,United States
+1999,8291330,Santa Clara,United States
+1999,8291490,Delhi,India
+1999,8299434,Fort Tondiarpet,India
+1999,8300221,Beijing,China
+1999,8307519,Mumbai,India
+1999,8307520,Montgomery,United States
+1999,8308093,San Diego,United States
+1999,8308094,San Diego,United States
+1999,8308095,Los Angeles,United States
+1999,8308096,San Diego,United States
+1999,8308953,Nkonkobe,South Africa
+1999,8308954,Wayne,United States
+1999,8311239,Hangzhou,China
+1999,8311240,Hangzhou,China
+1999,8311241,Hangzhou,China
+1999,8311242,Hangzhou,China
+1999,8311243,Hangzhou,China
+1999,8311244,Hangzhou,China
+1999,8311245,Hangzhou,China
+1999,8313619,Ankang,China
+1999,8313620,Ankang,China
+1999,8315124,Pampulha,Brazil
+1999,8315608,Bangalore,India
+1999,8317597,Bangalore,India
+1999,8317860,Hangzhou,China
+1999,8317861,Hangzhou,China
+1999,8317862,Hangzhou,China
+1999,8317863,Hangzhou,China
+1999,8317864,Hangzhou,China
+1999,8317865,Hangzhou,China
+1999,8321219,Bangalore,India
+1999,8321220,Washtenaw,United States
+1999,8322673,Rosales,Mexico
+1999,8322674,Montgomery,United States
+1999,8323191,Washtenaw,United States
+1999,8323199,Vinukonda,India
+1999,8323200,Maricopa,United States
+1999,8325864,Matriz,Brazil
+1999,8330865,Cadereyta Jiménez,Mexico
+1999,8330866,Cadereyta Jiménez,Mexico
+1999,8330867,Cadereyta Jiménez,Mexico
+1999,8332676,Jaipur,India
+1999,8334657,Nkonkobe,South Africa
+1999,8334658,Marshall,United States
+1999,8334659,Oakland,United States
+1999,8334660,Madison,United States
+1999,8348599,Bühl,Germany
+1999,8348600,San Andrés Cholula,Mexico
+1999,8369959,Guangzhou,China
+1999,8369960,Guangzhou,China
+1999,8430026,Aracaju,Brazil
+1999,8430027,Aracaju,Brazil
+1999,8438804,Nkonkobe,South Africa
+1999,8438805,Aurora,Canada
+1999,8438806,Ward,United States
+1999,8443501,Shanghai,China
+1999,8443502,Shanghai,China
+1999,8443503,Shanghai,China
+1999,8443504,Shanghai,China
+1999,8443505,Shanghai,China
+1999,8443506,Shanghai,China
+1999,8443507,Shanghai,China
+1999,8512648,Vadodara,India
+1999,8522046,Vadodara,India
+1999,8557943,Beijing,China
+1999,8557944,Beijing,China
+1999,8557945,Beijing,China
+1999,8557946,Beijing,China
+1999,8557947,Beijing,China
+1999,8557948,Beijing,China
+1999,8559723,Shanghai,China
+1999,8559724,Eckental,Germany
+1999,8569327,Beijing,China
+1999,8669301,Gwalior,India
+1999,8669302,Gwalior,India
+1999,8669303,Gwalior,India
+1999,8669304,Gwalior,India
+1999,8669305,Gwalior,India
+1999,8677100,Delhi,India
+1999,8703963,Wuhan,China
+1999,8703964,Wuhan,China
+1999,8713699,Caledon,Canada
+1999,8735050,Centro,Brazil
+1999,8777949,Hartford,United States
+1999,8777950,Vinukonda,India
+1999,8777951,Vinukonda,India
+1999,8777952,Hartford,United States
+1999,8777953,Vinukonda,India
+1999,8779792,Matriz,Brazil
+1999,8802462,Esteio,Brazil
+1999,8802475,Canoas,Brazil
+1999,8802490,Novo Hamburgo,Brazil
+1999,8816223,Beijing,China
+1999,8816224,Beijing,China
+1999,8816225,Beijing,China
+1999,8829933,Shenzhen,China
+1999,8836194,Bangalore,India
+1999,8870813,Shenzhen,China
+1999,8870814,Shenzhen,China
+1999,8913109,Jaboatão dos Guararapes,Brazil
+1999,8913110,Centro,Brazil
+1999,8913111,Niterói,Brazil
+1999,8913112,Centro,Brazil
+1999,8913113,Centro,Brazil
+1999,8927934,Se,Brazil
+1999,8927935,Se,Brazil
+1999,9014112,Delhi,India
+1999,9020473,Shenyang,China
+1999,9020474,Shenyang,China
+1999,9020475,Shenyang,China
+1999,9020476,Shenyang,China
+1999,9020477,Shenyang,China
+1999,9020478,Shenyang,China
+1999,9030738,Jinan,China
+1999,9030739,Jinan,China
+1999,9030740,Jinan,China
+1999,9030741,Jinan,China
+1999,9030742,Jinan,China
+1999,9030743,Jinan,China
+1999,9030744,Jinan,China
+1999,9030745,Jinan,China
+1999,9030746,Jinan,China
+1999,9030747,Jinan,China
+1999,9053044,Shanghai,China
+1999,9085693,Beijing,China
+1999,9085694,Beijing,China
+1999,9085695,Beijing,China
+1999,9085696,Beijing,China
+1999,9098780,Centro,Brazil
+1999,9118874,Jaboticabal,Brazil
+1999,9156903,Niterói,Brazil
+1999,9170116,Beijing,China
+1999,9170117,Beijing,China
+1999,9170118,Beijing,China
+1999,9170119,Beijing,China
+1999,9256658,Shanghai,China
+1999,9256659,Shanghai,China
+1999,9303522,Shenzhen,China
+1999,9303578,Shenzhen,China
+1999,9305069,Beijing,China
+1999,9308954,Shenzhen,China
+1999,9328598,Campinas,Brazil
+1999,9329797,Tianjin,China
+1999,9329798,Tianjin,China
+1999,9329799,Tianjin,China
+1999,9330001,Se,Brazil
+1999,9343635,Centro,Brazil
+1999,9369203,Centro,Brazil
+1999,9369204,Centro,Brazil
+1999,9369205,Harris,United States
+1999,9384623,Santa Clara,United States
+1999,9397513,Ghaziabad,India
+1999,9397514,Ghaziabad,India
+1999,9397515,Ghaziabad,India
+1999,9398454,Bangalore,India
+1999,9415848,Centro,Brazil
+1999,9415849,Niterói,Brazil
+1999,9415850,Centro,Brazil
+1999,9442627,Centro,Brazil
+1999,9479374,Govan Mbeki,South Africa
+1999,9479375,Govan Mbeki,South Africa
+1999,9479376,City of Johannesburg,South Africa
+1999,9490247,Westchester,United States
+1999,9495624,Celles,Belgium
+1999,9519462,Changde,China
+1999,9519463,Changde,China
+1999,9552109,São Mateus do Sul,Brazil
+1999,9552110,Centro,Brazil
+1999,9552111,Niterói,Brazil
+1999,9552112,Porto Alegre,Brazil
+1999,9560301,Vadodara,India
+1999,9589362,Nkonkobe,South Africa
+1999,9648400,Beijing,China
+1999,9651949,Se,Brazil
+1999,9673111,Ribeirao Preto,Brazil
+1999,9715168,Ekurhuleni,South Africa
+1999,9726481,Beijing,China
+1999,9726482,Beijing,China
+1999,9726483,Beijing,China
+1999,9726484,Beijing,China
+1999,9726485,Beijing,China
+1999,9726486,Beijing,China
+1999,9726487,Beijing,China
+1999,9726488,Beijing,China
+1999,9726489,Beijing,China
+1999,9728067,Beijing,China
+1999,9728068,Beijing,China
+1999,9728069,Beijing,China
+1999,9773447,Porto Alegre,Brazil
+1999,9773943,Porto Alegre,Brazil
+1999,9773944,Novo Hamburgo,Brazil
+1999,9804999,Wake,United States
+1999,9911461,Dadri,India
+1999,9911462,Delhi,India
+1999,9911463,Delhi,India
+1999,9911464,Delhi,India
+1999,9955583,Tai'an,China
+1999,9955584,Tai'an,China
+1999,9955585,Tai'an,China
+1999,9955586,Tai'an,China
+1999,9955587,Tai'an,China
+1999,9955588,Tai'an,China
+1999,10269298,Guadalupe,Mexico
+1999,10269299,Monterrey,Mexico
+1999,10379928,Istanbul,Turkey
+1999,10477609,Consolação,Brazil
+1999,10563399,City of Johannesburg,South Africa
+1999,10669262,City of Tshwane,South Africa
+1999,10669263,City of Tshwane,South Africa
+1999,11214077,Bangalore,India
+1999,11315898,Shanghai,China
+1999,11315899,Ohey,Belgium
+1999,11315900,Waterloo,Belgium
+1999,11315901,Genappe,Belgium
+1999,11315902,Wezembeek-Oppem,Belgium
+1999,12470107,Langenfeld (Rhld.),Germany
+1999,12470108,Sulzbach (Taunus),Germany
+1999,12470511,Basel,Switzerland
+1999,12477028,Langweid a. Lech,Germany
+1999,12478822,Medchal,India
+1999,12487537,Beijing,China
+1999,12490492,Ingham,United States
+1999,12492741,Neu-Isenburg,Germany
+1999,12518092,Vinhedo,Brazil
+1999,12519057,Braunschweig,Germany
+1999,12519123,Langenfeld (Rhld.),Germany
+1999,12519166,Langenfeld (Rhld.),Germany
+1999,12519508,Monheim am Rhein,Germany
+1999,12519510,Langenfeld (Rhld.),Germany
+1999,12522781,Stuttgart,Germany
+1999,12523129,Shanghai,China
+1999,12525474,Bombay,India
+1999,12526421,Metsimaholo,South Africa
+1999,12529410,Joinville,Brazil
+1999,12539303,Gurgaon,India
+1999,12542356,Chengdu,China
+1999,12542463,Gurgaon,India
+1999,12551124,Neustadt an der Weinstraße,Germany
+1999,12556504,Deyang,China
+1999,12558439,Dülmen,Germany
+1999,12562462,Bombay,India
+1999,12566981,Joinville,Brazil
+1999,12570322,Shanghai,China
+1999,12573487,Santa Clara,United States
+1999,12574953,Joinville,Brazil
+1999,12577889,Beijing,China
+1999,12609654,Gurgaon,India
+1999,12615780,Leichlingen (Rhld.),Germany
+1999,12618152,Beijing,China
+1999,12619716,Bela Vista,Brazil
+1999,12633059,Seongnam,South Korea
+1999,12636596,Seongnam,South Korea
+1999,12652504,Bath and North East Somerset,United Kingdom
+1999,12687694,Pindorama,Brazil
+1999,12687885,São Bernardo do Campo,Brazil
+1999,12694691,Campo Grande,Brazil
+1999,12696898,Pune,India
+1999,12698626,Huitzilac,Mexico
+1999,12970273,City of Cape Town,South Africa
+1999,12972173,Vaterstetten,Germany
+1999,12972676,Suzhou,China
+1999,12974785,Jardim Belval,Brazil
+1999,12977739,Köngen,Germany
+1999,12979015,Shenyang,China
+1999,12979016,Shenyang,China
+1999,12979018,Shenyang,China
+1999,12985430,Beijing,China
+1999,12985431,Beijing,China
+1999,12985432,Tokyo,Japan
+1999,12985433,Beijing,China
+1999,12985822,Mumbai,India
+1999,12986973,Monheim am Rhein,Germany
+1999,12988120,Bangalore,India
+1999,12988121,Bangalore,India
+1999,12988457,Elkenroth,Germany
+1999,12988458,Wilnsdorf,Germany
+1999,12989838,Lake,United States
+1999,12990929,Karlsruhe,Germany
+1999,12990930,Schwetzingen,Germany
+1999,12990949,Langenfeld (Rhld.),Germany
+1999,12992437,Hamilton,United States
+1999,12992747,Stuttgart,Germany
+1999,12992748,Arnsberg,Germany
+1999,12994264,Berlin,Germany
+1999,12996837,Freising,Germany
+1999,12997104,Selters (Westerwald),Germany
+1999,12997105,Monheim am Rhein,Germany
+1999,12997684,Istanbul,Turkey
+1999,12997685,Istanbul,Turkey
+1999,12997998,Florianopolis,Brazil
+1999,12998035,Beijing,China
+1999,13000436,Florianopolis,Brazil
+1999,13000597,Saúde,Brazil
+1999,13001261,Beijing,China
+1999,13001263,Beijing,China
+1999,13001672,Mercer,United States
+1999,13001941,Lorena,Brazil
+1999,13001946,Saúde,Brazil
+1999,13001947,Itaim Bibi,Brazil
+1999,13001948,Saúde,Brazil
+1999,13001949,Saúde,Brazil
+1999,13001950,Araraquara,Brazil
+1999,13001951,Moema,Brazil
+1999,13002042,Leverkusen,Germany
+1999,13002824,Shanghai,China
+1999,13002825,Shanghai,China
+1999,13002826,Shanghai,China
+1999,13002827,Shanghai,China
+1999,13002828,Shanghai,China
+1999,13002829,Shanghai,China
+1999,13003694,Bergisch Gladbach,Germany
+1999,13005373,Tatuape,Brazil
+1999,13005374,Se,Brazil
+1999,13005375,Campinas,Brazil
+1999,13005379,Freguesia do Ó,Brazil
+1999,13005380,Tucuruvi,Brazil
+1999,13005530,Erkrath,Germany
+1999,13006092,Langenfeld (Rhld.),Germany
+1999,13009279,Shanghai,China
+1999,13009280,Shanghai,China
+1999,13009281,Shanghai,China
+1999,13009282,Shanghai,China
+1999,13009283,Shanghai,China
+1999,13009724,Mumbai,India
+1999,13012030,Burscheid,Germany
+1999,13012035,Ober-Olm,Germany
+1999,13013434,Joinville,Brazil
+1999,13013436,Parelheiros,Brazil
+1999,13013437,Santo André,Brazil
+1999,13014222,Joinville,Brazil
+1999,13014223,Joinville,Brazil
+1999,13015775,Aracruz,Brazil
+1999,13016183,Hamilton,United States
+1999,13016185,Brussel,Belgium
+1999,13016187,Hamilton,United States
+1999,13016682,Mbombela,South Africa
+1999,13017080,Mambalam Gundy,India
+1999,13018569,Butler,United States
+1999,13018926,Shanghai,China
+1999,13018927,Nanjing,China
+1999,13018928,Nanjing,China
+1999,13020916,Porto Alegre,Brazil
+1999,13020917,Porto Alegre,Brazil
+1999,13023998,Bobenheim am Berg,Germany
+1999,13034791,Dholka,India
+1999,13048450,Joinville,Brazil
+1999,13048451,Joinville,Brazil
+1999,13048452,Joinville,Brazil
+1999,13049229,Römerberg,Germany
+1999,13053186,Langenfeld (Rhld.),Germany
+1999,13056117,Hohen Neuendorf,Germany
+1999,13063912,Destelbergen,Belgium
+1999,13064702,Shenzhen,China
+1999,13080669,Shanghai,China
+1999,13089218,Geilenkirchen,Germany
+1999,13095775,Shenzhen,China
+1999,13097725,Centro,Brazil
+1999,13097726,Botafogo,Brazil
+1999,13100030,Gurgaon,India
+1999,13104222,Beijing,China
+1999,13126338,Dholka,India
+1999,13130726,Beijing,China
+1999,13139066,Beijing,China
+1999,13141408,Yangzhou,China
+1999,13145389,Beijing,China
+1999,13163658,Beijing,China
+1999,13163698,Joinville,Brazil
+1999,13357753,Gujiao,China
+1999,13447535,City of Tshwane,South Africa
+1999,13455274,Beijing,China
+1999,13457391,Hamilton,United States
+1999,13518328,City of Tshwane,South Africa
+1999,13519333,Metsimaholo,South Africa
+1999,13519335,Metsimaholo,South Africa
+1999,13523375,Zhengzhou,China
+1999,13523376,Zhengzhou,China
+1999,13526005,Emfuleni,South Africa
+1999,13526465,Rio Comprido,Brazil
+1999,13532716,Mumbai,India
+1999,13546359,Hamburg,Germany
+1999,13550823,Monheim am Rhein,Germany
+1999,13551364,Taubaté,Brazil
+1999,13560127,Delhi,India
+1999,13565101,City of Cape Town,South Africa
+1999,13566021,City of Tshwane,South Africa
+1999,13566023,Oberding,Germany
+1999,13566808,Metsimaholo,South Africa
+1999,13566992,Joinville,Brazil
+1999,13569240,Metsimaholo,South Africa
+1999,13569241,Metsimaholo,South Africa
+1999,13569242,Metsimaholo,South Africa
+1999,13569243,Metsimaholo,South Africa
+1999,13569244,Mossel Bay,South Africa
+1999,13569245,City of Johannesburg,South Africa
+1999,13570259,Hyderabad,India
+1999,13572233,Changchun,China
+1999,13572234,Changchun,China
+1999,13572235,Changchun,China
+1999,13572236,Changchun,China
+1999,13572237,Changchun,China
+1999,13572244,Beijing,China
+1999,13572246,Wuhan,China
+1999,13572249,Changchun,China
+1999,13573279,Changchun,China
+1999,13573280,Fuqing,China
+1999,13573281,Beijing,China
+1999,13573282,Changchun,China
+1999,13573283,Changchun,China
+1999,13573284,Changsha,China
+1999,13573349,Karben,Germany
+1999,13573744,City of Johannesburg,South Africa
+1999,13575260,Bangalore,India
+1999,13575266,Bangalore,India
+1999,13576597,Alipur,India
+1999,13576960,Dadri,India
+1999,13576963,Maldah,India
+1999,13577331,Monterrey,Mexico
+1999,13578477,Shanghai,China
+1999,13578508,Istanbul,Turkey
+1999,13578509,Istanbul,Turkey
+1999,13579958,Beijing,China
+1999,13579959,Beijing,China
+1999,13579960,Beijing,China
+1999,13579961,Beijing,China
+1999,13579962,Beijing,China
+1999,13579964,Beijing,China
+1999,13579965,San Diego,United States
+1999,13579969,Beijing,China
+1999,13580025,Delhi,India
+1999,13580051,Beijing,China
+1999,13580053,Guangzhou,China
+1999,15340447,Kütahya,Turkey
+1999,15344208,Hyderabad,India
+1999,15344209,Hyderabad,India
+1999,15345708,Dholka,India
+1999,15345709,Faridabad,India
+1999,15345711,Kalka,India
+1999,15347286,Lucknow,India
+1999,15389390,Jundiaí,Brazil
+1999,15389392,Petrópolis,Brazil
+1999,15389400,Alfenas,Brazil
+1999,15389423,Joinville,Brazil
+1999,15389429,Penha,Brazil
+1999,15389433,Perdizes,Brazil
+1999,15389440,Consolação,Brazil
+1999,15389442,Barra da Tijuca,Brazil
+1999,15389447,Joinville,Brazil
+1999,15389453,São José dos Campos,Brazil
+1999,15389457,Saúde,Brazil
+1999,15389458,Saúde,Brazil
+1999,15389480,Portao,Brazil
+1999,15389486,Se,Brazil
+1999,15389487,Santo André,Brazil
+1999,15389512,São José dos Campos,Brazil
+1999,15389513,Guararema,Brazil
+1999,15389514,São José dos Campos,Brazil
+1999,15389530,Regiao Urbana do Centro,Brazil
+1999,15389545,Riacho Grande,Brazil
+1999,15389559,Jundiaí,Brazil
+1999,15389565,Bragança Paulista,Brazil
+1999,15389570,Moji-Mirim,Brazil
+1999,15389575,Joinville,Brazil
+1999,15389595,Niterói,Brazil
+1999,15389610,Canoas,Brazil
+1999,15389611,Porto Alegre,Brazil
+1999,15389613,Porto Alegre,Brazil
+1999,15389617,Jundiaí,Brazil
+1999,15389618,Campinas,Brazil
+1999,15389621,Consolação,Brazil
+1999,15389628,Centro,Brazil
+1999,15389648,Barra Funda,Brazil
+1999,15389649,Rio Verde,Brazil
+1999,15389650,Vargem,Brazil
+1999,15389651,Joinville,Brazil
+1999,15389670,Cruzeiro,Brazil
+1999,15389676,Alvorada,Brazil
+1999,15389691,Joinville,Brazil
+1999,15389695,Botafogo,Brazil
+1999,15389696,Copacabana,Brazil
+1999,15389708,São Paulo,Brazil
+1999,15389721,Santa Felicidade,Brazil
+1999,15389746,Centro-Sul,Brazil
+1999,15389748,Joinville,Brazil
+1999,15389756,Portao,Brazil
+1999,15389757,Santa Felicidade,Brazil
+1999,15389772,Joinville,Brazil
+1999,15389815,São José dos Campos,Brazil
+1999,15389832,Esteio,Brazil
+1999,15389839,Porto Alegre,Brazil
+1999,15389840,Canoas,Brazil
+1999,15389841,Porto Alegre,Brazil
+1999,15389843,Pinheiros,Brazil
+1999,15389850,Porto Alegre,Brazil
+1999,15389851,Porto Alegre,Brazil
+1999,15389852,Porto,Brazil
+1999,15389866,Santa Cecília,Brazil
+1999,15389867,Vila Mariana,Brazil
+1999,15389868,Vila Mariana,Brazil
+1999,15389874,Vitoria,Brazil
+1999,15405605,Joinville,Brazil
+1999,15405607,Joinville,Brazil
+1999,15706036,Petrópolis,Brazil
+1999,15729765,Novo Hamburgo,Brazil
+1999,15741754,Joinville,Brazil
+1999,15741756,Joinville,Brazil
+1999,15741796,Porto Alegre,Brazil
+1999,15741810,Joinville,Brazil
+1999,15741811,Joinville,Brazil
+1999,15741865,Vila Maria,Brazil
+1999,15741869,Botafogo,Brazil
+1999,15741877,Botafogo,Brazil
+1999,15741878,Botafogo,Brazil
+1999,15741894,Uberlândia,Brazil
+1999,15741914,Centro,Brazil
+1999,15741915,Centro,Brazil
+1999,15741916,Centro,Brazil
+1999,15741925,Lauro de Freitas,Brazil
+1999,15741926,Centro-Sul,Brazil
+1999,15741929,Centro-Sul,Brazil
+1999,15741940,Perdizes,Brazil
+1999,15741942,São Leopoldo,Brazil
+1999,15741950,Porto Alegre,Brazil
+1999,15815407,Iperó,Brazil
+1999,16203389,Gurgaon,India
+1999,16276806,Odenthal,Germany
+1999,16410736,City of Johannesburg,South Africa
+1999,16445778,City of Johannesburg,South Africa
+1999,16456230,Leichlingen (Rhld.),Germany
+1999,16476377,Faridabad,India
+1999,16507444,City of Johannesburg,South Africa
+1999,16513339,Suzhou,China
+1999,16575316,Köln,Germany
+1999,16575318,Nicolás Romero,Mexico
+1999,16595220,Delhi,India
+1999,16595222,Faridabad,India
+1999,16595224,Faridabad,India
+1999,16595225,Faridabad,India
+1999,16595226,Lalpur,India
+1999,16596626,Tultitlán,Mexico
+1999,16600161,Ekurhuleni,South Africa
+1999,16618811,Beijing,China
+1999,16618814,Beijing,China
+1999,16630498,Tianjin,China
+1999,16639736,Beijing,China
+1999,16646359,Bangalore,India
+1999,16646584,Speyer,Germany
+1999,16650097,Bangalore,India
+1999,16657091,Naucalpan de Juárez,Mexico
+1999,16657189,Beijing,China
+1999,16663564,Pune,India
+1999,16667876,Alameda,United States
+1999,16667880,Beijing,China
+1999,16668591,Beijing,China
+1999,16678639,Macuspana,Mexico
+1999,16679063,Shenzhen,China
+1999,16679064,Shenzhen,China
+1999,16679065,Shenzhen,China
+1999,16679066,Shenzhen,China
+1999,16679067,Shenzhen,China
+1999,16687309,Yantai,China
+1999,16687310,Yantai,China
+1999,16687311,Yantai,China
+1999,16687312,Yantai,China
+1999,16687313,Yantai,China
+1999,16690784,Montgomery,United States
+1999,16690785,Xiamen,China
+1999,16690786,Xiamen,China
+1999,16690787,San Diego,United States
+1999,16690788,Xiamen,China
+1999,16690789,Xiamen,China
+1999,16690790,Xiamen,China
+1999,16690791,Xiamen,China
+1999,16692073,Beijing,China
+1999,16696321,City of Johannesburg,South Africa
+1999,16699908,Heze,China
+1999,16703093,Foshan,China
+1999,16703278,Kunshan,China
+1999,16708713,Xi'an,China
+1999,16710010,Beijing,China
+1999,16712418,Distrito Federal,Mexico
+1999,16712419,Cuernavaca,Mexico
+1999,16713075,Beijing,China
+1999,16714202,City of Johannesburg,South Africa
+1999,16714203,City of Johannesburg,South Africa
+1999,16721821,Odintsovskiy rayon,Russia
+1999,16721822,Huitzilac,Mexico
+1999,16721823,Moscow City,Russia
+1999,16721824,Cuernavaca,Mexico
+1999,16724856,Beijing,China
+1999,16755941,Dalian,China
+1999,16756385,Shanghai,China
+1999,16756386,Shanghai,China
+1999,16756387,Shanghai,China
+1999,16778506,Beijing,China
+1999,16788631,Shenzhen,China
+1999,16814942,Beijing,China
+1999,16823066,Langenfeld (Rhld.),Germany
+1999,16839378,Gurgaon,India
+1999,16917257,Beijing,China
+1999,16928814,Köln,Germany
+1999,16931419,Zhuhai,China
+1999,16963559,Beijing,China
+1999,17362443,Beijing,China
+1999,17938936,Wuhan,China
+1999,17938937,Wuhan,China
+1999,17938939,Harbin,China
+1999,17938941,Shanghai,China
+1999,17938950,Chengdu,China
+1999,17938951,Chengdu,China
+1999,17938952,Shenzhen,China
+1999,17938953,Dongguan,China
+1999,17938959,Jingzhou,China
+1999,17938960,Jingzhou,China
+1999,17938961,Jingzhou,China
+1999,17938971,Taiyuan,China
+1999,17938975,Shenyang,China
+1999,17938978,Beijing,China
+1999,17938979,Beijing,China
+1999,17938980,Beijing,China
+1999,17938981,Beijing,China
+1999,17938982,Beijing,China
+1999,17938983,Beijing,China
+1999,17938984,Beijing,China
+1999,17938985,Beijing,China
+1999,17938989,Beijing,China
+1999,17938990,Beijing,China
+1999,17938991,Beijing,China
+1999,17938993,Jilin,China
+1999,17938997,Shanghai,China
+1999,17938998,Shanghai,China
+1999,17939001,Cangzhou,China
+1999,17939002,Cangzhou,China
+1999,17939003,Cangzhou,China
+1999,17939004,Cangzhou,China
+1999,17939010,Hangzhou,China
+1999,17939015,Nanjing,China
+1999,17939016,Nanjing,China
+1999,17939017,Nanjing,China
+1999,17939018,Nanjing,China
+1999,17939019,Nanjing,China
+1999,17939020,Nanjing,China
+1999,17939021,Nanjing,China
+1999,17939024,Hangzhou,China
+1999,17939025,Hangzhou,China
+1999,17939028,Nanjing,China
+1999,17939032,Xiangtan,China
+1999,17939033,Xiangtan,China
+1999,17939038,Guangzhou,China
+1999,17939062,Hangzhou,China
+1999,17939064,Shenzhen,China
+1999,17939066,Chengdu,China
+1999,17939068,Chengdu,China
+1999,17939069,Chengdu,China
+1999,17939071,Hefei,China
+1999,17939072,Beijing,China
+1999,17939073,Beijing,China
+1999,17939074,Qingdao,China
+1999,17939085,Shenzhen,China
+1999,17939088,Jiaozuo,China
+1999,17939090,Nanjing,China
+1999,17939091,Yinchuan,China
+1999,17939098,Foshan,China
+1999,17939100,Kunming,China
+1999,17939101,Chengdu,China
+1999,17939103,Zhongshan,China
+1999,17939106,Foshan,China
+1999,17939107,Chengdu,China
+1999,17939111,Chongqing,China
+1999,17939116,Yangzhou,China
+1999,17939118,Yangzhou,China
+1999,17939148,Chengdu,China
+1999,17939152,Beijing,China
+1999,17939160,Shenzhen,China
+1999,17939161,Shenzhen,China
+1999,17939163,Shanghai,China
+1999,17939164,Shanghai,China
+1999,17939165,Shanghai,China
+1999,17939166,Shanghai,China
+1999,17939167,Shanghai,China
+1999,17939169,Beijing,China
+1999,17939192,Beijing,China
+1999,17939193,Beijing,China
+1999,17939194,Beijing,China
+1999,17939195,Beijing,China
+1999,17939196,Beijing,China
+1999,17939197,Beijing,China
+1999,17939198,Beijing,China
+1999,17939204,Beijing,China
+1999,17939206,Beijing,China
+1999,17939207,Beijing,China
+1999,17939208,Beijing,China
+1999,17939217,Fushun,China
+1999,17939219,Beijing,China
+1999,17939222,Beijing,China
+1999,17939223,Beijing,China
+1999,17939224,Beijing,China
+1999,17939225,Beijing,China
+1999,17939226,Beijing,China
+1999,17939227,Beijing,China
+1999,17939228,Beijing,China
+1999,17939229,Beijing,China
+1999,17939230,Shenzhen,China
+1999,17939232,Yancheng,China
+1999,17939235,Wuhan,China
+1999,17939240,Beijing,China
+1999,17939241,Bazhong,China
+1999,17939243,Yangzhou,China
+1999,17939245,Shenzhen,China
+1999,17939246,Beijing,China
+1999,17939248,Guangzhou,China
+1999,17939249,Beijing,China
+1999,17939267,Shenzhen,China
+1999,17939268,Shenzhen,China
+1999,17939270,Zhuhai,China
+1999,17939273,Beijing,China
+1999,17939274,Beijing,China
+1999,17939275,Wuxi,China
+1999,17939287,Nanchang,China
+1999,17939298,Kunming,China
+1999,17939299,Kunming,China
+1999,17939300,Kunming,China
+1999,17939302,Beijing,China
+1999,17939303,Beijing,China
+1999,17939306,Beijing,China
+1999,17939315,Shanghai,China
+1999,17939335,Huizhou,China
+1999,17939339,Beijing,China
+1999,17939340,Beijing,China
+1999,17939363,Shanghai,China
+1999,17939401,Lianyungang,China
+1999,17939403,Zhanjiang,China
+1999,17939406,Hangzhou,China
+1999,17939407,Shenzhen,China
+1999,17939417,Zhaoqing,China
+1999,17939426,Foshan,China
+1999,17939435,Beijing,China
+1999,17939439,Shenzhen,China
+1999,17939440,Shenzhen,China
+1999,17939442,Fushun,China
+1999,17939443,Beijing,China
+1999,17939444,Beijing,China
+1999,17939446,Wuhan,China
+1999,17939454,Wuhan,China
+1999,17939455,Wuhan,China
+1999,17939466,Shanghai,China
+1999,17939511,Shanghai,China
+1999,17939512,Shanghai,China
+1999,17939513,Shanghai,China
+1999,17939514,Shanghai,China
+1999,17939515,Shanghai,China
+1999,17939516,Tianjin,China
+1999,17939541,Shangrao,China
+1999,17939542,Shenzhen,China
+1999,17939543,Shenzhen,China
+1999,17939544,Shenzhen,China
+1999,17939545,Changchun,China
+1999,17939569,Shanghai,China
+1999,17939576,Chengdu,China
+1999,17939577,Chengdu,China
+1999,17939578,Chengdu,China
+1999,17939579,Chengdu,China
+1999,17939580,Chengdu,China
+1999,17939581,Chengdu,China
+1999,17939587,Guangzhou,China
+1999,17939588,Jinan,China
+1999,17939590,Xi'an,China
+1999,17939601,Beijing,China
+1999,17939602,Beijing,China
+1999,17939603,Beijing,China
+1999,17941091,Beijing,China
+1999,17941331,Jinhua,China
+1999,17941563,Beijing,China
+1999,17942221,Beijing,China
+1999,17942321,Beijing,China
+1999,17942484,Qingdao,China
+1999,17943256,Guilin,China
+1999,17943257,Guilin,China
+1999,17943602,Shenzhen,China
+1999,17944407,Cangzhou,China
+1999,17944670,Shijiazhuang,China
+1999,17944671,Shijiazhuang,China
+1999,17944672,Shijiazhuang,China
+1999,17944713,Shenzhen,China
+1999,17944714,Chengdu,China
+1999,17944715,Chengdu,China
+1999,17944727,Beijing,China
+1999,17944728,Shenzhen,China
+1999,17944734,Guangzhou,China
+1999,17944739,Harbin,China
+1999,17944753,Beijing,China
+1999,17944754,Beijing,China
+1999,17944781,Beijing,China
+1999,17944782,Shijiazhuang,China
+1999,17944792,Shenzhen,China
+1999,17944796,Nanjing,China
+1999,17944797,Nanjing,China
+1999,17944798,Xi'an,China
+1999,17944799,Beijing,China
+1999,17944833,Guangzhou,China
+1999,17944841,Shenzhen,China
+1999,17944852,Beijing,China
+1999,17946690,Beijing,China
+1999,17951083,Beijing,China
+1999,17956501,Anshan,China
+1999,18010008,Hangzhou,China
+1999,19452785,Anshan,China
+1999,19453176,Beijing,China
+1999,19453882,Kunming,China
+1999,19454575,Beijing,China
+1999,19457534,Beijing,China
+1999,19459106,Shanghai,China
+1999,19460144,Qingdao,China
+1999,21053250,Vaihingen an der Enz,Germany
+1999,21055810,Bursa,Turkey
+1999,21058358,Ankara,Turkey
+1999,23476685,Bursa,Turkey
+1999,24049576,Shenyang,China
+1999,24058696,City of Cape Town,South Africa
+1999,24060674,Beijing,China
+1999,24093039,Bangalore,India
+1999,24101590,Düsseldorf,Germany
+1999,24348569,Distrito Federal,Mexico
+1999,24350041,Würzburg,Germany
+1999,24350042,Würzburg,Germany
+1999,24350043,Mangrol,India
+1999,24353609,Untereisesheim,Germany
+1999,24353899,Bangalore,India
+1999,24357693,Puducherry,India
+1999,24367596,Ulm,Germany
+1999,24548011,Guangzhou,China
+1999,24551421,Beijing,China
+1999,24556174,Baotou,China
+1999,24565343,Beijing,China
+1999,24566677,Baotou,China
+1999,24625707,Gwalior,India
+1999,25082100,Pune,India
+1999,25105132,Maverick,United States
+1999,25107665,Delhi,India
+1999,25118280,Delhi,India
+1999,25521298,Stellenbosch,South Africa
+1999,25539789,Hyderabad,India
+1999,25539791,Hyderabad,India
+1999,25562592,Pune,India
+1999,25562593,Pune,India
+1999,25562594,Pune,India
+1999,25562595,Pune,India
+1999,25562596,Pune,India
+1999,25586086,Shanghai,China
+1999,25646259,Xiushan,China
+1999,25646890,Kottayam,India
+1999,26486864,Saltillo,Mexico
+1999,26491988,City of Tshwane,South Africa
+1999,29561965,Gurgaon,India
+1999,29562186,Gurgaon,India
+1999,29562214,Dholka,India
+1999,29562346,Hyderabad,India
+1999,29562425,Stellenbosch,South Africa
+1999,29562426,Lund,Sweden
+1999,29562589,Gurgaon,India
+1999,29562912,Wiltshire,United Kingdom
+1999,29563465,Botafogo,Brazil
+1999,29567918,Bangalore,India
+1999,29571584,Faridabad,India
+1999,29581588,Lucknow,India
+1999,29581854,Beijing,China
+1999,29581870,Macuspana,Mexico
+1999,29582431,Emfuleni,South Africa
+1999,29583057,Distrito Federal,Mexico
+1999,29724035,Mumbai,India
+1999,29724036,Mumbai,India
+1999,29724062,Mumbai,India
+1999,32881590,Goheung,South Korea
+1999,33003066,Ulsan,China
+1999,33047503,Ulsan,China
+1999,33483268,Distrito Federal,Mexico
+1999,33483305,Saltillo,Mexico
+1999,33483599,Tultitlán,Mexico
+1999,33516278,Tepotzotlán,Mexico
+1999,33516287,Dist. Tlacolula,Mexico
+1999,33516306,Distrito Federal,Mexico
+1999,33516307,Distrito Federal,Mexico
+1999,33516313,Distrito Federal,Mexico
+1999,33821348,Mumbai,India
+1999,35195225,Bangalore,India
+1999,36713327,Shenzhen,China
+1999,36731484,Shenzhen,China
+1999,36732966,Shenzhen,China
+1999,36733407,Beijing,China
+1999,36773893,Beijing,China
+1999,36970781,Beijing,China
+1999,36995363,Nicolás Romero,Mexico
+1999,37831164,Xi'an,China
+1999,37831165,Hennepin,United States
+1999,37832341,Zhoukou,China
+1999,37836141,Delhi,India
+1999,37836142,Delhi,India
+1999,37836143,Delhi,India
+1999,37836144,Delhi,India
+1999,37836145,Delhi,India
+1999,37836146,Delhi,India
+1999,37836147,Delhi,India
+1999,37836148,Delhi,India
+1999,37836149,Delhi,India
+1999,37836150,Delhi,India
+1999,37854419,Tultitlán,Mexico
+1999,44752531,Portao,Brazil
+1999,44770972,Copacabana,Brazil
+1999,44893497,Ankara,Turkey
+1999,46940751,Jinhua,China
+1999,46951872,Tianjin,China
+1999,46966862,Delhi,India
+1999,47001105,Mylapore Tiruvallikk,India
+1999,47002054,Delhi,India
+1999,47002756,Qapqal Xibe,China
+1999,47004285,Mysore,India
+1999,47007116,Delhi,India
+1999,47031609,Delhi,India
+1999,47032054,Gurgaon,India
+1999,47122547,Delhi,India
+1999,47134989,Ekurhuleni,South Africa
+1999,49113644,Beijing,China
+1999,49115513,Saúde,Brazil
+1999,49116274,Santa Cruz,Brazil
+1999,49116413,Beijing,China
+1999,49116657,Beijing,China
+1999,49123474,Lhozhag,China
+1999,49129471,Shanghai,China
+1999,49129748,Beijing,China
+1999,49133017,Beijing,China
+1999,49137076,Shanghai,China
+1999,49139456,Beijing,China
+1999,49144854,Barra da Tijuca,Brazil
+1999,49148408,Beijing,China
+1999,49155720,Beijing,China
+1999,49158863,Santa Cruz,Brazil
+1999,49359296,Shanghai,China
+1999,49443468,Distrito Federal,Mexico
+1999,49488485,Coublevie,France
+1999,49503366,Shanghai,China
+1999,49506636,Beijing,China
+1999,49506810,Beijing,China
+1999,49724271,Nezahualcóyotl,Mexico
+1999,49787105,Tultitlán,Mexico
+1999,49802984,Itaim Bibi,Brazil
+1999,52801448,Barao de Geraldo,Brazil
+1999,52904265,Botafogo,Brazil
+1999,52920967,Ribeirao Preto,Brazil
+1999,52945795,Porto Alegre,Brazil
+1999,52946231,Porto Alegre,Brazil
+1999,52947255,Tijuca,Brazil
+1999,52971652,Porto Alegre,Brazil
+1999,53025415,Ilha do Governador,Brazil
+1999,53146021,Porto Alegre,Brazil
+1999,53161390,Porto Alegre,Brazil
+1999,53173292,Niterói,Brazil
+1999,53192986,Porto Alegre,Brazil
+1999,53217350,Barao de Geraldo,Brazil

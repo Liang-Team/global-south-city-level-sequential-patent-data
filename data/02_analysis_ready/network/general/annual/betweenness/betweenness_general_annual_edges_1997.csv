@@ -1,0 +1,790 @@
+year,city_1,country_1,city_2,country_2,weight
+1997,Aachen,Germany,Düsseldorf,Germany,1
+1997,Aachen,Germany,Eutin,Germany,1
+1997,Aachen,Germany,Shanghai,China,3
+1997,Abano Terme,Italy,Pomezia,Italy,1
+1997,Abano Terme,Italy,Santa Bárbara d'Oeste,Brazil,1
+1997,Ahmadabad,India,Kennebec,United States,2
+1997,Ahmadabad,India,Lucas,United States,1
+1997,Ahmadabad,India,Warren,United States,2
+1997,Akbarpur,India,Hyderabad,India,6
+1997,Alachua,United States,London,United Kingdom,1
+1997,Alachua,United States,São Carlos,Brazil,2
+1997,Alameda,United States,Beijing,China,3
+1997,Alameda,United States,Contra Costa,United States,5
+1997,Alameda,United States,Distrito Federal,Mexico,5
+1997,Alameda,United States,Marin,United States,4
+1997,Alameda,United States,Montgomery,United States,4
+1997,Alameda,United States,Mumbai,India,2
+1997,Alameda,United States,Nanded,India,2
+1997,Alameda,United States,Raipur,India,2
+1997,Alameda,United States,San Mateo,United States,2
+1997,Alameda,United States,Santa Clara,United States,7
+1997,Albany,United States,Contra Costa,United States,2
+1997,Albany,United States,Delhi,India,2
+1997,Alipur,India,Haora,India,2
+1997,Alipur,India,Pima,United States,1
+1997,Allegheny,United States,Bangalore,India,1
+1997,Allegheny,United States,Jefferson,United States,1
+1997,Allegheny,United States,Nkonkobe,South Africa,1
+1997,Allegheny,United States,Oakland,United States,1
+1997,Allegheny,United States,Washington,United States,1
+1997,Amherstburg,Canada,Fraser-Fort George F,Canada,1
+1997,Amherstburg,Canada,Nkonkobe,South Africa,1
+1997,Amstetten,Austria,Baienfurt,Germany,1
+1997,Amstetten,Austria,Böheimkirchen,Austria,1
+1997,Amstetten,Austria,Chester,United States,1
+1997,Amstetten,Austria,Heidenheim an der Brenz,Germany,1
+1997,Amstetten,Austria,New Castle,United States,1
+1997,Amstetten,Austria,Ravensburg,Germany,1
+1997,Amstetten,Austria,Rohrendorf bei Krems,Austria,1
+1997,Amstetten,Austria,Sankt Pölten,Austria,1
+1997,Amstetten,Austria,Se,Brazil,1
+1997,Ankara,Turkey,Mulhouse,France,1
+1997,Ankara,Turkey,Santa Clara,United States,2
+1997,Anoka,United States,Bangalore,India,4
+1997,Anoka,United States,Ramsey,United States,6
+1997,Antwerpen,Belgium,Bracknell Forest,United Kingdom,1
+1997,Antwerpen,Belgium,Ekurhuleni,South Africa,1
+1997,Antwerpen,Belgium,Frederick,United States,1
+1997,Antwerpen,Belgium,Oostende,Belgium,1
+1997,Antwerpen,Belgium,Würzburg,Germany,2
+1997,Arlington,United States,Erie,United States,1
+1997,Arlington,United States,Hyderabad,India,1
+1997,Arluno,Italy,Milano,Italy,1
+1997,Arluno,Italy,Tirthalli,India,1
+1997,Arluno,Italy,Viadana,Italy,1
+1997,Arnsberg,Germany,City of Tshwane,South Africa,1
+1997,Arnsberg,Germany,Stuttgart,Germany,1
+1997,Atizapán de Zaragoza,Mexico,Distrito Federal,Mexico,1
+1997,Atizapán de Zaragoza,Mexico,Jessamine,United States,1
+1997,Atizapán de Zaragoza,Mexico,Melchor Ocampo,Mexico,2
+1997,Atizapán de Zaragoza,Mexico,Rutherford,United States,1
+1997,Atizapán de Zaragoza,Mexico,Salinas,Mexico,1
+1997,Atizapán de Zaragoza,Mexico,Tepotzotlán,Mexico,3
+1997,Ba-Phalaborwa,South Africa,Khara Hais,South Africa,1
+1997,Bad Dürkheim,Germany,Nanjing,China,1
+1997,Bad Vilbel,Germany,Bischofsheim,Germany,1
+1997,Bad Vilbel,Germany,Egelsbach,Germany,1
+1997,Bad Vilbel,Germany,Frankfurt am Main,Germany,1
+1997,Bad Vilbel,Germany,Hofheim am Taunus,Germany,2
+1997,Bad Vilbel,Germany,Mumbai,India,1
+1997,Baienfurt,Germany,Böheimkirchen,Austria,1
+1997,Baienfurt,Germany,Chester,United States,1
+1997,Baienfurt,Germany,Heidenheim an der Brenz,Germany,1
+1997,Baienfurt,Germany,New Castle,United States,1
+1997,Baienfurt,Germany,Ravensburg,Germany,1
+1997,Baienfurt,Germany,Rohrendorf bei Krems,Austria,1
+1997,Baienfurt,Germany,Sankt Pölten,Austria,1
+1997,Baienfurt,Germany,Se,Brazil,1
+1997,Ballerup,Denmark,Beijing,China,1
+1997,Ballerup,Denmark,Furesø,Denmark,2
+1997,Ballerup,Denmark,Gladsaxe,Denmark,2
+1997,Ballerup,Denmark,Lyngby-Taarbæk,Denmark,3
+1997,Ballerup,Denmark,Matriz,Brazil,1
+1997,Ballerup,Denmark,Rudersdal,Denmark,1
+1997,Ballerup,Denmark,Santa Felicidade,Brazil,1
+1997,Bangalore,India,Bergen,United States,2
+1997,Bangalore,India,Breda,Netherlands,1
+1997,Bangalore,India,Dallas,United States,3
+1997,Bangalore,India,DeKalb,United States,1
+1997,Bangalore,India,Dehra Dun,India,2
+1997,Bangalore,India,Delhi,India,1
+1997,Bangalore,India,Dutchess,United States,6
+1997,Bangalore,India,Gwinnett,United States,1
+1997,Bangalore,India,Hardinxveld-Giessendam,Netherlands,1
+1997,Bangalore,India,Larimer,United States,1
+1997,Bangalore,India,Maassluis,Netherlands,1
+1997,Bangalore,India,Middlesex,United States,4
+1997,Bangalore,India,Mumbai,India,6
+1997,Bangalore,India,Nagano,Japan,4
+1997,Bangalore,India,Ramsey,United States,6
+1997,Bangalore,India,Santa Clara,United States,8
+1997,Bangalore,India,Tippecanoe,United States,1
+1997,Bangalore,India,Westchester,United States,4
+1997,Barcarena,Brazil,Belém,Brazil,2
+1997,Barra da Tijuca,Brazil,Bergisch Gladbach,Germany,1
+1997,Barra da Tijuca,Brazil,Iraja,Brazil,1
+1997,Bath and North East Somerset,United Kingdom,Delhi,India,1
+1997,Beijing,China,Callaway,United States,1
+1997,Beijing,China,City of Cape Town,South Africa,1
+1997,Beijing,China,Contra Costa,United States,5
+1997,Beijing,China,Dupage,United States,1
+1997,Beijing,China,Euskirchen,Germany,1
+1997,Beijing,China,Fujieda,Japan,5
+1997,Beijing,China,Furesø,Denmark,1
+1997,Beijing,China,Gebze,Turkey,2
+1997,Beijing,China,Gladsaxe,Denmark,2
+1997,Beijing,China,Greater Sudbury,Canada,2
+1997,Beijing,China,Hampshire,United States,1
+1997,Beijing,China,Hirakata,Japan,3
+1997,Beijing,China,Istanbul,Turkey,3
+1997,Beijing,China,Jindo,South Korea,1
+1997,Beijing,China,Lake,United States,1
+1997,Beijing,China,Lindlar,Germany,1
+1997,Beijing,China,Lohmar,Germany,1
+1997,Beijing,China,Los Angeles,United States,1
+1997,Beijing,China,Middlesex,United States,6
+1997,Beijing,China,Overath,Germany,1
+1997,Beijing,China,Ramsey,United States,1
+1997,Beijing,China,Rudersdal,Denmark,1
+1997,Beijing,China,San Diego,United States,1
+1997,Beijing,China,San Mateo,United States,2
+1997,Beijing,China,Santa Clara,United States,1
+1997,Beijing,China,Santa Felicidade,Brazil,1
+1997,Beijing,China,Shenzhen,China,2
+1997,Beijing,China,Travis,United States,5
+1997,Beijing,China,Wuppertal,Germany,4
+1997,Bergen,United States,City of Johannesburg,South Africa,1
+1997,Bergen,United States,Essex,United States,1
+1997,Bergen,United States,Ethekwini,South Africa,2
+1997,Bergen,United States,Mercer,United States,2
+1997,Bergen,United States,Mumbai,India,2
+1997,Bergen,United States,Prince George,United States,1
+1997,Bergen,United States,Shanghai,China,1
+1997,Bergisch Gladbach,Germany,Frankfurt am Main,Germany,1
+1997,Bergisch Gladbach,Germany,Köln,Germany,1
+1997,Bergisch Gladbach,Germany,Leverkusen,Germany,1
+1997,Bergisch Gladbach,Germany,Nicolás Romero,Mexico,1
+1997,Bernalillo,United States,Guadalajara,Mexico,1
+1997,Biel-Benken,Switzerland,Istanbul,Turkey,1
+1997,Bietigheim-Bissingen,Germany,Bursa,Turkey,2
+1997,Bietigheim-Bissingen,Germany,Neuss,Germany,1
+1997,Bietigheim-Bissingen,Germany,Remseck am Neckar,Germany,1
+1997,Bischofsheim,Germany,Egelsbach,Germany,1
+1997,Bischofsheim,Germany,Frankfurt am Main,Germany,1
+1997,Bischofsheim,Germany,Hofheim am Taunus,Germany,2
+1997,Bischofsheim,Germany,Mumbai,India,1
+1997,Bombay,India,Mumbai,India,1
+1997,Boone,United States,Chandragiri,India,1
+1997,Boone,United States,Hamilton,United States,3
+1997,Boone,United States,Honolulu,United States,1
+1997,Boone,United States,Marion,United States,7
+1997,Bovenden,Germany,City of Tshwane,South Africa,1
+1997,Bovenden,Germany,Friedland,Germany,1
+1997,Bovenden,Germany,Norfolk,United States,1
+1997,Bracknell Forest,United Kingdom,Ekurhuleni,South Africa,1
+1997,Bracknell Forest,United Kingdom,Frederick,United States,1
+1997,Bracknell Forest,United Kingdom,Oostende,Belgium,1
+1997,Bracknell Forest,United Kingdom,Würzburg,Germany,2
+1997,Brazilia,Brazil,Montes Claros,Brazil,6
+1997,Breda,Netherlands,Hardinxveld-Giessendam,Netherlands,1
+1997,Breda,Netherlands,Maassluis,Netherlands,1
+1997,Broward,United States,Harrison,United States,1
+1997,Broward,United States,Nkonkobe,South Africa,1
+1997,Bucks,United States,Fairfield,United States,1
+1997,Bucks,United States,Mumbai,India,1
+1997,Bucks,United States,Oakland,United States,1
+1997,Bucks,United States,Somerset,United States,1
+1997,Burlington,United States,Changchun,China,1
+1997,Burlington,United States,Lake,United States,1
+1997,Bursa,Turkey,Neuss,Germany,2
+1997,Bursa,Turkey,Remseck am Neckar,Germany,2
+1997,Burscheid,Germany,Langenfeld (Rhld.),Germany,1
+1997,Burscheid,Germany,Leverkusen,Germany,1
+1997,Burscheid,Germany,Monheim am Rhein,Germany,2
+1997,Burscheid,Germany,Oyama,Japan,1
+1997,Burscheid,Germany,Selters (Westerwald),Germany,1
+1997,Burscheid,Germany,Vinhedo,Brazil,1
+1997,Burscheid,Germany,Wuppertal,Germany,1
+1997,Bussum,Netherlands,Distrito Federal,Mexico,1
+1997,Bussum,Netherlands,Hennepin,United States,1
+1997,Bussum,Netherlands,Huizen,Netherlands,1
+1997,Bussum,Netherlands,Milwaukee,United States,1
+1997,Bussum,Netherlands,Monroe,United States,2
+1997,Bussum,Netherlands,Ramsey,United States,1
+1997,Bussum,Netherlands,Washington,United States,1
+1997,Böheimkirchen,Austria,Chester,United States,1
+1997,Böheimkirchen,Austria,Heidenheim an der Brenz,Germany,1
+1997,Böheimkirchen,Austria,New Castle,United States,1
+1997,Böheimkirchen,Austria,Ravensburg,Germany,1
+1997,Böheimkirchen,Austria,Rohrendorf bei Krems,Austria,1
+1997,Böheimkirchen,Austria,Sankt Pölten,Austria,1
+1997,Böheimkirchen,Austria,Se,Brazil,1
+1997,Cadereyta Jiménez,Mexico,León,Mexico,1
+1997,Cadereyta Jiménez,Mexico,San Juan del Río,Mexico,1
+1997,Cajeme,Mexico,Chiconcuac,Mexico,1
+1997,Calgary,Canada,LaSalle,Canada,3
+1997,Calgary,Canada,Nkonkobe,South Africa,3
+1997,Cambria,United States,Greenville,United States,1
+1997,Cambria,United States,Istanbul,Turkey,2
+1997,Cambria,United States,Saratoga,United States,1
+1997,Cambria,United States,Schenectady,United States,9
+1997,Cambria,United States,Schoharie,United States,2
+1997,Campinas,Brazil,Palm Beach,United States,2
+1997,Cape Breton,Canada,Pune,India,1
+1997,Cariacica,Brazil,Serra,Brazil,3
+1997,Cariacica,Brazil,Vitoria,Brazil,3
+1997,Celaya,Mexico,Querétaro,Mexico,1
+1997,Celaya,Mexico,San Luis Potosí,Mexico,1
+1997,Celaya,Mexico,Santa Cruz de Juventino Rosas,Mexico,1
+1997,Celaya,Mexico,Soledad de Graciano Sánchez,Mexico,1
+1997,Centro,Brazil,Niagara,United States,2
+1997,Centro,Brazil,Se,Brazil,2
+1997,Centro-Sul,Brazil,Norte,Brazil,1
+1997,Centro-Sul,Brazil,Pampulha,Brazil,5
+1997,Chandannagar,India,Chandigarh,India,12
+1997,Chandannagar,India,Haora,India,3
+1997,Chandigarh,India,Delhi,India,5
+1997,Chandigarh,India,Gurgaon,India,1
+1997,Chandigarh,India,Haora,India,4
+1997,Chandragiri,India,Hamilton,United States,3
+1997,Chandragiri,India,Honolulu,United States,1
+1997,Chandragiri,India,Marion,United States,7
+1997,Changchun,China,Lake,United States,1
+1997,Chaohu,China,Yinjiang Tujia and Miao,China,1
+1997,Charlottesville,United States,Shenzhen,China,2
+1997,Chatham-Kent,Canada,Nkonkobe,South Africa,1
+1997,Chester,United States,Heidenheim an der Brenz,Germany,1
+1997,Chester,United States,New Castle,United States,1
+1997,Chester,United States,Ravensburg,Germany,1
+1997,Chester,United States,Rohrendorf bei Krems,Austria,1
+1997,Chester,United States,Sankt Pölten,Austria,1
+1997,Chester,United States,Se,Brazil,1
+1997,Chesterfield,United States,Pune,India,2
+1997,Chesterfield,United States,Schenectady,United States,1
+1997,Chikmagalur,India,Egelsbach,Germany,1
+1997,Chikmagalur,India,Frankfurt am Main,Germany,1
+1997,Chikmagalur,India,Kullu,India,1
+1997,Chikmagalur,India,Mumbai,India,3
+1997,Chikmagalur,India,Thane,India,1
+1997,Chirawa,India,Ilmenau,Germany,4
+1997,Chirawa,India,München,Germany,4
+1997,City of Cape Town,South Africa,Ekurhuleni,South Africa,1
+1997,City of Cape Town,South Africa,Kleinmachnow,Germany,1
+1997,City of Cape Town,South Africa,Midvaal,South Africa,1
+1997,City of Johannesburg,South Africa,City of Tshwane,South Africa,3
+1997,City of Johannesburg,South Africa,Lander,United States,1
+1997,City of Johannesburg,South Africa,Palm Beach,United States,1
+1997,City of Johannesburg,South Africa,San Bernardino,United States,1
+1997,City of Johannesburg,South Africa,Washington,United States,1
+1997,City of Tshwane,South Africa,Ekurhuleni,South Africa,3
+1997,City of Tshwane,South Africa,Friedland,Germany,1
+1997,City of Tshwane,South Africa,Göttingen,Germany,1
+1997,City of Tshwane,South Africa,Hampshire,United States,1
+1997,City of Tshwane,South Africa,KwaDukuza,South Africa,1
+1997,City of Tshwane,South Africa,Mangaung,South Africa,2
+1997,City of Tshwane,South Africa,Merrimack,United States,1
+1997,City of Tshwane,South Africa,Norfolk,United States,1
+1997,City of Tshwane,South Africa,Stuttgart,Germany,1
+1997,Cochin,India,Ernakulam,India,2
+1997,Cochin,India,Fort Tondiarpet,India,2
+1997,Collin,United States,Dallas,United States,2
+1997,Collin,United States,Fort Tondiarpet,India,1
+1997,Collin,United States,Monterrey,Mexico,1
+1997,Contagem,Brazil,Pampulha,Brazil,2
+1997,Contagem,Brazil,Ra 01,Brazil,1
+1997,Contra Costa,United States,Delhi,India,1
+1997,Cook,United States,Delhi,India,2
+1997,Cook,United States,Dupage,United States,2
+1997,Cook,United States,Nkonkobe,South Africa,1
+1997,Cuernavaca,Mexico,Göteborg,Sweden,2
+1997,Cuernavaca,Mexico,San Mateo,United States,2
+1997,Cuyahoga,United States,Wuhan,China,4
+1997,Dadri,India,Lucknow,India,2
+1997,Daegu,South Korea,Gräfelfing,Germany,1
+1997,Daegu,South Korea,Monterey,United States,1
+1997,Daegu,South Korea,München,Germany,2
+1997,Daegu,South Korea,Planegg,Germany,1
+1997,Daegu,South Korea,Shanghai,China,1
+1997,Dalian,China,Montgomery,United States,3
+1997,Dallas,United States,Fort Tondiarpet,India,1
+1997,Dallas,United States,Monterrey,Mexico,1
+1997,DeKalb,United States,Gwinnett,United States,1
+1997,Dehra Dun,India,Mumbai,India,1
+1997,Delaware,United States,Shanghai,China,2
+1997,Delhi,India,Dupage,United States,1
+1997,Delhi,India,Faridabad,India,53
+1997,Delhi,India,Fulton,United States,4
+1997,Delhi,India,Gurgaon,India,4
+1997,Delhi,India,Lalpur,India,1
+1997,Delhi,India,Lucknow,India,2
+1997,Delhi,India,Montgomery,United States,6
+1997,Delhi,India,Saint Louis,United States,1
+1997,Delhi,India,San Diego,United States,1
+1997,Distrito Federal,Mexico,Hennepin,United States,1
+1997,Distrito Federal,Mexico,Huizen,Netherlands,1
+1997,Distrito Federal,Mexico,Marin,United States,1
+1997,Distrito Federal,Mexico,Milwaukee,United States,1
+1997,Distrito Federal,Mexico,Monroe,United States,2
+1997,Distrito Federal,Mexico,Montgomery,United States,1
+1997,Distrito Federal,Mexico,Nicolás Romero,Mexico,4
+1997,Distrito Federal,Mexico,Ramsey,United States,1
+1997,Distrito Federal,Mexico,San Agustín Tlaxiaca,Mexico,2
+1997,Distrito Federal,Mexico,Santa Clara,United States,4
+1997,Distrito Federal,Mexico,Tepotzotlán,Mexico,3
+1997,Distrito Federal,Mexico,Washington,United States,1
+1997,Dupage,United States,Lake,United States,1
+1997,Dupage,United States,San Diego,United States,1
+1997,Dutchess,United States,Westchester,United States,8
+1997,Düsseldorf,Germany,Eutin,Germany,1
+1997,Düsseldorf,Germany,Langenfeld (Rhld.),Germany,3
+1997,Düsseldorf,Germany,Leverkusen,Germany,2
+1997,Düsseldorf,Germany,Monheim am Rhein,Germany,2
+1997,Düsseldorf,Germany,Oyama,Japan,1
+1997,Düsseldorf,Germany,Selters (Westerwald),Germany,1
+1997,Düsseldorf,Germany,Shanghai,China,3
+1997,Düsseldorf,Germany,Shimotsuke,Japan,1
+1997,Düsseldorf,Germany,Vinhedo,Brazil,2
+1997,Düsseldorf,Germany,Wuppertal,Germany,1
+1997,Egelsbach,Germany,Frankfurt am Main,Germany,2
+1997,Egelsbach,Germany,Hofheim am Taunus,Germany,2
+1997,Egelsbach,Germany,Kullu,India,1
+1997,Egelsbach,Germany,Mumbai,India,4
+1997,Egelsbach,Germany,Thane,India,1
+1997,Ekurhuleni,South Africa,Frederick,United States,1
+1997,Ekurhuleni,South Africa,Lutry,Switzerland,3
+1997,Ekurhuleni,South Africa,Midvaal,South Africa,1
+1997,Ekurhuleni,South Africa,Oostende,Belgium,1
+1997,Ekurhuleni,South Africa,Würzburg,Germany,2
+1997,El Paso,United States,Rosales,Mexico,2
+1997,Erie,United States,Hyderabad,India,1
+1997,Erie,United States,Santiago,Chile,6
+1997,Erkrath,Germany,Langenfeld (Rhld.),Germany,2
+1997,Erkrath,Germany,Leverkusen,Germany,1
+1997,Erkrath,Germany,Selters (Westerwald),Germany,1
+1997,Erkrath,Germany,Vinhedo,Brazil,1
+1997,Ernakulam,India,Fort Tondiarpet,India,1
+1997,Espoo,Finland,Pori,Finland,4
+1997,Espoo,Finland,Santiago,Chile,2
+1997,Espoo,Finland,Ulvila,Finland,2
+1997,Espoo,Finland,Vantaa,Finland,2
+1997,Essex,United States,New Castle,United States,2
+1997,Essex,United States,Prince George,United States,1
+1997,Essex,United States,Shanghai,China,5
+1997,Esteio,Brazil,São Leopoldo,Brazil,1
+1997,Ethekwini,South Africa,Mercer,United States,2
+1997,Ethekwini,South Africa,Montréal,Canada,1
+1997,Eutin,Germany,Shanghai,China,3
+1997,Fairfield,United States,Mumbai,India,1
+1997,Fairfield,United States,Oakland,United States,1
+1997,Fairfield,United States,Somerset,United States,1
+1997,Faridabad,India,Gurgaon,India,5
+1997,Faridabad,India,Lalpur,India,4
+1997,Fayette,United States,Ji An,China,2
+1997,Fort Tondiarpet,India,Mumbai,India,4
+1997,Frankfurt am Main,Germany,Hacılar,Turkey,1
+1997,Frankfurt am Main,Germany,Hofheim am Taunus,Germany,2
+1997,Frankfurt am Main,Germany,Kelkheim (Taunus),Germany,1
+1997,Frankfurt am Main,Germany,Kriftel,Germany,1
+1997,Frankfurt am Main,Germany,Kullu,India,1
+1997,Frankfurt am Main,Germany,Köln,Germany,2
+1997,Frankfurt am Main,Germany,Leverkusen,Germany,1
+1997,Frankfurt am Main,Germany,Madrid,Spain,1
+1997,Frankfurt am Main,Germany,Mumbai,India,4
+1997,Frankfurt am Main,Germany,Nicolás Romero,Mexico,1
+1997,Frankfurt am Main,Germany,Schwaig b. Nürnberg,Germany,1
+1997,Frankfurt am Main,Germany,São Domingos,Brazil,1
+1997,Frankfurt am Main,Germany,Thane,India,1
+1997,Franklin,United States,Fremont,United States,1
+1997,Franklin,United States,Harris,United States,1
+1997,Franklin,United States,Mumbai,India,2
+1997,Franklin,United States,Union,United States,1
+1997,Fraser-Fort George F,Canada,Nkonkobe,South Africa,1
+1997,Frederick,United States,Oostende,Belgium,1
+1997,Frederick,United States,Würzburg,Germany,2
+1997,Fremont,United States,Harris,United States,1
+1997,Fremont,United States,Mumbai,India,2
+1997,Fremont,United States,Union,United States,1
+1997,Friedland,Germany,Norfolk,United States,1
+1997,Fujieda,Japan,Hirakata,Japan,1
+1997,Furesø,Denmark,Gladsaxe,Denmark,2
+1997,Furesø,Denmark,Lyngby-Taarbæk,Denmark,3
+1997,Furesø,Denmark,Matriz,Brazil,1
+1997,Furesø,Denmark,Rudersdal,Denmark,1
+1997,Furesø,Denmark,Santa Felicidade,Brazil,1
+1997,Gebze,Turkey,Istanbul,Turkey,6
+1997,Gebze,Turkey,Rudersdal,Denmark,2
+1997,Geesthacht,Germany,Hamburg,Germany,1
+1997,Geesthacht,Germany,Vila Isabel,Brazil,1
+1997,Ghaziabad,India,Lucknow,India,2
+1997,Gladsaxe,Denmark,Santa Felicidade,Brazil,2
+1997,Gloucester,United States,Macomb,United States,1
+1997,Gloucester,United States,Nkonkobe,South Africa,1
+1997,Gloucester,United States,Oneida,United States,1
+1997,Greenville,United States,Istanbul,Turkey,1
+1997,Greenville,United States,Saratoga,United States,1
+1997,Greenville,United States,Schenectady,United States,6
+1997,Greenville,United States,Schoharie,United States,1
+1997,Gräfelfing,Germany,Monterey,United States,1
+1997,Gräfelfing,Germany,München,Germany,2
+1997,Gräfelfing,Germany,Planegg,Germany,1
+1997,Gräfelfing,Germany,Shanghai,China,1
+1997,Guadalupe,Mexico,Huichapan,Mexico,1
+1997,Guadalupe,Mexico,Monterrey,Mexico,8
+1997,Guadalupe,Mexico,San Pedro Garza García,Mexico,2
+1997,Guangzhou,China,Rodgau,Germany,1
+1997,Guangzhou,China,Shanghai,China,1
+1997,Gurgaon,India,Hanmakonda,India,1
+1997,Gurgaon,India,Lucknow,India,2
+1997,Gurgaon,India,Old Heritage City,India,2
+1997,Gävle,Sweden,Sandviken,Sweden,1
+1997,Gävle,Sweden,Taboão da Serra,Brazil,1
+1997,Hacılar,Turkey,Kelkheim (Taunus),Germany,1
+1997,Hacılar,Turkey,Kriftel,Germany,1
+1997,Hacılar,Turkey,Köln,Germany,1
+1997,Haikou,China,Hangzhou,China,3
+1997,Haikou,China,Mississauga,Canada,3
+1997,Haikou,China,Vancouver,Canada,3
+1997,Haikou,China,Winnipeg,Canada,1
+1997,Hamburg,Germany,Vila Isabel,Brazil,1
+1997,Hamilton,United States,Honolulu,United States,3
+1997,Hamilton,United States,Marion,United States,21
+1997,Hampshire,United States,Merrimack,United States,1
+1997,Handan,China,Hangzhou,China,1
+1997,Handan,China,Hefei,China,1
+1997,Handan,China,Jinan,China,1
+1997,Handan,China,Shenzhen,China,2
+1997,Handan,China,Taiyuan,China,1
+1997,Handan,China,Travis,United States,5
+1997,Hangzhou,China,Hefei,China,1
+1997,Hangzhou,China,Jinan,China,1
+1997,Hangzhou,China,Mississauga,Canada,3
+1997,Hangzhou,China,Shenzhen,China,1
+1997,Hangzhou,China,Travis,United States,2
+1997,Hangzhou,China,Vancouver,Canada,3
+1997,Hangzhou,China,Winnipeg,Canada,1
+1997,Haora,India,Kolkata,India,3
+1997,Hardinxveld-Giessendam,Netherlands,Maassluis,Netherlands,1
+1997,Harris,United States,Lake,United States,1
+1997,Harris,United States,Los Angeles,United States,1
+1997,Harris,United States,Monterrey,Mexico,1
+1997,Harris,United States,Mumbai,India,2
+1997,Harris,United States,Ninghe,China,4
+1997,Harris,United States,Shanghai,China,1
+1997,Harris,United States,Union,United States,1
+1997,Harris,United States,Washtenaw,United States,1
+1997,Harrison,United States,Nkonkobe,South Africa,1
+1997,Hatta,India,Kelkheim (Taunus),Germany,1
+1997,Hatta,India,Kullu,India,1
+1997,Hatta,India,Mumbai,India,1
+1997,Hatta,India,Plön,Germany,1
+1997,Hatta,India,Thane,India,2
+1997,Hefei,China,Jinan,China,1
+1997,Hefei,China,Kings,United States,1
+1997,Hefei,China,Shenzhen,China,1
+1997,Hefei,China,Travis,United States,2
+1997,Heidenheim an der Brenz,Germany,New Castle,United States,1
+1997,Heidenheim an der Brenz,Germany,Ravensburg,Germany,1
+1997,Heidenheim an der Brenz,Germany,Rohrendorf bei Krems,Austria,1
+1997,Heidenheim an der Brenz,Germany,Sankt Pölten,Austria,1
+1997,Heidenheim an der Brenz,Germany,Se,Brazil,1
+1997,Hengyang Shì,China,Montgomery,United States,1
+1997,Hennepin,United States,Huizen,Netherlands,1
+1997,Hennepin,United States,Milwaukee,United States,1
+1997,Hennepin,United States,Monroe,United States,2
+1997,Hennepin,United States,Ramsey,United States,1
+1997,Hennepin,United States,Washington,United States,1
+1997,Hillsborough,United States,Maribyrnong,Australia,1
+1997,Hillsborough,United States,Nkonkobe,South Africa,2
+1997,Hillsborough,United States,Pinellas,United States,1
+1997,Hingoli,India,Huddinge,Sweden,2
+1997,Hingoli,India,Hässleholm,Sweden,2
+1997,Hirakata,Japan,Shenzhen,China,1
+1997,Hirakata,Japan,Suzhou,China,1
+1997,Hirakata,Japan,Tokushima,Japan,2
+1997,Hirakata,Japan,Uda,Japan,1
+1997,Hirakata,Japan,Yokohama,Japan,1
+1997,Hofheim am Taunus,Germany,Mumbai,India,2
+1997,Honolulu,United States,Marion,United States,7
+1997,Huddinge,Sweden,Hässleholm,Sweden,1
+1997,Huichapan,Mexico,Monterrey,Mexico,2
+1997,Huichapan,Mexico,San Pedro Garza García,Mexico,2
+1997,Huizen,Netherlands,Milwaukee,United States,1
+1997,Huizen,Netherlands,Monroe,United States,2
+1997,Huizen,Netherlands,Ramsey,United States,1
+1997,Huizen,Netherlands,Washington,United States,1
+1997,Ilmenau,Germany,München,Germany,2
+1997,Istanbul,Turkey,Rudersdal,Denmark,3
+1997,Istanbul,Turkey,Saratoga,United States,1
+1997,Istanbul,Turkey,Schenectady,United States,9
+1997,Istanbul,Turkey,Schoharie,United States,2
+1997,Itaim Bibi,Brazil,Jardim São Luis,Brazil,2
+1997,Jacareí,Brazil,Jardim Paulista,Brazil,1
+1997,Jacareí,Brazil,São José dos Campos,Brazil,1
+1997,Jaguaribe,Brazil,Wake,United States,1
+1997,Jardim Paulista,Brazil,São José dos Campos,Brazil,1
+1997,Jefferson,United States,Livingston,United States,1
+1997,Jefferson,United States,Nkonkobe,South Africa,2
+1997,Jefferson,United States,Oakland,United States,2
+1997,Jefferson,United States,Ouachita,United States,1
+1997,Jefferson,United States,Pittsburg,United States,1
+1997,Jefferson,United States,Washington,United States,1
+1997,Jefferson,United States,Wayne,United States,2
+1997,Jessamine,United States,Rutherford,United States,1
+1997,Jinan,China,Shenzhen,China,1
+1997,Jinan,China,Travis,United States,2
+1997,Jinhua,China,Mercer,United States,1
+1997,Jinhua,China,Somerset,United States,1
+1997,Joinville,Brazil,Matriz,Brazil,12
+1997,Joinville,Brazil,Primeira R.A,Brazil,4
+1997,Kadınhanı,Turkey,Sulusaray,Turkey,1
+1997,Karlsruhe,Germany,Köln,Germany,2
+1997,Karlsruhe,Germany,Nicolás Romero,Mexico,1
+1997,Karlsruhe,Germany,Oftersheim,Germany,1
+1997,Karlsruhe,Germany,Steenokkerzeel,Belgium,1
+1997,Kelkheim (Taunus),Germany,Kriftel,Germany,1
+1997,Kelkheim (Taunus),Germany,Kullu,India,1
+1997,Kelkheim (Taunus),Germany,Köln,Germany,1
+1997,Kelkheim (Taunus),Germany,Mumbai,India,1
+1997,Kelkheim (Taunus),Germany,Plön,Germany,1
+1997,Kelkheim (Taunus),Germany,Thane,India,2
+1997,Kennebec,United States,Lucas,United States,1
+1997,Kennebec,United States,Warren,United States,2
+1997,Krefeld,Germany,Leichlingen (Rhld.),Germany,1
+1997,Krefeld,Germany,Leverkusen,Germany,1
+1997,Krefeld,Germany,Odenthal,Germany,1
+1997,Krefeld,Germany,Pulheim,Germany,1
+1997,Krefeld,Germany,San Mateo Atenco,Mexico,1
+1997,Kriftel,Germany,Köln,Germany,1
+1997,Kullu,India,Mumbai,India,4
+1997,Kullu,India,Plön,Germany,1
+1997,Kullu,India,Thane,India,3
+1997,Köln,Germany,Leverkusen,Germany,1
+1997,Köln,Germany,Nicolás Romero,Mexico,3
+1997,Köln,Germany,Oftersheim,Germany,2
+1997,Köln,Germany,Steenokkerzeel,Belgium,2
+1997,LaSalle,Canada,Nkonkobe,South Africa,1
+1997,Lake,United States,Los Angeles,United States,1
+1997,Lake,United States,San Diego,United States,1
+1997,Lake,United States,Shanghai,China,1
+1997,Lake,United States,Washtenaw,United States,1
+1997,Langenfeld (Rhld.),Germany,Leverkusen,Germany,6
+1997,Langenfeld (Rhld.),Germany,Monheim am Rhein,Germany,6
+1997,Langenfeld (Rhld.),Germany,Oyama,Japan,3
+1997,Langenfeld (Rhld.),Germany,Selters (Westerwald),Germany,5
+1997,Langenfeld (Rhld.),Germany,Shimotsuke,Japan,2
+1997,Langenfeld (Rhld.),Germany,Vinhedo,Brazil,6
+1997,Langenfeld (Rhld.),Germany,Wuppertal,Germany,3
+1997,Larimer,United States,Tippecanoe,United States,1
+1997,Leamington,Canada,Nkonkobe,South Africa,1
+1997,Leichlingen (Rhld.),Germany,Leverkusen,Germany,1
+1997,Leichlingen (Rhld.),Germany,Odenthal,Germany,1
+1997,Leichlingen (Rhld.),Germany,Pulheim,Germany,1
+1997,Leichlingen (Rhld.),Germany,San Mateo Atenco,Mexico,1
+1997,Lerma,Mexico,Toluca,Mexico,2
+1997,Leverkusen,Germany,Monheim am Rhein,Germany,4
+1997,Leverkusen,Germany,Nicolás Romero,Mexico,1
+1997,Leverkusen,Germany,Odenthal,Germany,1
+1997,Leverkusen,Germany,Oyama,Japan,2
+1997,Leverkusen,Germany,Pulheim,Germany,1
+1997,Leverkusen,Germany,San Mateo Atenco,Mexico,1
+1997,Leverkusen,Germany,Selters (Westerwald),Germany,3
+1997,Leverkusen,Germany,Shimotsuke,Japan,1
+1997,Leverkusen,Germany,Vinhedo,Brazil,4
+1997,Leverkusen,Germany,Wuppertal,Germany,2
+1997,León,Mexico,San Juan del Río,Mexico,1
+1997,Liberdade,Brazil,Los Angeles,United States,1
+1997,Lindlar,Germany,Lohmar,Germany,1
+1997,Lindlar,Germany,Overath,Germany,1
+1997,Lindlar,Germany,Wuppertal,Germany,4
+1997,Livingston,United States,Mercer,United States,1
+1997,Livingston,United States,Nkonkobe,South Africa,2
+1997,Livingston,United States,Oakland,United States,1
+1997,Livingston,United States,Ouachita,United States,1
+1997,Livingston,United States,Pittsburg,United States,1
+1997,Livingston,United States,Wayne,United States,3
+1997,Lohmar,Germany,Overath,Germany,1
+1997,Lohmar,Germany,Wuppertal,Germany,4
+1997,London,United Kingdom,São Carlos,Brazil,2
+1997,Los Angeles,United States,Nkonkobe,South Africa,1
+1997,Los Angeles,United States,Oakland,United States,1
+1997,Los Angeles,United States,Santiago,Chile,2
+1997,Los Angeles,United States,Se,Brazil,2
+1997,Los Angeles,United States,Shanghai,China,1
+1997,Los Angeles,United States,Washtenaw,United States,1
+1997,Lucas,United States,Warren,United States,1
+1997,Lucknow,India,Sakoli,India,14
+1997,Lyngby-Taarbæk,Denmark,Matriz,Brazil,3
+1997,Lyngby-Taarbæk,Denmark,Rudersdal,Denmark,3
+1997,Macomb,United States,Nkonkobe,South Africa,3
+1997,Macomb,United States,Oakland,United States,1
+1997,Macomb,United States,Oneida,United States,2
+1997,Madrid,Spain,Schwaig b. Nürnberg,Germany,1
+1997,Madrid,Spain,São Domingos,Brazil,1
+1997,Maribyrnong,Australia,Nkonkobe,South Africa,2
+1997,Maribyrnong,Australia,Pinellas,United States,1
+1997,Marin,United States,Montgomery,United States,1
+1997,Marin,United States,Santa Clara,United States,1
+1997,Matriz,Brazil,Rudersdal,Denmark,1
+1997,Mercer,United States,Nkonkobe,South Africa,1
+1997,Mercer,United States,Somerset,United States,1
+1997,Mercer,United States,Wayne,United States,1
+1997,Mexicali,Mexico,Orange,United States,2
+1997,Miami-Dade,United States,Nelson Mandela Bay,South Africa,1
+1997,Middlesex,United States,Mungaoli,India,4
+1997,Milano,Italy,Se,Brazil,1
+1997,Milano,Italy,Tirthalli,India,1
+1997,Milano,Italy,Viadana,Italy,1
+1997,Milwaukee,United States,Monroe,United States,2
+1997,Milwaukee,United States,Ramsey,United States,1
+1997,Milwaukee,United States,Santa Cecília,Brazil,2
+1997,Milwaukee,United States,Washington,United States,1
+1997,Milwaukee,United States,Waukesha,United States,2
+1997,Mississauga,Canada,Vancouver,Canada,3
+1997,Mississauga,Canada,Winnipeg,Canada,1
+1997,Monheim am Rhein,Germany,Oyama,Japan,4
+1997,Monheim am Rhein,Germany,Selters (Westerwald),Germany,4
+1997,Monheim am Rhein,Germany,Shimotsuke,Japan,2
+1997,Monheim am Rhein,Germany,Vinhedo,Brazil,4
+1997,Monheim am Rhein,Germany,Wuppertal,Germany,4
+1997,Monroe,United States,Montgomery,United States,1
+1997,Monroe,United States,Ramsey,United States,2
+1997,Monroe,United States,Shanghai,China,1
+1997,Monroe,United States,Washington,United States,2
+1997,Monterey,United States,München,Germany,2
+1997,Monterey,United States,Planegg,Germany,1
+1997,Monterey,United States,Shanghai,China,1
+1997,Monterrey,Mexico,Saltillo,Mexico,2
+1997,Monterrey,Mexico,San Pedro Garza García,Mexico,7
+1997,Montgomery,United States,Saint Louis,United States,3
+1997,Montgomery,United States,San Diego,United States,3
+1997,Montgomery,United States,Santa Clara,United States,1
+1997,Montgomery,United States,Shanghai,China,1
+1997,Morris,United States,Zhengzhou,China,1
+1997,Mumbai,India,Nanded,India,2
+1997,Mumbai,India,New York,United States,1
+1997,Mumbai,India,Oakland,United States,1
+1997,Mumbai,India,Plön,Germany,1
+1997,Mumbai,India,Port Phillip,Australia,2
+1997,Mumbai,India,Raipur,India,2
+1997,Mumbai,India,Ringerike,Norway,1
+1997,Mumbai,India,Santa Clara,United States,3
+1997,Mumbai,India,Somerset,United States,1
+1997,Mumbai,India,Thane,India,6
+1997,Mumbai,India,Union,United States,5
+1997,Mysore,India,Richmond,United States,1
+1997,München,Germany,Planegg,Germany,2
+1997,München,Germany,Shanghai,China,2
+1997,Nanded,India,Raipur,India,2
+1997,Nanded,India,Santa Clara,United States,2
+1997,Nanjing,China,Shanghai,China,1
+1997,Nanjing,China,Shenzhen,China,1
+1997,Nanjing,China,Xi'an,China,1
+1997,Neuss,Germany,Remseck am Neckar,Germany,1
+1997,New Castle,United States,Ravensburg,Germany,1
+1997,New Castle,United States,Rohrendorf bei Krems,Austria,1
+1997,New Castle,United States,Sankt Pölten,Austria,1
+1997,New Castle,United States,Se,Brazil,1
+1997,New Castle,United States,Shanghai,China,4
+1997,New York,United States,Union,United States,1
+1997,Niagara,United States,Se,Brazil,1
+1997,Nicolás Romero,Mexico,Oftersheim,Germany,1
+1997,Nicolás Romero,Mexico,San Agustín Tlaxiaca,Mexico,4
+1997,Nicolás Romero,Mexico,Steenokkerzeel,Belgium,1
+1997,Niterói,Brazil,Vila Isabel,Brazil,2
+1997,Nkonkobe,South Africa,Oakland,United States,5
+1997,Nkonkobe,South Africa,Oneida,United States,3
+1997,Nkonkobe,South Africa,Ouachita,United States,1
+1997,Nkonkobe,South Africa,Pinellas,United States,2
+1997,Nkonkobe,South Africa,Pittsburg,United States,1
+1997,Nkonkobe,South Africa,San Bernardino,United States,2
+1997,Nkonkobe,South Africa,San Juan,United States,1
+1997,Nkonkobe,South Africa,Sonoma,United States,2
+1997,Nkonkobe,South Africa,Washington,United States,1
+1997,Nkonkobe,South Africa,Wayne,United States,5
+1997,Nkonkobe,South Africa,Wuhan,China,1
+1997,Norte,Brazil,Pampulha,Brazil,3
+1997,Oakland,United States,Ouachita,United States,1
+1997,Oakland,United States,Pittsburg,United States,1
+1997,Oakland,United States,Rosales,Mexico,1
+1997,Oakland,United States,Se,Brazil,1
+1997,Oakland,United States,Somerset,United States,1
+1997,Oakland,United States,Washington,United States,1
+1997,Oakland,United States,Wayne,United States,3
+1997,Ocoyucan,Mexico,San Andrés Cholula,Mexico,1
+1997,Odenthal,Germany,Pulheim,Germany,1
+1997,Odenthal,Germany,San Mateo Atenco,Mexico,1
+1997,Oftersheim,Germany,Steenokkerzeel,Belgium,1
+1997,Oostende,Belgium,Würzburg,Germany,2
+1997,Orange,United States,Shanghai,China,1
+1997,Ouachita,United States,Pittsburg,United States,1
+1997,Ouachita,United States,Wayne,United States,2
+1997,Overath,Germany,Wuppertal,Germany,4
+1997,Oyama,Japan,Selters (Westerwald),Germany,2
+1997,Oyama,Japan,Shimotsuke,Japan,1
+1997,Oyama,Japan,Vinhedo,Brazil,2
+1997,Oyama,Japan,Wuppertal,Germany,2
+1997,Pampulha,Brazil,Ra 01,Brazil,2
+1997,Panaji,India,Santa Clara,United States,1
+1997,Philadelphia,United States,Querétaro,Mexico,2
+1997,Pima,United States,Santiago,Chile,1
+1997,Pittsburg,United States,Wayne,United States,2
+1997,Planegg,Germany,Shanghai,China,1
+1997,Plön,Germany,Thane,India,2
+1997,Pomezia,Italy,Santa Bárbara d'Oeste,Brazil,1
+1997,Pori,Finland,Santiago,Chile,2
+1997,Pori,Finland,Ulvila,Finland,2
+1997,Pori,Finland,Vantaa,Finland,2
+1997,Port Phillip,Australia,Union,United States,2
+1997,Porto Alegre,Brazil,Westchester,United States,1
+1997,Prince George,United States,Shanghai,China,1
+1997,Pulheim,Germany,San Mateo Atenco,Mexico,1
+1997,Pune,India,Ranchi,India,4
+1997,Pune,India,Schenectady,United States,8
+1997,Pune,India,Vanderburgh,United States,1
+1997,Querétaro,Mexico,San Luis Potosí,Mexico,1
+1997,Querétaro,Mexico,Santa Cruz de Juventino Rosas,Mexico,1
+1997,Querétaro,Mexico,Soledad de Graciano Sánchez,Mexico,1
+1997,Raipur,India,Santa Clara,United States,2
+1997,Rajpura,India,Uppsala,Sweden,1
+1997,Ramsey,United States,Washington,United States,1
+1997,Ravensburg,Germany,Rohrendorf bei Krems,Austria,1
+1997,Ravensburg,Germany,Sankt Pölten,Austria,1
+1997,Ravensburg,Germany,Se,Brazil,1
+1997,Rodgau,Germany,Shanghai,China,1
+1997,Rohrendorf bei Krems,Austria,Sankt Pölten,Austria,1
+1997,Rohrendorf bei Krems,Austria,Se,Brazil,1
+1997,Saltillo,Mexico,Summit,United States,1
+1997,Saltillo,Mexico,Tepotzotlán,Mexico,1
+1997,San Bernardino,United States,Shenzhen,China,2
+1997,San Bernardino,United States,Sonoma,United States,1
+1997,San Bernardino,United States,Washington,United States,1
+1997,San Luis Potosí,Mexico,Santa Cruz de Juventino Rosas,Mexico,1
+1997,San Luis Potosí,Mexico,Soledad de Graciano Sánchez,Mexico,1
+1997,San Mateo,United States,Santa Clara,United States,2
+1997,San Mateo,United States,Se,Brazil,1
+1997,Sandviken,Sweden,Taboão da Serra,Brazil,1
+1997,Sankt Pölten,Austria,Se,Brazil,1
+1997,Santa Cecília,Brazil,Waukesha,United States,1
+1997,Santa Clara,United States,Zibo,China,1
+1997,Santa Cruz de Juventino Rosas,Mexico,Soledad de Graciano Sánchez,Mexico,1
+1997,Santiago,Chile,Ulvila,Finland,1
+1997,Santiago,Chile,Vantaa,Finland,1
+1997,Santo André,Brazil,São Bernardo do Campo,Brazil,1
+1997,Saratoga,United States,Schenectady,United States,6
+1997,Saratoga,United States,Schoharie,United States,1
+1997,Schenectady,United States,Schoharie,United States,9
+1997,Schwaig b. Nürnberg,Germany,São Domingos,Brazil,1
+1997,Se,Brazil,São Carlos,Brazil,2
+1997,Se,Brazil,Tatuape,Brazil,1
+1997,Selters (Westerwald),Germany,Shimotsuke,Japan,1
+1997,Selters (Westerwald),Germany,Vinhedo,Brazil,3
+1997,Selters (Westerwald),Germany,Wuppertal,Germany,2
+1997,Serra,Brazil,Vitoria,Brazil,9
+1997,Shanghai,China,Shenzhen,China,1
+1997,Shanghai,China,Washtenaw,United States,1
+1997,Shanghai,China,Westchester,United States,1
+1997,Shanghai,China,Worcester,United States,1
+1997,Shanghai,China,Xi'an,China,1
+1997,Shenzhen,China,Suzhou,China,1
+1997,Shenzhen,China,Taiyuan,China,1
+1997,Shenzhen,China,Tokushima,Japan,2
+1997,Shenzhen,China,Travis,United States,5
+1997,Shenzhen,China,Uda,Japan,1
+1997,Shenzhen,China,Xi'an,China,1
+1997,Shenzhen,China,Yokohama,Japan,1
+1997,Shimotsuke,Japan,Vinhedo,Brazil,1
+1997,Shimotsuke,Japan,Wuppertal,Germany,1
+1997,Suzhou,China,Tokushima,Japan,2
+1997,Suzhou,China,Uda,Japan,1
+1997,Suzhou,China,Yokohama,Japan,1
+1997,São Caetano do Sul,Brazil,Washtenaw,United States,2
+1997,Taiyuan,China,Travis,United States,3
+1997,Tirthalli,India,Viadana,Italy,1
+1997,Tokushima,Japan,Uda,Japan,2
+1997,Tokushima,Japan,Yokohama,Japan,2
+1997,Uda,Japan,Yokohama,Japan,1
+1997,Ulvila,Finland,Vantaa,Finland,1
+1997,Vancouver,Canada,Winnipeg,Canada,1
+1997,Vinhedo,Brazil,Wuppertal,Germany,2

@@ -1,0 +1,527 @@
+year,person_id,city,country
+1986,0,Beijing,China
+1986,1571,Mumbai,India
+1986,1572,Mumbai,India
+1986,1574,Bombay,India
+1986,1575,Mumbai,India
+1986,103017,Brussel,Belgium
+1986,103018,León,Mexico
+1986,103019,Brussel,Belgium
+1986,103020,Zemst,Belgium
+1986,103021,Gent,Belgium
+1986,103023,Gent,Belgium
+1986,268967,Beijing,China
+1986,269848,Fuzhou,China
+1986,292919,Brussel,Belgium
+1986,292920,León,Mexico
+1986,292921,Brussel,Belgium
+1986,555119,City of Cape Town,South Africa
+1986,2255243,Lyon,France
+1986,2255244,Villeurbanne,France
+1986,2394058,City of Johannesburg,South Africa
+1986,2421756,Idstein,Germany
+1986,2421757,Marburg,Germany
+1986,2424117,Mornant,France
+1986,2432631,Mumbai,India
+1986,2475209,Odenthal,Germany
+1986,2493683,Bombay,India
+1986,2517703,Gagny,France
+1986,2533979,Mumbai,India
+1986,2533980,Mumbai,India
+1986,2533981,Mumbai,India
+1986,2533982,Mumbai,India
+1986,2533983,Bombay,India
+1986,2533986,Mumbai,India
+1986,2533988,Mumbai,India
+1986,2533989,Bombay,India
+1986,2533990,Mumbai,India
+1986,2533992,Mumbai,India
+1986,2535694,Monterrey,Mexico
+1986,2535695,Monterrey,Mexico
+1986,2535696,Monterrey,Mexico
+1986,2538456,Hofheim am Taunus,Germany
+1986,2539394,Jincheng,China
+1986,2539448,Mumbai,India
+1986,2539449,Mumbai,India
+1986,2539450,Idstein,Germany
+1986,2539542,Shanghai,China
+1986,2539730,Tianshui,China
+1986,2539731,Tianshui,China
+1986,2539737,Dêqên,China
+1986,2539879,Ekurhuleni,South Africa
+1986,2543017,Stuttgart,Germany
+1986,2543018,Stuttgart,Germany
+1986,2543019,Campinas,Brazil
+1986,2543197,Shanghai,China
+1986,2543198,Shanghai,China
+1986,2543261,Ankara,Turkey
+1986,2543262,Ankara,Turkey
+1986,2548665,Santiago,Chile
+1986,2551660,Qinhuangdao,China
+1986,2551661,Beijing,China
+1986,2551663,Beijing,China
+1986,2551664,Qinhuangdao,China
+1986,2552574,Königstein,Germany
+1986,2552575,Suzano,Brazil
+1986,2552576,Hofheim am Taunus,Germany
+1986,2555524,Trivandrum,India
+1986,2557174,City of Tshwane,South Africa
+1986,2558373,Shanghai,China
+1986,2558374,Shanghai,China
+1986,2558375,Shanghai,China
+1986,2561135,Toulouse,France
+1986,2561136,Jaboatão dos Guararapes,Brazil
+1986,2561137,Auzeville-Tolosane,France
+1986,2564582,City of Cape Town,South Africa
+1986,2565394,Ephraim Mogale,South Africa
+1986,2565395,Ekurhuleni,South Africa
+1986,2566304,Ethekwini,South Africa
+1986,2566748,City of Tshwane,South Africa
+1986,2566749,City of Tshwane,South Africa
+1986,2566808,City of Johannesburg,South Africa
+1986,2566927,São José dos Campos,Brazil
+1986,2567216,City of Cape Town,South Africa
+1986,2567481,City of Johannesburg,South Africa
+1986,2567778,Jinan,China
+1986,2567858,Shanghai,China
+1986,2568510,George,South Africa
+1986,2568511,City of Johannesburg,South Africa
+1986,2568512,City of Cape Town,South Africa
+1986,2568584,Ethekwini,South Africa
+1986,2571651,City of Johannesburg,South Africa
+1986,2571652,Nxuba,South Africa
+1986,2572008,Ethekwini,South Africa
+1986,2572238,Campo Belo,Brazil
+1986,2572326,City of Tshwane,South Africa
+1986,2572327,Ethekwini,South Africa
+1986,2572328,The Msunduzi,South Africa
+1986,2574191,Pardi,India
+1986,2574192,Pardi,India
+1986,2574193,Pardi,India
+1986,2574194,Pardi,India
+1986,2574196,Valsad,India
+1986,2574197,Valsad,India
+1986,2574198,Valsad,India
+1986,2576626,City of Johannesburg,South Africa
+1986,2576935,City of Johannesburg,South Africa
+1986,2577223,Udagamandalam,India
+1986,2577309,Ekurhuleni,South Africa
+1986,2578353,Buffalo City,South Africa
+1986,2578570,Jardim Paulista,Brazil
+1986,2579180,Izmir,Turkey
+1986,2579423,City of Johannesburg,South Africa
+1986,2579424,City of Cape Town,South Africa
+1986,2579862,Zhanjiang,China
+1986,2580768,Pune,India
+1986,2580769,Pune,India
+1986,2580770,Pune,India
+1986,2580771,Pune,India
+1986,2580999,Ekurhuleni,South Africa
+1986,2581000,Ekurhuleni,South Africa
+1986,2581174,Mangaung,South Africa
+1986,2594320,Centro-Sul,Brazil
+1986,2594321,Centro-Sul,Brazil
+1986,2595646,Breuillet,France
+1986,2595647,Naucalpan de Juárez,Mexico
+1986,2597053,Brazilia,Brazil
+1986,2597376,Petrópolis,Brazil
+1986,2597931,Santo Amaro,Brazil
+1986,2599309,Tijuca,Brazil
+1986,2599310,Joinville,Brazil
+1986,2599311,Vila Mariana,Brazil
+1986,2599312,Joinville,Brazil
+1986,2599313,Copacabana,Brazil
+1986,2599314,Joinville,Brazil
+1986,2599315,Joinville,Brazil
+1986,2599316,Joinville,Brazil
+1986,2599992,São Caetano do Sul,Brazil
+1986,2600860,Guangzhou,China
+1986,2602854,Butanta,Brazil
+1986,2603427,Mumbai,India
+1986,2603429,Bombay,India
+1986,2605818,Dortmund,Germany
+1986,2606471,Jacareí,Brazil
+1986,2608488,Mumbai,India
+1986,2608489,Mumbai,India
+1986,2608490,Bombay,India
+1986,2608492,Mumbai,India
+1986,2615158,Mumbai,India
+1986,2615159,Mumbai,India
+1986,2615160,Mumbai,India
+1986,2615161,Marburg,Germany
+1986,2615799,Mumbai,India
+1986,2615800,Mumbai,India
+1986,2616747,Mumbai,India
+1986,2616748,Mumbai,India
+1986,2616749,Mumbai,India
+1986,2616750,Bombay,India
+1986,2616751,Mumbai,India
+1986,2617360,Beijing,China
+1986,2619548,Botafogo,Brazil
+1986,2619549,Krefeld,Germany
+1986,2621386,Erkrath,Germany
+1986,2621387,Erkrath,Germany
+1986,2621389,Erkrath,Germany
+1986,2621390,City of Cape Town,South Africa
+1986,2621391,Bad Soden am Taunus,Germany
+1986,2621632,Jülich,Germany
+1986,2621633,Lagoa,Brazil
+1986,2621634,Aachen,Germany
+1986,2621635,Brecht,Germany
+1986,2629918,Kunming,China
+1986,2633239,Fushun,China
+1986,2640673,City of Johannesburg,South Africa
+1986,2640895,Dongtai,China
+1986,2651289,Karlskoga,Sweden
+1986,2651290,Shanghai,China
+1986,2659410,Paris,France
+1986,2661519,Botafogo,Brazil
+1986,2661561,Plestin-les-Grèves,France
+1986,2661562,Culiacán,Mexico
+1986,2661563,Louannec,France
+1986,5230788,Parker,United States
+1986,5230789,City of Cape Town,South Africa
+1986,5248686,City of Cape Town,South Africa
+1986,5281026,Beijing,China
+1986,5281027,Beijing,China
+1986,5281028,Beijing,China
+1986,5281029,Beijing,China
+1986,5306095,Berlin,Germany
+1986,5306097,Berlin,Germany
+1986,5326120,Monterrey,Mexico
+1986,5352966,Se,Brazil
+1986,5352967,Se,Brazil
+1986,5361304,Poquoson,United States
+1986,5387342,New York,United States
+1986,5401501,Nkonkobe,South Africa
+1986,5401502,Nkonkobe,South Africa
+1986,5401503,Nkonkobe,South Africa
+1986,5401504,Nkonkobe,South Africa
+1986,5401505,Nkonkobe,South Africa
+1986,5432835,Se,Brazil
+1986,5432836,Se,Brazil
+1986,5447006,Berlin,Germany
+1986,5447007,City of Tshwane,South Africa
+1986,5447008,City of Tshwane,South Africa
+1986,5469555,Monterrey,Mexico
+1986,5483387,City of Johannesburg,South Africa
+1986,5506807,City of Johannesburg,South Africa
+1986,5506808,City of Tshwane,South Africa
+1986,5578711,Morris,United States
+1986,5583315,Joinville,Brazil
+1986,5583316,Joinville,Brazil
+1986,5583317,Joinville,Brazil
+1986,5588528,Hennepin,United States
+1986,5605057,Monterrey,Mexico
+1986,5640225,Halifax,Canada
+1986,5640226,Halifax,Canada
+1986,5640227,Xinmin,China
+1986,5656430,Nkonkobe,South Africa
+1986,5670982,Jefferson,United States
+1986,5688956,Centro,Brazil
+1986,5688957,Centro,Brazil
+1986,5688958,Centro,Brazil
+1986,5688959,Centro,Brazil
+1986,5688960,Centro,Brazil
+1986,5694086,Nkonkobe,South Africa
+1986,5710861,Beijing,China
+1986,5710862,Beijing,China
+1986,5710863,Beijing,China
+1986,5759690,City of Johannesburg,South Africa
+1986,5797131,Nkonkobe,South Africa
+1986,5797132,Oakland,United States
+1986,5862669,Joinville,Brazil
+1986,5870486,Nkonkobe,South Africa
+1986,5875604,Nkonkobe,South Africa
+1986,5908828,Santa Clara,United States
+1986,5918155,Centro,Brazil
+1986,5947810,Santa Clara,United States
+1986,5979913,Montgomery,United States
+1986,5999866,Xi'an,China
+1986,5999867,Xi'an,China
+1986,6010115,Poquoson,United States
+1986,6021289,Distrito Federal,Mexico
+1986,6021290,Santa Clara,United States
+1986,6028178,Placer,United States
+1986,6031867,Beijing,China
+1986,6073045,Brantford,Canada
+1986,6078785,Onondaga,United States
+1986,6087215,Cadereyta Jiménez,Mexico
+1986,6088663,Ramsey,United States
+1986,6099215,Distrito Federal,Mexico
+1986,6099216,Distrito Federal,Mexico
+1986,6106773,Centro-Sul,Brazil
+1986,6106774,Centro-Sul,Brazil
+1986,6129648,Tianjin,China
+1986,6135419,Shanghai,China
+1986,6135420,Morris,United States
+1986,6143668,Joinville,Brazil
+1986,6143669,Joinville,Brazil
+1986,6143670,Joinville,Brazil
+1986,6151512,Sainte-Anne-des-Lacs,Canada
+1986,6151514,City of Cape Town,South Africa
+1986,6218001,City of Johannesburg,South Africa
+1986,6260846,Beijing,China
+1986,6281887,Chengdu,China
+1986,6290952,San Diego,United States
+1986,6374658,Saulx-les-Chartreux,France
+1986,6374659,Paris,France
+1986,6374660,Centro,Brazil
+1986,6374661,Centro,Brazil
+1986,6388159,Matriz,Brazil
+1986,6388160,Centro,Brazil
+1986,6389977,Campinas,Brazil
+1986,6389978,Centro,Brazil
+1986,6389979,São Mateus do Sul,Brazil
+1986,6389980,São José dos Campos,Brazil
+1986,6389981,São Mateus do Sul,Brazil
+1986,6389982,Matriz,Brazil
+1986,6389983,Matriz,Brazil
+1986,6389984,São Mateus do Sul,Brazil
+1986,6389985,Matriz,Brazil
+1986,6389986,Centro,Brazil
+1986,6389987,São Mateus do Sul,Brazil
+1986,6389988,São Mateus do Sul,Brazil
+1986,6398402,Wayne,United States
+1986,6638433,Monterrey,Mexico
+1986,6646459,Aracaju,Brazil
+1986,6646460,Aracaju,Brazil
+1986,6652038,San Mateo,United States
+1986,6729279,Atizapán de Zaragoza,Mexico
+1986,6790958,Davidson,United States
+1986,6797535,Tai'an,China
+1986,6833598,Nkonkobe,South Africa
+1986,6833599,Wayne,United States
+1986,6854857,Oakland,United States
+1986,6876396,Trivandrum,India
+1986,6882800,Middlesex,United States
+1986,6935919,Monterrey,Mexico
+1986,6992684,Davison,United States
+1986,7000206,Beijing,China
+1986,7000207,Beijing,China
+1986,7000208,Essex,United States
+1986,7032859,San Pedro Garza García,Mexico
+1986,7144323,New York,United States
+1986,7243173,Chandigarh,India
+1986,7280847,Suffolk,United States
+1986,7280848,Lafayette,United States
+1986,7315738,City of Johannesburg,South Africa
+1986,7471523,City of Tshwane,South Africa
+1986,7493335,Orange,United States
+1986,7693924,Saltillo,Mexico
+1986,7962821,Hangzhou,China
+1986,8273372,Matriz,Brazil
+1986,8283624,Plymouth,United States
+1986,8401491,City of Johannesburg,South Africa
+1986,8432005,Apodaca,Mexico
+1986,8625813,Distrito Federal,Mexico
+1986,8922665,El Paso,United States
+1986,9010893,Nkonkobe,South Africa
+1986,9047532,Stanislaus,United States
+1986,9082929,Banera,India
+1986,9298416,Saltillo,Mexico
+1986,9299168,Monterrey,Mexico
+1986,9343565,Nadadores,Mexico
+1986,9343566,Nadadores,Mexico
+1986,9423914,Mogale City,South Africa
+1986,9451063,Hermosillo,Mexico
+1986,9486198,Santiago,Chile
+1986,9495822,Monterrey,Mexico
+1986,9533690,Matriz,Brazil
+1986,9659801,Orange,United States
+1986,9668718,Distrito Federal,Mexico
+1986,9729544,Oakland,United States
+1986,9730205,Saltillo,Mexico
+1986,9834142,Monterrey,Mexico
+1986,9959389,Monterrey,Mexico
+1986,10061049,Nkonkobe,South Africa
+1986,10067540,Saltillo,Mexico
+1986,10075941,Nkonkobe,South Africa
+1986,10076306,Shanghai,China
+1986,10081283,Drakenstein,South Africa
+1986,10095921,Vinukonda,India
+1986,10095922,Vinukonda,India
+1986,10095923,Vinukonda,India
+1986,10095924,Vinukonda,India
+1986,10095925,Vinukonda,India
+1986,10098751,Middlesex,United States
+1986,10109219,Nadadores,Mexico
+1986,10110435,Nkonkobe,South Africa
+1986,10110436,Saint Louis,United States
+1986,10117684,Nkonkobe,South Africa
+1986,10117685,Nkonkobe,South Africa
+1986,10117686,Oakland,United States
+1986,10118515,Beijing,China
+1986,10118516,Ramsey,United States
+1986,10131572,City of Cape Town,South Africa
+1986,10131573,City of Cape Town,South Africa
+1986,10132551,San Pedro Garza García,Mexico
+1986,10132552,Guadalupe,Mexico
+1986,10132553,San Pedro Garza García,Mexico
+1986,10145541,City of Johannesburg,South Africa
+1986,10155494,Mumbai,India
+1986,10166754,Nkandla,South Africa
+1986,10171518,Ensenada,Mexico
+1986,10178277,Apodaca,Mexico
+1986,10178278,Monterrey,Mexico
+1986,10181565,Distrito Federal,Mexico
+1986,10184526,Requinao,Chile
+1986,10184527,Requinao,Chile
+1986,10192422,Guangzhou,China
+1986,10192423,Guangzhou,China
+1986,10195132,Zengcheng,China
+1986,10195133,Zengcheng,China
+1986,10199239,Lagos de Moreno,Mexico
+1986,10209864,Huixquilucan,Mexico
+1986,10223392,Tecumseh,Canada
+1986,10228537,San Diego,United States
+1986,10228538,Cuernavaca,Mexico
+1986,10229734,Chengdu,China
+1986,10229735,Baltimore,United States
+1986,10229736,Norfolk,United States
+1986,10233073,Rosales,Mexico
+1986,10239400,Distrito Federal,Mexico
+1986,10245911,San Pedro Garza García,Mexico
+1986,10250447,Bhopal,India
+1986,10253525,City of Tshwane,South Africa
+1986,10253526,City of Tshwane,South Africa
+1986,10263071,Distrito Federal,Mexico
+1986,10266280,Jefferson,United States
+1986,10268094,City of Johannesburg,South Africa
+1986,10268095,Rustenburg,South Africa
+1986,10282484,Santa Clara,United States
+1986,10288548,City of Cape Town,South Africa
+1986,10295212,Shanghai,China
+1986,10295213,Shanghai,China
+1986,10303581,Bhopal,India
+1986,10305525,Morelia,Mexico
+1986,10305526,Distrito Federal,Mexico
+1986,10305527,Distrito Federal,Mexico
+1986,10305528,Distrito Federal,Mexico
+1986,10310474,Monterrey,Mexico
+1986,10318540,Fairfield,United States
+1986,10318541,Nama Khoi,South Africa
+1986,10318542,Mossel Bay,South Africa
+1986,10319667,City of Johannesburg,South Africa
+1986,10319668,City of Tshwane,South Africa
+1986,10319669,City of Tshwane,South Africa
+1986,10323351,San Pedro Garza García,Mexico
+1986,10323352,Monterrey,Mexico
+1986,10328165,Zapopan,Mexico
+1986,10333274,Campinas,Brazil
+1986,10333275,Chittenden,United States
+1986,10334692,Monterrey,Mexico
+1986,10341375,Pirque,Chile
+1986,10341376,Santiago,Chile
+1986,10341377,Vina del Mar,Chile
+1986,10343425,Mogale City,South Africa
+1986,10346557,Ingham,United States
+1986,10349677,Ekurhuleni,South Africa
+1986,10353881,Tecumseh,Canada
+1986,10353882,Nkonkobe,South Africa
+1986,10368775,Ethekwini,South Africa
+1986,10369047,Hinds,United States
+1986,10370228,Chengdu,China
+1986,10376452,Mumbai,India
+1986,10377060,Centro,Brazil
+1986,10377061,Centro,Brazil
+1986,10385992,Bangalore,India
+1986,10385993,Bangalore,India
+1986,10385994,Bangalore,India
+1986,10385995,Bangalore,India
+1986,10389443,City of Cape Town,South Africa
+1986,10392854,Etawah,India
+1986,10393826,Istanbul,Turkey
+1986,10395425,Haifa,Israel
+1986,10395426,Mumbai,India
+1986,10395427,Hennepin,United States
+1986,10398135,Monterrey,Mexico
+1986,10399642,"Weining Yi, Hui and Miao",China
+1986,10399643,"Weining Yi, Hui and Miao",China
+1986,10401195,Valsad,India
+1986,10401196,Valsad,India
+1986,10401197,Valsad,India
+1986,10401198,Bharuch,India
+1986,10419190,City of Cape Town,South Africa
+1986,10433351,Beijing,China
+1986,10433352,Beijing,China
+1986,10433353,Beijing,China
+1986,10439129,Atizapán de Zaragoza,Mexico
+1986,10439130,Atizapán de Zaragoza,Mexico
+1986,10441572,San Pedro Garza García,Mexico
+1986,10445416,The Msunduzi,South Africa
+1986,10451827,Varanasi,India
+1986,10451828,Montgomery,United States
+1986,10451837,City of Tshwane,South Africa
+1986,10454148,City of Cape Town,South Africa
+1986,10454149,City of Cape Town,South Africa
+1986,10460312,Santiago,Chile
+1986,10467125,Alipur,India
+1986,10474303,City of Johannesburg,South Africa
+1986,10475819,Santiago,Chile
+1986,10475925,Nanjing,China
+1986,10501738,Distrito Federal,Mexico
+1986,10505027,Se,Brazil
+1986,10514698,Distrito Federal,Mexico
+1986,10519118,Saint Louis,United States
+1986,10519119,Oakland,United States
+1986,10525153,Rustenburg,South Africa
+1986,10526818,City of Johannesburg,South Africa
+1986,10531509,Monterrey,Mexico
+1986,10531510,Monterrey,Mexico
+1986,10553874,San Pedro Garza García,Mexico
+1986,10553875,San Pedro Garza García,Mexico
+1986,10553876,San Pedro Garza García,Mexico
+1986,10558576,Santiago,Chile
+1986,10559155,Mangaung,South Africa
+1986,10575708,Santiago,Chile
+1986,10580444,Distrito Federal,Mexico
+1986,10592796,Castelo,Brazil
+1986,10592797,Castelo,Brazil
+1986,10596760,Winnebago,United States
+1986,10596761,Comondú,Mexico
+1986,10599026,Carlos Barbosa,Brazil
+1986,10599027,Carlos Barbosa,Brazil
+1986,10605197,Shanghai,China
+1986,13413060,Santa Cruz,Brazil
+1986,15310431,Liyang,China
+1986,15310432,Liyang,China
+1986,15310433,Liyang,China
+1986,15310434,Liyang,China
+1986,15310435,Liyang,China
+1986,15635004,Corinto,Brazil
+1986,15635006,Santa Rita do Sapucaí,Brazil
+1986,15635014,Campinas,Brazil
+1986,15635018,Centro,Brazil
+1986,15635019,Joinville,Brazil
+1986,15635020,Paraíso,Brazil
+1986,15635022,Copacabana,Brazil
+1986,15635023,Joinville,Brazil
+1986,15635024,Joinville,Brazil
+1986,15635025,Joinville,Brazil
+1986,15635026,Sudeste,Brazil
+1986,15641118,Botafogo,Brazil
+1986,15641122,Campinas,Brazil
+1986,15641124,Campinas,Brazil
+1986,15641134,Botafogo,Brazil
+1986,15641135,Lagoa,Brazil
+1986,16157282,Clausthal-Zellerfeld,Germany
+1986,16157283,Tome,Chile
+1986,25667791,Charnwood,United Kingdom
+1986,25667792,Rustenburg,South Africa
+1986,26315324,Chengdu,China
+1986,44855970,Bhubaneshwar,India
+1986,44855971,Bhubaneshwar,India
+1986,44855972,Bhubaneshwar,India
+1986,44856072,Hyderabad,India
+1986,44856073,Hyderabad,India
+1986,44856074,Hyderabad,India
+1986,44856075,Hyderabad,India
+1986,44856076,Hyderabad,India
+1986,44856522,Mumbai,India
+1986,44856533,City of Cape Town,South Africa
+1986,44857802,Nelson Mandela Bay,South Africa
+1986,47007212,Bombay,India
+1986,47107342,Mumbai,India
+1986,47122536,Mumbai,India
+1986,48761104,Cambuci,Brazil

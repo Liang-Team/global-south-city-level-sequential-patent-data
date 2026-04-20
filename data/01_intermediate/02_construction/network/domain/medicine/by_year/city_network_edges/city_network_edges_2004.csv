@@ -1,0 +1,965 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+2004,Ahmadabad,IN,India,Gwinnett,US,United States,1
+2004,Alachua,US,United States,Lucknow,IN,India,3
+2004,Alachua,US,United States,Wuhan,CN,China,2
+2004,Alameda,US,United States,Beijing,CN,China,1
+2004,Alameda,US,United States,Boulder,US,United States,1
+2004,Alameda,US,United States,Centro-Sul,BR,Brazil,3
+2004,Alameda,US,United States,Delhi,IN,India,4
+2004,Alameda,US,United States,Durham,US,United States,2
+2004,Alameda,US,United States,Fort Tondiarpet,IN,India,8
+2004,Alameda,US,United States,Gurgaon,IN,India,4
+2004,Alameda,US,United States,Montgomery,US,United States,5
+2004,Alameda,US,United States,Mumbai,IN,India,1
+2004,Alameda,US,United States,Nanjing,CN,China,3
+2004,Alameda,US,United States,New London,US,United States,1
+2004,Alameda,US,United States,Prince George's,US,United States,1
+2004,Alameda,US,United States,San Diego,US,United States,2
+2004,Alameda,US,United States,San Francisco,US,United States,6
+2004,Alameda,US,United States,San Mateo,US,United States,4
+2004,Alameda,US,United States,Santa Clara,US,United States,27
+2004,Alameda,US,United States,Suffolk,US,United States,1
+2004,Alameda,US,United States,Washington,US,United States,3
+2004,Alameda,US,United States,Whatcom,US,United States,1
+2004,Alameda,US,United States,Wuxi,CN,China,1
+2004,Albany,US,United States,Istanbul,TR,Turkey,1
+2004,Albany,US,United States,Saratoga,US,United States,3
+2004,Alibag,IN,India,Bombay,IN,India,1
+2004,Alibag,IN,India,Khammam,IN,India,1
+2004,Alibag,IN,India,Mumbai,IN,India,1
+2004,Alibag,IN,India,Thane,IN,India,2
+2004,Alipur,IN,India,Fayette,US,United States,1
+2004,Alipur,IN,India,Rockingham,US,United States,1
+2004,Alipur,IN,India,Saint Louis,US,United States,3
+2004,Allegheny,US,United States,Shenzhen,CN,China,1
+2004,Allegheny,US,United States,Westmoreland,US,United States,1
+2004,Allerød,DK,Denmark,Beijing,CN,China,4
+2004,Alto de Pinheiros,BR,Brazil,Butanta,BR,Brazil,2
+2004,Alto de Pinheiros,BR,Brazil,Cidade Ademar,BR,Brazil,1
+2004,Alto de Pinheiros,BR,Brazil,Consolação,BR,Brazil,1
+2004,Alto de Pinheiros,BR,Brazil,Jabaquara,BR,Brazil,1
+2004,Alto de Pinheiros,BR,Brazil,Osasco,BR,Brazil,1
+2004,Alto de Pinheiros,BR,Brazil,Rio Pequeno,BR,Brazil,1
+2004,Alto de Pinheiros,BR,Brazil,Santo Amaro,BR,Brazil,1
+2004,Alto de Pinheiros,BR,Brazil,Vila Formosa,BR,Brazil,1
+2004,Alto de Pinheiros,BR,Brazil,Vila Guilherme,BR,Brazil,1
+2004,Alto de Pinheiros,BR,Brazil,Vila Mariana,BR,Brazil,1
+2004,Ambala,IN,India,Chengalpattu,IN,India,1
+2004,Ambala,IN,India,Delhi,IN,India,5
+2004,Ambala,IN,India,Faridabad,IN,India,3
+2004,Ambala,IN,India,Varanasi,IN,India,5
+2004,Ambala,IN,India,Wien,AT,Austria,3
+2004,Amravati,IN,India,Baba Bakala,IN,India,1
+2004,Amravati,IN,India,Gurgaon,IN,India,1
+2004,Anand,IN,India,Betton,FR,France,3
+2004,Anand,IN,India,Melesse,FR,France,3
+2004,Anand,IN,India,Mordelles,FR,France,3
+2004,Anand,IN,India,Pacé,FR,France,6
+2004,Anand,IN,India,Paris,FR,France,6
+2004,Anand,IN,India,Vadodara,IN,India,12
+2004,Anqing,CN,China,Champaign,US,United States,3
+2004,Antony,FR,France,Juziers,FR,France,1
+2004,Antony,FR,France,Meudon,FR,France,1
+2004,Antony,FR,France,Paris,FR,France,2
+2004,Antony,FR,France,U.T.P. Marista,BR,Brazil,1
+2004,Antony,FR,France,U.T.P. Oeste,BR,Brazil,1
+2004,Antwerpen,BE,Belgium,Centro-Sul,BR,Brazil,1
+2004,Antwerpen,BE,Belgium,Herenthout,BE,Belgium,1
+2004,Antwerpen,BE,Belgium,Montgomery,US,United States,2
+2004,Antwerpen,BE,Belgium,San Diego,US,United States,1
+2004,Arapahoe,US,United States,Beijing,CN,China,1
+2004,Arapahoe,US,United States,Bergen,US,United States,1
+2004,Arapahoe,US,United States,New York,US,United States,4
+2004,Arapahoe,US,United States,Sapporo,JP,Japan,1
+2004,Arapahoe,US,United States,Suffolk,US,United States,1
+2004,Araxá,BR,Brazil,Centro-Sul,BR,Brazil,1
+2004,Araxá,BR,Brazil,Iretama,BR,Brazil,1
+2004,Araxá,BR,Brazil,Santo André,BR,Brazil,1
+2004,Araxá,BR,Brazil,Tres Aliancas,BR,Brazil,1
+2004,Araxá,BR,Brazil,Unidade Territorial VII,BR,Brazil,1
+2004,Aricanduva,BR,Brazil,Campo Grande,BR,Brazil,1
+2004,Aricanduva,BR,Brazil,Portao,BR,Brazil,1
+2004,Arth,CH,Switzerland,Beijing,CN,China,2
+2004,Arth,CH,Switzerland,Oberburg,CH,Switzerland,1
+2004,Ashti,IN,India,Franklin,US,United States,3
+2004,Ashti,IN,India,Santa Clara,US,United States,15
+2004,Atibaia,BR,Brazil,Florianopolis,BR,Brazil,1
+2004,Aurangabad,IN,India,Basel,CH,Switzerland,2
+2004,Aurangabad,IN,India,Dadri,IN,India,1
+2004,Aurangabad,IN,India,Douglas,US,United States,3
+2004,Aurangabad,IN,India,Jalna,IN,India,4
+2004,Aurangabad,IN,India,Melbourne,AU,Australia,1
+2004,Baba Bakala,IN,India,Chhindwara,IN,India,1
+2004,Baba Bakala,IN,India,Delhi,IN,India,6
+2004,Baba Bakala,IN,India,Glasgow,GB,United Kingdom,1
+2004,Baba Bakala,IN,India,Gurgaon,IN,India,2
+2004,Baba Bakala,IN,India,Hyderabad,IN,India,1
+2004,Baba Bakala,IN,India,Muzaffarpur,IN,India,1
+2004,Baltimore,US,United States,Hamilton,CA,Canada,1
+2004,Baltimore,US,United States,Lincoln,CA,Canada,1
+2004,Baltimore,US,United States,Niagara Falls,CA,Canada,1
+2004,Baltimore,US,United States,Nkonkobe,ZA,South Africa,1
+2004,Bangalore,IN,India,Bombay,IN,India,3
+2004,Bangalore,IN,India,Cape May,US,United States,3
+2004,Bangalore,IN,India,Churchill,US,United States,3
+2004,Bangalore,IN,India,Cuddalore,IN,India,1
+2004,Bangalore,IN,India,Fairfax,US,United States,1
+2004,Bangalore,IN,India,Fayette,US,United States,1
+2004,Bangalore,IN,India,Greenville,US,United States,1
+2004,Bangalore,IN,India,Jefferson,US,United States,1
+2004,Bangalore,IN,India,Lucknow,IN,India,2
+2004,Bangalore,IN,India,Marcy-l'Étoile,FR,France,4
+2004,Bangalore,IN,India,Middlesex,US,United States,3
+2004,Bangalore,IN,India,Mumbai,IN,India,4
+2004,Bangalore,IN,India,Reimerswaal,NL,Netherlands,2
+2004,Bangalore,IN,India,Saint Louis,US,United States,3
+2004,Bangalore,IN,India,Tholen,NL,Netherlands,2
+2004,Bangalore,IN,India,Vanderburgh,US,United States,4
+2004,Barao de Geraldo,BR,Brazil,Campinas,BR,Brazil,13
+2004,Barao de Geraldo,BR,Brazil,Erechim,BR,Brazil,1
+2004,Barao de Geraldo,BR,Brazil,Vila Andrade,BR,Brazil,1
+2004,Barra da Tijuca,BR,Brazil,Ramos,BR,Brazil,8
+2004,Barra do Turvo,BR,Brazil,Blumenau,BR,Brazil,1
+2004,Barra do Turvo,BR,Brazil,Piracicaba,BR,Brazil,1
+2004,Barra do Turvo,BR,Brazil,Tres Aliancas,BR,Brazil,1
+2004,Basel,CH,Switzerland,Beijing,CN,China,1
+2004,Basel,CH,Switzerland,Dadri,IN,India,2
+2004,Basel,CH,Switzerland,Douglas,US,United States,6
+2004,Basel,CH,Switzerland,Melbourne,AU,Australia,2
+2004,Beijing,CN,China,Bergen,US,United States,1
+2004,Beijing,CN,China,Brussel,BE,Belgium,1
+2004,Beijing,CN,China,Butler,US,United States,1
+2004,Beijing,CN,China,Carrickfergus,GB,United Kingdom,1
+2004,Beijing,CN,China,Changchun,CN,China,17
+2004,Beijing,CN,China,Changzhou,CN,China,1
+2004,Beijing,CN,China,Chengdu,CN,China,3
+2004,Beijing,CN,China,Chengdu Shì,CN,China,1
+2004,Beijing,CN,China,Chester,US,United States,2
+2004,Beijing,CN,China,Chilgok,KR,South Korea,2
+2004,Beijing,CN,China,Coleraine,GB,United Kingdom,1
+2004,Beijing,CN,China,Daegu,KR,South Korea,13
+2004,Beijing,CN,China,Daejeon,KR,South Korea,9
+2004,Beijing,CN,China,Dane,US,United States,2
+2004,Beijing,CN,China,Edingen-Neckarhausen,DE,Germany,1
+2004,Beijing,CN,China,Erlangen,DE,Germany,6
+2004,Beijing,CN,China,Flintbek,DE,Germany,2
+2004,Beijing,CN,China,Frederick,US,United States,4
+2004,Beijing,CN,China,Fuzhou,CN,China,1
+2004,Beijing,CN,China,Goheung,KR,South Korea,1
+2004,Beijing,CN,China,Gwinnett,US,United States,3
+2004,Beijing,CN,China,Hangzhou,CN,China,2
+2004,Beijing,CN,China,Heidelberg,DE,Germany,2
+2004,Beijing,CN,China,Hunchun,CN,China,1
+2004,Beijing,CN,China,Jeonju,KR,South Korea,5
+2004,Beijing,CN,China,Jindo,KR,South Korea,5
+2004,Beijing,CN,China,Larimer,US,United States,1
+2004,Beijing,CN,China,Lianyungang,CN,China,1
+2004,Beijing,CN,China,Meishan,CN,China,1
+2004,Beijing,CN,China,Mercer,US,United States,3
+2004,Beijing,CN,China,Mid Suffolk,GB,United Kingdom,1
+2004,Beijing,CN,China,Montgomery,US,United States,2
+2004,Beijing,CN,China,Morris,US,United States,1
+2004,Beijing,CN,China,Nanjing,CN,China,2
+2004,Beijing,CN,China,New York,US,United States,4
+2004,Beijing,CN,China,Oberburg,CH,Switzerland,1
+2004,Beijing,CN,China,Orange,US,United States,3
+2004,Beijing,CN,China,Runnymede,GB,United Kingdom,1
+2004,Beijing,CN,China,Sacheon,KR,South Korea,1
+2004,Beijing,CN,China,San Diego,US,United States,9
+2004,Beijing,CN,China,Santa Clara,US,United States,1
+2004,Beijing,CN,China,Sapporo,JP,Japan,1
+2004,Beijing,CN,China,Seosan,KR,South Korea,4
+2004,Beijing,CN,China,Seoul,KR,South Korea,4
+2004,Beijing,CN,China,Shanghai,CN,China,13
+2004,Beijing,CN,China,Shenzhen,CN,China,3
+2004,Beijing,CN,China,Stevenage,GB,United Kingdom,1
+2004,Beijing,CN,China,Suffolk,US,United States,3
+2004,Beijing,CN,China,Suncheon,KR,South Korea,6
+2004,Beijing,CN,China,Tuttlingen,DE,Germany,1
+2004,Beijing,CN,China,Union,US,United States,1
+2004,Beijing,CN,China,Ventura,US,United States,1
+2004,Beijing,CN,China,Wuxi,CN,China,1
+2004,Beijing,CN,China,Xiamen,CN,China,1
+2004,Beijing,CN,China,Yongin,KR,South Korea,2
+2004,Beijing,CN,China,Zhanjiang,CN,China,1
+2004,Beijing,CN,China,Zürich,CH,Switzerland,2
+2004,Bela Vista,BR,Brazil,Santeny,FR,France,2
+2004,Bela Vista,BR,Brazil,São Lucas,BR,Brazil,1
+2004,Bengui,BR,Brazil,Campinas,BR,Brazil,1
+2004,Bengui,BR,Brazil,Perdizes,BR,Brazil,1
+2004,Bergen,US,United States,New York,US,United States,4
+2004,Bergen,US,United States,Sapporo,JP,Japan,1
+2004,Bergen,US,United States,Suffolk,US,United States,1
+2004,Bernisse,NL,Netherlands,Florianopolis,BR,Brazil,2
+2004,Bernisse,NL,Netherlands,Marburg,DE,Germany,2
+2004,Betton,FR,France,Melesse,FR,France,1
+2004,Betton,FR,France,Mordelles,FR,France,1
+2004,Betton,FR,France,Pacé,FR,France,2
+2004,Betton,FR,France,Paris,FR,France,2
+2004,Betton,FR,France,Vadodara,IN,India,4
+2004,Bhilwara,IN,India,Delhi,IN,India,2
+2004,Bhilwara,IN,India,Faridabad,IN,India,2
+2004,Bhilwara,IN,India,Wien,AT,Austria,2
+2004,Bhopal,IN,India,Marin,US,United States,1
+2004,Bhopal,IN,India,Middlesex,US,United States,4
+2004,Blumenau,BR,Brazil,Piracicaba,BR,Brazil,1
+2004,Blumenau,BR,Brazil,Tres Aliancas,BR,Brazil,1
+2004,Bombay,IN,India,Khammam,IN,India,1
+2004,Bombay,IN,India,Mumbai,IN,India,8
+2004,Bombay,IN,India,Raipur,IN,India,2
+2004,Bombay,IN,India,Thane,IN,India,18
+2004,Boqueirão,BR,Brazil,Joinville,BR,Brazil,1
+2004,Boqueirão,BR,Brazil,Matriz,BR,Brazil,4
+2004,Boqueirão,BR,Brazil,São José,BR,Brazil,1
+2004,Boqueirão,BR,Brazil,São José dos Pinhais,BR,Brazil,1
+2004,Botafogo,BR,Brazil,Butanta,BR,Brazil,1
+2004,Botafogo,BR,Brazil,Embu,BR,Brazil,1
+2004,Botafogo,BR,Brazil,Tres Aliancas,BR,Brazil,1
+2004,Boulder,US,United States,Gurgaon,IN,India,1
+2004,Boulder,US,United States,Los Angeles,US,United States,12
+2004,Boulder,US,United States,Osaka,JP,Japan,2
+2004,Boulder,US,United States,San Diego,US,United States,1
+2004,Boulder,US,United States,Santa Clara,US,United States,5
+2004,Boulder,US,United States,Shanghai,CN,China,2
+2004,Boulder,US,United States,Toronto,CA,Canada,2
+2004,Boulder,US,United States,Ventura,US,United States,18
+2004,Brazilia,BR,Brazil,Ilha do Governador,BR,Brazil,4
+2004,Brazilia,BR,Brazil,Vila Brazil,BR,Brazil,2
+2004,Brodowski,BR,Brazil,Ipiranga,BR,Brazil,1
+2004,Brodowski,BR,Brazil,Jacareí,BR,Brazil,1
+2004,Brodowski,BR,Brazil,São José dos Campos,BR,Brazil,1
+2004,Bronx,US,United States,Shanghai,CN,China,2
+2004,Brossard,CA,Canada,Jingmen,CN,China,1
+2004,Brossard,CA,Canada,Montréal,CA,Canada,1
+2004,Brossard,CA,Canada,Westmount,CA,Canada,1
+2004,Brussel,BE,Belgium,Butler,US,United States,1
+2004,Brussel,BE,Belgium,Chester,US,United States,2
+2004,Brussel,BE,Belgium,Runnymede,GB,United Kingdom,1
+2004,Brussel,BE,Belgium,Union,US,United States,1
+2004,Bucks,US,United States,Morris,US,United States,1
+2004,Bucks,US,United States,Se,BR,Brazil,2
+2004,Burnaby,CA,Canada,Delta,CA,Canada,1
+2004,Burnaby,CA,Canada,Langley,CA,Canada,3
+2004,Burnaby,CA,Canada,Langley District Municipality,CA,Canada,1
+2004,Burnaby,CA,Canada,Shenzhen,CN,China,1
+2004,Burnaby,CA,Canada,Surrey,CA,Canada,2
+2004,Burnaby,CA,Canada,Vancouver,CA,Canada,1
+2004,Burnaby,CA,Canada,Whatcom,US,United States,1
+2004,Butanta,BR,Brazil,Cidade Ademar,BR,Brazil,2
+2004,Butanta,BR,Brazil,Consolação,BR,Brazil,2
+2004,Butanta,BR,Brazil,Embu,BR,Brazil,1
+2004,Butanta,BR,Brazil,Jabaquara,BR,Brazil,2
+2004,Butanta,BR,Brazil,Lapa,BR,Brazil,8
+2004,Butanta,BR,Brazil,Morumbi,BR,Brazil,4
+2004,Butanta,BR,Brazil,Osasco,BR,Brazil,2
+2004,Butanta,BR,Brazil,Rio Pequeno,BR,Brazil,6
+2004,Butanta,BR,Brazil,Santo Amaro,BR,Brazil,6
+2004,Butanta,BR,Brazil,Tres Aliancas,BR,Brazil,1
+2004,Butanta,BR,Brazil,Vila Formosa,BR,Brazil,2
+2004,Butanta,BR,Brazil,Vila Guilherme,BR,Brazil,2
+2004,Butanta,BR,Brazil,Vila Mariana,BR,Brazil,2
+2004,Butler,US,United States,Chester,US,United States,2
+2004,Butler,US,United States,Runnymede,GB,United Kingdom,1
+2004,Butler,US,United States,Union,US,United States,1
+2004,Cajamar,BR,Brazil,Se,BR,Brazil,8
+2004,Campinas,BR,Brazil,Erechim,BR,Brazil,1
+2004,Campinas,BR,Brazil,Paulínia,BR,Brazil,2
+2004,Campinas,BR,Brazil,Perdizes,BR,Brazil,1
+2004,Campinas,BR,Brazil,Riacho Grande,BR,Brazil,1
+2004,Campinas,BR,Brazil,Se,BR,Brazil,1
+2004,Campinas,BR,Brazil,Tres Aliancas,BR,Brazil,1
+2004,Campinas,BR,Brazil,Vila Andrade,BR,Brazil,1
+2004,Campo Grande,BR,Brazil,Portao,BR,Brazil,1
+2004,Campo Grande,BR,Brazil,Se,BR,Brazil,2
+2004,Campo Grande,BR,Brazil,Tres Aliancas,BR,Brazil,1
+2004,Cape May,US,United States,Churchill,US,United States,1
+2004,Cape May,US,United States,Saint Louis,US,United States,1
+2004,Carrickfergus,GB,United Kingdom,Coleraine,GB,United Kingdom,1
+2004,Carrickfergus,GB,United Kingdom,Fuzhou,CN,China,1
+2004,Carrickfergus,GB,United Kingdom,Stevenage,GB,United Kingdom,1
+2004,Centro,BR,Brazil,Corinto,BR,Brazil,3
+2004,Centro,BR,Brazil,Duque de Caxias,BR,Brazil,2
+2004,Centro,BR,Brazil,Governador Valadares,BR,Brazil,4
+2004,Centro,BR,Brazil,Inhaúma,BR,Brazil,1
+2004,Centro,BR,Brazil,Itapira,BR,Brazil,2
+2004,Centro,BR,Brazil,Lagoa,BR,Brazil,1
+2004,Centro,BR,Brazil,Mirim doce,BR,Brazil,3
+2004,Centro,BR,Brazil,Paris,FR,France,5
+2004,Centro,BR,Brazil,Patos de Minas,BR,Brazil,1
+2004,Centro,BR,Brazil,Se,BR,Brazil,6
+2004,Centro,BR,Brazil,Villiers-sur-Marne,FR,France,2
+2004,Centro-Sul,BR,Brazil,Herenthout,BE,Belgium,1
+2004,Centro-Sul,BR,Brazil,Iretama,BR,Brazil,1
+2004,Centro-Sul,BR,Brazil,Lagoa,BR,Brazil,1
+2004,Centro-Sul,BR,Brazil,Meier,BR,Brazil,1
+2004,Centro-Sul,BR,Brazil,Montgomery,US,United States,10
+2004,Centro-Sul,BR,Brazil,New London,US,United States,1
+2004,Centro-Sul,BR,Brazil,Prince George's,US,United States,1
+2004,Centro-Sul,BR,Brazil,Ramsey,US,United States,1
+2004,Centro-Sul,BR,Brazil,San Diego,US,United States,1
+2004,Centro-Sul,BR,Brazil,Santo André,BR,Brazil,1
+2004,Centro-Sul,BR,Brazil,Tres Aliancas,BR,Brazil,1
+2004,Centro-Sul,BR,Brazil,Unidade Territorial I,BR,Brazil,1
+2004,Centro-Sul,BR,Brazil,Unidade Territorial VII,BR,Brazil,1
+2004,Champaign,US,United States,San Diego,US,United States,12
+2004,Champaign,US,United States,Santa Clara,US,United States,1
+2004,Champaign,US,United States,Shenzhen,CN,China,1
+2004,Chandigarh,IN,India,Faridabad,IN,India,2
+2004,Chandigarh,IN,India,Nagpur,IN,India,1
+2004,Chandigarh,IN,India,Wien,AT,Austria,1
+2004,Changsha,CN,China,Johnson,US,United States,2
+2004,Changzhou,CN,China,Lianyungang,CN,China,1
+2004,Changzhou,CN,China,Nanjing,CN,China,1
+2004,Chardonne,CH,Switzerland,Lausanne,CH,Switzerland,1
+2004,Chardonne,CH,Switzerland,Morges,CH,Switzerland,1
+2004,Chardonne,CH,Switzerland,Rueil-Malmaison,FR,France,1
+2004,Chardonne,CH,Switzerland,Shanghai,CN,China,1
+2004,Chardonne,CH,Switzerland,Versailles,FR,France,1
+2004,Chengalpattu,IN,India,Dadri,IN,India,4
+2004,Chengalpattu,IN,India,Delhi,IN,India,3
+2004,Chengalpattu,IN,India,Varanasi,IN,India,1
+2004,Chengalpattu,IN,India,Wien,AT,Austria,1
+2004,Chengdu,CN,China,Chengdu Shì,CN,China,2
+2004,Chengdu,CN,China,Dane,US,United States,1
+2004,Chengdu,CN,China,Greenville,US,United States,4
+2004,Chengdu,CN,China,Meishan,CN,China,2
+2004,Chengdu,CN,China,Shanghai,CN,China,1
+2004,Chengdu Shì,CN,China,Meishan,CN,China,2
+2004,Chester,US,United States,Runnymede,GB,United Kingdom,2
+2004,Chester,US,United States,Union,US,United States,2
+2004,Chilgok,KR,South Korea,Daejeon,KR,South Korea,7
+2004,Chilgok,KR,South Korea,Hangzhou,CN,China,2
+2004,Chilgok,KR,South Korea,Sacheon,KR,South Korea,1
+2004,Churchill,US,United States,Saint Louis,US,United States,1
+2004,Cidade Ademar,BR,Brazil,Consolação,BR,Brazil,1
+2004,Cidade Ademar,BR,Brazil,Jabaquara,BR,Brazil,1
+2004,Cidade Ademar,BR,Brazil,Osasco,BR,Brazil,1
+2004,Cidade Ademar,BR,Brazil,Rio Pequeno,BR,Brazil,1
+2004,Cidade Ademar,BR,Brazil,Santo Amaro,BR,Brazil,1
+2004,Cidade Ademar,BR,Brazil,Vila Formosa,BR,Brazil,1
+2004,Cidade Ademar,BR,Brazil,Vila Guilherme,BR,Brazil,1
+2004,Cidade Ademar,BR,Brazil,Vila Mariana,BR,Brazil,1
+2004,City of Cape Town,ZA,South Africa,Essex,US,United States,14
+2004,City of Cape Town,ZA,South Africa,Hennepin,US,United States,14
+2004,City of Cape Town,ZA,South Africa,Middlesex,US,United States,14
+2004,City of Cape Town,ZA,South Africa,Santa Clara,US,United States,1
+2004,City of Cape Town,ZA,South Africa,Tulare,US,United States,1
+2004,City of Cape Town,ZA,South Africa,Wealden,GB,United Kingdom,9
+2004,City of Johannesburg,ZA,South Africa,City of Tshwane,ZA,South Africa,7
+2004,City of Johannesburg,ZA,South Africa,Ekurhuleni,ZA,South Africa,3
+2004,City of Johannesburg,ZA,South Africa,Essex,US,United States,1
+2004,City of Johannesburg,ZA,South Africa,Prince George's,US,United States,1
+2004,City of Johannesburg,ZA,South Africa,Santa Clara,US,United States,2
+2004,City of Tshwane,ZA,South Africa,Ekurhuleni,ZA,South Africa,10
+2004,City of Tshwane,ZA,South Africa,Middlesex,US,United States,1
+2004,City of Tshwane,ZA,South Africa,Norfolk,US,United States,1
+2004,City of Tshwane,ZA,South Africa,Orange,US,United States,1
+2004,City of Tshwane,ZA,South Africa,Santa Clara,US,United States,1
+2004,City of Tshwane,ZA,South Africa,Strafford,US,United States,1
+2004,Coimbatore,IN,India,Morris,US,United States,1
+2004,Coimbatore,IN,India,Sussex,US,United States,1
+2004,Coleraine,GB,United Kingdom,Fuzhou,CN,China,1
+2004,Coleraine,GB,United Kingdom,Stevenage,GB,United Kingdom,1
+2004,Consolação,BR,Brazil,Jabaquara,BR,Brazil,1
+2004,Consolação,BR,Brazil,Osasco,BR,Brazil,1
+2004,Consolação,BR,Brazil,Rio Pequeno,BR,Brazil,1
+2004,Consolação,BR,Brazil,Santo Amaro,BR,Brazil,1
+2004,Consolação,BR,Brazil,Vila Formosa,BR,Brazil,1
+2004,Consolação,BR,Brazil,Vila Guilherme,BR,Brazil,1
+2004,Consolação,BR,Brazil,Vila Mariana,BR,Brazil,1
+2004,Corinto,BR,Brazil,Mirim doce,BR,Brazil,1
+2004,Corinto,BR,Brazil,Se,BR,Brazil,2
+2004,Craighead,US,United States,Fairfield,US,United States,2
+2004,Craighead,US,United States,Ramsey,US,United States,1
+2004,Craighead,US,United States,Turaiyur,IN,India,1
+2004,Cuddalore,IN,India,Greenville,US,United States,1
+2004,Cuddalore,IN,India,Jefferson,US,United States,1
+2004,Cuernavaca,MX,Mexico,Distrito Federal,MX,Mexico,1
+2004,Cuernavaca,MX,Mexico,Huitzilac,MX,Mexico,2
+2004,Cébazat,FR,France,Pune,IN,India,1
+2004,Côte-Saint-Luc,CA,Canada,Santiago,CL,Chile,1
+2004,Dadri,IN,India,Delhi,IN,India,1
+2004,Dadri,IN,India,Douglas,US,United States,4
+2004,Dadri,IN,India,Gurgaon,IN,India,7
+2004,Dadri,IN,India,Hyderabad,IN,India,7
+2004,Dadri,IN,India,Kolkata,IN,India,20
+2004,Dadri,IN,India,Melbourne,AU,Australia,1
+2004,Dadri,IN,India,Pune,IN,India,10
+2004,Dadri,IN,India,Somerset,US,United States,1
+2004,Daegu,KR,South Korea,Goheung,KR,South Korea,4
+2004,Daegu,KR,South Korea,Seoul,KR,South Korea,9
+2004,Daegu,KR,South Korea,Suncheon,KR,South Korea,26
+2004,Daejeon,KR,South Korea,Hangzhou,CN,China,7
+2004,Daejeon,KR,South Korea,Sacheon,KR,South Korea,3
+2004,Daejeon,KR,South Korea,Seoul,KR,South Korea,1
+2004,Dalian,CN,China,Lanzhou,CN,China,1
+2004,Dalian,CN,China,Shanghai,CN,China,2
+2004,Dane,US,United States,Shanghai,CN,China,1
+2004,Davis,US,United States,Morris,US,United States,1
+2004,Davis,US,United States,Onondaga,US,United States,1
+2004,Davis,US,United States,San Bernardino,US,United States,1
+2004,Davis,US,United States,Shanwei,CN,China,1
+2004,DeKalb,US,United States,Fulton,US,United States,1
+2004,DeKalb,US,United States,Gandhinagar,IN,India,1
+2004,DeKalb,US,United States,Gwinnett,US,United States,2
+2004,DeKalb,US,United States,Hyderabad,IN,India,6
+2004,Delhi,IN,India,Faridabad,IN,India,11
+2004,Delhi,IN,India,Ghaziabad,IN,India,1
+2004,Delhi,IN,India,Glasgow,GB,United Kingdom,1
+2004,Delhi,IN,India,Gurgaon,IN,India,18
+2004,Delhi,IN,India,Hennepin,US,United States,1
+2004,Delhi,IN,India,Hyderabad,IN,India,25
+2004,Delhi,IN,India,Indore,IN,India,5
+2004,Delhi,IN,India,Kalka,IN,India,2
+2004,Delhi,IN,India,Kendall,US,United States,1
+2004,Delhi,IN,India,Kinhi Mahadeo,IN,India,2
+2004,Delhi,IN,India,Knox,US,United States,1
+2004,Delhi,IN,India,Lucknow,IN,India,24
+2004,Delhi,IN,India,Maldah,IN,India,1
+2004,Delhi,IN,India,Mumbai,IN,India,6
+2004,Delhi,IN,India,Muzaffarpur,IN,India,2
+2004,Delhi,IN,India,Pune,IN,India,2
+2004,Delhi,IN,India,Sambalpur,IN,India,2
+2004,Delhi,IN,India,Scott,US,United States,1
+2004,Delhi,IN,India,Snohomish,US,United States,1
+2004,Delhi,IN,India,Somerset,US,United States,1
+2004,Delhi,IN,India,Varanasi,IN,India,6
+2004,Delhi,IN,India,Whatcom,US,United States,1
+2004,Delhi,IN,India,Wien,AT,Austria,9
+2004,Delta,CA,Canada,Langley,CA,Canada,3
+2004,Delta,CA,Canada,Langley District Municipality,CA,Canada,1
+2004,Delta,CA,Canada,Shenzhen,CN,China,1
+2004,Delta,CA,Canada,Surrey,CA,Canada,2
+2004,Delta,CA,Canada,Vancouver,CA,Canada,1
+2004,Delta,CA,Canada,Whatcom,US,United States,1
+2004,Distrito Federal,MX,Mexico,Huitzilac,MX,Mexico,2
+2004,Distrito Federal,MX,Mexico,Huixquilucan,MX,Mexico,1
+2004,Distrito Federal,MX,Mexico,Orange,US,United States,1
+2004,Distrito Federal,MX,Mexico,Tepotzotlán,MX,Mexico,1
+2004,Distrito Federal,MX,Mexico,Tlalnepantla,MX,Mexico,2
+2004,Dortmund,DE,Germany,Old Heritage City,IN,India,9
+2004,Douglas,US,United States,Melbourne,AU,Australia,3
+2004,Durham,US,United States,Gurgaon,IN,India,2
+2004,Durham,US,United States,Hangzhou,CN,China,1
+2004,Durham,US,United States,Santa Clara,US,United States,5
+2004,Edingen-Neckarhausen,DE,Germany,Heidelberg,DE,Germany,2
+2004,Edmonton,CA,Canada,Guangzhou,CN,China,8
+2004,Egmore Nungabakkam,IN,India,Kalka,IN,India,1
+2004,Egmore Nungabakkam,IN,India,Mannargudi,IN,India,1
+2004,Egmore Nungabakkam,IN,India,Udagamandalam,IN,India,1
+2004,Ekurhuleni,ZA,South Africa,Santa Clara,US,United States,1
+2004,Embu,BR,Brazil,Tres Aliancas,BR,Brazil,1
+2004,Erechim,BR,Brazil,Vila Andrade,BR,Brazil,1
+2004,Erie,US,United States,Istanbul,TR,Turkey,1
+2004,Erie,US,United States,Jaipur,IN,India,2
+2004,Erie,US,United States,Niagara Falls,CA,Canada,2
+2004,Essex,US,United States,Hennepin,US,United States,3
+2004,Essex,US,United States,Istanbul,TR,Turkey,1
+2004,Essex,US,United States,Jackson,US,United States,1
+2004,Essex,US,United States,Los Angeles,US,United States,4
+2004,Essex,US,United States,Middlesex,US,United States,4
+2004,Essex,US,United States,New Castle,US,United States,1
+2004,Essex,US,United States,Pittsburg,US,United States,1
+2004,Essex,US,United States,Shanghai,CN,China,1
+2004,Essex,US,United States,Ventura,US,United States,5
+2004,Essex,US,United States,Wealden,GB,United Kingdom,2
+2004,Fairfield,US,United States,Ramsey,US,United States,2
+2004,Fairfield,US,United States,Turaiyur,IN,India,2
+2004,Faridabad,IN,India,Hyderabad,IN,India,1
+2004,Faridabad,IN,India,Nagpur,IN,India,1
+2004,Faridabad,IN,India,Narsapur,IN,India,2
+2004,Faridabad,IN,India,Sagar,IN,India,2
+2004,Faridabad,IN,India,Varanasi,IN,India,4
+2004,Faridabad,IN,India,Vishakhapatnam,IN,India,1
+2004,Faridabad,IN,India,Wien,AT,Austria,8
+2004,Fatehabad,IN,India,Hyderabad,IN,India,5
+2004,Fayette,US,United States,Middlesex,US,United States,1
+2004,Fayette,US,United States,Rockingham,US,United States,1
+2004,Flintbek,DE,Germany,Zürich,CH,Switzerland,2
+2004,Florence,US,United States,Wuxi,CN,China,3
+2004,Florianopolis,BR,Brazil,Marburg,DE,Germany,2
+2004,Forsyth,US,United States,King,US,United States,2
+2004,Forsyth,US,United States,Kovvur,IN,India,1
+2004,Forsyth,US,United States,Mecklenburg,US,United States,5
+2004,Forsyth,US,United States,North Hertfordshire,GB,United Kingdom,1
+2004,Forsyth,US,United States,Pylaia-Chortiatis,GR,Greece,1
+2004,Forsyth,US,United States,San Jode de Maipo,CL,Chile,2
+2004,Forsyth,US,United States,Santiago,CL,Chile,3
+2004,Forsyth,US,United States,Stokes,US,United States,2
+2004,Forsyth,US,United States,Surry,US,United States,4
+2004,Forsyth,US,United States,Tippecanoe,US,United States,1
+2004,Fort Tondiarpet,IN,India,Lausanne,CH,Switzerland,2
+2004,Fort Tondiarpet,IN,India,Macedon Ranges,AU,Australia,1
+2004,Fort Tondiarpet,IN,India,Vinukonda,IN,India,1
+2004,Franca,BR,Brazil,Vila Matilde,BR,Brazil,1
+2004,Franklin,US,United States,Santa Clara,US,United States,10
+2004,Fulton,US,United States,Gandhinagar,IN,India,1
+2004,Fulton,US,United States,Gwinnett,US,United States,2
+2004,Fulton,US,United States,Hyderabad,IN,India,6
+2004,Fuzhou,CN,China,Shanghai,CN,China,1
+2004,Fuzhou,CN,China,Stevenage,GB,United Kingdom,1
+2004,Fuzhou,CN,China,Yichang,CN,China,1
+2004,Gandhinagar,IN,India,Gwinnett,US,United States,2
+2004,Gandhinagar,IN,India,Hyderabad,IN,India,6
+2004,Ghaziabad,IN,India,Gurgaon,IN,India,2
+2004,Ghaziabad,IN,India,Maldah,IN,India,1
+2004,Goheung,KR,South Korea,Seoul,KR,South Korea,1
+2004,Goheung,KR,South Korea,Suncheon,KR,South Korea,2
+2004,Greater Kokstad,ZA,South Africa,Hennepin,US,United States,3
+2004,Greenville,US,United States,Jefferson,US,United States,1
+2004,Gregory,US,United States,Jackson,US,United States,1
+2004,Gregory,US,United States,Kalamazoo,US,United States,1
+2004,Gregory,US,United States,Livingston,US,United States,1
+2004,Gregory,US,United States,Nkonkobe,ZA,South Africa,1
+2004,Gregory,US,United States,Oakland,US,United States,1
+2004,Gregory,US,United States,Stoddard,US,United States,1
+2004,Gregory,US,United States,Washtenaw,US,United States,5
+2004,Guadalajara,MX,Mexico,Valparaíso,MX,Mexico,1
+2004,Guadalajara,MX,Mexico,Zapopan,MX,Mexico,2
+2004,Guanajuato,MX,Mexico,Querétaro,MX,Mexico,1
+2004,Guangzhou,CN,China,Liupanshui,CN,China,3
+2004,Guangzhou,CN,China,Qingzhou,CN,China,2
+2004,Guangzhou,CN,China,Shanghai,CN,China,12
+2004,Guangzhou,CN,China,Suzhou,CN,China,2
+2004,Gurgaon,IN,India,Hyderabad,IN,India,3
+2004,Gurgaon,IN,India,Karimnagar,IN,India,2
+2004,Gurgaon,IN,India,Kendall,US,United States,2
+2004,Gurgaon,IN,India,Maldah,IN,India,2
+2004,Gurgaon,IN,India,Sambalpur,IN,India,2
+2004,Gurgaon,IN,India,San Diego,US,United States,2
+2004,Gurgaon,IN,India,Santa Clara,US,United States,12
+2004,Gurgaon,IN,India,Sitamarhi,IN,India,2
+2004,Gurgaon,IN,India,Somerset,US,United States,4
+2004,Gwinnett,US,United States,Hyderabad,IN,India,12
+2004,Gwinnett,US,United States,Mercer,US,United States,1
+2004,Göttingen,DE,Germany,Hyderabad,IN,India,8
+2004,Hamburg,DE,Germany,Taizhou,CN,China,2
+2004,Hamilton,CA,Canada,Lincoln,CA,Canada,1
+2004,Hamilton,CA,Canada,Niagara Falls,CA,Canada,1
+2004,Hamilton,CA,Canada,Nkonkobe,ZA,South Africa,1
+2004,Hangzhou,CN,China,Sacheon,KR,South Korea,1
+2004,Hangzhou,CN,China,San Diego,US,United States,16
+2004,Hanmakonda,IN,India,Hyderabad,IN,India,5
+2004,Hanmakonda,IN,India,Larimer,US,United States,2
+2004,Hanmakonda,IN,India,Medak,IN,India,1
+2004,Hanmakonda,IN,India,Shelby,US,United States,2
+2004,Harris,US,United States,Middlesex,US,United States,7
+2004,Harris,US,United States,Orange,US,United States,4
+2004,Harris,US,United States,Shanghai,CN,China,19
+2004,Harris,US,United States,Tosu,JP,Japan,3
+2004,Hartford,US,United States,Mercer,US,United States,1
+2004,Hartford,US,United States,Mumbai,IN,India,1
+2004,Hartford,US,United States,New Haven,US,United States,8
+2004,Hartford,US,United States,New London,US,United States,1
+2004,Hartford,US,United States,Saint Charles,US,United States,1
+2004,Headingley,CA,Canada,Nuevo Laredo,MX,Mexico,1
+2004,Headingley,CA,Canada,Ryde,AU,Australia,1
+2004,Headingley,CA,Canada,Winnipeg,CA,Canada,1
+2004,Heihe,CN,China,Orange,US,United States,3
+2004,Hennepin,US,United States,Middlesex,US,United States,3
+2004,Hennepin,US,United States,Wealden,GB,United Kingdom,2
+2004,Heraklion,GR,Greece,Kovvur,IN,India,3
+2004,Herenthout,BE,Belgium,Montgomery,US,United States,2
+2004,Herenthout,BE,Belgium,San Diego,US,United States,1
+2004,Hertsmere,GB,United Kingdom,Maharashtra,IN,India,5
+2004,Hillsborough,US,United States,Santiago,CL,Chile,7
+2004,Huixquilucan,MX,Mexico,Tijuana,MX,Mexico,2
+2004,Huixquilucan,MX,Mexico,Toronto,CA,Canada,2
+2004,Hunchun,CN,China,Seoul,KR,South Korea,1
+2004,Hunterdon,US,United States,Kashipur,IN,India,1
+2004,Hunterdon,US,United States,Marrickville,AU,Australia,1
+2004,Hunterdon,US,United States,Morris,US,United States,1
+2004,Hyderabad,IN,India,Kanigiri,IN,India,8
+2004,Hyderabad,IN,India,Kolkata,IN,India,4
+2004,Hyderabad,IN,India,Medak,IN,India,5
+2004,Hyderabad,IN,India,Mumbai,IN,India,8
+2004,Hyderabad,IN,India,Nagar Karnul,IN,India,8
+2004,Hyderabad,IN,India,Nanded,IN,India,8
+2004,Hyderabad,IN,India,Pune,IN,India,2
+2004,Hyderabad,IN,India,San Mateo,US,United States,1
+2004,Hyderabad,IN,India,Sangareddi,IN,India,1
+2004,Hyderabad,IN,India,Varanasi,IN,India,1
+2004,Hyderabad,IN,India,Vinukonda,IN,India,5
+2004,Ilha do Governador,BR,Brazil,Meier,BR,Brazil,2
+2004,Ilha do Governador,BR,Brazil,Niterói,BR,Brazil,2
+2004,Ilha do Governador,BR,Brazil,Vila Brazil,BR,Brazil,2
+2004,Ilha do Governador,BR,Brazil,Vila Isabel,BR,Brazil,4
+2004,Inhaúma,BR,Brazil,Porto Alegre,BR,Brazil,1
+2004,Inhaúma,BR,Brazil,Tijuca,BR,Brazil,1
+2004,Ipiranga,BR,Brazil,Jacareí,BR,Brazil,1
+2004,Ipiranga,BR,Brazil,São José dos Campos,BR,Brazil,1
+2004,Iretama,BR,Brazil,Santo André,BR,Brazil,1
+2004,Iretama,BR,Brazil,Tres Aliancas,BR,Brazil,1
+2004,Iretama,BR,Brazil,Unidade Territorial VII,BR,Brazil,1
+2004,Istanbul,TR,Turkey,Jackson,US,United States,1
+2004,Istanbul,TR,Turkey,Los Angeles,US,United States,4
+2004,Istanbul,TR,Turkey,Middlesex,US,United States,1
+2004,Istanbul,TR,Turkey,San Mateo,US,United States,2
+2004,Istanbul,TR,Turkey,Santa Clara,US,United States,4
+2004,Istanbul,TR,Turkey,Saratoga,US,United States,3
+2004,Istanbul,TR,Turkey,Ventura,US,United States,5
+2004,Istanbul,TR,Turkey,Çerkezköy,TR,Turkey,44
+2004,Jabaquara,BR,Brazil,Osasco,BR,Brazil,1
+2004,Jabaquara,BR,Brazil,Rio Pequeno,BR,Brazil,1
+2004,Jabaquara,BR,Brazil,Santo Amaro,BR,Brazil,1
+2004,Jabaquara,BR,Brazil,São Carlos,BR,Brazil,1
+2004,Jabaquara,BR,Brazil,Vila Formosa,BR,Brazil,1
+2004,Jabaquara,BR,Brazil,Vila Guilherme,BR,Brazil,1
+2004,Jabaquara,BR,Brazil,Vila Mariana,BR,Brazil,1
+2004,Jacareí,BR,Brazil,Perdizes,BR,Brazil,1
+2004,Jacareí,BR,Brazil,Pinheiros,BR,Brazil,1
+2004,Jacareí,BR,Brazil,Rpa 3,BR,Brazil,1
+2004,Jacareí,BR,Brazil,Saúde,BR,Brazil,1
+2004,Jacareí,BR,Brazil,São José dos Campos,BR,Brazil,5
+2004,Jacareí,BR,Brazil,Vila Sonia,BR,Brazil,1
+2004,Jackson,US,United States,Kalamazoo,US,United States,1
+2004,Jackson,US,United States,Livingston,US,United States,1
+2004,Jackson,US,United States,Los Angeles,US,United States,4
+2004,Jackson,US,United States,Middlesex,US,United States,1
+2004,Jackson,US,United States,Nkonkobe,ZA,South Africa,1
+2004,Jackson,US,United States,Oakland,US,United States,1
+2004,Jackson,US,United States,Stoddard,US,United States,1
+2004,Jackson,US,United States,Ventura,US,United States,5
+2004,Jackson,US,United States,Washtenaw,US,United States,5
+2004,Jaipur,IN,India,Niagara Falls,CA,Canada,1
+2004,Jeonju,KR,South Korea,Jindo,KR,South Korea,5
+2004,Jeonju,KR,South Korea,Seosan,KR,South Korea,4
+2004,Jinan,CN,China,Qingdao,CN,China,1
+2004,Jindo,KR,South Korea,Seosan,KR,South Korea,4
+2004,Jingmen,CN,China,Montréal,CA,Canada,1
+2004,Jingmen,CN,China,Shanghai,CN,China,6
+2004,Jingmen,CN,China,Shenzhen,CN,China,12
+2004,Jingmen,CN,China,Westmount,CA,Canada,1
+2004,Jingmen,CN,China,Wuhan,CN,China,6
+2004,Jinhua,CN,China,San Diego,US,United States,3
+2004,Joinville,BR,Brazil,Matriz,BR,Brazil,2
+2004,Juziers,FR,France,Meudon,FR,France,1
+2004,Juziers,FR,France,Paris,FR,France,2
+2004,Juziers,FR,France,U.T.P. Oeste,BR,Brazil,1
+2004,Kalamazoo,US,United States,Livingston,US,United States,1
+2004,Kalamazoo,US,United States,Nkonkobe,ZA,South Africa,1
+2004,Kalamazoo,US,United States,Oakland,US,United States,1
+2004,Kalamazoo,US,United States,Stoddard,US,United States,1
+2004,Kalamazoo,US,United States,Washtenaw,US,United States,5
+2004,Kalka,IN,India,Mannargudi,IN,India,1
+2004,Kalka,IN,India,Udagamandalam,IN,India,1
+2004,Kalyan,IN,India,Maricopa,US,United States,1
+2004,Kanigiri,IN,India,Mumbai,IN,India,1
+2004,Kanigiri,IN,India,Nagar Karnul,IN,India,1
+2004,Kanigiri,IN,India,Nanded,IN,India,1
+2004,Kashipur,IN,India,Marrickville,AU,Australia,1
+2004,Kashipur,IN,India,Morris,US,United States,1
+2004,Kay,US,United States,Richmond,US,United States,1
+2004,Kay,US,United States,Wuhan,CN,China,1
+2004,Kendall,US,United States,Somerset,US,United States,1
+2004,Khammam,IN,India,Mumbai,IN,India,1
+2004,Khammam,IN,India,Thane,IN,India,2
+2004,King,US,United States,Mecklenburg,US,United States,1
+2004,King,US,United States,Santiago,CL,Chile,1
+2004,King,US,United States,Surry,US,United States,1
+2004,Knox,US,United States,Whatcom,US,United States,1
+2004,Kolkata,IN,India,Pune,IN,India,8
+2004,Kovvur,IN,India,North Hertfordshire,GB,United Kingdom,1
+2004,Kovvur,IN,India,Pylaia-Chortiatis,GR,Greece,1
+2004,Lafayette,US,United States,Mumbai,IN,India,1
+2004,Lafayette,US,United States,San Diego,US,United States,1
+2004,Lafayette,US,United States,Tippecanoe,US,United States,4
+2004,Lagoa,BR,Brazil,Meier,BR,Brazil,1
+2004,Lagoa,BR,Brazil,Patos de Minas,BR,Brazil,1
+2004,Lagoa,BR,Brazil,Unidade Territorial I,BR,Brazil,1
+2004,Langley,CA,Canada,Langley District Municipality,CA,Canada,3
+2004,Langley,CA,Canada,Shenzhen,CN,China,3
+2004,Langley,CA,Canada,Surrey,CA,Canada,6
+2004,Langley,CA,Canada,Vancouver,CA,Canada,3
+2004,Langley,CA,Canada,Whatcom,US,United States,3
+2004,Langley District Municipality,CA,Canada,Shenzhen,CN,China,1
+2004,Langley District Municipality,CA,Canada,Surrey,CA,Canada,2
+2004,Langley District Municipality,CA,Canada,Vancouver,CA,Canada,1
+2004,Langley District Municipality,CA,Canada,Whatcom,US,United States,1
+2004,Lanzhou,CN,China,Shanghai,CN,China,3
+2004,Lapa,BR,Brazil,Moema,BR,Brazil,1
+2004,Lapa,BR,Brazil,Morumbi,BR,Brazil,2
+2004,Lapa,BR,Brazil,Rio Pequeno,BR,Brazil,2
+2004,Lapa,BR,Brazil,Santo Amaro,BR,Brazil,2
+2004,Lapa,BR,Brazil,Vila Sonia,BR,Brazil,1
+2004,Larimer,US,United States,Shelby,US,United States,4
+2004,Lausanne,CH,Switzerland,Morges,CH,Switzerland,1
+2004,Lausanne,CH,Switzerland,Rueil-Malmaison,FR,France,1
+2004,Lausanne,CH,Switzerland,Shanghai,CN,China,1
+2004,Lausanne,CH,Switzerland,Versailles,FR,France,1
+2004,León,MX,Mexico,San Diego,US,United States,6
+2004,Lianyungang,CN,China,Nanjing,CN,China,1
+2004,Liaocheng,CN,China,San Diego,US,United States,1
+2004,Liaocheng,CN,China,Shanghai,CN,China,1
+2004,Liaocheng,CN,China,Shenzhen,CN,China,1
+2004,Liberdade,BR,Brazil,U.T.P. Campinas,BR,Brazil,1
+2004,Liberdade,BR,Brazil,Vila Mariana,BR,Brazil,1
+2004,Limeira,BR,Brazil,U.T.P. Campinas,BR,Brazil,1
+2004,Lincoln,CA,Canada,Niagara Falls,CA,Canada,1
+2004,Lincoln,CA,Canada,Nkonkobe,ZA,South Africa,1
+2004,Livingston,US,United States,Nkonkobe,ZA,South Africa,1
+2004,Livingston,US,United States,Oakland,US,United States,1
+2004,Livingston,US,United States,Stoddard,US,United States,1
+2004,Livingston,US,United States,Washtenaw,US,United States,5
+2004,Los Angeles,US,United States,Middlesex,US,United States,4
+2004,Los Angeles,US,United States,Osaka,JP,Japan,6
+2004,Los Angeles,US,United States,Shanghai,CN,China,6
+2004,Los Angeles,US,United States,Toronto,CA,Canada,6
+2004,Los Angeles,US,United States,Ventura,US,United States,74
+2004,Macedon Ranges,AU,Australia,Vinukonda,IN,India,1
+2004,Macomb,US,United States,Shanghai,CN,China,2
+2004,Mannargudi,IN,India,Udagamandalam,IN,India,1
+2004,Marrickville,AU,Australia,Morris,US,United States,1
+2004,Marília,BR,Brazil,Presidente Prudente,BR,Brazil,2
+2004,Marília,BR,Brazil,Ribeirao Preto,BR,Brazil,2
+2004,Matriz,BR,Brazil,São José,BR,Brazil,2
+2004,Matriz,BR,Brazil,São José dos Pinhais,BR,Brazil,3
+2004,Mecklenburg,US,United States,San Jode de Maipo,CL,Chile,1
+2004,Mecklenburg,US,United States,Santiago,CL,Chile,2
+2004,Mecklenburg,US,United States,Stokes,US,United States,1
+2004,Mecklenburg,US,United States,Surry,US,United States,2
+2004,Mecklenburg,US,United States,Tippecanoe,US,United States,1
+2004,Medchal,IN,India,Vijayawada,IN,India,3
+2004,Meier,BR,Brazil,Niterói,BR,Brazil,1
+2004,Meier,BR,Brazil,Unidade Territorial I,BR,Brazil,1
+2004,Meier,BR,Brazil,Vila Isabel,BR,Brazil,2
+2004,Melesse,FR,France,Mordelles,FR,France,1
+2004,Melesse,FR,France,Pacé,FR,France,2
+2004,Melesse,FR,France,Paris,FR,France,2
+2004,Melesse,FR,France,Vadodara,IN,India,4
+2004,Mercer,US,United States,Mumbai,IN,India,1
+2004,Mercer,US,United States,New Haven,US,United States,8
+2004,Mercer,US,United States,New London,US,United States,1
+2004,Mercer,US,United States,Saint Charles,US,United States,1
+2004,Mercer,US,United States,Shanghai,CN,China,1
+2004,Meudon,FR,France,Paris,FR,France,2
+2004,Meudon,FR,France,U.T.P. Oeste,BR,Brazil,1
+2004,Mexicali,MX,Mexico,Orange,US,United States,2
+2004,Miami-Dade,US,United States,Shenzhen,CN,China,4
+2004,Middlesex,US,United States,Norfolk,US,United States,1
+2004,Middlesex,US,United States,Orange,US,United States,1
+2004,Middlesex,US,United States,Rockland,US,United States,1
+2004,Middlesex,US,United States,Shanghai,CN,China,3
+2004,Middlesex,US,United States,Strafford,US,United States,1
+2004,Middlesex,US,United States,Ventura,US,United States,5
+2004,Middlesex,US,United States,Wealden,GB,United Kingdom,2
+2004,Middlesex,US,United States,Xi'an,CN,China,1
+2004,Milwaukee,US,United States,Racine,US,United States,1
+2004,Milwaukee,US,United States,Shenzhen,CN,China,1
+2004,Milwaukee,US,United States,Waukesha,US,United States,1
+2004,Mirim doce,BR,Brazil,Se,BR,Brazil,2
+2004,Moema,BR,Brazil,Vila Sonia,BR,Brazil,1
+2004,Monroe,US,United States,Shanghai,CN,China,3
+2004,Montgomery,US,United States,New London,US,United States,1
+2004,Montgomery,US,United States,Prince George's,US,United States,1
+2004,Montgomery,US,United States,Ramsey,US,United States,3
+2004,Montgomery,US,United States,San Diego,US,United States,2
+2004,Montgomery,US,United States,San Francisco,US,United States,1
+2004,Montgomery,US,United States,Shanghai,CN,China,2
+2004,Montgomery,US,United States,Tlaltizapán,MX,Mexico,1
+2004,Montréal,CA,Canada,Westmount,CA,Canada,1
+2004,Mordelles,FR,France,Pacé,FR,France,2
+2004,Mordelles,FR,France,Paris,FR,France,2
+2004,Mordelles,FR,France,Vadodara,IN,India,4
+2004,Morges,CH,Switzerland,Rueil-Malmaison,FR,France,1
+2004,Morges,CH,Switzerland,Shanghai,CN,China,1
+2004,Morges,CH,Switzerland,Versailles,FR,France,1
+2004,Morris,US,United States,Nanjing,CN,China,1
+2004,Morris,US,United States,New York,US,United States,2
+2004,Morris,US,United States,Onondaga,US,United States,1
+2004,Morris,US,United States,Pune,IN,India,2
+2004,Morris,US,United States,San Bernardino,US,United States,1
+2004,Morris,US,United States,Se,BR,Brazil,2
+2004,Morris,US,United States,Shanwei,CN,China,1
+2004,Morris,US,United States,Sussex,US,United States,1
+2004,Morris,US,United States,Westchester,US,United States,1
+2004,Morumbi,BR,Brazil,Rio Pequeno,BR,Brazil,1
+2004,Morumbi,BR,Brazil,Santo Amaro,BR,Brazil,1
+2004,Mumbai,IN,India,Nagar Karnul,IN,India,1
+2004,Mumbai,IN,India,Nanded,IN,India,1
+2004,Mumbai,IN,India,Nashik,IN,India,4
+2004,Mumbai,IN,India,New Haven,US,United States,8
+2004,Mumbai,IN,India,New London,US,United States,1
+2004,Mumbai,IN,India,Pune,IN,India,3
+2004,Mumbai,IN,India,Ratlam,IN,India,6
+2004,Mumbai,IN,India,Saint Charles,US,United States,1
+2004,Mumbai,IN,India,San Diego,US,United States,1
+2004,Mumbai,IN,India,Thane,IN,India,12
+2004,Mumbai,IN,India,Tippecanoe,US,United States,4
+2004,Mumbai,IN,India,Vadodara,IN,India,1
+2004,Mumbai,IN,India,Wuxi,CN,China,1
+2004,Nagar Karnul,IN,India,Nanded,IN,India,1
+2004,Nagpur,IN,India,Wien,AT,Austria,1
+2004,Nanjing,CN,China,San Francisco,US,United States,4
+2004,Nanjing,CN,China,San Mateo,US,United States,4
+2004,Nanjing,CN,China,Santa Clara,US,United States,11
+2004,Nanjing,CN,China,Shanghai,CN,China,5
+2004,Nanjing,CN,China,Shenzhen,CN,China,5
+2004,Nanjing,CN,China,Washington,US,United States,2
+2004,Nanjing,CN,China,Whatcom,US,United States,1
+2004,Narsapur,IN,India,Sagar,IN,India,2
+2004,Narsapur,IN,India,Vishakhapatnam,IN,India,1
+2004,Narsapur,IN,India,Wien,AT,Austria,1
+2004,New Castle,US,United States,Pittsburg,US,United States,1
+2004,New Castle,US,United States,Shanghai,CN,China,1
+2004,New Haven,US,United States,New London,US,United States,8
+2004,New Haven,US,United States,Saint Charles,US,United States,8
+2004,New London,US,United States,Prince George's,US,United States,1
+2004,New London,US,United States,Saint Charles,US,United States,1
+2004,New York,US,United States,Pune,IN,India,4
+2004,New York,US,United States,Sapporo,JP,Japan,4
+2004,New York,US,United States,Suffolk,US,United States,4
+2004,New York,US,United States,Westchester,US,United States,2
+2004,Niagara Falls,CA,Canada,Nkonkobe,ZA,South Africa,1
+2004,Ninghe,CN,China,Tianjin,CN,China,6
+2004,Niterói,BR,Brazil,Vila Isabel,BR,Brazil,2
+2004,Nkonkobe,ZA,South Africa,Oakland,US,United States,2
+2004,Nkonkobe,ZA,South Africa,Stoddard,US,United States,1
+2004,Nkonkobe,ZA,South Africa,Washtenaw,US,United States,5
+2004,Nordeste,BR,Brazil,Pampulha,BR,Brazil,2
+2004,Norfolk,US,United States,Orange,US,United States,1
+2004,Norfolk,US,United States,Strafford,US,United States,1
+2004,North Hertfordshire,GB,United Kingdom,Pylaia-Chortiatis,GR,Greece,1
+2004,Nuevo Laredo,MX,Mexico,Ryde,AU,Australia,1
+2004,Nuevo Laredo,MX,Mexico,Winnipeg,CA,Canada,1
+2004,Oakland,US,United States,Stoddard,US,United States,1
+2004,Oakland,US,United States,Washtenaw,US,United States,5
+2004,Onondaga,US,United States,San Bernardino,US,United States,1
+2004,Onondaga,US,United States,Shanwei,CN,China,1
+2004,Orange,US,United States,Shanghai,CN,China,6
+2004,Orange,US,United States,Strafford,US,United States,1
+2004,Orange,US,United States,Wuzhong,CN,China,1
+2004,Osaka,JP,Japan,Shanghai,CN,China,1
+2004,Osaka,JP,Japan,Toronto,CA,Canada,1
+2004,Osaka,JP,Japan,Ventura,US,United States,9
+2004,Osasco,BR,Brazil,Rio Pequeno,BR,Brazil,1
+2004,Osasco,BR,Brazil,Santo Amaro,BR,Brazil,1
+2004,Osasco,BR,Brazil,Vila Formosa,BR,Brazil,1
+2004,Osasco,BR,Brazil,Vila Guilherme,BR,Brazil,1
+2004,Osasco,BR,Brazil,Vila Mariana,BR,Brazil,1
+2004,Pacé,FR,France,Paris,FR,France,4
+2004,Pacé,FR,France,Vadodara,IN,India,8
+2004,Palm Beach,US,United States,Shanghai,CN,China,1
+2004,Panaji,IN,India,Pune,IN,India,6
+2004,Paris,FR,France,U.T.P. Oeste,BR,Brazil,2
+2004,Paris,FR,France,Vadodara,IN,India,8
+2004,Paris,FR,France,Villiers-sur-Marne,FR,France,5
+2004,Penha,BR,Brazil,Suffolk,US,United States,2
+2004,Perdizes,BR,Brazil,Pinheiros,BR,Brazil,1
+2004,Perdizes,BR,Brazil,Rpa 3,BR,Brazil,1
+2004,Perdizes,BR,Brazil,Saúde,BR,Brazil,1
+2004,Perdizes,BR,Brazil,São José dos Campos,BR,Brazil,3
+2004,Perdizes,BR,Brazil,Vila Sonia,BR,Brazil,1
+2004,Pinheiros,BR,Brazil,Rpa 3,BR,Brazil,1
+2004,Pinheiros,BR,Brazil,Saúde,BR,Brazil,1
+2004,Pinheiros,BR,Brazil,São José dos Campos,BR,Brazil,3
+2004,Pinheiros,BR,Brazil,Vila Sonia,BR,Brazil,1
+2004,Piracicaba,BR,Brazil,Tres Aliancas,BR,Brazil,1
+2004,Pittsburg,US,United States,Shanghai,CN,China,1
+2004,Porto Alegre,BR,Brazil,Tijuca,BR,Brazil,1
+2004,Presidente Prudente,BR,Brazil,Ribeirao Preto,BR,Brazil,1
+2004,Pune,IN,India,Vadodara,IN,India,1
+2004,Pune,IN,India,Westchester,US,United States,2
+2004,Qingzhou,CN,China,Shanghai,CN,China,6
+2004,Qingzhou,CN,China,Suzhou,CN,China,1
+2004,Racine,US,United States,Shenzhen,CN,China,1
+2004,Racine,US,United States,Waukesha,US,United States,1
+2004,Ramsey,US,United States,Turaiyur,IN,India,1
+2004,Reimerswaal,NL,Netherlands,Tholen,NL,Netherlands,1
+2004,Reimerswaal,NL,Netherlands,Vanderburgh,US,United States,2
+2004,Riacho Grande,BR,Brazil,Se,BR,Brazil,1
+2004,Riacho Grande,BR,Brazil,Tres Aliancas,BR,Brazil,1
+2004,Richmond,US,United States,Wuhan,CN,China,1
+2004,Rio Pequeno,BR,Brazil,Santo Amaro,BR,Brazil,2
+2004,Rio Pequeno,BR,Brazil,Vila Formosa,BR,Brazil,1
+2004,Rio Pequeno,BR,Brazil,Vila Guilherme,BR,Brazil,1
+2004,Rio Pequeno,BR,Brazil,Vila Mariana,BR,Brazil,1
+2004,Rockland,US,United States,Shanghai,CN,China,1
+2004,Rpa 3,BR,Brazil,Saúde,BR,Brazil,1
+2004,Rpa 3,BR,Brazil,São José dos Campos,BR,Brazil,3
+2004,Rpa 3,BR,Brazil,Vila Sonia,BR,Brazil,1
+2004,Rueil-Malmaison,FR,France,Shanghai,CN,China,1
+2004,Rueil-Malmaison,FR,France,Versailles,FR,France,1
+2004,Runnymede,GB,United Kingdom,Union,US,United States,1
+2004,Ryde,AU,Australia,Winnipeg,CA,Canada,1
+2004,Sagar,IN,India,Vishakhapatnam,IN,India,1
+2004,Sagar,IN,India,Wien,AT,Austria,1
+2004,San Bernardino,US,United States,Shanwei,CN,China,1
+2004,San Diego,US,United States,Santa Clara,US,United States,19
+2004,San Diego,US,United States,Se,BR,Brazil,3
+2004,San Diego,US,United States,Shanghai,CN,China,10
+2004,San Diego,US,United States,Shenzhen,CN,China,13
+2004,San Diego,US,United States,Suffolk,US,United States,3
+2004,San Diego,US,United States,Tippecanoe,US,United States,4
+2004,San Francisco,US,United States,San Mateo,US,United States,6
+2004,San Francisco,US,United States,Santa Clara,US,United States,18
+2004,San Francisco,US,United States,Tlaltizapán,MX,Mexico,1
+2004,San Francisco,US,United States,Washington,US,United States,4
+2004,San Francisco,US,United States,Whatcom,US,United States,2
+2004,San Jode de Maipo,CL,Chile,Stokes,US,United States,1
+2004,San Jode de Maipo,CL,Chile,Surry,US,United States,1
+2004,San Mateo,US,United States,Santa Clara,US,United States,17
+2004,San Mateo,US,United States,Washington,US,United States,3
+2004,San Mateo,US,United States,Whatcom,US,United States,2
+2004,Santa Barbara,US,United States,Shanghai,CN,China,2
+2004,Santa Clara,US,United States,Shenzhen,CN,China,1
+2004,Santa Clara,US,United States,Suffolk,US,United States,1
+2004,Santa Clara,US,United States,Washington,US,United States,9
+2004,Santa Clara,US,United States,Whatcom,US,United States,4
+2004,Santeny,FR,France,São Lucas,BR,Brazil,2
+2004,Santiago,CL,Chile,Surry,US,United States,1
+2004,Santiago,CL,Chile,Tippecanoe,US,United States,1
+2004,Santo Amaro,BR,Brazil,Vila Formosa,BR,Brazil,1
+2004,Santo Amaro,BR,Brazil,Vila Guilherme,BR,Brazil,1
+2004,Santo Amaro,BR,Brazil,Vila Mariana,BR,Brazil,1
+2004,Santo André,BR,Brazil,Tres Aliancas,BR,Brazil,1
+2004,Santo André,BR,Brazil,Unidade Territorial VII,BR,Brazil,1
+2004,Sapporo,JP,Japan,Suffolk,US,United States,1
+2004,Saúde,BR,Brazil,São José dos Campos,BR,Brazil,3
+2004,Saúde,BR,Brazil,Vila Sonia,BR,Brazil,1
+2004,Schlieren,CH,Switzerland,Shanghai,CN,China,2
+2004,Scott,US,United States,Snohomish,US,United States,1
+2004,Se,BR,Brazil,São José dos Campos,BR,Brazil,1
+2004,Se,BR,Brazil,Tres Aliancas,BR,Brazil,3
+2004,Seoul,KR,South Korea,Suncheon,KR,South Korea,4
+2004,Shanghai,CN,China,Shenzhen,CN,China,9
+2004,Shanghai,CN,China,Suzhou,CN,China,6
+2004,Shanghai,CN,China,Tianjin,CN,China,3
+2004,Shanghai,CN,China,Toronto,CA,Canada,1
+2004,Shanghai,CN,China,Tosu,JP,Japan,1
+2004,Shanghai,CN,China,Ventura,US,United States,9
+2004,Shanghai,CN,China,Versailles,FR,France,1
+2004,Shanghai,CN,China,Wake,US,United States,2
+2004,Shanghai,CN,China,Wuhan,CN,China,2
+2004,Shanghai,CN,China,Wuxi,CN,China,2
+2004,Shanghai,CN,China,Xiamen,CN,China,2
+2004,Shanghai,CN,China,Yangzhou,CN,China,1
+2004,Shanghai,CN,China,Yichang,CN,China,1
+2004,Shenzhen,CN,China,Surrey,CA,Canada,2
+2004,Shenzhen,CN,China,Vancouver,CA,Canada,1
+2004,Shenzhen,CN,China,Waukesha,US,United States,1
+2004,Shenzhen,CN,China,Westmoreland,US,United States,1
+2004,Shenzhen,CN,China,Whatcom,US,United States,1
+2004,Shenzhen,CN,China,Wuhan,CN,China,4
+2004,Shenzhen,CN,China,Yongin,KR,South Korea,1
+2004,Stoddard,US,United States,Washtenaw,US,United States,5
+2004,Stokes,US,United States,Surry,US,United States,1
+2004,Surrey,CA,Canada,Vancouver,CA,Canada,2
+2004,Surrey,CA,Canada,Whatcom,US,United States,2
+2004,São José,BR,Brazil,São José dos Pinhais,BR,Brazil,1
+2004,São José dos Campos,BR,Brazil,Vila Sonia,BR,Brazil,3
+2004,Tholen,NL,Netherlands,Vanderburgh,US,United States,2
+2004,Tijuana,MX,Mexico,Toronto,CA,Canada,1
+2004,Toronto,CA,Canada,Ventura,US,United States,9
+2004,Tres Aliancas,BR,Brazil,Unidade Territorial VII,BR,Brazil,1
+2004,U.T.P. Campinas,BR,Brazil,Vila Mariana,BR,Brazil,1
+2004,Valparaíso,MX,Mexico,Zapopan,MX,Mexico,2
+2004,Vancouver,CA,Canada,Whatcom,US,United States,1
+2004,Varanasi,IN,India,Wien,AT,Austria,3
+2004,Vijayawada,IN,India,Vinukonda,IN,India,2
+2004,Vila Formosa,BR,Brazil,Vila Guilherme,BR,Brazil,1
+2004,Vila Formosa,BR,Brazil,Vila Mariana,BR,Brazil,1
+2004,Vila Guilherme,BR,Brazil,Vila Mariana,BR,Brazil,1
+2004,Washington,US,United States,Whatcom,US,United States,1
+2004,Washington,US,United States,Wuhan,CN,China,1
+2004,Wuxi,CN,China,Xiamen,CN,China,1

@@ -1,0 +1,29 @@
+# Python dependencies for this repository (network pipeline, sequence/panel scripts, tests).
+# Install from repo root:
+#   python -m venv venv && source venv/bin/activate   # Windows: venv\Scripts\activate
+#   pip install -r documentation/requirements.txt
+#
+# You do NOT need to re-run upstream notebooks after installing packages; restart the
+# Jupyter kernel (or Python process) so imports pick up new libraries (e.g. pycountry).
+
+# --- Core (CSV input and output operations, numerics) ---
+pandas>=2.0.0
+numpy>=1.24.0
+
+# --- Network analysis (e.g. 03_network_related centrality notebooks) ---
+networkx>=3.0
+
+# --- Country name -> ISO2 in 03_network_related/network_utils/network_country_utils.py ---
+# Strongly recommended: broader coverage than the built-in English-name map when edges
+# include global collaborators. Optional at runtime but avoids edge-case failures.
+pycountry>=23.0.0
+
+# --- Plotting (e.g. network_utils/city_network_by_domain.py) ---
+matplotlib>=3.7.0
+seaborn>=0.13.0
+
+# --- Notebooks (optional; if you run .ipynb locally) ---
+ipykernel>=6.0.0
+
+# --- Tests (optional) ---
+pytest>=7.0.0

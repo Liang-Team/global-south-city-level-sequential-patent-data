@@ -1,0 +1,544 @@
+year,person_id,city,country
+1985,0,Beijing,China
+1985,1571,Mumbai,India
+1985,1572,Mumbai,India
+1985,1575,Mumbai,India
+1985,81749,Lagoa,Brazil
+1985,268726,Tianjin,China
+1985,553792,Beijing,China
+1985,553793,Beijing,China
+1985,553794,Beijing,China
+1985,553893,Qiqihar,China
+1985,2254694,Kelkheim (Taunus),Germany
+1985,2255243,Lyon,France
+1985,2255244,Villeurbanne,France
+1985,2268322,Waterloo,Canada
+1985,2365450,City of Tshwane,South Africa
+1985,2381041,Aesch,Switzerland
+1985,2421756,Idstein,Germany
+1985,2421757,Marburg,Germany
+1985,2424117,Mornant,France
+1985,2429462,Weissach,Germany
+1985,2432631,Mumbai,India
+1985,2469854,Weidenbach,Germany
+1985,2469855,Ethekwini,South Africa
+1985,2471655,City of Johannesburg,South Africa
+1985,2471848,City of Johannesburg,South Africa
+1985,2471849,City of Johannesburg,South Africa
+1985,2471877,Berlin,Germany
+1985,2471878,Berlin,Germany
+1985,2471879,City of Johannesburg,South Africa
+1985,2474722,Hyderabad,India
+1985,2474723,Zepelin,Germany
+1985,2475666,Pirque,Chile
+1985,2475667,Pirque,Chile
+1985,2475668,Quilpue,Chile
+1985,2477657,Ethekwini,South Africa
+1985,2482515,Beijing,China
+1985,2486068,Stuttgart,Germany
+1985,2486069,Remseck am Neckar,Germany
+1985,2486070,Ditzingen,Germany
+1985,2486071,Villeurbanne,France
+1985,2486072,Stuttgart,Germany
+1985,2486073,Gerlingen,Germany
+1985,2486074,Campinas,Brazil
+1985,2486075,Aalen,Germany
+1985,2486076,Heimsheim,Germany
+1985,2493683,Bombay,India
+1985,2494058,Liestal,Switzerland
+1985,2494059,Pune,India
+1985,2494060,Basel,Switzerland
+1985,2494061,Yokohama,Japan
+1985,2494062,Yokohama,Japan
+1985,2498330,East Cambridgeshire,United Kingdom
+1985,2498491,Ethekwini,South Africa
+1985,2500809,Fenland,United Kingdom
+1985,2500810,Liverpool,United Kingdom
+1985,2500811,Istanbul,Turkey
+1985,2502693,Ekurhuleni,South Africa
+1985,2503525,San Jode de Maipo,Chile
+1985,2503574,Monterrey,Mexico
+1985,2504631,City of Tshwane,South Africa
+1985,2504658,City of Johannesburg,South Africa
+1985,2504886,Ethekwini,South Africa
+1985,2505173,City of Johannesburg,South Africa
+1985,2505225,City of Tshwane,South Africa
+1985,2505226,City of Tshwane,South Africa
+1985,2505923,Ethekwini,South Africa
+1985,2505985,Istanbul,Turkey
+1985,2506220,Ekurhuleni,South Africa
+1985,2506288,Ethekwini,South Africa
+1985,2506310,City of Johannesburg,South Africa
+1985,2506409,City of Tshwane,South Africa
+1985,2506410,City of Tshwane,South Africa
+1985,2506413,City of Tshwane,South Africa
+1985,2506686,City of Johannesburg,South Africa
+1985,2506687,City of Johannesburg,South Africa
+1985,2506688,City of Johannesburg,South Africa
+1985,2507195,City of Johannesburg,South Africa
+1985,2507361,Centro,Brazil
+1985,2508749,City of Cape Town,South Africa
+1985,2509732,City of Johannesburg,South Africa
+1985,2510671,Bombay,India
+1985,2510761,City of Johannesburg,South Africa
+1985,2510909,Vadodara,India
+1985,2510910,Vadodara,India
+1985,2510911,Vadodara,India
+1985,2510912,Vadodara,India
+1985,2511225,Limeira,Brazil
+1985,2514306,Ngwathe,South Africa
+1985,2517613,Beijing,China
+1985,2517614,Antony,France
+1985,2517615,Mennecy,France
+1985,2520644,City of Johannesburg,South Africa
+1985,2521474,Monthey,Switzerland
+1985,2521475,Panaji,India
+1985,2523221,Orcet,France
+1985,2523222,Reynosa,Mexico
+1985,2523223,Bry-sur-Marne,France
+1985,2530375,Liyang,China
+1985,2530376,Liyang,China
+1985,2530377,Liyang,China
+1985,2530378,Liyang,China
+1985,2530379,Liyang,China
+1985,2532112,Botafogo,Brazil
+1985,2532113,Pinheiros,Brazil
+1985,2533979,Mumbai,India
+1985,2533980,Mumbai,India
+1985,2533981,Mumbai,India
+1985,2533982,Mumbai,India
+1985,2533983,Bombay,India
+1985,2533986,Mumbai,India
+1985,2533988,Mumbai,India
+1985,2533989,Bombay,India
+1985,2533990,Mumbai,India
+1985,2533992,Mumbai,India
+1985,2534659,City of Johannesburg,South Africa
+1985,2539448,Mumbai,India
+1985,2539449,Mumbai,India
+1985,2539450,Idstein,Germany
+1985,2539499,Wuhan,China
+1985,2539543,Shanghai,China
+1985,2539578,Shanghai,China
+1985,2539600,Xi'an,China
+1985,2539616,Beijing,China
+1985,2539617,Beijing,China
+1985,2539618,Beijing,China
+1985,2539759,Shanghai,China
+1985,2539819,Beijing,China
+1985,2539820,Beijing,China
+1985,2539825,Beijing,China
+1985,2539826,Beijing,China
+1985,2539827,Beijing,China
+1985,2539828,Beijing,China
+1985,2539829,Beijing,China
+1985,2540209,Fuzhou,China
+1985,2540210,Fuzhou,China
+1985,2542026,Beijing,China
+1985,2543017,Stuttgart,Germany
+1985,2543018,Stuttgart,Germany
+1985,2543019,Campinas,Brazil
+1985,2543261,Ankara,Turkey
+1985,2543262,Ankara,Turkey
+1985,2545294,Shanghai,China
+1985,2545462,Tianjin,China
+1985,2549558,Jaguaré,Brazil
+1985,2549559,Araxá,Brazil
+1985,2549785,Tianjin,China
+1985,2549786,Tianjin,China
+1985,2549787,Tianjin,China
+1985,2549788,Tianjin,China
+1985,2549789,Tianjin,China
+1985,2550405,Mumbai,India
+1985,2550406,Stolichna,Bulgaria
+1985,2550407,Stolichna,Bulgaria
+1985,2550408,Stolichna,Bulgaria
+1985,2550409,Balchik,Bulgaria
+1985,2550410,Stolichna,Bulgaria
+1985,2550411,Stolichna,Bulgaria
+1985,2550412,Stolichna,Bulgaria
+1985,2550413,Stolichna,Bulgaria
+1985,2551619,Campinas,Brazil
+1985,2551660,Beijing,China
+1985,2551661,Beijing,China
+1985,2551663,Beijing,China
+1985,2551664,Beijing,China
+1985,2552026,Beijing,China
+1985,2557505,Suzano,Brazil
+1985,2558373,Shanghai,China
+1985,2558374,Shanghai,China
+1985,2558375,Shanghai,China
+1985,2561135,Toulouse,France
+1985,2561136,Jaboatão dos Guararapes,Brazil
+1985,2561137,Auzeville-Tolosane,France
+1985,2566927,São José dos Campos,Brazil
+1985,2566974,City of Johannesburg,South Africa
+1985,2567778,Jinan,China
+1985,2567858,Shanghai,China
+1985,2569479,Tianjin,China
+1985,2571561,Delhi,India
+1985,2575561,Barra da Tijuca,Brazil
+1985,2575562,Madureira,Brazil
+1985,2578570,Jardim Paulista,Brazil
+1985,2579862,Zhanjiang,China
+1985,2583927,Dalian,China
+1985,2591453,Porto Alegre,Brazil
+1985,2591527,Pinheiros,Brazil
+1985,2592405,Oeste,Brazil
+1985,2595646,Breuillet,France
+1985,2595647,Naucalpan de Juárez,Mexico
+1985,2603429,Bombay,India
+1985,5232462,Teyran,France
+1985,5274113,Bernalillo,United States
+1985,5358635,Uppsala,Sweden
+1985,5361304,Poquoson,United States
+1985,5401501,Nkonkobe,South Africa
+1985,5401502,Nkonkobe,South Africa
+1985,5401503,Nkonkobe,South Africa
+1985,5401505,Nkonkobe,South Africa
+1985,5463812,Ribeirao Preto,Brazil
+1985,5514101,Monterrey,Mexico
+1985,5558879,Travis,United States
+1985,5581573,Tecumseh,Canada
+1985,5585164,Nkonkobe,South Africa
+1985,5585165,Nkonkobe,South Africa
+1985,5585166,Nkonkobe,South Africa
+1985,5612820,Orleans,United States
+1985,5623280,Shanghai,China
+1985,5624509,Beijing,China
+1985,5624510,Beijing,China
+1985,5624511,Beijing,China
+1985,5624512,Beijing,China
+1985,5624513,Beijing,China
+1985,5624514,Beijing,China
+1985,5656020,Rueil-Malmaison,France
+1985,5694086,Nkonkobe,South Africa
+1985,5849016,Montpellier,France
+1985,5864217,Franklin,United States
+1985,5898537,Northampton,United States
+1985,5916510,Distrito Federal,Mexico
+1985,5936796,Se,Brazil
+1985,5947810,Santa Clara,United States
+1985,6020009,Hamilton,United States
+1985,6071931,Beijing,China
+1985,6179812,Calama,Chile
+1985,6259962,Beijing,China
+1985,6382251,Bernalillo,United States
+1985,6389981,São Mateus do Sul,Brazil
+1985,6554783,Drakenstein,South Africa
+1985,6571586,Nkonkobe,South Africa
+1985,6573577,Puerto Vallarta,Mexico
+1985,6627750,Hamburg,Germany
+1985,6638430,Apodaca,Mexico
+1985,6638431,Monterrey,Mexico
+1985,6638432,San Pedro Garza García,Mexico
+1985,6638433,Monterrey,Mexico
+1985,6652038,San Mateo,United States
+1985,6697865,Hamilton,United States
+1985,6818595,Nanjing,China
+1985,6874374,Shanghai,China
+1985,6892677,Shanghai,China
+1985,6892678,Shanghai,China
+1985,6892679,Shanghai,China
+1985,6892680,Shanghai,China
+1985,6892681,Shanghai,China
+1985,6922262,Atizapán de Zaragoza,Mexico
+1985,6936765,Porto Alegre,Brazil
+1985,6986968,Centro,Brazil
+1985,7055926,Monterrey,Mexico
+1985,7261103,Beijing,China
+1985,7261104,Beijing,China
+1985,7315738,City of Johannesburg,South Africa
+1985,7469577,Se,Brazil
+1985,7493335,Orange,United States
+1985,7493336,Wake,United States
+1985,7506397,Kraainem,Belgium
+1985,7511991,Monterrey,Mexico
+1985,7532600,Se,Brazil
+1985,7816786,Allegheny,United States
+1985,7875852,Wetzlar,Germany
+1985,7909675,Los Angeles,United States
+1985,7914339,Hingoli,India
+1985,7962821,Shenzhen,China
+1985,7986962,Zaragoza,Mexico
+1985,8023178,Franklin,United States
+1985,8030796,Mysore,India
+1985,8136127,Distrito Federal,Mexico
+1985,8136128,Distrito Federal,Mexico
+1985,8233556,City of Cape Town,South Africa
+1985,8359033,Durham,United States
+1985,8379591,Shanghai,China
+1985,8396343,Bangalore,India
+1985,8396344,Bangalore,India
+1985,8396345,Bangalore,India
+1985,8465549,Westmount,Canada
+1985,8543377,Butler,United States
+1985,8565542,Stellenbosch,South Africa
+1985,8821731,Shanghai,China
+1985,8832365,Lafourche,United States
+1985,9010893,Nkonkobe,South Africa
+1985,9072996,Nagoya,Japan
+1985,9082929,Banera,India
+1985,9097801,San Andrés Cholula,Mexico
+1985,9111605,Somerset,United States
+1985,9260837,Guadalupe,Mexico
+1985,9437168,Ankara,Turkey
+1985,9533690,Matriz,Brazil
+1985,9538888,Delhi,India
+1985,9538889,Pima,United States
+1985,9539698,Guadalajara,Mexico
+1985,9544293,Tijuana,Mexico
+1985,9545445,Bombay,India
+1985,9546576,Distrito Federal,Mexico
+1985,9557092,Beijing,China
+1985,9563138,Torreón,Mexico
+1985,9565494,Chittenden,United States
+1985,9565495,Chittenden,United States
+1985,9565496,City of Cape Town,South Africa
+1985,9570102,Rancho Alegre,Brazil
+1985,9581426,Ipatinga,Brazil
+1985,9589165,Matriz,Brazil
+1985,9589166,Matriz,Brazil
+1985,9607610,San Luis Potosí,Mexico
+1985,9624501,Santa Clara,United States
+1985,9624502,Distrito Federal,Mexico
+1985,9632219,Beijing,China
+1985,9640180,Guadalajara,Mexico
+1985,9640787,Vadodara,India
+1985,9641651,Bangalore,India
+1985,9641852,Gaocheng,China
+1985,9647414,City of Johannesburg,South Africa
+1985,9651476,Bangalore,India
+1985,9656323,Beijing,China
+1985,9659800,Bhopal,India
+1985,9659801,Orange,United States
+1985,9668718,Distrito Federal,Mexico
+1985,9670904,New London,United States
+1985,9670905,Distrito Federal,Mexico
+1985,9677257,City of Tshwane,South Africa
+1985,9680576,Tepotzotlán,Mexico
+1985,9713199,Distrito Federal,Mexico
+1985,9713514,Distrito Federal,Mexico
+1985,9722214,City of Tshwane,South Africa
+1985,9722215,City of Tshwane,South Africa
+1985,9722216,City of Tshwane,South Africa
+1985,9722217,City of Tshwane,South Africa
+1985,9729544,Oakland,United States
+1985,9736940,City of Johannesburg,South Africa
+1985,9752095,Guadalajara,Mexico
+1985,9757593,Delhi,India
+1985,9765237,Nanjing,China
+1985,9777969,Mangaung,South Africa
+1985,9778490,Nanjing,China
+1985,9779512,Atizapán de Zaragoza,Mexico
+1985,9795035,Joinville,Brazil
+1985,9810164,Khunti,India
+1985,9813435,Monterrey,Mexico
+1985,9815056,Se,Brazil
+1985,9821201,Hermosillo,Mexico
+1985,9821202,Hermosillo,Mexico
+1985,9822221,Buffalo City,South Africa
+1985,9822222,Buffalo City,South Africa
+1985,9826494,Nanjing,China
+1985,9826495,Onondaga,United States
+1985,9828492,Brisbane,Australia
+1985,9828493,City of Johannesburg,South Africa
+1985,9834142,Monterrey,Mexico
+1985,9836387,City of Johannesburg,South Africa
+1985,9847586,Beijing,China
+1985,9860699,Delhi,India
+1985,9860700,Delhi,India
+1985,9860701,Los Angeles,United States
+1985,9869728,Lee,United States
+1985,9869729,City of Johannesburg,South Africa
+1985,9869730,City of Tshwane,South Africa
+1985,9873678,Istanbul,Turkey
+1985,9873714,Istanbul,Turkey
+1985,9873721,Istanbul,Turkey
+1985,9882567,City of Tshwane,South Africa
+1985,9882585,Monterrey,Mexico
+1985,9882586,Monterrey,Mexico
+1985,9882587,Monterrey,Mexico
+1985,9890232,Beijing,China
+1985,9890233,Champaign,United States
+1985,9891133,Shanghai,China
+1985,9904994,Nezahualcóyotl,Mexico
+1985,9904995,Distrito Federal,Mexico
+1985,9906652,Xi'an,China
+1985,9906653,Rockingham,United States
+1985,9915222,Santos,Brazil
+1985,9922098,Nagoya,Japan
+1985,9922099,Tsu,Japan
+1985,9922100,Pune,India
+1985,9932359,Delhi,India
+1985,9944045,Caxias,Brazil
+1985,9944046,Caxias,Brazil
+1985,9953012,Bhopal,India
+1985,9955362,Beijing,China
+1985,9968482,Ninghe,China
+1985,9968483,Ninghe,China
+1985,9968484,Ninghe,China
+1985,9968485,Ninghe,China
+1985,9968486,Ninghe,China
+1985,9974518,Los Angeles,United States
+1985,9974519,Lagos de Moreno,Mexico
+1985,9989721,Atoyatempan,Mexico
+1985,9990030,Centro,Brazil
+1985,10003766,Bragança Paulista,Brazil
+1985,10003921,Regiao Urbana do Centro,Brazil
+1985,10011668,Distrito Federal,Mexico
+1985,10011669,Distrito Federal,Mexico
+1985,10013792,Nkonkobe,South Africa
+1985,10033193,Distrito Federal,Mexico
+1985,10037839,Kanpur,India
+1985,10038809,City of Johannesburg,South Africa
+1985,10045386,Monterrey,Mexico
+1985,10047626,Tswaing,South Africa
+1985,10050677,Huixquilucan,Mexico
+1985,10059016,Santiago,Chile
+1985,10061049,Nkonkobe,South Africa
+1985,10061050,Wayne,United States
+1985,10061997,Guangzhou,China
+1985,10067538,Saltillo,Mexico
+1985,10067539,Saltillo,Mexico
+1985,10067540,Saltillo,Mexico
+1985,10076189,Sorocaba,Brazil
+1985,10119738,Se,Brazil
+1985,10128040,Rustenburg,South Africa
+1985,10159244,Beijing,China
+1985,10162717,Campo Grande,Brazil
+1985,10171932,Shanghai,China
+1985,10173736,Shanghai,China
+1985,10179469,Suzhou,China
+1985,10179470,Suzhou,China
+1985,10181751,Se,Brazil
+1985,10182614,Beijing,China
+1985,10183816,Xi'an,China
+1985,10188748,Yongzhou,China
+1985,10188749,Yongzhou,China
+1985,10188750,Yongzhou,China
+1985,10188751,Yongzhou,China
+1985,10188754,Shanghai,China
+1985,10188755,Shanghai,China
+1985,10188756,Shanghai,China
+1985,10188757,Shanghai,China
+1985,10188758,Shanghai,China
+1985,10192422,Guangzhou,China
+1985,10192423,Guangzhou,China
+1985,10193394,Changchun,China
+1985,10195132,Shenzhen,China
+1985,10195133,Shenzhen,China
+1985,10200822,Beijing,China
+1985,10200823,Beijing,China
+1985,10201429,Shiyan,China
+1985,10201586,Shanghai,China
+1985,10203874,Shanghai,China
+1985,10203875,Shanghai,China
+1985,10203876,Shanghai,China
+1985,10211727,Wuhan,China
+1985,10211728,Wuhan,China
+1985,10211729,Wuhan,China
+1985,10211730,Wuhan,China
+1985,10211731,Wuhan,China
+1985,10211732,Wuhan,China
+1985,10211733,Wuhan,China
+1985,10220334,Tianjin,China
+1985,10220335,Tianjin,China
+1985,10246598,Wenzhou,China
+1985,10247332,Shanghai,China
+1985,10254815,Harbin,China
+1985,10254816,Harbin,China
+1985,10278292,Santiago,Chile
+1985,10278972,Septème,France
+1985,10278973,Montpellier,France
+1985,10278974,Distrito Federal,Mexico
+1985,10297979,Chongqing,China
+1985,10297980,Chongqing,China
+1985,10297981,Chongqing,China
+1985,10297982,Chongqing,China
+1985,10297983,Chongqing,China
+1985,10302071,Se,Brazil
+1985,10334469,Shanghai,China
+1985,10334470,Shanghai,China
+1985,10334471,Shanghai,China
+1985,10368589,City of Johannesburg,South Africa
+1985,10371943,Porto,Brazil
+1985,10373172,Mirim doce,Brazil
+1985,10373176,Catarina,Brazil
+1985,10401195,Valsad,India
+1985,10401196,Valsad,India
+1985,10401197,Valsad,India
+1985,10401198,Bharuch,India
+1985,10411596,Monterrey,Mexico
+1985,10457511,São Mateus do Sul,Brazil
+1985,10460312,Santiago,Chile
+1985,10514625,Porto Alegre,Brazil
+1985,10536590,Monterrey,Mexico
+1985,10536591,Monterrey,Mexico
+1985,10563178,Delingha,China
+1985,10563179,Delingha,China
+1985,10563180,Delingha,China
+1985,10563181,Delingha,China
+1985,10576515,Campinas,Brazil
+1985,12773022,Joinville,Brazil
+1985,12970273,City of Cape Town,South Africa
+1985,15310431,Liyang,China
+1985,15310432,Liyang,China
+1985,15310433,Liyang,China
+1985,15310434,Liyang,China
+1985,15310435,Liyang,China
+1985,15634974,Iretama,Brazil
+1985,15634975,Noroeste,Brazil
+1985,15634988,Nova Brazilia,Brazil
+1985,15634996,Porto Alegre,Brazil
+1985,15634998,Centro,Brazil
+1985,15634999,Santa Teresa,Brazil
+1985,15635004,Corinto,Brazil
+1985,15635006,Santa Rita do Sapucaí,Brazil
+1985,15635010,Tres Aliancas,Brazil
+1985,15635014,Campinas,Brazil
+1985,15635026,Sudeste,Brazil
+1985,15635027,São João d'Aliança,Brazil
+1985,15635028,Tremembé,Brazil
+1985,15635029,Centro-Sul,Brazil
+1985,15635030,Centro-Sul,Brazil
+1985,15635031,Centro-Sul,Brazil
+1985,15635032,Centro-Sul,Brazil
+1985,15635035,Centro-Sul,Brazil
+1985,15635037,Centro-Sul,Brazil
+1985,15635038,Centro-Sul,Brazil
+1985,16157282,Clausthal-Zellerfeld,Germany
+1985,16157283,Tome,Chile
+1985,17944084,Beijing,China
+1985,18018625,Chongqing,China
+1985,23406898,Wolfenbüttel,Germany
+1985,23406899,Campinas,Brazil
+1985,25607102,Calama,Chile
+1985,26272300,Berlin,Germany
+1985,26272301,Berlin,Germany
+1985,26272302,City of Johannesburg,South Africa
+1985,26290821,Moema,Brazil
+1985,44745293,Wuhan,China
+1985,44853159,Istanbul,Turkey
+1985,44853345,City of Johannesburg,South Africa
+1985,44853346,Pune,India
+1985,44853347,Pune,India
+1985,44853348,Pune,India
+1985,44853349,Pune,India
+1985,44853350,Karlsruhe,Germany
+1985,44853351,Pune,India
+1985,44853352,Pune,India
+1985,44853367,City of Johannesburg,South Africa
+1985,44853368,City of Johannesburg,South Africa
+1985,44853369,City of Johannesburg,South Africa
+1985,44853559,Botafogo,Brazil
+1985,44853850,Alipur,India
+1985,44854074,Botafogo,Brazil
+1985,44854622,Beijing,China
+1985,44856778,Ethekwini,South Africa
+1985,44859229,Porto Alegre,Brazil
+1985,44860078,Regiao Urbana do Centro,Brazil
+1985,46987130,Bombay,India
+1985,47014411,Mumbai,India
+1985,47016670,Mumbai,India
+1985,47072040,Mumbai,India

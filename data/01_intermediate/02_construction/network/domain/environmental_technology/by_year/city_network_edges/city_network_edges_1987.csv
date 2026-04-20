@@ -1,0 +1,21 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1987,Botafogo,BR,Brazil,Krefeld,DE,Germany,1
+1987,Botafogo,BR,Brazil,Lagoa,BR,Brazil,1
+1987,Botafogo,BR,Brazil,Odenthal,DE,Germany,1
+1987,Botafogo,BR,Brazil,Pinheiros,BR,Brazil,1
+1987,Coimbatore,IN,India,Middlesex,US,United States,1
+1987,Coimbatore,IN,India,Suffolk,US,United States,2
+1987,Gagny,FR,France,Paris,FR,France,1
+1987,Gagny,FR,France,Se,BR,Brazil,1
+1987,Göttingen,DE,Germany,Nanjing,CN,China,2
+1987,Krefeld,DE,Germany,Odenthal,DE,Germany,1
+1987,Königstein,DE,Germany,Mumbai,IN,India,3
+1987,Königstein,DE,Germany,Thane,IN,India,1
+1987,Liestal,CH,Switzerland,Pune,IN,India,1
+1987,Middlesex,US,United States,Suffolk,US,United States,2
+1987,Montgomery,US,United States,Tianjin,CN,China,1
+1987,Mossel Bay,ZA,South Africa,Nama Khoi,ZA,South Africa,1
+1987,Mossel Bay,ZA,South Africa,Stevens,US,United States,1
+1987,Mumbai,IN,India,Thane,IN,India,3
+1987,Nama Khoi,ZA,South Africa,Stevens,US,United States,1
+1987,Paris,FR,France,Se,BR,Brazil,1

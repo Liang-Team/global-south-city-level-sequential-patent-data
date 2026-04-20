@@ -1,0 +1,296 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+2003,Alameda,US,United States,Centro-Sul,BR,Brazil,1
+2003,Alameda,US,United States,Montgomery,US,United States,2
+2003,Albany,US,United States,Bangalore,IN,India,1
+2003,Albany,US,United States,Erie,US,United States,1
+2003,Albany,US,United States,Hamilton,US,United States,1
+2003,Albany,US,United States,Rensselaer,US,United States,1
+2003,Albany,US,United States,Schenectady,US,United States,2
+2003,Allegheny,US,United States,Shanghai,CN,China,1
+2003,Allegheny,US,United States,Westmoreland,US,United States,1
+2003,Alwar,IN,India,Mumbai,IN,India,1
+2003,Alwar,IN,India,Vinukonda,IN,India,1
+2003,Ambad,IN,India,Delhi,IN,India,2
+2003,Ambad,IN,India,Mercer,US,United States,1
+2003,Anekal,IN,India,Bangalore,IN,India,4
+2003,Ankara,TR,Turkey,Indian River,US,United States,2
+2003,Ankara,TR,Turkey,Santa Barbara,US,United States,8
+2003,Atizapán de Zaragoza,MX,Mexico,Harris,US,United States,1
+2003,Aubière,FR,France,Hyderabad,IN,India,4
+2003,Bangalore,IN,India,Beijing,CN,China,2
+2003,Bangalore,IN,India,Bergen op Zoom,NL,Netherlands,1
+2003,Bangalore,IN,India,Erie,US,United States,1
+2003,Bangalore,IN,India,Hamilton,US,United States,1
+2003,Bangalore,IN,India,Las Rozas de Madrid,ES,Spain,3
+2003,Bangalore,IN,India,Los Angeles,US,United States,8
+2003,Bangalore,IN,India,Medinipur,IN,India,1
+2003,Bangalore,IN,India,Middlesex,US,United States,7
+2003,Bangalore,IN,India,Oakland,US,United States,1
+2003,Bangalore,IN,India,Rensselaer,US,United States,1
+2003,Bangalore,IN,India,Saint Louis,US,United States,1
+2003,Bangalore,IN,India,Santa Clara,US,United States,2
+2003,Bangalore,IN,India,Schenectady,US,United States,6
+2003,Bangalore,IN,India,Sonoma,US,United States,1
+2003,Bangalore,IN,India,Travis,US,United States,2
+2003,Bangalore,IN,India,Vanderburgh,US,United States,1
+2003,Bangu,BR,Brazil,Meier,BR,Brazil,1
+2003,Barao de Geraldo,BR,Brazil,Campinas,BR,Brazil,3
+2003,Barossa,AU,Australia,Ekurhuleni,ZA,South Africa,1
+2003,Barossa,AU,Australia,Perth,AU,Australia,1
+2003,Barra da Tijuca,BR,Brazil,Duque de Caxias,BR,Brazil,1
+2003,Barra da Tijuca,BR,Brazil,Middlesex,US,United States,1
+2003,Beijing,CN,China,Middlesex,US,United States,4
+2003,Beijing,CN,China,Monmouth,US,United States,2
+2003,Beijing,CN,China,Schenectady,US,United States,1
+2003,Beijing,CN,China,Sonoma,US,United States,1
+2003,Berlin,DE,Germany,Saidapet,IN,India,2
+2003,Bhavnagar,IN,India,Devikolam,IN,India,1
+2003,Bonn,DE,Germany,Juazeirinho,BR,Brazil,1
+2003,Bonn,DE,Germany,Köln,DE,Germany,1
+2003,Butler,US,United States,Zengcheng,CN,China,1
+2003,Cadereyta Jiménez,MX,Mexico,Rosales,MX,Mexico,2
+2003,Campinas,BR,Brazil,Jundiaí,BR,Brazil,1
+2003,Campinas,BR,Brazil,Pinheiros,BR,Brazil,1
+2003,Centro-Sul,BR,Brazil,Montgomery,US,United States,6
+2003,Centro-Sul,BR,Brazil,Nassau,US,United States,1
+2003,Centro-Sul,BR,Brazil,Santa Clara,US,United States,1
+2003,Centro-Sul,BR,Brazil,Toronto,CA,Canada,1
+2003,Chantilly,FR,France,Paris,FR,France,2
+2003,Chantilly,FR,France,Se,BR,Brazil,1
+2003,Chatham-Kent,CA,Canada,Nkonkobe,ZA,South Africa,5
+2003,Chelan,US,United States,Poonch,IN,India,1
+2003,Chelan,US,United States,Pune,IN,India,1
+2003,Chelan,US,United States,Washington,US,United States,1
+2003,Contra Costa,US,United States,Frederick,US,United States,1
+2003,Contra Costa,US,United States,Hunterdon,US,United States,1
+2003,Contra Costa,US,United States,La Roche-sur-Foron,FR,France,1
+2003,Contra Costa,US,United States,Lancy,CH,Switzerland,1
+2003,Contra Costa,US,United States,Mercer,US,United States,2
+2003,Contra Costa,US,United States,Middlesex,US,United States,4
+2003,Contra Costa,US,United States,Pima,US,United States,1
+2003,Contra Costa,US,United States,Plymouth,US,United States,1
+2003,Contra Costa,US,United States,Shanghai,CN,China,1
+2003,Contra Costa,US,United States,Somerset,US,United States,2
+2003,Contra Costa,US,United States,Troinex,CH,Switzerland,1
+2003,Contra Costa,US,United States,Viuz-en-Sallaz,FR,France,1
+2003,Coventry,GB,United Kingdom,Dakota,US,United States,1
+2003,Coventry,GB,United Kingdom,Gurgaon,IN,India,1
+2003,Coventry,GB,United Kingdom,Maricopa,US,United States,1
+2003,Cuttack,IN,India,Mumbai,IN,India,1
+2003,Cuttack,IN,India,Pune,IN,India,1
+2003,Daejeon,KR,South Korea,Ulsan,CN,China,1
+2003,Dakota,US,United States,Gurgaon,IN,India,1
+2003,Dakota,US,United States,Maricopa,US,United States,1
+2003,Delhi,IN,India,Fairfield,US,United States,1
+2003,Delhi,IN,India,Mercer,US,United States,2
+2003,Delhi,IN,India,Middlesex,US,United States,1
+2003,Delhi,IN,India,Rockland,US,United States,1
+2003,Delhi,IN,India,Westchester,US,United States,3
+2003,Devikolam,IN,India,Thane,IN,India,1
+2003,Dhanbad,IN,India,Kolkata,IN,India,3
+2003,Dhanbad,IN,India,Nagpur,IN,India,3
+2003,Distrito Federal,MX,Mexico,Fossambault-sur-le-Lac,CA,Canada,2
+2003,Distrito Federal,MX,Mexico,Milwaukee,US,United States,1
+2003,Distrito Federal,MX,Mexico,Santa Clara,US,United States,1
+2003,Distrito Federal,MX,Mexico,Waukesha,US,United States,1
+2003,Duque de Caxias,BR,Brazil,Middlesex,US,United States,1
+2003,Düsseldorf,DE,Germany,Höhr-Grenzhausen,DE,Germany,1
+2003,Düsseldorf,DE,Germany,Jacareí,BR,Brazil,2
+2003,Düsseldorf,DE,Germany,Mönchengladbach,DE,Germany,1
+2003,Düsseldorf,DE,Germany,Neuss,DE,Germany,1
+2003,Ekurhuleni,ZA,South Africa,Perth,AU,Australia,1
+2003,Erie,US,United States,Hamilton,US,United States,1
+2003,Erie,US,United States,Rensselaer,US,United States,1
+2003,Erie,US,United States,Schenectady,US,United States,2
+2003,Essex,US,United States,Hartford,US,United States,6
+2003,Essex,US,United States,La Boisse,FR,France,2
+2003,Essex,US,United States,Middlesex,US,United States,2
+2003,Essex,US,United States,Monterrey,MX,Mexico,4
+2003,Essex,US,United States,Onondaga,US,United States,4
+2003,Essex,US,United States,San Pedro Garza García,MX,Mexico,2
+2003,Essex,US,United States,Shanghai,CN,China,2
+2003,Fairfield,US,United States,Middlesex,US,United States,1
+2003,Fairfield,US,United States,Rockland,US,United States,1
+2003,Fairfield,US,United States,Westchester,US,United States,3
+2003,Fayette,US,United States,Saratoga,US,United States,1
+2003,Fayette,US,United States,Schenectady,US,United States,2
+2003,Fayette,US,United States,Shanghai,CN,China,3
+2003,Florianopolis,BR,Brazil,Montgomery,US,United States,3
+2003,Florianopolis,BR,Brazil,New Castle,US,United States,1
+2003,Frankfurt am Main,DE,Germany,Gelnhausen,DE,Germany,2
+2003,Frankfurt am Main,DE,Germany,Gründau,DE,Germany,2
+2003,Frankfurt am Main,DE,Germany,Hanau,DE,Germany,2
+2003,Frankfurt am Main,DE,Germany,Karlsruhe,DE,Germany,1
+2003,Frankfurt am Main,DE,Germany,München,DE,Germany,1
+2003,Frankfurt am Main,DE,Germany,Münchsteinach,DE,Germany,2
+2003,Frankfurt am Main,DE,Germany,Nanjing,CN,China,1
+2003,Frankfurt am Main,DE,Germany,Xiamen,CN,China,20
+2003,Frederick,US,United States,Hunterdon,US,United States,1
+2003,Frederick,US,United States,La Roche-sur-Foron,FR,France,1
+2003,Frederick,US,United States,Lancy,CH,Switzerland,1
+2003,Frederick,US,United States,Mercer,US,United States,2
+2003,Frederick,US,United States,Middlesex,US,United States,4
+2003,Frederick,US,United States,Pima,US,United States,1
+2003,Frederick,US,United States,Plymouth,US,United States,1
+2003,Frederick,US,United States,Shanghai,CN,China,1
+2003,Frederick,US,United States,Somerset,US,United States,2
+2003,Frederick,US,United States,Troinex,CH,Switzerland,1
+2003,Frederick,US,United States,Viuz-en-Sallaz,FR,France,1
+2003,Gelnhausen,DE,Germany,Gründau,DE,Germany,2
+2003,Gelnhausen,DE,Germany,Hanau,DE,Germany,2
+2003,Gelnhausen,DE,Germany,Münchsteinach,DE,Germany,2
+2003,Gelnhausen,DE,Germany,Xiamen,CN,China,20
+2003,Gründau,DE,Germany,Hanau,DE,Germany,2
+2003,Gründau,DE,Germany,Münchsteinach,DE,Germany,2
+2003,Gründau,DE,Germany,Xiamen,CN,China,20
+2003,Guangzhou,CN,China,Guelph,CA,Canada,1
+2003,Guarulhos,BR,Brazil,Pampulha,BR,Brazil,1
+2003,Gurgaon,IN,India,Hochdorf-Assenheim,DE,Germany,1
+2003,Gurgaon,IN,India,Maricopa,US,United States,1
+2003,Gurgaon,IN,India,Nürnberg,DE,Germany,1
+2003,Haifa,IL,Israel,Jerusalem,IL,Israel,1
+2003,Haifa,IL,Israel,Maharashtra,IN,India,1
+2003,Hamilton,US,United States,Rensselaer,US,United States,1
+2003,Hamilton,US,United States,Schenectady,US,United States,2
+2003,Hanau,DE,Germany,Münchsteinach,DE,Germany,2
+2003,Hanau,DE,Germany,Xiamen,CN,China,20
+2003,Harbin,CN,China,Washtenaw,US,United States,1
+2003,Hartford,US,United States,La Boisse,FR,France,3
+2003,Hartford,US,United States,Middlesex,US,United States,3
+2003,Hartford,US,United States,Onondaga,US,United States,6
+2003,Hartford,US,United States,Shanghai,CN,China,3
+2003,Hefei,CN,China,Los Angeles,US,United States,1
+2003,Hochdorf-Assenheim,DE,Germany,Nürnberg,DE,Germany,1
+2003,Hunterdon,US,United States,La Roche-sur-Foron,FR,France,1
+2003,Hunterdon,US,United States,Lancy,CH,Switzerland,1
+2003,Hunterdon,US,United States,Mercer,US,United States,2
+2003,Hunterdon,US,United States,Middlesex,US,United States,4
+2003,Hunterdon,US,United States,Pima,US,United States,1
+2003,Hunterdon,US,United States,Plymouth,US,United States,1
+2003,Hunterdon,US,United States,Shanghai,CN,China,1
+2003,Hunterdon,US,United States,Somerset,US,United States,2
+2003,Hunterdon,US,United States,Troinex,CH,Switzerland,1
+2003,Hunterdon,US,United States,Viuz-en-Sallaz,FR,France,1
+2003,Höhr-Grenzhausen,DE,Germany,Jacareí,BR,Brazil,2
+2003,Höhr-Grenzhausen,DE,Germany,Mönchengladbach,DE,Germany,1
+2003,Höhr-Grenzhausen,DE,Germany,Neuss,DE,Germany,1
+2003,Ibes,BR,Brazil,Nova Almeida,BR,Brazil,1
+2003,Ibes,BR,Brazil,Pesquisar,BR,Brazil,1
+2003,Ibes,BR,Brazil,Vila Velha,BR,Brazil,3
+2003,Ilha do Governador,BR,Brazil,Vila Isabel,BR,Brazil,1
+2003,Indian River,US,United States,Santa Barbara,US,United States,4
+2003,Itaitinga,BR,Brazil,Middlesex,US,United States,1
+2003,Itaitinga,BR,Brazil,Monroe,US,United States,1
+2003,Jacareí,BR,Brazil,Mönchengladbach,DE,Germany,2
+2003,Jacareí,BR,Brazil,Neuss,DE,Germany,2
+2003,Jamshedpur,IN,India,Randwick,AU,Australia,3
+2003,Jerusalem,IL,Israel,Maharashtra,IN,India,1
+2003,Jorhat,IN,India,Mylapore Tiruvallikk,IN,India,2
+2003,Juazeirinho,BR,Brazil,Köln,DE,Germany,1
+2003,Jundiaí,BR,Brazil,Pinheiros,BR,Brazil,1
+2003,Karlsruhe,DE,Germany,München,DE,Germany,1
+2003,Karlsruhe,DE,Germany,Nanjing,CN,China,1
+2003,Kernen im Remstal,DE,Germany,Porto Alegre,BR,Brazil,1
+2003,Kernen im Remstal,DE,Germany,Prüm,DE,Germany,1
+2003,Kolkata,IN,India,Nagpur,IN,India,1
+2003,La Boisse,FR,France,Middlesex,US,United States,1
+2003,La Boisse,FR,France,Onondaga,US,United States,2
+2003,La Boisse,FR,France,Shanghai,CN,China,1
+2003,La Roche-sur-Foron,FR,France,Lancy,CH,Switzerland,1
+2003,La Roche-sur-Foron,FR,France,Mercer,US,United States,2
+2003,La Roche-sur-Foron,FR,France,Middlesex,US,United States,4
+2003,La Roche-sur-Foron,FR,France,Pima,US,United States,1
+2003,La Roche-sur-Foron,FR,France,Plymouth,US,United States,1
+2003,La Roche-sur-Foron,FR,France,Shanghai,CN,China,1
+2003,La Roche-sur-Foron,FR,France,Somerset,US,United States,2
+2003,La Roche-sur-Foron,FR,France,Troinex,CH,Switzerland,1
+2003,La Roche-sur-Foron,FR,France,Viuz-en-Sallaz,FR,France,1
+2003,Lancy,CH,Switzerland,Mercer,US,United States,2
+2003,Lancy,CH,Switzerland,Middlesex,US,United States,4
+2003,Lancy,CH,Switzerland,Pima,US,United States,1
+2003,Lancy,CH,Switzerland,Plymouth,US,United States,1
+2003,Lancy,CH,Switzerland,Shanghai,CN,China,1
+2003,Lancy,CH,Switzerland,Somerset,US,United States,2
+2003,Lancy,CH,Switzerland,Troinex,CH,Switzerland,1
+2003,Lancy,CH,Switzerland,Viuz-en-Sallaz,FR,France,1
+2003,Las Rozas de Madrid,ES,Spain,Schenectady,US,United States,1
+2003,Las Rozas de Madrid,ES,Spain,Vanderburgh,US,United States,1
+2003,Los Angeles,US,United States,Nkonkobe,ZA,South Africa,2
+2003,Los Angeles,US,United States,Washtenaw,US,United States,4
+2003,Los Angeles,US,United States,Wayne,US,United States,4
+2003,Mercer,US,United States,Middlesex,US,United States,8
+2003,Mercer,US,United States,Pima,US,United States,2
+2003,Mercer,US,United States,Plymouth,US,United States,2
+2003,Mercer,US,United States,Shanghai,CN,China,2
+2003,Mercer,US,United States,Somerset,US,United States,4
+2003,Mercer,US,United States,Troinex,CH,Switzerland,2
+2003,Mercer,US,United States,Viuz-en-Sallaz,FR,France,2
+2003,Middlesex,US,United States,Monmouth,US,United States,2
+2003,Middlesex,US,United States,Monroe,US,United States,1
+2003,Middlesex,US,United States,Onondaga,US,United States,2
+2003,Middlesex,US,United States,Pima,US,United States,4
+2003,Middlesex,US,United States,Plymouth,US,United States,4
+2003,Middlesex,US,United States,Rockland,US,United States,1
+2003,Middlesex,US,United States,Schenectady,US,United States,2
+2003,Middlesex,US,United States,Shanghai,CN,China,5
+2003,Middlesex,US,United States,Somerset,US,United States,8
+2003,Middlesex,US,United States,Troinex,CH,Switzerland,4
+2003,Middlesex,US,United States,Viuz-en-Sallaz,FR,France,4
+2003,Middlesex,US,United States,Westchester,US,United States,3
+2003,Milwaukee,US,United States,Santa Clara,US,United States,1
+2003,Milwaukee,US,United States,Waukesha,US,United States,1
+2003,Monterrey,MX,Mexico,San Pedro Garza García,MX,Mexico,16
+2003,Montgomery,US,United States,Nassau,US,United States,2
+2003,Montgomery,US,United States,New Castle,US,United States,3
+2003,Montgomery,US,United States,Santa Clara,US,United States,2
+2003,Montgomery,US,United States,Toronto,CA,Canada,2
+2003,Mumbai,IN,India,Pune,IN,India,1
+2003,Mumbai,IN,India,Vinukonda,IN,India,1
+2003,Mönchengladbach,DE,Germany,Neuss,DE,Germany,1
+2003,München,DE,Germany,Nanjing,CN,China,1
+2003,Münchsteinach,DE,Germany,Xiamen,CN,China,20
+2003,Naucalpan de Juárez,MX,Mexico,San Pedro Cholula,MX,Mexico,1
+2003,Nkonkobe,ZA,South Africa,Washtenaw,US,United States,2
+2003,Nkonkobe,ZA,South Africa,Wayne,US,United States,2
+2003,Noroeste,BR,Brazil,Vancouver,CA,Canada,1
+2003,Nova Almeida,BR,Brazil,Pesquisar,BR,Brazil,1
+2003,Nova Almeida,BR,Brazil,Vila Velha,BR,Brazil,3
+2003,Oakland,US,United States,Saint Louis,US,United States,1
+2003,Onondaga,US,United States,Shanghai,CN,China,2
+2003,Paris,FR,France,Se,BR,Brazil,2
+2003,Pesquisar,BR,Brazil,Vila Velha,BR,Brazil,3
+2003,Pima,US,United States,Plymouth,US,United States,1
+2003,Pima,US,United States,Santiago,CL,Chile,1
+2003,Pima,US,United States,Shanghai,CN,China,1
+2003,Pima,US,United States,Somerset,US,United States,2
+2003,Pima,US,United States,Troinex,CH,Switzerland,1
+2003,Pima,US,United States,Viuz-en-Sallaz,FR,France,1
+2003,Plymouth,US,United States,Shanghai,CN,China,1
+2003,Plymouth,US,United States,Somerset,US,United States,2
+2003,Plymouth,US,United States,Troinex,CH,Switzerland,1
+2003,Plymouth,US,United States,Viuz-en-Sallaz,FR,France,1
+2003,Poonch,IN,India,Pune,IN,India,1
+2003,Poonch,IN,India,Washington,US,United States,1
+2003,Porto Alegre,BR,Brazil,Prüm,DE,Germany,1
+2003,Pune,IN,India,Washington,US,United States,1
+2003,Rensselaer,US,United States,Schenectady,US,United States,2
+2003,Rockland,US,United States,Westchester,US,United States,3
+2003,Santa Clara,US,United States,Toronto,CA,Canada,1
+2003,Santa Clara,US,United States,Waukesha,US,United States,1
+2003,Saratoga,US,United States,Schenectady,US,United States,17
+2003,Saratoga,US,United States,Shanghai,CN,China,9
+2003,Saratoga,US,United States,Washington,US,United States,3
+2003,Schenectady,US,United States,Shanghai,CN,China,16
+2003,Schenectady,US,United States,Vanderburgh,US,United States,1
+2003,Schenectady,US,United States,Washington,US,United States,5
+2003,Se,BR,Brazil,Strasbourg,FR,France,2
+2003,Se,BR,Brazil,Valinhos,BR,Brazil,2
+2003,Shanghai,CN,China,Somerset,US,United States,2
+2003,Shanghai,CN,China,Troinex,CH,Switzerland,1
+2003,Shanghai,CN,China,Viuz-en-Sallaz,FR,France,1
+2003,Shanghai,CN,China,Washington,US,United States,2
+2003,Shanghai,CN,China,Westmoreland,US,United States,1
+2003,Somerset,US,United States,Troinex,CH,Switzerland,2
+2003,Somerset,US,United States,Viuz-en-Sallaz,FR,France,2
+2003,Troinex,CH,Switzerland,Viuz-en-Sallaz,FR,France,1
+2003,Washtenaw,US,United States,Wayne,US,United States,4

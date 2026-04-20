@@ -1,0 +1,63 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1996,Alginet,ES,Spain,Kingston,CA,Canada,2
+1996,Alginet,ES,Spain,Piracicaba,BR,Brazil,1
+1996,Allegheny,US,United States,Beijing,CN,China,1
+1996,Allegheny,US,United States,Dane,US,United States,1
+1996,Beijing,CN,China,Dane,US,United States,1
+1996,Beijing,CN,China,Palm Beach,US,United States,1
+1996,Benton,US,United States,Stellenbosch,ZA,South Africa,2
+1996,Berlin,DE,Germany,Santiago,CL,Chile,1
+1996,Botafogo,BR,Brazil,Ilha do Governador,BR,Brazil,1
+1996,Botafogo,BR,Brazil,Jagarepagua,BR,Brazil,1
+1996,Botafogo,BR,Brazil,Mendes,BR,Brazil,1
+1996,Broward,US,United States,New Haven,US,United States,1
+1996,Broward,US,United States,Nkonkobe,ZA,South Africa,1
+1996,Broward,US,United States,Oakland,US,United States,2
+1996,Broward,US,United States,Wayne,US,United States,1
+1996,Centro-Sul,BR,Brazil,Noroeste,BR,Brazil,1
+1996,Centro-Sul,BR,Brazil,Pampulha,BR,Brazil,1
+1996,Contra Costa,US,United States,Mumbai,IN,India,1
+1996,Dachau,DE,Germany,Passo do Sabao,BR,Brazil,1
+1996,Fort Tondiarpet,IN,India,King,US,United States,2
+1996,Fort Tondiarpet,IN,India,Story,US,United States,1
+1996,Hillerse,DE,Germany,Leuven,BE,Belgium,1
+1996,Hillerse,DE,Germany,Santa Isabel Cholula,MX,Mexico,1
+1996,Howard,US,United States,Montgomery,US,United States,1
+1996,Howard,US,United States,Prince George's,US,United States,2
+1996,Howard,US,United States,Shanghai,CN,China,2
+1996,Huddinge,SE,Sweden,Johnson,US,United States,1
+1996,Huddinge,SE,Sweden,Mumbai,IN,India,1
+1996,Huddinge,SE,Sweden,Stockholm,SE,Sweden,2
+1996,Ilha do Governador,BR,Brazil,Jagarepagua,BR,Brazil,1
+1996,Ilha do Governador,BR,Brazil,Mendes,BR,Brazil,1
+1996,Jagarepagua,BR,Brazil,Mendes,BR,Brazil,1
+1996,Johnson,US,United States,Mumbai,IN,India,1
+1996,Johnson,US,United States,Stockholm,SE,Sweden,2
+1996,King,US,United States,Story,US,United States,2
+1996,Kingston,CA,Canada,Piracicaba,BR,Brazil,2
+1996,Lausanne,CH,Switzerland,Santa Teresa,BR,Brazil,1
+1996,Leuven,BE,Belgium,Santa Isabel Cholula,MX,Mexico,1
+1996,Moema,BR,Brazil,Saúde,BR,Brazil,1
+1996,Moema,BR,Brazil,Se,BR,Brazil,1
+1996,Moema,BR,Brazil,São Caetano do Sul,BR,Brazil,1
+1996,Monterrey,MX,Mexico,San Pedro Garza García,MX,Mexico,3
+1996,Montgomery,US,United States,Prince George's,US,United States,2
+1996,Montgomery,US,United States,Shanghai,CN,China,2
+1996,Mumbai,IN,India,Stockholm,SE,Sweden,2
+1996,New Haven,US,United States,Nkonkobe,ZA,South Africa,1
+1996,New Haven,US,United States,Oakland,US,United States,2
+1996,New Haven,US,United States,Se,BR,Brazil,1
+1996,New Haven,US,United States,Wayne,US,United States,1
+1996,Nkonkobe,ZA,South Africa,Oakland,US,United States,2
+1996,Nkonkobe,ZA,South Africa,Wayne,US,United States,1
+1996,Noroeste,BR,Brazil,Pampulha,BR,Brazil,1
+1996,Oakland,US,United States,Wayne,US,United States,2
+1996,Pima,US,United States,Shanghai,CN,China,1
+1996,Prince George's,US,United States,Shanghai,CN,China,4
+1996,Ribeirao Preto,BR,Brazil,Se,BR,Brazil,2
+1996,Ribeirao Preto,BR,Brazil,Suffolk,US,United States,1
+1996,Saúde,BR,Brazil,Se,BR,Brazil,1
+1996,Saúde,BR,Brazil,São Caetano do Sul,BR,Brazil,1
+1996,Se,BR,Brazil,São Caetano do Sul,BR,Brazil,1
+1996,Shanghai,CN,China,Walldorf,DE,Germany,1
+1996,Stuttgart,DE,Germany,Wuhan,CN,China,1

@@ -1,0 +1,340 @@
+year,person_id,city,country
+1983,0,City of Johannesburg,South Africa
+1983,372448,Kaarst,Germany
+1983,550497,Beijing,China
+1983,2215592,Wesseling,Germany
+1983,2228504,Otterstadt,Germany
+1983,2230069,Schöneberg,Germany
+1983,2230071,Hanau,Germany
+1983,2244626,Burghausen,Germany
+1983,2244633,Volkach,Germany
+1983,2247478,Kelkheim (Taunus),Germany
+1983,2253723,Karl,Germany
+1983,2277440,Erkrath,Germany
+1983,2283345,Hilden,Germany
+1983,2289330,Edingen-Neckarhausen,Germany
+1983,2290144,Rodenbach,Germany
+1983,2290705,Burghausen,Germany
+1983,2298288,City of Johannesburg,South Africa
+1983,2324498,Langenfeld (Rhld.),Germany
+1983,2324918,Neustadt an der Weinstraße,Germany
+1983,2330414,Düsseldorf,Germany
+1983,2343079,City of Johannesburg,South Africa
+1983,2362693,Darmstadt,Germany
+1983,2362694,Centro,Brazil
+1983,2362695,Strasbourg,France
+1983,2362696,Ober-Ramstadt,Germany
+1983,2365062,Saúde,Brazil
+1983,2365450,City of Tshwane,South Africa
+1983,2367896,City of Johannesburg,South Africa
+1983,2367897,City of Tshwane,South Africa
+1983,2367932,The Msunduzi,South Africa
+1983,2367933,City of Johannesburg,South Africa
+1983,2369926,Itapoá,Brazil
+1983,2369927,Alzenau,Germany
+1983,2370949,City of Johannesburg,South Africa
+1983,2370950,City of Johannesburg,South Africa
+1983,2372624,Hilden,Germany
+1983,2372625,City of Johannesburg,South Africa
+1983,2374963,Hilden,Germany
+1983,2374964,City of Johannesburg,South Africa
+1983,2374965,Ratingen,Germany
+1983,2379599,Ekurhuleni,South Africa
+1983,2379728,Büdingen,Germany
+1983,2379729,City of Johannesburg,South Africa
+1983,2381914,Santo Amaro,Brazil
+1983,2383074,City of Johannesburg,South Africa
+1983,2383891,Socorro,Brazil
+1983,2383892,Zaventem,Belgium
+1983,2385164,Mogale City,South Africa
+1983,2385334,Thane,India
+1983,2385335,Thane,India
+1983,2385336,Thane,India
+1983,2386048,City of Cape Town,South Africa
+1983,2386225,Bombay,India
+1983,2386226,Partur,India
+1983,2386227,Partur,India
+1983,2386560,Hyderabad,India
+1983,2386561,Hyderabad,India
+1983,2386962,Zapopan,Mexico
+1983,2386963,Zapopan,Mexico
+1983,2386964,Miami-Dade,United States
+1983,2386965,Miami-Dade,United States
+1983,2388521,City of Cape Town,South Africa
+1983,2388993,City of Tshwane,South Africa
+1983,2390104,Santa Clara,United States
+1983,2390105,Distrito Federal,Mexico
+1983,2390313,City of Johannesburg,South Africa
+1983,2390446,City of Johannesburg,South Africa
+1983,2390447,City of Tshwane,South Africa
+1983,2390506,City of Cape Town,South Africa
+1983,2391660,Ethekwini,South Africa
+1983,2391661,Ethekwini,South Africa
+1983,2391662,Botkyrka,Sweden
+1983,2391921,Ekurhuleni,South Africa
+1983,2392572,City of Johannesburg,South Africa
+1983,2392605,Nelson Mandela Bay,South Africa
+1983,2392606,Nelson Mandela Bay,South Africa
+1983,2393181,City of Johannesburg,South Africa
+1983,2393565,City of Cape Town,South Africa
+1983,2393701,City of Johannesburg,South Africa
+1983,2394058,City of Johannesburg,South Africa
+1983,2395300,City of Johannesburg,South Africa
+1983,2395420,City of Johannesburg,South Africa
+1983,2395948,Ekurhuleni,South Africa
+1983,2397347,City of Cape Town,South Africa
+1983,2397638,Distrito Federal,Mexico
+1983,2398281,San Jode de Maipo,Chile
+1983,2400813,Modimolle,South Africa
+1983,2401324,City of Tshwane,South Africa
+1983,2402993,City of Cape Town,South Africa
+1983,2402994,City of Cape Town,South Africa
+1983,2404081,City of Cape Town,South Africa
+1983,2409506,Moema,Brazil
+1983,2409507,Consolação,Brazil
+1983,2410784,Jardim Paulista,Brazil
+1983,2412304,Bangalore,India
+1983,2413443,Mumbai,India
+1983,2414967,City of Johannesburg,South Africa
+1983,2414968,Swisttal,Germany
+1983,2415537,Itapoá,Brazil
+1983,2415538,Köln,Germany
+1983,2418097,Marburg,Germany
+1983,2418098,Marburg,Germany
+1983,2418099,Marburg,Germany
+1983,2418101,Bombay,India
+1983,2418102,Gotha,Germany
+1983,2421754,Kelkheim (Taunus),Germany
+1983,2421755,Schwalbach am Taunus,Germany
+1983,2421756,Idstein,Germany
+1983,2421757,Marburg,Germany
+1983,2421758,Marburg,Germany
+1983,2421760,Mumbai,India
+1983,2421762,Mumbai,India
+1983,2422737,Moema,Brazil
+1983,2424069,Vila Sonia,Brazil
+1983,2425252,Thane,India
+1983,2425253,Bombay,India
+1983,2425255,Mumbai,India
+1983,2425256,Mumbai,India
+1983,2425257,Marburg,Germany
+1983,2425258,Mittenwalde,Germany
+1983,2428764,Solms,Germany
+1983,2428765,Ankara,Turkey
+1983,2432628,Mumbai,India
+1983,2432629,Mumbai,India
+1983,2432630,Mumbai,India
+1983,2432632,Mumbai,India
+1983,2434232,Campinas,Brazil
+1983,2438065,Istanbul,Turkey
+1983,2445182,São José dos Campos,Brazil
+1983,2445560,Ethekwini,South Africa
+1983,2456178,Copacabana,Brazil
+1983,2458639,Barao de Geraldo,Brazil
+1983,2459672,Vila Mariana,Brazil
+1983,2461927,Baise,China
+1983,2464101,Niterói,Brazil
+1983,2467157,Republica,Brazil
+1983,2469126,Penha,Brazil
+1983,2576626,City of Johannesburg,South Africa
+1983,5234017,Putnam,United States
+1983,5274113,Bernalillo,United States
+1983,5309468,City of Johannesburg,South Africa
+1983,5326120,Monterrey,Mexico
+1983,5401501,Nkonkobe,South Africa
+1983,5401503,Nkonkobe,South Africa
+1983,5401505,Nkonkobe,South Africa
+1983,5418725,Santa Clara,United States
+1983,5464226,Cook,United States
+1983,5469555,Monterrey,Mexico
+1983,5526784,Wake,United States
+1983,5558879,Travis,United States
+1983,5569960,Monterrey,Mexico
+1983,5572541,Montgomery,United States
+1983,5581573,Tecumseh,Canada
+1983,5636216,Burghausen,Germany
+1983,5814552,Iretama,Brazil
+1983,5875984,Monterrey,Mexico
+1983,5908828,Santa Clara,United States
+1983,5936796,Se,Brazil
+1983,5947810,Santa Clara,United States
+1983,6021114,Burghausen,Germany
+1983,6021289,Distrito Federal,Mexico
+1983,6048001,Westchester,United States
+1983,6048002,Atizapán de Zaragoza,Mexico
+1983,6236936,Burghausen,Germany
+1983,6382251,Bernalillo,United States
+1983,6553138,City of Johannesburg,South Africa
+1983,6571586,Nkonkobe,South Africa
+1983,6652038,San Mateo,United States
+1983,6740477,Fredericton,Canada
+1983,6740478,Fredericton,Canada
+1983,6751381,Porto Alegre,Brazil
+1983,6775173,Monterrey,Mexico
+1983,6800658,Distrito Federal,Mexico
+1983,6832014,Santa Clara,United States
+1983,6986968,Centro,Brazil
+1983,7055926,Monterrey,Mexico
+1983,7111794,Vermilion,United States
+1983,7366242,Delhi,India
+1983,7368320,Nkonkobe,South Africa
+1983,7572872,Monterrey,Mexico
+1983,7572873,Monterrey,Mexico
+1983,7595558,Monterrey,Mexico
+1983,7770670,Nkonkobe,South Africa
+1983,7794857,Miami-Dade,United States
+1983,7794858,Cuernavaca,Mexico
+1983,7884281,Se,Brazil
+1983,7957865,Se,Brazil
+1983,7967836,City of Johannesburg,South Africa
+1983,8030796,Mysore,India
+1983,8073449,Saint Clair,United States
+1983,8083956,City of Johannesburg,South Africa
+1983,8122309,Tonalá,Mexico
+1983,8165771,Se,Brazil
+1983,8187315,Mazatlán,Mexico
+1983,8196127,Schwalbach am Taunus,Germany
+1983,8233556,City of Cape Town,South Africa
+1983,8247918,Melchor Ocampo,Mexico
+1983,8248271,Mumbai,India
+1983,8248272,Mumbai,India
+1983,8260368,Distrito Federal,Mexico
+1983,8260464,Thane,India
+1983,8260465,Thane,India
+1983,8260466,Thane,India
+1983,8305019,Nkonkobe,South Africa
+1983,8313388,Diadema,Brazil
+1983,8332459,Nkonkobe,South Africa
+1983,8332460,Lucas,United States
+1983,8339715,Nkonkobe,South Africa
+1983,8339716,Alameda,United States
+1983,8349763,Oneida,United States
+1983,8367381,Ekurhuleni,South Africa
+1983,8379591,Shanghai,China
+1983,8393350,Nkonkobe,South Africa
+1983,8393351,Jefferson,United States
+1983,8393870,Santa Clara,United States
+1983,8396139,Cook,United States
+1983,8396140,Lake,United States
+1983,8396141,Metsimaholo,South Africa
+1983,8396343,Bangalore,India
+1983,8396344,Bangalore,India
+1983,8396345,Bangalore,India
+1983,8396474,Istanbul,Turkey
+1983,8401491,City of Johannesburg,South Africa
+1983,8401492,Nelson Mandela Bay,South Africa
+1983,8416222,City of Johannesburg,South Africa
+1983,8417595,City of Cape Town,South Africa
+1983,8432005,Apodaca,Mexico
+1983,8432431,Ensenada,Mexico
+1983,8436407,Monterrey,Mexico
+1983,8448502,Distrito Federal,Mexico
+1983,8449585,Nkonkobe,South Africa
+1983,8449586,Wayne,United States
+1983,8449587,Oakland,United States
+1983,8451054,Guadalajara,Mexico
+1983,8452925,Distrito Federal,Mexico
+1983,8475543,Ekurhuleni,South Africa
+1983,8485305,Guadalajara,Mexico
+1983,8485306,Guadalajara,Mexico
+1983,8489418,Pinheiros,Brazil
+1983,8489419,Gotland,Sweden
+1983,8489420,Stockholm,Sweden
+1983,8499627,City of Johannesburg,South Africa
+1983,8528437,Santiago,Chile
+1983,8536848,Ethekwini,South Africa
+1983,8562626,Ekurhuleni,South Africa
+1983,8562627,Steve Tshwete,South Africa
+1983,8581784,Emalahleni,South Africa
+1983,8587175,Matriz,Brazil
+1983,8587176,Lancaster,United States
+1983,8587177,Lancaster,United States
+1983,8610091,Nkonkobe,South Africa
+1983,8618518,Thasra,India
+1983,8618519,Wake,United States
+1983,8625813,Distrito Federal,Mexico
+1983,8635253,Ngwathe,South Africa
+1983,8644054,Talcahuano,Chile
+1983,8660758,Guangzhou,China
+1983,8660759,Brazos,United States
+1983,8660760,Brazos,United States
+1983,8660761,Brazos,United States
+1983,8660762,Brazos,United States
+1983,8660763,Brazos,United States
+1983,8680172,Se,Brazil
+1983,8687111,City of Cape Town,South Africa
+1983,8688167,Nkonkobe,South Africa
+1983,8688168,Nkonkobe,South Africa
+1983,8689529,Pune,India
+1983,8698161,Campeche,Mexico
+1983,8699799,Ribeirao Preto,Brazil
+1983,8704892,Brossard,Canada
+1983,8704893,Fort Tondiarpet,India
+1983,8705008,Coatzacoalcos,Mexico
+1983,8708454,Louisa,United States
+1983,8708455,Centro,Brazil
+1983,8724742,Mbombela,South Africa
+1983,8758285,City of Tshwane,South Africa
+1983,8792702,Se,Brazil
+1983,8821731,Shanghai,China
+1983,8840511,Torreón,Mexico
+1983,8852456,City of Tshwane,South Africa
+1983,8865243,Torreón,Mexico
+1983,8865915,München,Germany
+1983,8866151,Huixquilucan,Mexico
+1983,8884483,Thane,India
+1983,8884484,Thane,India
+1983,8884485,Thane,India
+1983,8929500,Neu-Ulm,Germany
+1983,8929501,Várzea Grande,Brazil
+1983,8949156,Monterrey,Mexico
+1983,8980598,Taboão da Serra,Brazil
+1983,9016657,Santa Bárbara d'Oeste,Brazil
+1983,9040037,Heusenstamm,Germany
+1983,9040038,Friedrichsdorf,Germany
+1983,9040039,City of Johannesburg,South Africa
+1983,9110290,Monterrey,Mexico
+1983,9110291,Monterrey,Mexico
+1983,9129825,Monterrey,Mexico
+1983,9155743,Se,Brazil
+1983,9179719,City of Cape Town,South Africa
+1983,9212012,Se,Brazil
+1983,9238354,Tepotzotlán,Mexico
+1983,9260836,Monterrey,Mexico
+1983,9260837,Guadalupe,Mexico
+1983,9262446,Campo Grande,Brazil
+1983,9322388,Se,Brazil
+1983,9345917,Ekurhuleni,South Africa
+1983,9370337,Guadalupe,Mexico
+1983,9381204,Rustenburg,South Africa
+1983,9397172,Goioxim,Brazil
+1983,9397173,Goioxim,Brazil
+1983,9397174,Goioxim,Brazil
+1983,9486522,Mexicali,Mexico
+1983,9486523,Monterrey,Mexico
+1983,9486524,Monterrey,Mexico
+1983,9486525,San Pedro Garza García,Mexico
+1983,9959388,San Pedro Garza García,Mexico
+1983,9959389,Monterrey,Mexico
+1983,10003921,Regiao Urbana do Centro,Brazil
+1983,10095921,Vinukonda,India
+1983,10095922,Vinukonda,India
+1983,10095923,Vinukonda,India
+1983,10095924,Vinukonda,India
+1983,10095925,Vinukonda,India
+1983,10211980,Lagos de Moreno,Mexico
+1983,10535599,City of Johannesburg,South Africa
+1983,15619707,Campinas,Brazil
+1983,15619708,Campinas,Brazil
+1983,15619711,Campinas,Brazil
+1983,16157282,Clausthal-Zellerfeld,Germany
+1983,16157283,Tome,Chile
+1983,16258475,Baise,China
+1983,35102430,Baise,China
+1983,44852730,Guarulhos,Brazil
+1983,44852731,Mairiporã,Brazil
+1983,46987133,Mumbai,India
+1983,47014411,Mumbai,India
+1983,47014427,Hyderabad,India
+1983,47031598,Mumbai,India
+1983,47122866,Aurangabad,India

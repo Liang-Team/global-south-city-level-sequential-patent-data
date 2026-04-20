@@ -1,0 +1,398 @@
+year,city,country
+2005,Abbecourt,France
+2005,Agua Rasa,Brazil
+2005,Ahmadabad,India
+2005,Alameda,United States
+2005,Albany,United States
+2005,Alipur,India
+2005,Allegheny,United States
+2005,Alto de Pinheiros,Brazil
+2005,Alwaye,India
+2005,Ambad,India
+2005,Ambajogai,India
+2005,Ambala,India
+2005,Amravati,India
+2005,Ankara,Turkey
+2005,Ankleshwar,India
+2005,Anqing,China
+2005,Antwerpen,Belgium
+2005,Apolda,Germany
+2005,Araraquara,Brazil
+2005,Aricanduva,Brazil
+2005,Aruja,Brazil
+2005,Ashiya,Japan
+2005,Atibaia,Brazil
+2005,Atizapán de Zaragoza,Mexico
+2005,Aurangabad,India
+2005,Ba,China
+2005,Baba Bakala,India
+2005,Badgam,India
+2005,Bangalore,India
+2005,Barberà del Vallès,Spain
+2005,Barra da Tijuca,Brazil
+2005,Basel,Switzerland
+2005,Beijing,China
+2005,Bela Vista,Brazil
+2005,Belém,Brazil
+2005,Benton,United States
+2005,Bhadravati,India
+2005,Bhilwara,India
+2005,Bhopal,India
+2005,Blumenau,Brazil
+2005,Boa Esperança,Brazil
+2005,Bombay,India
+2005,Boqueirão,Brazil
+2005,Botafogo,Brazil
+2005,Boulder,United States
+2005,Brazoria,United States
+2005,Bremen,Germany
+2005,Bristol,United States
+2005,Bronx,United States
+2005,Bucks,United States
+2005,Butanta,Brazil
+2005,Butler,United States
+2005,Cabell,United States
+2005,Cameron,United States
+2005,Campinas,Brazil
+2005,Campo Belo,Brazil
+2005,Campo Grande,Brazil
+2005,Cangzhou,China
+2005,Canyon,United States
+2005,Carrao,Brazil
+2005,Cascade,United States
+2005,Cascavel,Brazil
+2005,Catawba,United States
+2005,Centro,Brazil
+2005,Centro-Sul,Brazil
+2005,Cerdanyola del Vallès,Spain
+2005,Chandigarh,India
+2005,Chandragiri,India
+2005,Changchun,China
+2005,Changsha,China
+2005,Changzhou,China
+2005,Chaohu,China
+2005,Chardonne,Switzerland
+2005,Chengalpattu,India
+2005,Chengdu,China
+2005,Chengdu Shì,China
+2005,Chhindwara,India
+2005,Chihuahua,Mexico
+2005,Chongqing,China
+2005,Chorasi,India
+2005,City of Cape Town,South Africa
+2005,City of Johannesburg,South Africa
+2005,City of Tshwane,South Africa
+2005,Cochin,India
+2005,Columbia,United States
+2005,Concepcion,Chile
+2005,Conecuh,United States
+2005,Copacabana,Brazil
+2005,Cuyahoga,United States
+2005,Dadri,India
+2005,Daejeon,South Korea
+2005,Dali,China
+2005,Dalian,China
+2005,Dallas,United States
+2005,Dane,United States
+2005,DeKalb,United States
+2005,Delhi,India
+2005,Dhule,India
+2005,Distrito Federal,Mexico
+2005,Dongguan,China
+2005,Dongying,China
+2005,Douglas,United States
+2005,Durham,United States
+2005,Egmore Nungabakkam,India
+2005,Ekurhuleni,South Africa
+2005,Erlangen,Germany
+2005,Essex,United States
+2005,Estoril,Portugal
+2005,Fairfax,United States
+2005,Faridabad,India
+2005,Florianopolis,Brazil
+2005,Forsyth,United States
+2005,Fort Tondiarpet,India
+2005,Fortaleza dos Valos,Brazil
+2005,Foshan,China
+2005,Franca,Brazil
+2005,Franklin,United States
+2005,Frederick,United States
+2005,Fulton,United States
+2005,Fushun,China
+2005,Fuzhou,China
+2005,Gandhinagar,India
+2005,Ghaziabad,India
+2005,Greenville,United States
+2005,Guadalajara,Mexico
+2005,Guanajuato,Mexico
+2005,Guangzhou,China
+2005,Guaíba,Brazil
+2005,Gulbarga,India
+2005,Gurgaon,India
+2005,Guxhagen,Germany
+2005,Gwangju,South Korea
+2005,Gwinnett,United States
+2005,HaDarom,Israel
+2005,HaMerkaz,Israel
+2005,HaZafon,Israel
+2005,Haifa,Israel
+2005,Haikou,China
+2005,Haimen,China
+2005,Halstenbek,Germany
+2005,Hangzhou,China
+2005,Harbin,China
+2005,Haridwar,India
+2005,Harris,United States
+2005,Hartford,United States
+2005,Hefei,China
+2005,Heidenheim an der Brenz,Germany
+2005,Helong,China
+2005,Herenthout,Belgium
+2005,Huai'an,China
+2005,Huaibei,China
+2005,Hubli,India
+2005,Hudson,United States
+2005,Hyderabad,India
+2005,Härryda,Sweden
+2005,Ibirité,Brazil
+2005,Ilha do Governador,Brazil
+2005,Illkirch-Graffenstaden,France
+2005,Inhaúma,Brazil
+2005,Iraja,Brazil
+2005,Istanbul,Turkey
+2005,Itaim Bibi,Brazil
+2005,Itaipu,Brazil
+2005,Itapira,Brazil
+2005,Itzehoe,Germany
+2005,Izmir,Turkey
+2005,Jabaquara,Brazil
+2005,Jaboticabal,Brazil
+2005,Jagarepagua,Brazil
+2005,Jardim Paulista,Brazil
+2005,Jefferson,United States
+2005,Jiangyan,China
+2005,Jiaonan,China
+2005,Jinan,China
+2005,Jindo,South Korea
+2005,Jinhua,China
+2005,Joinville,Brazil
+2005,Jordanesia,Brazil
+2005,Jundiaí,Brazil
+2005,Kalyan,India
+2005,Kanpur,India
+2005,Kent,United States
+2005,King,United States
+2005,Kinhi Mahadeo,India
+2005,Kitsap,United States
+2005,Kobe,Japan
+2005,Kolkata,India
+2005,Kopargaon,India
+2005,Kullu,India
+2005,Kundapura,India
+2005,La Paz,Mexico
+2005,Lagoa,Brazil
+2005,Larimer,United States
+2005,Lausanne,Switzerland
+2005,Le Chesnay,France
+2005,León,Mexico
+2005,Lianyungang,China
+2005,Limao,Brazil
+2005,Linhai,China
+2005,Lisboa,Portugal
+2005,Liuzhou,China
+2005,London,United Kingdom
+2005,Londrina,Brazil
+2005,Longfang,China
+2005,Los Angeles,United States
+2005,Lucknow,India
+2005,Lussy-sur-Morges,Switzerland
+2005,Lyngby-Taarbæk,Denmark
+2005,Madison,United States
+2005,Maharashtra,India
+2005,Mambalam Gundy,India
+2005,Maricopa,United States
+2005,Matriz,Brazil
+2005,McHenry,United States
+2005,Medak,India
+2005,Medchal,India
+2005,Medina,United States
+2005,Meishan,China
+2005,Mendarda,India
+2005,Mercer,United States
+2005,Middlesex,United States
+2005,Mile,China
+2005,Mississauga,Canada
+2005,Missoula,United States
+2005,Moema,Brazil
+2005,Monroe,United States
+2005,Monterrey,Mexico
+2005,Montgomery,United States
+2005,Montrose,United States
+2005,Montréal,Canada
+2005,Morges,Switzerland
+2005,Morris,United States
+2005,Morumbi,Brazil
+2005,Mumbai,India
+2005,Mundargi,India
+2005,Muzaffarpur,India
+2005,Nagpur,India
+2005,Nanjing,China
+2005,Nantong,China
+2005,Narasaraopet,India
+2005,Nashik,India
+2005,Natrona,United States
+2005,Naucalpan de Juárez,Mexico
+2005,New Haven,United States
+2005,New London,United States
+2005,New York,United States
+2005,Newcastle,Australia
+2005,Newcastle-under-Lyme,United Kingdom
+2005,Neyyattinkara,India
+2005,Nicolás Romero,Mexico
+2005,Nketoana,South Africa
+2005,Nkonkobe,South Africa
+2005,Norfolk,United States
+2005,Nova Almeida,Brazil
+2005,Nye,United States
+2005,Oakland,United States
+2005,Oberkrämer,Germany
+2005,Oegstgeest,Netherlands
+2005,Oeiras E São Julião Da Barra,Portugal
+2005,Orange,United States
+2005,Osasco,Brazil
+2005,Ovalle,Chile
+2005,Pampulha,Brazil
+2005,Parker,United States
+2005,Passaic,United States
+2005,Paulínia,Brazil
+2005,Pen,India
+2005,Penha,Brazil
+2005,Phagwara,India
+2005,Piedade,Brazil
+2005,Pingdingshan,China
+2005,Pontotoc,United States
+2005,Port Stephens,Australia
+2005,Portao,Brazil
+2005,Porto Alegre,Brazil
+2005,Potsdam,Germany
+2005,Presidente Jânio Quadros,Brazil
+2005,Prince William,United States
+2005,Pune,India
+2005,Qingdao,China
+2005,Qinhuangdao,China
+2005,Quanzhou,China
+2005,Raingoin,China
+2005,Randwick,Australia
+2005,Raposo Tavares,Brazil
+2005,Ribeirao Preto,Brazil
+2005,Riverside,United States
+2005,Rueil-Malmaison,France
+2005,Saint Charles,United States
+2005,Salt Lake,United States
+2005,Sami,India
+2005,San Andrés Cholula,Mexico
+2005,San Bernardino,United States
+2005,San Diego,United States
+2005,San Francisco,United States
+2005,San Jode de Maipo,Chile
+2005,San Mateo,United States
+2005,San Pedro Cholula,Mexico
+2005,San Pedro Garza García,Mexico
+2005,Sanming,China
+2005,Santa Barbara,United States
+2005,Santa Bárbara d'Oeste,Brazil
+2005,Santa Clara,United States
+2005,Santa Felicidade,Brazil
+2005,Santiago,Chile
+2005,Saratoga,United States
+2005,Schaffhausen,Switzerland
+2005,Schenectady,United States
+2005,Se,Brazil
+2005,Seoul,South Korea
+2005,Sertaozinho,Brazil
+2005,Shanghai,China
+2005,Shenyang,China
+2005,Shenyang Shì,China
+2005,Shenzhen,China
+2005,Shifang,China
+2005,Shijiazhuang,China
+2005,Shiyan,China
+2005,Sitamarhi,India
+2005,Somerset,United States
+2005,Stafford,United States
+2005,Steißlingen,Germany
+2005,Strasbourg,France
+2005,Suffolk,United States
+2005,Suwon,South Korea
+2005,Suzhou,China
+2005,Sydney,Australia
+2005,São Bernardo,Brazil
+2005,São Carlos,Brazil
+2005,São José dos Pinhais,Brazil
+2005,São João d'Aliança,Brazil
+2005,São Lucas,Brazil
+2005,Taiyuan,China
+2005,Talcahuano,Chile
+2005,Tarrant,United States
+2005,Tehuacán,Mexico
+2005,Tekkali,India
+2005,Tel Aviv,Israel
+2005,Terra Rica,Brazil
+2005,Thane,India
+2005,Tianjin,China
+2005,Tijuca,Brazil
+2005,Tiruchchirappalli,India
+2005,Tokyo,Japan
+2005,Toronto,Canada
+2005,Tres Aliancas,Brazil
+2005,Trichur,India
+2005,Trivandrum,India
+2005,Tuttlingen,Germany
+2005,U.T.P. Oeste,Brazil
+2005,Ulhasnagar,India
+2005,Union,United States
+2005,Ures,Mexico
+2005,Vadodara,India
+2005,Valparaíso,Mexico
+2005,Varanasi,India
+2005,Vauhallan,France
+2005,Ventura,United States
+2005,Versailles,France
+2005,Vijayawada,India
+2005,Vila Andrade,Brazil
+2005,Vila Matilde,Brazil
+2005,Vila Sonia,Brazil
+2005,Vinukonda,India
+2005,Vizianagaram,India
+2005,Wake,United States
+2005,Washington,United States
+2005,Washtenaw,United States
+2005,Waukesha,United States
+2005,Wayne,United States
+2005,Webster,United States
+2005,Weihai,China
+2005,Wenzhou,China
+2005,Westchester,United States
+2005,Whatcom,United States
+2005,Winnebago,United States
+2005,Worcester,United States
+2005,Wuhan,China
+2005,Xi'an,China
+2005,Xiamen,China
+2005,Xiangcheng,China
+2005,Xinghua,China
+2005,Yangzhou,China
+2005,Yanhe Tujia,China
+2005,Yantai,China
+2005,Yichang,China
+2005,Yong'an,China
+2005,Yulin,China
+2005,Zaanstad,Netherlands
+2005,Zapopan,Mexico
+2005,Zapotlanejo,Mexico
+2005,Zhaoqing,China
+2005,Zhongshan,China
+2005,Zibo,China
+2005,uMlalazi,South Africa
+2005,Çan,Turkey
+2005,Ürümqi,China

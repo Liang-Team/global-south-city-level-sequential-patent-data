@@ -1,0 +1,34 @@
+year,city_1,country_1,city_2,country_2,weight
+1990,Apodaca,Mexico,Monterrey,Mexico,4
+1990,Apodaca,Mexico,San Pedro Garza García,Mexico,1
+1990,Brussel,Belgium,Destelbergen,Belgium,2
+1990,Brussel,Belgium,Gent,Belgium,4
+1990,Brussel,Belgium,Iguala de la Independencia,Mexico,2
+1990,Brussel,Belgium,Zemst,Belgium,2
+1990,City of Johannesburg,South Africa,Fairfax,United States,1
+1990,City of Johannesburg,South Africa,Middlesex,United States,2
+1990,Delhi,India,Hanau,Germany,1
+1990,Destelbergen,Belgium,Gent,Belgium,2
+1990,Destelbergen,Belgium,Iguala de la Independencia,Mexico,1
+1990,Destelbergen,Belgium,Zemst,Belgium,1
+1990,Fairfax,United States,Middlesex,United States,2
+1990,Gent,Belgium,Iguala de la Independencia,Mexico,2
+1990,Gent,Belgium,Zemst,Belgium,2
+1990,Huixquilucan,Mexico,Jefferson,United States,1
+1990,Huixquilucan,Mexico,Kawasaki,Japan,1
+1990,Huixquilucan,Mexico,Yokohama,Japan,2
+1990,Iguala de la Independencia,Mexico,Zemst,Belgium,1
+1990,Ilha do Governador,Brazil,Jagarepagua,Brazil,1
+1990,Ilha do Governador,Brazil,Lagoa,Brazil,1
+1990,Jagarepagua,Brazil,Lagoa,Brazil,1
+1990,Jefferson,United States,Kawasaki,Japan,1
+1990,Jefferson,United States,Yokohama,Japan,2
+1990,Kawasaki,Japan,Yokohama,Japan,2
+1990,Königstein,Germany,Mumbai,India,4
+1990,Los Angeles,United States,San Pedro Garza García,Mexico,2
+1990,Magny-les-Hameaux,France,Saint-Martin-d'Uriage,France,2
+1990,Magny-les-Hameaux,France,São Carlos,Brazil,1
+1990,Monterrey,Mexico,San Pedro Garza García,Mexico,2
+1990,New Haven,United States,Santo Amaro,Brazil,1
+1990,Saint-Martin-d'Uriage,France,São Carlos,Brazil,4
+1990,San Diego,United States,Tijuana,Mexico,2

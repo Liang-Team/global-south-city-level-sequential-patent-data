@@ -1,0 +1,383 @@
+city_1,country_1,city_2,country_2,weight,period
+Ada,United States,Guadalajara,Mexico,4,1995-1999
+Ahmadabad,India,Bangalore,India,3,1995-1999
+Alameda,United States,Bangalore,India,4,1995-1999
+Alameda,United States,Beijing,China,2,1995-1999
+Alameda,United States,Blacktown,Australia,1,1995-1999
+Alameda,United States,Contra Costa,United States,5,1995-1999
+Alameda,United States,Distrito Federal,Mexico,4,1995-1999
+Alameda,United States,Frederick,United States,1,1995-1999
+Alameda,United States,Holroyd,Australia,1,1995-1999
+Alameda,United States,Ku-ring-gai,Australia,1,1995-1999
+Alameda,United States,Marin,United States,4,1995-1999
+Alameda,United States,Marrickville,Australia,1,1995-1999
+Alameda,United States,Montgomery,United States,4,1995-1999
+Alameda,United States,Mumbai,India,1,1995-1999
+Alameda,United States,Santa Clara,United States,13,1995-1999
+Alameda,United States,Somerset,United States,1,1995-1999
+Alameda,United States,Trivandrum,India,1,1995-1999
+Alameda,United States,Union,United States,1,1995-1999
+Alipur,India,Dallas,United States,1,1995-1999
+Alipur,India,Fort Bend,United States,2,1995-1999
+Alipur,India,Harris,United States,1,1995-1999
+Alipur,India,Mumbai,India,1,1995-1999
+Allegheny,United States,Ankara,Turkey,2,1995-1999
+Allegheny,United States,Fairfax,United States,2,1995-1999
+Allegheny,United States,New York,United States,2,1995-1999
+Allegheny,United States,Union,United States,2,1995-1999
+Anantapur,India,Bangalore,India,1,1995-1999
+Anantapur,India,Gulbarga,India,1,1995-1999
+Anantapur,India,Santa Clara,United States,1,1995-1999
+Ankara,Turkey,Fairfax,United States,2,1995-1999
+Ankara,Turkey,Harris,United States,2,1995-1999
+Ankara,Turkey,Kawasaki,Japan,1,1995-1999
+Ankara,Turkey,Monroe,United States,1,1995-1999
+Ankara,Turkey,New York,United States,2,1995-1999
+Ankara,Turkey,Union,United States,2,1995-1999
+Ara,India,HaMerkaz,Israel,2,1995-1999
+Ara,India,Tel Aviv,Israel,2,1995-1999
+Archuleta,United States,Hyderabad,India,20,1995-1999
+Arlington,United States,Coos,United States,1,1995-1999
+Arlington,United States,Essex,United States,2,1995-1999
+Arlington,United States,Middlesex,United States,1,1995-1999
+Arlington,United States,Mumbai,India,2,1995-1999
+Arlington,United States,Worcester,United States,1,1995-1999
+Arluno,Italy,Milano,Italy,1,1995-1999
+Arluno,Italy,Tirthalli,India,1,1995-1999
+Arluno,Italy,Viadana,Italy,1,1995-1999
+Aylesbury Vale,United Kingdom,City of Johannesburg,South Africa,1,1995-1999
+Bangalore,India,Blacktown,Australia,1,1995-1999
+Bangalore,India,Boulder,United States,1,1995-1999
+Bangalore,India,Collin,United States,1,1995-1999
+Bangalore,India,Cook,United States,2,1995-1999
+Bangalore,India,Dallas,United States,5,1995-1999
+Bangalore,India,DeKalb,United States,1,1995-1999
+Bangalore,India,Delhi,India,4,1995-1999
+Bangalore,India,Denton,United States,2,1995-1999
+Bangalore,India,Dutchess,United States,4,1995-1999
+Bangalore,India,Fort Bend,United States,8,1995-1999
+Bangalore,India,Frederick,United States,1,1995-1999
+Bangalore,India,Gulbarga,India,1,1995-1999
+Bangalore,India,Gwinnett,United States,1,1995-1999
+Bangalore,India,Holroyd,Australia,1,1995-1999
+Bangalore,India,Ku-ring-gai,Australia,1,1995-1999
+Bangalore,India,Lake,United States,2,1995-1999
+Bangalore,India,Marrickville,Australia,1,1995-1999
+Bangalore,India,Multnomah,United States,4,1995-1999
+Bangalore,India,Nagano,Japan,4,1995-1999
+Bangalore,India,Oktibbeha,United States,1,1995-1999
+Bangalore,India,Pune,India,1,1995-1999
+Bangalore,India,Santa Clara,United States,40,1995-1999
+Bangalore,India,Seram,India,2,1995-1999
+Bangalore,India,Somerset,United States,1,1995-1999
+Bangalore,India,Sydney,Australia,1,1995-1999
+Bangalore,India,Travis,United States,3,1995-1999
+Bangalore,India,Trivandrum,India,3,1995-1999
+Bangalore,India,Union,United States,1,1995-1999
+Bangalore,India,Washtenaw,United States,5,1995-1999
+Bangalore,India,Westchester,United States,4,1995-1999
+Beijing,China,Contra Costa,United States,5,1995-1999
+Beijing,China,Dupage,United States,1,1995-1999
+Beijing,China,King,United States,13,1995-1999
+Beijing,China,Lake,United States,1,1995-1999
+Beijing,China,Los Angeles,United States,1,1995-1999
+Beijing,China,Mercer,United States,2,1995-1999
+Beijing,China,San Diego,United States,8,1995-1999
+Beijing,China,Santa Clara,United States,1,1995-1999
+Beijing,China,Westchester,United States,4,1995-1999
+Bergen,United States,Delhi,India,4,1995-1999
+Bergen,United States,New York,United States,1,1995-1999
+Bergen,United States,Westchester,United States,1,1995-1999
+Bhopal,India,Harris,United States,1,1995-1999
+Bhopal,India,Montgomery,United States,1,1995-1999
+Bhopal,India,Pinellas,United States,1,1995-1999
+Blacktown,Australia,Frederick,United States,1,1995-1999
+Blacktown,Australia,Holroyd,Australia,1,1995-1999
+Blacktown,Australia,Ku-ring-gai,Australia,1,1995-1999
+Blacktown,Australia,Marrickville,Australia,1,1995-1999
+Blacktown,Australia,Santa Clara,United States,2,1995-1999
+Boulder,United States,Travis,United States,3,1995-1999
+Bristol,United States,Middlesex,United States,1,1995-1999
+Bristol,United States,Nanjing,China,1,1995-1999
+Bristol,United States,Norfolk,United States,3,1995-1999
+Bristol,United States,San Benito,United States,1,1995-1999
+Bristol,United States,Santa Clara,United States,1,1995-1999
+Bristol,United States,Santa Cruz,United States,1,1995-1999
+Bristol,United States,Seneca,United States,1,1995-1999
+Bristol,United States,Worcester,United States,1,1995-1999
+Brussel,Belgium,Leuven,Belgium,2,1995-1999
+Brussel,Belgium,Se,Brazil,1,1995-1999
+Butler,United States,City of Johannesburg,South Africa,1,1995-1999
+Campinas,Brazil,Schenectady,United States,1,1995-1999
+Cannanore,India,Fort Bend,United States,2,1995-1999
+Centro,Brazil,Santa Clara,United States,1,1995-1999
+Centro,Brazil,Tompkins,United States,1,1995-1999
+Chengdu,China,Qingdao,China,1,1995-1999
+City of Johannesburg,China,Gao'an,China,1,1995-1999
+City of Tshwane,South Africa,Hampshire,United States,1,1995-1999
+City of Tshwane,South Africa,Merrimack,United States,1,1995-1999
+Coimbatore,India,Delhi,India,1,1995-1999
+Collin,United States,Dallas,United States,3,1995-1999
+Cook,United States,Ekurhuleni,South Africa,1,1995-1999
+Cook,United States,Harris,United States,2,1995-1999
+Cook,United States,Lake,United States,1,1995-1999
+Cook,United States,Macomb,United States,2,1995-1999
+Cook,United States,Maricopa,United States,1,1995-1999
+Cook,United States,Middlesex,United States,1,1995-1999
+Cook,United States,Mumbai,India,1,1995-1999
+Cook,United States,Nadadores,Mexico,1,1995-1999
+Cook,United States,Nkonkobe,South Africa,1,1995-1999
+Cook,United States,Oakland,United States,9,1995-1999
+Cook,United States,Orangeville,Canada,1,1995-1999
+Cook,United States,Wayne,United States,1,1995-1999
+Cook,United States,Yenişehir,Turkey,2,1995-1999
+Coos,United States,Essex,United States,2,1995-1999
+Coos,United States,Middlesex,United States,1,1995-1999
+Coos,United States,Mumbai,India,1,1995-1999
+Cuyahoga,United States,Lewes,United Kingdom,1,1995-1999
+Cuyahoga,United States,Narsapur,India,1,1995-1999
+Dallas,United States,King,United States,1,1995-1999
+Dallas,United States,Mumbai,India,1,1995-1999
+Dallas,United States,Nanjing,China,1,1995-1999
+Dallas,United States,San Diego,United States,1,1995-1999
+Dallas,United States,Taguatinga,Brazil,1,1995-1999
+DeKalb,United States,Gwinnett,United States,1,1995-1999
+Delhi,India,Dutchess,United States,3,1995-1999
+Delhi,India,Fairfield,United States,2,1995-1999
+Delhi,India,Ghaziabad,India,1,1995-1999
+Delhi,India,Gurgaon,India,1,1995-1999
+Delhi,India,Jaipur,India,1,1995-1999
+Delhi,India,Kullu,India,1,1995-1999
+Delhi,India,Los Angeles,United States,1,1995-1999
+Delhi,India,Mercer,United States,1,1995-1999
+Delhi,India,Middlesex,United States,4,1995-1999
+Delhi,India,Monmouth,United States,2,1995-1999
+Delhi,India,New York,United States,4,1995-1999
+Delhi,India,Oakland,United States,1,1995-1999
+Delhi,India,Santa Clara,United States,10,1995-1999
+Delhi,India,Travis,United States,4,1995-1999
+Delhi,India,Wake,United States,4,1995-1999
+Delhi,India,Westchester,United States,22,1995-1999
+Denton,United States,Santa Clara,United States,1,1995-1999
+Denton,United States,Trivandrum,India,1,1995-1999
+Dharwad,India,Sundhoffen,France,1,1995-1999
+Dharwad,India,Tirthalli,India,1,1995-1999
+Distrito Federal,Mexico,Longueil,Canada,1,1995-1999
+Distrito Federal,Mexico,Marin,United States,1,1995-1999
+Distrito Federal,Mexico,Montgomery,United States,1,1995-1999
+Distrito Federal,Mexico,Montréal,Canada,5,1995-1999
+Distrito Federal,Mexico,Santa Clara,United States,1,1995-1999
+Distrito Federal,Mexico,Verdun,Canada,1,1995-1999
+Drakenstein,South Africa,Maricopa,United States,3,1995-1999
+Dupage,United States,Lake,United States,1,1995-1999
+Dupage,United States,San Diego,United States,1,1995-1999
+Dutchess,United States,Ninghe,China,2,1995-1999
+Dutchess,United States,Travis,United States,4,1995-1999
+Dutchess,United States,Westchester,United States,6,1995-1999
+El Paso,United States,Rosales,Mexico,1,1995-1999
+Essex,United States,Middlesex,United States,2,1995-1999
+Essex,United States,Mumbai,India,2,1995-1999
+Fairfax,United States,New York,United States,2,1995-1999
+Fairfax,United States,Union,United States,2,1995-1999
+Fairfield,United States,Gurgaon,India,2,1995-1999
+Fairfield,United States,Los Angeles,United States,2,1995-1999
+Fairfield,United States,Oakland,United States,2,1995-1999
+Fairfield,United States,Santa Clara,United States,2,1995-1999
+Floyd,United States,Guadalupe,Mexico,1,1995-1999
+Floyd,United States,Hartford,United States,1,1995-1999
+Floyd,United States,Monterrey,Mexico,1,1995-1999
+Floyd,United States,Schenectady,United States,3,1995-1999
+Floyd,United States,Union,United States,1,1995-1999
+Fort Bend,United States,Harris,United States,2,1995-1999
+Fort Bend,United States,Sydney,Australia,2,1995-1999
+Fort Tondiarpet,India,Travis,United States,1,1995-1999
+Franklin,United States,Fremont,United States,1,1995-1999
+Franklin,United States,Harris,United States,2,1995-1999
+Franklin,United States,Multnomah,United States,1,1995-1999
+Franklin,United States,Mumbai,India,4,1995-1999
+Franklin,United States,Union,United States,2,1995-1999
+Frederick,United States,Holroyd,Australia,1,1995-1999
+Frederick,United States,Ku-ring-gai,Australia,1,1995-1999
+Frederick,United States,Marrickville,Australia,1,1995-1999
+Frederick,United States,Santa Clara,United States,2,1995-1999
+Freising,Germany,Puducherry,India,1,1995-1999
+Fremont,United States,Harris,United States,2,1995-1999
+Fremont,United States,Mumbai,India,3,1995-1999
+Fremont,United States,Union,United States,2,1995-1999
+Fujisawa,Japan,Kawasaki,Japan,2,1995-1999
+Fujisawa,Japan,Se,Brazil,1,1995-1999
+Fujisawa,Japan,Yokohama,Japan,5,1995-1999
+Ghaziabad,India,Jaipur,India,1,1995-1999
+Ghaziabad,India,Westchester,United States,1,1995-1999
+Guadalupe,Mexico,Hartford,United States,1,1995-1999
+Guadalupe,Mexico,Monterrey,Mexico,1,1995-1999
+Guadalupe,Mexico,Schenectady,United States,3,1995-1999
+Guadalupe,Mexico,Union,United States,1,1995-1999
+Gulbarga,India,Santa Clara,United States,1,1995-1999
+Gurgaon,India,Los Angeles,United States,1,1995-1999
+Gurgaon,India,Oakland,United States,1,1995-1999
+Gurgaon,India,Santa Clara,United States,1,1995-1999
+HaMerkaz,Israel,Tel Aviv,Israel,4,1995-1999
+Haifa,Israel,Ninghe,China,1,1995-1999
+Hampshire,United States,Merrimack,United States,1,1995-1999
+Harris,United States,Middlesex,United States,2,1995-1999
+Harris,United States,Monroe,United States,1,1995-1999
+Harris,United States,Montgomery,United States,1,1995-1999
+Harris,United States,Multnomah,United States,1,1995-1999
+Harris,United States,Mumbai,India,5,1995-1999
+Harris,United States,Pinellas,United States,1,1995-1999
+Harris,United States,Story,United States,6,1995-1999
+Harris,United States,Tongchuan,China,6,1995-1999
+Harris,United States,Union,United States,3,1995-1999
+Harris,United States,Yenişehir,Turkey,2,1995-1999
+Hartford,United States,Monterrey,Mexico,1,1995-1999
+Hartford,United States,Schenectady,United States,3,1995-1999
+Hartford,United States,Union,United States,1,1995-1999
+Holroyd,Australia,Ku-ring-gai,Australia,1,1995-1999
+Holroyd,Australia,Marrickville,Australia,1,1995-1999
+Holroyd,Australia,Santa Clara,United States,2,1995-1999
+Hudson,United States,Mumbai,India,1,1995-1999
+Hudson,United States,Union,United States,1,1995-1999
+Hyderabad,India,Santa Clara,United States,4,1995-1999
+Hyderabad,India,Westchester,United States,4,1995-1999
+Istanbul,Turkey,Santa Clara,United States,4,1995-1999
+Jaipur,India,Westchester,United States,1,1995-1999
+Kawasaki,Japan,Se,Brazil,2,1995-1999
+Kawasaki,Japan,Yokohama,Japan,10,1995-1999
+King,United States,Matriz,Brazil,2,1995-1999
+King,United States,Santa Clara,United States,2,1995-1999
+King,United States,Taguatinga,Brazil,2,1995-1999
+Kottayam,India,Santa Clara,United States,4,1995-1999
+Ku-ring-gai,Australia,Marrickville,Australia,1,1995-1999
+Ku-ring-gai,Australia,Santa Clara,United States,2,1995-1999
+Lake,United States,San Diego,United States,1,1995-1999
+Leuven,Belgium,Se,Brazil,2,1995-1999
+Lewes,United Kingdom,Narsapur,India,1,1995-1999
+Liberdade,Brazil,Lincoln,United States,1,1995-1999
+Longueil,Canada,Montréal,Canada,5,1995-1999
+Longueil,Canada,Verdun,Canada,1,1995-1999
+Los Angeles,United States,Oakland,United States,1,1995-1999
+Los Angeles,United States,Saint Mary's,United States,3,1995-1999
+Los Angeles,United States,San Diego,United States,7,1995-1999
+Los Angeles,United States,Santa Clara,United States,1,1995-1999
+Los Angeles,United States,Stafford,United States,1,1995-1999
+Los Angeles,United States,Zaragoza,Mexico,1,1995-1999
+Lucknow,India,Tianjin,China,1,1995-1999
+Macomb,United States,Maricopa,United States,1,1995-1999
+Macomb,United States,Mumbai,India,3,1995-1999
+Macomb,United States,Nadadores,Mexico,1,1995-1999
+Macomb,United States,Nkonkobe,South Africa,1,1995-1999
+Macomb,United States,Oakland,United States,9,1995-1999
+Macomb,United States,Orangeville,Canada,1,1995-1999
+Macomb,United States,Somerset,United States,1,1995-1999
+Macomb,United States,Wayne,United States,1,1995-1999
+Maricopa,United States,Mumbai,India,3,1995-1999
+Maricopa,United States,Nadadores,Mexico,1,1995-1999
+Maricopa,United States,Oakland,United States,5,1995-1999
+Marin,United States,Montgomery,United States,1,1995-1999
+Marin,United States,Santa Clara,United States,1,1995-1999
+Marrickville,Australia,Santa Clara,United States,2,1995-1999
+Mercer,United States,Middlesex,United States,2,1995-1999
+Middlesex,United States,Monmouth,United States,2,1995-1999
+Middlesex,United States,Mumbai,India,1,1995-1999
+Middlesex,United States,Nanjing,China,1,1995-1999
+Middlesex,United States,Norfolk,United States,3,1995-1999
+Middlesex,United States,San Benito,United States,1,1995-1999
+Middlesex,United States,Santa Clara,United States,1,1995-1999
+Middlesex,United States,Santa Cruz,United States,1,1995-1999
+Middlesex,United States,Seneca,United States,1,1995-1999
+Middlesex,United States,Worcester,United States,1,1995-1999
+Middlesex,United States,Yenişehir,Turkey,1,1995-1999
+Milano,Italy,Tirthalli,India,1,1995-1999
+Milano,Italy,Viadana,Italy,1,1995-1999
+Monterrey,Mexico,Schenectady,United States,3,1995-1999
+Monterrey,Mexico,Union,United States,1,1995-1999
+Montgomery,United States,Pinellas,United States,1,1995-1999
+Montgomery,United States,Santa Clara,United States,1,1995-1999
+Montgomery,United States,Saratoga,United States,2,1995-1999
+Montgomery,United States,Shanghai,China,1,1995-1999
+Montgomery,United States,Waukesha,United States,1,1995-1999
+Montréal,Canada,Porto Alegre,Brazil,1,1995-1999
+Montréal,Canada,Verdun,Canada,5,1995-1999
+Multnomah,United States,Mumbai,India,2,1995-1999
+Multnomah,United States,Union,United States,1,1995-1999
+Mumbai,India,New York,United States,1,1995-1999
+Mumbai,India,Nkonkobe,South Africa,1,1995-1999
+Mumbai,India,Oakland,United States,4,1995-1999
+Mumbai,India,Orangeville,Canada,1,1995-1999
+Mumbai,India,Port Phillip,Australia,2,1995-1999
+Mumbai,India,Santa Clara,United States,1,1995-1999
+Mumbai,India,Somerset,United States,3,1995-1999
+Mumbai,India,Union,United States,10,1995-1999
+Mumbai,India,Wake,United States,1,1995-1999
+Mumbai,India,Wayne,United States,1,1995-1999
+Mumbai,India,Worcester,United States,1,1995-1999
+Nadadores,Mexico,Oakland,United States,5,1995-1999
+Nanjing,China,Norfolk,United States,3,1995-1999
+Nanjing,China,San Benito,United States,1,1995-1999
+Nanjing,China,San Diego,United States,1,1995-1999
+Nanjing,China,Santa Clara,United States,2,1995-1999
+Nanjing,China,Santa Cruz,United States,1,1995-1999
+Nanjing,China,Seneca,United States,1,1995-1999
+Nanjing,China,Worcester,United States,1,1995-1999
+New York,United States,Union,United States,3,1995-1999
+New York,United States,Westchester,United States,1,1995-1999
+Ninghe,China,Travis,United States,2,1995-1999
+Nkandla,South Africa,The Msunduzi,South Africa,1,1995-1999
+Nkonkobe,South Africa,Oakland,United States,4,1995-1999
+Nkonkobe,South Africa,Orangeville,Canada,1,1995-1999
+Nkonkobe,South Africa,Wayne,United States,1,1995-1999
+Norfolk,United States,San Benito,United States,3,1995-1999
+Norfolk,United States,Santa Clara,United States,3,1995-1999
+Norfolk,United States,Santa Cruz,United States,3,1995-1999
+Norfolk,United States,Seneca,United States,3,1995-1999
+Norfolk,United States,Worcester,United States,3,1995-1999
+Oakland,United States,Orangeville,Canada,4,1995-1999
+Oakland,United States,Santa Clara,United States,1,1995-1999
+Oakland,United States,Wayne,United States,4,1995-1999
+Orangeville,Canada,Wayne,United States,1,1995-1999
+Panaji,India,Santa Clara,United States,1,1995-1999
+Port Phillip,Australia,Union,United States,2,1995-1999
+Portao,Brazil,Santa Felicidade,Brazil,2,1995-1999
+Pune,India,San Francisco,United States,2,1995-1999
+Pune,India,Santa Clara,United States,8,1995-1999
+Pune,India,Stockholm,Sweden,1,1995-1999
+Ribeirao Preto,Brazil,Sertaozinho,Brazil,6,1995-1999
+Saint Mary's,United States,Stafford,United States,3,1995-1999
+Saint Mary's,United States,Zaragoza,Mexico,3,1995-1999
+San Benito,United States,Santa Clara,United States,1,1995-1999
+San Benito,United States,Santa Cruz,United States,1,1995-1999
+San Benito,United States,Seneca,United States,1,1995-1999
+San Benito,United States,Worcester,United States,1,1995-1999
+San Francisco,United States,Santa Clara,United States,8,1995-1999
+Santa Clara,United States,Santa Cruz,United States,5,1995-1999
+Santa Clara,United States,Scott,United States,1,1995-1999
+Santa Clara,United States,Se,Brazil,4,1995-1999
+Santa Clara,United States,Seneca,United States,1,1995-1999
+Santa Clara,United States,Seram,India,1,1995-1999
+Santa Clara,United States,Tompkins,United States,1,1995-1999
+Santa Clara,United States,Travis,United States,8,1995-1999
+Santa Clara,United States,Trivandrum,India,2,1995-1999
+Santa Clara,United States,Vinukonda,India,1,1995-1999
+Santa Clara,United States,Wake,United States,8,1995-1999
+Santa Clara,United States,Westchester,United States,2,1995-1999
+Santa Clara,United States,Worcester,United States,1,1995-1999
+Santa Clara,United States,Xi'an,China,3,1995-1999
+Santa Clara,United States,Zapopan,Mexico,1,1995-1999
+Santa Cruz,United States,Se,Brazil,1,1995-1999
+Santa Cruz,United States,Seneca,United States,1,1995-1999
+Santa Cruz,United States,Worcester,United States,1,1995-1999
+Saratoga,United States,Shanghai,China,2,1995-1999
+Saratoga,United States,Waukesha,United States,2,1995-1999
+Schenectady,United States,Union,United States,3,1995-1999
+Scott,United States,Zapopan,Mexico,1,1995-1999
+Se,Brazil,Yokohama,Japan,5,1995-1999
+Seneca,United States,Worcester,United States,1,1995-1999
+Sertaozinho,Brazil,Suffolk,United States,1,1995-1999
+Shanghai,China,Waukesha,United States,1,1995-1999
+Somerset,United States,Union,United States,2,1995-1999
+Stafford,United States,Zaragoza,Mexico,1,1995-1999
+Story,United States,Tongchuan,China,1,1995-1999
+Sundhoffen,France,Tirthalli,India,1,1995-1999
+Tirthalli,India,Viadana,Italy,1,1995-1999
+Travis,United States,Wake,United States,4,1995-1999

@@ -1,0 +1,32 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1984,Aesch,CH,Switzerland,Alipur,IN,India,1
+1984,Aurangabad,IN,India,Idstein,DE,Germany,1
+1984,Aurangabad,IN,India,Kelkheim (Taunus),DE,Germany,2
+1984,Aurangabad,IN,India,Marburg,DE,Germany,2
+1984,Aurangabad,IN,India,Mumbai,IN,India,3
+1984,Aurangabad,IN,India,Schwalbach am Taunus,DE,Germany,1
+1984,Berlin,DE,Germany,City of Johannesburg,ZA,South Africa,2
+1984,Bombay,IN,India,Idstein,DE,Germany,1
+1984,Bombay,IN,India,Marburg,DE,Germany,4
+1984,Bombay,IN,India,Mumbai,IN,India,5
+1984,Bry-sur-Marne,FR,France,Orcet,FR,France,1
+1984,Bry-sur-Marne,FR,France,Reynosa,MX,Mexico,1
+1984,City of Johannesburg,ZA,South Africa,The Msunduzi,ZA,South Africa,1
+1984,Cuernavaca,MX,Mexico,Putnam,US,United States,1
+1984,Cuernavaca,MX,Mexico,Seminole,US,United States,1
+1984,Distrito Federal,MX,Mexico,Orange,US,United States,1
+1984,Ethekwini,ZA,South Africa,Weidenbach,DE,Germany,2
+1984,Hingoli,IN,India,Umeå,SE,Sweden,2
+1984,Ibiúna,BR,Brazil,Perdizes,BR,Brazil,1
+1984,Idstein,DE,Germany,Kelkheim (Taunus),DE,Germany,2
+1984,Idstein,DE,Germany,Marburg,DE,Germany,3
+1984,Idstein,DE,Germany,Mumbai,IN,India,6
+1984,Idstein,DE,Germany,Schwalbach am Taunus,DE,Germany,1
+1984,Kelkheim (Taunus),DE,Germany,Marburg,DE,Germany,4
+1984,Kelkheim (Taunus),DE,Germany,Mumbai,IN,India,6
+1984,Kelkheim (Taunus),DE,Germany,Schwalbach am Taunus,DE,Germany,2
+1984,Marburg,DE,Germany,Mumbai,IN,India,9
+1984,Marburg,DE,Germany,Schwalbach am Taunus,DE,Germany,2
+1984,Mumbai,IN,India,Schwalbach am Taunus,DE,Germany,3
+1984,Orcet,FR,France,Reynosa,MX,Mexico,1
+1984,Putnam,US,United States,Seminole,US,United States,1

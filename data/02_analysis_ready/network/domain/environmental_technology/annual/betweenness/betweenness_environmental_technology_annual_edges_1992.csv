@@ -1,0 +1,56 @@
+year,city_1,country_1,city_2,country_2,weight
+1992,Alachua,United States,Miyazaki,Japan,5
+1992,Alachua,United States,Viçosa,Brazil,5
+1992,Beijing,China,Cataguases,Brazil,1
+1992,Beijing,China,Gif-sur-Yvette,France,3
+1992,Beijing,China,Gometz-la-Ville,France,2
+1992,Beijing,China,Hilden,Germany,2
+1992,Beijing,China,Juvisy-sur-Orge,France,1
+1992,Beijing,China,Les Ulis,France,4
+1992,Beijing,China,Morsang-sur-Orge,France,1
+1992,Beijing,China,Palaiseau,France,2
+1992,Beijing,China,Wuppertal,Germany,4
+1992,Bombay,India,Mumbai,India,1
+1992,Brisbane,Australia,Foshan,China,2
+1992,Brisbane,Australia,Redland,Australia,1
+1992,Cadereyta Jiménez,Mexico,León,Mexico,3
+1992,Cadereyta Jiménez,Mexico,Zapopan,Mexico,3
+1992,Cataguases,Brazil,Gif-sur-Yvette,France,1
+1992,Cataguases,Brazil,Gometz-la-Ville,France,1
+1992,Cataguases,Brazil,Hilden,Germany,1
+1992,Cataguases,Brazil,Juvisy-sur-Orge,France,1
+1992,Cataguases,Brazil,Les Ulis,France,2
+1992,Cataguases,Brazil,Palaiseau,France,1
+1992,Cataguases,Brazil,Wuppertal,Germany,2
+1992,Foshan,China,Redland,Australia,2
+1992,Gif-sur-Yvette,France,Gometz-la-Ville,France,3
+1992,Gif-sur-Yvette,France,Hilden,Germany,3
+1992,Gif-sur-Yvette,France,Juvisy-sur-Orge,France,1
+1992,Gif-sur-Yvette,France,Les Ulis,France,6
+1992,Gif-sur-Yvette,France,Morsang-sur-Orge,France,2
+1992,Gif-sur-Yvette,France,Palaiseau,France,3
+1992,Gif-sur-Yvette,France,Wuppertal,Germany,6
+1992,Gometz-la-Ville,France,Hilden,Germany,2
+1992,Gometz-la-Ville,France,Juvisy-sur-Orge,France,1
+1992,Gometz-la-Ville,France,Les Ulis,France,4
+1992,Gometz-la-Ville,France,Morsang-sur-Orge,France,1
+1992,Gometz-la-Ville,France,Palaiseau,France,2
+1992,Gometz-la-Ville,France,Wuppertal,Germany,4
+1992,Hilden,Germany,Juvisy-sur-Orge,France,1
+1992,Hilden,Germany,Les Ulis,France,4
+1992,Hilden,Germany,Morsang-sur-Orge,France,1
+1992,Hilden,Germany,Palaiseau,France,2
+1992,Hilden,Germany,Wuppertal,Germany,4
+1992,Juvisy-sur-Orge,France,Les Ulis,France,2
+1992,Juvisy-sur-Orge,France,Palaiseau,France,1
+1992,Juvisy-sur-Orge,France,Wuppertal,Germany,2
+1992,Königstein im Taunus,Germany,Mumbai,India,3
+1992,Les Ulis,France,Morsang-sur-Orge,France,2
+1992,Les Ulis,France,Palaiseau,France,4
+1992,Les Ulis,France,Wuppertal,Germany,8
+1992,León,Mexico,Zapopan,Mexico,1
+1992,Miyazaki,Japan,Viçosa,Brazil,1
+1992,Morsang-sur-Orge,France,Palaiseau,France,1
+1992,Morsang-sur-Orge,France,Wuppertal,Germany,2
+1992,New Haven,United States,Se,Brazil,1
+1992,Palaiseau,France,Wuppertal,Germany,4

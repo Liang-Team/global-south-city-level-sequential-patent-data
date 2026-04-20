@@ -1,0 +1,72 @@
+year,city_1,country_1,city_2,country_2,weight
+2000,Anderson,United States,Shangyu,China,1
+2000,Aurangabad,India,Bombay,India,4
+2000,Aurangabad,India,Dadri,India,4
+2000,Aurangabad,India,Guntur,India,4
+2000,Aurangabad,India,Kalyan,India,8
+2000,Aurangabad,India,Mumbai,India,12
+2000,Bangalore,India,Cobb,United States,1
+2000,Bangalore,India,Durham,United States,1
+2000,Bangalore,India,Oakland,United States,1
+2000,Bangalore,India,Pune,India,3
+2000,Bangalore,India,Ramanagaram,India,5
+2000,Bangalore,India,Saint Louis,United States,1
+2000,Bangalore,India,Santa Clara,United States,2
+2000,Bangalore,India,Santa Cruz,United States,1
+2000,Basti,India,Bazpur,India,3
+2000,Basti,India,Nalbari,India,1
+2000,Bazpur,India,Nalbari,India,3
+2000,Bergen,United States,Shanghai,China,1
+2000,Bhavnagar,India,Dhandhuka,India,6
+2000,Bhavnagar,India,Thane,India,2
+2000,Bhubaneshwar,India,Trivandrum,India,12
+2000,Bombay,India,Dadri,India,1
+2000,Bombay,India,Mumbai,India,1
+2000,Cadereyta Jiménez,Mexico,Medellín,Mexico,1
+2000,Carlton,United States,Hangzhou,China,1
+2000,Carlton,United States,Oakland,United States,1
+2000,Cobb,United States,Durham,United States,1
+2000,Cobb,United States,Santa Clara,United States,2
+2000,Cobb,United States,Santa Cruz,United States,1
+2000,Dadri,India,Mumbai,India,1
+2000,Dalian,China,Harris,United States,4
+2000,Delhi,India,Hyderabad,India,10
+2000,Delhi,India,Kolkata,India,1
+2000,Delhi,India,Lucknow,India,5
+2000,Durham,United States,Santa Clara,United States,2
+2000,Durham,United States,Santa Cruz,United States,1
+2000,El Paso,United States,Nkonkobe,South Africa,1
+2000,El Paso,United States,Oakland,United States,1
+2000,El Paso,United States,Orange,United States,1
+2000,El Paso,United States,Saginaw,United States,1
+2000,Guadalupe,Mexico,Monterrey,Mexico,4
+2000,Guntur,India,Kalyan,India,2
+2000,Guntur,India,Mumbai,India,2
+2000,Hangzhou,China,Oakland,United States,1
+2000,Jardim Paulista,Brazil,Nova Almeida,Brazil,1
+2000,Kalyan,India,Mumbai,India,4
+2000,Langedijk,Netherlands,Suzhou,China,1
+2000,Lorena,Brazil,Moji-Mirim,Brazil,2
+2000,Lucknow,India,Pierzchnica,Poland,6
+2000,Namhae,South Korea,Suwon,South Korea,1
+2000,Namhae,South Korea,Tumen,China,1
+2000,Nkonkobe,South Africa,Oakland,United States,4
+2000,Nkonkobe,South Africa,Orange,United States,1
+2000,Nkonkobe,South Africa,Saginaw,United States,1
+2000,Nkonkobe,South Africa,Tecumseh,Canada,2
+2000,Nkonkobe,South Africa,Washtenaw,United States,2
+2000,Nkonkobe,South Africa,Wayne,United States,2
+2000,Oakland,United States,Orange,United States,1
+2000,Oakland,United States,Saginaw,United States,1
+2000,Oakland,United States,Saint Louis,United States,1
+2000,Oakland,United States,Tecumseh,Canada,2
+2000,Orange,United States,Saginaw,United States,1
+2000,Orsay,France,Trs Lagoas,Brazil,1
+2000,Orsay,France,Wageningen,Netherlands,1
+2000,San Bernardino,United States,Zengcheng,China,1
+2000,Santa Clara,United States,Santa Cruz,United States,2
+2000,Santa Clara,United States,Shanghai,China,1
+2000,Strasbourg,France,Vila Sonia,Brazil,1
+2000,Suwon,South Korea,Tumen,China,1
+2000,Trs Lagoas,Brazil,Wageningen,Netherlands,1
+2000,Washtenaw,United States,Wayne,United States,1

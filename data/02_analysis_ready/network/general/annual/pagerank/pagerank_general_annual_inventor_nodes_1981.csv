@@ -1,0 +1,310 @@
+year,person_id,city,country
+1981,0,Tokyo,Japan
+1981,2266217,Ekurhuleni,South Africa
+1981,2272917,Helsingborg,Sweden
+1981,2273111,Helsingborg,Sweden
+1981,2277484,Douglas,United States
+1981,2277485,Delhi,India
+1981,2281073,City of Cape Town,South Africa
+1981,2281074,Drakenstein,South Africa
+1981,2283207,Distrito Federal,Mexico
+1981,2283322,Monterrey,Mexico
+1981,2288054,Butanta,Brazil
+1981,2288055,Baden-Baden,Germany
+1981,2288056,Baden-Baden,Germany
+1981,2288057,Kehl,Germany
+1981,2288058,Baden-Baden,Germany
+1981,2290337,Ethekwini,South Africa
+1981,2292360,Mecklenburg,United States
+1981,2292361,Botafogo,Brazil
+1981,2292560,City of Johannesburg,South Africa
+1981,2293624,Bombay,India
+1981,2295862,Matjhabeng,South Africa
+1981,2296314,Ekurhuleni,South Africa
+1981,2299139,Metsimaholo,South Africa
+1981,2299178,Emfuleni,South Africa
+1981,2299275,City of Cape Town,South Africa
+1981,2299691,Ethekwini,South Africa
+1981,2300750,Thane,India
+1981,2300751,Thane,India
+1981,2301147,Distrito Federal,Mexico
+1981,2301148,Adams,United States
+1981,2301295,Ekurhuleni,South Africa
+1981,2301776,City of Johannesburg,South Africa
+1981,2301914,Thaba Chweu,South Africa
+1981,2301997,Lancaster,United States
+1981,2301999,Hyderabad,India
+1981,2302335,City of Johannesburg,South Africa
+1981,2302336,City of Johannesburg,South Africa
+1981,2302337,Mogale City,South Africa
+1981,2302436,Hyderabad,India
+1981,2302437,Hyderabad,India
+1981,2302453,Nanjing,China
+1981,2303031,Ethekwini,South Africa
+1981,2303841,Ekurhuleni,South Africa
+1981,2304209,Ngwathe,South Africa
+1981,2304569,City of Cape Town,South Africa
+1981,2304795,City of Tshwane,South Africa
+1981,2304899,City of Johannesburg,South Africa
+1981,2305100,City of Johannesburg,South Africa
+1981,2305687,Bombay,India
+1981,2305715,Mumbai,India
+1981,2306163,South Ayrshire,United Kingdom
+1981,2306164,North Ayrshire,United Kingdom
+1981,2306165,Ekurhuleni,South Africa
+1981,2306433,The Msunduzi,South Africa
+1981,2311296,Pirque,Chile
+1981,2311297,Pirque,Chile
+1981,2311937,Delhi,India
+1981,2311938,Landskrona,Sweden
+1981,2315788,San Francisco,United States
+1981,2315789,Marin,United States
+1981,2315790,Patna,India
+1981,2315868,Naucalpan de Juárez,Mexico
+1981,2315991,Oeste,Brazil
+1981,2316521,Porto Alegre,Brazil
+1981,2320210,Moema,Brazil
+1981,2320897,Sandhausen,Germany
+1981,2320898,Qingdao,China
+1981,2326547,Mumbai,India
+1981,2326548,Mumbai,India
+1981,2326550,Mumbai,India
+1981,2326551,Kelkheim (Taunus),Germany
+1981,2329757,Mumbai,India
+1981,2329758,Bombay,India
+1981,2329759,Bombay,India
+1981,2329760,Mumbai,India
+1981,2334369,Beijing,China
+1981,2335817,Distrito Federal,Mexico
+1981,2339367,Ekurhuleni,South Africa
+1981,2341688,Ethekwini,South Africa
+1981,2343161,City of Johannesburg,South Africa
+1981,2347925,Tlokwe City Council,South Africa
+1981,2357305,Araxá,Brazil
+1981,2357306,Santana,Brazil
+1981,2358213,Araraquara,Brazil
+1981,2358475,Itaim Bibi,Brazil
+1981,2359078,Matriz,Brazil
+1981,2359408,Pinheiros,Brazil
+1981,2405812,Jardim Paulista,Brazil
+1981,2406411,Botafogo,Brazil
+1981,5401501,Nkonkobe,South Africa
+1981,5401502,Nkonkobe,South Africa
+1981,5401503,Nkonkobe,South Africa
+1981,5401504,Nkonkobe,South Africa
+1981,5401505,Nkonkobe,South Africa
+1981,5469555,Monterrey,Mexico
+1981,5492178,Morris,United States
+1981,5514100,Monterrey,Mexico
+1981,5581573,Tecumseh,Canada
+1981,5622331,Fairfax,United States
+1981,5644292,Cass,United States
+1981,5822966,Mumbai,India
+1981,5822967,Mumbai,India
+1981,5875984,Monterrey,Mexico
+1981,5908828,Santa Clara,United States
+1981,5917253,San Pedro Garza García,Mexico
+1981,5936796,Se,Brazil
+1981,5947810,Santa Clara,United States
+1981,5949486,Brazileia,Brazil
+1981,5949487,Brazileia,Brazil
+1981,5949488,Brazileia,Brazil
+1981,6021289,Distrito Federal,Mexico
+1981,6023590,Elkhart,United States
+1981,6085820,Kay,United States
+1981,6094614,Franklin,United States
+1981,6094615,Franklin,United States
+1981,6094617,Franklin,United States
+1981,6125460,Monterrey,Mexico
+1981,6161465,Bergen,United States
+1981,6181006,Distrito Federal,Mexico
+1981,6275199,Lucknow,India
+1981,6344012,Fort Saskatchewan,Canada
+1981,6357285,Harris,United States
+1981,6392319,Ekurhuleni,South Africa
+1981,6434677,Ribeirao Preto,Brazil
+1981,6503707,Ekurhuleni,South Africa
+1981,6525153,Metsimaholo,South Africa
+1981,6535089,San Pedro Garza García,Mexico
+1981,6644873,City of Johannesburg,South Africa
+1981,6652038,San Mateo,United States
+1981,6758040,San Pedro Garza García,Mexico
+1981,6758041,San Pedro Garza García,Mexico
+1981,6780296,City of Cape Town,South Africa
+1981,6800658,Distrito Federal,Mexico
+1981,6810911,Fort Saskatchewan,Canada
+1981,6833677,Santa Bárbara d'Oeste,Brazil
+1981,6964584,Nkonkobe,South Africa
+1981,6981572,City of Johannesburg,South Africa
+1981,6981573,City of Johannesburg,South Africa
+1981,6986968,Centro,Brazil
+1981,6997673,Hyderabad,India
+1981,6999578,Fort Tondiarpet,India
+1981,7002856,Ahmadabad,India
+1981,7002857,Ahmadabad,India
+1981,7002858,Ahmadabad,India
+1981,7003000,Osasco,Brazil
+1981,7014807,City of Johannesburg,South Africa
+1981,7027064,São José dos Campos,Brazil
+1981,7027065,São José dos Campos,Brazil
+1981,7032858,San Pedro Garza García,Mexico
+1981,7032859,San Pedro Garza García,Mexico
+1981,7033797,City of Johannesburg,South Africa
+1981,7052961,Monterrey,Mexico
+1981,7054863,Miami-Dade,United States
+1981,7054864,Miami-Dade,United States
+1981,7054865,Miami-Dade,United States
+1981,7054866,Guadalajara,Mexico
+1981,7054867,Guadalajara,Mexico
+1981,7088977,Mecklenburg,United States
+1981,7107096,City of Johannesburg,South Africa
+1981,7118243,Monterrey,Mexico
+1981,7134317,Monterey,United States
+1981,7134318,Marion,United States
+1981,7134319,Torreón,Mexico
+1981,7140309,Tultitlán,Mexico
+1981,7140310,Tultitlán,Mexico
+1981,7188687,Nkonkobe,South Africa
+1981,7199380,Ensenada,Mexico
+1981,7207124,Mogale City,South Africa
+1981,7215613,Santiago,Chile
+1981,7215717,Monterrey,Mexico
+1981,7218659,Nkandla,South Africa
+1981,7218674,Ethekwini,South Africa
+1981,7219015,Ekurhuleni,South Africa
+1981,7221792,City of Johannesburg,South Africa
+1981,7221793,City of Johannesburg,South Africa
+1981,7222346,João Amaro,Brazil
+1981,7224334,Arapahoe,United States
+1981,7224335,City of Johannesburg,South Africa
+1981,7229349,Corinto,Brazil
+1981,7231854,Santiago,Chile
+1981,7238623,Waterloo,Canada
+1981,7238624,Waterloo,Canada
+1981,7238625,Cuernavaca,Mexico
+1981,7245040,Tepotzotlán,Mexico
+1981,7248868,Se,Brazil
+1981,7269990,Mumbai,India
+1981,7269991,Passaic,United States
+1981,7281483,Nkonkobe,South Africa
+1981,7307760,City of Johannesburg,South Africa
+1981,7313789,City of Cape Town,South Africa
+1981,7326642,Mumbai,India
+1981,7326643,Fairfield,United States
+1981,7326644,Orange,United States
+1981,7326645,Westchester,United States
+1981,7326646,Orange,United States
+1981,7326647,Fairfield,United States
+1981,7326648,Fairfield,United States
+1981,7326649,Rockland,United States
+1981,7326650,Norfolk,United States
+1981,7326651,Fairfield,United States
+1981,7332590,Guadalajara,Mexico
+1981,7336193,City of Matlosana,South Africa
+1981,7340386,Monterrey,Mexico
+1981,7366242,Delhi,India
+1981,7368320,Nkonkobe,South Africa
+1981,7376195,Monterrey,Mexico
+1981,7376200,Monterrey,Mexico
+1981,7376201,Monterrey,Mexico
+1981,7388302,Colima,Mexico
+1981,7423013,City of Cape Town,South Africa
+1981,7439270,City of Johannesburg,South Africa
+1981,7439271,City of Johannesburg,South Africa
+1981,7440707,Weihai,China
+1981,7450323,Campinas,Brazil
+1981,7450705,Nkonkobe,South Africa
+1981,7452039,Alipur,India
+1981,7452296,Ethekwini,South Africa
+1981,7452975,Mumbai,India
+1981,7454785,City of Tshwane,South Africa
+1981,7456563,Lucknow,India
+1981,7456564,Lucknow,India
+1981,7456565,Lucknow,India
+1981,7463881,Bombay,India
+1981,7490746,Mumbai,India
+1981,7506723,Atizapán de Zaragoza,Mexico
+1981,7510394,Se,Brazil
+1981,7511820,City of Cape Town,South Africa
+1981,7514379,Monterrey,Mexico
+1981,7514380,Monterrey,Mexico
+1981,7527741,Ethekwini,South Africa
+1981,7529082,Sandila,India
+1981,7529083,Sandila,India
+1981,7529084,Sandila,India
+1981,7530191,Tijuana,Mexico
+1981,7534846,Mumbai,India
+1981,7534847,Passaic,United States
+1981,7563007,Jocotepec,Mexico
+1981,7566528,Ekurhuleni,South Africa
+1981,7566529,Ekurhuleni,South Africa
+1981,7566530,Ekurhuleni,South Africa
+1981,7569612,Centro,Brazil
+1981,7572871,Monterrey,Mexico
+1981,7572872,Monterrey,Mexico
+1981,7572873,Monterrey,Mexico
+1981,7573085,Jaipur,India
+1981,7573086,Okazaki,Japan
+1981,7573087,Okazaki,Japan
+1981,7573088,Kadoma,Japan
+1981,7573089,Okazaki,Japan
+1981,7578365,Los Angeles,United States
+1981,7578366,Los Angeles,United States
+1981,7578367,Tlaltizapán,Mexico
+1981,7579759,Shanghai,China
+1981,7579760,Los Angeles,United States
+1981,7579761,Los Angeles,United States
+1981,7582932,Newcastle,South Africa
+1981,7583547,Monterrey,Mexico
+1981,7595326,Monterrey,Mexico
+1981,7595558,Monterrey,Mexico
+1981,7595559,Monterrey,Mexico
+1981,7603550,Dannhauser,South Africa
+1981,7608120,Monterrey,Mexico
+1981,7608121,Monterrey,Mexico
+1981,7619210,City of Johannesburg,South Africa
+1981,7638106,Tepotzotlán,Mexico
+1981,7640984,Porto Alegre,Brazil
+1981,7659005,City of Johannesburg,South Africa
+1981,7666229,Mazatlán,Mexico
+1981,7686423,Se,Brazil
+1981,7689070,City of Johannesburg,South Africa
+1981,7724245,Ensenada,Mexico
+1981,7733246,Centro,Brazil
+1981,7733247,Centro,Brazil
+1981,7809220,Campinas,Brazil
+1981,7809221,Campinas,Brazil
+1981,7809222,Campinas,Brazil
+1981,7843199,Tijuana,Mexico
+1981,7843200,Atizapán de Zaragoza,Mexico
+1981,7843201,Atizapán de Zaragoza,Mexico
+1981,7843202,Tultitlán,Mexico
+1981,7888120,Se,Brazil
+1981,7909999,Rustenburg,South Africa
+1981,7931269,City of Tshwane,South Africa
+1981,7944880,São Jerônimo,Brazil
+1981,7961444,Ipatinga,Brazil
+1981,8007105,Centro,Brazil
+1981,8007106,Centro,Brazil
+1981,8007107,Centro,Brazil
+1981,8077827,Santa Bárbara d'Oeste,Brazil
+1981,8086424,Monterrey,Mexico
+1981,8086425,Monterrey,Mexico
+1981,8086426,Guadalupe,Mexico
+1981,8087424,Jaipur,India
+1981,8126303,Hingoli,India
+1981,8138051,Artemis,Brazil
+1981,8159163,Se,Brazil
+1981,8187313,Mazatlán,Mexico
+1981,8187314,Braunschweig,Germany
+1981,8187315,Mazatlán,Mexico
+1981,8210758,Se,Brazil
+1981,8547050,Alto de Pinheiros,Brazil
+1981,8565912,Dietzenbach,Germany
+1981,8730785,Hofheim am Taunus,Germany
+1981,8794777,Portuaria,Brazil
+1981,8794778,Águas Formosas,Brazil
+1981,9216953,Ethekwini,South Africa
+1981,15591711,Centro,Brazil
+1981,15591718,Itaperuna,Brazil
+1981,46987418,Pune,India

@@ -1,0 +1,1605 @@
+year,person_id,city,country
+1996,0,Beijing,China
+1996,22567,Haßloch,Germany
+1996,57981,Heidenheim an der Brenz,Germany
+1996,107580,Horgenzell,Germany
+1996,155150,Speyer,Germany
+1996,211002,New York,United States
+1996,211003,Bronx,United States
+1996,211004,Huitzilac,Mexico
+1996,272814,São José do Rio Preto,Brazil
+1996,272815,Ribeirao Preto,Brazil
+1996,343258,Haßloch,Germany
+1996,347588,Ekurhuleni,South Africa
+1996,436356,Destelbergen,Belgium
+1996,471088,Jinan,China
+1996,471089,Jinan,China
+1996,471090,Jinan,China
+1996,518120,Walldorf,Germany
+1996,518121,Shanghai,China
+1996,581027,Monterrey,Mexico
+1996,581028,San Pedro Garza García,Mexico
+1996,581029,Monterrey,Mexico
+1996,612775,Tulare,United States
+1996,709484,Antwerpen,Belgium
+1996,709485,Brasschaat,Belgium
+1996,709486,Keerbergen,Belgium
+1996,709487,Lochristi,Belgium
+1996,709488,Gent,Belgium
+1996,709489,Nanjing,China
+1996,709490,Gent,Belgium
+1996,709491,Diest,Belgium
+1996,784183,Steinheim am Albuch,Germany
+1996,818777,Mühlacker,Germany
+1996,997100,Medchal,India
+1996,997101,Medchal,India
+1996,997102,Medchal,India
+1996,997103,Medchal,India
+1996,997104,Medchal,India
+1996,1003143,Krefeld,Germany
+1996,1003144,Shanghai,China
+1996,1003145,Kempen,Germany
+1996,1003146,Leverkusen,Germany
+1996,1343664,Ludwigshafen am Rhein,Germany
+1996,1448500,Kleinniedesheim,Germany
+1996,1559299,Otterstadt,Germany
+1996,1560760,Abstatt,Germany
+1996,1564007,Tulare,United States
+1996,1564008,Haßloch,Germany
+1996,1564009,Haßloch,Germany
+1996,1564010,Obrigheim (Pfalz),Germany
+1996,1564011,Speyer,Germany
+1996,1564012,Ludwigshafen am Rhein,Germany
+1996,1564013,Kleinniedesheim,Germany
+1996,1564014,Mbombela,South Africa
+1996,1564015,Mertesheim,Germany
+1996,1564016,Weinheim,Germany
+1996,1715107,Weinheim,Germany
+1996,1993001,Otterstadt,Germany
+1996,1993002,Obrigheim (Pfalz),Germany
+1996,1993003,Mbombela,South Africa
+1996,1993004,Mertesheim,Germany
+1996,2615158,Mumbai,India
+1996,3148648,Union,United States
+1996,3494024,Düsseldorf,Germany
+1996,3545162,Mumbai,India
+1996,3545163,Thane,India
+1996,3547267,Kolkata,India
+1996,3547268,Kolkata,India
+1996,3547269,Kolkata,India
+1996,3554280,Medchal,India
+1996,3554281,Medchal,India
+1996,3554282,Medchal,India
+1996,3554283,Medchal,India
+1996,3554284,Medchal,India
+1996,3554285,Medchal,India
+1996,3554800,Mumbai,India
+1996,3554801,Bhiwandi,India
+1996,3554802,Thane,India
+1996,3554803,Mumbai,India
+1996,3554804,Thane,India
+1996,3554805,Mumbai,India
+1996,3554806,Eschborn,Germany
+1996,3554807,Hofheim am Taunus,Germany
+1996,3554808,Mumbai,India
+1996,3556604,Toyota,Japan
+1996,3556605,Saúde,Brazil
+1996,3556606,Takahagi,Japan
+1996,3557777,Bischofsheim,Germany
+1996,3557778,Bad Vilbel,Germany
+1996,3557779,Frankfurt am Main,Germany
+1996,3557780,Egelsbach,Germany
+1996,3557781,Hofheim am Taunus,Germany
+1996,3557782,Florstadt,Germany
+1996,3576905,Hofheim am Taunus,Germany
+1996,3578801,Ekurhuleni,South Africa
+1996,3579711,Langeberg,South Africa
+1996,3581687,Santiago,Chile
+1996,3584845,Pune,India
+1996,3585123,São José dos Campos,Brazil
+1996,3585124,São José dos Campos,Brazil
+1996,3586466,Goharganj,India
+1996,3586467,Goharganj,India
+1996,3586468,Goharganj,India
+1996,3586686,Hyderabad,India
+1996,3586687,Hyderabad,India
+1996,3586688,Hyderabad,India
+1996,3587307,Bath and North East Somerset,United Kingdom
+1996,3587308,Delhi,India
+1996,3587330,Dhanbad,India
+1996,3587331,Dhanbad,India
+1996,3587332,Dhanbad,India
+1996,3587795,Mylapore Tiruvallikk,India
+1996,3588329,Chandigarh,India
+1996,3588330,Chandigarh,India
+1996,3588331,Chandigarh,India
+1996,3588744,Goharganj,India
+1996,3588745,Goharganj,India
+1996,3588746,Goharganj,India
+1996,3588747,Goharganj,India
+1996,3588748,Goharganj,India
+1996,3588749,Goharganj,India
+1996,3588965,Sasvad,India
+1996,3588966,Sasvad,India
+1996,3590331,Pune,India
+1996,3590332,Pune,India
+1996,3590333,Pune,India
+1996,3590633,Ekurhuleni,South Africa
+1996,3590782,Dongguan,China
+1996,3591357,Bangalore,India
+1996,3591358,Bangalore,India
+1996,3591416,Medchal,India
+1996,3591417,Medchal,India
+1996,3591418,Medchal,India
+1996,3591419,Medchal,India
+1996,3591420,Medchal,India
+1996,3592186,Delhi,India
+1996,3592187,Delhi,India
+1996,3592188,Delhi,India
+1996,3592189,Delhi,India
+1996,3592867,Ethekwini,South Africa
+1996,3592928,City of Johannesburg,South Africa
+1996,3594260,Taixing,China
+1996,3594265,Dongguan,China
+1996,3596973,Hyderabad,India
+1996,3596974,Hyderabad,India
+1996,3596975,Hyderabad,India
+1996,3596976,Hyderabad,India
+1996,3596977,Hyderabad,India
+1996,3596978,Hyderabad,India
+1996,3596979,Hyderabad,India
+1996,3596980,Hyderabad,India
+1996,3596981,Hyderabad,India
+1996,3596982,Hyderabad,India
+1996,3598374,Kolkata,India
+1996,3598375,Kolkata,India
+1996,3598376,Kolkata,India
+1996,3598377,Alipur,India
+1996,3599146,Delhi,India
+1996,3599147,Delhi,India
+1996,3599148,Delhi,India
+1996,3599149,Delhi,India
+1996,3599150,Delhi,India
+1996,3599151,Delhi,India
+1996,3600662,Jagarepagua,Brazil
+1996,3600663,Ilha do Governador,Brazil
+1996,3600664,Botafogo,Brazil
+1996,3600665,Mendes,Brazil
+1996,3600926,Delhi,India
+1996,3607401,Tultitlán,Mexico
+1996,3607556,Santiago,Chile
+1996,3607557,Santiago,Chile
+1996,3610360,Leuven,Belgium
+1996,3610371,Hillerse,Germany
+1996,3610372,Santa Isabel Cholula,Mexico
+1996,3655982,Ankara,Turkey
+1996,3669368,Frankfurt am Main,Germany
+1996,3669369,Moscow City,Russia
+1996,3669370,Delhi,India
+1996,3669371,Reinheim,Germany
+1996,3669951,The Msunduzi,South Africa
+1996,3669952,Bad Krozingen,Germany
+1996,3671714,Meerbusch,Germany
+1996,3671715,City of Johannesburg,South Africa
+1996,3671716,City of Johannesburg,South Africa
+1996,3671717,Meerbusch,Germany
+1996,3671718,Chengdu,China
+1996,3672394,Mumbai,India
+1996,3672395,Mumbai,India
+1996,3676901,Heidenheim an der Brenz,Germany
+1996,3676902,Nattheim,Germany
+1996,3676903,São João d'Aliança,Brazil
+1996,3676919,Campo Grande,Brazil
+1996,3678951,Schwieberdingen,Germany
+1996,3678952,Markgröningen,Germany
+1996,3678953,Barao de Geraldo,Brazil
+1996,3678961,Mumbai,India
+1996,3679039,Novo Hamburgo,Brazil
+1996,3692832,Yantai,China
+1996,3692833,Rende,Italy
+1996,3692834,Vimercate,Italy
+1996,3692835,Tricarico,Italy
+1996,3695793,Oosterhout,Netherlands
+1996,3695794,Distrito Federal,Mexico
+1996,3699337,Tinsukia,India
+1996,3699338,Hudson,United States
+1996,3704762,Portao,Brazil
+1996,3705994,Diadema,Brazil
+1996,3707970,Taubaté,Brazil
+1996,3707971,São José dos Campos,Brazil
+1996,3718954,Jardim Belval,Brazil
+1996,3718955,Jardim Belval,Brazil
+1996,3720465,City of Tshwane,South Africa
+1996,3728930,Piracicaba,Brazil
+1996,3731242,Beijing,China
+1996,3731243,Beijing,China
+1996,3731244,Beijing,China
+1996,3731245,Beijing,China
+1996,3731246,Beijing,China
+1996,3731247,Beijing,China
+1996,3731248,Beijing,China
+1996,3731249,Beijing,China
+1996,3731250,Beijing,China
+1996,3742772,Greater Sudbury,Canada
+1996,3742773,Greater Sudbury,Canada
+1996,3742774,Beijing,China
+1996,3747864,Bangalore,India
+1996,3748564,Erkrath,Germany
+1996,3748565,São José dos Campos,Brazil
+1996,3749016,Huitzilac,Mexico
+1996,3749017,Distrito Federal,Mexico
+1996,3749430,Ankara,Turkey
+1996,3749431,Berlin,Germany
+1996,3749432,Berlin,Germany
+1996,3749433,Berlin,Germany
+1996,3749434,Berlin,Germany
+1996,3750416,Istanbul,Turkey
+1996,3752108,Lapa,Brazil
+1996,3752109,Valinhos,Brazil
+1996,3752110,Souzas,Brazil
+1996,3752285,Ekurhuleni,South Africa
+1996,3755514,Joinville,Brazil
+1996,3755515,Centro-Sul,Brazil
+1996,3769118,Lhasa,China
+1996,3769926,Joinville,Brazil
+1996,3779871,İnönü,Turkey
+1996,3779872,Istanbul,Turkey
+1996,3783610,Alameda,United States
+1996,3783611,Bangalore,India
+1996,3783612,Alameda,United States
+1996,3783613,Santa Clara,United States
+1996,3783614,Santa Clara,United States
+1996,3783615,Santa Clara,United States
+1996,3784382,Tremembé,Brazil
+1996,3930361,Egelsbach,Germany
+1996,5219536,Delhi,India
+1996,5232164,Schenectady,United States
+1996,5253185,Frederick,United States
+1996,5255579,Carroll,United States
+1996,5261018,Mumbai,India
+1996,5261021,Union,United States
+1996,5261022,Harris,United States
+1996,5263832,Union,United States
+1996,5267548,Cook,United States
+1996,5289683,Eschborn,Germany
+1996,5344308,Hofheim am Taunus,Germany
+1996,5363998,Los Angeles,United States
+1996,5365495,San Mateo,United States
+1996,5365496,Ekurhuleni,South Africa
+1996,5370297,Hyderabad,India
+1996,5370299,Hyderabad,India
+1996,5370300,Hyderabad,India
+1996,5370301,Hyderabad,India
+1996,5379500,Yolo,United States
+1996,5390364,Middlesex,United States
+1996,5417107,New Haven,United States
+1996,5418725,Santa Clara,United States
+1996,5419393,Delhi,India
+1996,5419395,Bucks,United States
+1996,5419396,Monmouth,United States
+1996,5420307,Allegheny,United States
+1996,5427402,Trivandrum,India
+1996,5427403,Trivandrum,India
+1996,5427404,Trivandrum,India
+1996,5427405,Trivandrum,India
+1996,5427406,Trivandrum,India
+1996,5427407,Trivandrum,India
+1996,5427408,Trivandrum,India
+1996,5429786,Cambria,United States
+1996,5429788,Schenectady,United States
+1996,5429789,Schoharie,United States
+1996,5429790,Schenectady,United States
+1996,5469717,Delhi,India
+1996,5469718,Delhi,India
+1996,5478055,Mercer,United States
+1996,5478056,Somerset,United States
+1996,5485387,Alameda,United States
+1996,5487855,Mumbai,India
+1996,5499277,Bhopal,India
+1996,5502312,Ingham,United States
+1996,5517717,Dupage,United States
+1996,5551879,Los Angeles,United States
+1996,5567347,Pune,India
+1996,5567442,Vinukonda,India
+1996,5571578,Hyderabad,India
+1996,5619536,Bernalillo,United States
+1996,5621004,Madrid,Spain
+1996,5621014,Cook,United States
+1996,5624699,New Haven,United States
+1996,5626302,Cuernavaca,Mexico
+1996,5649350,Pinellas,United States
+1996,5649352,Montgomery,United States
+1996,5653870,Pune,India
+1996,5665440,Darmstadt,Germany
+1996,5671629,Contra Costa,United States
+1996,5680244,Beijing,China
+1996,5680245,Beijing,China
+1996,5683639,Harris,United States
+1996,5691030,Multnomah,United States
+1996,5704023,Contra Costa,United States
+1996,5704024,Santa Clara,United States
+1996,5709619,Santa Barbara,United States
+1996,5725896,Multnomah,United States
+1996,5749718,Heillecourt,France
+1996,5757307,Union,United States
+1996,5774441,Faridabad,India
+1996,5774443,Faridabad,India
+1996,5774445,Faridabad,India
+1996,5785001,Hennepin,United States
+1996,5799789,Lucknow,India
+1996,5814432,Centro,Brazil
+1996,5814433,Centro,Brazil
+1996,5814434,Centro,Brazil
+1996,5825975,Harris,United States
+1996,5847486,Faridabad,India
+1996,5847499,Faridabad,India
+1996,5849869,Hingoli,India
+1996,5853215,Beijing,China
+1996,5874127,Dachau,Germany
+1996,5874128,Passo do Sabao,Brazil
+1996,5878200,Ekurhuleni,South Africa
+1996,5917376,Monterrey,Mexico
+1996,5917378,Monterrey,Mexico
+1996,5924211,Fairfax,United States
+1996,5933397,Querétaro,Mexico
+1996,5933399,Querétaro,Mexico
+1996,5937410,Yolo,United States
+1996,5972078,Cook,United States
+1996,5992680,Beijing,China
+1996,5992681,Shuangbai,China
+1996,5992682,Honolulu,United States
+1996,5992683,Honolulu,United States
+1996,5998113,Lake,United States
+1996,6009276,Shanghai,China
+1996,6014119,Centro,Brazil
+1996,6057412,Prince William,United States
+1996,6078275,Fort Tondiarpet,India
+1996,6078276,Harris,United States
+1996,6096634,Vigo,United States
+1996,6112509,Fort Tondiarpet,India
+1996,6119931,Yokohama,Japan
+1996,6127017,Nkonkobe,South Africa
+1996,6173797,Hofheim am Taunus,Germany
+1996,6178077,Bergen,United States
+1996,6192311,Les Côtes-d'Arey,France
+1996,6202749,Delhi,India
+1996,6218741,Tokyo,Japan
+1996,6317510,Mumbai,India
+1996,6374625,Hyderabad,India
+1996,6378719,Querétaro,Mexico
+1996,6380500,Los Angeles,United States
+1996,6390431,Los Angeles,United States
+1996,6390686,Bernalillo,United States
+1996,6409949,Dallas,United States
+1996,6413198,Harris,United States
+1996,6426245,San Luis Potosí,Mexico
+1996,6426246,San Luis Potosí,Mexico
+1996,6434111,Shanghai,China
+1996,6508320,Kawasaki,Japan
+1996,6508321,Ankara,Turkey
+1996,6529959,Jinhua,China
+1996,6531711,Lake,United States
+1996,6556887,Wake,United States
+1996,6556889,Wake,United States
+1996,6578599,Ratingen,Germany
+1996,6585285,Franklin,United States
+1996,6585286,Washtenaw,United States
+1996,6598692,Pune,India
+1996,6602840,Santiago,Chile
+1996,6602841,Tompkins,United States
+1996,6602842,Tompkins,United States
+1996,6624020,Guadalajara,Mexico
+1996,6636863,Oakland,United States
+1996,6638675,Krefeld,Germany
+1996,6641464,Lucknow,India
+1996,6644698,Bangalore,India
+1996,6644702,Chiba,Japan
+1996,6651639,San Pedro Garza García,Mexico
+1996,6651640,Monterrey,Mexico
+1996,6651641,San Pedro Garza García,Mexico
+1996,6651642,San Pedro Garza García,Mexico
+1996,6661768,Se,Brazil
+1996,6671639,Faridabad,India
+1996,6672488,Collin,United States
+1996,6675518,Lucknow,India
+1996,6685939,Ankara,Turkey
+1996,6692610,City of Johannesburg,South Africa
+1996,6697053,Beijing,China
+1996,6714551,Hyderabad,India
+1996,6779897,New Haven,United States
+1996,6791913,Mumbai,India
+1996,6791914,Mumbai,India
+1996,6799042,Washtenaw,United States
+1996,6801697,Santa Clara,United States
+1996,6801702,Santa Clara,United States
+1996,6809383,Yolo,United States
+1996,6809384,Yolo,United States
+1996,6823505,Beijing,China
+1996,6829538,Krefeld,Germany
+1996,6836435,Fushun,China
+1996,6836436,Fushun,China
+1996,6836437,Fushun,China
+1996,6836438,Fushun,China
+1996,6836439,Fushun,China
+1996,6836440,Fushun,China
+1996,6836441,Fushun,China
+1996,6836442,Fushun,China
+1996,6837596,Delhi,India
+1996,6837597,Fairfield,United States
+1996,6837598,Oakland,United States
+1996,6837599,Santa Clara,United States
+1996,6837600,Fairfield,United States
+1996,6856142,Alipur,India
+1996,6861941,Mumbai,India
+1996,6891656,Orange,United States
+1996,6924075,Thane,India
+1996,6937608,Monterrey,Mexico
+1996,6955137,Matriz,Brazil
+1996,6955138,King,United States
+1996,6955139,King,United States
+1996,6975174,Bangalore,India
+1996,7044640,Ribeirao Preto,Brazil
+1996,7044641,Suffolk,United States
+1996,7064079,Los Angeles,United States
+1996,7069779,Fairfield,United States
+1996,7077830,Dupage,United States
+1996,7086115,Hangzhou,China
+1996,7086116,Hangzhou,China
+1996,7097504,Greene,United States
+1996,7097505,Greene,United States
+1996,7113269,Zapopan,Mexico
+1996,7113270,Montgomery,United States
+1996,7123045,Delhi,India
+1996,7127190,Middlesex,United States
+1996,7130969,Istanbul,Turkey
+1996,7130970,Istanbul,Turkey
+1996,7130971,Istanbul,Turkey
+1996,7130972,Palm Beach,United States
+1996,7155331,Los Angeles,United States
+1996,7155332,Los Angeles,United States
+1996,7155333,Kern,United States
+1996,7155334,Los Angeles,United States
+1996,7212996,Mumbai,India
+1996,7223343,Centro,Brazil
+1996,7224307,Lucknow,India
+1996,7227837,Delhi,India
+1996,7227838,Delhi,India
+1996,7229805,Delhi,India
+1996,7229815,Delhi,India
+1996,7234198,Serrana,Brazil
+1996,7243180,Warren,United States
+1996,7278064,Cuernavaca,Mexico
+1996,7296883,Los Angeles,United States
+1996,7305169,Monterrey,Mexico
+1996,7380012,Steinebach/Sieg,Germany
+1996,7415458,Se,Brazil
+1996,7415889,Montréal,Canada
+1996,7435995,Kingston,Canada
+1996,7450623,Berlin,Germany
+1996,7471399,Beijing,China
+1996,7517380,Shanghai,China
+1996,7517381,Los Angeles,United States
+1996,7538505,Montgomery,United States
+1996,7581178,Kingston,Canada
+1996,7593354,Se,Brazil
+1996,7612748,Frederick,United States
+1996,7612749,Frederick,United States
+1996,7653490,Delhi,India
+1996,7668149,Cook,United States
+1996,7701741,Santiago,Chile
+1996,7724935,Alameda,United States
+1996,7735656,City of Cape Town,South Africa
+1996,7757793,Piracicaba,Brazil
+1996,7771142,Baltimore,United States
+1996,7785422,Se,Brazil
+1996,7794112,Dallas,United States
+1996,7801149,Pune,India
+1996,7818961,Dupage,United States
+1996,7832460,City of Johannesburg,South Africa
+1996,7834776,Aguascalientes,Mexico
+1996,7834777,Miami-Dade,United States
+1996,7856973,Cook,United States
+1996,7859451,Oakland,United States
+1996,7901227,San Luis Potosí,Mexico
+1996,7918910,Guadalajara,Mexico
+1996,8017553,Pima,United States
+1996,8025465,Los Angeles,United States
+1996,8075522,Montgomery,United States
+1996,8150248,Bangalore,India
+1996,8175030,Hunterdon,United States
+1996,8175265,Mumbai,India
+1996,8175266,Niedernhausen,Germany
+1996,8209130,Dallas,United States
+1996,8244710,Cadereyta Jiménez,Mexico
+1996,8244712,Nadadores,Mexico
+1996,8256086,Izmir,Turkey
+1996,8265672,Crawford,United States
+1996,8265673,Crawford,United States
+1996,8265674,Sambalpur,India
+1996,8290377,Bela Vista,Brazil
+1996,8305019,Nkonkobe,South Africa
+1996,8311075,New Castle,United States
+1996,8331043,Mercer,United States
+1996,8331044,Fairfield,United States
+1996,8378331,Delhi,India
+1996,8392482,Beijing,China
+1996,8417177,Palm Beach,United States
+1996,8464608,Delhi,India
+1996,8464609,Allahabad,India
+1996,8464610,Delhi,India
+1996,8464611,Delhi,India
+1996,8464612,Delhi,India
+1996,8486570,Montgomery,United States
+1996,8506368,Beijing,China
+1996,8659812,Se,Brazil
+1996,8695553,Hyderabad,India
+1996,8733335,Se,Brazil
+1996,8739993,Shanghai,China
+1996,8804230,Se,Brazil
+1996,8804231,Ribeirao Preto,Brazil
+1996,8804232,Se,Brazil
+1996,8819907,Yokohama,Japan
+1996,8827376,Ninghe,China
+1996,8841882,Oktibbeha,United States
+1996,8843193,Benton,United States
+1996,8851694,Pennington,United States
+1996,8852387,Delhi,India
+1996,8856348,City of Johannesburg,South Africa
+1996,8878052,Changsha,China
+1996,8878745,Wayne,United States
+1996,8879574,City of Tshwane,South Africa
+1996,8888779,Delhi,India
+1996,8894399,Istanbul,Turkey
+1996,8907418,Centro,Brazil
+1996,8915310,Shanghai,China
+1996,8915311,Pima,United States
+1996,8922181,City of Johannesburg,South Africa
+1996,8934717,Orange,United States
+1996,8956759,Becker,United States
+1996,8973730,Tultitlán,Mexico
+1996,8973731,Tultitlán,Mexico
+1996,8980202,Nkonkobe,South Africa
+1996,8995126,Nkonkobe,South Africa
+1996,8995127,Leamington,Canada
+1996,8997300,Querétaro,Mexico
+1996,8997301,Querétaro,Mexico
+1996,9004230,Querétaro,Mexico
+1996,9004231,Querétaro,Mexico
+1996,9005707,Chihuahua,Mexico
+1996,9005708,Chihuahua,Mexico
+1996,9005709,Chihuahua,Mexico
+1996,9023899,Santiago,Chile
+1996,9023900,Santa Clara,United States
+1996,9024712,Se,Brazil
+1996,9024875,Travis,United States
+1996,9027257,Jorhat,India
+1996,9027258,Jorhat,India
+1996,9027259,Jorhat,India
+1996,9027260,Jorhat,India
+1996,9027261,Jorhat,India
+1996,9027262,Jorhat,India
+1996,9027263,Jorhat,India
+1996,9027264,Jorhat,India
+1996,9027265,Jorhat,India
+1996,9027887,Los Angeles,United States
+1996,9031020,Gaocheng,China
+1996,9032425,City of Johannesburg,South Africa
+1996,9033726,Shanghai,China
+1996,9035158,City of Tshwane,South Africa
+1996,9035159,City of Tshwane,South Africa
+1996,9039549,Centro,Brazil
+1996,9039572,Distrito Federal,Mexico
+1996,9039573,Tlaltizapán,Mexico
+1996,9039574,Tultitlán,Mexico
+1996,9039575,Tultitlán,Mexico
+1996,9048941,Cajeme,Mexico
+1996,9055422,Se,Brazil
+1996,9055423,Se,Brazil
+1996,9056714,São José dos Campos,Brazil
+1996,9056715,São José dos Campos,Brazil
+1996,9057601,Beijing,China
+1996,9057602,Beijing,China
+1996,9067687,Mazatlán,Mexico
+1996,9071059,Nkonkobe,South Africa
+1996,9071527,Santiago,Chile
+1996,9071615,Beijing,China
+1996,9071616,Beijing,China
+1996,9071617,Beijing,China
+1996,9071618,Beijing,China
+1996,9071619,Beijing,China
+1996,9071620,Beijing,China
+1996,9077879,Distrito Federal,Mexico
+1996,9086396,Ethekwini,South Africa
+1996,9098008,Pune,India
+1996,9100108,Macomb,United States
+1996,9100917,Pune,India
+1996,9100918,Pune,India
+1996,9100919,Pune,India
+1996,9100920,Fort Tondiarpet,India
+1996,9120240,Mylapore Tiruvallikk,India
+1996,9122284,Anyang Shì,China
+1996,9127273,Hudson,United States
+1996,9127777,Schenectady,United States
+1996,9134046,Gurgaon,India
+1996,9134172,Zapopan,Mexico
+1996,9134173,Cowley,United States
+1996,9134846,City of Cape Town,South Africa
+1996,9135308,Nadadores,Mexico
+1996,9146887,Mumbai,India
+1996,9155674,Nanning,China
+1996,9157637,Santiago,Chile
+1996,9158253,Hyderabad,India
+1996,9158254,Hyderabad,India
+1996,9158255,Hyderabad,India
+1996,9160065,Guadalajara,Mexico
+1996,9160066,Guadalajara,Mexico
+1996,9160067,Zapopan,Mexico
+1996,9161262,Monterrey,Mexico
+1996,9166937,Mexicali,Mexico
+1996,9167674,Hyderabad,India
+1996,9167675,Hyderabad,India
+1996,9167676,Hyderabad,India
+1996,9167677,Hyderabad,India
+1996,9167678,Hyderabad,India
+1996,9181311,Goharganj,India
+1996,9181312,Goharganj,India
+1996,9181313,Goharganj,India
+1996,9181314,Goharganj,India
+1996,9183483,Jinhua,China
+1996,9189468,Nkonkobe,South Africa
+1996,9189469,New Haven,United States
+1996,9189470,Wayne,United States
+1996,9189471,Broward,United States
+1996,9189472,Oakland,United States
+1996,9194740,Hyderabad,India
+1996,9194741,Hyderabad,India
+1996,9194742,Hyderabad,India
+1996,9194743,Hyderabad,India
+1996,9199392,Shanghai,China
+1996,9199393,Prince George's,United States
+1996,9199394,Montgomery,United States
+1996,9199395,Howard,United States
+1996,9199396,Prince George's,United States
+1996,9213101,Goharganj,India
+1996,9213102,Goharganj,India
+1996,9213103,Goharganj,India
+1996,9214311,Chandigarh,India
+1996,9214312,Chandigarh,India
+1996,9214313,Chandigarh,India
+1996,9214956,Se,Brazil
+1996,9219523,Hartford,United States
+1996,9219526,Sullivan,United States
+1996,9222940,San Pedro Garza García,Mexico
+1996,9222941,San Pedro Garza García,Mexico
+1996,9225404,Guadalajara,Mexico
+1996,9225607,Vishakhapatnam,India
+1996,9225608,Hyderabad,India
+1996,9225609,Hyderabad,India
+1996,9225610,Hyderabad,India
+1996,9225611,Sullivan,United States
+1996,9225612,Santa Clara,United States
+1996,9225613,Hartford,United States
+1996,9225614,Hartford,United States
+1996,9225615,Hartford,United States
+1996,9225616,Middlesex,United States
+1996,9226729,Ekurhuleni,South Africa
+1996,9226730,City of Johannesburg,South Africa
+1996,9230202,City of Tshwane,South Africa
+1996,9230350,Allegheny,United States
+1996,9230682,Jinan,China
+1996,9230921,Goharganj,India
+1996,9230922,Goharganj,India
+1996,9230923,Goharganj,India
+1996,9230924,Goharganj,India
+1996,9230925,Goharganj,India
+1996,9230926,Goharganj,India
+1996,9231594,Shanghai,China
+1996,9236584,Franklin,United States
+1996,9237437,Nkonkobe,South Africa
+1996,9237940,City of Cape Town,South Africa
+1996,9243146,Hangzhou,China
+1996,9252713,Anyang,China
+1996,9253730,Madrid,Spain
+1996,9253731,Distrito Federal,Mexico
+1996,9253732,Moscow City,Russia
+1996,9253734,Dolgoprudny,Russia
+1996,9253735,Moscow City,Russia
+1996,9253736,Moscow City,Russia
+1996,9253737,Podol'skiy rayon,Russia
+1996,9255493,Mumbai,India
+1996,9255494,Thane,India
+1996,9255495,Thane,India
+1996,9255496,Mumbai,India
+1996,9255497,Thane,India
+1996,9262039,Shanghai,China
+1996,9262040,Johnson,United States
+1996,9262041,Johnson,United States
+1996,9262042,Johnson,United States
+1996,9263234,Alipur,India
+1996,9263235,Pima,United States
+1996,9263236,Pima,United States
+1996,9263284,Jinan,South Korea
+1996,9263285,Anyang,China
+1996,9263286,Pohang,South Korea
+1996,9266535,Santiago,Chile
+1996,9266536,San Francisco,United States
+1996,9266537,Santa Clara,United States
+1996,9279107,Bangalore,India
+1996,9289650,Sapanca,Turkey
+1996,9289651,Dupage,United States
+1996,9297087,Nkonkobe,South Africa
+1996,9299336,Istanbul,Turkey
+1996,9299337,Schenectady,United States
+1996,9302597,Macomb,United States
+1996,9302598,Macomb,United States
+1996,9305304,Santiago,Chile
+1996,9305370,Campinas,Brazil
+1996,9305371,Rock,United States
+1996,9307061,Beijing,China
+1996,9307062,Dallas,United States
+1996,9307063,Wake,United States
+1996,9307064,Wake,United States
+1996,9307143,Fort Tondiarpet,India
+1996,9308184,Beijing,China
+1996,9308185,Montgomery,United States
+1996,9308796,San Pedro Garza García,Mexico
+1996,9308797,San Pedro Garza García,Mexico
+1996,9314722,Shanghai,China
+1996,9314723,Orange,United States
+1996,9320624,Beijing,China
+1996,9321140,Gurgaon,India
+1996,9322117,Araraquara,Brazil
+1996,9323376,Delhi,India
+1996,9323377,Delhi,India
+1996,9323378,Delhi,India
+1996,9323379,Delhi,India
+1996,9323380,Dadri,India
+1996,9323438,Nanjing,China
+1996,9323439,Hapcheon,South Korea
+1996,9323440,Hapcheon,South Korea
+1996,9323441,Hapcheon,South Korea
+1996,9328587,Se,Brazil
+1996,9328588,Guarujá,Brazil
+1996,9328873,Florianopolis,Brazil
+1996,9331650,Mangalore,India
+1996,9331651,Pune,India
+1996,9331652,Pune,India
+1996,9331977,Monmouth,United States
+1996,9334038,City of Johannesburg,South Africa
+1996,9336001,Monterrey,Mexico
+1996,9336694,San Pedro Garza García,Mexico
+1996,9336695,Monterrey,Mexico
+1996,9336696,Monterrey,Mexico
+1996,9336912,Shanghai,China
+1996,9336913,Cook,United States
+1996,9336914,Lake,United States
+1996,9337429,Tecumseh,Canada
+1996,9337430,Nkonkobe,South Africa
+1996,9337498,Distrito Federal,Mexico
+1996,9337499,Distrito Federal,Mexico
+1996,9341179,Talcher,India
+1996,9341180,Prince George's,United States
+1996,9348884,Hubli,India
+1996,9348885,Hubli,India
+1996,9348886,Collin,United States
+1996,9352499,Distrito Federal,Mexico
+1996,9352500,Pinellas,United States
+1996,9352501,Luzerne,United States
+1996,9357455,Alipur,India
+1996,9357737,Santiago,Chile
+1996,9357889,Monterrey,Mexico
+1996,9362506,City of Tshwane,South Africa
+1996,9362507,Ekurhuleni,South Africa
+1996,9363978,Faridabad,India
+1996,9363979,Delhi,India
+1996,9363980,Faridabad,India
+1996,9364394,Ribeirao Preto,Brazil
+1996,9364395,Mococa,Brazil
+1996,9364396,Sertaozinho,Brazil
+1996,9364397,Sertaozinho,Brazil
+1996,9364399,Ribeirao Preto,Brazil
+1996,9366778,Aguascalientes,Mexico
+1996,9366779,Aguascalientes,Mexico
+1996,9366780,Aguascalientes,Mexico
+1996,9366781,Aguascalientes,Mexico
+1996,9366782,Aguascalientes,Mexico
+1996,9369212,Bangalore,India
+1996,9369213,Bangalore,India
+1996,9369214,Bangalore,India
+1996,9371516,Bangalore,India
+1996,9371517,Bangalore,India
+1996,9373525,Beijing,China
+1996,9373530,Beijing,China
+1996,9376504,Hyderabad,India
+1996,9376505,Arlington,United States
+1996,9376506,Fayette,United States
+1996,9376507,Suffolk,United States
+1996,9377461,Calgary,Canada
+1996,9377462,Distrito Federal,Mexico
+1996,9377463,Distrito Federal,Mexico
+1996,9377464,Alameda,United States
+1996,9377465,Santa Clara,United States
+1996,9377466,San Mateo,United States
+1996,9377573,Atizapán de Zaragoza,Mexico
+1996,9383069,Bangalore,India
+1996,9384073,City of Johannesburg,South Africa
+1996,9393003,Xiushan,China
+1996,9393236,Landshut,Germany
+1996,9393237,München,Germany
+1996,9393238,San Andrés Cholula,Mexico
+1996,9393239,San Andrés Cholula,Mexico
+1996,9393240,San Andrés Cholula,Mexico
+1996,9405461,City of Johannesburg,South Africa
+1996,9405462,City of Tshwane,South Africa
+1996,9409589,Nkandla,South Africa
+1996,9409590,The Msunduzi,South Africa
+1996,9412400,Vinukonda,India
+1996,9412401,Vinukonda,India
+1996,9412402,Vinukonda,India
+1996,9412403,Vinukonda,India
+1996,9412404,Vinukonda,India
+1996,9412405,Vinukonda,India
+1996,9416120,Atizapán de Zaragoza,Mexico
+1996,9422527,Fort Tondiarpet,India
+1996,9422528,King,United States
+1996,9422529,King,United States
+1996,9422530,Story,United States
+1996,9423797,Campinas,Brazil
+1996,9423798,Somerset,United States
+1996,9423799,Queens,United States
+1996,9424141,Santiago,Chile
+1996,9427688,Ethekwini,South Africa
+1996,9428257,Butler,United States
+1996,9434204,Shenzhen,China
+1996,9435744,Hohhot,China
+1996,9437168,Ankara,Turkey
+1996,9441379,Kozhikode,India
+1996,9441380,Allegheny,United States
+1996,9442801,Santiago,Chile
+1996,9444623,Santiago,Chile
+1996,9444624,Santiago,Chile
+1996,9444625,Santiago,Chile
+1996,9444626,New York,United States
+1996,9451855,Hillsborough,United States
+1996,9455131,Pompéia,Brazil
+1996,9455261,Carver,United States
+1996,9455262,Ethekwini,South Africa
+1996,9457603,Bela Vista,Brazil
+1996,9462409,Alipur,India
+1996,9462410,Alipur,India
+1996,9462411,Alipur,India
+1996,9462412,Alipur,India
+1996,9464795,Alipur,India
+1996,9465967,Changsha,China
+1996,9469979,Beijing,China
+1996,9471602,Yokohama,Japan
+1996,9481741,City of Johannesburg,South Africa
+1996,9481742,City of Johannesburg,South Africa
+1996,9481743,City of Johannesburg,South Africa
+1996,9490619,Distrito Federal,Mexico
+1996,9502504,Fuzhou,China
+1996,9508767,Dorval,Canada
+1996,9508768,Boucherville,Canada
+1996,9508769,Dorval,Canada
+1996,9508770,Alipur,India
+1996,9513561,Mumbai,India
+1996,9513562,Huddinge,Sweden
+1996,9513563,Stockholm,Sweden
+1996,9513564,Stockholm,Sweden
+1996,9513565,Johnson,United States
+1996,9514912,City of Cape Town,South Africa
+1996,9523067,Se,Brazil
+1996,9525979,São Caetano do Sul,Brazil
+1996,9526195,Bangalore,India
+1996,9534188,Salamanca,Mexico
+1996,9536029,Santiago,Chile
+1996,9536030,Santiago,Chile
+1996,9539667,Mumbai,India
+1996,9539668,Mumbai,India
+1996,9539669,Mumbai,India
+1996,9539670,Thane,India
+1996,9541647,Mumbai,India
+1996,9547721,Fort Tondiarpet,India
+1996,9547989,Noisiel,France
+1996,9547990,Waukesha,United States
+1996,9547991,Ekurhuleni,South Africa
+1996,9551481,Atizapán de Zaragoza,Mexico
+1996,9558557,Wenzhou,China
+1996,9558646,Rpa 5,Brazil
+1996,9566144,Westchester,United States
+1996,9567450,Zibo,China
+1996,9567451,Zibo,China
+1996,9567452,Zibo,China
+1996,9567453,Zibo,China
+1996,9567454,Zibo,China
+1996,9567455,Zibo,China
+1996,9567456,Zibo,China
+1996,9567457,Zibo,China
+1996,9572903,Montgomery,United States
+1996,9575473,Cadereyta Jiménez,Mexico
+1996,9584786,Rosales,Mexico
+1996,9584787,Oakland,United States
+1996,9585646,Harbin,China
+1996,9596278,Nkonkobe,South Africa
+1996,9596279,Nkonkobe,South Africa
+1996,9605353,Beijing,China
+1996,9605354,Harris,United States
+1996,9609827,Monterrey,Mexico
+1996,9613889,Tlokwe City Council,South Africa
+1996,9613890,Tlokwe City Council,South Africa
+1996,9613891,Tlokwe City Council,South Africa
+1996,9615446,Monterrey,Mexico
+1996,9618004,Centro,Brazil
+1996,9623318,Broward,United States
+1996,9623530,City of Tshwane,South Africa
+1996,9634710,Delhi,India
+1996,9634728,Bangalore,India
+1996,9639987,Naucalpan de Juárez,Mexico
+1996,9639988,Naucalpan de Juárez,Mexico
+1996,9639989,Naucalpan de Juárez,Mexico
+1996,9639990,Naucalpan de Juárez,Mexico
+1996,9645108,City of Johannesburg,South Africa
+1996,9651067,Cuernavaca,Mexico
+1996,9651068,Ethekwini,South Africa
+1996,9652796,Ninghe,China
+1996,9654997,Nkonkobe,South Africa
+1996,9656706,Distrito Federal,Mexico
+1996,9657777,Ankang,China
+1996,9657778,Ankang,China
+1996,9657779,Ankang,China
+1996,9660553,Norwich,United Kingdom
+1996,9660554,City of Cape Town,South Africa
+1996,9667812,Araraquara,Brazil
+1996,9667813,Araraquara,Brazil
+1996,9668910,Istanbul,Turkey
+1996,9670893,Bangalore,India
+1996,9675314,Centro,Brazil
+1996,9675526,Santiago,Chile
+1996,9675527,Santiago,Chile
+1996,9675886,Porto Alegre,Brazil
+1996,9675887,Se,Brazil
+1996,9675888,Denver,United States
+1996,9676810,Ekurhuleni,South Africa
+1996,9676811,Ekurhuleni,South Africa
+1996,9676812,City of Johannesburg,South Africa
+1996,9676813,City of Johannesburg,South Africa
+1996,9678360,Berkshire,United States
+1996,9678361,Berkshire,United States
+1996,9678362,City of Johannesburg,South Africa
+1996,9685229,Changchun,China
+1996,9685230,Franklin,United States
+1996,9685231,Franklin,United States
+1996,9686449,Tramandaí,Brazil
+1996,9693213,Benton,United States
+1996,9693214,Stellenbosch,South Africa
+1996,9697187,Se,Brazil
+1996,9701616,Gurgaon,India
+1996,9701617,Los Angeles,United States
+1996,9704633,Delhi,India
+1996,9706367,Faridabad,India
+1996,9709679,Delhi,India
+1996,9709680,Delhi,India
+1996,9709681,Delhi,India
+1996,9709682,Delhi,India
+1996,9713421,Fremont,United States
+1996,9715859,Beijing,China
+1996,9715860,Beijing,China
+1996,9723137,Mexicali,Mexico
+1996,9724395,Pune,India
+1996,9731284,Centro,Brazil
+1996,9733610,São José dos Campos,Brazil
+1996,9733611,São José dos Campos,Brazil
+1996,9733612,São José dos Campos,Brazil
+1996,9734526,Alipur,India
+1996,9734527,Alipur,India
+1996,9734528,Stark,United States
+1996,9736899,Campo Grande,Brazil
+1996,9752216,Dublin,Ireland
+1996,9754884,Cadereyta Jiménez,Mexico
+1996,9756339,Jincheng,China
+1996,9758654,George,South Africa
+1996,9759960,Cadereyta Jiménez,Mexico
+1996,9763109,Nkonkobe,South Africa
+1996,9763183,Monterrey,Mexico
+1996,9763184,Monterrey,Mexico
+1996,9763185,Monterrey,Mexico
+1996,9763186,Guadalupe,Mexico
+1996,9763187,Monterrey,Mexico
+1996,9763188,Monterrey,Mexico
+1996,9765976,Hefei,China
+1996,9767115,City of Johannesburg,South Africa
+1996,9773497,Monterrey,Mexico
+1996,9774768,Ventimiglia,Italy
+1996,9774769,Northampton,United Kingdom
+1996,9774770,Izmir,Turkey
+1996,9774771,McHenry,United States
+1996,9777773,Chengdu,China
+1996,9780662,Talcher,India
+1996,9780663,Saint Lawrence,United States
+1996,9781435,Frederick,United States
+1996,9781436,Passaic,United States
+1996,9781437,Fayette,United States
+1996,9781960,Ekurhuleni,South Africa
+1996,9784047,Guadalajara,Mexico
+1996,9784048,Guadalajara,Mexico
+1996,9787967,Irapuato,Mexico
+1996,9794578,Guadalajara,Mexico
+1996,9794579,Guadalajara,Mexico
+1996,9794580,Zapopan,Mexico
+1996,9794581,Zapopan,Mexico
+1996,9797095,Zapopan,Mexico
+1996,9797437,Zhoukou,China
+1996,9799020,Shanghai,China
+1996,9799021,Shanghai,China
+1996,9808331,Monclova,Mexico
+1996,9808332,Saltillo,Mexico
+1996,9808333,Saltillo,Mexico
+1996,9808334,Saltillo,Mexico
+1996,9808335,Torreón,Mexico
+1996,9808336,Saltillo,Mexico
+1996,9811777,City of Cape Town,South Africa
+1996,9818853,Santiago,Chile
+1996,9835416,Saltillo,Mexico
+1996,9837132,Joinville,Brazil
+1996,9837133,Joinville,Brazil
+1996,9838298,Se,Brazil
+1996,9840385,Alginet,Spain
+1996,9841772,Beijing,China
+1996,9841773,New Haven,United States
+1996,9855457,Beijing,China
+1996,9855688,Juárez,Mexico
+1996,9855689,Richmond,United States
+1996,9855892,Alipur,India
+1996,9855893,Alipur,India
+1996,9855894,Alipur,India
+1996,9859010,Beijing,China
+1996,9859011,Dane,United States
+1996,9870458,Monterrey,Mexico
+1996,9870459,Monterrey,Mexico
+1996,9870460,Monterrey,Mexico
+1996,9874938,Schenectady,United States
+1996,9883410,Guadalupe,Mexico
+1996,9887634,Kullu,India
+1996,9889126,Huixquilucan,Mexico
+1996,9889677,Vinukonda,India
+1996,9889678,Vinukonda,India
+1996,9889679,Vinukonda,India
+1996,9889680,Vinukonda,India
+1996,9889682,Vinukonda,India
+1996,9889683,Vinukonda,India
+1996,9889684,Vinukonda,India
+1996,9892445,Vinukonda,India
+1996,9892446,Vinukonda,India
+1996,9893220,Se,Brazil
+1996,9896298,Naucalpan de Juárez,Mexico
+1996,9899054,Brazileia,Brazil
+1996,9899055,Frederick,United States
+1996,9900331,Vinukonda,India
+1996,9900332,Vinukonda,India
+1996,9900333,Vinukonda,India
+1996,9900334,Vinukonda,India
+1996,9900335,Vinukonda,India
+1996,9905172,Se,Brazil
+1996,9905173,Carroll,United States
+1996,9914589,Centro,Brazil
+1996,9914590,Centro,Brazil
+1996,9914591,Centro,Brazil
+1996,9916241,Bangalore,India
+1996,9916242,Chittoor,India
+1996,9916243,Hyderabad,India
+1996,9916244,Bangalore,India
+1996,9916245,Bangalore,India
+1996,9916246,Collin,United States
+1996,9916247,Dallas,United States
+1996,9916248,Morris,United States
+1996,9916249,Collin,United States
+1996,9916250,Collin,United States
+1996,9916251,Dallas,United States
+1996,9937803,Nanjing,China
+1996,9937804,Nanjing,China
+1996,9937805,Nanjing,China
+1996,9951471,Mumbai,India
+1996,9951472,Mumbai,India
+1996,9951473,Mumbai,India
+1996,9954578,Mooca,Brazil
+1996,9954579,Lyon,France
+1996,9954580,Jarville-la-Malgrange,France
+1996,9964168,Miranda,Brazil
+1996,9964421,Delhi,India
+1996,9964422,Delhi,India
+1996,9964423,Delhi,India
+1996,9970860,Joinville,Brazil
+1996,9970861,Joinville,Brazil
+1996,9972057,Querétaro,Mexico
+1996,9972100,Querétaro,Mexico
+1996,9972101,Querétaro,Mexico
+1996,9972102,Querétaro,Mexico
+1996,9979309,Neukirchen-Vluyn,Germany
+1996,9979310,City of Johannesburg,South Africa
+1996,9979311,City of Johannesburg,South Africa
+1996,10010383,Beijing,China
+1996,10010384,Beijing,China
+1996,10010385,Beijing,China
+1996,10010386,Beijing,China
+1996,10010387,Beijing,China
+1996,10010388,Beijing,China
+1996,10010389,Beijing,China
+1996,10015345,Agulhas Negras,Brazil
+1996,10031068,Chengdu,China
+1996,10031069,Chengdu,China
+1996,10031070,Chengdu,China
+1996,10031071,Chengdu,China
+1996,10040018,Se,Brazil
+1996,10081753,U.T.P. Oeste,Brazil
+1996,10093445,San Pedro Garza García,Mexico
+1996,10111439,Alipur,India
+1996,10111440,Alipur,India
+1996,10111441,Alipur,India
+1996,10112382,Chandigarh,India
+1996,10116034,Haldwani,India
+1996,10155353,Se,Brazil
+1996,10175980,Valinhos,Brazil
+1996,10194231,Querétaro,Mexico
+1996,10194232,Querétaro,Mexico
+1996,10194233,Querétaro,Mexico
+1996,10241730,Delhi,India
+1996,10291631,São Cristóvão,Brazil
+1996,10313523,Zhuhai,China
+1996,10327332,Se,Brazil
+1996,10344787,Guangzhou,China
+1996,10369112,Querétaro,Mexico
+1996,10369113,Querétaro,Mexico
+1996,10412788,Luoyang,China
+1996,10431848,Ekurhuleni,South Africa
+1996,10431849,City of Johannesburg,South Africa
+1996,10449553,Zhuhai,China
+1996,10449554,Zhuhai,China
+1996,10449555,Zhuhai,China
+1996,10449556,Zhuhai,China
+1996,10449557,Zhuhai,China
+1996,10449558,Zhuhai,China
+1996,10460204,Lucknow,India
+1996,10480886,Rio Bananal,Brazil
+1996,10480887,Rio Bananal,Brazil
+1996,10482442,Cook,United States
+1996,10482443,Cook,United States
+1996,10495118,Istanbul,Turkey
+1996,10551896,Beijing,China
+1996,10552314,Harbin,China
+1996,10605895,Beijing,China
+1996,10615543,Se,Brazil
+1996,10637498,Naucalpan de Juárez,Mexico
+1996,10679278,Araras,Brazil
+1996,10703329,Harbin,China
+1996,10736284,Chengdu,China
+1996,10736285,Chengdu,China
+1996,10736286,Chengdu,China
+1996,10741662,Kure,Japan
+1996,10741663,Toluca,Mexico
+1996,10747523,Se,Brazil
+1996,12469454,Beijing,China
+1996,12471101,Hirschberg an der Bergstraße,Germany
+1996,12471447,Berlin,Germany
+1996,12476710,Bergisch Gladbach,Germany
+1996,12477077,Dossenheim,Germany
+1996,12477580,Kleinmachnow,Germany
+1996,12495104,Mumbai,India
+1996,12506867,Joinville,Brazil
+1996,12518092,Vinhedo,Brazil
+1996,12518197,Bietigheim-Bissingen,Germany
+1996,12519004,Shelby,United States
+1996,12527103,Elaziğ,Turkey
+1996,12537050,Bragança Paulista,Brazil
+1996,12538273,Neuss,Germany
+1996,12541786,Böhl-Iggelheim,Germany
+1996,12543829,Shenzhen,China
+1996,12553316,Cook,United States
+1996,12570061,Hamburg,Germany
+1996,12570322,Shanghai,China
+1996,12571319,Guilin,China
+1996,12575299,Guilin,China
+1996,12582450,Guilin,China
+1996,12590691,Dadri,India
+1996,12593544,Kangal,Turkey
+1996,12596237,Beijing,China
+1996,12599093,Mumbai,India
+1996,12602426,Ghaziabad,India
+1996,12608804,Kirrweiler (Pfalz),Germany
+1996,12615710,Ludwigshafen am Rhein,Germany
+1996,12623483,Gebze,Turkey
+1996,12688285,Diadema,Brazil
+1996,12696451,Joinville,Brazil
+1996,12698503,São Paulo,Brazil
+1996,12705733,São Mateus do Sul,Brazil
+1996,12985792,Krefeld,Germany
+1996,12990017,City of Cape Town,South Africa
+1996,12997104,Selters (Westerwald),Germany
+1996,13000597,Saúde,Brazil
+1996,13001261,Beijing,China
+1996,13001379,Fußgönheim,Germany
+1996,13001384,Mutterstadt,Germany
+1996,13005374,Se,Brazil
+1996,13014361,Leverkusen,Germany
+1996,13048450,Joinville,Brazil
+1996,13061757,Dakota,United States
+1996,13102793,Joinville,Brazil
+1996,13103255,Radevormwald,Germany
+1996,13104222,Beijing,China
+1996,13137254,Pforzheim,Germany
+1996,13150728,City of Johannesburg,South Africa
+1996,13163698,Joinville,Brazil
+1996,13172247,Nanjing,China
+1996,13178246,Tamm,Germany
+1996,13263864,Broward,United States
+1996,13325837,Broward,United States
+1996,13373961,Yokkaichi,Japan
+1996,13392970,Jiangmen,China
+1996,13414748,Dakota,United States
+1996,13431558,Speyer,Germany
+1996,13454649,Böhl-Iggelheim,Germany
+1996,13457585,Hennepin,United States
+1996,13477611,Joinville,Brazil
+1996,13478491,Hillsborough,United States
+1996,13483402,Kürten,Germany
+1996,13485726,Hyderabad,India
+1996,13485728,Ahmadabad,India
+1996,13485729,Hyderabad,India
+1996,13490445,Delhi,India
+1996,13491925,Centro,Brazil
+1996,13494545,Alcobendas,Spain
+1996,13494547,Distrito Federal,Mexico
+1996,13499085,Shanghai,China
+1996,13499970,Miami-Dade,United States
+1996,13499971,Nelson Mandela Bay,South Africa
+1996,13500170,Hangzhou,China
+1996,13502852,Campinas,Brazil
+1996,13502853,Vermillion,United States
+1996,13504319,Greater Tzaneen,South Africa
+1996,13504328,Stellenbosch,South Africa
+1996,13510558,Guangzhou,China
+1996,13515191,Bad Dürkheim,Germany
+1996,13517025,City of Johannesburg,South Africa
+1996,13517181,Guarulhos,Brazil
+1996,13517245,Shanghai,China
+1996,13517246,Shanghai,China
+1996,13519191,Jingmen,China
+1996,13519333,Metsimaholo,South Africa
+1996,13519334,Emfuleni,South Africa
+1996,13519335,Metsimaholo,South Africa
+1996,13520301,Istanbul,Turkey
+1996,13520303,Istanbul,Turkey
+1996,13522471,Joinville,Brazil
+1996,13524782,Kocaeli Merkezi,Turkey
+1996,13525251,Kocaeli Merkezi,Turkey
+1996,13526465,Rio Comprido,Brazil
+1996,13526528,Mutterstadt,Germany
+1996,13526529,Oslo,Norway
+1996,13526530,Ahmadabad,India
+1996,13526576,Istanbul,Turkey
+1996,13526577,Istanbul,Turkey
+1996,13527219,Istanbul,Turkey
+1996,13532439,Jaipur,India
+1996,13539503,Lausanne,Switzerland
+1996,13543493,Porto Alegre,Brazil
+1996,13563156,Dakota,United States
+1996,13567363,Bangalore,India
+1996,13575260,Bangalore,India
+1996,14639864,Kolkata,India
+1996,15328968,Leverkusen,Germany
+1996,15389605,Vila Prudente,Brazil
+1996,15389825,Canoas,Brazil
+1996,15405386,Joinville,Brazil
+1996,15420062,Se,Brazil
+1996,15435934,Campina Grande,Brazil
+1996,15686502,Terra Rica,Brazil
+1996,15705916,Campinas,Brazil
+1996,15705917,Campinas,Brazil
+1996,15705939,Liberdade,Brazil
+1996,15705945,Morumbi,Brazil
+1996,15705958,Vila Dirce,Brazil
+1996,15705959,Freguesia do Ó,Brazil
+1996,15705962,Mühlhausen,Germany
+1996,15705996,Barra da Tijuca,Brazil
+1996,15706006,Porto Alegre,Brazil
+1996,15706025,Canoas,Brazil
+1996,15706027,São Leopoldo,Brazil
+1996,15706034,Barra Funda,Brazil
+1996,15706036,Petrópolis,Brazil
+1996,15706039,Matriz,Brazil
+1996,15716931,Leste,Brazil
+1996,15716932,Tres Aliancas,Brazil
+1996,15716948,Se,Brazil
+1996,15716957,Jabaquara,Brazil
+1996,15716960,Guarulhos,Brazil
+1996,15716971,Joinville,Brazil
+1996,15716972,Joinville,Brazil
+1996,15716979,Vila Mariana,Brazil
+1996,15716980,Vila Mariana,Brazil
+1996,15716983,Sorocaba,Brazil
+1996,15716984,Salto,Brazil
+1996,15716985,Se,Brazil
+1996,15716991,Vila Mariana,Brazil
+1996,15716993,Morumbi,Brazil
+1996,15716996,Santo Amaro,Brazil
+1996,15716999,Socorro,Brazil
+1996,15717000,Saúde,Brazil
+1996,15717003,Regiao Urbana do Centro,Brazil
+1996,15717004,Regiao Urbana do Centro,Brazil
+1996,15717009,Moema,Brazil
+1996,15717010,Se,Brazil
+1996,15717011,São Caetano do Sul,Brazil
+1996,15717012,Saúde,Brazil
+1996,15717013,Santana de Parnaíba,Brazil
+1996,15717096,Florianopolis,Brazil
+1996,15717097,Florianopolis,Brazil
+1996,15717105,Centro-Sul,Brazil
+1996,15717111,Nova Friburgo,Brazil
+1996,15717112,Nova Friburgo,Brazil
+1996,15717123,Osasco,Brazil
+1996,15717131,Guaratinguetá,Brazil
+1996,15717137,Perdizes,Brazil
+1996,15717142,Republica,Brazil
+1996,15717158,Pampulha,Brazil
+1996,15717160,Centro-Sul,Brazil
+1996,15717161,Pampulha,Brazil
+1996,15717162,Pampulha,Brazil
+1996,15717163,Centro-Sul,Brazil
+1996,15717165,Noroeste,Brazil
+1996,16142869,Pune,India
+1996,16228954,Metsimaholo,South Africa
+1996,16396529,Foshan,China
+1996,16423626,Centro,Brazil
+1996,16496185,Nuthetal,Germany
+1996,16507145,Haikou,China
+1996,16507146,Haikou,China
+1996,16512946,Shenzhen,China
+1996,16513339,Suzhou,China
+1996,16517859,Beijing,China
+1996,16517864,Beijing,China
+1996,16517865,Beijing,China
+1996,16521343,Wake,United States
+1996,16521344,Wake,United States
+1996,16549037,Changsha,China
+1996,16566332,Shenzhen,China
+1996,16569641,Shanghai,China
+1996,16569642,Shanghai,China
+1996,16573174,Beijing,China
+1996,16575743,Distrito Federal,Mexico
+1996,16575744,Distrito Federal,Mexico
+1996,16575745,Distrito Federal,Mexico
+1996,16575746,Žďár nad Sázavou,Czech Republic
+1996,16575747,Distrito Federal,Mexico
+1996,16575748,Žďár nad Sázavou,Czech Republic
+1996,16584392,Chengdu,China
+1996,16585295,Beijing,China
+1996,16587362,Río Blanco,Mexico
+1996,16587363,Río Blanco,Mexico
+1996,16587365,Río Blanco,Mexico
+1996,16587616,Río Blanco,Mexico
+1996,16596091,Distrito Federal,Mexico
+1996,16596092,Distrito Federal,Mexico
+1996,16596185,Santa Teresa,Brazil
+1996,16597404,Naucalpan de Juárez,Mexico
+1996,16630932,Beijing,China
+1996,16630933,Beijing,China
+1996,16654277,Chengdu,China
+1996,16676028,Gyōda,Japan
+1996,16836615,Jindo,South Korea
+1996,17357113,Toronto,Canada
+1996,17357114,Toronto,Canada
+1996,17939001,Cangzhou,China
+1996,17939003,Cangzhou,China
+1996,17939004,Cangzhou,China
+1996,17939456,Dalian,China
+1996,17939807,Beijing,China
+1996,17939808,Beijing,China
+1996,17942364,Lanzhou,China
+1996,17943707,Beijing,China
+1996,17943969,Ürümqi,China
+1996,17943970,Beijing,China
+1996,17943981,Shanghai,China
+1996,17943990,Nanjing,China
+1996,17944012,Fuzhou,China
+1996,17944023,Qingjiang,China
+1996,17944039,Tianjin,China
+1996,17944040,Tianjin,China
+1996,17944045,Handan,China
+1996,17944046,Handan,China
+1996,17944067,Beijing,China
+1996,17944069,Changsha,China
+1996,17944070,Changsha,China
+1996,17944079,Zhengzhou,China
+1996,17944096,Beijing,China
+1996,17944097,Beijing,China
+1996,17944098,Beijing,China
+1996,17944102,Zibo,China
+1996,17944104,Beijing,China
+1996,17944106,Beijing,China
+1996,17944107,Beijing,China
+1996,17944128,Ürümqi,China
+1996,17944147,Shenzhen,China
+1996,17944149,Beijing,China
+1996,17944150,Beijing,China
+1996,17944151,Beijing,China
+1996,17944152,Beijing,China
+1996,17944153,Beijing,China
+1996,17944154,Xi'an,China
+1996,17944155,Xi'an,China
+1996,17944157,Shenyang,China
+1996,17944158,Shenyang,China
+1996,17944159,Shenyang,China
+1996,17944163,Neijiang,China
+1996,17944164,Guilin,China
+1996,17944166,Weihai,China
+1996,17944167,Weihai,China
+1996,17944168,Weihai,China
+1996,17944169,Changzhou,China
+1996,17944172,Leshan,China
+1996,17944186,Beijing,China
+1996,17944187,Xiamen,China
+1996,17944194,Chongqing,China
+1996,17944195,Chongqing,China
+1996,17944198,Beijing,China
+1996,17944199,Beijing,China
+1996,17944200,Beijing,China
+1996,17944201,Hohhot,China
+1996,17944206,Suihua,China
+1996,17944207,Beijing,China
+1996,17944208,Beijing,China
+1996,17944209,Beijing,China
+1996,17944214,Beijing,China
+1996,17944216,Haikou,China
+1996,17944221,Nanning,China
+1996,17944223,Weifang,China
+1996,17944224,Weifang,China
+1996,17944225,Weifang,China
+1996,17944226,Weifang,China
+1996,17944231,Xingyi,China
+1996,17944232,Xi'an,China
+1996,17944233,Beijing,China
+1996,17944237,Fuzhou,China
+1996,17944239,Beijing,China
+1996,17944240,Beijing,China
+1996,17944241,Beijing,China
+1996,17944242,Beijing,China
+1996,17944243,Shanghai,China
+1996,17944244,Shanghai,China
+1996,17944252,Beijing,China
+1996,17944254,Beijing,China
+1996,17944255,Beijing,China
+1996,17944271,Shanghai,China
+1996,17944273,Nanjing,China
+1996,17944276,Wuhan,China
+1996,17944277,Haikou,China
+1996,17944306,Shanghai,China
+1996,17944307,Shanghai,China
+1996,17944308,Beijing,China
+1996,17944310,Beijing,China
+1996,17944311,Lanzhou,China
+1996,17944312,Lanzhou,China
+1996,17944313,Lanzhou,China
+1996,17944314,Lanzhou,China
+1996,17944321,Zhengzhou,China
+1996,17944323,Beijing,China
+1996,17944325,Beijing,China
+1996,17944331,Shanghai,China
+1996,17944332,Shanghai,China
+1996,17944333,Shanghai,China
+1996,17944338,Beijing,China
+1996,17944339,Beijing,China
+1996,17944340,Beijing,China
+1996,17944341,Beijing,China
+1996,17944342,Beijing,China
+1996,17944343,Beijing,China
+1996,17946690,Beijing,China
+1996,17951083,Beijing,China
+1996,17956501,Hefei,China
+1996,17992867,Yushu,China
+1996,18010008,Beijing,China
+1996,19230901,Gurgaon,India
+1996,19457506,Shenzhen,China
+1996,21050703,Ulm,Germany
+1996,21052477,Möglingen,Germany
+1996,23264428,Ulsan,China
+1996,23471705,Wuhan,China
+1996,23471706,Stuttgart,Germany
+1996,23472780,Stuttgart,Germany
+1996,23472781,Leonberg,Germany
+1996,23472854,San Andrés Cholula,Mexico
+1996,24042749,Hamburg,Germany
+1996,24118069,Tokyo,Japan
+1996,24241903,Istanbul,Turkey
+1996,24241904,Istanbul,Turkey
+1996,24333421,Glashütten,Germany
+1996,24535126,Wissen,Germany
+1996,25029762,Fort Bend,United States
+1996,25035382,Tokyo,Japan
+1996,25048925,Atizapán de Zaragoza,Mexico
+1996,25224605,Ulsan,South Korea
+1996,25550041,City of Tshwane,South Africa
+1996,25640267,Campinas,Brazil
+1996,25640268,Rpa 3,Brazil
+1996,25640302,Santiago,Chile
+1996,25640479,Ixhuatlancillo,Mexico
+1996,25640480,Nogales,Mexico
+1996,25783686,Moscow City,Russia
+1996,25783687,Moscow City,Russia
+1996,25783688,Moscow City,Russia
+1996,26054167,Longfang,China
+1996,26055106,Matjhabeng,South Africa
+1996,27634093,Moema,Brazil
+1996,28965570,City of Johannesburg,South Africa
+1996,29578385,Maule,Chile
+1996,31276518,Aurangabad,India
+1996,32596556,Yongin,South Korea
+1996,32604736,Beijing,China
+1996,32604737,Beijing,China
+1996,32844709,Ulsan,China
+1996,32950199,Gwangyang,South Korea
+1996,32958245,Lucknow,India
+1996,33483504,Cuernavaca,Mexico
+1996,33483566,Distrito Federal,Mexico
+1996,33503444,San Juan del Río,Mexico
+1996,33503449,Monclova,Mexico
+1996,33504654,Distrito Federal,Mexico
+1996,33507524,Acapulco de Juárez,Mexico
+1996,33507526,Monterrey,Mexico
+1996,33507535,Querétaro,Mexico
+1996,33507536,Saltillo,Mexico
+1996,33507538,Distrito Federal,Mexico
+1996,33507570,Distrito Federal,Mexico
+1996,33507576,Querétaro,Mexico
+1996,33569094,Mariquina,Chile
+1996,33821348,Mumbai,India
+1996,33822252,Modum,Norway
+1996,36671640,Istanbul,Turkey
+1996,36671682,Kocaeli Merkezi,Turkey
+1996,36703229,Changsha,China
+1996,36703230,Changsha,China
+1996,36704009,Qingdao,China
+1996,37740995,Pinheiros,Brazil
+1996,37742471,Mariquina,Chile
+1996,37747678,Campo Belo,Brazil
+1996,37753856,Xi'an,China
+1996,37756362,Beijing,China
+1996,37758030,Dakota,United States
+1996,37777598,Tlokwe City Council,South Africa
+1996,37777599,Tlokwe City Council,South Africa
+1996,37777600,Tlokwe City Council,South Africa
+1996,37777601,Tlokwe City Council,South Africa
+1996,37777602,Tlokwe City Council,South Africa
+1996,37782214,Se,Brazil
+1996,37789272,Distrito Federal,Mexico
+1996,37789273,Naucalpan de Juárez,Mexico
+1996,40712696,Joinville,Brazil
+1996,44751927,Mumbai,India
+1996,44751928,Thane,India
+1996,44755731,U.T.P. Pedro Ludovico/Bela Vista/Jardim das Esmeraldas,Brazil
+1996,44867677,Kullu,India
+1996,44867678,Mumbai,India
+1996,44867679,Mumbai,India
+1996,44867704,Puebla,Mexico
+1996,44867719,Mumbai,India
+1996,44867720,Mumbai,India
+1996,44867721,Mumbai,India
+1996,44867722,Thane,India
+1996,44867723,Kullu,India
+1996,44867724,Frankfurt am Main,Germany
+1996,44868748,Sundhoffen,France
+1996,44868749,Dharwad,India
+1996,44878246,Campo Grande,Brazil
+1996,44881723,Changsha,China
+1996,46966866,Neyyattinkara,India
+1996,46966868,Shrirampur,India
+1996,46988012,Neyyattinkara,India
+1996,46990036,Bombay,India
+1996,47001914,Neyyattinkara,India
+1996,47016688,Neyyattinkara,India
+1996,47019265,Tirthalli,India
+1996,47031707,Neyyattinkara,India
+1996,47031813,Neyyattinkara,India
+1996,47042048,Neyyattinkara,India
+1996,47042112,Pune,India
+1996,47122899,Bombay,India
+1996,49321688,Istanbul,Turkey
+1996,49422210,Istanbul,Turkey

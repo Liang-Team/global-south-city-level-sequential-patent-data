@@ -1,0 +1,25 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1990,Alameda,US,United States,Distrito Federal,MX,Mexico,2
+1990,Alameda,US,United States,Jalpan de Serra,MX,Mexico,2
+1990,Alameda,US,United States,Marin,US,United States,2
+1990,Alameda,US,United States,Santa Clara,US,United States,2
+1990,Alipur,IN,India,Bernalillo,US,United States,1
+1990,Alipur,IN,India,Middlesex,US,United States,2
+1990,Anyang,CN,China,Jinhae,KR,South Korea,3
+1990,Bangalore,IN,India,Dauphin,US,United States,3
+1990,Barra da Tijuca,BR,Brazil,Copacabana,BR,Brazil,2
+1990,Barra da Tijuca,BR,Brazil,Lagoa,BR,Brazil,2
+1990,Barra da Tijuca,BR,Brazil,Vila Isabel,BR,Brazil,1
+1990,Bernalillo,US,United States,Middlesex,US,United States,2
+1990,Copacabana,BR,Brazil,Lagoa,BR,Brazil,2
+1990,Copacabana,BR,Brazil,Vila Isabel,BR,Brazil,1
+1990,Distrito Federal,MX,Mexico,Jalpan de Serra,MX,Mexico,1
+1990,Distrito Federal,MX,Mexico,Marin,US,United States,1
+1990,Distrito Federal,MX,Mexico,Santa Clara,US,United States,1
+1990,Huai'an,CN,China,Jiangyin,CN,China,1
+1990,Jaipur,IN,India,Yokohama,JP,Japan,3
+1990,Jalpan de Serra,MX,Mexico,Marin,US,United States,1
+1990,Jalpan de Serra,MX,Mexico,Santa Clara,US,United States,1
+1990,Lagoa,BR,Brazil,Vila Isabel,BR,Brazil,1
+1990,Marin,US,United States,Santa Clara,US,United States,1
+1990,Puducherry,IN,India,Travis,US,United States,1

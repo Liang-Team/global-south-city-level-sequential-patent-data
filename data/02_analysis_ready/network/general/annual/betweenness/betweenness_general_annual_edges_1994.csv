@@ -1,0 +1,496 @@
+year,city_1,country_1,city_2,country_2,weight
+1994,Adams,United States,Matsudo,Japan,1
+1994,Adams,United States,Mumbai,India,1
+1994,Adams,United States,Payne,United States,1
+1994,Alachua,United States,Fairfield,United States,1
+1994,Alachua,United States,Los Angeles,United States,2
+1994,Alachua,United States,Middlesex,United States,1
+1994,Alachua,United States,Thane,India,1
+1994,Alameda,United States,Contra Costa,United States,5
+1994,Alameda,United States,Distrito Federal,Mexico,5
+1994,Alameda,United States,Guangzhou,China,4
+1994,Alameda,United States,Karnaprayag,India,1
+1994,Alameda,United States,Marin,United States,5
+1994,Alameda,United States,Middlesex,United States,1
+1994,Alameda,United States,Montgomery,United States,5
+1994,Alameda,United States,Ocean,United States,1
+1994,Alameda,United States,Santa Clara,United States,5
+1994,Allegheny,United States,Bangalore,India,1
+1994,Allegheny,United States,Emfuleni,South Africa,1
+1994,Allegheny,United States,Govan Mbeki,South Africa,1
+1994,Allegheny,United States,Masilonyana,South Africa,3
+1994,Almoloya de Juárez,Mexico,Atizapán de Zaragoza,Mexico,4
+1994,Almoloya de Juárez,Mexico,Distrito Federal,Mexico,6
+1994,Almoloya de Juárez,Mexico,Huixquilucan,Mexico,2
+1994,Almoloya de Juárez,Mexico,Naucalpan de Juárez,Mexico,2
+1994,Almoloya de Juárez,Mexico,Toluca,Mexico,2
+1994,Amherstburg,Canada,Fraser-Fort George F,Canada,1
+1994,Amherstburg,Canada,Nkonkobe,South Africa,2
+1994,Ami,Japan,Shanghai,China,7
+1994,Ami,Japan,Toyonaka,Japan,1
+1994,Antalya,Turkey,Weiler-Simmerberg,Germany,1
+1994,Antwerpen,Belgium,Bracknell Forest,United Kingdom,1
+1994,Antwerpen,Belgium,Ekurhuleni,South Africa,1
+1994,Antwerpen,Belgium,Frederick,United States,1
+1994,Antwerpen,Belgium,Oostende,Belgium,1
+1994,Antwerpen,Belgium,Würzburg,Germany,2
+1994,Arapahoe,United States,Istanbul,Turkey,2
+1994,Atizapán de Zaragoza,Mexico,Distrito Federal,Mexico,3
+1994,Atizapán de Zaragoza,Mexico,Huixquilucan,Mexico,1
+1994,Atizapán de Zaragoza,Mexico,Naucalpan de Juárez,Mexico,1
+1994,Atizapán de Zaragoza,Mexico,Toluca,Mexico,1
+1994,Atoyatempan,Mexico,Morelia,Mexico,2
+1994,Atoyatempan,Mexico,Río Blanco,Mexico,2
+1994,Atoyatempan,Mexico,San Andrés Cholula,Mexico,2
+1994,Atoyatempan,Mexico,Valle Hermoso,Mexico,2
+1994,Bangalore,India,Bhopal,India,3
+1994,Bangalore,India,Collin,United States,2
+1994,Bangalore,India,Dallas,United States,3
+1994,Bangalore,India,Fort Bend,United States,2
+1994,Bangalore,India,Harris,United States,1
+1994,Bangalore,India,Los Angeles,United States,2
+1994,Bangalore,India,Södertälje,Sweden,1
+1994,Barber,United States,Campinas,Brazil,4
+1994,Barber,United States,Lake,United States,3
+1994,Barber,United States,Mons,Belgium,4
+1994,Barber,United States,Orange,United States,1
+1994,Barber,United States,Zuienkerke,Belgium,4
+1994,Beaufort West,South Africa,City of Johannesburg,South Africa,1
+1994,Beijing,China,Boulder,United States,2
+1994,Beijing,China,Chengdu,China,3
+1994,Beijing,China,Chester,United States,1
+1994,Beijing,China,Delaware,United States,1
+1994,Beijing,China,Edmonton,Canada,4
+1994,Beijing,China,Fairfield,United States,5
+1994,Beijing,China,Fayette,United States,1
+1994,Beijing,China,Fort Tondiarpet,India,1
+1994,Beijing,China,Gao'an,China,2
+1994,Beijing,China,Hidaka,Japan,4
+1994,Beijing,China,Huzhou,China,2
+1994,Beijing,China,Ingham,United States,4
+1994,Beijing,China,Kobe,Japan,2
+1994,Beijing,China,Ku-ring-gai,Australia,1
+1994,Beijing,China,Lindlar,Germany,6
+1994,Beijing,China,Lohmar,Germany,6
+1994,Beijing,China,Mississauga,Canada,2
+1994,Beijing,China,Oakland,United States,2
+1994,Beijing,China,Overath,Germany,5
+1994,Beijing,China,Oyabe,Japan,4
+1994,Beijing,China,Ramsey,United States,1
+1994,Beijing,China,Rösrath,Germany,1
+1994,Beijing,China,Schenectady,United States,1
+1994,Beijing,China,Shanghai,China,2
+1994,Beijing,China,Tokushima,Japan,8
+1994,Beijing,China,Tolland,United States,2
+1994,Beijing,China,Toronto,Canada,2
+1994,Beijing,China,Westchester,United States,4
+1994,Beijing,China,Wuppertal,Germany,10
+1994,Beijing,China,Ya'an,China,1
+1994,Berlin,Germany,City of Cape Town,South Africa,4
+1994,Berrien,United States,Buttigliera Alta,Italy,1
+1994,Berrien,United States,Joinville,Brazil,3
+1994,Bhopal,India,Middlesex,United States,1
+1994,Bhopal,India,Nara,Japan,3
+1994,Bhopal,India,Norfolk,United States,1
+1994,Bhopal,India,Uji,Japan,2
+1994,Bombay,India,Dehra Dun,India,6
+1994,Botafogo,Brazil,Ipiiba,Brazil,1
+1994,Botafogo,Brazil,Jagarepagua,Brazil,1
+1994,Botafogo,Brazil,Meier,Brazil,1
+1994,Botafogo,Brazil,Porto Alegre,Brazil,1
+1994,Bracknell Forest,United Kingdom,Ekurhuleni,South Africa,1
+1994,Bracknell Forest,United Kingdom,Frederick,United States,1
+1994,Bracknell Forest,United Kingdom,Oostende,Belgium,1
+1994,Bracknell Forest,United Kingdom,Würzburg,Germany,2
+1994,Bragança Paulista,Brazil,Pedra Bela,Brazil,2
+1994,Bragança Paulista,Brazil,São José dos Campos,Brazil,1
+1994,Brazileia,Brazil,Brussel,Belgium,2
+1994,Brazileia,Brazil,Harelbeke,Belgium,2
+1994,Brazileia,Brazil,Los Angeles,United States,2
+1994,Brazileia,Brazil,Zedelgem,Belgium,2
+1994,Broward,United States,City of Tshwane,South Africa,1
+1994,Broward,United States,Palm Beach,United States,1
+1994,Brussel,Belgium,Centro,Brazil,1
+1994,Brussel,Belgium,Gent,Belgium,3
+1994,Brussel,Belgium,Harelbeke,Belgium,1
+1994,Brussel,Belgium,Los Angeles,United States,1
+1994,Brussel,Belgium,Zedelgem,Belgium,1
+1994,Buchholz in der Nordheide,Germany,Heidelberg,Germany,1
+1994,Buchholz in der Nordheide,Germany,Shanghai,China,1
+1994,Buchholz in der Nordheide,Germany,Stuttgart,Germany,2
+1994,Burlington,United States,Lake,United States,1
+1994,Burlington,United States,Middlesex,United States,4
+1994,Burlington,United States,Piracicaba,Brazil,1
+1994,Buttigliera Alta,Italy,Joinville,Brazil,3
+1994,Campinas,Brazil,Centro,Brazil,1
+1994,Campinas,Brazil,Dallas,United States,1
+1994,Campinas,Brazil,Elbert,United States,1
+1994,Campinas,Brazil,Indaiatuba,Brazil,5
+1994,Campinas,Brazil,Lake,United States,4
+1994,Campinas,Brazil,Mons,Belgium,5
+1994,Campinas,Brazil,Nice,France,3
+1994,Campinas,Brazil,Orange,United States,1
+1994,Campinas,Brazil,Saint-Jeannet,France,3
+1994,Campinas,Brazil,Salto,Brazil,4
+1994,Campinas,Brazil,São Caetano do Sul,Brazil,3
+1994,Campinas,Brazil,Wake,United States,8
+1994,Campinas,Brazil,Westchester,United States,3
+1994,Campinas,Brazil,Zuienkerke,Belgium,5
+1994,Centro,Brazil,Charlottesville,United States,4
+1994,Centro,Brazil,Gent,Belgium,3
+1994,Centro,Brazil,Neves,Brazil,3
+1994,Centro,Brazil,Niterói,Brazil,2
+1994,Centro,Brazil,Petrópolis,Brazil,1
+1994,Centro,Brazil,Santos,Brazil,2
+1994,Centro,Brazil,São Mateus do Sul,Brazil,1
+1994,Centro,Brazil,Wake,United States,4
+1994,Charlottesville,United States,Nezahualcóyotl,Mexico,2
+1994,Chengdu,China,Shanghai,China,1
+1994,Chengdu,China,Ya'an,China,2
+1994,Chester,United States,Delaware,United States,1
+1994,Chester,United States,Mumbai,India,1
+1994,Chester,United States,New Castle,United States,3
+1994,Chester,United States,New London,United States,1
+1994,Chorasi,India,Dehra Dun,India,6
+1994,City of Cape Town,South Africa,Ethekwini,South Africa,2
+1994,City of Cape Town,South Africa,Haninge,Sweden,1
+1994,City of Cape Town,South Africa,Nuthetal,Germany,2
+1994,City of Cape Town,South Africa,San Mateo,United States,3
+1994,City of Cape Town,South Africa,Sarstedt,Germany,1
+1994,City of Cape Town,South Africa,Stockholm,Sweden,2
+1994,City of Johannesburg,South Africa,City of Tshwane,South Africa,3
+1994,City of Johannesburg,South Africa,Knox,United States,1
+1994,City of Johannesburg,South Africa,Marin,United States,1
+1994,City of Johannesburg,South Africa,Sonoma,United States,1
+1994,City of Johannesburg,South Africa,South Lanarkshire,United Kingdom,10
+1994,City of Johannesburg,South Africa,Yokohama,Japan,1
+1994,City of Tshwane,South Africa,Feuerthalen,Switzerland,1
+1994,City of Tshwane,South Africa,Palm Beach,United States,1
+1994,"Cochrane, Unorganized, North Part",Canada,Nkonkobe,South Africa,1
+1994,Collin,United States,Dallas,United States,1
+1994,Contra Costa,United States,Cuernavaca,Mexico,9
+1994,Contra Costa,United States,Distrito Federal,Mexico,6
+1994,Contra Costa,United States,Marin,United States,1
+1994,Contra Costa,United States,Montgomery,United States,1
+1994,Contra Costa,United States,Reforma,Mexico,2
+1994,Contra Costa,United States,San Mateo,United States,20
+1994,Contra Costa,United States,Santa Clara,United States,22
+1994,Contra Costa,United States,Tlaltizapán,Mexico,1
+1994,Contra Costa,United States,Toluca,Mexico,4
+1994,Contra Costa,United States,Tultitlán,Mexico,3
+1994,Cuernavaca,Mexico,Distrito Federal,Mexico,12
+1994,Cuernavaca,Mexico,New York,United States,1
+1994,Cuernavaca,Mexico,Reforma,Mexico,4
+1994,Cuernavaca,Mexico,San Francisco,United States,1
+1994,Cuernavaca,Mexico,San Mateo,United States,47
+1994,Cuernavaca,Mexico,Santa Clara,United States,54
+1994,Cuernavaca,Mexico,Súchil,Mexico,12
+1994,Cuernavaca,Mexico,Tlaltizapán,Mexico,2
+1994,Cuernavaca,Mexico,Toluca,Mexico,9
+1994,Cuernavaca,Mexico,Tultitlán,Mexico,6
+1994,Dallas,United States,Istanbul,Turkey,1
+1994,Dallas,United States,Medinipur,India,1
+1994,Dallas,United States,Tsukuba,Japan,2
+1994,Dallas,United States,Wake,United States,4
+1994,Dane,United States,Viçosa,Brazil,1
+1994,Delhi,India,Fort Bend,United States,3
+1994,Delhi,India,Hägglingen,Switzerland,1
+1994,Delhi,India,Montgomery,United States,4
+1994,Delhi,India,Oktibbeha,United States,2
+1994,Delhi,India,Saint Louis,United States,2
+1994,Delhi,India,Zollikofen,Switzerland,1
+1994,Distrito Federal,Mexico,Huixquilucan,Mexico,1
+1994,Distrito Federal,Mexico,Marin,United States,1
+1994,Distrito Federal,Mexico,Montgomery,United States,1
+1994,Distrito Federal,Mexico,Morelia,Mexico,1
+1994,Distrito Federal,Mexico,Naucalpan de Juárez,Mexico,3
+1994,Distrito Federal,Mexico,Reforma,Mexico,2
+1994,Distrito Federal,Mexico,Río Blanco,Mexico,1
+1994,Distrito Federal,Mexico,San Andrés Cholula,Mexico,1
+1994,Distrito Federal,Mexico,San Carlos,Mexico,1
+1994,Distrito Federal,Mexico,San Mateo,United States,25
+1994,Distrito Federal,Mexico,Santa Clara,United States,28
+1994,Distrito Federal,Mexico,Tlaltizapán,Mexico,1
+1994,Distrito Federal,Mexico,Toluca,Mexico,6
+1994,Distrito Federal,Mexico,Tultitlán,Mexico,3
+1994,Donato,Italy,Novara,Italy,1
+1994,Donato,Italy,Tinsukia,India,1
+1994,Dutchess,United States,Pune,India,4
+1994,Dutchess,United States,Westchester,United States,8
+1994,Edmonton,Canada,Hidaka,Japan,1
+1994,Edmonton,Canada,Tokushima,Japan,2
+1994,Ekurhuleni,South Africa,Frederick,United States,1
+1994,Ekurhuleni,South Africa,Oostende,Belgium,1
+1994,Ekurhuleni,South Africa,Würzburg,Germany,2
+1994,Elbert,United States,Lake,United States,1
+1994,Elbert,United States,Mons,Belgium,1
+1994,Elbert,United States,Zuienkerke,Belgium,1
+1994,Emalahleni,South Africa,Madibeng,South Africa,1
+1994,Emfuleni,South Africa,Govan Mbeki,South Africa,1
+1994,Emfuleni,South Africa,Masilonyana,South Africa,3
+1994,Eppstein,Germany,Idstein,Germany,1
+1994,Eppstein,Germany,Königstein im Taunus,Germany,1
+1994,Eppstein,Germany,Mumbai,India,1
+1994,Fairfield,United States,Kobe,Japan,2
+1994,Fairfield,United States,Lindlar,Germany,5
+1994,Fairfield,United States,Lohmar,Germany,5
+1994,Fairfield,United States,Los Angeles,United States,2
+1994,Fairfield,United States,Middlesex,United States,1
+1994,Fairfield,United States,Overath,Germany,4
+1994,Fairfield,United States,Oyabe,Japan,3
+1994,Fairfield,United States,Rösrath,Germany,1
+1994,Fairfield,United States,Thane,India,1
+1994,Fairfield,United States,Wuppertal,Germany,10
+1994,Fort Bend,United States,Harris,United States,2
+1994,Fort Tondiarpet,India,Oakland,United States,2
+1994,Fort Tondiarpet,India,Schenectady,United States,1
+1994,Fraser-Fort George F,Canada,Nkonkobe,South Africa,1
+1994,Frederick,United States,Oostende,Belgium,1
+1994,Frederick,United States,Würzburg,Germany,2
+1994,Govan Mbeki,South Africa,Masilonyana,South Africa,3
+1994,Guadalajara,Mexico,Middlesex,United States,1
+1994,Guangzhou,China,Ocean,United States,4
+1994,Göteborg,Sweden,Hingoli,India,10
+1994,Hamburg,Germany,Perşembe,Turkey,1
+1994,Hamilton,United States,Kanpur,India,2
+1994,Hamilton,United States,Middlesex,United States,2
+1994,Hamilton,United States,Se,Brazil,6
+1994,Hamilton,United States,Suffolk,United States,2
+1994,Hangzhou,China,Hidaka,Japan,1
+1994,Hangzhou,China,Los Angeles,United States,2
+1994,Hangzhou,China,Santa Clara,United States,2
+1994,Hangzhou,China,Yokohama,Japan,1
+1994,Harelbeke,Belgium,Los Angeles,United States,1
+1994,Harelbeke,Belgium,Zedelgem,Belgium,1
+1994,Harris,United States,Mumbai,India,2
+1994,Harris,United States,Nye,United States,3
+1994,Harris,United States,San Andrés Cholula,Mexico,1
+1994,Hartford,United States,Pune,India,2
+1994,Heidelberg,Germany,Shanghai,China,1
+1994,Heidelberg,Germany,Stuttgart,Germany,2
+1994,Helong,China,Shenzhen,China,2
+1994,Hennepin,United States,Mumbai,India,2
+1994,Hennepin,United States,Whatcom,United States,2
+1994,Hidaka,Japan,Tokushima,Japan,2
+1994,Hidaka,Japan,Yokohama,Japan,1
+1994,Hidalgo,United States,Polk,United States,1
+1994,Hidalgo,United States,Rosales,Mexico,1
+1994,Hohentengen am Hochrhein,Germany,Hyderabad,India,1
+1994,Hohentengen am Hochrhein,Germany,Lake,United States,7
+1994,Hohentengen am Hochrhein,Germany,Milwaukee,United States,1
+1994,Hohentengen am Hochrhein,Germany,Oberentfelden,Switzerland,1
+1994,Hohentengen am Hochrhein,Germany,Waldshut-Tiengen,Germany,1
+1994,Hohentengen am Hochrhein,Germany,Zürich,Switzerland,1
+1994,Honjō,Japan,Itano,Japan,2
+1994,Honjō,Japan,Ninghe,China,4
+1994,Honjō,Japan,Tokushima,Japan,4
+1994,Huixquilucan,Mexico,Toluca,Mexico,1
+1994,Hyderabad,India,Lake,United States,7
+1994,Hyderabad,India,Milwaukee,United States,1
+1994,Hyderabad,India,Oberentfelden,Switzerland,1
+1994,Hyderabad,India,Waldshut-Tiengen,Germany,1
+1994,Hyderabad,India,Zürich,Switzerland,1
+1994,Hägglingen,Switzerland,Zollikofen,Switzerland,1
+1994,Idstein,Germany,Königstein im Taunus,Germany,1
+1994,Idstein,Germany,Mumbai,India,1
+1994,Idstein,Germany,Thane,India,1
+1994,Indaiatuba,Brazil,Salto,Brazil,1
+1994,Ipiiba,Brazil,Jagarepagua,Brazil,1
+1994,Itaim Bibi,Brazil,Se,Brazil,2
+1994,Itano,Japan,Ninghe,China,2
+1994,Itano,Japan,Tokushima,Japan,2
+1994,Jacareí,Brazil,Park,United States,1
+1994,Jacareí,Brazil,São José dos Campos,Brazil,1
+1994,Jaipur,India,Niigata,Japan,1
+1994,Jaipur,India,Saitama,Japan,3
+1994,Jardim Angela,Brazil,Vila Mariana,Brazil,1
+1994,Jilin,China,Seoul,South Korea,1
+1994,Jinan,China,Shanghai,China,2
+1994,Kanpur,India,Middlesex,United States,1
+1994,Kanpur,India,Suffolk,United States,1
+1994,Karnaprayag,India,Middlesex,United States,1
+1994,Kobe,Japan,Lindlar,Germany,2
+1994,Kobe,Japan,Lohmar,Germany,2
+1994,Kobe,Japan,Overath,Germany,2
+1994,Kobe,Japan,Wuppertal,Germany,4
+1994,Kullu,India,San Diego,United States,2
+1994,Königstein im Taunus,Germany,Mumbai,India,1
+1994,Lagoa,Brazil,Rio Comprido,Brazil,1
+1994,Lagoa,Brazil,Santo Amaro,Brazil,2
+1994,Lagoa,Brazil,Valencia,Spain,1
+1994,Lake,United States,Middlesex,United States,4
+1994,Lake,United States,Milwaukee,United States,7
+1994,Lake,United States,Mons,Belgium,4
+1994,Lake,United States,Oberentfelden,Switzerland,7
+1994,Lake,United States,Piracicaba,Brazil,1
+1994,Lake,United States,Waldshut-Tiengen,Germany,7
+1994,Lake,United States,Zuienkerke,Belgium,4
+1994,Lake,United States,Zürich,Switzerland,7
+1994,Le Pecq,France,Porto Alegre,Brazil,1
+1994,Le Pecq,France,Rueil-Malmaison,France,1
+1994,Lewes,United Kingdom,Shanghai,China,1
+1994,Lindlar,Germany,Lohmar,Germany,6
+1994,Lindlar,Germany,Overath,Germany,5
+1994,Lindlar,Germany,Oyabe,Japan,4
+1994,Lindlar,Germany,Rösrath,Germany,1
+1994,Lindlar,Germany,Wuppertal,Germany,10
+1994,Livingston,United States,Monmouth,United States,1
+1994,Livingston,United States,Philadelphia,United States,1
+1994,Livingston,United States,São Carlos,Brazil,1
+1994,Lohmar,Germany,Overath,Germany,5
+1994,Lohmar,Germany,Oyabe,Japan,4
+1994,Lohmar,Germany,Rösrath,Germany,1
+1994,Lohmar,Germany,Wuppertal,Germany,10
+1994,Los Angeles,United States,Middlesex,United States,2
+1994,Los Angeles,United States,Shanghai,China,1
+1994,Los Angeles,United States,Thane,India,2
+1994,Los Angeles,United States,Zedelgem,Belgium,1
+1994,Ludwigshafen am Rhein,Germany,Saúde,Brazil,1
+1994,Ludwigshafen am Rhein,Germany,Speyer,Germany,1
+1994,Lübeck,Germany,Puebla,Mexico,1
+1994,Maribyrnong,Australia,Nkonkobe,South Africa,1
+1994,Marin,United States,Montgomery,United States,1
+1994,Marin,United States,Santa Clara,United States,1
+1994,Marin,United States,Sonoma,United States,1
+1994,Matsudo,Japan,Mumbai,India,1
+1994,Matsudo,Japan,Payne,United States,1
+1994,Medinipur,India,Tsukuba,Japan,2
+1994,Mercer,United States,Middlesex,United States,1
+1994,Mercer,United States,São José dos Campos,Brazil,3
+1994,Mexicali,Mexico,Orange,United States,1
+1994,Middlesex,United States,Norfolk,United States,1
+1994,Middlesex,United States,Piracicaba,Brazil,4
+1994,Middlesex,United States,Suffolk,United States,1
+1994,Middlesex,United States,São José dos Campos,Brazil,3
+1994,Middlesex,United States,Thane,India,1
+1994,Milwaukee,United States,Oberentfelden,Switzerland,1
+1994,Milwaukee,United States,Waldshut-Tiengen,Germany,1
+1994,Milwaukee,United States,Zürich,Switzerland,1
+1994,Mississauga,Canada,Toronto,Canada,1
+1994,Mogi das Cruzes,Brazil,Steuben,United States,2
+1994,Monmouth,United States,Philadelphia,United States,1
+1994,Monmouth,United States,São Carlos,Brazil,1
+1994,Monongalia,United States,Porto Alegre,Brazil,1
+1994,Mons,Belgium,Orange,United States,1
+1994,Mons,Belgium,Zuienkerke,Belgium,5
+1994,Monterrey,Mexico,San Pedro Garza García,Mexico,1
+1994,Montgomery,United States,Saint Louis,United States,4
+1994,Montgomery,United States,Santa Clara,United States,1
+1994,Montgomery,United States,Shanghai,China,4
+1994,Montgomery,United States,Zapopan,Mexico,1
+1994,Morelia,Mexico,Naucalpan de Juárez,Mexico,1
+1994,Morelia,Mexico,Río Blanco,Mexico,3
+1994,Morelia,Mexico,San Andrés Cholula,Mexico,3
+1994,Morelia,Mexico,San Carlos,Mexico,1
+1994,Morelia,Mexico,Valle Hermoso,Mexico,2
+1994,Mumbai,India,New Castle,United States,3
+1994,Mumbai,India,New London,United States,1
+1994,Mumbai,India,Nye,United States,1
+1994,Mumbai,India,Payne,United States,1
+1994,Mumbai,India,Whatcom,United States,1
+1994,Mérida,Mexico,Tlalnepantla,Mexico,1
+1994,Nara,Japan,Uji,Japan,6
+1994,Naucalpan de Juárez,Mexico,Río Blanco,Mexico,1
+1994,Naucalpan de Juárez,Mexico,San Andrés Cholula,Mexico,1
+1994,Naucalpan de Juárez,Mexico,San Carlos,Mexico,1
+1994,New Castle,United States,New London,United States,3
+1994,Nice,France,Saint-Jeannet,France,1
+1994,Nice,France,São Caetano do Sul,Brazil,1
+1994,Nice,France,Westchester,United States,1
+1994,Niigata,Japan,Saitama,Japan,3
+1994,Ninghe,China,Tokushima,Japan,4
+1994,Niterói,Brazil,Petrópolis,Brazil,1
+1994,Niterói,Brazil,São Mateus do Sul,Brazil,1
+1994,Nkandla,South Africa,Rustenburg,South Africa,1
+1994,Nkonkobe,South Africa,Oakland,United States,3
+1994,Nkonkobe,South Africa,Plymouth,United States,1
+1994,Nkonkobe,South Africa,Washtenaw,United States,2
+1994,Nkonkobe,South Africa,Wayne,United States,1
+1994,Novara,Italy,Tinsukia,India,1
+1994,Nuthetal,Germany,Sarstedt,Germany,1
+1994,Nuthetal,Germany,Stockholm,Sweden,2
+1994,Nye,United States,San Andrés Cholula,Mexico,1
+1994,Oakland,United States,Plymouth,United States,1
+1994,Oakland,United States,Schenectady,United States,2
+1994,Oakland,United States,Washtenaw,United States,1
+1994,Oberentfelden,Switzerland,Waldshut-Tiengen,Germany,1
+1994,Oberentfelden,Switzerland,Zürich,Switzerland,1
+1994,Oostende,Belgium,Würzburg,Germany,2
+1994,Orange,United States,Zuienkerke,Belgium,1
+1994,Ouachita,United States,Putnam,United States,1
+1994,Ouachita,United States,Se,Brazil,1
+1994,Overath,Germany,Oyabe,Japan,3
+1994,Overath,Germany,Wuppertal,Germany,8
+1994,Oyabe,Japan,Rösrath,Germany,1
+1994,Oyabe,Japan,Wuppertal,Germany,6
+1994,Park,United States,São José dos Campos,Brazil,1
+1994,Patras,Greece,Xiamen,China,1
+1994,Petrópolis,Brazil,São Mateus do Sul,Brazil,1
+1994,Philadelphia,United States,São Carlos,Brazil,1
+1994,Polk,United States,Rosales,Mexico,1
+1994,Porto Alegre,Brazil,Rueil-Malmaison,France,5
+1994,Porto Alegre,Brazil,Tours,France,1
+1994,Porto Alegre,Brazil,Ubstadt-Weiher,Germany,1
+1994,Pune,India,Santa Clara,United States,4
+1994,Pune,India,Santa Cruz,United States,1
+1994,Pune,India,Solapur,India,1
+1994,Pune,India,Westchester,United States,2
+1994,Putnam,United States,Se,Brazil,1
+1994,Queluz,Brazil,Terra Rica,Brazil,1
+1994,Querétaro,Mexico,Regina,Canada,1
+1994,Querétaro,Mexico,Saltillo,Mexico,3
+1994,Rancho Alegre,Brazil,Tübingen,Germany,1
+1994,Reforma,Mexico,San Mateo,United States,10
+1994,Reforma,Mexico,Santa Clara,United States,10
+1994,Reforma,Mexico,Toluca,Mexico,2
+1994,Reforma,Mexico,Tultitlán,Mexico,2
+1994,Rio Comprido,Brazil,Valencia,Spain,1
+1994,Rongshui Miao,China,Wangen im Allgäu,Germany,1
+1994,Roßdorf,Germany,Rödermark,Germany,1
+1994,Roßdorf,Germany,Seeheim-Jugenheim,Germany,1
+1994,Roßdorf,Germany,São Leopoldo,Brazil,1
+1994,Río Blanco,Mexico,San Andrés Cholula,Mexico,3
+1994,Río Blanco,Mexico,San Carlos,Mexico,1
+1994,Río Blanco,Mexico,Valle Hermoso,Mexico,2
+1994,Rödermark,Germany,Seeheim-Jugenheim,Germany,1
+1994,Rödermark,Germany,São Leopoldo,Brazil,1
+1994,Rösrath,Germany,Wuppertal,Germany,2
+1994,Saint-Jeannet,France,São Caetano do Sul,Brazil,1
+1994,Saint-Jeannet,France,Westchester,United States,1
+1994,San Andrés Cholula,Mexico,San Carlos,Mexico,1
+1994,San Andrés Cholula,Mexico,Valle Hermoso,Mexico,2
+1994,San Diego,United States,Se,Brazil,1
+1994,San Diego,United States,Tijuana,Mexico,1
+1994,San Francisco,United States,San Mateo,United States,2
+1994,San Francisco,United States,Santa Clara,United States,6
+1994,San Mateo,United States,Santa Clara,United States,117
+1994,San Mateo,United States,Tlaltizapán,Mexico,5
+1994,San Mateo,United States,Toluca,Mexico,20
+1994,San Mateo,United States,Tultitlán,Mexico,15
+1994,Santa Clara,United States,Santa Cruz,United States,4
+1994,Santa Clara,United States,Tlaltizapán,Mexico,5
+1994,Santa Clara,United States,Toluca,Mexico,21
+1994,Santa Clara,United States,Tultitlán,Mexico,15
+1994,Santa Clara,United States,Xi'an,China,2
+1994,Santo André,Brazil,Se,Brazil,2
+1994,Sarstedt,Germany,Stockholm,Sweden,1
+1994,Saúde,Brazil,Speyer,Germany,1
+1994,Se,Brazil,Washtenaw,United States,2
+1994,Seeheim-Jugenheim,Germany,São Leopoldo,Brazil,1
+1994,Sevilla,Spain,Temuco,Chile,8
+1994,Shanghai,China,Stuttgart,Germany,2
+1994,Shanghai,China,Thurrock,United Kingdom,1
+1994,Shanghai,China,Toyonaka,Japan,7
+1994,Shenyang Shì,China,Täby,Sweden,1
+1994,Shenyang Shì,China,Värmdö,Sweden,1
+1994,Shenzhen,China,Wuxi,China,1
+1994,São Caetano do Sul,Brazil,Westchester,United States,1
+1994,São José,Brazil,São José dos Campos,Brazil,3
+1994,Tlaltizapán,Mexico,Toluca,Mexico,1
+1994,Tlaltizapán,Mexico,Tultitlán,Mexico,1
+1994,Toluca,Mexico,Tultitlán,Mexico,3
+1994,Toluca,Mexico,Wuppertal,Germany,1
+1994,Toluca,Mexico,Wülfrath,Germany,1
+1994,Täby,Sweden,Värmdö,Sweden,1
+1994,Waldshut-Tiengen,Germany,Zürich,Switzerland,1
+1994,Wuppertal,Germany,Wülfrath,Germany,1

@@ -1,0 +1,4 @@
+metric,numerator,denominator,coverage_pct
+any_cpc_annotation,393381,2125600,18.506821603312005
+three_domain_union_cpc_only,206677,2125600,9.723231087692886
+three_domain_union_cpc_plus_ipc,812643,2125600,38.23122882950696

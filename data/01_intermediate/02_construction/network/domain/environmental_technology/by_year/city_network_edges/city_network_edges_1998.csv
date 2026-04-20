@@ -1,0 +1,107 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1998,Alipur,IN,India,Cheshire East,GB,United Kingdom,1
+1998,Alipur,IN,India,Heiligenhaus,DE,Germany,1
+1998,Alipur,IN,India,Lehigh,US,United States,2
+1998,Alipur,IN,India,London,GB,United Kingdom,1
+1998,Alipur,IN,India,Norfolk,US,United States,1
+1998,Alipur,IN,India,Wycombe,GB,United Kingdom,1
+1998,Allegheny,US,United States,Bangalore,IN,India,3
+1998,Allegheny,US,United States,Orange,US,United States,3
+1998,Ankara,TR,Turkey,Istanbul,TR,Turkey,1
+1998,Ankara,TR,Turkey,Norfolk,US,United States,1
+1998,Ankara,TR,Turkey,San Mateo,US,United States,1
+1998,Aramberri,MX,Mexico,Winnipeg,CA,Canada,1
+1998,Bangalore,IN,India,Orange,US,United States,1
+1998,Beijing,CN,China,Changchun,CN,China,1
+1998,Beijing,CN,China,Changsha,CN,China,2
+1998,Beijing,CN,China,Contra Costa,US,United States,2
+1998,Beijing,CN,China,Daejeon,KR,South Korea,2
+1998,Beijing,CN,China,Goheung,KR,South Korea,2
+1998,Beijing,CN,China,Seoul,KR,South Korea,3
+1998,Beijing,CN,China,Shanghai,CN,China,4
+1998,Beijing,CN,China,Suwon,KR,South Korea,1
+1998,Beijing,CN,China,Wonju,KR,South Korea,1
+1998,Beijing,CN,China,Zhenjiang,CN,China,2
+1998,Bhopal,IN,India,Nara,JP,Japan,3
+1998,Centro,BR,Brazil,Geesthacht,DE,Germany,1
+1998,Centro,BR,Brazil,Hamburg,DE,Germany,1
+1998,Changchun,CN,China,Daejeon,KR,South Korea,2
+1998,Changchun,CN,China,Goheung,KR,South Korea,4
+1998,Changchun,CN,China,Seoul,KR,South Korea,1
+1998,Changsha,CN,China,Zhenjiang,CN,China,1
+1998,Cheshire East,GB,United Kingdom,Heiligenhaus,DE,Germany,1
+1998,Cheshire East,GB,United Kingdom,Lehigh,US,United States,1
+1998,Cheshire East,GB,United Kingdom,London,GB,United Kingdom,1
+1998,Cheshire East,GB,United Kingdom,Wycombe,GB,United Kingdom,1
+1998,City of Johannesburg,ZA,South Africa,Ekurhuleni,ZA,South Africa,3
+1998,City of Johannesburg,ZA,South Africa,Emfuleni,ZA,South Africa,1
+1998,City of Johannesburg,ZA,South Africa,Metsimaholo,ZA,South Africa,2
+1998,Cleveland,US,United States,Ninghe,CN,China,2
+1998,Cook,US,United States,Rosales,MX,Mexico,2
+1998,Daejeon,KR,South Korea,Goheung,KR,South Korea,5
+1998,Daejeon,KR,South Korea,Seoul,KR,South Korea,2
+1998,Dalian,CN,China,Tokyo,JP,Japan,3
+1998,Dalian,CN,China,Yokohama,JP,Japan,18
+1998,Delhi,IN,India,Faridabad,IN,India,3
+1998,Ekurhuleni,ZA,South Africa,Emfuleni,ZA,South Africa,1
+1998,Ekurhuleni,ZA,South Africa,Metsimaholo,ZA,South Africa,2
+1998,Ekurhuleni,ZA,South Africa,Mogale City,ZA,South Africa,1
+1998,Emfuleni,ZA,South Africa,Metsimaholo,ZA,South Africa,2
+1998,Erie,US,United States,Essex,US,United States,1
+1998,Erie,US,United States,Fairfield,US,United States,1
+1998,Erie,US,United States,Hall,US,United States,1
+1998,Erie,US,United States,Orange,US,United States,1
+1998,Erie,US,United States,Se,BR,Brazil,1
+1998,Erie,US,United States,Ward,US,United States,1
+1998,Erie,US,United States,Westchester,US,United States,1
+1998,Essex,US,United States,Fairfield,US,United States,1
+1998,Essex,US,United States,Hall,US,United States,1
+1998,Essex,US,United States,Orange,US,United States,1
+1998,Essex,US,United States,Se,BR,Brazil,1
+1998,Essex,US,United States,Ward,US,United States,1
+1998,Essex,US,United States,Westchester,US,United States,1
+1998,Fairfield,US,United States,Hall,US,United States,1
+1998,Fairfield,US,United States,Orange,US,United States,1
+1998,Fairfield,US,United States,Se,BR,Brazil,1
+1998,Fairfield,US,United States,Ward,US,United States,1
+1998,Fairfield,US,United States,Westchester,US,United States,1
+1998,Geesthacht,DE,Germany,Hamburg,DE,Germany,3
+1998,Geesthacht,DE,Germany,Lauenburg/Elbe,DE,Germany,2
+1998,Geesthacht,DE,Germany,Vila Isabel,BR,Brazil,2
+1998,Goheung,KR,South Korea,Seoul,KR,South Korea,2
+1998,Hall,US,United States,Orange,US,United States,1
+1998,Hall,US,United States,Se,BR,Brazil,1
+1998,Hall,US,United States,Ward,US,United States,1
+1998,Hall,US,United States,Westchester,US,United States,1
+1998,Hamburg,DE,Germany,Lauenburg/Elbe,DE,Germany,1
+1998,Hamburg,DE,Germany,Vila Isabel,BR,Brazil,1
+1998,Heiligenhaus,DE,Germany,Lehigh,US,United States,1
+1998,Heiligenhaus,DE,Germany,London,GB,United Kingdom,1
+1998,Heiligenhaus,DE,Germany,Wycombe,GB,United Kingdom,1
+1998,Istanbul,TR,Turkey,Norfolk,US,United States,1
+1998,Istanbul,TR,Turkey,San Mateo,US,United States,1
+1998,Lauenburg/Elbe,DE,Germany,Vila Isabel,BR,Brazil,1
+1998,Lehigh,US,United States,London,GB,United Kingdom,1
+1998,Lehigh,US,United States,Norfolk,US,United States,1
+1998,Lehigh,US,United States,Wycombe,GB,United Kingdom,1
+1998,London,GB,United Kingdom,Wycombe,GB,United Kingdom,1
+1998,Lucknow,IN,India,Mohanlalganj,IN,India,3
+1998,Monterrey,MX,Mexico,San Pedro Garza García,MX,Mexico,3
+1998,Norfolk,US,United States,San Mateo,US,United States,1
+1998,Orange,US,United States,Se,BR,Brazil,1
+1998,Orange,US,United States,Ward,US,United States,1
+1998,Orange,US,United States,Westchester,US,United States,1
+1998,Pohang,KR,South Korea,Seoul,KR,South Korea,1
+1998,Pohang,KR,South Korea,Ulsan,CN,China,1
+1998,Pune,IN,India,Sasvad,IN,India,2
+1998,Pune,IN,India,Schenectady,US,United States,2
+1998,Sasvad,IN,India,Schenectady,US,United States,4
+1998,Se,BR,Brazil,Ward,US,United States,1
+1998,Se,BR,Brazil,Westchester,US,United States,1
+1998,Seoul,KR,South Korea,Suwon,KR,South Korea,1
+1998,Seoul,KR,South Korea,Ulsan,CN,China,1
+1998,Seoul,KR,South Korea,Wonju,KR,South Korea,1
+1998,Suwon,KR,South Korea,Wonju,KR,South Korea,1
+1998,Tokyo,JP,Japan,Yokohama,JP,Japan,18
+1998,Ward,US,United States,Westchester,US,United States,1
+1998,Xinghua,CN,China,York,US,United States,1

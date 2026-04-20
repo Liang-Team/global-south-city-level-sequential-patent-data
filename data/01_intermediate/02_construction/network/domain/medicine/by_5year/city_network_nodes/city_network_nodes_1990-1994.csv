@@ -1,0 +1,319 @@
+city,country_code,country_name,period
+Adams,US,United States,1990-1994
+Ahmadabad,IN,India,1990-1994
+Alachua,US,United States,1990-1994
+Alameda,US,United States,1990-1994
+Ami,JP,Japan,1990-1994
+Antwerpen,BE,Belgium,1990-1994
+Bangalore,IN,India,1990-1994
+Beijing,CN,China,1990-1994
+Berlin,DE,Germany,1990-1994
+Oakland,US,United States,1990-1994
+Oostende,BE,Belgium,1990-1994
+Orange,US,United States,1990-1994
+Overath,DE,Germany,1990-1994
+Oyabe,JP,Japan,1990-1994
+Park,US,United States,1990-1994
+Payne,US,United States,1990-1994
+Piracicaba,BR,Brazil,1990-1994
+Porto Alegre,BR,Brazil,1990-1994
+Pune,IN,India,1990-1994
+Queluz,BR,Brazil,1990-1994
+Reforma,MX,Mexico,1990-1994
+Ribeirao Preto,BR,Brazil,1990-1994
+Saint Louis,US,United States,1990-1994
+Saltillo,MX,Mexico,1990-1994
+San Diego,US,United States,1990-1994
+Los Angeles,US,United States,1990-1994
+Matsudo,JP,Japan,1990-1994
+Mexicali,MX,Mexico,1990-1994
+Middlesex,US,United States,1990-1994
+Mile,CN,China,1990-1994
+Monongalia,US,United States,1990-1994
+Monterrey,MX,Mexico,1990-1994
+Montgomery,US,United States,1990-1994
+Mumbai,IN,India,1990-1994
+Nelson Mandela Bay,ZA,South Africa,1990-1994
+New Castle,US,United States,1990-1994
+New London,US,United States,1990-1994
+New York,US,United States,1990-1994
+Nezahualcóyotl,MX,Mexico,1990-1994
+Nkonkobe,ZA,South Africa,1990-1994
+Nuthetal,DE,Germany,1990-1994
+Helong,CN,China,1990-1994
+Hidaka,JP,Japan,1990-1994
+Hingoli,IN,India,1990-1994
+Huitzilac,MX,Mexico,1990-1994
+Idstein,DE,Germany,1990-1994
+Itaim Bibi,BR,Brazil,1990-1994
+Jacareí,BR,Brazil,1990-1994
+Jilin,CN,China,1990-1994
+Kanpur,IN,India,1990-1994
+Karnaprayag,IN,India,1990-1994
+Kobe,JP,Japan,1990-1994
+Kunming,CN,China,1990-1994
+Königstein im Taunus,DE,Germany,1990-1994
+Lake,US,United States,1990-1994
+Lindlar,DE,Germany,1990-1994
+Lohmar,DE,Germany,1990-1994
+Distrito Federal,MX,Mexico,1990-1994
+Edmonton,CA,Canada,1990-1994
+Ekurhuleni,ZA,South Africa,1990-1994
+Emfuleni,ZA,South Africa,1990-1994
+Eppstein,DE,Germany,1990-1994
+Fairfield,US,United States,1990-1994
+Fayette,US,United States,1990-1994
+Feuerthalen,CH,Switzerland,1990-1994
+Fort Tondiarpet,IN,India,1990-1994
+Frederick,US,United States,1990-1994
+Gent,BE,Belgium,1990-1994
+Göteborg,SE,Sweden,1990-1994
+Haikou,CN,China,1990-1994
+Hamilton,US,United States,1990-1994
+Haninge,SE,Sweden,1990-1994
+Harelbeke,BE,Belgium,1990-1994
+Bracknell Forest,GB,United Kingdom,1990-1994
+Brazileia,BR,Brazil,1990-1994
+Brazilia,BR,Brazil,1990-1994
+Brussel,BE,Belgium,1990-1994
+Burlington,US,United States,1990-1994
+Centro,BR,Brazil,1990-1994
+Charlottesville,US,United States,1990-1994
+Chengdu,CN,China,1990-1994
+Chester,US,United States,1990-1994
+City of Cape Town,ZA,South Africa,1990-1994
+City of Johannesburg,ZA,South Africa,1990-1994
+City of Tshwane,ZA,South Africa,1990-1994
+Contra Costa,US,United States,1990-1994
+Cuernavaca,MX,Mexico,1990-1994
+Delaware,US,United States,1990-1994
+Delhi,IN,India,1990-1994
+Suffolk,US,United States,1990-1994
+São José,BR,Brazil,1990-1994
+São José dos Campos,BR,Brazil,1990-1994
+São Pedro da Aldeia,BR,Brazil,1990-1994
+Södertälje,SE,Sweden,1990-1994
+Súchil,MX,Mexico,1990-1994
+Terra Rica,BR,Brazil,1990-1994
+Thane,IN,India,1990-1994
+Tlaltizapán,MX,Mexico,1990-1994
+Tokushima,JP,Japan,1990-1994
+Toluca,MX,Mexico,1990-1994
+Toyonaka,JP,Japan,1990-1994
+Tultitlán,MX,Mexico,1990-1994
+Ulsan,CN,China,1990-1994
+Wuppertal,DE,Germany,1990-1994
+Würzburg,DE,Germany,1990-1994
+San Francisco,US,United States,1990-1994
+San Mateo,US,United States,1990-1994
+Santa Clara,US,United States,1990-1994
+Sarstedt,DE,Germany,1990-1994
+Schenectady,US,United States,1990-1994
+Se,BR,Brazil,1990-1994
+Seoul,KR,South Korea,1990-1994
+Shanghai,CN,China,1990-1994
+Shenzhen,CN,China,1990-1994
+Shijiazhuang,CN,China,1990-1994
+Stockholm,SE,Sweden,1990-1994
+Xi'an,CN,China,1990-1994
+Ya'an,CN,China,1990-1994
+Yokohama,JP,Japan,1990-1994
+Zapopan,MX,Mexico,1990-1994
+Zedelgem,BE,Belgium,1990-1994
+Ürümqi,CN,China,1990-1994
+Águas de São Pedro,BR,Brazil,1990-1994
+Zemst,BE,Belgium,1990-1994
+Xingtai shì,CN,China,1990-1994
+Wuxi,CN,China,1990-1994
+Westchester,US,United States,1990-1994
+Wermelskirchen,DE,Germany,1990-1994
+Vila Mariana,BR,Brazil,1990-1994
+Van Buren,US,United States,1990-1994
+Trivandrum,IN,India,1990-1994
+Taubaté,BR,Brazil,1990-1994
+São João d'Aliança,BR,Brazil,1990-1994
+Suwon,KR,South Korea,1990-1994
+Shelby,US,United States,1990-1994
+Seevetal,DE,Germany,1990-1994
+Santiago,CL,Chile,1990-1994
+Rpa 3,BR,Brazil,1990-1994
+Ra 04,BR,Brazil,1990-1994
+Ra 01,BR,Brazil,1990-1994
+Queens,US,United States,1990-1994
+Puducherry,IN,India,1990-1994
+Prince George's,US,United States,1990-1994
+Plymouth,US,United States,1990-1994
+Partille,SE,Sweden,1990-1994
+Old Heritage City,IN,India,1990-1994
+Norfolk,US,United States,1990-1994
+Ningbo,CN,China,1990-1994
+Nice,FR,France,1990-1994
+Eumseong,KR,South Korea,1990-1994
+Essex,US,United States,1990-1994
+Eschborn,DE,Germany,1990-1994
+Destelbergen,BE,Belgium,1990-1994
+Davidson,US,United States,1990-1994
+La Trinité,FR,France,1990-1994
+Kullu,IN,India,1990-1994
+Itaúna,BR,Brazil,1990-1994
+Istanbul,TR,Turkey,1990-1994
+Huai'an,CN,China,1990-1994
+Houghton,US,United States,1990-1994
+Hohhot,CN,China,1990-1994
+Hofheim am Taunus,DE,Germany,1990-1994
+Hengshui,CN,China,1990-1994
+Hefei,CN,China,1990-1994
+Hangzhou,CN,China,1990-1994
+Mölndal,SE,Sweden,1990-1994
+Marquette,US,United States,1990-1994
+Maribyrnong,AU,Australia,1990-1994
+Lund,SE,Sweden,1990-1994
+Lorena,BR,Brazil,1990-1994
+Agulhas Negras,BR,Brazil,1990-1994
+Alexandria,US,United States,1990-1994
+Arapahoe,US,United States,1990-1994
+London,GB,United Kingdom,1990-1994
+Lomma,SE,Sweden,1990-1994
+Livorno,IT,Italy,1990-1994
+Lianyuan,CN,China,1990-1994
+Lanzhou,CN,China,1990-1994
+Lagoa,BR,Brazil,1990-1994
+Charenton-le-Pont,FR,France,1990-1994
+Chilpancingo de los Bravo,MX,Mexico,1990-1994
+Fuzhou,CN,China,1990-1994
+Guadalajara,MX,Mexico,1990-1994
+Guilford,US,United States,1990-1994
+Bombay,IN,India,1990-1994
+Bronx,US,United States,1990-1994
+Brotas,BR,Brazil,1990-1994
+Bulkley-Nechako G,CA,Canada,1990-1994
+Campinas,BR,Brazil,1990-1994
+Centro-Sul,BR,Brazil,1990-1994
+Cuttack,IN,India,1990-1994
+Hillsborough,US,United States,1990-1994
+Hilden,DE,Germany,1990-1994
+Ajmer,IN,India,1990-1994
+Allegheny,US,United States,1990-1994
+Aurangabad,IN,India,1990-1994
+Cambridge,IN,India,1990-1994
+Cataguases,BR,Brazil,1990-1994
+Irapuato,MX,Mexico,1990-1994
+Jinhua,CN,China,1990-1994
+Juvisy-sur-Orge,FR,France,1990-1994
+Champaign,US,United States,1990-1994
+Chizhou,CN,China,1990-1994
+Chongqing,CN,China,1990-1994
+Cook,US,United States,1990-1994
+Coronel Fabriciano,BR,Brazil,1990-1994
+Dalian,CN,China,1990-1994
+Dane,US,United States,1990-1994
+Erie,US,United States,1990-1994
+Eugenio de Melo,BR,Brazil,1990-1994
+Fulton,US,United States,1990-1994
+Gif-sur-Yvette,FR,France,1990-1994
+Gometz-la-Ville,FR,France,1990-1994
+Guangzhou,CN,China,1990-1994
+Tijuana,MX,Mexico,1990-1994
+Vinukonda,IN,India,1990-1994
+Viçosa,BR,Brazil,1990-1994
+Worcester,US,United States,1990-1994
+Wuhan,CN,China,1990-1994
+Scurry,US,United States,1990-1994
+Shenyang Shì,CN,China,1990-1994
+Somerset,US,United States,1990-1994
+Tepotzotlán,MX,Mexico,1990-1994
+Rajahmundry,IN,India,1990-1994
+Prince Albert,ZA,South Africa,1990-1994
+Pinellas,US,United States,1990-1994
+Pierce,US,United States,1990-1994
+Palaiseau,FR,France,1990-1994
+Kalyan,IN,India,1990-1994
+Kamen,DE,Germany,1990-1994
+Kelkheim (Taunus),DE,Germany,1990-1994
+King,US,United States,1990-1994
+La Salle,US,United States,1990-1994
+Larimer,US,United States,1990-1994
+Nicolás Romero,MX,Mexico,1990-1994
+Niedernhausen,DE,Germany,1990-1994
+Niterói,BR,Brazil,1990-1994
+Les Ulis,FR,France,1990-1994
+London,CA,Canada,1990-1994
+Lugano,CH,Switzerland,1990-1994
+Mainz,DE,Germany,1990-1994
+Mariquina,CL,Chile,1990-1994
+Morsang-sur-Orge,FR,France,1990-1994
+Miyazaki,JP,Japan,1990-1994
+Milano,IT,Italy,1990-1994
+Petrópolis,BR,Brazil,1990-1994
+Verviers,BE,Belgium,1990-1994
+Paris,FR,France,1990-1994
+Pen,IN,India,1990-1994
+Tlalnepantla,MX,Mexico,1990-1994
+Jiangmen,CN,China,1990-1994
+Greifswald,DE,Germany,1990-1994
+Galveston,US,United States,1990-1994
+Tianjin,CN,China,1990-1994
+Sydney,AU,Australia,1990-1994
+Rpa 5,BR,Brazil,1990-1994
+Quedlinburg,DE,Germany,1990-1994
+Puente Alto,CL,Chile,1990-1994
+Consolação,BR,Brazil,1990-1994
+Cruz Alta,BR,Brazil,1990-1994
+Douglas,US,United States,1990-1994
+Epalinges,CH,Switzerland,1990-1994
+Eschwege,DE,Germany,1990-1994
+Ethekwini,ZA,South Africa,1990-1994
+Bad Saarow,DE,Germany,1990-1994
+Bad Langensalza,DE,Germany,1990-1994
+Atizapán de Zaragoza,MX,Mexico,1990-1994
+Ankara,TR,Turkey,1990-1994
+Lucknow,IN,India,1990-1994
+Matriz,BR,Brazil,1990-1994
+Morumbi,BR,Brazil,1990-1994
+Nanjing,CN,China,1990-1994
+New Haven,US,United States,1990-1994
+Camden,US,United States,1990-1994
+Bergen,US,United States,1990-1994
+Botafogo,BR,Brazil,1990-1994
+Broward,US,United States,1990-1994
+Chatham-Kent,CA,Canada,1990-1994
+Cuauhtémoc,MX,Mexico,1990-1994
+Conecuh,US,United States,1990-1994
+Darmstadt,DE,Germany,1990-1994
+Tokyo,JP,Japan,1990-1994
+Zhuhai,CN,China,1990-1994
+Whatcom,US,United States,1990-1994
+Saint-Martin-d'Uriage,FR,France,1990-1994
+San Juan del Río,MX,Mexico,1990-1994
+San Pedro Garza García,MX,Mexico,1990-1994
+Santa Barbara,US,United States,1990-1994
+Santa Maria,BR,Brazil,1990-1994
+Sefton,GB,United Kingdom,1990-1994
+Shaoguan,CN,China,1990-1994
+São Carlos,BR,Brazil,1990-1994
+Tai'an,CN,China,1990-1994
+Tlokwe City Council,ZA,South Africa,1990-1994
+Magny-les-Hameaux,FR,France,1990-1994
+Mississauga,CA,Canada,1990-1994
+Moema,BR,Brazil,1990-1994
+München,DE,Germany,1990-1994
+Naucalpan de Juárez,MX,Mexico,1990-1994
+Holzappel,DE,Germany,1990-1994
+Honjō,JP,Japan,1990-1994
+Iguala de la Independencia,MX,Mexico,1990-1994
+Ilha do Governador,BR,Brazil,1990-1994
+Ingham,US,United States,1990-1994
+Iretama,BR,Brazil,1990-1994
+Jagarepagua,BR,Brazil,1990-1994
+Kings,US,United States,1990-1994
+Königstein,DE,Germany,1990-1994
+Dongying,CN,China,1990-1994
+Frankfurt am Main,DE,Germany,1990-1994
+Furesø,DK,Denmark,1990-1994
+Gentofte,DK,Denmark,1990-1994
+Gila,US,United States,1990-1994
+Guelph,CA,Canada,1990-1994
+Guilin,CN,China,1990-1994
+Hattersheim am Main,DE,Germany,1990-1994
+Hennepin,US,United States,1990-1994
+Ambad,IN,India,1990-1994

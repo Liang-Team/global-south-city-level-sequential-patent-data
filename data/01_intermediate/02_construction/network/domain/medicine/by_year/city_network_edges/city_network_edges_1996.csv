@@ -1,0 +1,160 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1996,Ahmadabad,IN,India,Hyderabad,IN,India,2
+1996,Alameda,US,United States,Cook,US,United States,1
+1996,Alameda,US,United States,Fort Tondiarpet,IN,India,1
+1996,Alginet,ES,Spain,Kingston,CA,Canada,2
+1996,Alginet,ES,Spain,Piracicaba,BR,Brazil,1
+1996,Alipur,IN,India,Boucherville,CA,Canada,1
+1996,Alipur,IN,India,Dorval,CA,Canada,2
+1996,Alipur,IN,India,Kolkata,IN,India,3
+1996,Alipur,IN,India,Montréal,CA,Canada,1
+1996,Alipur,IN,India,Stark,US,United States,3
+1996,Allahabad,IN,India,Delhi,IN,India,12
+1996,Ankara,TR,Turkey,Berlin,DE,Germany,4
+1996,Anyang,CN,China,Jinan,KR,South Korea,1
+1996,Anyang,CN,China,Pohang,KR,South Korea,1
+1996,Bad Vilbel,DE,Germany,Bischofsheim,DE,Germany,2
+1996,Bad Vilbel,DE,Germany,Egelsbach,DE,Germany,1
+1996,Bad Vilbel,DE,Germany,Florstadt,DE,Germany,1
+1996,Bad Vilbel,DE,Germany,Frankfurt am Main,DE,Germany,1
+1996,Bad Vilbel,DE,Germany,Hofheim am Taunus,DE,Germany,4
+1996,Bad Vilbel,DE,Germany,Mumbai,IN,India,3
+1996,Beijing,CN,China,Honolulu,US,United States,2
+1996,Beijing,CN,China,Jindo,KR,South Korea,1
+1996,Beijing,CN,China,New Haven,US,United States,1
+1996,Beijing,CN,China,Shuangbai,CN,China,1
+1996,Bergen,US,United States,City of Cape Town,ZA,South Africa,1
+1996,Berlin,DE,Germany,City of Cape Town,ZA,South Africa,1
+1996,Berlin,DE,Germany,Nuthetal,DE,Germany,1
+1996,Bernalillo,US,United States,Guadalajara,MX,Mexico,2
+1996,Bhiwandi,IN,India,Eschborn,DE,Germany,1
+1996,Bhiwandi,IN,India,Hofheim am Taunus,DE,Germany,1
+1996,Bhiwandi,IN,India,Mumbai,IN,India,4
+1996,Bhiwandi,IN,India,Thane,IN,India,2
+1996,Bischofsheim,DE,Germany,Egelsbach,DE,Germany,1
+1996,Bischofsheim,DE,Germany,Florstadt,DE,Germany,1
+1996,Bischofsheim,DE,Germany,Frankfurt am Main,DE,Germany,1
+1996,Bischofsheim,DE,Germany,Hofheim am Taunus,DE,Germany,4
+1996,Bischofsheim,DE,Germany,Mumbai,IN,India,3
+1996,Bombay,IN,India,Mumbai,IN,India,2
+1996,Bombay,IN,India,Thane,IN,India,2
+1996,Boucherville,CA,Canada,Dorval,CA,Canada,2
+1996,Boucherville,CA,Canada,Montréal,CA,Canada,1
+1996,Brazileia,BR,Brazil,Frederick,US,United States,3
+1996,Brazileia,BR,Brazil,New Castle,US,United States,1
+1996,Bronx,US,United States,Huitzilac,MX,Mexico,1
+1996,Bronx,US,United States,New York,US,United States,1
+1996,Bucks,US,United States,Delhi,IN,India,2
+1996,Bucks,US,United States,Fairfield,US,United States,1
+1996,Bucks,US,United States,Mercer,US,United States,1
+1996,Bucks,US,United States,Middlesex,US,United States,1
+1996,Bucks,US,United States,Monmouth,US,United States,2
+1996,Campina Grande,BR,Brazil,Se,BR,Brazil,1
+1996,Centro-Sul,BR,Brazil,Noroeste,BR,Brazil,1
+1996,Centro-Sul,BR,Brazil,Pampulha,BR,Brazil,1
+1996,Chandigarh,IN,India,Delhi,IN,India,1
+1996,Changsha,CN,China,Cook,US,United States,2
+1996,City of Cape Town,ZA,South Africa,Hennepin,US,United States,1
+1996,City of Cape Town,ZA,South Africa,Kleinmachnow,DE,Germany,1
+1996,City of Cape Town,ZA,South Africa,Nuthetal,DE,Germany,2
+1996,City of Johannesburg,ZA,South Africa,Pennington,US,United States,2
+1996,City of Tshwane,ZA,South Africa,Dublin,IE,Ireland,2
+1996,Collin,US,United States,Hubli,IN,India,2
+1996,Contra Costa,US,United States,Mumbai,IN,India,1
+1996,Cook,US,United States,Fort Tondiarpet,IN,India,1
+1996,Cuernavaca,MX,Mexico,Ethekwini,ZA,South Africa,1
+1996,Cuernavaca,MX,Mexico,New Haven,US,United States,1
+1996,Cuernavaca,MX,Mexico,Prince William,US,United States,1
+1996,Dadri,IN,India,Delhi,IN,India,4
+1996,Dadri,IN,India,Ghaziabad,IN,India,1
+1996,Darmstadt,DE,Germany,Hofheim am Taunus,DE,Germany,1
+1996,Darmstadt,DE,Germany,Mumbai,IN,India,5
+1996,Darmstadt,DE,Germany,Niedernhausen,DE,Germany,1
+1996,Darmstadt,DE,Germany,Thane,IN,India,1
+1996,Delhi,IN,India,Fairfield,US,United States,1
+1996,Delhi,IN,India,Mercer,US,United States,1
+1996,Delhi,IN,India,Middlesex,US,United States,1
+1996,Delhi,IN,India,Monmouth,US,United States,2
+1996,Denver,US,United States,Porto Alegre,BR,Brazil,1
+1996,Denver,US,United States,Se,BR,Brazil,1
+1996,Distrito Federal,MX,Mexico,Huitzilac,MX,Mexico,1
+1996,Distrito Federal,MX,Mexico,Žďár nad Sázavou,CZ,Czech Republic,8
+1996,Dorval,CA,Canada,Montréal,CA,Canada,2
+1996,Egelsbach,DE,Germany,Frankfurt am Main,DE,Germany,2
+1996,Egelsbach,DE,Germany,Hofheim am Taunus,DE,Germany,2
+1996,Egelsbach,DE,Germany,Kullu,IN,India,1
+1996,Egelsbach,DE,Germany,Mumbai,IN,India,5
+1996,Egelsbach,DE,Germany,Thane,IN,India,1
+1996,Ekurhuleni,ZA,South Africa,San Mateo,US,United States,1
+1996,Eschborn,DE,Germany,Hofheim am Taunus,DE,Germany,14
+1996,Eschborn,DE,Germany,Mumbai,IN,India,43
+1996,Eschborn,DE,Germany,Thane,IN,India,54
+1996,Ethekwini,ZA,South Africa,New Haven,US,United States,1
+1996,Fairfield,US,United States,Mercer,US,United States,1
+1996,Fairfield,US,United States,Monmouth,US,United States,1
+1996,Florstadt,DE,Germany,Hofheim am Taunus,DE,Germany,2
+1996,Florstadt,DE,Germany,Mumbai,IN,India,2
+1996,Frankfurt am Main,DE,Germany,Hofheim am Taunus,DE,Germany,2
+1996,Frankfurt am Main,DE,Germany,Kullu,IN,India,1
+1996,Frankfurt am Main,DE,Germany,Mumbai,IN,India,5
+1996,Frankfurt am Main,DE,Germany,Thane,IN,India,1
+1996,Frederick,US,United States,New Castle,US,United States,3
+1996,Guarujá,BR,Brazil,Se,BR,Brazil,1
+1996,Hamburg,DE,Germany,Santiago,CL,Chile,2
+1996,Hamburg,DE,Germany,Shelby,US,United States,2
+1996,Harris,US,United States,Monterrey,MX,Mexico,1
+1996,Heillecourt,FR,France,Jarville-la-Malgrange,FR,France,1
+1996,Heillecourt,FR,France,Les Côtes-d'Arey,FR,France,1
+1996,Heillecourt,FR,France,Lyon,FR,France,1
+1996,Heillecourt,FR,France,Mooca,BR,Brazil,1
+1996,Hofheim am Taunus,DE,Germany,Mumbai,IN,India,54
+1996,Hofheim am Taunus,DE,Germany,Niedernhausen,DE,Germany,1
+1996,Hofheim am Taunus,DE,Germany,Thane,IN,India,55
+1996,Honolulu,US,United States,Shuangbai,CN,China,2
+1996,Huddinge,SE,Sweden,Johnson,US,United States,1
+1996,Huddinge,SE,Sweden,Mumbai,IN,India,1
+1996,Huddinge,SE,Sweden,Stockholm,SE,Sweden,2
+1996,Huitzilac,MX,Mexico,New York,US,United States,1
+1996,Jarville-la-Malgrange,FR,France,Les Côtes-d'Arey,FR,France,1
+1996,Jarville-la-Malgrange,FR,France,Lyon,FR,France,1
+1996,Jarville-la-Malgrange,FR,France,Mooca,BR,Brazil,1
+1996,Jinan,KR,South Korea,Pohang,KR,South Korea,1
+1996,Jinhua,CN,China,Shanghai,CN,China,1
+1996,Johnson,US,United States,Mumbai,IN,India,1
+1996,Johnson,US,United States,Shanghai,CN,China,3
+1996,Johnson,US,United States,Stockholm,SE,Sweden,2
+1996,Kern,US,United States,Los Angeles,US,United States,3
+1996,Kern,US,United States,Santiago,CL,Chile,1
+1996,Kingston,CA,Canada,Piracicaba,BR,Brazil,2
+1996,Kullu,IN,India,Mumbai,IN,India,7
+1996,Kullu,IN,India,Thane,IN,India,1
+1996,Lausanne,CH,Switzerland,Santa Teresa,BR,Brazil,1
+1996,Les Côtes-d'Arey,FR,France,Lyon,FR,France,1
+1996,Les Côtes-d'Arey,FR,France,Mooca,BR,Brazil,1
+1996,Los Angeles,US,United States,Santiago,CL,Chile,3
+1996,Lyon,FR,France,Mooca,BR,Brazil,1
+1996,Mercer,US,United States,Monmouth,US,United States,1
+1996,Mexicali,MX,Mexico,Orange,US,United States,2
+1996,Middlesex,US,United States,Monmouth,US,United States,1
+1996,Monterrey,MX,Mexico,San Pedro Garza García,MX,Mexico,2
+1996,Montgomery,US,United States,Zapopan,MX,Mexico,1
+1996,Mumbai,IN,India,Niedernhausen,DE,Germany,5
+1996,Mumbai,IN,India,Stockholm,SE,Sweden,2
+1996,Mumbai,IN,India,Thane,IN,India,175
+1996,New York,US,United States,Santiago,CL,Chile,3
+1996,Niedernhausen,DE,Germany,Thane,IN,India,1
+1996,Noroeste,BR,Brazil,Pampulha,BR,Brazil,1
+1996,Porto Alegre,BR,Brazil,Se,BR,Brazil,1
+1996,Ribeirao Preto,BR,Brazil,Suffolk,US,United States,1
+1996,Ribeirao Preto,BR,Brazil,São José do Rio Preto,BR,Brazil,1
+1996,Santiago,CL,Chile,Shelby,US,United States,1
+1996,Santiago,CL,Chile,Tompkins,US,United States,2
+1996,Saúde,BR,Brazil,Takahagi,JP,Japan,1
+1996,Saúde,BR,Brazil,Toyota,JP,Japan,1
+1996,Se,BR,Brazil,Vila Prudente,BR,Brazil,4
+1996,Shanghai,CN,China,Walldorf,DE,Germany,1
+1996,Shanghai,CN,China,Westchester,US,United States,1
+1996,Shenzhen,CN,China,Toronto,CA,Canada,2
+1996,São José dos Campos,BR,Brazil,Taubaté,BR,Brazil,1
+1996,Takahagi,JP,Japan,Toyota,JP,Japan,1
+1996,Vila Mariana,BR,Brazil,Vila Prudente,BR,Brazil,1

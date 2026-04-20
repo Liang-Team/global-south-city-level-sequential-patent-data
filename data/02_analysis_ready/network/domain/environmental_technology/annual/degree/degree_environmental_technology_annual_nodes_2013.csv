@@ -1,0 +1,757 @@
+year,city,country
+2013,Achalpur,India
+2013,Achern,Germany
+2013,Ahmadabad,India
+2013,Alameda,United States
+2013,Albany,United States
+2013,Alipur,India
+2013,Allegheny,United States
+2013,Almoloya de Juárez,Mexico
+2013,Alto de Pinheiros,Brazil
+2013,Ambajogai,India
+2013,Ambasamudram,India
+2013,Amherstburg,Canada
+2013,Amparo,Brazil
+2013,Amsterdam,Netherlands
+2013,Anand,India
+2013,Anekal,India
+2013,Ankara,Turkey
+2013,Anne Arundel,United States
+2013,Anshan,China
+2013,Anshun,China
+2013,Antalya,Turkey
+2013,Antibes,France
+2013,Anyang,China
+2013,Anyang,South Korea
+2013,Apucarana,Brazil
+2013,Aracaju,Brazil
+2013,Arapongas,Brazil
+2013,Araraquara,Brazil
+2013,Arlington,United States
+2013,Arteaga,Mexico
+2013,Asifabad,India
+2013,Atlantic,United States
+2013,Auckland,New Zealand
+2013,Aurangabad,India
+2013,Ba,China
+2013,Baba Bakala,India
+2013,Baden,Switzerland
+2013,Baheri,India
+2013,Bahraich,India
+2013,Bala,Turkey
+2013,Balneário Camboriú,Brazil
+2013,Baltimore,United States
+2013,Bangalore,India
+2013,Bangu,Brazil
+2013,Baoding,China
+2013,Barakpur,India
+2013,Barao de Geraldo,Brazil
+2013,Barreiro,Brazil
+2013,Barsi,India
+2013,Bastrop,United States
+2013,Bauru,Brazil
+2013,Beijing,China
+2013,Belonia,India
+2013,Belém,Brazil
+2013,Benito Juárez,Mexico
+2013,Benton,United States
+2013,Bergamo,Italy
+2013,Bergen,United States
+2013,Berkeley,United States
+2013,Berks,United States
+2013,Bexar,United States
+2013,Bhadrak,India
+2013,Bhiwandi,India
+2013,Bhopal,India
+2013,Bhubaneshwar,India
+2013,Bilaspur,India
+2013,Bombay,India
+2013,Boqueirão,Brazil
+2013,Botafogo,Brazil
+2013,Boulder,United States
+2013,Bragança Paulista,Brazil
+2013,Brazilia,Brazil
+2013,Bremen,Germany
+2013,Bremer,United States
+2013,Brevard,United States
+2013,Brisbane,Australia
+2013,Bristol,United States
+2013,Brno,Czech Republic
+2013,Brotas,Brazil
+2013,Brussel,Belgium
+2013,Bucks,United States
+2013,Buin,Chile
+2013,Burnet,United States
+2013,Burnie,Australia
+2013,Bursa,Turkey
+2013,Butanta,Brazil
+2013,Butler,United States
+2013,Büren,Germany
+2013,Calumet,United States
+2013,Camargo,Brazil
+2013,Cameron,United States
+2013,Campinas,Brazil
+2013,Campo Limpo Paulista,Brazil
+2013,Cape May,United States
+2013,Carpineto Romano,Italy
+2013,Cassinetta Di Lugagnano,Italy
+2013,Cayuga,United States
+2013,Centre,United States
+2013,Centro,Brazil
+2013,Centro-Sul,Brazil
+2013,Champaign,United States
+2013,Chandigarh,India
+2013,Changchun,China
+2013,Changde,China
+2013,Changle,China
+2013,Changsha,China
+2013,Changshu,China
+2013,Changzhou,China
+2013,Chaohu,China
+2013,Chaozhou,China
+2013,Charleston,United States
+2013,Charlottesville,United States
+2013,Chelmsford,United Kingdom
+2013,Chengalpattu,India
+2013,Chengdu,China
+2013,Chester,United States
+2013,Chesterfield,United States
+2013,Chihuahua,Mexico
+2013,Chongming,China
+2013,Chongqing,China
+2013,Chongzuo,China
+2013,Chorasi,India
+2013,Chuncheon,South Korea
+2013,City of Cape Town,South Africa
+2013,City of Johannesburg,South Africa
+2013,Cixi,China
+2013,Clackamas,United States
+2013,Clark,United States
+2013,Clarke,United States
+2013,Clatsop,United States
+2013,Cleveland,United States
+2013,Coatepec,Mexico
+2013,Cobb,United States
+2013,Cochin,India
+2013,Coimbatore,India
+2013,Collin,United States
+2013,Como,Italy
+2013,Contra Costa,United States
+2013,Cook,United States
+2013,Copacabana,Brazil
+2013,Copiapo,Chile
+2013,Corinto,Brazil
+2013,Cornélio Procópio,Brazil
+2013,Cortland,United States
+2013,Criciúma,Brazil
+2013,Cuyahoga,United States
+2013,Dadri,India
+2013,Daejeon,South Korea
+2013,Dali,China
+2013,Dalian,China
+2013,Dallas,United States
+2013,Dane,United States
+2013,Daund,India
+2013,Dehra Dun,India
+2013,Del Centro,Mexico
+2013,Delaware,United States
+2013,Delhi,India
+2013,Denver,United States
+2013,Devanhalli,India
+2013,Dezhou,China
+2013,Dharmapuri,India
+2013,Dholka,India
+2013,District of Columbia,United States
+2013,Distrito Federal,Mexico
+2013,Dois Vizinhos,Brazil
+2013,Dongguan,China
+2013,Douglas,United States
+2013,Dupage,United States
+2013,Durg,India
+2013,Durham,United States
+2013,Düsseldorf,Germany
+2013,Düzce,Turkey
+2013,East Baton Rouge,United States
+2013,Edemissen,Germany
+2013,Egmore Nungabakkam,India
+2013,El Dorado,United States
+2013,Enschede,Netherlands
+2013,Erandol,India
+2013,Erie,United States
+2013,Erlenmoos,Germany
+2013,Ernakulam,India
+2013,Eschborn,Germany
+2013,Espoo,Finland
+2013,Essex,United States
+2013,Esslingen am Neckar,Germany
+2013,Eura,Finland
+2013,Fairfax,United States
+2013,Fairfax City,United States
+2013,Fairfield,United States
+2013,Fangchenggang,China
+2013,Faridabad,India
+2013,Farroupilha,Brazil
+2013,Fauquier,United States
+2013,Fayette,United States
+2013,Fislisbach,Switzerland
+2013,Floriano,Brazil
+2013,Forsyth,United States
+2013,Fort Bend,United States
+2013,Fort Tondiarpet,India
+2013,Foshan,China
+2013,Foz do Jordão,Brazil
+2013,Franklin,United States
+2013,Fregona,Italy
+2013,Fresno,United States
+2013,Fulton,United States
+2013,Fuyang,China
+2013,Fuzhou,China
+2013,Gadag,India
+2013,Gadhinglaj,India
+2013,Gaocheng,China
+2013,Garching a.d. Alz,Germany
+2013,Gdańsk,Poland
+2013,Gdynia,Poland
+2013,Geauga,United States
+2013,Gebze,Turkey
+2013,Genova,Italy
+2013,Genève,Switzerland
+2013,Ghaziabad,India
+2013,Ghazipur,India
+2013,Girmont,France
+2013,Gloucester,United States
+2013,Goheung,South Korea
+2013,Gondia,India
+2013,Govan Mbeki,South Africa
+2013,Greenville,United States
+2013,Großmehring,Germany
+2013,Guadalajara,Mexico
+2013,Guangzhou,China
+2013,Guarapuava,Brazil
+2013,Guarulhos,Brazil
+2013,Guelph,Canada
+2013,Guiyang,China
+2013,Gurgaon,India
+2013,Guruzala,India
+2013,Guwahati,India
+2013,Gwinnett,United States
+2013,Haikou,China
+2013,Hall,United States
+2013,Hamburg,Germany
+2013,Hamilton,United States
+2013,Hampden,United States
+2013,Hampshire,United States
+2013,Handan,China
+2013,Hangzhou,China
+2013,Hanover,United States
+2013,Haora,India
+2013,Harbin,China
+2013,Harris,United States
+2013,Hartford,United States
+2013,Harur,India
+2013,Hatoyama,Japan
+2013,Hebi,China
+2013,Hefei,China
+2013,Helong,China
+2013,Helsinki,Finland
+2013,Hemau,Germany
+2013,Hendricks,United States
+2013,Hengyang,China
+2013,Hennepin,United States
+2013,Henry,United States
+2013,Hidalgo,United States
+2013,Hillsborough,United States
+2013,Hinds,United States
+2013,Hiratsuka,Japan
+2013,Hirschberg an der Bergstraße,Germany
+2013,Hitachi,Japan
+2013,Hobsons Bay,Australia
+2013,Honolulu,United States
+2013,Hospet,India
+2013,Hosur,India
+2013,Huai'an,China
+2013,Huainan,China
+2013,Hubli,India
+2013,Huixquilucan,Mexico
+2013,Huizhou,China
+2013,Hunterdon,United States
+2013,Huntingdonshire,United Kingdom
+2013,Huzhou,China
+2013,Hwaseong,South Korea
+2013,Hyderabad,India
+2013,Ibirité,Brazil
+2013,Iijima,Japan
+2013,Incheon,South Korea
+2013,Indore,India
+2013,Ipatinga,Brazil
+2013,Iraja,Brazil
+2013,Iredell,United States
+2013,Istanbul,Turkey
+2013,Itabirito,Brazil
+2013,Izmir,Turkey
+2013,Jacareí,Brazil
+2013,Jackson,United States
+2013,Jagdalpur,India
+2013,Jalna,India
+2013,Jangipur,India
+2013,Jardim Paulista,Brazil
+2013,Jefferson,United States
+2013,Jiangmen,China
+2013,Jiangyan,China
+2013,Jiaxing,China
+2013,Jinan,China
+2013,Jingmen,China
+2013,Jingzhou,China
+2013,Jinhua,China
+2013,Jintur,India
+2013,Jiujiang,China
+2013,Jixi,China
+2013,Johnson,United States
+2013,Jorhat,India
+2013,Jundiaí,Brazil
+2013,Kaij,India
+2013,Kalamazoo,United States
+2013,Kalavad,India
+2013,Kalyan,India
+2013,Kane,United States
+2013,Kannad,India
+2013,Kanpur,India
+2013,Kanthi,India
+2013,Karlsruhe,Germany
+2013,Karur,India
+2013,Kasumigaura,Japan
+2013,Katihar,India
+2013,Kharar,India
+2013,King,United States
+2013,Kirşehir,Turkey
+2013,Kobe,Japan
+2013,Kodungallur,India
+2013,Kolhapur,India
+2013,Kolkata,India
+2013,Konstanz,Germany
+2013,Korntal-Münchingen,Germany
+2013,Kota,India
+2013,Kullu,India
+2013,Kunming,China
+2013,København,Denmark
+2013,La Chaux-de-Fonds,Switzerland
+2013,Lafayette,United States
+2013,Lago Norte,Brazil
+2013,Lagoa da Conceiço,Brazil
+2013,Laguna,Brazil
+2013,Laibin,China
+2013,Lanzhou,China
+2013,Larimer,United States
+2013,Leavenworth,United States
+2013,Lee,United States
+2013,Lehigh,United States
+2013,Leiden,Netherlands
+2013,Lemförde,Germany
+2013,Leste,Brazil
+2013,León,Mexico
+2013,Lhasa,China
+2013,Liaocheng,China
+2013,Linfen,China
+2013,Lins,Brazil
+2013,Linyi,China
+2013,Linz,Austria
+2013,Loanda,Brazil
+2013,London,United Kingdom
+2013,Lons,France
+2013,Los Angeles,United States
+2013,Losheim am See,Germany
+2013,Losone,Switzerland
+2013,Loudi,China
+2013,Loudoun,United States
+2013,Lucknow,India
+2013,Ludhiana,India
+2013,Lée,France
+2013,Löffingen,Germany
+2013,Machali,Chile
+2013,Macomb,United States
+2013,Madanapalle,India
+2013,Madison,United States
+2013,Madurai,India
+2013,Maharashtra,India
+2013,Malegaon,India
+2013,Mambalam Gundy,India
+2013,Mangrol,India
+2013,Mangrul Pir,India
+2013,Manisa Merkezi Merkezi,Turkey
+2013,Mannheim,Germany
+2013,Manningham,Australia
+2013,Marechal deodoro,Brazil
+2013,Maricopa,United States
+2013,Marion,United States
+2013,Markham,Canada
+2013,Matriz,Brazil
+2013,Meckenheim,Germany
+2013,Mecklenburg,United States
+2013,Medak,India
+2013,Medchal,India
+2013,Medellín,Mexico
+2013,Meier,Brazil
+2013,Meishan,China
+2013,Melbourne,Australia
+2013,Mercer,United States
+2013,Middlesex,United States
+2013,Midland,United States
+2013,Milwaukee,United States
+2013,Molare,Italy
+2013,Monmouth,United States
+2013,Monroe,United States
+2013,Monterrey,Mexico
+2013,Montgomery,United States
+2013,Moradabad,India
+2013,Morbi,India
+2013,Moriya,Japan
+2013,Morris,United States
+2013,Mossel Bay,South Africa
+2013,Multnomah,United States
+2013,Mumbai,India
+2013,Mundargi,India
+2013,Murtajapur,India
+2013,Mylapore Tiruvallikk,India
+2013,Mysore,India
+2013,Mérida,Mexico
+2013,München,Germany
+2013,N. 11,Brazil
+2013,N. 12,Brazil
+2013,N. 6,Brazil
+2013,N. 8,Brazil
+2013,Nagod,India
+2013,Nagpur,India
+2013,Nanchang,China
+2013,Nanjing,China
+2013,Nanning,China
+2013,Nantong,China
+2013,Narsapur,India
+2013,Natrona,United States
+2013,Naucalpan de Juárez,Mexico
+2013,Nelamangala,India
+2013,Nellore,India
+2013,Neulußheim,Germany
+2013,Nevada,United States
+2013,New Castle,United States
+2013,New Haven,United States
+2013,New York,United States
+2013,Nice,France
+2013,Niddatal,Germany
+2013,Ningbo,China
+2013,Ningde,China
+2013,Ninghe,China
+2013,Nizhniy Novgorod gorsovet,Russia
+2013,Nkonkobe,South Africa
+2013,Nordeste,Brazil
+2013,Norfolk,United States
+2013,Noroeste,Brazil
+2013,Nova Almeida,Brazil
+2013,Nova Esperança,Brazil
+2013,Nova Ipixuna,Brazil
+2013,Nova Lima,Brazil
+2013,Novo Hamburgo,Brazil
+2013,Oakland,United States
+2013,Oconee,United States
+2013,Oegstgeest,Netherlands
+2013,Oeste,Brazil
+2013,Okazaki,Japan
+2013,Oktibbeha,United States
+2013,Oliveira,Brazil
+2013,Onondaga,United States
+2013,Orange,United States
+2013,Osage,United States
+2013,Oslo,Norway
+2013,Osnabrück,Germany
+2013,Ottappalam,India
+2013,Ottawa,Canada
+2013,Ouachita,United States
+2013,Oulu,Finland
+2013,Ozaukee,United States
+2013,Palampur,India
+2013,Pampulha,Brazil
+2013,Panzhihua,China
+2013,Parbhani,India
+2013,Parnaíba,Brazil
+2013,Parque Durval de Barros,Brazil
+2013,Passaic,United States
+2013,Patna,India
+2013,Patos de Minas,Brazil
+2013,Paud,India
+2013,Penha,Brazil
+2013,Perambur Purasavakam,India
+2013,Perthshire and Kinross,United Kingdom
+2013,Philadelphia,United States
+2013,Pickens,United States
+2013,Pierce,United States
+2013,Pima,United States
+2013,Pinal,United States
+2013,Pinheiros,Brazil
+2013,Piracicaba,Brazil
+2013,Placer,United States
+2013,Planaltina,Brazil
+2013,Pleumeleuc,France
+2013,Ploudalmézeau,France
+2013,Plymouth,United States
+2013,Polk,United States
+2013,Polvilho,Brazil
+2013,Ponneri,India
+2013,Portao,Brazil
+2013,Porto Alegre,Brazil
+2013,Presidente Jânio Quadros,Brazil
+2013,Puente Alto,Chile
+2013,Puerto Montt,Chile
+2013,Pune,India
+2013,Putnam,United States
+2013,Qidong,China
+2013,Qingdao,China
+2013,Qingjiang,China
+2013,Quanzhou,China
+2013,Quarta R.A,Brazil
+2013,Queiroz,Brazil
+2013,Querétaro,Mexico
+2013,Quzhou,China
+2013,R.A. Sul,Brazil
+2013,Ra 03,Brazil
+2013,Raisio,Finland
+2013,Rajkot,India
+2013,Ramanathapuram,India
+2013,Ramsey,United States
+2013,Randers,Denmark
+2013,Red Deer,Canada
+2013,Regiao Urbana do Centro,Brazil
+2013,Rensselaer,United States
+2013,Rewari,India
+2013,Reynosa,Mexico
+2013,Rice,United States
+2013,Richmond,United States
+2013,Rio do Sul,Brazil
+2013,Riverside,United States
+2013,Roanoke City,United States
+2013,Rock,United States
+2013,Rockingham,United States
+2013,Roitham,Austria
+2013,Roskilde,Denmark
+2013,Rpa 3,Brazil
+2013,Rudersdal,Denmark
+2013,Rybinskiy rayon,Russia
+2013,Rødovre,Denmark
+2013,Sacoma,Brazil
+2013,Sacramento,United States
+2013,Saidapet,India
+2013,Saint Charles,United States
+2013,Saint Louis,United States
+2013,Saint-Cloud,France
+2013,Saitama,Japan
+2013,Salem,India
+2013,Salem,United States
+2013,Saltillo,Mexico
+2013,Sambaji,India
+2013,San Andrés Cholula,Mexico
+2013,San Diego,United States
+2013,San Francisco,United States
+2013,San Mateo,United States
+2013,San Pedro Garza García,Mexico
+2013,Sangareddi,India
+2013,Sanming,China
+2013,Santa Barbara,United States
+2013,Santa Bárbara d'Oeste,Brazil
+2013,Santa Cecília,Brazil
+2013,Santa Clara,United States
+2013,Santa Cruz,United States
+2013,Santa Felicidade,Brazil
+2013,Santa Luzia,Brazil
+2013,Santana,Brazil
+2013,Santiago,Chile
+2013,Santo Amaro,Brazil
+2013,Santo André,Brazil
+2013,Santos,Brazil
+2013,Sanya,China
+2013,Saratoga,United States
+2013,Sarnia,Canada
+2013,Satyamangalam,India
+2013,Sayama,Japan
+2013,Schenectady,United States
+2013,Se,Brazil
+2013,Seminole,United States
+2013,Senna Comasco,Italy
+2013,Seongnam,South Korea
+2013,Seoul,South Korea
+2013,Seropédica,Brazil
+2013,Sertaozinho,Brazil
+2013,Setima R.A,Brazil
+2013,Sexta R.A,Brazil
+2013,Shanghai,China
+2013,Shangrao,China
+2013,Shaoxing,China
+2013,Shenyang,China
+2013,Shenyang Shì,China
+2013,Shenzhen,China
+2013,Shihezi,China
+2013,Shijiazhuang,China
+2013,Shizuishan,China
+2013,Sikandarabad,India
+2013,Siskiyou,United States
+2013,Skedsmo,Norway
+2013,Sodegaura,Japan
+2013,Sollentuna,Sweden
+2013,Sonoma,United States
+2013,Sorocaba,Brazil
+2013,South Cambridgeshire,United Kingdom
+2013,South Norfolk,United Kingdom
+2013,Stellenbosch,South Africa
+2013,Stevns,Denmark
+2013,Steyr,Austria
+2013,Stockholm,Sweden
+2013,Stonnington,Australia
+2013,Struer,Denmark
+2013,Stuttgart,Germany
+2013,Suffolk,United States
+2013,Sugar Land,India
+2013,Suining,China
+2013,Sul,Brazil
+2013,Sumaré,Brazil
+2013,Sunshine Coast,Australia
+2013,Suqian,China
+2013,Suzhou,China
+2013,Swindon,United Kingdom
+2013,São Benedito,Brazil
+2013,São Bento do Sul,Brazil
+2013,São Bernardo do Campo,Brazil
+2013,São Carlos,Brazil
+2013,São José dos Campos,Brazil
+2013,São Vicente,Brazil
+2013,Tai An,China
+2013,Tai'an,China
+2013,Taicang,China
+2013,Taiyuan,China
+2013,Taizhou,China
+2013,Tangshan,China
+2013,Tecámac,Mexico
+2013,Tepotzotlán,Mexico
+2013,Thalheim bei Wels,Austria
+2013,Thane,India
+2013,Thanjavur,India
+2013,Thaon-les-Vosges,France
+2013,Thurston,United States
+2013,Tianjin,China
+2013,Tibagi,Brazil
+2013,Tijuca,Brazil
+2013,Timon,Brazil
+2013,Timóteo,Brazil
+2013,Tippecanoe,United States
+2013,Tiruchchirappalli,India
+2013,Tiruchengodu,India
+2013,Tiruppur,India
+2013,Tirur,India
+2013,Tlaltizapán,Mexico
+2013,Tlokwe City Council,South Africa
+2013,Tokyo,Japan
+2013,Toluca,Mexico
+2013,Torreón,Mexico
+2013,Toyota,Japan
+2013,Traunstein,Germany
+2013,Travis,United States
+2013,Tres Aliancas,Brazil
+2013,Três Corações,Brazil
+2013,Tsukuba,Japan
+2013,Tuiuti,Brazil
+2013,Tultitlán,Mexico
+2013,Turaiyur,India
+2013,U.T.P. Central,Brazil
+2013,U.T.P. Crimeia Leste,Brazil
+2013,U.T.P. Jd. Guanabara,Brazil
+2013,Uberlândia,Brazil
+2013,Uhingen,Germany
+2013,Ulaan Chab,China
+2013,Ulsan,China
+2013,Ulster,United States
+2013,Unidade Territorial XIII,Brazil
+2013,Union,United States
+2013,Unterpleichfeld,Germany
+2013,Urla,Turkey
+2013,Urubici,Brazil
+2013,Urussanga,Brazil
+2013,Vadodara,India
+2013,Vaduj,India
+2013,Valbonne,France
+2013,Valencia,Spain
+2013,Veldhoven,Netherlands
+2013,Vellore,India
+2013,Vespasiano,Brazil
+2013,Vijayawada,India
+2013,Vila Andrade,Brazil
+2013,Vila Isabel,Brazil
+2013,Vila Mariana,Brazil
+2013,Vila Nery,Brazil
+2013,Vila Rica,Brazil
+2013,Vina del Mar,Chile
+2013,Vinhedo,Brazil
+2013,Vinukonda,India
+2013,Viçosa,Brazil
+2013,Volodarskiy rayon,Russia
+2013,Västerås,Sweden
+2013,Waghoriya,India
+2013,Wake,United States
+2013,Walldorf,Germany
+2013,Warren,United States
+2013,Washington,United States
+2013,Washtenaw,United States
+2013,Waukesha,United States
+2013,Wayne,United States
+2013,Weifang,China
+2013,Wenzhou,China
+2013,Westchester,United States
+2013,Whitman,United States
+2013,Wiesbaden,Germany
+2013,Will,United States
+2013,Williamson,United States
+2013,Windsor,Canada
+2013,Winnebago,United States
+2013,Winnenden,Germany
+2013,Worcester,United States
+2013,Wrocław,Poland
+2013,Wuhan,China
+2013,Wuhu,China
+2013,Wuxi,China
+2013,Wuzhou,China
+2013,Xi'an,China
+2013,Xiamen,China
+2013,Xiangfan,China
+2013,Xiangtan,China
+2013,Xinghua,China
+2013,Xinhuang Dong Dongzu,China
+2013,Xinxiang,China
+2013,Xuancheng,China
+2013,Xuchang Shì,China
+2013,Xuzhou,China
+2013,Yakima,United States
+2013,Yan An,China
+2013,Yangpyeong,South Korea
+2013,Yantai,China
+2013,Yibin Shì,China
+2013,Yokohama,Japan
+2013,Yolo,United States
+2013,Yongzhou,China
+2013,York,United States
+2013,Yulin,China
+2013,Yuncheng,China
+2013,Yuxi,China
+2013,Zapopan,Mexico
+2013,Zapotlanejo,Mexico
+2013,Zhangjiakou,China
+2013,Zhangye,China
+2013,Zhangzhou,China
+2013,Zhanjiang,China
+2013,Zhengzhou,China
+2013,Zhongshan,China
+2013,Zhoukou,China
+2013,Zhuhai,China
+2013,Zhuji,China
+2013,Zhuzhou,China
+2013,Zibo,China
+2013,Znojmo,Czech Republic
+2013,Zoetermeer,Netherlands
+2013,Zona 1,Brazil
+2013,Zonhoven,Belgium
+2013,uMngeni,South Africa
+2013,Ürümqi,China

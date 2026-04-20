@@ -1,0 +1,29 @@
+year,city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight
+1986,Auzeville-Tolosane,FR,France,Jaboatão dos Guararapes,BR,Brazil,1
+1986,Auzeville-Tolosane,FR,France,Toulouse,FR,France,1
+1986,Bangalore,IN,India,Montgomery,US,United States,4
+1986,Berlin,DE,Germany,City of Tshwane,ZA,South Africa,6
+1986,Bombay,IN,India,Idstein,DE,Germany,2
+1986,Bombay,IN,India,Marburg,DE,Germany,2
+1986,Bombay,IN,India,Mumbai,IN,India,40
+1986,Breuillet,FR,France,Naucalpan de Juárez,MX,Mexico,1
+1986,Brussel,BE,Belgium,Gent,BE,Belgium,8
+1986,Brussel,BE,Belgium,León,MX,Mexico,4
+1986,Brussel,BE,Belgium,Zemst,BE,Belgium,4
+1986,Comondú,MX,Mexico,Winnebago,US,United States,1
+1986,Cuernavaca,MX,Mexico,New York,US,United States,1
+1986,Cuernavaca,MX,Mexico,San Diego,US,United States,2
+1986,Distrito Federal,MX,Mexico,Santa Clara,US,United States,1
+1986,Gent,BE,Belgium,León,MX,Mexico,4
+1986,Gent,BE,Belgium,Zemst,BE,Belgium,4
+1986,Idstein,DE,Germany,Mumbai,IN,India,6
+1986,Ingham,US,United States,Nkonkobe,ZA,South Africa,1
+1986,Ingham,US,United States,Oakland,US,United States,1
+1986,Jaboatão dos Guararapes,BR,Brazil,Toulouse,FR,France,1
+1986,León,MX,Mexico,Zemst,BE,Belgium,2
+1986,Marburg,DE,Germany,Mumbai,IN,India,8
+1986,New York,US,United States,San Diego,US,United States,2
+1986,New York,US,United States,Santiago,CL,Chile,1
+1986,Nkonkobe,ZA,South Africa,Oakland,US,United States,3
+1986,Nkonkobe,ZA,South Africa,Saint Louis,US,United States,1
+1986,Oakland,US,United States,Saint Louis,US,United States,2

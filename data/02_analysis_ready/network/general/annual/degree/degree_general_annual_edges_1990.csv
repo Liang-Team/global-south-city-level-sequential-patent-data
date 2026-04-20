@@ -1,0 +1,330 @@
+year,city_1,country_1,city_2,country_2,weight
+1990,Adams,United States,Centro,Brazil,1
+1990,Adams,United States,Dakota,United States,1
+1990,Adams,United States,Polk,United States,1
+1990,Ahmadabad,India,Burlington,United States,1
+1990,Ahmadabad,India,Montgomery,United States,1
+1990,Alachua,United States,Ambad,India,6
+1990,Alachua,United States,Beijing,China,1
+1990,Alachua,United States,Broward,United States,1
+1990,Alachua,United States,Gila,United States,3
+1990,Alachua,United States,Hillsborough,United States,6
+1990,Alachua,United States,Los Angeles,United States,3
+1990,Alachua,United States,Middlesex,United States,6
+1990,Alachua,United States,San Diego,United States,3
+1990,Alachua,United States,Santa Barbara,United States,3
+1990,Alachua,United States,Shanghai,China,1
+1990,Alameda,United States,Contra Costa,United States,1
+1990,Alameda,United States,Dane,United States,2
+1990,Alameda,United States,Distrito Federal,Mexico,2
+1990,Alameda,United States,Jalpan de Serra,Mexico,2
+1990,Alameda,United States,Marin,United States,2
+1990,Alameda,United States,Santa Clara,United States,2
+1990,Alameda,United States,Tai'an,China,1
+1990,Alipur,India,Bernalillo,United States,1
+1990,Alipur,India,Boulder,United States,1
+1990,Alipur,India,Middlesex,United States,2
+1990,Ambad,India,Gila,United States,1
+1990,Ambad,India,Hillsborough,United States,2
+1990,Ambad,India,Los Angeles,United States,1
+1990,Ambad,India,Middlesex,United States,2
+1990,Ambad,India,San Diego,United States,1
+1990,Ambad,India,Santa Barbara,United States,1
+1990,Ancona,Italy,Jinan,China,1
+1990,Ancona,Italy,Livorno,Italy,1
+1990,Ancona,Italy,Milano,Italy,1
+1990,Ancona,Italy,Pisa,Italy,1
+1990,Ancona,Italy,San Donato Milanese,Italy,1
+1990,Antalya,Turkey,Veitshöchheim,Germany,1
+1990,Antalya,Turkey,Würzburg,Germany,1
+1990,Anyang,China,Jinhae,South Korea,3
+1990,Apodaca,Mexico,Monterrey,Mexico,4
+1990,Apodaca,Mexico,San Pedro Garza García,Mexico,1
+1990,Arlington,United States,Beijing,China,1
+1990,Atarjea,Mexico,Atizapán de Zaragoza,Mexico,1
+1990,Atarjea,Mexico,Distrito Federal,Mexico,1
+1990,Atizapán de Zaragoza,Mexico,Distrito Federal,Mexico,1
+1990,Baltimore,United States,Stockholm,Sweden,1
+1990,Baltimore,United States,Vishakhapatnam,India,1
+1990,Bangalore,India,Dauphin,United States,3
+1990,Barra da Tijuca,Brazil,Copacabana,Brazil,2
+1990,Barra da Tijuca,Brazil,Lagoa,Brazil,2
+1990,Barra da Tijuca,Brazil,Nye,United States,1
+1990,Barra da Tijuca,Brazil,Vila Isabel,Brazil,1
+1990,Beijing,China,Broward,United States,1
+1990,Beijing,China,Hennepin,United States,1
+1990,Berceto,Italy,Campinas,Brazil,1
+1990,Berceto,Italy,Roma,Italy,2
+1990,Berceto,Italy,San Donato Milanese,Italy,1
+1990,Bernalillo,United States,Middlesex,United States,2
+1990,Berrien,United States,Lake Michigan,United States,1
+1990,Berrien,United States,San Pedro Garza García,Mexico,1
+1990,Boa Vista,Brazil,Linnich,Germany,1
+1990,Bombay,India,Mumbai,India,4
+1990,Botafogo,Brazil,Ilha do Governador,Brazil,4
+1990,Botafogo,Brazil,Jagarepagua,Brazil,1
+1990,Botafogo,Brazil,Tijuca,Brazil,3
+1990,Botafogo,Brazil,Vitoria,Brazil,1
+1990,Brampton,Canada,Comondú,Mexico,2
+1990,Brampton,Canada,Mississauga,Canada,2
+1990,Brampton,Canada,Toronto,Canada,2
+1990,Breitbrunn,Germany,Eskişehir Merkez Merkez,Turkey,1
+1990,Breitbrunn,Germany,Istanbul,Turkey,1
+1990,Breitbrunn,Germany,München,Germany,1
+1990,Brussel,Belgium,Destelbergen,Belgium,2
+1990,Brussel,Belgium,Gent,Belgium,7
+1990,Brussel,Belgium,Iguala de la Independencia,Mexico,2
+1990,Brussel,Belgium,Lagoa,Brazil,1
+1990,Brussel,Belgium,Zemst,Belgium,2
+1990,Budenheim,Germany,Mainz,Germany,1
+1990,Budenheim,Germany,Suzano,Brazil,1
+1990,Burlington,United States,Montgomery,United States,1
+1990,Bærum,Norway,Rio Comprido,Brazil,1
+1990,Campinas,Brazil,Centro,Brazil,2
+1990,Campinas,Brazil,Matriz,Brazil,3
+1990,Campinas,Brazil,Roma,Italy,2
+1990,Campinas,Brazil,San Donato Milanese,Italy,1
+1990,Campinas,Brazil,São José dos Campos,Brazil,1
+1990,Campinas,Brazil,São Mateus do Sul,Brazil,5
+1990,Campo Grande,Brazil,Köln,Germany,1
+1990,Campo Grande,Brazil,Leverkusen,Germany,2
+1990,Centro,Brazil,Dakota,United States,1
+1990,Centro,Brazil,Matriz,Brazil,6
+1990,Centro,Brazil,Niterói,Brazil,2
+1990,Centro,Brazil,Polk,United States,1
+1990,Centro,Brazil,São José dos Campos,Brazil,2
+1990,Centro,Brazil,São Mateus do Sul,Brazil,10
+1990,Centro,Brazil,Varzea do Caldas,Brazil,2
+1990,Centro-Sul,Brazil,Timóteo,Brazil,4
+1990,Chatham-Kent,Canada,Conecuh,United States,1
+1990,Chatham-Kent,Canada,Guelph,Canada,1
+1990,Chatham-Kent,Canada,Kings,United States,1
+1990,Chatham-Kent,Canada,Los Angeles,United States,1
+1990,Chatham-Kent,Canada,Mississauga,Canada,1
+1990,Chatham-Kent,Canada,Nkonkobe,South Africa,1
+1990,City of Cape Town,South Africa,City of Johannesburg,South Africa,1
+1990,City of Cape Town,South Africa,Hambleton,United Kingdom,1
+1990,City of Johannesburg,South Africa,City of Tshwane,South Africa,2
+1990,City of Johannesburg,South Africa,Fairfax,United States,1
+1990,City of Johannesburg,South Africa,Govan Mbeki,South Africa,1
+1990,City of Johannesburg,South Africa,Hambleton,United Kingdom,1
+1990,City of Johannesburg,South Africa,Mbombela,South Africa,2
+1990,City of Johannesburg,South Africa,Middlesex,United States,2
+1990,City of Johannesburg,South Africa,Naarden,Netherlands,1
+1990,City of Tshwane,South Africa,Macomb,United States,1
+1990,City of Tshwane,South Africa,Oakland,United States,1
+1990,Colombo,Brazil,Vila Sonia,Brazil,1
+1990,Comondú,Mexico,Mississauga,Canada,2
+1990,Comondú,Mexico,Toronto,Canada,2
+1990,Conecuh,United States,Guelph,Canada,1
+1990,Conecuh,United States,Kings,United States,1
+1990,Conecuh,United States,Los Angeles,United States,1
+1990,Conecuh,United States,Mississauga,Canada,1
+1990,Conecuh,United States,Nkonkobe,South Africa,1
+1990,Contra Costa,United States,Dane,United States,2
+1990,Contra Costa,United States,Tai'an,China,1
+1990,Copacabana,Brazil,Lagoa,Brazil,2
+1990,Copacabana,Brazil,Vila Isabel,Brazil,1
+1990,Cuauhtémoc,Mexico,Davidson,United States,1
+1990,Cuauhtémoc,Mexico,Tijuana,Mexico,1
+1990,Cuernavaca,Mexico,Distrito Federal,Mexico,1
+1990,Cuernavaca,Mexico,Monterrey,Mexico,1
+1990,Cuyahoga,United States,Nkonkobe,South Africa,1
+1990,Dakota,United States,Polk,United States,1
+1990,Dane,United States,Tai'an,China,2
+1990,Darmstadt,Germany,Eschborn,Germany,1
+1990,Darmstadt,Germany,Frankfurt am Main,Germany,1
+1990,Darmstadt,Germany,Hattersheim am Main,Germany,1
+1990,Darmstadt,Germany,Hofheim am Taunus,Germany,1
+1990,Darmstadt,Germany,Holzappel,Germany,1
+1990,Darmstadt,Germany,Mumbai,India,1
+1990,Davidson,United States,Tijuana,Mexico,1
+1990,Delhi,India,Hanau,Germany,1
+1990,Delhi,India,Varanasi,India,1
+1990,Destelbergen,Belgium,Gent,Belgium,2
+1990,Destelbergen,Belgium,Iguala de la Independencia,Mexico,1
+1990,Destelbergen,Belgium,Zemst,Belgium,1
+1990,Distrito Federal,Mexico,Jalpan de Serra,Mexico,1
+1990,Distrito Federal,Mexico,Leonberg,Germany,1
+1990,Distrito Federal,Mexico,Mainz,Germany,1
+1990,Distrito Federal,Mexico,Marin,United States,1
+1990,Distrito Federal,Mexico,Monterrey,Mexico,1
+1990,Distrito Federal,Mexico,Naucalpan de Juárez,Mexico,1
+1990,Distrito Federal,Mexico,San Mateo,United States,1
+1990,Distrito Federal,Mexico,Santa Clara,United States,4
+1990,Dongying,China,Honjō,Japan,2
+1990,Dongying,China,Tokushima,Japan,2
+1990,Dongying,China,Tokyo,Japan,1
+1990,Dongying,China,Zhuhai,China,1
+1990,Dupage,United States,Knysna,South Africa,2
+1990,Dupage,United States,Richmond,South Africa,1
+1990,Dupage,United States,Stellenbosch,South Africa,1
+1990,El Paso,United States,Juárez,Mexico,1
+1990,Ensenada,Mexico,San Diego,United States,2
+1990,Eschborn,Germany,Frankfurt am Main,Germany,1
+1990,Eschborn,Germany,Hattersheim am Main,Germany,1
+1990,Eschborn,Germany,Hofheim am Taunus,Germany,1
+1990,Eschborn,Germany,Holzappel,Germany,1
+1990,Eschborn,Germany,Mumbai,India,1
+1990,Eskişehir Merkez Merkez,Turkey,Istanbul,Turkey,1
+1990,Eskişehir Merkez Merkez,Turkey,München,Germany,1
+1990,Essex,Canada,Nkonkobe,South Africa,1
+1990,Fairfax,United States,Middlesex,United States,2
+1990,Fairfield,United States,Miami-Dade,United States,1
+1990,Fairfield,United States,San Pedro Garza García,Mexico,1
+1990,Feldberg (Schwarzwald),Germany,Karl,Germany,2
+1990,Feldberg (Schwarzwald),Germany,Puerto Montt,Chile,2
+1990,Feldberg (Schwarzwald),Germany,Ravensburg,Germany,4
+1990,Frankfurt am Main,Germany,Hattersheim am Main,Germany,1
+1990,Frankfurt am Main,Germany,Hofheim am Taunus,Germany,1
+1990,Frankfurt am Main,Germany,Holzappel,Germany,1
+1990,Frankfurt am Main,Germany,Mumbai,India,1
+1990,Frankfurt am Main,Germany,Saúde,Brazil,1
+1990,Frankfurt am Main,Germany,Tübingen,Germany,1
+1990,Furesø,Denmark,Gentofte,Denmark,2
+1990,Furesø,Denmark,Matriz,Brazil,2
+1990,Furesø,Denmark,Sefton,United Kingdom,1
+1990,Garching b. München,Germany,Hefei,China,1
+1990,Garching b. München,Germany,Philippsbourg,France,1
+1990,Gent,Belgium,Iguala de la Independencia,Mexico,2
+1990,Gent,Belgium,Lagoa,Brazil,3
+1990,Gent,Belgium,Zemst,Belgium,2
+1990,Gentofte,Denmark,Matriz,Brazil,4
+1990,Gentofte,Denmark,Sefton,United Kingdom,2
+1990,Gila,United States,Hillsborough,United States,1
+1990,Gila,United States,Middlesex,United States,1
+1990,Gila,United States,San Diego,United States,1
+1990,Guelph,Canada,Kings,United States,1
+1990,Guelph,Canada,Los Angeles,United States,1
+1990,Guelph,Canada,Mississauga,Canada,1
+1990,Guelph,Canada,Nkonkobe,South Africa,1
+1990,Guilin,China,Ingham,United States,2
+1990,Hangzhou,China,Los Angeles,United States,1
+1990,Hangzhou,China,Qingdao,China,1
+1990,Hangzhou,China,Santa Clara,United States,4
+1990,Hangzhou,China,Shanghai,China,4
+1990,Hattersheim am Main,Germany,Hofheim am Taunus,Germany,1
+1990,Hattersheim am Main,Germany,Holzappel,Germany,1
+1990,Hattersheim am Main,Germany,Mumbai,India,1
+1990,Hefei,China,Philippsbourg,France,1
+1990,Hillsborough,United States,Los Angeles,United States,1
+1990,Hillsborough,United States,Middlesex,United States,2
+1990,Hillsborough,United States,San Diego,United States,1
+1990,Hillsborough,United States,Santa Barbara,United States,1
+1990,Hingoli,India,Lucknow,India,3
+1990,Hofheim am Taunus,Germany,Holzappel,Germany,1
+1990,Hofheim am Taunus,Germany,Mumbai,India,1
+1990,Holzappel,Germany,Mumbai,India,1
+1990,Honjō,Japan,Tokushima,Japan,4
+1990,Honjō,Japan,Tokyo,Japan,2
+1990,Honjō,Japan,Zhuhai,China,2
+1990,Huai'an,China,Jiangyin,China,1
+1990,Huixquilucan,Mexico,Jefferson,United States,1
+1990,Huixquilucan,Mexico,Kawasaki,Japan,1
+1990,Huixquilucan,Mexico,Yokohama,Japan,2
+1990,Idstein,Germany,Königstein,Germany,1
+1990,Idstein,Germany,Mumbai,India,5
+1990,Iguala de la Independencia,Mexico,Zemst,Belgium,1
+1990,Ilha do Governador,Brazil,Jagarepagua,Brazil,4
+1990,Ilha do Governador,Brazil,Lagoa,Brazil,2
+1990,Ilha do Governador,Brazil,Tijuca,Brazil,3
+1990,Iruma,Japan,João Pessoa,Brazil,1
+1990,Iruma,Japan,Tokyo,Japan,1
+1990,Istanbul,Turkey,München,Germany,1
+1990,Jagarepagua,Brazil,Lagoa,Brazil,2
+1990,Jagarepagua,Brazil,Niterói,Brazil,1
+1990,Jagarepagua,Brazil,Tijuca,Brazil,1
+1990,Jagarepagua,Brazil,Vila Isabel,Brazil,1
+1990,Jaipur,India,Yokohama,Japan,3
+1990,Jalpan de Serra,Mexico,Marin,United States,1
+1990,Jalpan de Serra,Mexico,Santa Clara,United States,1
+1990,Jardim Paulista,Brazil,Mauá,Brazil,1
+1990,Jardim Paulista,Brazil,São Lucas,Brazil,1
+1990,Jefferson,United States,Kawasaki,Japan,1
+1990,Jefferson,United States,Yokohama,Japan,2
+1990,Jinan,China,Livorno,Italy,1
+1990,Jinan,China,Milano,Italy,1
+1990,Jinan,China,Pisa,Italy,1
+1990,Jinan,China,San Donato Milanese,Italy,1
+1990,João Pessoa,Brazil,Tokyo,Japan,1
+1990,Karl,Germany,Puerto Montt,Chile,2
+1990,Karl,Germany,Ravensburg,Germany,4
+1990,Kawasaki,Japan,Yokohama,Japan,2
+1990,King,United States,Mumbai,India,1
+1990,Kings,United States,Los Angeles,United States,1
+1990,Kings,United States,Mississauga,Canada,1
+1990,Kings,United States,Nkonkobe,South Africa,1
+1990,Knysna,South Africa,Richmond,South Africa,1
+1990,Knysna,South Africa,Stellenbosch,South Africa,1
+1990,Krailling,Germany,Tonalá,Mexico,1
+1990,Köln,Germany,Leverkusen,Germany,2
+1990,Königstein,Germany,Mumbai,India,9
+1990,Lagoa,Brazil,München,Germany,1
+1990,Lagoa,Brazil,São João d'Aliança,Brazil,1
+1990,Lagoa,Brazil,Vila Isabel,Brazil,1
+1990,Lake,United States,Nkonkobe,South Africa,1
+1990,Lake,United States,Oakland,United States,1
+1990,Lake,United States,Whatcom,United States,1
+1990,Lake Michigan,United States,San Pedro Garza García,Mexico,1
+1990,Lanzhou,China,Philadelphia,United States,1
+1990,Leonberg,Germany,Mainz,Germany,1
+1990,Licking,United States,Nkonkobe,South Africa,1
+1990,Limburgerhof,Germany,Mbombela,South Africa,1
+1990,Limburgerhof,Germany,Otterstadt,Germany,1
+1990,Livorno,Italy,Milano,Italy,1
+1990,Livorno,Italy,Pisa,Italy,1
+1990,Livorno,Italy,San Donato Milanese,Italy,1
+1990,Los Angeles,United States,Middlesex,United States,1
+1990,Los Angeles,United States,Mississauga,Canada,1
+1990,Los Angeles,United States,Nkonkobe,South Africa,1
+1990,Los Angeles,United States,Qingdao,China,1
+1990,Los Angeles,United States,San Pedro Garza García,Mexico,2
+1990,Los Angeles,United States,Santa Barbara,United States,1
+1990,Los Angeles,United States,Stellenbosch,South Africa,1
+1990,Macomb,United States,Oakland,United States,1
+1990,Magny-les-Hameaux,France,Saint-Martin-d'Uriage,France,2
+1990,Magny-les-Hameaux,France,São Carlos,Brazil,1
+1990,Mainz,Germany,Suzano,Brazil,1
+1990,Marin,United States,Santa Clara,United States,1
+1990,Matriz,Brazil,Sefton,United Kingdom,2
+1990,Matriz,Brazil,São José dos Campos,Brazil,3
+1990,Matriz,Brazil,São Mateus do Sul,Brazil,15
+1990,Mauá,Brazil,São Lucas,Brazil,1
+1990,Mbombela,South Africa,Otterstadt,Germany,1
+1990,Miami-Dade,United States,Mérida,Mexico,1
+1990,Miami-Dade,United States,San Pedro Garza García,Mexico,1
+1990,Middlesex,United States,San Diego,United States,1
+1990,Middlesex,United States,Santa Barbara,United States,1
+1990,Milano,Italy,Pisa,Italy,1
+1990,Milano,Italy,San Donato Milanese,Italy,1
+1990,Mississauga,Canada,Nkonkobe,South Africa,1
+1990,Mississauga,Canada,Toronto,Canada,2
+1990,Monterrey,Mexico,San Pedro Garza García,Mexico,2
+1990,München,Germany,São João d'Aliança,Brazil,1
+1990,New Castle,United States,Shanghai,China,4
+1990,New Haven,United States,Santo Amaro,Brazil,1
+1990,Niterói,Brazil,Vila Isabel,Brazil,1
+1990,Nkonkobe,South Africa,Oakland,United States,1
+1990,Nkonkobe,South Africa,Whatcom,United States,1
+1990,Oakland,United States,Whatcom,United States,1
+1990,Pisa,Italy,San Donato Milanese,Italy,1
+1990,Puducherry,India,Travis,United States,1
+1990,Puerto Montt,Chile,Ravensburg,Germany,4
+1990,Pune,India,Thane,India,4
+1990,Roma,Italy,San Donato Milanese,Italy,2
+1990,Rpa 3,Brazil,Thun,Switzerland,4
+1990,Saint-Martin-d'Uriage,France,São Carlos,Brazil,4
+1990,San Diego,United States,Tijuana,Mexico,2
+1990,San Mateo,United States,Santa Clara,United States,3
+1990,Santiago,Chile,Vina del Mar,Chile,1
+1990,Saúde,Brazil,Tübingen,Germany,1
+1990,Se,Brazil,São Caetano do Sul,Brazil,5
+1990,Shanghai,China,Wake,United States,1
+1990,Shanghai,China,Westchester,United States,2
+1990,Stockholm,Sweden,Vishakhapatnam,India,1
+1990,São Carlos,Brazil,São Domingos,Brazil,1
+1990,São José dos Campos,Brazil,São Mateus do Sul,Brazil,5
+1990,Tokushima,Japan,Tokyo,Japan,2
+1990,Tokushima,Japan,Zhuhai,China,2
+1990,Tokyo,Japan,Zhuhai,China,1
+1990,Veitshöchheim,Germany,Würzburg,Germany,1

@@ -1,0 +1,159 @@
+city_1,country_code_1,country_name_1,city_2,country_code_2,country_name_2,weight,period
+Alachua,US,United States,Miyazaki,JP,Japan,5,1992-1994
+Alachua,US,United States,Viçosa,BR,Brazil,5,1992-1994
+Almoloya de Juárez,MX,Mexico,Atizapán de Zaragoza,MX,Mexico,2,1992-1994
+Almoloya de Juárez,MX,Mexico,Distrito Federal,MX,Mexico,4,1992-1994
+Almoloya de Juárez,MX,Mexico,Naucalpan de Juárez,MX,Mexico,2,1992-1994
+Antwerpen,BE,Belgium,Bracknell Forest,GB,United Kingdom,1,1992-1994
+Antwerpen,BE,Belgium,Ekurhuleni,ZA,South Africa,1,1992-1994
+Antwerpen,BE,Belgium,Frederick,US,United States,1,1992-1994
+Antwerpen,BE,Belgium,Oostende,BE,Belgium,1,1992-1994
+Antwerpen,BE,Belgium,Würzburg,DE,Germany,2,1992-1994
+Atizapán de Zaragoza,MX,Mexico,Distrito Federal,MX,Mexico,2,1992-1994
+Atizapán de Zaragoza,MX,Mexico,Naucalpan de Juárez,MX,Mexico,1,1992-1994
+Bangalore,IN,India,Bhopal,IN,India,3,1992-1994
+Bangalore,IN,India,Los Angeles,US,United States,2,1992-1994
+Beijing,CN,China,Cataguases,BR,Brazil,1,1992-1994
+Beijing,CN,China,Chester,US,United States,1,1992-1994
+Beijing,CN,China,Delaware,US,United States,1,1992-1994
+Beijing,CN,China,Edmonton,CA,Canada,4,1992-1994
+Beijing,CN,China,Gif-sur-Yvette,FR,France,3,1992-1994
+Beijing,CN,China,Gometz-la-Ville,FR,France,2,1992-1994
+Beijing,CN,China,Hidaka,JP,Japan,4,1992-1994
+Beijing,CN,China,Hilden,DE,Germany,2,1992-1994
+Beijing,CN,China,Juvisy-sur-Orge,FR,France,1,1992-1994
+Beijing,CN,China,Les Ulis,FR,France,4,1992-1994
+Beijing,CN,China,Morsang-sur-Orge,FR,France,1,1992-1994
+Beijing,CN,China,Palaiseau,FR,France,2,1992-1994
+Beijing,CN,China,Tokushima,JP,Japan,8,1992-1994
+Beijing,CN,China,Wuppertal,DE,Germany,4,1992-1994
+Bhopal,IN,India,Nara,JP,Japan,3,1992-1994
+Bhopal,IN,India,Uji,JP,Japan,2,1992-1994
+Bombay,IN,India,Mumbai,IN,India,1,1992-1994
+Bracknell Forest,GB,United Kingdom,Ekurhuleni,ZA,South Africa,1,1992-1994
+Bracknell Forest,GB,United Kingdom,Frederick,US,United States,1,1992-1994
+Bracknell Forest,GB,United Kingdom,Oostende,BE,Belgium,1,1992-1994
+Bracknell Forest,GB,United Kingdom,Würzburg,DE,Germany,2,1992-1994
+Brisbane,AU,Australia,Foshan,CN,China,2,1992-1994
+Brisbane,AU,Australia,Redland,AU,Australia,1,1992-1994
+Brussel,BE,Belgium,Chilpancingo de los Bravo,MX,Mexico,2,1992-1994
+Brussel,BE,Belgium,Destelbergen,BE,Belgium,2,1992-1994
+Brussel,BE,Belgium,Gent,BE,Belgium,4,1992-1994
+Brussel,BE,Belgium,Zemst,BE,Belgium,2,1992-1994
+Cadereyta Jiménez,MX,Mexico,León,MX,Mexico,3,1992-1994
+Cadereyta Jiménez,MX,Mexico,Zapopan,MX,Mexico,3,1992-1994
+Caerphilly,GB,United Kingdom,Cardiff,GB,United Kingdom,1,1992-1994
+Caerphilly,GB,United Kingdom,City of Johannesburg,ZA,South Africa,1,1992-1994
+Caerphilly,GB,United Kingdom,Morris,US,United States,1,1992-1994
+Cardiff,GB,United Kingdom,City of Johannesburg,ZA,South Africa,1,1992-1994
+Cardiff,GB,United Kingdom,Morris,US,United States,1,1992-1994
+Cataguases,BR,Brazil,Gif-sur-Yvette,FR,France,1,1992-1994
+Cataguases,BR,Brazil,Gometz-la-Ville,FR,France,1,1992-1994
+Cataguases,BR,Brazil,Hilden,DE,Germany,1,1992-1994
+Cataguases,BR,Brazil,Juvisy-sur-Orge,FR,France,1,1992-1994
+Cataguases,BR,Brazil,Les Ulis,FR,France,2,1992-1994
+Cataguases,BR,Brazil,Palaiseau,FR,France,1,1992-1994
+Cataguases,BR,Brazil,Wuppertal,DE,Germany,2,1992-1994
+Chester,US,United States,Delaware,US,United States,1,1992-1994
+Chilpancingo de los Bravo,MX,Mexico,Destelbergen,BE,Belgium,1,1992-1994
+Chilpancingo de los Bravo,MX,Mexico,Gent,BE,Belgium,2,1992-1994
+Chilpancingo de los Bravo,MX,Mexico,Zemst,BE,Belgium,1,1992-1994
+Chorasi,IN,India,Dehra Dun,IN,India,6,1992-1994
+City of Cape Town,ZA,South Africa,Ethekwini,ZA,South Africa,2,1992-1994
+City of Johannesburg,ZA,South Africa,Morris,US,United States,1,1992-1994
+City of Johannesburg,ZA,South Africa,Yokohama,JP,Japan,1,1992-1994
+City of Tshwane,ZA,South Africa,Madibeng,ZA,South Africa,2,1992-1994
+Cook,US,United States,Dolgoprudny,RU,Russia,1,1992-1994
+Cook,US,United States,Guadalupe,MX,Mexico,1,1992-1994
+Cook,US,United States,Madrid,ES,Spain,1,1992-1994
+Cook,US,United States,Moscow City,RU,Russia,5,1992-1994
+Cook,US,United States,Podol'skiy rayon,RU,Russia,1,1992-1994
+Delhi,IN,India,Dottikon,CH,Switzerland,1,1992-1994
+Delhi,IN,India,Fort Bend,US,United States,3,1992-1994
+Delhi,IN,India,Hägglingen,CH,Switzerland,1,1992-1994
+Delhi,IN,India,Montgomery,US,United States,3,1992-1994
+Delhi,IN,India,Saint Louis,US,United States,1,1992-1994
+Delhi,IN,India,Zollikofen,CH,Switzerland,2,1992-1994
+Destelbergen,BE,Belgium,Gent,BE,Belgium,2,1992-1994
+Destelbergen,BE,Belgium,Zemst,BE,Belgium,1,1992-1994
+Distrito Federal,MX,Mexico,Naucalpan de Juárez,MX,Mexico,2,1992-1994
+Dolgoprudny,RU,Russia,Guadalupe,MX,Mexico,1,1992-1994
+Dolgoprudny,RU,Russia,Madrid,ES,Spain,1,1992-1994
+Dolgoprudny,RU,Russia,Moscow City,RU,Russia,5,1992-1994
+Dolgoprudny,RU,Russia,Podol'skiy rayon,RU,Russia,1,1992-1994
+Dottikon,CH,Switzerland,Zollikofen,CH,Switzerland,1,1992-1994
+Dutchess,US,United States,Pune,IN,India,4,1992-1994
+Dutchess,US,United States,Westchester,US,United States,8,1992-1994
+Edmonton,CA,Canada,Hidaka,JP,Japan,1,1992-1994
+Edmonton,CA,Canada,Tokushima,JP,Japan,2,1992-1994
+Ekurhuleni,ZA,South Africa,Frederick,US,United States,1,1992-1994
+Ekurhuleni,ZA,South Africa,Oostende,BE,Belgium,1,1992-1994
+Ekurhuleni,ZA,South Africa,Würzburg,DE,Germany,2,1992-1994
+Fort Tondiarpet,IN,India,Lehigh,US,United States,6,1992-1994
+Foshan,CN,China,Redland,AU,Australia,2,1992-1994
+Frederick,US,United States,Oostende,BE,Belgium,1,1992-1994
+Frederick,US,United States,Würzburg,DE,Germany,2,1992-1994
+Gagny,FR,France,Paris,FR,France,1,1992-1994
+Gagny,FR,France,Se,BR,Brazil,1,1992-1994
+Gent,BE,Belgium,Zemst,BE,Belgium,2,1992-1994
+Gif-sur-Yvette,FR,France,Gometz-la-Ville,FR,France,3,1992-1994
+Gif-sur-Yvette,FR,France,Hilden,DE,Germany,3,1992-1994
+Gif-sur-Yvette,FR,France,Juvisy-sur-Orge,FR,France,1,1992-1994
+Gif-sur-Yvette,FR,France,Les Ulis,FR,France,6,1992-1994
+Gif-sur-Yvette,FR,France,Morsang-sur-Orge,FR,France,2,1992-1994
+Gif-sur-Yvette,FR,France,Palaiseau,FR,France,3,1992-1994
+Gif-sur-Yvette,FR,France,Wuppertal,DE,Germany,6,1992-1994
+Gometz-la-Ville,FR,France,Hilden,DE,Germany,2,1992-1994
+Gometz-la-Ville,FR,France,Juvisy-sur-Orge,FR,France,1,1992-1994
+Gometz-la-Ville,FR,France,Les Ulis,FR,France,4,1992-1994
+Gometz-la-Ville,FR,France,Morsang-sur-Orge,FR,France,1,1992-1994
+Gometz-la-Ville,FR,France,Palaiseau,FR,France,2,1992-1994
+Gometz-la-Ville,FR,France,Wuppertal,DE,Germany,4,1992-1994
+Guadalupe,MX,Mexico,Madrid,ES,Spain,1,1992-1994
+Guadalupe,MX,Mexico,Moscow City,RU,Russia,5,1992-1994
+Guadalupe,MX,Mexico,Podol'skiy rayon,RU,Russia,1,1992-1994
+Hidaka,JP,Japan,Tokushima,JP,Japan,2,1992-1994
+Hidalgo,US,United States,Polk,US,United States,1,1992-1994
+Hidalgo,US,United States,Rosales,MX,Mexico,1,1992-1994
+Hilden,DE,Germany,Juvisy-sur-Orge,FR,France,1,1992-1994
+Hilden,DE,Germany,Les Ulis,FR,France,4,1992-1994
+Hilden,DE,Germany,Morsang-sur-Orge,FR,France,1,1992-1994
+Hilden,DE,Germany,Palaiseau,FR,France,2,1992-1994
+Hilden,DE,Germany,Wuppertal,DE,Germany,4,1992-1994
+Howard,US,United States,Shanghai,CN,China,4,1992-1994
+Hägglingen,CH,Switzerland,Zollikofen,CH,Switzerland,1,1992-1994
+Juvisy-sur-Orge,FR,France,Les Ulis,FR,France,2,1992-1994
+Juvisy-sur-Orge,FR,France,Palaiseau,FR,France,1,1992-1994
+Juvisy-sur-Orge,FR,France,Wuppertal,DE,Germany,2,1992-1994
+Königstein im Taunus,DE,Germany,Mumbai,IN,India,3,1992-1994
+Les Ulis,FR,France,Morsang-sur-Orge,FR,France,2,1992-1994
+Les Ulis,FR,France,Palaiseau,FR,France,4,1992-1994
+Les Ulis,FR,France,Wuppertal,DE,Germany,8,1992-1994
+León,MX,Mexico,Zapopan,MX,Mexico,1,1992-1994
+Madrid,ES,Spain,Moscow City,RU,Russia,5,1992-1994
+Madrid,ES,Spain,Podol'skiy rayon,RU,Russia,1,1992-1994
+Miyazaki,JP,Japan,Viçosa,BR,Brazil,1,1992-1994
+Montgomery,US,United States,Saint Louis,US,United States,3,1992-1994
+Morsang-sur-Orge,FR,France,Palaiseau,FR,France,1,1992-1994
+Morsang-sur-Orge,FR,France,Wuppertal,DE,Germany,2,1992-1994
+Moscow City,RU,Russia,Podol'skiy rayon,RU,Russia,5,1992-1994
+Nara,JP,Japan,Uji,JP,Japan,6,1992-1994
+New Haven,US,United States,Se,BR,Brazil,1,1992-1994
+Oakland,US,United States,Rosales,MX,Mexico,1,1992-1994
+Oakland,US,United States,Toronto,CA,Canada,1,1992-1994
+Oostende,BE,Belgium,Würzburg,DE,Germany,2,1992-1994
+Orange,US,United States,San Bernardo,CL,Chile,1,1992-1994
+Ouachita,US,United States,Putnam,US,United States,1,1992-1994
+Ouachita,US,United States,Se,BR,Brazil,1,1992-1994
+Palaiseau,FR,France,Wuppertal,DE,Germany,4,1992-1994
+Paris,FR,France,Se,BR,Brazil,1,1992-1994
+Patras,GR,Greece,Xiamen,CN,China,1,1992-1994
+Polk,US,United States,Rosales,MX,Mexico,1,1992-1994
+Pune,IN,India,Westchester,US,United States,2,1992-1994
+Putnam,US,United States,Se,BR,Brazil,1,1992-1994
+Rosales,MX,Mexico,Toronto,CA,Canada,1,1992-1994
+San Diego,US,United States,Tijuana,MX,Mexico,1,1992-1994
+Shanghai,CN,China,Westchester,US,United States,1,1992-1994
+Shenyang Shì,CN,China,Täby,SE,Sweden,1,1992-1994
+Shenyang Shì,CN,China,Värmdö,SE,Sweden,1,1992-1994
+Täby,SE,Sweden,Värmdö,SE,Sweden,1,1992-1994
