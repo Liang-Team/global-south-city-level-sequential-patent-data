@@ -1,4 +1,4 @@
-# Open-Source Code Repository for the Paper `City-Level Sequential Patent Dataset for Innovation Trajectories in the Global South` 
+# Open-Source Code Repository for the Paper "A City-Level Patent Data Infrastructure for Innovation Trajectories and Networks across Seven Global South Countries"
 
 This repository holds cleaned, analysis-ready sequential patent datasets for Global South cities, together with Python scripts and jupyter notebooks used to build them. 
 
@@ -72,10 +72,11 @@ If you plan to commit code/data changes from your local clone, please read **[`d
 
 ## Team
 
-**Yuqi Liang**  
-Department of Sociology, University of Oxford, Oxford, United Kingdom  
-Institute for New Economic Thinking, University of Oxford, Oxford, United Kingdom  
-
 **Jan H. E. Meyerhoff-Liang**  
 Institute for New Economic Thinking, University of Oxford, Oxford, United Kingdom  
 Blavatnik School of Government, University of Oxford, Oxford, United Kingdom  
+
+**Yuqi Liang**  
+Department of Sociology, University of Oxford, Oxford, United Kingdom  
+Institute for New Economic Thinking, University of Oxford, Oxford, United Kingdom  
+St Catherine's College, University of Oxford, Oxford, United Kingdom  
